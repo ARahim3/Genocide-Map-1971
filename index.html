@@ -3,13 +3,13 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>1971 Genocide Map of Bangladesh</title>
+        <title>১৯৭১ সালের গণহত্যার মানচিত্র | 1971 Genocide Map of Bangladesh</title>
 
         <!-- Social Media Preview -->
         <meta property="og:title" content="1971 Genocide Map of Bangladesh" />
         <meta
             property="og:description"
-            content="Interactive map documenting 550+ mass killing sites across all 64 districts where genocide was committed during the 1971 Liberation War."
+            content="Interactive map documenting 1971 Liberation War mass killing sites across all 64 districts and 507 upazilas/city corporations of Bangladesh with verified citations."
         />
         <meta property="og:image" content="assets/social-preview.png" />
         <meta
@@ -23,7 +23,7 @@
         <meta name="twitter:title" content="1971 Genocide Map of Bangladesh" />
         <meta
             name="twitter:description"
-            content="Mapping the scars of a nation - 550+ documented killing fields across Bangladesh."
+            content="Mapping the scars of a nation — documented 1971 killing fields across Bangladesh."
         />
         <meta name="twitter:image" content="assets/social-preview.png" />
 
@@ -33,77 +33,237 @@
             href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap"
             rel="stylesheet"
         />
+
+        <!-- Leaflet & MarkerCluster -->
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+            integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+            crossorigin=""
+        />
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+            integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc="
+            crossorigin=""
+        />
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+            integrity="sha256-YSWCMtmNZNwqex4CEw1nQhvFub2lmU7vcCKP+XVwwXA="
+            crossorigin=""
+        />
+
         <link rel="icon" type="image/png" href="assets/favicon.png" />
         <link rel="stylesheet" href="css/style.css" />
     </head>
 
     <body>
         <div class="container">
+            <a href="#main-content" class="skip-link visually-hidden" id="skipLink">মূল অংশে যান</a>
+
             <!-- Header -->
             <header class="header">
-                <h1>১৯৭১ সালের গণহত্যার মানচিত্র</h1>
-                <p class="subtitle">বাংলাদেশের ৬৪ জেলায় ৫৫০+ বধ্যভূমি</p>
+                <div class="header-text">
+                    <h1>১৯৭১ সালের গণহত্যার মানচিত্র</h1>
+                    <p class="subtitle" id="headerSubtitle">বাংলাদেশের ৬৪ জেলায় ৩৭০টি নথিভুক্ত বধ্যভূমি</p>
+                </div>
                 <button class="lang-btn" id="langToggle" type="button">English</button>
             </header>
 
-            <!-- Main Content -->
-            <main class="main">
-                <!-- Map Section -->
-                <div class="map-section">
-                    <svg
-                        id="bangladesh-map"
-                        viewBox="0 0 425 600"
-                        class="bangladesh-svg"
-                        role="group"
-                        aria-label="বাংলাদেশের মানচিত্র — যেকোনো জেলা নির্বাচন করুন"
-                    >
-                        <!-- Bangladesh outline and districts will be here -->
-                    </svg>
+            <!-- Search & Filter Bar -->
+            <search class="controls-bar" id="searchControls" aria-label="বধ্যভূমি অনুসন্ধান ও ফিল্টার">
+                <div class="search-field">
+                    <label for="searchInput" class="visually-hidden" id="searchLabel">বধ্যভূমি, উপজেলা বা জেলা খুঁজুন</label>
+                    <input
+                        type="search"
+                        id="searchInput"
+                        class="search-input"
+                        placeholder="বধ্যভূমি, উপজেলা বা জেলা খুঁজুন..."
+                        autocomplete="off"
+                    />
                 </div>
 
-                <!-- Info Panel -->
-                <div class="info-panel" id="infoPanel">
-                    <div class="info-default" id="infoDefault">
-                        <p>মানচিত্রে যেকোনো জেলায় ক্লিক করুন</p>
-                        <p class="info-en" lang="en">Click any district on the map</p>
-                    </div>
+                <div class="filter-field">
+                    <label for="divisionFilter" class="visually-hidden" id="divisionFilterLabel">বিভাগ নির্বাচন করুন</label>
+                    <select id="divisionFilter" class="filter-select">
+                        <option value="">সকল বিভাগ</option>
+                    </select>
+                </div>
+
+                <div class="filter-field">
+                    <label for="categoryFilter" class="visually-hidden" id="categoryFilterLabel">ধরন নির্বাচন করুন</label>
+                    <select id="categoryFilter" class="filter-select">
+                        <option value="">সকল ধরন</option>
+                        <option value="killing_field">বধ্যভূমি</option>
+                        <option value="massacre">গণহত্যা</option>
+                        <option value="mass_grave">গণকবর</option>
+                        <option value="torture_and_killing_site">নির্যাতনকেন্দ্র ও বধ্যভূমি</option>
+                    </select>
+                </div>
+
+                <button
+                    type="button"
+                    id="citedOnlyBtn"
+                    class="filter-toggle-btn"
+                    aria-pressed="false"
+                >
+                    তথ্যসূত্রসহ (৩৮)
+                </button>
+
+                <button
+                    type="button"
+                    id="clearFiltersBtn"
+                    class="clear-btn"
+                    hidden
+                >
+                    রিসেট
+                </button>
+            </search>
+
+            <p id="filterStatus" role="status" class="visually-hidden"></p>
+
+            <!-- Main Content -->
+            <main class="main" id="main-content" tabindex="-1">
+                <!-- Interactive Map Column -->
+                <div class="map-column">
+                    <!-- Map Controls Toolbar -->
                     <div
-                        class="info-content"
-                        id="infoContent"
-                        style="display: none"
+                        class="map-toolbar"
+                        id="mapToolbar"
+                        role="toolbar"
+                        focusgroup="toolbar wrap"
+                        aria-label="মানচিত্রের স্তর ও দৃশ্য নিয়ন্ত্রণ"
+                        aria-controls="map"
                     >
-                        <h2 id="districtName"></h2>
-                        <p class="site-count" id="siteCount"></p>
+                        <div class="toolbar-group" id="tbGroupLayers" role="group" aria-label="মানচিত্রের স্তর">
+                            <button type="button" class="tb-btn" id="togglePins" aria-pressed="true">
+                                বধ্যভূমি পিন
+                            </button>
+                            <button type="button" class="tb-btn" id="toggleUpazilas" aria-pressed="false">
+                                উপজেলা সীমানা
+                            </button>
+                            <button type="button" class="tb-btn" id="toggleChoropleth" aria-pressed="true">
+                                জেলার ঘনত্ব
+                            </button>
+                        </div>
+
+                        <span class="toolbar-sep" role="separator" aria-orientation="vertical"></span>
+
+                        <div class="toolbar-group" id="tbGroupBasemap" role="group" aria-label="মানচিত্রের পটভূমি">
+                            <button type="button" class="tb-btn" data-basemap="positron" aria-pressed="true">
+                                আর্কাইভ ম্যাপ
+                            </button>
+                            <button type="button" class="tb-btn" data-basemap="osm" aria-pressed="false">
+                                সড়ক ও নদী
+                            </button>
+                            <button type="button" class="tb-btn" data-basemap="clean" aria-pressed="false">
+                                শুধু মানচিত্র
+                            </button>
+                        </div>
+
+                        <span class="toolbar-sep" role="separator" aria-orientation="vertical"></span>
+
+                        <div class="toolbar-group" id="tbGroupView" role="group" aria-label="দৃশ্য">
+                            <button type="button" class="tb-btn tb-action" id="resetViewBtn">
+                                পুরো বাংলাদেশ
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Leaflet Map Container -->
+                    <div class="map-frame">
+                        <div
+                            id="map"
+                            class="leaflet-map-canvas"
+                            role="application"
+                            aria-label="বাংলাদেশের ১৯৭১ সালের গণহত্যার ইন্টারঅ্যাক্টিভ মানচিত্র"
+                        ></div>
+
+                        <!-- Honest Precision Legend -->
+                        <div class="map-legend" id="mapLegend">
+                            <span class="legend-title" id="legendTitle">অবস্থানের নির্ভুলতা:</span>
+                            <span class="legend-item">
+                                <span class="legend-dot dot-exact" aria-hidden="true"></span>
+                                <span id="legendExact">নির্দিষ্ট স্থান</span>
+                            </span>
+                            <span class="legend-item">
+                                <span class="legend-dot dot-locality" aria-hidden="true"></span>
+                                <span id="legendLocality">গ্রাম / এলাকা</span>
+                            </span>
+                            <span class="legend-item">
+                                <span class="legend-dot dot-upazila" aria-hidden="true"></span>
+                                <span id="legendUpazila">উপজেলা পর্যায়</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info & Details Panel -->
+                <aside class="info-panel" id="infoPanel" aria-label="বধ্যভূমির বিবরণ প্যানেল">
+                    <div class="info-default" id="infoDefault">
+                        <p class="info-prompt-bn">মানচিত্রে যেকোনো জেলা, উপজেলা বা পিনে ক্লিক করুন</p>
+                        <p class="info-en" lang="en">Click any district, upazila, or marker on the map</p>
+                        <div class="featured-block" id="featuredBlock">
+                            <h2 class="featured-heading" id="featuredHeading">বিস্তারিত তথ্যসূত্রসহ জেলাসমূহ</h2>
+                            <div class="featured-chips" id="featuredChips"></div>
+                        </div>
+                    </div>
+
+                    <div class="info-content" id="infoContent" hidden>
+                        <div class="panel-header">
+                            <nav class="panel-breadcrumb" id="panelBreadcrumb" aria-label="অবস্থান নির্দেশিকা"></nav>
+                            <h2 id="districtName"></h2>
+                            <p class="site-count" id="siteCount"></p>
+                            <div class="upazila-chips" id="upazilaChips" hidden></div>
+                        </div>
                         <div class="sites-list" id="sitesList"></div>
                     </div>
-                </div>
+                </aside>
             </main>
 
-            <!-- Stats Bar (hydrated dynamically from genocideData.stats) -->
-            <div class="stats-bar">
-                <div class="stat">
-                    <span class="stat-num" id="statDistricts">৬৪</span>
-                    <span class="stat-label">জেলা</span>
+            <!-- Stats Bar & Attribution Footer -->
+            <footer class="site-footer">
+                <div class="stats-bar">
+                    <div class="stat">
+                        <span class="stat-num" id="statDistricts">৬৪</span>
+                        <span class="stat-label">জেলা</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" id="statUpazilas">২০৮</span>
+                        <span class="stat-label">উপজেলা ও সিটি</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" id="statSites">৩৭০</span>
+                        <span class="stat-label">নথিভুক্ত বধ্যভূমি</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" id="statEnriched">৩৮</span>
+                        <span class="stat-label">বিস্তারিত তথ্যসূত্রসহ</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" id="statMartyrs">১৫ লক্ষ+</span>
+                        <span class="stat-label">শহীদ (বধ্যভূমির হিসেবেই)</span>
+                    </div>
                 </div>
-                <div class="stat">
-                    <span class="stat-num" id="statUpazilas">২০৮</span>
-                    <span class="stat-label">উপজেলা ও সিটি</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-num" id="statSites">৩৭০</span>
-                    <span class="stat-label">নথিভুক্ত বধ্যভূমি</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-num" id="statMartyrs">১৫ লক্ষ+</span>
-                    <span class="stat-label"
-                        >শহীদ (শুধু বধ্যভূমির হিসেবেই)</span
-                    >
-                </div>
-            </div>
+                <p class="footer-note" id="footerNote">
+                    মানচিত্রের সীমানা: বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS) / UN OCHA HDX COD-AB (CC BY-IGO) • ঐতিহাসিক তথ্যসূত্র প্রতিটি বধ্যভূমির বিবরণে যুক্ত রয়েছে।
+                </p>
+            </footer>
         </div>
 
+        <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""
+        ></script>
+        <script
+            src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+            integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg="
+            crossorigin=""
+        ></script>
         <script src="js/data.js"></script>
-        <script src="js/map-svg.js"></script>
         <script src="js/app.js"></script>
+        <script src="js/map.js"></script>
     </body>
 </html>

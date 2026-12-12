@@ -1,0 +1,1100 @@
+// V2 Interactive Map — Leaflet + MarkerCluster + HDX ADM2/ADM3 + Lazy Details
+
+(() => {
+  const BD_BOUNDS = [[20.55, 87.95], [26.68, 92.75]];
+
+  const state = {
+    map: null,
+    basemaps: {},
+    activeBasemap: 'positron',
+    districtsGeo: null,
+    upazilasGeo: null,
+    districtLayer: null,
+    upazilaLayer: null,
+    clusterGroup: null,
+    markersById: new Map(),
+    allSites: [],
+    districtsByPcode: new Map(),
+    sourcesCache: null,
+    detailsCache: new Map(),
+
+    // Interactive filters & selection
+    selectedDistrictPcode: null,
+    selectedUpazilaPcode: null,
+    highlightedSiteId: null,
+    searchQuery: '',
+    divisionFilter: '',
+    categoryFilter: '',
+    citedOnly: false,
+
+    // Layer toggles
+    showPins: true,
+    showAllUpazilas: false,
+    showChoropleth: true,
+  };
+
+  // --- Data & Lazy Loading Helpers ---
+
+  function indexLocalData() {
+    state.allSites = [];
+    state.districtsByPcode.clear();
+
+    (genocideData.districts || []).forEach(d => {
+      state.districtsByPcode.set(d.adm2Pcode, d);
+      (d.sites || []).forEach(s => {
+        state.allSites.push({
+          ...s,
+          adm1Pcode: d.adm1Pcode,
+          division: d.division,
+          divisionBn: d.divisionBn,
+          adm2Pcode: d.adm2Pcode,
+          district: d.name,
+          districtBn: d.nameBn,
+        });
+      });
+    });
+  }
+
+  async function loadSourcesRegistry() {
+    if (state.sourcesCache) return state.sourcesCache;
+    try {
+      const res = await fetch('data/sources.json');
+      if (!res.ok) return {};
+      const doc = await res.json();
+      state.sourcesCache = doc.sources || {};
+      return state.sourcesCache;
+    } catch (err) {
+      console.error('Error loading sources.json:', err);
+      return {};
+    }
+  }
+
+  async function loadDistrictDetails(adm2Pcode) {
+    if (state.detailsCache.has(adm2Pcode)) return state.detailsCache.get(adm2Pcode);
+    try {
+      const res = await fetch(`data/details/${adm2Pcode}.json`);
+      if (!res.ok) {
+        state.detailsCache.set(adm2Pcode, null);
+        return null;
+      }
+      const doc = await res.json();
+      const map = doc.sites || {};
+      state.detailsCache.set(adm2Pcode, map);
+      return map;
+    } catch {
+      state.detailsCache.set(adm2Pcode, null);
+      return null;
+    }
+  }
+
+  async function ensureUpazilasGeo() {
+    if (state.upazilasGeo) return state.upazilasGeo;
+    try {
+      const res = await fetch('data/upazilas.geojson');
+      state.upazilasGeo = await res.json();
+      return state.upazilasGeo;
+    } catch (err) {
+      console.error('Error loading upazilas.geojson:', err);
+      return null;
+    }
+  }
+
+  // --- Map Styling Helpers ---
+
+  function getDistrictFill(pcode) {
+    const isSelected = state.selectedDistrictPcode === pcode;
+    if (isSelected) return 'rgba(139, 0, 0, 0.14)';
+    if (!state.showChoropleth) return 'rgba(92, 125, 91, 0.06)';
+
+    const d = state.districtsByPcode.get(pcode);
+    const count = d ? d.siteCount : 0;
+    const baseOpacity = state.activeBasemap === 'clean' ? 0.85 : 0.34;
+    if (count >= 15) return `rgba(139, 0, 0, ${state.activeBasemap === 'clean' ? 0.55 : 0.36})`;
+    if (count >= 10) return `rgba(166, 62, 46, ${state.activeBasemap === 'clean' ? 0.45 : 0.28})`;
+    if (count >= 6) return `rgba(110, 148, 102, ${baseOpacity})`;
+    return `rgba(132, 168, 124, ${state.activeBasemap === 'clean' ? 0.65 : 0.22})`;
+  }
+
+  function styleDistrict(feature) {
+    const pcode = feature.properties.adm2Pcode;
+    const adm1 = feature.properties.adm1Pcode;
+    const isSelected = state.selectedDistrictPcode === pcode;
+    const isOutsideDiv = Boolean(state.divisionFilter && adm1 !== state.divisionFilter);
+    if (isOutsideDiv && !isSelected) {
+      return {
+        fillColor: 'rgba(132, 148, 128, 0.14)',
+        fillOpacity: 0.45,
+        color: '#8f9a8e',
+        weight: 0.7,
+        opacity: 0.4,
+      };
+    }
+    return {
+      fillColor: getDistrictFill(pcode),
+      fillOpacity: 1,
+      color: isSelected ? '#8b0000' : '#435d42',
+      weight: isSelected ? 2.4 : 1.0,
+      opacity: isSelected ? 0.95 : 0.72,
+    };
+  }
+
+  function refreshMarkerIcon(siteId) {
+    if (!siteId) return;
+    const marker = state.markersById.get(siteId);
+    const site = state.allSites.find(s => s.id === siteId);
+    if (marker && site) {
+      marker.setIcon(createSiteIcon(site));
+    }
+  }
+
+  function setHighlightedSite(nextId) {
+    const prevId = state.highlightedSiteId;
+    state.highlightedSiteId = nextId;
+    if (prevId && prevId !== nextId) refreshMarkerIcon(prevId);
+    if (nextId) refreshMarkerIcon(nextId);
+  }
+
+  function styleUpazila(feature) {
+    const ucode = feature.properties.adm3Pcode;
+    const isSelected = state.selectedUpazilaPcode === ucode;
+    return {
+      fillColor: isSelected ? '#8b0000' : '#ffffff',
+      fillOpacity: isSelected ? 0.18 : 0.02,
+      color: isSelected ? '#8b0000' : '#5e5045',
+      weight: isSelected ? 2.2 : 0.9,
+      dashArray: isSelected ? null : '3 3',
+      opacity: isSelected ? 0.95 : 0.7,
+    };
+  }
+
+  function createSiteIcon(site) {
+    const prec = site.precision || 'upazila';
+    const rich = site.hasDetails ? ' site-pin--rich' : '';
+    const active = state.highlightedSiteId === site.id ? ' site-pin--active' : '';
+    const size = prec === 'exact' && site.hasDetails ? 17 : 14;
+    return L.divIcon({
+      className: 'site-pin-wrap',
+      html: `<span class="site-pin site-pin--${prec}${rich}${active}"></span>`,
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2],
+    });
+  }
+
+  function precisionLabel(prec) {
+    if (currentLang === 'bn') {
+      if (prec === 'exact') return 'নির্দিষ্ট স্থান';
+      if (prec === 'locality') return 'গ্রাম / এলাকা';
+      return 'উপজেলা পর্যায়';
+    }
+    if (prec === 'exact') return 'Exact landmark';
+    if (prec === 'locality') return 'Village / locality';
+    return 'Upazila approx.';
+  }
+
+  // --- Filtering Logic ---
+
+  function hasActiveFilters() {
+    return Boolean(
+      state.searchQuery.trim() ||
+      state.divisionFilter ||
+      state.categoryFilter ||
+      state.citedOnly
+    );
+  }
+
+  function getFilteredSites() {
+    const q = state.searchQuery.trim().toLowerCase();
+    return state.allSites.filter(s => {
+      if (state.divisionFilter && s.adm1Pcode !== state.divisionFilter) return false;
+      if (state.categoryFilter && s.category !== state.categoryFilter) return false;
+      if (state.citedOnly && !s.hasDetails) return false;
+      if (q) {
+        const hay = `${s.name} ${s.nameBn} ${s.district} ${s.districtBn} ${s.upazila} ${s.upazilaBn} ${s.location} ${s.locationBn}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  // --- Map Layer Rendering ---
+
+  function initBasemaps() {
+    state.basemaps = {
+      positron: L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+        attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+        subdomains: 'abcd',
+        maxZoom: 18,
+      }),
+      osm: L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors',
+        maxZoom: 18,
+      }),
+      clean: null,
+    };
+    state.basemaps.positron.addTo(state.map);
+  }
+
+  function setBasemap(key) {
+    if (state.activeBasemap === key) return;
+    const prev = state.basemaps[state.activeBasemap];
+    if (prev && state.map.hasLayer(prev)) state.map.removeLayer(prev);
+    state.activeBasemap = key;
+    const next = state.basemaps[key];
+    if (next) next.addTo(state.map);
+
+    document.querySelectorAll('[data-basemap]').forEach(btn => {
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-basemap') === key ? 'true' : 'false');
+    });
+    if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+  }
+
+  function renderDistrictLayer() {
+    if (!state.districtsGeo) return;
+    if (state.districtLayer) state.map.removeLayer(state.districtLayer);
+
+    state.districtLayer = L.geoJSON(state.districtsGeo, {
+      style: styleDistrict,
+      onEachFeature: (feature, layer) => {
+        const props = feature.properties;
+        const pcode = props.adm2Pcode;
+
+        const updateTip = () => {
+          const d = state.districtsByPcode.get(pcode);
+          const nm = currentLang === 'bn' ? (props.nameBn || props.name) : props.name;
+          const cnt = d ? d.siteCount : 0;
+          const txt = currentLang === 'bn'
+            ? `${nm} (${toLocaleDigits(cnt)}টি বধ্যভূমি)`
+            : `${nm} (${cnt} sites)`;
+          layer.bindTooltip(txt, { sticky: true, direction: 'top', offset: [0, -6] });
+        };
+        updateTip();
+
+        layer.on('mouseover', () => {
+          updateTip();
+          if (state.selectedDistrictPcode !== pcode) {
+            layer.setStyle({ weight: 2.0, color: '#8b0000' });
+          }
+        });
+        layer.on('mouseout', () => {
+          state.districtLayer.resetStyle(layer);
+        });
+        layer.on('click', (e) => {
+          L.DomEvent.stopPropagation(e);
+          selectDistrict(pcode, true);
+        });
+      },
+    }).addTo(state.map);
+  }
+
+  async function renderUpazilaLayer() {
+    if (state.upazilaLayer) {
+      state.map.removeLayer(state.upazilaLayer);
+      state.upazilaLayer = null;
+    }
+
+    if (!state.showAllUpazilas && !state.selectedDistrictPcode) return;
+
+    const geo = await ensureUpazilasGeo();
+    if (!geo) return;
+
+    const features = state.showAllUpazilas
+      ? geo.features
+      : geo.features.filter(f => f.properties.adm2Pcode === state.selectedDistrictPcode);
+
+    if (!features.length) return;
+
+    state.upazilaLayer = L.geoJSON({ type: 'FeatureCollection', features }, {
+      style: styleUpazila,
+      onEachFeature: (feature, layer) => {
+        const p = feature.properties;
+        const ucode = p.adm3Pcode;
+        const count = state.allSites.filter(s => s.adm3Pcode === ucode).length;
+        const label = currentLang === 'bn' ? (p.nameBn || p.name) : p.name;
+        const tipText = currentLang === 'bn'
+          ? `${label} (${toLocaleDigits(count)}টি বধ্যভূমি)`
+          : `${label} (${count} sites)`;
+        layer.bindTooltip(tipText, { sticky: true, direction: 'top', offset: [0, -4] });
+
+        layer.on('mouseover', () => {
+          if (state.selectedUpazilaPcode !== ucode) {
+            layer.setStyle({ weight: 1.8, color: '#8b0000', fillOpacity: 0.08 });
+          }
+        });
+        layer.on('mouseout', () => {
+          if (state.upazilaLayer) state.upazilaLayer.resetStyle(layer);
+        });
+        layer.on('click', (e) => {
+          L.DomEvent.stopPropagation(e);
+          if (state.selectedDistrictPcode !== p.adm2Pcode) {
+            selectDistrict(p.adm2Pcode, false, ucode);
+          } else {
+            state.selectedUpazilaPcode = state.selectedUpazilaPcode === ucode ? null : ucode;
+            setHighlightedSite(null);
+            renderUpazilaLayer();
+            renderPanel();
+          }
+        });
+      },
+    }).addTo(state.map);
+  }
+
+  function buildPopupHtml(site) {
+    const title = currentLang === 'bn' ? site.nameBn : site.name;
+    const upa = currentLang === 'bn' ? site.upazilaBn : site.upazila;
+    const dist = currentLang === 'bn' ? site.districtBn : site.district;
+    const dt = currentLang === 'bn' ? site.dateDisplayBn : site.dateDisplayEn;
+    const cas = currentLang === 'bn' ? site.casualtiesDisplayBn : site.casualtiesDisplayEn;
+
+    const metaParts = [`${upa}, ${dist}`];
+    if (dt) metaParts.push(dt);
+    if (cas) metaParts.push(currentLang === 'bn' ? `শহীদ: ${cas}` : `Martyred: ${cas}`);
+
+    return `
+      <div class="map-popup">
+        <div class="map-popup-title">${escapeHtml(title)}</div>
+        <div class="map-popup-meta">${escapeHtml(metaParts.join(' • '))}</div>
+        <div class="map-popup-prec">${escapeHtml(precisionLabel(site.precision))}</div>
+      </div>
+    `;
+  }
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function renderMarkers() {
+    if (state.clusterGroup) {
+      state.map.removeLayer(state.clusterGroup);
+    }
+    state.markersById.clear();
+
+    if (!state.showPins) return;
+
+    const sites = getFilteredSites();
+    state.clusterGroup = L.markerClusterGroup({
+      maxClusterRadius: 42,
+      spiderfyOnMaxZoom: true,
+      showCoverageOnHover: false,
+      iconCreateFunction: (cluster) => {
+        const count = cluster.getChildCount();
+        return L.divIcon({
+          html: `<div>${toLocaleDigits(count)}</div>`,
+          className: 'marker-cluster-custom',
+          iconSize: L.point(40, 40),
+        });
+      },
+    });
+
+    sites.forEach(site => {
+      if (!site.coordinates) return;
+      const marker = L.marker([site.coordinates.lat, site.coordinates.lng], {
+        icon: createSiteIcon(site),
+      });
+      marker.bindPopup(() => buildPopupHtml(site));
+      marker.on('click', () => {
+        focusSiteFromMap(site);
+      });
+      state.markersById.set(site.id, marker);
+      state.clusterGroup.addLayer(marker);
+    });
+
+    state.map.addLayer(state.clusterGroup);
+  }
+
+  // --- Selection & Navigation ---
+
+  function zoomToDistrict(pcode) {
+    if (!state.districtLayer) return;
+    state.districtLayer.eachLayer(layer => {
+      if (layer.feature && layer.feature.properties.adm2Pcode === pcode) {
+        state.map.fitBounds(layer.getBounds(), { padding: [30, 30], maxZoom: 11 });
+      }
+    });
+  }
+
+  function zoomToDivision(adm1Pcode) {
+    if (!state.districtLayer || !adm1Pcode) return;
+    const bounds = L.latLngBounds([]);
+    state.districtLayer.eachLayer(layer => {
+      if (layer.feature && layer.feature.properties.adm1Pcode === adm1Pcode) {
+        bounds.extend(layer.getBounds());
+      }
+    });
+    if (bounds.isValid()) {
+      state.map.fitBounds(bounds, { padding: [24, 24], maxZoom: 10 });
+    }
+  }
+
+  function selectDistrict(pcode, shouldZoom = true, upazilaPcode = null) {
+    const dist = state.districtsByPcode.get(pcode);
+    // If user clicked a district outside an active division filter, clear the division filter so sites show cleanly
+    if (dist && state.divisionFilter && dist.adm1Pcode !== state.divisionFilter) {
+      state.divisionFilter = '';
+      const divSel = document.getElementById('divisionFilter');
+      if (divSel) divSel.value = '';
+      const clearBtn = document.getElementById('clearFiltersBtn');
+      if (clearBtn) clearBtn.hidden = !hasActiveFilters();
+      renderMarkers();
+    }
+
+    state.selectedDistrictPcode = pcode;
+    state.selectedUpazilaPcode = upazilaPcode;
+    setHighlightedSite(null);
+
+    if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+    if (shouldZoom) zoomToDistrict(pcode);
+    renderUpazilaLayer();
+    renderPanel();
+  }
+
+  async function focusSiteFromMap(site) {
+    state.selectedDistrictPcode = site.adm2Pcode;
+    state.selectedUpazilaPcode = null;
+    setHighlightedSite(site.id);
+
+    if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+    renderUpazilaLayer();
+    await renderPanel(site.id);
+  }
+
+  function flyToSite(site) {
+    setHighlightedSite(site.id);
+    const zoom = site.precision === 'exact' ? 14 : site.precision === 'locality' ? 12 : 11;
+
+    if (!state.showPins) {
+      state.showPins = true;
+      const btn = document.getElementById('togglePins');
+      if (btn) btn.setAttribute('aria-pressed', 'true');
+      renderMarkers();
+    }
+
+    const marker = state.markersById.get(site.id);
+    if (marker && state.clusterGroup) {
+      state.clusterGroup.zoomToShowLayer(marker, () => {
+        state.map.setView([site.coordinates.lat, site.coordinates.lng], Math.max(state.map.getZoom(), zoom), {
+          animate: true,
+        });
+        marker.openPopup();
+      });
+    } else {
+      state.map.flyTo([site.coordinates.lat, site.coordinates.lng], zoom);
+    }
+
+    document.querySelectorAll('.site-item').forEach(el => {
+      el.classList.toggle('site-item--highlighted', el.getAttribute('data-site-id') === site.id);
+    });
+  }
+
+  function resetView() {
+    state.selectedDistrictPcode = null;
+    state.selectedUpazilaPcode = null;
+    setHighlightedSite(null);
+    if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+    renderUpazilaLayer();
+    state.map.fitBounds(BD_BOUNDS, { padding: [16, 16] });
+    renderPanel();
+  }
+
+  // --- Side Panel Rendering (with Lazy-Loaded Citations) ---
+
+  function formatCitationText(cit, sources) {
+    const src = sources[cit.sourceId] || {};
+    const parts = [];
+    const title = currentLang === 'bn'
+      ? (src.titleBn || src.title || cit.sourceId)
+      : (src.title || src.titleBn || cit.sourceId);
+    parts.push(title);
+
+    const author = currentLang === 'bn'
+      ? (src.authorBn || src.editorBn || src.author || src.editor)
+      : (src.author || src.editor || src.authorBn || src.editorBn);
+    if (author) parts.push(author);
+
+    if (cit.entryAuthorBn) {
+      parts.push(currentLang === 'bn' ? `লেখক/সংগ্রাহক: ${cit.entryAuthorBn}` : `Entry: ${cit.entryAuthorBn}`);
+    }
+    if (cit.page) {
+      parts.push(currentLang === 'bn' ? `পৃ. ${cit.page}` : `p. ${cit.page}`);
+    }
+    return parts.join(' — ');
+  }
+
+  function buildSiteDetailsElement(detail, sources, autoOpen = false) {
+    const detailsEl = document.createElement('details');
+    detailsEl.className = 'site-details';
+    if (autoOpen) detailsEl.open = true;
+
+    const summaryEl = document.createElement('summary');
+    summaryEl.className = 'site-details-toggle';
+    const citCount = (detail.citations || []).length;
+    summaryEl.textContent = currentLang === 'bn'
+      ? `বিস্তারিত ও তথ্যসূত্র (${toLocaleDigits(citCount)})`
+      : `Historical Details & References (${citCount})`;
+    detailsEl.appendChild(summaryEl);
+
+    const body = document.createElement('div');
+    body.className = 'site-details-body';
+
+    const narrative = document.createElement('p');
+    narrative.className = 'site-summary';
+    narrative.textContent = currentLang === 'bn' ? detail.summaryBn : detail.summaryEn;
+    body.appendChild(narrative);
+
+    if (detail.casualties && detail.casualties.perSource && detail.casualties.perSource.length > 1) {
+      const casNote = document.createElement('p');
+      casNote.className = 'site-extra';
+      const label = document.createElement('strong');
+      label.textContent = currentLang === 'bn' ? 'সূত্রভেদে শহীদের হিসাব: ' : 'Casualty estimates by source: ';
+      casNote.appendChild(label);
+      const items = detail.casualties.perSource.map(ps => {
+        const src = sources[ps.sourceId] || {};
+        const sName = currentLang === 'bn' ? (src.titleBn || src.title || ps.sourceId) : (src.title || src.titleBn || ps.sourceId);
+        return `${sName} (${ps.estimate})`;
+      });
+      casNote.appendChild(document.createTextNode(items.join(' • ')));
+      body.appendChild(casNote);
+    }
+
+    if (detail.namedMartyrs && detail.namedMartyrs.length > 0) {
+      const martyrs = document.createElement('p');
+      martyrs.className = 'site-extra';
+      const label = document.createElement('strong');
+      label.textContent = currentLang === 'bn' ? 'নথিভুক্ত শহীদ: ' : 'Documented martyrs: ';
+      martyrs.appendChild(label);
+      martyrs.appendChild(document.createTextNode(detail.namedMartyrs.join(', ')));
+      body.appendChild(martyrs);
+    }
+
+    if (detail.memorialStatus) {
+      const status = document.createElement('p');
+      status.className = 'site-extra';
+      const label = document.createElement('strong');
+      label.textContent = currentLang === 'bn' ? 'বর্তমান অবস্থা: ' : 'Site status: ';
+      status.appendChild(label);
+      status.appendChild(document.createTextNode(detail.memorialStatus));
+      body.appendChild(status);
+    }
+
+    if (detail.citations && detail.citations.length > 0) {
+      const refHeading = document.createElement('div');
+      refHeading.className = 'site-refs-heading';
+      refHeading.textContent = currentLang === 'bn' ? 'তথ্যসূত্র' : 'References';
+      body.appendChild(refHeading);
+
+      const refList = document.createElement('ul');
+      refList.className = 'site-citations';
+
+      detail.citations.forEach(cit => {
+        const li = document.createElement('li');
+        li.appendChild(document.createTextNode(formatCitationText(cit, sources)));
+        if (cit.archiveUrl) {
+          li.appendChild(document.createTextNode(' '));
+          const link = document.createElement('a');
+          link.href = cit.archiveUrl;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.className = 'citation-link';
+          link.textContent = currentLang === 'bn' ? '[আর্কাইভ ↗]' : '[Archive ↗]';
+          li.appendChild(link);
+        }
+        refList.appendChild(li);
+      });
+      body.appendChild(refList);
+    }
+
+    detailsEl.appendChild(body);
+    return detailsEl;
+  }
+
+  function renderSiteCard(site, showDistrictInMeta, detailsMap, sources, autoExpandId) {
+    const card = document.createElement('div');
+    card.className = 'site-item';
+    card.setAttribute('data-site-id', site.id);
+    if (state.highlightedSiteId === site.id) {
+      card.classList.add('site-item--highlighted');
+    }
+
+    const topRow = document.createElement('div');
+    topRow.className = 'site-card-top';
+
+    const titleEl = document.createElement('div');
+    titleEl.className = 'site-name';
+    titleEl.textContent = currentLang === 'bn' ? site.nameBn : site.name;
+    topRow.appendChild(titleEl);
+
+    const locateBtn = document.createElement('button');
+    locateBtn.type = 'button';
+    locateBtn.className = 'locate-btn';
+    locateBtn.textContent = currentLang === 'bn' ? 'মানচিত্রে' : 'Locate';
+    locateBtn.setAttribute(
+      'aria-label',
+      currentLang === 'bn'
+        ? `মানচিত্রে ${site.nameBn} দেখুন`
+        : `Locate ${site.name} on map`
+    );
+    locateBtn.addEventListener('click', () => flyToSite(site));
+    topRow.appendChild(locateBtn);
+
+    card.appendChild(topRow);
+
+    const metaRow = document.createElement('div');
+    metaRow.className = 'site-meta-row';
+
+    const upaLabel = currentLang === 'bn' ? (site.upazilaBn || site.upazila) : site.upazila;
+    const distLabel = currentLang === 'bn' ? (site.districtBn || site.district) : site.district;
+    if (upaLabel) {
+      const upaEl = document.createElement('span');
+      upaEl.className = 'site-upazila';
+      upaEl.textContent = showDistrictInMeta ? `${upaLabel}, ${distLabel}` : upaLabel;
+      metaRow.appendChild(upaEl);
+    }
+
+    const dt = currentLang === 'bn' ? site.dateDisplayBn : site.dateDisplayEn;
+    if (dt) {
+      const dateEl = document.createElement('span');
+      dateEl.className = 'site-date';
+      dateEl.textContent = dt;
+      metaRow.appendChild(dateEl);
+    }
+
+    const precEl = document.createElement('span');
+    precEl.className = 'site-prec-pill';
+    precEl.textContent = precisionLabel(site.precision);
+    metaRow.appendChild(precEl);
+
+    card.appendChild(metaRow);
+
+    const locText = (currentLang === 'bn' ? site.locationBn : site.location) || '';
+    if (locText && locText.trim().toLowerCase() !== (upaLabel || '').trim().toLowerCase()) {
+      const locEl = document.createElement('div');
+      locEl.className = 'site-location';
+      locEl.textContent = locText;
+      card.appendChild(locEl);
+    }
+
+    const casDisplay = currentLang === 'bn' ? site.casualtiesDisplayBn : site.casualtiesDisplayEn;
+    if (casDisplay || site.casualties) {
+      const casEl = document.createElement('span');
+      casEl.className = 'site-casualties';
+      casEl.textContent = casDisplay
+        ? (currentLang === 'bn' ? `শহীদ: ${casDisplay}` : `Martyred: ${casDisplay}`)
+        : (currentLang === 'bn' ? `${toLocaleDigits(site.casualties)} শহীদ` : `${site.casualties} martyred`);
+      card.appendChild(casEl);
+    }
+
+    const detail = detailsMap && detailsMap[site.id];
+    if (site.hasDetails && detail) {
+      card.appendChild(buildSiteDetailsElement(detail, sources || {}, autoExpandId === site.id));
+    }
+
+    return card;
+  }
+
+  function renderFeaturedDistricts() {
+    const chips = document.getElementById('featuredChips');
+    if (!chips) return;
+    chips.innerHTML = '';
+
+    const enriched = genocideData.districts
+      .filter(d => d.enrichedCount > 0)
+      .sort((a, b) => b.enrichedCount - a.enrichedCount);
+
+    enriched.forEach(d => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'featured-chip';
+      const nm = currentLang === 'bn' ? d.nameBn : d.name;
+      btn.textContent = currentLang === 'bn'
+        ? `${nm} (${toLocaleDigits(d.enrichedCount)}/${toLocaleDigits(d.siteCount)})`
+        : `${nm} (${d.enrichedCount}/${d.siteCount})`;
+      btn.addEventListener('click', () => selectDistrict(d.adm2Pcode, true));
+      chips.appendChild(btn);
+    });
+  }
+
+  async function renderPanel(scrollToSiteId = null) {
+    const infoDefault = document.getElementById('infoDefault');
+    const infoContent = document.getElementById('infoContent');
+    const breadcrumb = document.getElementById('panelBreadcrumb');
+    const headingEl = document.getElementById('districtName');
+    const countEl = document.getElementById('siteCount');
+    const upazilaChips = document.getElementById('upazilaChips');
+    const sitesList = document.getElementById('sitesList');
+
+    const filtersActive = hasActiveFilters();
+
+    // Case 1: Overview (no district selected and no filters active)
+    if (!state.selectedDistrictPcode && !filtersActive) {
+      infoDefault.hidden = false;
+      infoContent.hidden = true;
+      renderFeaturedDistricts();
+      return;
+    }
+
+    infoDefault.hidden = true;
+    infoContent.hidden = false;
+    breadcrumb.innerHTML = '';
+    upazilaChips.innerHTML = '';
+    upazilaChips.hidden = true;
+
+    const filteredAll = getFilteredSites();
+    let displaySites = [];
+    let showDistrictInMeta = false;
+
+    if (state.selectedDistrictPcode) {
+      const district = state.districtsByPcode.get(state.selectedDistrictPcode);
+      if (!district) return;
+
+      // Breadcrumb: Bangladesh > District (> Upazila)
+      const rootBtn = document.createElement('button');
+      rootBtn.type = 'button';
+      rootBtn.className = 'crumb-btn';
+      rootBtn.textContent = currentLang === 'bn' ? 'বাংলাদেশ' : 'Bangladesh';
+      rootBtn.addEventListener('click', resetView);
+      breadcrumb.appendChild(rootBtn);
+      breadcrumb.appendChild(document.createTextNode(' › '));
+
+      if (state.selectedUpazilaPcode) {
+        const distBtn = document.createElement('button');
+        distBtn.type = 'button';
+        distBtn.className = 'crumb-btn';
+        distBtn.textContent = currentLang === 'bn' ? district.nameBn : district.name;
+        distBtn.addEventListener('click', () => {
+          state.selectedUpazilaPcode = null;
+          renderUpazilaLayer();
+          renderPanel();
+        });
+        breadcrumb.appendChild(distBtn);
+        const sampleSite = district.sites.find(s => s.adm3Pcode === state.selectedUpazilaPcode);
+        const upaFeat = state.upazilasGeo
+          ? state.upazilasGeo.features.find(f => f.properties.adm3Pcode === state.selectedUpazilaPcode)
+          : null;
+        const upaName = sampleSite
+          ? (currentLang === 'bn' ? sampleSite.upazilaBn : sampleSite.upazila)
+          : upaFeat
+            ? (currentLang === 'bn' ? (upaFeat.properties.nameBn || upaFeat.properties.name) : upaFeat.properties.name)
+            : state.selectedUpazilaPcode;
+        breadcrumb.appendChild(document.createTextNode(` › ${upaName}`));
+      } else {
+        breadcrumb.appendChild(document.createTextNode(currentLang === 'bn' ? district.nameBn : district.name));
+      }
+
+      const distSites = filteredAll.filter(s => s.adm2Pcode === district.adm2Pcode);
+      displaySites = state.selectedUpazilaPcode
+        ? distSites.filter(s => s.adm3Pcode === state.selectedUpazilaPcode)
+        : distSites;
+
+      headingEl.textContent = currentLang === 'bn' ? district.nameBn : district.name;
+      const divLabel = currentLang === 'bn' ? `${district.divisionBn} বিভাগ` : `${district.division} Division`;
+      countEl.textContent = currentLang === 'bn'
+        ? `${divLabel} • ${toLocaleDigits(displaySites.length)}টি বধ্যভূমি`
+        : `${divLabel} • ${displaySites.length} killing fields`;
+
+      // Build Upazila quick-filter pills for this district
+      const upaMap = new Map();
+      distSites.forEach(s => {
+        if (!upaMap.has(s.adm3Pcode)) {
+          upaMap.set(s.adm3Pcode, {
+            pcode: s.adm3Pcode,
+            name: s.upazila,
+            nameBn: s.upazilaBn,
+            count: 0,
+          });
+        }
+        upaMap.get(s.adm3Pcode).count += 1;
+      });
+
+      if (upaMap.size > 1) {
+        upazilaChips.hidden = false;
+        const allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = 'upazila-chip';
+        allBtn.setAttribute('aria-pressed', state.selectedUpazilaPcode ? 'false' : 'true');
+        allBtn.textContent = currentLang === 'bn'
+          ? `সকল (${toLocaleDigits(distSites.length)})`
+          : `All (${distSites.length})`;
+        allBtn.addEventListener('click', () => {
+          state.selectedUpazilaPcode = null;
+          renderUpazilaLayer();
+          renderPanel();
+        });
+        upazilaChips.appendChild(allBtn);
+
+        Array.from(upaMap.values())
+          .sort((a, b) => b.count - a.count)
+          .forEach(u => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'upazila-chip';
+            btn.setAttribute('aria-pressed', state.selectedUpazilaPcode === u.pcode ? 'true' : 'false');
+            const nm = currentLang === 'bn' ? u.nameBn : u.name;
+            btn.textContent = `${nm} (${toLocaleDigits(u.count)})`;
+            btn.addEventListener('click', () => {
+              state.selectedUpazilaPcode = state.selectedUpazilaPcode === u.pcode ? null : u.pcode;
+              renderUpazilaLayer();
+              renderPanel();
+            });
+            upazilaChips.appendChild(btn);
+          });
+      }
+    } else {
+      // Cross-Bangladesh search/filter results
+      showDistrictInMeta = true;
+      displaySites = filteredAll;
+      headingEl.textContent = currentLang === 'bn' ? 'অনুসন্ধানের ফলাফল' : 'Filtered Results';
+      countEl.textContent = currentLang === 'bn'
+        ? `সারা বাংলাদেশে ${toLocaleDigits(displaySites.length)}টি বধ্যভূমি পাওয়া গেছে`
+        : `${displaySites.length} matching killing fields across Bangladesh`;
+    }
+
+    // Load any needed detail JSON files lazily
+    const neededDistricts = Array.from(
+      new Set(displaySites.filter(s => s.hasDetails).map(s => s.adm2Pcode))
+    );
+    let mergedDetails = {};
+    let sources = state.sourcesCache || {};
+    if (neededDistricts.length > 0) {
+      const [loadedSources, ...detailMaps] = await Promise.all([
+        loadSourcesRegistry(),
+        ...neededDistricts.map(pcode => loadDistrictDetails(pcode)),
+      ]);
+      sources = loadedSources;
+      detailMaps.forEach(dm => {
+        if (dm) Object.assign(mergedDetails, dm);
+      });
+    }
+
+    sitesList.innerHTML = '';
+    if (!displaySites.length) {
+      const empty = document.createElement('p');
+      empty.className = 'placeholder-text';
+      empty.textContent = currentLang === 'bn'
+        ? 'এই ফিল্টারে কোনো বধ্যভূমি পাওয়া যায়নি।'
+        : 'No matching killing fields found for this filter.';
+      sitesList.appendChild(empty);
+      return;
+    }
+
+    // Sort enriched sites first when viewing a district so verified citations shine immediately
+    const ordered = [...displaySites].sort((a, b) => {
+      if (a.id === scrollToSiteId) return -1;
+      if (b.id === scrollToSiteId) return 1;
+      if (a.hasDetails !== b.hasDetails) return a.hasDetails ? -1 : 1;
+      return 0;
+    });
+
+    ordered.forEach(site => {
+      sitesList.appendChild(
+        renderSiteCard(site, showDistrictInMeta, mergedDetails, sources, scrollToSiteId)
+      );
+    });
+
+    if (scrollToSiteId) {
+      const targetEl = sitesList.querySelector(`[data-site-id="${CSS.escape(scrollToSiteId)}"]`);
+      if (targetEl) {
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+  }
+
+  // --- Controls Wiring ---
+
+  function populateDivisionFilter() {
+    const sel = document.getElementById('divisionFilter');
+    if (!sel) return;
+    const prev = sel.value;
+    const seen = new Map();
+    genocideData.districts.forEach(d => {
+      if (!seen.has(d.adm1Pcode)) {
+        seen.set(d.adm1Pcode, { pcode: d.adm1Pcode, en: d.division, bn: d.divisionBn });
+      }
+    });
+
+    sel.innerHTML = '';
+    const allOpt = document.createElement('option');
+    allOpt.value = '';
+    allOpt.textContent = currentLang === 'bn' ? 'সকল বিভাগ' : 'All Divisions';
+    sel.appendChild(allOpt);
+
+    Array.from(seen.values())
+      .sort((a, b) => a.en.localeCompare(b.en))
+      .forEach(div => {
+        const opt = document.createElement('option');
+        opt.value = div.pcode;
+        opt.textContent = currentLang === 'bn' ? `${div.bn} বিভাগ` : `${div.en} Division`;
+        sel.appendChild(opt);
+      });
+
+    sel.value = prev;
+  }
+
+  let statusTimer = null;
+  function applyFilters() {
+    const clearBtn = document.getElementById('clearFiltersBtn');
+    if (clearBtn) clearBtn.hidden = !hasActiveFilters();
+
+    renderMarkers();
+    renderPanel();
+
+    clearTimeout(statusTimer);
+    statusTimer = setTimeout(() => {
+      const statusEl = document.getElementById('filterStatus');
+      if (!statusEl) return;
+      const count = getFilteredSites().length;
+      statusEl.textContent = currentLang === 'bn'
+        ? `${toLocaleDigits(count)}টি বধ্যভূমি দেখানো হচ্ছে`
+        : `Showing ${count} killing fields`;
+    }, 350);
+  }
+
+  function wireControls() {
+    const searchInput = document.getElementById('searchInput');
+    let searchDebounce = null;
+    if (searchInput) {
+      searchInput.addEventListener('input', () => {
+        clearTimeout(searchDebounce);
+        searchDebounce = setTimeout(() => {
+          state.searchQuery = searchInput.value;
+          applyFilters();
+        }, 160);
+      });
+    }
+
+    const divSel = document.getElementById('divisionFilter');
+    if (divSel) {
+      divSel.addEventListener('change', () => {
+        state.divisionFilter = divSel.value;
+        state.selectedDistrictPcode = null;
+        state.selectedUpazilaPcode = null;
+        setHighlightedSite(null);
+        if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+        renderUpazilaLayer();
+        if (state.divisionFilter) {
+          zoomToDivision(state.divisionFilter);
+        } else {
+          state.map.fitBounds(BD_BOUNDS, { padding: [16, 16] });
+        }
+        applyFilters();
+      });
+    }
+
+    const catSel = document.getElementById('categoryFilter');
+    if (catSel) {
+      catSel.addEventListener('change', () => {
+        state.categoryFilter = catSel.value;
+        applyFilters();
+      });
+    }
+
+    const citedBtn = document.getElementById('citedOnlyBtn');
+    if (citedBtn) {
+      citedBtn.addEventListener('click', () => {
+        state.citedOnly = !state.citedOnly;
+        citedBtn.setAttribute('aria-pressed', state.citedOnly ? 'true' : 'false');
+        applyFilters();
+      });
+    }
+
+    const clearBtn = document.getElementById('clearFiltersBtn');
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        state.searchQuery = '';
+        state.divisionFilter = '';
+        state.categoryFilter = '';
+        state.citedOnly = false;
+        if (searchInput) searchInput.value = '';
+        if (divSel) divSel.value = '';
+        if (catSel) catSel.value = '';
+        if (citedBtn) citedBtn.setAttribute('aria-pressed', 'false');
+        if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+        if (!state.selectedDistrictPcode) {
+          state.map.fitBounds(BD_BOUNDS, { padding: [16, 16] });
+        }
+        applyFilters();
+      });
+    }
+
+    // Toolbar toggles
+    const togglePins = document.getElementById('togglePins');
+    if (togglePins) {
+      togglePins.addEventListener('click', () => {
+        state.showPins = !state.showPins;
+        togglePins.setAttribute('aria-pressed', state.showPins ? 'true' : 'false');
+        renderMarkers();
+      });
+    }
+
+    const toggleUpazilas = document.getElementById('toggleUpazilas');
+    if (toggleUpazilas) {
+      toggleUpazilas.addEventListener('click', () => {
+        state.showAllUpazilas = !state.showAllUpazilas;
+        toggleUpazilas.setAttribute('aria-pressed', state.showAllUpazilas ? 'true' : 'false');
+        renderUpazilaLayer();
+      });
+    }
+
+    const toggleChoropleth = document.getElementById('toggleChoropleth');
+    if (toggleChoropleth) {
+      toggleChoropleth.addEventListener('click', () => {
+        state.showChoropleth = !state.showChoropleth;
+        toggleChoropleth.setAttribute('aria-pressed', state.showChoropleth ? 'true' : 'false');
+        if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+      });
+    }
+
+    document.querySelectorAll('[data-basemap]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        setBasemap(btn.getAttribute('data-basemap'));
+      });
+    });
+
+    const resetViewBtn = document.getElementById('resetViewBtn');
+    if (resetViewBtn) {
+      resetViewBtn.addEventListener('click', resetView);
+    }
+  }
+
+  // Hook for app.js language toggle
+  window.onMapLanguageChange = () => {
+    populateDivisionFilter();
+    renderDistrictLayer();
+    renderUpazilaLayer();
+    renderMarkers();
+    renderPanel();
+  };
+
+  // --- Bootstrap ---
+
+  async function init() {
+    indexLocalData();
+    populateDivisionFilter();
+    renderFeaturedDistricts();
+    wireControls();
+
+    state.map = L.map('map', {
+      zoomControl: true,
+      minZoom: 6,
+      maxZoom: 17,
+      maxBounds: [[19.5, 86.5], [27.8, 94.2]],
+      maxBoundsViscosity: 0.7,
+    });
+
+    initBasemaps();
+    state.map.fitBounds(BD_BOUNDS, { padding: [16, 16] });
+
+    try {
+      const res = await fetch('data/districts.geojson');
+      state.districtsGeo = await res.json();
+      renderDistrictLayer();
+      renderMarkers();
+    } catch (err) {
+      console.error('Error initializing map layers:', err);
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', init);
+})();

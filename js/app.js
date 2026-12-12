@@ -1,4 +1,4 @@
-// Simple app initialization & bilingual UI helpers
+// App state, localization helpers, stats hydration, and toolbar keyboard fallback
 
 let currentLang = 'bn'; // Default to Bangla
 
@@ -10,71 +10,178 @@ function toLocaleDigits(value) {
   return str.replace(/\d/g, d => BN_DIGITS[Number(d)]);
 }
 
-function updateHeaderAndStats() {
+function updateStaticChrome() {
   const stats = typeof genocideData !== 'undefined' && genocideData.stats ? genocideData.stats : null;
   const totalDistricts = stats ? stats.totalDistricts : 64;
   const mappedUpazilas = stats ? stats.mappedUpazilas : 0;
   const documentedSites = stats ? stats.documentedSites : 0;
+  const enrichedSites = stats ? stats.enrichedSites : 0;
 
-  const langBtn = document.getElementById('langToggle');
-  const header = document.querySelector('.header h1');
-  const subtitle = document.querySelector('.subtitle');
+  const setTxt = (id, bn, en) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = currentLang === 'bn' ? bn : en;
+  };
+  const setAria = (id, bn, en) => {
+    const el = document.getElementById(id);
+    if (el) el.setAttribute('aria-label', currentLang === 'bn' ? bn : en);
+  };
+
+  // Document title, lang & landmark aria-labels
+  document.documentElement.lang = currentLang;
+  document.title = currentLang === 'bn'
+    ? '১৯৭১ সালের গণহত্যার মানচিত্র | বাংলাদেশ'
+    : '1971 Genocide Map of Bangladesh';
+
+  setAria('searchControls', 'বধ্যভূমি অনুসন্ধান ও ফিল্টার', 'Search and filter killing fields');
+  setAria('mapToolbar', 'মানচিত্রের স্তর ও দৃশ্য নিয়ন্ত্রণ', 'Map layers and view controls');
+  setAria('tbGroupLayers', 'মানচিত্রের স্তর', 'Map layers');
+  setAria('tbGroupBasemap', 'মানচিত্রের পটভূমি', 'Basemap style');
+  setAria('tbGroupView', 'দৃশ্য', 'Map view');
+  setAria('map', 'বাংলাদেশের ১৯৭১ সালের গণহত্যার ইন্টারঅ্যাক্টিভ মানচিত্র', 'Interactive 1971 Genocide Map of Bangladesh');
+  setAria('infoPanel', 'বধ্যভূমির বিবরণ প্যানেল', 'Killing field details panel');
+  setAria('panelBreadcrumb', 'অবস্থান নির্দেশিকা', 'Location breadcrumb');
+
+  // Header
+  const headerH1 = document.querySelector('.header h1');
+  if (headerH1) {
+    headerH1.textContent = currentLang === 'bn'
+      ? '১৯৭১ সালের গণহত্যার মানচিত্র'
+      : '1971 Genocide Map of Bangladesh';
+  }
+  setTxt(
+    'headerSubtitle',
+    `বাংলাদেশের ${toLocaleDigits(totalDistricts)} জেলায় ${toLocaleDigits(documentedSites)}টি নথিভুক্ত বধ্যভূমি`,
+    `${documentedSites} documented killing fields across ${totalDistricts} districts`
+  );
+  setTxt('langToggle', 'English', 'বাংলা');
+  setTxt('skipLink', 'মূল অংশে যান', 'Skip to main content');
+
+  // Search & Filters
+  const searchInput = document.getElementById('searchInput');
+  if (searchInput) {
+    searchInput.placeholder = currentLang === 'bn'
+      ? 'বধ্যভূমি, উপজেলা বা জেলা খুঁজুন...'
+      : 'Search killing field, upazila, or district...';
+  }
+  setTxt('searchLabel', 'বধ্যভূমি, উপজেলা বা জেলা খুঁজুন', 'Search killing field, upazila, or district');
+  setTxt('divisionFilterLabel', 'বিভাগ নির্বাচন করুন', 'Filter by division');
+  setTxt('categoryFilterLabel', 'ধরন নির্বাচন করুন', 'Filter by category');
+
+  const catSelect = document.getElementById('categoryFilter');
+  if (catSelect && catSelect.options.length >= 5) {
+    const labels = currentLang === 'bn'
+      ? ['সকল ধরন', 'বধ্যভূমি', 'গণহত্যা', 'গণকবর', 'নির্যাতনকেন্দ্র ও বধ্যভূমি']
+      : ['All Categories', 'Killing Field', 'Massacre', 'Mass Grave', 'Torture & Killing Site'];
+    labels.forEach((lbl, i) => { catSelect.options[i].textContent = lbl; });
+  }
+
+  setTxt(
+    'citedOnlyBtn',
+    `তথ্যসূত্রসহ (${toLocaleDigits(enrichedSites)})`,
+    `With Citations (${enrichedSites})`
+  );
+  setTxt('clearFiltersBtn', 'রিসেট', 'Reset');
+
+  // Toolbar labels
+  setTxt('togglePins', 'বধ্যভূমি পিন', 'Site Pins');
+  setTxt('toggleUpazilas', 'উপজেলা সীমানা', 'Upazila Borders');
+  setTxt('toggleChoropleth', 'জেলার ঘনত্ব', 'District Shading');
+  setTxt('resetViewBtn', 'পুরো বাংলাদেশ', 'Full Bangladesh');
+
+  const basemapLabels = {
+    positron: ['আর্কাইভ ম্যাপ', 'Archival Light'],
+    osm: ['সড়ক ও নদী', 'Streets & Rivers'],
+    clean: ['শুধু মানচিত্র', 'Clean Vector']
+  };
+  document.querySelectorAll('[data-basemap]').forEach(btn => {
+    const key = btn.getAttribute('data-basemap');
+    if (basemapLabels[key]) {
+      btn.textContent = currentLang === 'bn' ? basemapLabels[key][0] : basemapLabels[key][1];
+    }
+  });
+
+  // Legend
+  setTxt('legendTitle', 'অবস্থানের নির্ভুলতা:', 'Pin accuracy:');
+  setTxt('legendExact', 'নির্দিষ্ট স্থান', 'Exact landmark');
+  setTxt('legendLocality', 'গ্রাম / এলাকা', 'Village / locality');
+  setTxt('legendUpazila', 'উপজেলা পর্যায়', 'Upazila approx.');
+
+  // Default panel
+  setTxt('featuredHeading', 'বিস্তারিত তথ্যসূত্রসহ জেলাসমূহ', 'Districts with Verified Book Citations');
+
+  // Stats Bar
+  const setNum = (id, val) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = toLocaleDigits(val);
+  };
+  setNum('statDistricts', totalDistricts);
+  setNum('statUpazilas', mappedUpazilas);
+  setNum('statSites', documentedSites);
+  setNum('statEnriched', enrichedSites);
+  setTxt('statMartyrs', '১৫ লক্ষ+', '1.5M+');
+
   const statLabels = document.querySelectorAll('.stat-label');
-  const statDistricts = document.getElementById('statDistricts');
-  const statUpazilas = document.getElementById('statUpazilas');
-  const statSites = document.getElementById('statSites');
-  const statMartyrs = document.getElementById('statMartyrs');
-  const infoDefault = document.getElementById('infoDefault');
+  const sl = currentLang === 'bn'
+    ? ['জেলা', 'উপজেলা ও সিটি', 'নথিভুক্ত বধ্যভূমি', 'বিস্তারিত তথ্যসূত্রসহ', 'শহীদ (বধ্যভূমির হিসেবেই)']
+    : ['Districts', 'Upazilas & Cities', 'Documented Sites', 'With Book Citations', 'Martyrs (Est.)'];
+  sl.forEach((txt, i) => {
+    if (statLabels[i]) statLabels[i].textContent = txt;
+  });
 
-  if (statDistricts) statDistricts.textContent = toLocaleDigits(totalDistricts);
-  if (statUpazilas) statUpazilas.textContent = toLocaleDigits(mappedUpazilas);
-  if (statSites) statSites.textContent = toLocaleDigits(documentedSites);
+  setTxt(
+    'footerNote',
+    'মানচিত্রের সীমানা: বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS) / UN OCHA HDX COD-AB (CC BY-IGO) • ঐতিহাসিক তথ্যসূত্র প্রতিটি বধ্যভূমির বিবরণে যুক্ত রয়েছে।',
+    'Boundaries: Bangladesh Bureau of Statistics (BBS) / UN OCHA HDX COD-AB (CC BY-IGO) • Historical references are cited inside each site record.'
+  );
+}
 
-  if (currentLang === 'en') {
-    if (langBtn) langBtn.textContent = 'বাংলা';
-    if (header) header.textContent = '1971 Genocide Map of Bangladesh';
-    if (subtitle) subtitle.textContent = `${documentedSites} documented killing fields across ${totalDistricts} districts`;
-    if (statMartyrs) statMartyrs.textContent = '1.5M+';
-    if (statLabels[0]) statLabels[0].textContent = 'Districts';
-    if (statLabels[1]) statLabels[1].textContent = 'Upazilas & Cities';
-    if (statLabels[2]) statLabels[2].textContent = 'Documented Sites';
-    if (statLabels[3]) statLabels[3].textContent = 'Martyrs (Killing Fields Est.)';
+// Roving tabindex fallback for role="toolbar" when native focusgroup is unsupported
+function initToolbarFallback() {
+  if ('focusGroup' in HTMLElement.prototype) return;
 
-    if (infoDefault && infoDefault.style.display !== 'none') {
-      infoDefault.innerHTML = '<p>Click any district on the map</p>';
-    }
-  } else {
-    if (langBtn) langBtn.textContent = 'English';
-    if (header) header.textContent = '১৯৭১ সালের গণহত্যার মানচিত্র';
-    if (subtitle) subtitle.textContent = `বাংলাদেশের ${toLocaleDigits(totalDistricts)} জেলায় ${toLocaleDigits(documentedSites)}টি নথিভুক্ত বধ্যভূমি`;
-    if (statMartyrs) statMartyrs.textContent = '১৫ লক্ষ+';
-    if (statLabels[0]) statLabels[0].textContent = 'জেলা';
-    if (statLabels[1]) statLabels[1].textContent = 'উপজেলা ও সিটি';
-    if (statLabels[2]) statLabels[2].textContent = 'নথিভুক্ত বধ্যভূমি';
-    if (statLabels[3]) statLabels[3].textContent = 'শহীদ (শুধু বধ্যভূমির হিসেবেই)';
+  document.querySelectorAll('[role="toolbar"]').forEach(bar => {
+    const items = Array.from(bar.querySelectorAll('button'));
+    if (!items.length) return;
+    items.forEach((b, i) => { b.tabIndex = i === 0 ? 0 : -1; });
 
-    if (infoDefault && infoDefault.style.display !== 'none') {
-      infoDefault.innerHTML = '<p>মানচিত্রে যেকোনো জেলায় ক্লিক করুন</p><p class="info-en" lang="en">Click any district on the map</p>';
-    }
+    bar.addEventListener('focusin', ({ target }) => {
+      if (items.includes(target)) {
+        items.forEach(b => { b.tabIndex = b === target ? 0 : -1; });
+      }
+    });
+
+    bar.addEventListener('keydown', (e) => {
+      const idx = items.indexOf(document.activeElement);
+      if (idx === -1) return;
+      const rtl = getComputedStyle(bar).direction === 'rtl';
+      let next = null;
+      if (e.key === 'ArrowRight') next = (idx + (rtl ? -1 : 1) + items.length) % items.length;
+      else if (e.key === 'ArrowLeft') next = (idx + (rtl ? 1 : -1) + items.length) % items.length;
+      else if (e.key === 'Home') next = 0;
+      else if (e.key === 'End') next = items.length - 1;
+
+      if (next !== null) {
+        e.preventDefault();
+        items[next].focus();
+      }
+    });
+  });
+}
+
+function toggleLanguage() {
+  currentLang = currentLang === 'bn' ? 'en' : 'bn';
+  updateStaticChrome();
+  if (typeof window.onMapLanguageChange === 'function') {
+    window.onMapLanguageChange();
   }
 }
 
-document.addEventListener('DOMContentLoaded', function() {
-  updateHeaderAndStats();
+document.addEventListener('DOMContentLoaded', () => {
+  updateStaticChrome();
+  initToolbarFallback();
 
   const langToggle = document.getElementById('langToggle');
   if (langToggle) {
     langToggle.addEventListener('click', toggleLanguage);
   }
 });
-
-function toggleLanguage() {
-  currentLang = currentLang === 'bn' ? 'en' : 'bn';
-  document.documentElement.lang = currentLang;
-
-  updateHeaderAndStats();
-
-  if (typeof refreshMapLanguage === 'function') {
-    refreshMapLanguage();
-  }
-}

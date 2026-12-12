@@ -10,8 +10,8 @@ Genocide-Map-1971/
 ├── css/
 │   └── style.css                 # Styling
 ├── js/
-│   ├── app.js                    # Language toggle & UI initialization
-│   ├── map-svg.js                # SVG map renderer (P-code lookup, cos(lat)-corrected projection)
+│   ├── app.js                    # Bilingual UI state, live stats & accessible toolbar fallback
+│   ├── map.js                    # Interactive Leaflet + MarkerCluster map (ADM2/ADM3 drill-down, search & cited details)
 │   └── data.js                   # Auto-generated frontend bundle (built from data/sites.json)
 ├── data/
 │   ├── divisions.geojson         # 8 Divisions (ADM1) — topology-preserving simplified
