@@ -30,7 +30,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap"
             rel="stylesheet"
         />
         <link rel="icon" type="image/png" href="assets/favicon.png" />
@@ -79,18 +79,22 @@
                 </div>
             </main>
 
-            <!-- Stats Bar -->
+            <!-- Stats Bar (hydrated dynamically from genocideData.stats) -->
             <div class="stats-bar">
                 <div class="stat">
-                    <span class="stat-num">64</span>
+                    <span class="stat-num" id="statDistricts">৬৪</span>
                     <span class="stat-label">জেলা</span>
                 </div>
                 <div class="stat">
-                    <span class="stat-num">550+</span>
-                    <span class="stat-label">বধ্যভূমি</span>
+                    <span class="stat-num" id="statUpazilas">২০৮</span>
+                    <span class="stat-label">উপজেলা ও সিটি</span>
                 </div>
                 <div class="stat">
-                    <span class="stat-num">১৫ লক্ষ+</span>
+                    <span class="stat-num" id="statSites">৩৭০</span>
+                    <span class="stat-label">নথিভুক্ত বধ্যভূমি</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num" id="statMartyrs">১৫ লক্ষ+</span>
                     <span class="stat-label"
                         >শহীদ (শুধু বধ্যভূমির হিসেবেই)</span
                     >

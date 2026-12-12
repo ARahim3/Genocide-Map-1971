@@ -7,7 +7,7 @@
 }
 
 body {
-    font-family: 'Hind Siliguri', 'Inter', sans-serif;
+    font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
     background: #f8f6f3;
     color: #2c2c2c;
     min-height: 100vh;
@@ -123,12 +123,12 @@ body {
 
 /* Info Panel */
 .info-panel {
-    width: 350px;
+    width: 420px;
     background: white;
     border-radius: 12px;
     padding: 25px;
     box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
-    max-height: 70vh;
+    max-height: 75vh;
     overflow-y: auto;
 }
 
@@ -187,6 +187,13 @@ body {
     margin-bottom: 3px;
 }
 
+.site-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 5px;
+}
+
 .site-upazila {
     display: inline-block;
     font-size: 0.78rem;
@@ -195,7 +202,16 @@ body {
     background: #ece6de;
     padding: 1px 8px;
     border-radius: 4px;
-    margin-bottom: 5px;
+}
+
+.site-date {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #4a5568;
+    background: #eaeef3;
+    padding: 1px 8px;
+    border-radius: 4px;
 }
 
 .site-location {
@@ -213,11 +229,80 @@ body {
     margin-top: 6px;
 }
 
+/* Expandable historical details & citations */
+.site-details {
+    margin-top: 10px;
+    border-top: 1px solid #e7e1d9;
+    padding-top: 8px;
+}
+
+.site-details-toggle {
+    cursor: pointer;
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: #8b0000;
+    user-select: none;
+}
+
+.site-details-toggle:hover {
+    text-decoration: underline;
+}
+
+.site-details[open] .site-details-toggle {
+    margin-bottom: 8px;
+}
+
+.site-details-body {
+    font-size: 0.85rem;
+    line-height: 1.55;
+    color: #333;
+}
+
+.site-summary {
+    margin-bottom: 8px;
+}
+
+.site-extra {
+    font-size: 0.8rem;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.site-refs-heading {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #5c4033;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin-top: 8px;
+    margin-bottom: 4px;
+}
+
+.site-citations {
+    padding-left: 16px;
+    font-size: 0.78rem;
+    color: #555;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.citation-link {
+    color: #8b0000;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.citation-link:hover {
+    text-decoration: underline;
+}
+
 /* Stats Bar */
 .stats-bar {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 60px;
+    gap: 48px;
     padding: 30px;
     margin-top: 30px;
     background: white;

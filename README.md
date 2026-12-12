@@ -18,13 +18,17 @@ Genocide-Map-1971/
 │   ├── districts.geojson         # 64 Districts (ADM2) — topology-preserving simplified
 │   ├── upazilas.geojson          # 495 Upazilas + 12 City Corporations (ADM3)
 │   ├── admin-lookup.json         # Bilingual EN/BN hierarchy, P-codes, BBS codes, centroids & HQ points
-│   ├── sites.json                # Canonical extensible dataset (338 sites, ADM1/2/3 P-codes, coordinates, precision)
+│   ├── sites.json                # Canonical extensible dataset (ADM1/2/3 P-codes, coordinates, precision)
 │   ├── sites.geojson             # Auto-generated GeoJSON Point layer for WebGIS / GitHub preview
+│   ├── sites-index.json          # Auto-generated lightweight flat index for fast map/search loading
+│   ├── sources.json              # Canonical bibliography of cited books, encyclopedias & archives
+│   ├── details/                  # Lazy-loaded per-district historical narratives & verified citations
 │   └── curated-overrides.json    # Human/archival verified GPS coordinates (preserved across geocode runs)
 ├── scripts/
 │   ├── build_boundaries.py       # Rebuild optimized ADM1/2/3 GeoJSON + admin-lookup.json from HDX COD-AB
-│   ├── geocode_sites.py          # Spatially verified OSM geocoder (point-in-polygon checked)
-│   └── validate_and_build.py     # Validate sites.json spatially and rebuild data/sites.geojson + js/data.js
+│   ├── geocode_sites.py          # Spatially verified OSM geocoder (supports --district filtering)
+│   ├── verify_details.py         # Citation & anti-hallucination verifier for data/details/*.json
+│   └── validate_and_build.py     # Validate sites + citations spatially and rebuild outputs
 └── assets/
     ├── favicon.png
     ├── social-preview.png
