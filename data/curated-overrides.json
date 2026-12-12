@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "description": "Human-verified and archival/Wikimedia/OSM landmark coordinates for 1971 killing fields. Entries here take precedence over automated geocoding and are spatially verified against official HDX ADM2/ADM3 boundaries.",
+    "schemaVersion": "1.0.0"
+  },
+  "overrides": {
+    "dhaka-rayerbazar-killing-field": {
+      "lat": 23.750833,
+      "lng": 90.357222,
+      "precision": "exact",
+      "source": "wikidata",
+      "label": "Martyred Intellectuals Memorial, Rayerbazar (23°45'03\"N 90°21'26\"E)"
+    },
+    "dhaka-ramna-kalibari": {
+      "lat": 23.730833,
+      "lng": 90.399722,
+      "precision": "exact",
+      "source": "wikidata",
+      "label": "Ramna Kali Mandir (23°43'51\"N 90°23'59\"E)"
+    },
+    "dhaka-tejgaon-agricultural-institute": {
+      "lat": 23.771986,
+      "lng": 90.375502,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Sher-e-Bangla Agricultural University (formerly Tejgaon Agricultural Institute)"
+    },
+    "dhaka-mna-hostel": {
+      "lat": 23.762288,
+      "lng": 90.378548,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Jatiya Sangsad Bhaban / Parliament area"
+    },
+    "dhaka-mirpur-muslim-bazar": {
+      "lat": 23.825104,
+      "lng": 90.370672,
+      "precision": "locality",
+      "source": "osm-nominatim",
+      "label": "Mirpur 12, Dhaka"
+    },
+    "dhaka-dholpur-depot": {
+      "lat": 23.716723,
+      "lng": 90.433494,
+      "precision": "locality",
+      "source": "osm-nominatim",
+      "label": "Dholpur, Jatrabari, Dhaka"
+    },
+    "gazipur-joydebpur-rajbari": {
+      "lat": 24.001111,
+      "lng": 90.424722,
+      "precision": "exact",
+      "source": "wikimedia",
+      "label": "Bhawal Rajbari, Joydebpur (24°00'04\"N 90°25'29\"E)"
+    },
+    "khulna-gallamari-killing-field": {
+      "lat": 22.800395,
+      "lng": 89.541152,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Gallamari, Khulna"
+    },
+    "khulna-chuknagar-massacre": {
+      "lat": 22.840709,
+      "lng": 89.296211,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Chuknagar, Dumuria, Khulna"
+    },
+    "khulna-forest-ghat-killing-field": {
+      "lat": 22.814623,
+      "lng": 89.570418,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Khulna Judge Court / Forest Ghat area"
+    },
+    "cumilla-mainamati-cantonment-killing-field": {
+      "lat": 23.479136,
+      "lng": 91.119998,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Mainamati / Cumilla Cantonment"
+    },
+    "cumilla-laksam-cigarette-factory": {
+      "lat": 23.2467,
+      "lng": 91.1283,
+      "precision": "exact",
+      "source": "wikipedia",
+      "label": "Laksam Railway Junction area (23°14.8'N 91°7.7'E)"
+    },
+    "chattogram-sitakunda-hill": {
+      "lat": 22.6336,
+      "lng": 91.676,
+      "precision": "exact",
+      "source": "wikipedia",
+      "label": "Chandranath Hill / Sitakunda Eco Park trailhead, Sitakunda"
+    },
+    "chattogram-kalurghat-killing-field": {
+      "lat": 22.396,
+      "lng": 91.8845,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Kalurghat Bridge west bank, Chandgaon, Chattogram"
+    },
+    "coxs-bazar-maheshkhali-killing-field": {
+      "lat": 21.528118,
+      "lng": 91.974811,
+      "precision": "exact",
+      "source": "wikipedia",
+      "label": "Adinath Temple Hill, Maheshkhali (21°31'41\"N 91°58'29\"E)"
+    },
+    "chandpur-barstation-killing-field": {
+      "lat": 23.226,
+      "lng": 90.642,
+      "precision": "locality",
+      "source": "wikimedia",
+      "label": "Boro Station Molehead area, Chandpur"
+    },
+    "nilphamari-saidpur-cantonment": {
+      "lat": 25.761604,
+      "lng": 88.912612,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Saidpur Cantonment"
+    },
+    "nilphamari-saidpur-railway-workshop": {
+      "lat": 25.791,
+      "lng": 88.888,
+      "precision": "exact",
+      "source": "wikipedia",
+      "label": "Saidpur Railway Workshop (25°47'28\"N 88°53'17\"E)"
+    },
+    "rajshahi-joha-hall-killing-field": {
+      "lat": 24.373056,
+      "lng": 88.644444,
+      "precision": "exact",
+      "source": "wikipedia",
+      "label": "Shaheed Shamsuzzoha Hall, University of Rajshahi (24°22'23\"N 88°38'40\"E)"
+    },
+    "sylhet-cadet-college-killing-field": {
+      "lat": 24.946182,
+      "lng": 91.871091,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Sylhet Cadet College"
+    },
+    "sylhet-malnicharra-tea-garden": {
+      "lat": 24.930278,
+      "lng": 91.866667,
+      "precision": "exact",
+      "source": "wikidata",
+      "label": "Malnicherra Tea Estate, Sylhet (24°55'49\"N 91°52'00\"E)"
+    },
+    "sylhet-lakkatura-tea-garden": {
+      "lat": 24.920556,
+      "lng": 91.874167,
+      "precision": "exact",
+      "source": "wikimedia",
+      "label": "Lakkatura Tea Garden, Sylhet (24°55'14\"N 91°52'27\"E)"
+    },
+    "pabna-ishwardi-killing-field": {
+      "lat": 24.074,
+      "lng": 89.0345,
+      "precision": "exact",
+      "source": "wikipedia",
+      "label": "Hardinge Bridge (Paksey bank), Ishwardi, Pabna"
+    },
+    "joypurhat-degree-college-field": {
+      "lat": 25.097152,
+      "lng": 89.023636,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Joypurhat Government College"
+    },
+    "feni-feni-college-killing-field": {
+      "lat": 23.012231,
+      "lng": 91.402071,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Feni Government College"
+    },
+    "meherpur-meherpur-college": {
+      "lat": 23.768291,
+      "lng": 88.64248,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Meherpur Government College"
+    },
+    "dinajpur-parbatipur-home-signal": {
+      "lat": 25.653216,
+      "lng": 88.915503,
+      "precision": "exact",
+      "source": "osm-nominatim",
+      "label": "Parbatipur Railway Junction"
+    },
+    "faridpur-stadium-killing-field": {
+      "lat": 23.604167,
+      "lng": 89.844167,
+      "precision": "exact",
+      "source": "wikipedia",
+      "label": "Faridpur Stadium Killing Field (23°36'15\"N 89°50'39\"E)"
+    },
+    "bogura-aria-bazar": {
+      "lat": 24.757138,
+      "lng": 89.400801,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Aria Bazar, Shajahanpur, Bogura"
+    },
+    "manikganj-barangail-killing-field": {
+      "lat": 23.85233,
+      "lng": 89.87204,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Barangail, Shibalaya/Ghior border, Manikganj"
+    },
+    "rangpur-domdoma-killing-field": {
+      "lat": 25.679433,
+      "lng": 89.273717,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "Domdoma Bridge, Rangpur"
+    },
+    "barishal-wapda-killing-field": {
+      "lat": 22.681749,
+      "lng": 90.359439,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "Smriti 71 Torture Center & Killing Field (WAPDA Colony, Sagardi, Barishal)"
+    },
+    "barishal-kirtankhola-killing-field": {
+      "lat": 22.701,
+      "lng": 90.3735,
+      "precision": "locality",
+      "source": "osm-verified",
+      "label": "Kirtankhola River Bank / Barishal Steamer Ghat area"
+    }
+  }
+}

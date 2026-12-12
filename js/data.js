@@ -1,1839 +1,6889 @@
-// 1971 Bangladesh Genocide Sites Data
-// Parsed from historical documentation of 550+ mass killing sites across 64 districts
+// AUTO-GENERATED from data/sites.json and data/admin-lookup.json
+// Do not edit by hand — update data/sites.json and run:
+//   python3 scripts/validate_and_build.py
 
 const genocideData = {
-  intro: {
-    title: "Scars of a Nation: Mapping the 1971 Killing Fields of Bangladesh",
-    titleBn: "জাতির ক্ষত: ১৯৭১ সালের গণহত্যার মানচিত্র",
-    description: "Every corner of Bangladesh bears the scars of 1971. This interactive map documents 550+ mass killing sites across all 64 districts where the Pakistani military and their collaborators committed genocide during the Liberation War.",
-    descriptionBn: "বাংলাদেশের প্রতিটি কোণ ১৯৭১ সালের ক্ষত বহন করে। এই ইন্টারঅ্যাক্টিভ মানচিত্র ৬৪টি জেলা জুড়ে ৫৫০+ বধ্যভূমি নথিভুক্ত করে যেখানে মুক্তিযুদ্ধের সময় পাকিস্তানি সেনাবাহিনী এবং তাদের সহযোগীরা গণহত্যা চালিয়েছিল।"
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adminBoundarySource": "UN OCHA HDX COD-AB (Bangladesh Bureau of Statistics / BBS)",
+    "datasetSlug": "cod-ab-bgd",
+    "totalSites": 338,
+    "precisionLevels": {
+      "exact": "Verified specific landmark, memorial, building, bridge, ghat, or institution",
+      "locality": "Verified village, union, neighborhood, bazar, or town locality",
+      "upazila": "Upazila or City Corporation headquarters/centroid (sub-location approximate)"
+    }
   },
-
-  stats: {
-    totalDistricts: 64,
-    documentedSites: 550,
-    estimatedCasualties: "1.5M+",
-    coverage: "100% of Bangladesh"
+  "intro": {
+    "title": "Scars of a Nation: Mapping the 1971 Killing Fields of Bangladesh",
+    "titleBn": "জাতির ক্ষত: ১৯৭১ সালের গণহত্যার মানচিত্র",
+    "description": "Every corner of Bangladesh bears the scars of 1971. This interactive map documents 550+ mass killing sites across all 64 districts where the Pakistani military and their collaborators committed genocide during the Liberation War.",
+    "descriptionBn": "বাংলাদেশের প্রতিটি কোণ ১৯৭১ সালের ক্ষত বহন করে। এই ইন্টারঅ্যাক্টিভ মানচিত্র ৬৪টি জেলা জুড়ে ৫৫০+ বধ্যভূমি নথিভুক্ত করে যেখানে মুক্তিযুদ্ধের সময় পাকিস্তানি সেনাবাহিনী এবং তাদের সহযোগীরা গণহত্যা চালিয়েছিল।"
   },
-
-  districts: [
+  "stats": {
+    "totalDistricts": 64,
+    "documentedSites": 338,
+    "mappedUpazilas": 197,
+    "precisionBreakdown": {
+      "exact": 66,
+      "locality": 90,
+      "upazila": 182
+    },
+    "estimatedCasualties": "1.5M+",
+    "coverage": "100% of Bangladesh"
+  },
+  "districts": [
     {
-      id: 1,
-      name: "Cox's Bazar",
-      nameBn: "কক্সবাজার",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 4,
-      sites: [
+      "id": 1,
+      "adm2Pcode": "BGD.002.006",
+      "bbsCode": "BD2022",
+      "adm1Pcode": "BGD.002",
+      "name": "Cox's Bazar",
+      "nameBn": "কক্সবাজার",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 92.09296,
+        "lat": 21.55527
+      },
+      "siteCount": 4,
+      "sites": [
         {
-          name: "Rest House Killing Field",
-          nameBn: "রেস্ট হাউসের পেছনের বধ্যভূমি",
-          location: "Behind the old rest house ground, currently 17 ECB office",
-          locationBn: "শহরের পুরনো রেস্টহাউস ময়দান, বর্তমানে ১৭ ইসিবির অফিস"
+          "id": "coxs-bazar-rest-house-killing-field",
+          "name": "Rest House Killing Field",
+          "nameBn": "রেস্ট হাউসের পেছনের বধ্যভূমি",
+          "location": "Behind the old rest house ground, currently 17 ECB office",
+          "locationBn": "শহরের পুরনো রেস্টহাউস ময়দান, বর্তমানে ১৭ ইসিবির অফিস",
+          "adm3Pcode": "BGD.002.006.002",
+          "upazila": "Coxs Bazar Sadar",
+          "upazilaBn": "কক্সবাজার সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 21.45564,
+            "lng": 92.01249
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Teknaf Killing Field",
-          nameBn: "টেকনাফ বধ্যভূমি",
-          location: "Naitong Hill and Jalil Well in Teknaf",
-          locationBn: "টেকনাফের নাইটং পাহাড় ও জলিল কূয়া"
+          "id": "coxs-bazar-teknaf-killing-field",
+          "name": "Teknaf Killing Field",
+          "nameBn": "টেকনাফ বধ্যভূমি",
+          "location": "Naitong Hill and Jalil Well in Teknaf",
+          "locationBn": "টেকনাফের নাইটং পাহাড় ও জলিল কূয়া",
+          "adm3Pcode": "BGD.002.006.008",
+          "upazila": "Teknaf",
+          "upazilaBn": "টেকনাফ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 20.869858,
+            "lng": 92.294925
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Maheshkhali Killing Field",
-          nameBn: "মহেশখালী বধ্যভূমি",
-          location: "3 locations near Adinath Temple hill",
-          locationBn: "আদিনাথ মন্দির সংলগ্ন পাহাড়ের ৩টি স্থান"
+          "id": "coxs-bazar-maheshkhali-killing-field",
+          "name": "Maheshkhali Killing Field",
+          "nameBn": "মহেশখালী বধ্যভূমি",
+          "location": "3 locations near Adinath Temple hill",
+          "locationBn": "আদিনাথ মন্দির সংলগ্ন পাহাড়ের ৩টি স্থান",
+          "adm3Pcode": "BGD.002.006.005",
+          "upazila": "Maheshkhali",
+          "upazilaBn": "মহেশখালী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 21.528118,
+            "lng": 91.974811
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Moddhom Nuniachhara",
-          nameBn: "মধ্যম নুনিয়াছড়া",
-          location: "Fishery Ghat area, Cox's Bazar town",
-          locationBn: "ফিশারি ঘাট এলাকা, কক্সবাজার শহর"
+          "id": "coxs-bazar-moddhom-nuniachhara",
+          "name": "Moddhom Nuniachhara",
+          "nameBn": "মধ্যম নুনিয়াছড়া",
+          "location": "Fishery Ghat area, Cox's Bazar town",
+          "locationBn": "ফিশারি ঘাট এলাকা, কক্সবাজার শহর",
+          "adm3Pcode": "BGD.002.006.002",
+          "upazila": "Coxs Bazar Sadar",
+          "upazilaBn": "কক্সবাজার সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 21.45564,
+            "lng": 92.01249
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 2,
-      name: "Kishoreganj",
-      nameBn: "কিশোরগঞ্জ",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 5,
-      sites: [
+      "id": 2,
+      "adm2Pcode": "BGD.003.005",
+      "bbsCode": "BD3048",
+      "adm1Pcode": "BGD.003",
+      "name": "Kishoreganj",
+      "nameBn": "কিশোরগঞ্জ",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 90.96371,
+        "lat": 24.40109
+      },
+      "siteCount": 5,
+      "sites": [
         {
-          name: "Baroitola Massacre",
-          nameBn: "বড়ইতলা গণহত্যা",
-          location: "Jashodol Union, Kishoreganj Sadar",
-          locationBn: "যশোদল ইউনিয়ন, কিশোরগঞ্জ সদর",
-          casualties: 365
+          "id": "kishoreganj-baroitola-massacre",
+          "name": "Baroitola Massacre",
+          "nameBn": "বড়ইতলা গণহত্যা",
+          "location": "Jashodol Union, Kishoreganj Sadar",
+          "locationBn": "যশোদল ইউনিয়ন, কিশোরগঞ্জ সদর",
+          "adm3Pcode": "BGD.003.005.008",
+          "upazila": "Kishoreganj Sadar",
+          "upazilaBn": "কিশোরগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.41738,
+            "lng": 90.77716
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "casualties": 365
         },
         {
-          name: "Hosenpur Kurighat Killing Field",
-          nameBn: "হোসেনপুর কুড়িঘাট বধ্যভূমি",
-          location: "Banks of Brahmaputra River",
-          locationBn: "ব্রহ্মপুত্র নদের তীরে"
+          "id": "kishoreganj-hosenpur-kurighat-killing-field",
+          "name": "Hosenpur Kurighat Killing Field",
+          "nameBn": "হোসেনপুর কুড়িঘাট বধ্যভূমি",
+          "location": "Banks of Brahmaputra River",
+          "locationBn": "ব্রহ্মপুত্র নদের তীরে",
+          "adm3Pcode": "BGD.003.005.004",
+          "upazila": "Hossainpur",
+          "upazilaBn": "হোসেনপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.40728,
+            "lng": 90.652629
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Itna Boyra Killing Field",
-          nameBn: "ইটনা বয়রা বধ্যভূমি",
-          location: "Boyra village in haor-dominated Itna upazila",
-          locationBn: "হাওড় অধ্যুষিত ইটনা উপজেলার বয়রা গ্রাম"
+          "id": "kishoreganj-itna-boyra-killing-field",
+          "name": "Itna Boyra Killing Field",
+          "nameBn": "ইটনা বয়রা বধ্যভূমি",
+          "location": "Boyra village in haor-dominated Itna upazila",
+          "locationBn": "হাওড় অধ্যুষিত ইটনা উপজেলার বয়রা গ্রাম",
+          "adm3Pcode": "BGD.003.005.005",
+          "upazila": "Itna",
+          "upazilaBn": "ইটনা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.52696,
+            "lng": 91.09704
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Sholmara Killing Field",
-          nameBn: "শোলমারা বধ্যভূমি",
-          location: "Under Sholmara Bridge, Mohinondo Union",
-          locationBn: "মহিনন্দ ইউনিয়ন, শোলমারা সেতুর নিচে"
+          "id": "kishoreganj-sholmara-killing-field",
+          "name": "Sholmara Killing Field",
+          "nameBn": "শোলমারা বধ্যভূমি",
+          "location": "Under Sholmara Bridge, Mohinondo Union",
+          "locationBn": "মহিনন্দ ইউনিয়ন, শোলমারা সেতুর নিচে",
+          "adm3Pcode": "BGD.003.005.008",
+          "upazila": "Kishoreganj Sadar",
+          "upazilaBn": "কিশোরগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.41738,
+            "lng": 90.77716
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Panaullahchar-Algar",
-          nameBn: "পানাউল্লাহরচর-আলগড়",
-          location: "Bhairab, banks of Brahmaputra River",
-          locationBn: "ভৈরব, ব্রহ্মপুত্র নদের তীর"
+          "id": "kishoreganj-panaullahchar-algar",
+          "name": "Panaullahchar-Algar",
+          "nameBn": "পানাউল্লাহরচর-আলগড়",
+          "location": "Bhairab, banks of Brahmaputra River",
+          "locationBn": "ভৈরব, ব্রহ্মপুত্র নদের তীর",
+          "adm3Pcode": "BGD.003.005.003",
+          "upazila": "Bhairab",
+          "upazilaBn": "ভৈরব",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.05677,
+            "lng": 90.98002
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 3,
-      name: "Cumilla",
-      nameBn: "কুমিল্লা",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 9,
-      sites: [
+      "id": 3,
+      "adm2Pcode": "BGD.007.003",
+      "bbsCode": "BD5549",
+      "adm1Pcode": "BGD.007",
+      "name": "Kurigram",
+      "nameBn": "কুড়িগ্রাম",
+      "division": "Rangpur",
+      "divisionBn": "রংপুর",
+      "centroid": {
+        "lng": 89.66931,
+        "lat": 25.7417
+      },
+      "siteCount": 16,
+      "sites": [
         {
-          name: "Mainamati Cantonment Killing Field",
-          nameBn: "ময়নামতি সেনানিবাস বধ্যভূমি",
-          location: "Various pits inside the cantonment",
-          locationBn: "সেনানিবাসের ভেতরে বিভিন্ন গর্ত"
+          "id": "kurigram-kurigram-jail",
+          "name": "Kurigram Jail",
+          "nameBn": "কুড়িগ্রাম জেলখানা",
+          "location": "5 jail guards killed inside the prison",
+          "locationBn": "কারাগারের ভেতরে ৫ কারারক্ষীকে হত্যা",
+          "adm3Pcode": "BGD.007.003.005",
+          "upazila": "Kurigram Sadar",
+          "upazilaBn": "কুড়িগ্রাম সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.804249,
+            "lng": 89.63296
+          },
+          "precision": "exact",
+          "category": "torture_and_killing_site"
         },
         {
-          name: "Laksam Cigarette Factory",
-          nameBn: "লাকসাম সিগারেট কারখানা",
-          location: "Southwest of Laksam Junction",
-          locationBn: "লাকসাম জংশনের দক্ষিণ পশ্চিমে"
+          "id": "kurigram-circuit-house-killing-field",
+          "name": "Circuit House Killing Field",
+          "nameBn": "সার্কিট হাউজ বধ্যভূমি",
+          "location": "Kurigram town",
+          "locationBn": "কুড়িগ্রাম শহর",
+          "adm3Pcode": "BGD.007.003.005",
+          "upazila": "Kurigram Sadar",
+          "upazilaBn": "কুড়িগ্রাম সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.82442,
+            "lng": 89.65523
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Beltoli Killing Field",
-          nameBn: "বেলতলি বধ্যভূমি",
-          location: "Slightly south of Laksam Sadar",
-          locationBn: "লাকসাম সদর থেকে একটু দক্ষিণে"
+          "id": "kurigram-hatiar-dagarkuti",
+          "name": "Hatiar Dagarkuti",
+          "nameBn": "হাতিয়ার দাগারকুটি",
+          "location": "Ulipur upazila",
+          "locationBn": "উলিপুর উপজেলা",
+          "adm3Pcode": "BGD.007.003.009",
+          "upazila": "Ulipur",
+          "upazilaBn": "উলিপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.679927,
+            "lng": 89.700407
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "casualties": 697
         },
         {
-          name: "Dhananjoy's Khondokar House",
-          nameBn: "ধনাঞ্জয়ের খন্দকার বাড়ি",
-          location: "Amratoli Union",
-          locationBn: "আমড়াতলি ইউনিয়ন"
+          "id": "kurigram-food-office-killing-field",
+          "name": "Food Office Killing Field",
+          "nameBn": "ফুড অফিস বধ্যভূমি",
+          "location": "Kurigram town",
+          "locationBn": "কুড়িগ্রাম শহর",
+          "adm3Pcode": "BGD.007.003.005",
+          "upazila": "Kurigram Sadar",
+          "upazilaBn": "কুড়িগ্রাম সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.82442,
+            "lng": 89.65523
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Mudaffarganj Nagaripara",
-          nameBn: "মুদাফফরগঞ্জের নগরীপাড়",
-          location: "Laksam Thana",
-          locationBn: "লাকসাম থানা"
+          "id": "kurigram-riverview-high-school",
+          "name": "Riverview High School",
+          "nameBn": "রিভারভিউ হাইস্কুল বধ্যভূমি",
+          "location": "Kurigram town",
+          "locationBn": "কুড়িগ্রাম শহর",
+          "adm3Pcode": "BGD.007.003.005",
+          "upazila": "Kurigram Sadar",
+          "upazilaBn": "কুড়িগ্রাম সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.82442,
+            "lng": 89.65523
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Homna Killing Field",
-          nameBn: "হোমনার বধ্যভূমি",
-          location: "A pond west of Homna-Srimati Road",
-          locationBn: "হোমনা-শ্রীমতি সড়কের পশ্চিমে একটি পুকুর"
+          "id": "kurigram-co-office-killing-field",
+          "name": "CO Office Killing Field",
+          "nameBn": "সিও অফিস বধ্যভূমি",
+          "location": "Bhurungamari",
+          "locationBn": "ভুরুঙ্গামারী",
+          "adm3Pcode": "BGD.007.003.001",
+          "upazila": "Bhurungamari",
+          "upazilaBn": "ভুরুঙ্গামারী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.11046,
+            "lng": 89.66385
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Rasulpur & Dishabondor Killing Field",
-          nameBn: "রসুলপুর ও দিশাবন্দের বধ্যভূমি",
-          location: "Beside the railway line",
-          locationBn: "রেল লাইনের পাশে"
+          "id": "kurigram-judge-court-pond",
+          "name": "Judge Court Pond",
+          "nameBn": "জজ কোর্ট পুকুর বধ্যভূমি",
+          "location": "In front of Kurigram Judge Court",
+          "locationBn": "কুড়িগ্রাম জজকোর্টের সামনে",
+          "adm3Pcode": "BGD.007.003.005",
+          "upazila": "Kurigram Sadar",
+          "upazilaBn": "কুড়িগ্রাম সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.82442,
+            "lng": 89.65523
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Haratoli Mass Grave",
-          nameBn: "হাড়াতলি গণকবর",
-          location: "Laksam Thana",
-          locationBn: "লাকসাম থানা"
+          "id": "kurigram-dakbangla-mass-grave",
+          "name": "Dakbangla Mass Grave",
+          "nameBn": "ডাকবাংলো গণকবর",
+          "location": "Ulipur",
+          "locationBn": "উলিপুর",
+          "adm3Pcode": "BGD.007.003.009",
+          "upazila": "Ulipur",
+          "upazilaBn": "উলিপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.65588,
+            "lng": 89.6191
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
         },
         {
-          name: "Betiyara Mass Grave",
-          nameBn: "বেতিয়ারা গণকবর",
-          location: "Chauddagram, beside Dhaka-Chittagong Highway",
-          locationBn: "চৌদ্দগ্রাম, ঢাকা-চট্টগ্রাম মহাসড়কের পাশে"
+          "id": "kurigram-mondoler-hat-killing-field",
+          "name": "Mondoler Hat Killing Field",
+          "nameBn": "মণ্ডলের হাট বধ্যভূমি",
+          "location": "Ulipur",
+          "locationBn": "উলিপুর",
+          "adm3Pcode": "BGD.007.003.009",
+          "upazila": "Ulipur",
+          "upazilaBn": "উলিপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.65588,
+            "lng": 89.6191
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "kurigram-char-berubari-killing-field",
+          "name": "Char Berubari Killing Field",
+          "nameBn": "চর বেরুবাড়ি বধ্যভূমি",
+          "location": "Nageshwari",
+          "locationBn": "নাগেশ্বরী",
+          "adm3Pcode": "BGD.007.003.006",
+          "upazila": "Nageshwari",
+          "upazilaBn": "নাগেশ্বরী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.952221,
+            "lng": 89.748188
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "kurigram-nageshwari-thana-school",
+          "name": "Nageshwari Thana School",
+          "nameBn": "নাগেশ্বরী থানা স্কুল",
+          "location": "Nageshwari",
+          "locationBn": "নাগেশ্বরী",
+          "adm3Pcode": "BGD.007.003.006",
+          "upazila": "Nageshwari",
+          "upazilaBn": "নাগেশ্বরী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.9681,
+            "lng": 89.68958
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "kurigram-kodalkathi-killing-field",
+          "name": "Kodalkathi Killing Field",
+          "nameBn": "কোদালকাঠি বধ্যভূমি",
+          "location": "Rajibpur, island in Brahmaputra River",
+          "locationBn": "রাজিবপুর, ব্রহ্মপুত্র নদের দ্বীপ",
+          "adm3Pcode": "BGD.007.003.002",
+          "upazila": "Rajibpur",
+          "upazilaBn": "চর রাজিবপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.476173,
+            "lng": 89.776012
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "kurigram-kathalbari-killing-field",
+          "name": "Kathalbari Killing Field",
+          "nameBn": "কাঁঠালবাড়ী বধ্যভূমি",
+          "location": "8 km from Kurigram town",
+          "locationBn": "কুড়িগ্রাম শহর থেকে ৮ কিমি দূরে",
+          "adm3Pcode": "BGD.007.003.005",
+          "upazila": "Kurigram Sadar",
+          "upazilaBn": "কুড়িগ্রাম সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.845732,
+            "lng": 89.588027
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "kurigram-chilmari-balabari",
+          "name": "Chilmari Balabari",
+          "nameBn": "চিলমারী বালাবাড়ি",
+          "location": "Chilmari",
+          "locationBn": "চিলমারী",
+          "adm3Pcode": "BGD.007.003.003",
+          "upazila": "Chilmari",
+          "upazilaBn": "চিলমারী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.584174,
+            "lng": 89.668087
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "kurigram-belgacha-killing-field",
+          "name": "Belgacha Killing Field",
+          "nameBn": "বেলগাছা বধ্যভূমি",
+          "location": "Kurigram Sadar, Dactorpara",
+          "locationBn": "কুড়িগ্রাম সদর, ডাক্তারপাড়া",
+          "adm3Pcode": "BGD.007.003.005",
+          "upazila": "Kurigram Sadar",
+          "upazilaBn": "কুড়িগ্রাম সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.784881,
+            "lng": 89.613556
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "kurigram-rajarhat-thatmari",
+          "name": "Rajarhat Thatmari",
+          "nameBn": "রাজারহাট ঠাটমারী",
+          "location": "Rajarhat",
+          "locationBn": "রাজারহাট",
+          "adm3Pcode": "BGD.007.003.007",
+          "upazila": "Rajarhat",
+          "upazilaBn": "রাজারহাট",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.79674,
+            "lng": 89.54466
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 4,
-      name: "Kurigram",
-      nameBn: "কুড়িগ্রাম",
-      division: "Rangpur",
-      divisionBn: "রংপুর",
-      siteCount: 16,
-      sites: [
+      "id": 4,
+      "adm2Pcode": "BGD.002.005",
+      "bbsCode": "BD2019",
+      "adm1Pcode": "BGD.002",
+      "name": "Cumilla",
+      "nameBn": "কুমিল্লা",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 90.97811,
+        "lat": 23.58781
+      },
+      "siteCount": 9,
+      "sites": [
         {
-          name: "Kurigram Jail",
-          nameBn: "কুড়িগ্রাম জেলখানা",
-          location: "5 jail guards killed inside the prison",
-          locationBn: "কারাগারের ভেতরে ৫ কারারক্ষীকে হত্যা"
+          "id": "cumilla-mainamati-cantonment-killing-field",
+          "name": "Mainamati Cantonment Killing Field",
+          "nameBn": "ময়নামতি সেনানিবাস বধ্যভূমি",
+          "location": "Various pits inside the cantonment",
+          "locationBn": "সেনানিবাসের ভেতরে বিভিন্ন গর্ত",
+          "adm3Pcode": "BGD.002.005.010",
+          "upazila": "Adarsha Sadar",
+          "upazilaBn": "কুমিল্লা আদর্শ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.479136,
+            "lng": 91.119998
+          },
+          "precision": "exact",
+          "category": "torture_and_killing_site"
         },
         {
-          name: "Circuit House Killing Field",
-          nameBn: "সার্কিট হাউজ বধ্যভূমি",
-          location: "Kurigram town",
-          locationBn: "কুড়িগ্রাম শহর"
+          "id": "cumilla-laksam-cigarette-factory",
+          "name": "Laksam Cigarette Factory",
+          "nameBn": "লাকসাম সিগারেট কারখানা",
+          "location": "Southwest of Laksam Junction",
+          "locationBn": "লাকসাম জংশনের দক্ষিণ পশ্চিমে",
+          "adm3Pcode": "BGD.002.005.011",
+          "upazila": "Laksam",
+          "upazilaBn": "লাকসাম",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.2467,
+            "lng": 91.1283
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Hatiar Dagarkuti",
-          nameBn: "হাতিয়ার দাগারকুটি",
-          location: "Ulipur upazila",
-          locationBn: "উলিপুর উপজেলা",
-          casualties: 697
+          "id": "cumilla-beltoli-killing-field",
+          "name": "Beltoli Killing Field",
+          "nameBn": "বেলতলি বধ্যভূমি",
+          "location": "Slightly south of Laksam Sadar",
+          "locationBn": "লাকসাম সদর থেকে একটু দক্ষিণে",
+          "adm3Pcode": "BGD.002.005.011",
+          "upazila": "Laksam",
+          "upazilaBn": "লাকসাম",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.23626,
+            "lng": 91.11983
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Food Office Killing Field",
-          nameBn: "ফুড অফিস বধ্যভূমি",
-          location: "Kurigram town",
-          locationBn: "কুড়িগ্রাম শহর"
+          "id": "cumilla-dhananjoys-khondokar-house",
+          "name": "Dhananjoy's Khondokar House",
+          "nameBn": "ধনাঞ্জয়ের খন্দকার বাড়ি",
+          "location": "Amratoli Union",
+          "locationBn": "আমড়াতলি ইউনিয়ন",
+          "adm3Pcode": "BGD.002.005.010",
+          "upazila": "Adarsha Sadar",
+          "upazilaBn": "কুমিল্লা আদর্শ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.47946,
+            "lng": 91.11822
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Riverview High School",
-          nameBn: "রিভারভিউ হাইস্কুল বধ্যভূমি",
-          location: "Kurigram town",
-          locationBn: "কুড়িগ্রাম শহর"
+          "id": "cumilla-mudaffarganj-nagaripara",
+          "name": "Mudaffarganj Nagaripara",
+          "nameBn": "মুদাফফরগঞ্জের নগরীপাড়",
+          "location": "Laksam Thana",
+          "locationBn": "লাকসাম থানা",
+          "adm3Pcode": "BGD.002.005.011",
+          "upazila": "Laksam",
+          "upazilaBn": "লাকসাম",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.264794,
+            "lng": 91.080743
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "CO Office Killing Field",
-          nameBn: "সিও অফিস বধ্যভূমি",
-          location: "Bhurungamari",
-          locationBn: "ভুরুঙ্গামারী"
+          "id": "cumilla-homna-killing-field",
+          "name": "Homna Killing Field",
+          "nameBn": "হোমনার বধ্যভূমি",
+          "location": "A pond west of Homna-Srimati Road",
+          "locationBn": "হোমনা-শ্রীমতি সড়কের পশ্চিমে একটি পুকুর",
+          "adm3Pcode": "BGD.002.005.009",
+          "upazila": "Homna",
+          "upazilaBn": "হোমনা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.68247,
+            "lng": 90.7801
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Judge Court Pond",
-          nameBn: "জজ কোর্ট পুকুর বধ্যভূমি",
-          location: "In front of Kurigram Judge Court",
-          locationBn: "কুড়িগ্রাম জজকোর্টের সামনে"
+          "id": "cumilla-rasulpur-dishabondor-killing-field",
+          "name": "Rasulpur & Dishabondor Killing Field",
+          "nameBn": "রসুলপুর ও দিশাবন্দের বধ্যভূমি",
+          "location": "Beside the railway line",
+          "locationBn": "রেল লাইনের পাশে",
+          "adm3Pcode": "BGD.002.005.010",
+          "upazila": "Adarsha Sadar",
+          "upazilaBn": "কুমিল্লা আদর্শ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.516586,
+            "lng": 91.165818
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Dakbangla Mass Grave",
-          nameBn: "ডাকবাংলো গণকবর",
-          location: "Ulipur",
-          locationBn: "উলিপুর"
+          "id": "cumilla-haratoli-mass-grave",
+          "name": "Haratoli Mass Grave",
+          "nameBn": "হাড়াতলি গণকবর",
+          "location": "Laksam Thana",
+          "locationBn": "লাকসাম থানা",
+          "adm3Pcode": "BGD.002.005.011",
+          "upazila": "Laksam",
+          "upazilaBn": "লাকসাম",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.23626,
+            "lng": 91.11983
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
         },
         {
-          name: "Mondoler Hat Killing Field",
-          nameBn: "মণ্ডলের হাট বধ্যভূমি",
-          location: "Ulipur",
-          locationBn: "উলিপুর"
-        },
-        {
-          name: "Char Berubari Killing Field",
-          nameBn: "চর বেরুবাড়ি বধ্যভূমি",
-          location: "Nageshwari",
-          locationBn: "নাগেশ্বরী"
-        },
-        {
-          name: "Nageshwari Thana School",
-          nameBn: "নাগেশ্বরী থানা স্কুল",
-          location: "Nageshwari",
-          locationBn: "নাগেশ্বরী"
-        },
-        {
-          name: "Kodalkathi Killing Field",
-          nameBn: "কোদালকাঠি বধ্যভূমি",
-          location: "Rajibpur, island in Brahmaputra River",
-          locationBn: "রাজিবপুর, ব্রহ্মপুত্র নদের দ্বীপ"
-        },
-        {
-          name: "Kathalbari Killing Field",
-          nameBn: "কাঁঠালবাড়ী বধ্যভূমি",
-          location: "8 km from Kurigram town",
-          locationBn: "কুড়িগ্রাম শহর থেকে ৮ কিমি দূরে"
-        },
-        {
-          name: "Chilmari Balabari",
-          nameBn: "চিলমারী বালাবাড়ি",
-          location: "Chilmari",
-          locationBn: "চিলমারী"
-        },
-        {
-          name: "Belgacha Killing Field",
-          nameBn: "বেলগাছা বধ্যভূমি",
-          location: "Kurigram Sadar, Dactorpara",
-          locationBn: "কুড়িগ্রাম সদর, ডাক্তারপাড়া"
-        },
-        {
-          name: "Rajarhat Thatmari",
-          nameBn: "রাজারহাট ঠাটমারী",
-          location: "Rajarhat",
-          locationBn: "রাজারহাট"
+          "id": "cumilla-betiyara-mass-grave",
+          "name": "Betiyara Mass Grave",
+          "nameBn": "বেতিয়ারা গণকবর",
+          "location": "Chauddagram, beside Dhaka-Chattogram Highway",
+          "locationBn": "চৌদ্দগ্রাম, ঢাকা-চট্টগ্রাম মহাসড়কের পাশে",
+          "adm3Pcode": "BGD.002.005.005",
+          "upazila": "Chauddagram",
+          "upazilaBn": "চৌদ্দগ্রাম",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.114263,
+            "lng": 91.336386
+          },
+          "precision": "exact",
+          "category": "mass_grave"
         }
       ]
     },
     {
-      id: 5,
-      name: "Kushtia",
-      nameBn: "কুষ্টিয়া",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 7,
-      sites: [
+      "id": 5,
+      "adm2Pcode": "BGD.004.006",
+      "bbsCode": "BD4050",
+      "adm1Pcode": "BGD.004",
+      "name": "Kushtia",
+      "nameBn": "কুষ্টিয়া",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 88.93354,
+        "lat": 24.00782
+      },
+      "siteCount": 7,
+      "sites": [
         {
-          name: "Police Line Killing Field",
-          nameBn: "পুলিশলাইন বধ্যভূমি",
-          location: "Kushtia Police Line area",
-          locationBn: "কুষ্টিয়া পুলিশ লাইন এলাকা"
+          "id": "kushtia-police-line-killing-field",
+          "name": "Police Line Killing Field",
+          "nameBn": "পুলিশলাইন বধ্যভূমি",
+          "location": "Kushtia Police Line area",
+          "locationBn": "কুষ্টিয়া পুলিশ লাইন এলাকা",
+          "adm3Pcode": "BGD.004.006.005",
+          "upazila": "Kushtia Sadar",
+          "upazilaBn": "কুষ্টিয়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.77317,
+            "lng": 89.06137
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Roxy Cinema Alley",
-          nameBn: "রক্সি সিনেমা গলি",
-          location: "Kushtia town",
-          locationBn: "কুষ্টিয়া শহর"
+          "id": "kushtia-roxy-cinema-alley",
+          "name": "Roxy Cinema Alley",
+          "nameBn": "রক্সি সিনেমা গলি",
+          "location": "Kushtia town",
+          "locationBn": "কুষ্টিয়া শহর",
+          "adm3Pcode": "BGD.004.006.005",
+          "upazila": "Kushtia Sadar",
+          "upazilaBn": "কুষ্টিয়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.77317,
+            "lng": 89.06137
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Gorai River Char",
-          nameBn: "গড়াই নদীর চর",
-          location: "Sandbar on the banks of Gorai River",
-          locationBn: "গড়াই নদীর তীরে বালুচর"
+          "id": "kushtia-gorai-river-char",
+          "name": "Gorai River Char",
+          "nameBn": "গড়াই নদীর চর",
+          "location": "Sandbar on the banks of Gorai River",
+          "locationBn": "গড়াই নদীর তীরে বালুচর",
+          "adm3Pcode": "BGD.004.006.005",
+          "upazila": "Kushtia Sadar",
+          "upazilaBn": "কুষ্টিয়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.77317,
+            "lng": 89.06137
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Housing Estate Killing Field",
-          nameBn: "হাউজিং এস্টেট বধ্যভূমি",
-          location: "Kushtia Housing Colony area",
-          locationBn: "কুষ্টিয়া হাউজিং কলোনি এলাকা"
+          "id": "kushtia-housing-estate-killing-field",
+          "name": "Housing Estate Killing Field",
+          "nameBn": "হাউজিং এস্টেট বধ্যভূমি",
+          "location": "Kushtia Housing Colony area",
+          "locationBn": "কুষ্টিয়া হাউজিং কলোনি এলাকা",
+          "adm3Pcode": "BGD.004.006.005",
+          "upazila": "Kushtia Sadar",
+          "upazilaBn": "কুষ্টিয়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.897247,
+            "lng": 89.136359
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Station Road Warehouse",
-          nameBn: "স্টেশন রোড মালগুদাম",
-          location: "Warehouse No. 1 area",
-          locationBn: "১ নং মালগুদাম এলাকা"
+          "id": "kushtia-station-road-warehouse",
+          "name": "Station Road Warehouse",
+          "nameBn": "স্টেশন রোড মালগুদাম",
+          "location": "Warehouse No. 1 area",
+          "locationBn": "১ নং মালগুদাম এলাকা",
+          "adm3Pcode": "BGD.004.006.005",
+          "upazila": "Kushtia Sadar",
+          "upazilaBn": "কুষ্টিয়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.77317,
+            "lng": 89.06137
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Mahashashan Killing Field",
-          nameBn: "মহাশ্মশান বধ্যভূমি",
-          location: "Kushtia cremation ground area",
-          locationBn: "কুষ্টিয়া মহাশ্মশান এলাকা"
+          "id": "kushtia-mahashashan-killing-field",
+          "name": "Mahashashan Killing Field",
+          "nameBn": "মহাশ্মশান বধ্যভূমি",
+          "location": "Kushtia cremation ground area",
+          "locationBn": "কুষ্টিয়া মহাশ্মশান এলাকা",
+          "adm3Pcode": "BGD.004.006.005",
+          "upazila": "Kushtia Sadar",
+          "upazilaBn": "কুষ্টিয়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.77317,
+            "lng": 89.06137
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Jewel Aluminum Factory",
-          nameBn: "জুয়েল অ্যালুমিনিয়াম ফ্যাক্টরি",
-          location: "Under a tamarind tree",
-          locationBn: "একটি তেঁতুল গাছের নিচে"
+          "id": "kushtia-jewel-aluminum-factory",
+          "name": "Jewel Aluminum Factory",
+          "nameBn": "জুয়েল অ্যালুমিনিয়াম ফ্যাক্টরি",
+          "location": "Under a tamarind tree",
+          "locationBn": "একটি তেঁতুল গাছের নিচে",
+          "adm3Pcode": "BGD.004.006.005",
+          "upazila": "Kushtia Sadar",
+          "upazilaBn": "কুষ্টিয়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.77317,
+            "lng": 89.06137
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 6,
-      name: "Khagrachari",
-      nameBn: "খাগড়াছড়ি",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 1,
-      sites: [
+      "id": 6,
+      "adm2Pcode": "BGD.002.008",
+      "bbsCode": "BD2046",
+      "adm1Pcode": "BGD.002",
+      "name": "Khagrachhari",
+      "nameBn": "খাগড়াছড়ি",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 91.96554,
+        "lat": 23.24577
+      },
+      "siteCount": 1,
+      "sites": [
         {
-          name: "Telang Tanga Killing Field",
-          nameBn: "তেলাং তাঙ্গা বধ্যভূমি",
-          location: "Mahalchari upazila",
-          locationBn: "মহালছড়ি উপজেলা"
+          "id": "khagrachhari-telang-tanga-killing-field",
+          "name": "Telang Tanga Killing Field",
+          "nameBn": "তেলাং তাঙ্গা বধ্যভূমি",
+          "location": "Mahalchari upazila",
+          "locationBn": "মহালছড়ি উপজেলা",
+          "adm3Pcode": "BGD.002.008.005",
+          "upazila": "Mahalchhari",
+          "upazilaBn": "মহালছড়ি",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.93601,
+            "lng": 92.02941
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 7,
-      name: "Khulna",
-      nameBn: "খুলনা",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 15,
-      sites: [
+      "id": 7,
+      "adm2Pcode": "BGD.004.005",
+      "bbsCode": "BD4047",
+      "adm1Pcode": "BGD.004",
+      "name": "Khulna",
+      "nameBn": "খুলনা",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 89.47955,
+        "lat": 22.79813
+      },
+      "siteCount": 15,
+      "sites": [
         {
-          name: "Railway Station Killing Field",
-          nameBn: "রেলস্টেশন বধ্যভূমি",
-          location: "Center of Khulna city, Station area",
-          locationBn: "খুলনা শহরের কেন্দ্রস্থল, স্টেশন এলাকা"
+          "id": "khulna-railway-station-killing-field",
+          "name": "Railway Station Killing Field",
+          "nameBn": "রেলস্টেশন বধ্যভূমি",
+          "location": "Center of Khulna city, Station area",
+          "locationBn": "খুলনা শহরের কেন্দ্রস্থল, স্টেশন এলাকা",
+          "adm3Pcode": "BGD.004.005.010",
+          "upazila": "Khulna City Corporation",
+          "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.821694,
+            "lng": 89.5564
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Rail Colony Pond",
-          nameBn: "রেল কলোনি ডোবা",
-          location: "Pond adjacent to Rail Colony",
-          locationBn: "রেল কলোনি সংলগ্ন ডোবা"
+          "id": "khulna-rail-colony-pond",
+          "name": "Rail Colony Pond",
+          "nameBn": "রেল কলোনি ডোবা",
+          "location": "Pond adjacent to Rail Colony",
+          "locationBn": "রেল কলোনি সংলগ্ন ডোবা",
+          "adm3Pcode": "BGD.004.005.010",
+          "upazila": "Khulna City Corporation",
+          "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.84905,
+            "lng": 89.53413
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Forest Ghat Killing Field",
-          nameBn: "ফরেস্ট ঘাট বধ্যভূমি",
-          location: "Behind Judge Court, on banks of Bhairab River",
-          locationBn: "জজকোর্টের পিছনে ভৈরব নদীর তীরে"
+          "id": "khulna-forest-ghat-killing-field",
+          "name": "Forest Ghat Killing Field",
+          "nameBn": "ফরেস্ট ঘাট বধ্যভূমি",
+          "location": "Behind Judge Court, on banks of Bhairab River",
+          "locationBn": "জজকোর্টের পিছনে ভৈরব নদীর তীরে",
+          "adm3Pcode": "BGD.004.005.010",
+          "upazila": "Khulna City Corporation",
+          "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.814623,
+            "lng": 89.570418
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Gallamari Killing Field",
-          nameBn: "গল্লামারি বধ্যভূমি",
-          location: "Adjacent to Khulna University, main city killing field",
-          locationBn: "খুলনা বিশ্ববিদ্যালয় সংলগ্ন, শহরের প্রধান বধ্যভূমি"
+          "id": "khulna-gallamari-killing-field",
+          "name": "Gallamari Killing Field",
+          "nameBn": "গল্লামারি বধ্যভূমি",
+          "location": "Adjacent to Khulna University, main city killing field",
+          "locationBn": "খুলনা বিশ্ববিদ্যালয় সংলগ্ন, শহরের প্রধান বধ্যভূমি",
+          "adm3Pcode": "BGD.004.005.010",
+          "upazila": "Khulna City Corporation",
+          "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.800395,
+            "lng": 89.541152
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Custom Ghat Killing Field",
-          nameBn: "কাষ্টমঘাট বধ্যভূমি",
-          location: "Banks of Rupsha River",
-          locationBn: "রূপসা নদীর তীরে"
+          "id": "khulna-custom-ghat-killing-field",
+          "name": "Custom Ghat Killing Field",
+          "nameBn": "কাষ্টমঘাট বধ্যভূমি",
+          "location": "Banks of Rupsha River",
+          "locationBn": "রূপসা নদীর তীরে",
+          "adm3Pcode": "BGD.004.005.010",
+          "upazila": "Khulna City Corporation",
+          "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.84905,
+            "lng": 89.53413
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Crescent Jute Mill",
-          nameBn: "ক্রিসেন্ট জুট মিল",
-          location: "Khalishpur, banks of Bhairab River",
-          locationBn: "খালিশপুর, ভৈরব নদীর তীরে"
+          "id": "khulna-crescent-jute-mill",
+          "name": "Crescent Jute Mill",
+          "nameBn": "ক্রিসেন্ট জুট মিল",
+          "location": "Khalishpur, banks of Bhairab River",
+          "locationBn": "খালিশপুর, ভৈরব নদীর তীরে",
+          "adm3Pcode": "BGD.004.005.010",
+          "upazila": "Khulna City Corporation",
+          "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.866285,
+            "lng": 89.547161
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Kantapur Killing Field",
-          nameBn: "কান্তপুর বধ্যভূমি",
-          location: "Kantapur village, Rupsha upazila",
-          locationBn: "রূপসা উপজেলার কান্তপুর গ্রাম"
+          "id": "khulna-kantapur-killing-field",
+          "name": "Kantapur Killing Field",
+          "nameBn": "কান্তপুর বধ্যভূমি",
+          "location": "Kantapur village, Rupsha upazila",
+          "locationBn": "রূপসা উপজেলার কান্তপুর গ্রাম",
+          "adm3Pcode": "BGD.004.005.008",
+          "upazila": "Rupsa",
+          "upazilaBn": "রূপসা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.81903,
+            "lng": 89.60782
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Charerhat Killing Field",
-          nameBn: "চরেরহাট বধ্যভূমি",
-          location: "Daultpur, banks of Bhairab River",
-          locationBn: "দৌলতপুর, ভৈরব নদীর তীরে"
+          "id": "khulna-charerhat-killing-field",
+          "name": "Charerhat Killing Field",
+          "nameBn": "চরেরহাট বধ্যভূমি",
+          "location": "Daulatpur, banks of Bhairab River",
+          "locationBn": "দৌলতপুর, ভৈরব নদীর তীরে",
+          "adm3Pcode": "BGD.004.005.010",
+          "upazila": "Khulna City Corporation",
+          "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.85009,
+            "lng": 89.546262
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Platinum Jute Mill",
-          nameBn: "প্লাটিনাম জুট মিল",
-          location: "Bodies burned inside boilers",
-          locationBn: "বয়লারের ভেতরে পুড়িয়ে হত্যা করা হতো"
+          "id": "khulna-platinum-jute-mill",
+          "name": "Platinum Jute Mill",
+          "nameBn": "প্লাটিনাম জুট মিল",
+          "location": "Bodies burned inside boilers",
+          "locationBn": "বয়লারের ভেতরে পুড়িয়ে হত্যা করা হতো",
+          "adm3Pcode": "BGD.004.005.010",
+          "upazila": "Khulna City Corporation",
+          "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.861325,
+            "lng": 89.548023
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Newsprint Mill",
-          nameBn: "নিউজপ্রিন্ট মিল",
-          location: "Khalishpur",
-          locationBn: "খালিশপুর"
+          "id": "khulna-newsprint-mill",
+          "name": "Newsprint Mill",
+          "nameBn": "নিউজপ্রিন্ট মিল",
+          "location": "Khalishpur",
+          "locationBn": "খালিশপুর",
+          "adm3Pcode": "BGD.004.005.010",
+          "upazila": "Khulna City Corporation",
+          "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.84905,
+            "lng": 89.53413
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Chuknagar Massacre",
-          nameBn: "চুকনগর বধ্যভূমি",
-          location: "Dumuria, banks of Bhadra River (largest massacre)",
-          locationBn: "ডুমুরিয়া, ভদ্রা নদীর তীরে (বৃহত্তম গণহত্যা)",
-          casualties: 10000,
-          note: "Considered one of the largest single-day massacres"
+          "id": "khulna-chuknagar-massacre",
+          "name": "Chuknagar Massacre",
+          "nameBn": "চুকনগর বধ্যভূমি",
+          "location": "Dumuria, banks of Bhadra River (largest massacre)",
+          "locationBn": "ডুমুরিয়া, ভদ্রা নদীর তীরে (বৃহত্তম গণহত্যা)",
+          "adm3Pcode": "BGD.004.005.003",
+          "upazila": "Dumuria",
+          "upazilaBn": "ডুমুরিয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.840709,
+            "lng": 89.296211
+          },
+          "precision": "exact",
+          "category": "massacre",
+          "casualties": 10000,
+          "note": "Considered one of the largest single-day massacres"
         },
         {
-          name: "Sholua Bazar Killing Field",
-          nameBn: "শলুয়া বাজার বধ্যভূমি",
-          location: "Dumuria",
-          locationBn: "ডুমুরিয়া"
+          "id": "khulna-sholua-bazar-killing-field",
+          "name": "Sholua Bazar Killing Field",
+          "nameBn": "শলুয়া বাজার বধ্যভূমি",
+          "location": "Dumuria",
+          "locationBn": "ডুমুরিয়া",
+          "adm3Pcode": "BGD.004.005.003",
+          "upazila": "Dumuria",
+          "upazilaBn": "ডুমুরিয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.868069,
+            "lng": 89.479122
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Azgara Killing Field",
-          nameBn: "আজগড়া বধ্যভূমি",
-          location: "Rupsha upazila",
-          locationBn: "রূপসা উপজেলা"
+          "id": "khulna-azgara-killing-field",
+          "name": "Azgara Killing Field",
+          "nameBn": "আজগড়া বধ্যভূমি",
+          "location": "Rupsha upazila",
+          "locationBn": "রূপসা উপজেলা",
+          "adm3Pcode": "BGD.004.005.008",
+          "upazila": "Rupsa",
+          "upazilaBn": "রূপসা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.81903,
+            "lng": 89.60782
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Sener Bazar Killing Field",
-          nameBn: "সেনের বাজার বধ্যভূমি",
-          location: "Rupsha upazila",
-          locationBn: "রূপসা উপজেলা"
+          "id": "khulna-sener-bazar-killing-field",
+          "name": "Sener Bazar Killing Field",
+          "nameBn": "সেনের বাজার বধ্যভূমি",
+          "location": "Rupsha upazila",
+          "locationBn": "রূপসা উপজেলা",
+          "adm3Pcode": "BGD.004.005.008",
+          "upazila": "Rupsa",
+          "upazilaBn": "রূপসা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.821241,
+            "lng": 89.569085
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Paikgacha Killing Field",
-          nameBn: "পাইকগাছা বধ্যভূমি",
-          location: "Paikgacha thana",
-          locationBn: "পাইকগাছা থানা"
+          "id": "khulna-paikgacha-killing-field",
+          "name": "Paikgacha Killing Field",
+          "nameBn": "পাইকগাছা বধ্যভূমি",
+          "location": "Paikgacha thana",
+          "locationBn": "পাইকগাছা থানা",
+          "adm3Pcode": "BGD.004.005.006",
+          "upazila": "Paikgachha",
+          "upazilaBn": "পাইকগাছা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.58935,
+            "lng": 89.31897
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 8,
-      name: "Gazipur",
-      nameBn: "গাজীপুর",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 7,
-      sites: [
+      "id": 8,
+      "adm2Pcode": "BGD.007.002",
+      "bbsCode": "BD5532",
+      "adm1Pcode": "BGD.007",
+      "name": "Gaibandha",
+      "nameBn": "গাইবান্ধা",
+      "division": "Rangpur",
+      "divisionBn": "রংপুর",
+      "centroid": {
+        "lng": 89.53137,
+        "lat": 25.30649
+      },
+      "siteCount": 4,
+      "sites": [
         {
-          name: "Tongi Killing Field",
-          nameBn: "টঙ্গী বধ্যভূমি",
-          location: "Tongi BSCIC area and Shaheed Smriti School",
-          locationBn: "টঙ্গী বিসিক এলাকা ও শহীদ স্মৃতি স্কুল"
+          "id": "gaibandha-stadium-killing-field",
+          "name": "Stadium Killing Field",
+          "nameBn": "স্টেডিয়াম বধ্যভূমি",
+          "location": "Gaibandha Shah Abdul Hamid Stadium",
+          "locationBn": "গাইবান্ধা শাহ আব্দুল হামিদ স্টেডিয়াম",
+          "adm3Pcode": "BGD.007.002.002",
+          "upazila": "Gaibandha Sadar",
+          "upazilaBn": "গাইবান্ধা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.324551,
+            "lng": 89.544166
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Arichpur Killing Field",
-          nameBn: "অারিচপুর বধ্যভূমি",
-          location: "Tongi",
-          locationBn: "টঙ্গী"
+          "id": "gaibandha-saghata-sujalpur",
+          "name": "Saghata Sujalpur",
+          "nameBn": "সাঘাটা সুজালপুর",
+          "location": "Saghata",
+          "locationBn": "সাঘাটা",
+          "adm3Pcode": "BGD.007.002.006",
+          "upazila": "Saghata",
+          "upazilaBn": "সাঘাটা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.11736,
+            "lng": 89.57392
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Sripur Killing Field",
-          nameBn: "শ্রীপুর বধ্যভূমি",
-          location: "Sripur University College field and Satkhaamir",
-          locationBn: "শ্রীপুর বিশ্ববিদ্যালয় কলেজ মাঠ ও সাতখামাইর"
+          "id": "gaibandha-kamarjani-killing-field",
+          "name": "Kamarjani Killing Field",
+          "nameBn": "কামারজানি বধ্যভূমি",
+          "location": "Banks of Brahmaputra River",
+          "locationBn": "ব্রহ্মপুত্র নদের তীরে",
+          "adm3Pcode": "BGD.007.002.002",
+          "upazila": "Gaibandha Sadar",
+          "upazilaBn": "গাইবান্ধা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.364973,
+            "lng": 89.650038
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Isarkandi Mass Grave",
-          nameBn: "ইছরকান্দি গণকবর",
-          location: "Gazipur Sadar",
-          locationBn: "গাজীপুর সদর"
-        },
-        {
-          name: "Joydebpur Rajbari",
-          nameBn: "জয়দেবপুর রাজবাড়ি",
-          location: "Ponds and wells of Bhawal Rajbari",
-          locationBn: "ভাওয়াল রাজবাড়ির পুকুর ও কুয়া"
-        },
-        {
-          name: "Kaliganj Killing Field",
-          nameBn: "কালীগঞ্জ বধ্যভূমি",
-          location: "National Jute Mill area",
-          locationBn: "ন্যাশনাল জুট মিল এলাকা"
-        },
-        {
-          name: "Kapasia Killing Field",
-          nameBn: "কাপাসিয়া বধ্যভূমি",
-          location: "Dashpara in Barun village",
-          locationBn: "বরুণ গ্রামের দাসপাড়া"
+          "id": "gaibandha-gobindaganj-katakhali",
+          "name": "Gobindaganj Katakhali",
+          "nameBn": "গোবিন্দগঞ্জ কাটাখালি",
+          "location": "Under Katakhali Bridge",
+          "locationBn": "কাটাখালি সেতুর নিচে",
+          "adm3Pcode": "BGD.007.002.003",
+          "upazila": "Gobindaganj",
+          "upazilaBn": "গোবিন্দগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.174184,
+            "lng": 89.389486
+          },
+          "precision": "locality",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 9,
-      name: "Gaibandha",
-      nameBn: "গাইবান্ধা",
-      division: "Rangpur",
-      divisionBn: "রংপুর",
-      siteCount: 4,
-      sites: [
+      "id": 9,
+      "adm2Pcode": "BGD.003.003",
+      "bbsCode": "BD3033",
+      "adm1Pcode": "BGD.003",
+      "name": "Gazipur",
+      "nameBn": "গাজীপুর",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 90.45452,
+        "lat": 24.10465
+      },
+      "siteCount": 7,
+      "sites": [
         {
-          name: "Stadium Killing Field",
-          nameBn: "স্টেডিয়াম বধ্যভূমি",
-          location: "Gaibandha Shah Abdul Hamid Stadium",
-          locationBn: "গাইবান্ধা শাহ আব্দুল হামিদ স্টেডিয়াম"
+          "id": "gazipur-tongi-killing-field",
+          "name": "Tongi Killing Field",
+          "nameBn": "টঙ্গী বধ্যভূমি",
+          "location": "Tongi BSCIC area and Shaheed Smriti School",
+          "locationBn": "টঙ্গী বিসিক এলাকা ও শহীদ স্মৃতি স্কুল",
+          "adm3Pcode": "BGD.003.003.006",
+          "upazila": "Gazipur City Corporation",
+          "upazilaBn": "গাজীপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.978827,
+            "lng": 90.380232
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Saghata Sujalpur",
-          nameBn: "সাঘাটা সুজালপুর",
-          location: "Saghata",
-          locationBn: "সাঘাটা"
+          "id": "gazipur-arichpur-killing-field",
+          "name": "Arichpur Killing Field",
+          "nameBn": "আরিচপুর বধ্যভূমি",
+          "location": "Tongi",
+          "locationBn": "টঙ্গী",
+          "adm3Pcode": "BGD.003.003.006",
+          "upazila": "Gazipur City Corporation",
+          "upazilaBn": "গাজীপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.888507,
+            "lng": 90.405415
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Kamarjani Killing Field",
-          nameBn: "কামারজানি বধ্যভূমি",
-          location: "Banks of Brahmaputra River",
-          locationBn: "ব্রহ্মপুত্র নদের তীরে"
+          "id": "gazipur-sripur-killing-field",
+          "name": "Sripur Killing Field",
+          "nameBn": "শ্রীপুর বধ্যভূমি",
+          "location": "Sripur University College field and Satkhaamir",
+          "locationBn": "শ্রীপুর বিশ্ববিদ্যালয় কলেজ মাঠ ও সাতখামাইর",
+          "adm3Pcode": "BGD.003.003.005",
+          "upazila": "Sreepur",
+          "upazilaBn": "শ্রীপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.19888,
+            "lng": 90.4782
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Gobindaganj Katakhali",
-          nameBn: "গোবিন্দগঞ্জ কাটাখালি",
-          location: "Under Katakhali Bridge",
-          locationBn: "কাটাখালি সেতুর নিচে"
+          "id": "gazipur-isarkandi-mass-grave",
+          "name": "Isarkandi Mass Grave",
+          "nameBn": "ইছরকান্দি গণকবর",
+          "location": "Gazipur Sadar",
+          "locationBn": "গাজীপুর সদর",
+          "adm3Pcode": "BGD.003.003.006",
+          "upazila": "Gazipur City Corporation",
+          "upazilaBn": "গাজীপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.00101,
+            "lng": 90.38188
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
+        },
+        {
+          "id": "gazipur-joydebpur-rajbari",
+          "name": "Joydebpur Rajbari",
+          "nameBn": "জয়দেবপুর রাজবাড়ি",
+          "location": "Ponds and wells of Bhawal Rajbari",
+          "locationBn": "ভাওয়াল রাজবাড়ির পুকুর ও কুয়া",
+          "adm3Pcode": "BGD.003.003.006",
+          "upazila": "Gazipur City Corporation",
+          "upazilaBn": "গাজীপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.001111,
+            "lng": 90.424722
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "gazipur-kaliganj-killing-field",
+          "name": "Kaliganj Killing Field",
+          "nameBn": "কালীগঞ্জ বধ্যভূমি",
+          "location": "National Jute Mill area",
+          "locationBn": "ন্যাশনাল জুট মিল এলাকা",
+          "adm3Pcode": "BGD.003.003.003",
+          "upazila": "Kaliganj",
+          "upazilaBn": "কালীগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.92151,
+            "lng": 90.56522
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "gazipur-kapasia-killing-field",
+          "name": "Kapasia Killing Field",
+          "nameBn": "কাপাসিয়া বধ্যভূমি",
+          "location": "Dashpara in Barun village",
+          "locationBn": "বরুণ গ্রামের দাসপাড়া",
+          "adm3Pcode": "BGD.003.003.004",
+          "upazila": "Kapasia",
+          "upazilaBn": "কাপাসিয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.11192,
+            "lng": 90.5663
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 10,
-      name: "Gopalganj",
-      nameBn: "গোপালগঞ্জ",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 4,
-      sites: [
+      "id": 10,
+      "adm2Pcode": "BGD.003.004",
+      "bbsCode": "BD3035",
+      "adm1Pcode": "BGD.003",
+      "name": "Gopalganj",
+      "nameBn": "গোপালগঞ্জ",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 89.92659,
+        "lat": 22.99938
+      },
+      "siteCount": 4,
+      "sites": [
         {
-          name: "Joy Bangla Pond",
-          nameBn: "জয় বাংলা পুকুর",
-          location: "Adjacent to Upazila Parishad, Mini Cantonment",
-          locationBn: "উপজেলা পরিষদ সংলগ্ন মিনি ক্যান্টনমেন্ট"
+          "id": "gopalganj-joy-bangla-pond",
+          "name": "Joy Bangla Pond",
+          "nameBn": "জয় বাংলা পুকুর",
+          "location": "Adjacent to Upazila Parishad, Mini Cantonment",
+          "locationBn": "উপজেলা পরিষদ সংলগ্ন মিনি ক্যান্টনমেন্ট",
+          "adm3Pcode": "BGD.003.004.001",
+          "upazila": "Gopalganj Sadar",
+          "upazilaBn": "গোপালগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.965546,
+            "lng": 89.8165
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Bhatiapara Mass Grave",
-          nameBn: "ভাটিয়াপাড়া গণকবর",
-          location: "Kashiani upazila",
-          locationBn: "কাশিয়ানী উপজেলা"
+          "id": "gopalganj-bhatiapara-mass-grave",
+          "name": "Bhatiapara Mass Grave",
+          "nameBn": "ভাটিয়াপাড়া গণকবর",
+          "location": "Kashiani upazila",
+          "locationBn": "কাশিয়ানী উপজেলা",
+          "adm3Pcode": "BGD.003.004.002",
+          "upazila": "Kashiani",
+          "upazilaBn": "কাশিয়ানী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.21353,
+            "lng": 89.710106
+          },
+          "precision": "locality",
+          "category": "mass_grave"
         },
         {
-          name: "Bonbari Killing Field",
-          nameBn: "বনবাড়ি বধ্যভূমি",
-          location: "Muksudpur",
-          locationBn: "মুকসুদপুর"
+          "id": "gopalganj-bonbari-killing-field",
+          "name": "Bonbari Killing Field",
+          "nameBn": "বনবাড়ি বধ্যভূমি",
+          "location": "Muksudpur",
+          "locationBn": "মুকসুদপুর",
+          "adm3Pcode": "BGD.003.004.004",
+          "upazila": "Muksudpur",
+          "upazilaBn": "মুকসুদপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.31469,
+            "lng": 89.86968
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Kolabari Killing Field",
-          nameBn: "কলাবাড়ি বধ্যভূমি",
-          location: "Kotalipara",
-          locationBn: "কোটালীপাড়া"
+          "id": "gopalganj-kolabari-killing-field",
+          "name": "Kolabari Killing Field",
+          "nameBn": "কলাবাড়ি বধ্যভূমি",
+          "location": "Kotalipara",
+          "locationBn": "কোটালীপাড়া",
+          "adm3Pcode": "BGD.003.004.003",
+          "upazila": "Kotalipara",
+          "upazilaBn": "কোটালীপাড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.99201,
+            "lng": 90.00035
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 11,
-      name: "Chattogram",
-      nameBn: "চট্টগ্রাম",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 23,
-      sites: [
+      "id": 11,
+      "adm2Pcode": "BGD.002.004",
+      "bbsCode": "BD2015",
+      "adm1Pcode": "BGD.002",
+      "name": "Chattogram",
+      "nameBn": "চট্টগ্রাম",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 91.97134,
+        "lat": 22.29865
+      },
+      "siteCount": 23,
+      "sites": [
         {
-          name: "Pahartali Killing Field",
-          nameBn: "পাহাড়তলী বধ্যভূমি",
-          location: "Wireless Colony and Punjabi Line",
-          locationBn: "ওয়্যারলেস কলোনি ও পাঞ্জাবি লাইন"
+          "id": "chattogram-pahartali-killing-field",
+          "name": "Pahartali Killing Field",
+          "nameBn": "পাহাড়তলী বধ্যভূমি",
+          "location": "Wireless Colony and Punjabi Line",
+          "locationBn": "ওয়্যারলেস কলোনি ও পাঞ্জাবি লাইন",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.375794,
+            "lng": 91.785793
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Ambagan Killing Field",
-          nameBn: "আমবাগান বধ্যভূমি",
-          location: "Pahartali",
-          locationBn: "পাহাড়তলী"
+          "id": "chattogram-ambagan-killing-field",
+          "name": "Ambagan Killing Field",
+          "nameBn": "আমবাগান বধ্যভূমি",
+          "location": "Pahartali",
+          "locationBn": "পাহাড়তলী",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.355335,
+            "lng": 91.799773
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Foy's Lake Killing Field",
-          nameBn: "ফয়জ লেক বধ্যভূমি",
-          location: "Remote areas of Foy's Lake",
-          locationBn: "ফয়জ লেকের নির্জন এলাকা"
+          "id": "chattogram-foys-lake-killing-field",
+          "name": "Foy's Lake Killing Field",
+          "nameBn": "ফয়জ লেক বধ্যভূমি",
+          "location": "Remote areas of Foy's Lake",
+          "locationBn": "ফয়জ লেকের নির্জন এলাকা",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.373526,
+            "lng": 91.787963
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Shershah Colony",
-          nameBn: "শেরশাহ কলোনি",
-          location: "Bayezid Bostami area",
-          locationBn: "বায়েজিদ বোস্তামী এলাকা"
+          "id": "chattogram-shershah-colony",
+          "name": "Shershah Colony",
+          "nameBn": "শেরশাহ কলোনি",
+          "location": "Bayezid Bostami area",
+          "locationBn": "বায়েজিদ বোস্তামী এলাকা",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.383324,
+            "lng": 91.814252
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Chandgao Killing Field",
-          nameBn: "চাঁদগাও বধ্যভূমি",
-          location: "Chandgao area",
-          locationBn: "চাঁদগাও এলাকা"
+          "id": "chattogram-chandgaon-killing-field",
+          "name": "Chandgaon Killing Field",
+          "nameBn": "চাঁদগাও বধ্যভূমি",
+          "location": "Chandgaon area",
+          "locationBn": "চাঁদগাও এলাকা",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.378659,
+            "lng": 91.846789
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Lalkhan Bazar",
-          nameBn: "লালখান বাজার",
-          location: "Lalkhan Bazar area",
-          locationBn: "লালখান বাজার এলাকা"
+          "id": "chattogram-lalkhan-bazar",
+          "name": "Lalkhan Bazar",
+          "nameBn": "লালখান বাজার",
+          "location": "Lalkhan Bazar area",
+          "locationBn": "লালখান বাজার এলাকা",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.351258,
+            "lng": 91.821404
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Halishahar Killing Field",
-          nameBn: "হালিশহর বধ্যভূমি",
-          location: "Nathpara, Halishahar",
-          locationBn: "নাথপাড়া, হালিশহর"
+          "id": "chattogram-halishahar-killing-field",
+          "name": "Halishahar Killing Field",
+          "nameBn": "হালিশহর বধ্যভূমি",
+          "location": "Nathpara, Halishahar",
+          "locationBn": "নাথপাড়া, হালিশহর",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.337635,
+            "lng": 91.782474
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Kalurghat Killing Field",
-          nameBn: "কালুরঘাট বধ্যভূমি",
-          location: "Kalurghat Bridge and surroundings",
-          locationBn: "কালুরঘাট সেতু ও আশপাশ"
+          "id": "chattogram-kalurghat-killing-field",
+          "name": "Kalurghat Killing Field",
+          "nameBn": "কালুরঘাট বধ্যভূমি",
+          "location": "Kalurghat Bridge and surroundings",
+          "locationBn": "কালুরঘাট সেতু ও আশপাশ",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.396,
+            "lng": 91.8845
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Circuit House Killing Field",
-          nameBn: "সার্কিট হাউজ বধ্যভূমি",
-          location: "Chattogram Circuit House",
-          locationBn: "চট্টগ্রাম সার্কিট হাউজ"
+          "id": "chattogram-circuit-house-killing-field",
+          "name": "Circuit House Killing Field",
+          "nameBn": "সার্কিট হাউজ বধ্যভূমি",
+          "location": "Chattogram Circuit House",
+          "locationBn": "চট্টগ্রাম সার্কিট হাউজ",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.348617,
+            "lng": 91.824632
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Mirsarai Killing Field",
-          nameBn: "মিরশরাই বধ্যভূমি",
-          location: "Various locations in Mirsarai",
-          locationBn: "মিরশরাইয়ের বিভিন্ন স্থান"
+          "id": "chattogram-mirsarai-killing-field",
+          "name": "Mirsarai Killing Field",
+          "nameBn": "মিরশরাই বধ্যভূমি",
+          "location": "Various locations in Mirsarai",
+          "locationBn": "মিরশরাইয়ের বিভিন্ন স্থান",
+          "adm3Pcode": "BGD.002.004.009",
+          "upazila": "Mirsarai",
+          "upazilaBn": "মীরসরাই",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.89367,
+            "lng": 91.53447
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Sitakunda Hill",
-          nameBn: "সীতাকুণ্ড পাহাড়",
-          location: "Chandranath Hill area",
-          locationBn: "চন্দ্রনাথ পাহাড় এলাকা"
+          "id": "chattogram-sitakunda-hill",
+          "name": "Sitakunda Hill",
+          "nameBn": "সীতাকুণ্ড পাহাড়",
+          "location": "Chandranath Hill area",
+          "locationBn": "চন্দ্রনাথ পাহাড় এলাকা",
+          "adm3Pcode": "BGD.002.004.015",
+          "upazila": "Sitakunda",
+          "upazilaBn": "সীতাকুন্ড",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.6336,
+            "lng": 91.676
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Jhautola Killing Field",
-          nameBn: "ঝাউতলা বধ্যভূমি",
-          location: "Chattogram city",
-          locationBn: "চট্টগ্রাম শহর"
+          "id": "chattogram-jhautola-killing-field",
+          "name": "Jhautola Killing Field",
+          "nameBn": "ঝাউতলা বধ্যভূমি",
+          "location": "Chattogram city",
+          "locationBn": "চট্টগ্রাম শহর",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.364837,
+            "lng": 91.808155
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Nasirabad Killing Field",
-          nameBn: "নাছিরাবাদ বধ্যভূমি",
-          location: "Nasirabad Housing Society",
-          locationBn: "নাছিরাবাদ হাউজিং সোসাইটি"
+          "id": "chattogram-nasirabad-killing-field",
+          "name": "Nasirabad Killing Field",
+          "nameBn": "নাছিরাবাদ বধ্যভূমি",
+          "location": "Nasirabad Housing Society",
+          "locationBn": "নাছিরাবাদ হাউজিং সোসাইটি",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.365478,
+            "lng": 91.824192
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Shibnath Hill",
-          nameBn: "শিবনাথ পাহাড়",
-          location: "Sitakunda",
-          locationBn: "সীতাকুণ্ড"
+          "id": "chattogram-shibnath-hill",
+          "name": "Shibnath Hill",
+          "nameBn": "শিবনাথ পাহাড়",
+          "location": "Sitakunda",
+          "locationBn": "সীতাকুণ্ড",
+          "adm3Pcode": "BGD.002.004.015",
+          "upazila": "Sitakunda",
+          "upazilaBn": "সীতাকুন্ড",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.61804,
+            "lng": 91.65866
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Jorarganj Killing Field",
-          nameBn: "জোরারগঞ্জ বধ্যভূমি",
-          location: "Mirsarai",
-          locationBn: "মিরশরাই"
+          "id": "chattogram-jorarganj-killing-field",
+          "name": "Jorarganj Killing Field",
+          "nameBn": "জোরারগঞ্জ বধ্যভূমি",
+          "location": "Mirsarai",
+          "locationBn": "মিরশরাই",
+          "adm3Pcode": "BGD.002.004.009",
+          "upazila": "Mirsarai",
+          "upazilaBn": "মীরসরাই",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.89367,
+            "lng": 91.53447
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "West Hinguli",
-          nameBn: "পশ্চিম হিঙ্গুলী",
-          location: "Mirsarai",
-          locationBn: "মিরশরাই"
+          "id": "chattogram-west-hinguli",
+          "name": "West Hinguli",
+          "nameBn": "পশ্চিম হিঙ্গুলী",
+          "location": "Mirsarai",
+          "locationBn": "মিরশরাই",
+          "adm3Pcode": "BGD.002.004.009",
+          "upazila": "Mirsarai",
+          "upazilaBn": "মীরসরাই",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.918985,
+            "lng": 91.548131
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Dampara Killing Field",
-          nameBn: "দামপাড়া বধ্যভূমি",
-          location: "Near Garibullah Shah Mazar",
-          locationBn: "গরিবুল্লাহ শাহ মাজারের পাশে"
+          "id": "chattogram-dampara-killing-field",
+          "name": "Dampara Killing Field",
+          "nameBn": "দামপাড়া বধ্যভূমি",
+          "location": "Near Garibullah Shah Mazar",
+          "locationBn": "গরিবুল্লাহ শাহ মাজারের পাশে",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.35224,
+            "lng": 91.822839
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Panchlais Killing Field",
-          nameBn: "পাঁচলাইশ বধ্যভূমি",
-          location: "Near Dumping Depot",
-          locationBn: "ডাম্পিং ডিপোর কাছে"
+          "id": "chattogram-panchlaish-killing-field",
+          "name": "Panchlaish Killing Field",
+          "nameBn": "পাঁচলাইশ বধ্যভূমি",
+          "location": "Near Dumping Depot",
+          "locationBn": "ডাম্পিং ডিপোর কাছে",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.362535,
+            "lng": 91.834356
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Kamantila Killing Field",
-          nameBn: "কামানটিলা বধ্যভূমি",
-          location: "Patenga Airport area",
-          locationBn: "পতেঙ্গা বিমানবন্দর এলাকা"
+          "id": "chattogram-kamantila-killing-field",
+          "name": "Kamantila Killing Field",
+          "nameBn": "কামানটিলা বধ্যভূমি",
+          "location": "Patenga Airport area",
+          "locationBn": "পতেঙ্গা বিমানবন্দর এলাকা",
+          "adm3Pcode": "BGD.002.004.016",
+          "upazila": "Chattogram City Corporation",
+          "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.249649,
+            "lng": 91.825232
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Borpukurpara Mass Grave",
-          nameBn: "বড়পুকুরপাড় গণকবর",
-          location: "Banshkhali",
-          locationBn: "বাঁশখালী"
+          "id": "chattogram-borpukurpara-mass-grave",
+          "name": "Borpukurpara Mass Grave",
+          "nameBn": "বড়পুকুরপাড় গণকবর",
+          "location": "Banshkhali",
+          "locationBn": "বাঁশখালী",
+          "adm3Pcode": "BGD.002.004.002",
+          "upazila": "Banshkhali",
+          "upazilaBn": "বাঁশখালী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.00849,
+            "lng": 91.94783
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
         },
         {
-          name: "Nathpara Killing Field",
-          nameBn: "নাথপাড়া বধ্যভূমি",
-          location: "Banshkhali",
-          locationBn: "বাঁশখালী"
+          "id": "chattogram-nathpara-killing-field",
+          "name": "Nathpara Killing Field",
+          "nameBn": "নাথপাড়া বধ্যভূমি",
+          "location": "Banshkhali",
+          "locationBn": "বাঁশখালী",
+          "adm3Pcode": "BGD.002.004.002",
+          "upazila": "Banshkhali",
+          "upazilaBn": "বাঁশখালী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.00849,
+            "lng": 91.94783
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Shakpura Killing Field",
-          nameBn: "শাকপুরা বধ্যভূমি",
-          location: "Boalkhali",
-          locationBn: "বোয়ালখালী"
+          "id": "chattogram-shakpura-killing-field",
+          "name": "Shakpura Killing Field",
+          "nameBn": "শাকপুরা বধ্যভূমি",
+          "location": "Boalkhali",
+          "locationBn": "বোয়ালখালী",
+          "adm3Pcode": "BGD.002.004.003",
+          "upazila": "Boalkhali",
+          "upazilaBn": "বোয়ালখালী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.355996,
+            "lng": 91.913684
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Unoshottoor Para",
-          nameBn: "ঊনসত্তর পাড়া",
-          location: "Rauzan",
-          locationBn: "রাউজান"
+          "id": "chattogram-unoshottoor-para",
+          "name": "Unoshottoor Para",
+          "nameBn": "ঊনসত্তর পাড়া",
+          "location": "Raozan",
+          "locationBn": "রাউজান",
+          "adm3Pcode": "BGD.002.004.012",
+          "upazila": "Raozan",
+          "upazilaBn": "রাউজান",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.52771,
+            "lng": 91.92076
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 12,
-      name: "Chandpur",
-      nameBn: "চাঁদপুর",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 6,
-      sites: [
+      "id": 12,
+      "adm2Pcode": "BGD.002.003",
+      "bbsCode": "BD2013",
+      "adm1Pcode": "BGD.002",
+      "name": "Chandpur",
+      "nameBn": "চাঁদপুর",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 90.74231,
+        "lat": 23.26635
+      },
+      "siteCount": 6,
+      "sites": [
         {
-          name: "Barstation Killing Field",
-          nameBn: "বড়স্টেশন বধ্যভূমি",
-          location: "Banks of Meghna River, Molhead area",
-          locationBn: "মেঘনা নদীর তীরে, মোলহেড এলাকা"
+          "id": "chandpur-barstation-killing-field",
+          "name": "Barstation Killing Field",
+          "nameBn": "বড়স্টেশন বধ্যভূমি",
+          "location": "Banks of Meghna River, Molhead area",
+          "locationBn": "মেঘনা নদীর তীরে, মোলহেড এলাকা",
+          "adm3Pcode": "BGD.002.003.001",
+          "upazila": "Chandpur Sadar",
+          "upazilaBn": "চাঁদপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.226,
+            "lng": 90.642
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Katakhali Bazar",
-          nameBn: "কাটাখালী বাজার",
-          location: "Haimchar",
-          locationBn: "হাইমচর"
+          "id": "chandpur-katakhali-bazar",
+          "name": "Katakhali Bazar",
+          "nameBn": "কাটাখালী বাজার",
+          "location": "Haimchar",
+          "locationBn": "হাইমচর",
+          "adm3Pcode": "BGD.002.003.003",
+          "upazila": "Haimchar",
+          "upazilaBn": "হাইমচর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.107907,
+            "lng": 90.649786
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Dakbangla Killing Field",
-          nameBn: "ডাকবাংলো বধ্যভূমি",
-          location: "Faridganj",
-          locationBn: "ফরিদগঞ্জ"
+          "id": "chandpur-dakbangla-killing-field",
+          "name": "Dakbangla Killing Field",
+          "nameBn": "ডাকবাংলো বধ্যভূমি",
+          "location": "Faridganj",
+          "locationBn": "ফরিদগঞ্জ",
+          "adm3Pcode": "BGD.002.003.002",
+          "upazila": "Faridganj",
+          "upazilaBn": "ফরিদগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.12829,
+            "lng": 90.7548
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Nasirkot Killing Field",
-          nameBn: "নাসিরকোট বধ্যভূমি",
-          location: "Hajiganj",
-          locationBn: "হাজীগঞ্জ"
+          "id": "chandpur-nasirkot-killing-field",
+          "name": "Nasirkot Killing Field",
+          "nameBn": "নাসিরকোট বধ্যভূমি",
+          "location": "Hajiganj",
+          "locationBn": "হাজীগঞ্জ",
+          "adm3Pcode": "BGD.002.003.004",
+          "upazila": "Hajiganj",
+          "upazilaBn": "হাজীগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.318296,
+            "lng": 90.781083
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Meher Rail Station",
-          nameBn: "মেহের রেলস্টেশন",
-          location: "Shahrasti",
-          locationBn: "শাহরাস্তি"
+          "id": "chandpur-meher-rail-station",
+          "name": "Meher Rail Station",
+          "nameBn": "মেহের রেলস্টেশন",
+          "location": "Shahrasti",
+          "locationBn": "শাহরাস্তি",
+          "adm3Pcode": "BGD.002.003.008",
+          "upazila": "Shahrasti",
+          "upazilaBn": "শাহরাস্তি",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.22903,
+            "lng": 90.95034
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Chandrakandi Mass Grave",
-          nameBn: "চন্দ্রাকান্দি গণকবর",
-          location: "Matlab North",
-          locationBn: "মতলব উত্তর"
+          "id": "chandpur-chandrakandi-mass-grave",
+          "name": "Chandrakandi Mass Grave",
+          "nameBn": "চন্দ্রাকান্দি গণকবর",
+          "location": "Matlab North",
+          "locationBn": "মতলব উত্তর",
+          "adm3Pcode": "BGD.002.003.007",
+          "upazila": "Matlab Uttar",
+          "upazilaBn": "মতলব উত্তর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.474784,
+            "lng": 90.627725
+          },
+          "precision": "locality",
+          "category": "mass_grave"
         }
       ]
     },
     {
-      id: 13,
-      name: "Chapai Nawabganj",
-      nameBn: "চাঁপাইনবাবগঞ্জ",
-      division: "Rajshahi",
-      divisionBn: "রাজশাহী",
-      siteCount: 11,
-      sites: [
+      "id": 13,
+      "adm2Pcode": "BGD.006.005",
+      "bbsCode": "BD5070",
+      "adm1Pcode": "BGD.006",
+      "name": "Chapainababganj",
+      "nameBn": "চাঁপাইনবাবগঞ্জ",
+      "division": "Rajshahi",
+      "divisionBn": "রাজশাহী",
+      "centroid": {
+        "lng": 88.26556,
+        "lat": 24.72414
+      },
+      "siteCount": 11,
+      "sites": [
         {
-          name: "Shamshanghat Killing Field",
-          nameBn: "শ্মশানঘাট বধ্যভূমি",
-          location: "Banks of Mahananda River",
-          locationBn: "মহানন্দা নদীর তীরে"
+          "id": "chapainababganj-shamshanghat-killing-field",
+          "name": "Shamshanghat Killing Field",
+          "nameBn": "শ্মশানঘাট বধ্যভূমি",
+          "location": "Banks of Mahananda River",
+          "locationBn": "মহানন্দা নদীর তীরে",
+          "adm3Pcode": "BGD.006.005.004",
+          "upazila": "Chapainawabganj Sadar",
+          "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.51496,
+            "lng": 88.24639
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Rehaichar Killing Field",
-          nameBn: "রেহাইচর বধ্যভূমি",
-          location: "Near the town",
-          locationBn: "শহরের কাছে"
+          "id": "chapainababganj-rehaichar-killing-field",
+          "name": "Rehaichar Killing Field",
+          "nameBn": "রেহাইচর বধ্যভূমি",
+          "location": "Near the town",
+          "locationBn": "শহরের কাছে",
+          "adm3Pcode": "BGD.006.005.004",
+          "upazila": "Chapainawabganj Sadar",
+          "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.597308,
+            "lng": 88.257961
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Barogharia Mass Grave",
-          nameBn: "বারোঘরিয়া গণকবর",
-          location: "Sadar Thana",
-          locationBn: "সদর থানা"
+          "id": "chapainababganj-barogharia-mass-grave",
+          "name": "Barogharia Mass Grave",
+          "nameBn": "বারোঘরিয়া গণকবর",
+          "location": "Sadar Thana",
+          "locationBn": "সদর থানা",
+          "adm3Pcode": "BGD.006.005.004",
+          "upazila": "Chapainawabganj Sadar",
+          "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.602165,
+            "lng": 88.253671
+          },
+          "precision": "exact",
+          "category": "mass_grave"
         },
         {
-          name: "Rohanpur AB School",
-          nameBn: "রহনপুর এবি স্কুল",
-          location: "Gomastapur",
-          locationBn: "গোমস্তাপুর"
+          "id": "chapainababganj-rohanpur-ab-school",
+          "name": "Rohanpur AB School",
+          "nameBn": "রহনপুর এবি স্কুল",
+          "location": "Gomastapur",
+          "locationBn": "গোমস্তাপুর",
+          "adm3Pcode": "BGD.006.005.002",
+          "upazila": "Gomastapur",
+          "upazilaBn": "গোমস্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.81965,
+            "lng": 88.3242
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Rohanpur Stationpara",
-          nameBn: "রহনপুর স্টেশনপাড়া",
-          location: "Gomastapur",
-          locationBn: "গোমস্তাপুর"
+          "id": "chapainababganj-rohanpur-stationpara",
+          "name": "Rohanpur Stationpara",
+          "nameBn": "রহনপুর স্টেশনপাড়া",
+          "location": "Gomastapur",
+          "locationBn": "গোমস্তাপুর",
+          "adm3Pcode": "BGD.006.005.002",
+          "upazila": "Gomastapur",
+          "upazilaBn": "গোমস্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.820454,
+            "lng": 88.319461
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Tikarampur",
-          nameBn: "টিকারামপুর",
-          location: "Gomastapur",
-          locationBn: "গোমস্তাপুর"
+          "id": "chapainababganj-tikarampur",
+          "name": "Tikarampur",
+          "nameBn": "টিকারামপুর",
+          "location": "Gomastapur",
+          "locationBn": "গোমস্তাপুর",
+          "adm3Pcode": "BGD.006.005.002",
+          "upazila": "Gomastapur",
+          "upazilaBn": "গোমস্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.81965,
+            "lng": 88.3242
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Jinarpur Mass Grave",
-          nameBn: "জিনারপুর গণকবর",
-          location: "Gomastapur",
-          locationBn: "গোমস্তাপুর"
+          "id": "chapainababganj-jinarpur-mass-grave",
+          "name": "Jinarpur Mass Grave",
+          "nameBn": "জিনারপুর গণকবর",
+          "location": "Gomastapur",
+          "locationBn": "গোমস্তাপুর",
+          "adm3Pcode": "BGD.006.005.002",
+          "upazila": "Gomastapur",
+          "upazilaBn": "গোমস্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.81965,
+            "lng": 88.3242
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
         },
         {
-          name: "Enayetpur Mass Grave",
-          nameBn: "এনায়েতপুর গণকবর",
-          location: "Gomastapur",
-          locationBn: "গোমস্তাপুর"
+          "id": "chapainababganj-enayetpur-mass-grave",
+          "name": "Enayetpur Mass Grave",
+          "nameBn": "এনায়েতপুর গণকবর",
+          "location": "Gomastapur",
+          "locationBn": "গোমস্তাপুর",
+          "adm3Pcode": "BGD.006.005.002",
+          "upazila": "Gomastapur",
+          "upazilaBn": "গোমস্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.845054,
+            "lng": 88.399619
+          },
+          "precision": "locality",
+          "category": "mass_grave"
         },
         {
-          name: "Boalia Mass Grave",
-          nameBn: "বোয়ালিয়া গণকবর",
-          location: "Gomastapur",
-          locationBn: "গোমস্তাপুর"
+          "id": "chapainababganj-boalia-mass-grave",
+          "name": "Boalia Mass Grave",
+          "nameBn": "বোয়ালিয়া গণকবর",
+          "location": "Gomastapur",
+          "locationBn": "গোমস্তাপুর",
+          "adm3Pcode": "BGD.006.005.002",
+          "upazila": "Gomastapur",
+          "upazilaBn": "গোমস্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.826304,
+            "lng": 88.287981
+          },
+          "precision": "locality",
+          "category": "mass_grave"
         },
         {
-          name: "Kasimpur Killing Field",
-          nameBn: "কাসিমপুর বধ্যভূমি",
-          location: "Shibganj",
-          locationBn: "শিবগঞ্জ"
+          "id": "chapainababganj-kasimpur-killing-field",
+          "name": "Kasimpur Killing Field",
+          "nameBn": "কাসিমপুর বধ্যভূমি",
+          "location": "Shibganj",
+          "locationBn": "শিবগঞ্জ",
+          "adm3Pcode": "BGD.006.005.005",
+          "upazila": "Shibganj",
+          "upazilaBn": "শিবগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.68139,
+            "lng": 88.1583
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Sonamasjid Mass Grave",
-          nameBn: "সোনামসজিদ গণকবর",
-          location: "Shibganj",
-          locationBn: "শিবগঞ্জ"
+          "id": "chapainababganj-sonamasjid-mass-grave",
+          "name": "Sonamasjid Mass Grave",
+          "nameBn": "সোনামসজিদ গণকবর",
+          "location": "Shibganj",
+          "locationBn": "শিবগঞ্জ",
+          "adm3Pcode": "BGD.006.005.005",
+          "upazila": "Shibganj",
+          "upazilaBn": "শিবগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.834351,
+            "lng": 88.143896
+          },
+          "precision": "locality",
+          "category": "mass_grave"
         }
       ]
     },
     {
-      id: 14,
-      name: "Chuadanga",
-      nameBn: "চুয়াডাঙ্গা",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 7,
-      sites: [
+      "id": 14,
+      "adm2Pcode": "BGD.004.002",
+      "bbsCode": "BD4018",
+      "adm1Pcode": "BGD.004",
+      "name": "Chuadanga",
+      "nameBn": "চুয়াডাঙ্গা",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 88.88604,
+        "lat": 23.65408
+      },
+      "siteCount": 7,
+      "sites": [
         {
-          name: "Alamdanga Killing Field",
-          nameBn: "আলমডাঙ্গা বধ্যভূমি",
-          location: "Under Lal Bridge",
-          locationBn: "লালব্রিজের নিচে"
+          "id": "chuadanga-alamdanga-killing-field",
+          "name": "Alamdanga Killing Field",
+          "nameBn": "আলমডাঙ্গা বধ্যভূমি",
+          "location": "Under Lal Bridge",
+          "locationBn": "লালব্রিজের নিচে",
+          "adm3Pcode": "BGD.004.002.001",
+          "upazila": "Alamdanga",
+          "upazilaBn": "আলমডাঙ্গা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.76565,
+            "lng": 88.94474
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "WAPDA Guard Quarter",
-          nameBn: "ওয়াপদা গার্ড কোয়ার্টার",
-          location: "Alamdanga",
-          locationBn: "আলমডাঙ্গা"
+          "id": "chuadanga-wapda-guard-quarter",
+          "name": "WAPDA Guard Quarter",
+          "nameBn": "ওয়াপদা গার্ড কোয়ার্টার",
+          "location": "Alamdanga",
+          "locationBn": "আলমডাঙ্গা",
+          "adm3Pcode": "BGD.004.002.001",
+          "upazila": "Alamdanga",
+          "upazilaBn": "আলমডাঙ্গা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.76565,
+            "lng": 88.94474
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Chuadanga Sadar Hospital",
-          nameBn: "চুয়াডাঙ্গা সদর হাসপাতাল",
-          location: "Behind the hospital",
-          locationBn: "হাসপাতালের পেছনে"
+          "id": "chuadanga-chuadanga-sadar-hospital",
+          "name": "Chuadanga Sadar Hospital",
+          "nameBn": "চুয়াডাঙ্গা সদর হাসপাতাল",
+          "location": "Behind the hospital",
+          "locationBn": "হাসপাতালের পেছনে",
+          "adm3Pcode": "BGD.004.002.002",
+          "upazila": "Chuadanga Sadar",
+          "upazilaBn": "চুয়াডাঙ্গা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.635151,
+            "lng": 88.847362
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "South Hospital Para",
-          nameBn: "দক্ষিণ হাসপাতাল পাড়া",
-          location: "Sadar",
-          locationBn: "সদর"
+          "id": "chuadanga-south-hospital-para",
+          "name": "South Hospital Para",
+          "nameBn": "দক্ষিণ হাসপাতাল পাড়া",
+          "location": "Sadar",
+          "locationBn": "সদর",
+          "adm3Pcode": "BGD.004.002.002",
+          "upazila": "Chuadanga Sadar",
+          "upazilaBn": "চুয়াডাঙ্গা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.57441,
+            "lng": 88.88462
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Thana Council Para",
-          nameBn: "থানা কাউন্সিল পাড়া",
-          location: "Sadar",
-          locationBn: "সদর"
+          "id": "chuadanga-thana-council-para",
+          "name": "Thana Council Para",
+          "nameBn": "থানা কাউন্সিল পাড়া",
+          "location": "Sadar",
+          "locationBn": "সদর",
+          "adm3Pcode": "BGD.004.002.002",
+          "upazila": "Chuadanga Sadar",
+          "upazilaBn": "চুয়াডাঙ্গা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.57441,
+            "lng": 88.88462
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Natudah Killing Field",
-          nameBn: "নাটুদহ বধ্যভূমি",
-          location: "Damurhuda",
-          locationBn: "দামুড়হুদা"
+          "id": "chuadanga-natudah-killing-field",
+          "name": "Natudah Killing Field",
+          "nameBn": "নাটুদহ বধ্যভূমি",
+          "location": "Damurhuda",
+          "locationBn": "দামুড়হুদা",
+          "adm3Pcode": "BGD.004.002.003",
+          "upazila": "Damurhuda",
+          "upazilaBn": "দামুড়হুদা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.53107,
+            "lng": 88.80023
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Dashmile Killing Field",
-          nameBn: "দশমাইল বধ্যভূমি",
-          location: "Chuadanga-Jhenaidah road",
-          locationBn: "চুয়াডাঙ্গা-ঝিনাইদহ সড়ক"
+          "id": "chuadanga-dashmile-killing-field",
+          "name": "Dashmile Killing Field",
+          "nameBn": "দশমাইল বধ্যভূমি",
+          "location": "Chuadanga-Jhenaidah road",
+          "locationBn": "চুয়াডাঙ্গা-ঝিনাইদহ সড়ক",
+          "adm3Pcode": "BGD.004.002.002",
+          "upazila": "Chuadanga Sadar",
+          "upazilaBn": "চুয়াডাঙ্গা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.641583,
+            "lng": 88.858191
+          },
+          "precision": "locality",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 15,
-      name: "Joypurhat",
-      nameBn: "জয়পুরহাট",
-      division: "Rajshahi",
-      divisionBn: "রাজশাহী",
-      siteCount: 6,
-      sites: [
+      "id": 15,
+      "adm2Pcode": "BGD.006.002",
+      "bbsCode": "BD5038",
+      "adm1Pcode": "BGD.006",
+      "name": "Joypurhat",
+      "nameBn": "জয়পুরহাট",
+      "division": "Rajshahi",
+      "divisionBn": "রাজশাহী",
+      "centroid": {
+        "lng": 89.11923,
+        "lat": 25.09023
+      },
+      "siteCount": 6,
+      "sites": [
         {
-          name: "Pagla Dewan Killing Field",
-          nameBn: "পাগলা দেওয়ান বধ্যভূমি",
-          location: "Joypurhat Sadar (one of the largest killing fields)",
-          locationBn: "জয়পুরহাট সদর (অন্যতম বড় বধ্যভূমি)"
+          "id": "joypurhat-pagla-dewan-killing-field",
+          "name": "Pagla Dewan Killing Field",
+          "nameBn": "পাগলা দেওয়ান বধ্যভূমি",
+          "location": "Joypurhat Sadar (one of the largest killing fields)",
+          "locationBn": "জয়পুরহাট সদর (অন্যতম বড় বধ্যভূমি)",
+          "adm3Pcode": "BGD.006.002.002",
+          "upazila": "Joypurhat Sadar",
+          "upazilaBn": "জয়পুরহাট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.08949,
+            "lng": 89.04125
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Korai Kadirpur",
-          nameBn: "কড়ই কাদিরপুর",
-          location: "Sadar upazila",
-          locationBn: "সদর উপজেলা",
-          casualties: 371
+          "id": "joypurhat-korai-kadirpur",
+          "name": "Korai Kadirpur",
+          "nameBn": "কড়ই কাদিরপুর",
+          "location": "Sadar upazila",
+          "locationBn": "সদর উপজেলা",
+          "adm3Pcode": "BGD.006.002.002",
+          "upazila": "Joypurhat Sadar",
+          "upazilaBn": "জয়পুরহাট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.08949,
+            "lng": 89.04125
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "casualties": 371
         },
         {
-          name: "Degree College Field",
-          nameBn: "ডিগ্রি কলেজ মাঠ",
-          location: "Joypurhat Government College",
-          locationBn: "জয়পুরহাট সরকারি কলেজ"
+          "id": "joypurhat-degree-college-field",
+          "name": "Degree College Field",
+          "nameBn": "ডিগ্রি কলেজ মাঠ",
+          "location": "Joypurhat Government College",
+          "locationBn": "জয়পুরহাট সরকারি কলেজ",
+          "adm3Pcode": "BGD.006.002.002",
+          "upazila": "Joypurhat Sadar",
+          "upazilaBn": "জয়পুরহাট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.097152,
+            "lng": 89.023636
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Sugar Mill Dome",
-          nameBn: "চিনি কল গম্বুজ",
-          location: "Joypurhat Sugar Mill",
-          locationBn: "জয়পুরহাট সুগার মিল"
+          "id": "joypurhat-sugar-mill-dome",
+          "name": "Sugar Mill Dome",
+          "nameBn": "চিনি কল গম্বুজ",
+          "location": "Joypurhat Sugar Mill",
+          "locationBn": "জয়পুরহাট সুগার মিল",
+          "adm3Pcode": "BGD.006.002.002",
+          "upazila": "Joypurhat Sadar",
+          "upazilaBn": "জয়পুরহাট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.08949,
+            "lng": 89.04125
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Akkelpur Killing Field",
-          nameBn: "আক্কেলপুর বধ্যভূমি",
-          location: "Amur field and pond",
-          locationBn: "আমুড় মাঠ ও পুকুর"
+          "id": "joypurhat-akkelpur-killing-field",
+          "name": "Akkelpur Killing Field",
+          "nameBn": "আক্কেলপুর বধ্যভূমি",
+          "location": "Amur field and pond",
+          "locationBn": "আমুড় মাঠ ও পুকুর",
+          "adm3Pcode": "BGD.006.002.001",
+          "upazila": "Akkelpur",
+          "upazilaBn": "আক্কেলপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.9667,
+            "lng": 89.01694
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Panchbibi Killing Field",
-          nameBn: "পাঁচবিবি বধ্যভূমি",
-          location: "Panchbibi cattle market and Balighata",
-          locationBn: "পাঁচবিবি গো-হাটি ও বালিঘাটা"
+          "id": "joypurhat-panchbibi-killing-field",
+          "name": "Panchbibi Killing Field",
+          "nameBn": "পাঁচবিবি বধ্যভূমি",
+          "location": "Panchbibi cattle market and Balighata",
+          "locationBn": "পাঁচবিবি গো-হাটি ও বালিঘাটা",
+          "adm3Pcode": "BGD.006.002.005",
+          "upazila": "Panchbibi",
+          "upazilaBn": "পাঁচবিবি",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.18728,
+            "lng": 89.01967
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 16,
-      name: "Jamalpur",
-      nameBn: "জামালপুর",
-      division: "Mymensingh",
-      divisionBn: "ময়মনসিংহ",
-      siteCount: 4,
-      sites: [
+      "id": 16,
+      "adm2Pcode": "BGD.005.001",
+      "bbsCode": "BD4539",
+      "adm1Pcode": "BGD.005",
+      "name": "Jamalpur",
+      "nameBn": "জামালপুর",
+      "division": "Mymensingh",
+      "divisionBn": "ময়মনসিংহ",
+      "centroid": {
+        "lng": 89.77621,
+        "lat": 25.08818
+      },
+      "siteCount": 4,
+      "sites": [
         {
-          name: "Shamshanghat Killing Field",
-          nameBn: "শ্মশানঘাট বধ্যভূমি",
-          location: "Banks of Brahmaputra River",
-          locationBn: "ব্রহ্মপুত্র নদের তীরে"
+          "id": "jamalpur-shamshanghat-killing-field",
+          "name": "Shamshanghat Killing Field",
+          "nameBn": "শ্মশানঘাট বধ্যভূমি",
+          "location": "Banks of Brahmaputra River",
+          "locationBn": "ব্রহ্মপুত্র নদের তীরে",
+          "adm3Pcode": "BGD.005.001.004",
+          "upazila": "Jamalpur Sadar",
+          "upazilaBn": "জামালপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.83786,
+            "lng": 89.97427
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "PTI Camp",
-          nameBn: "পিটিআই ক্যাম্প",
-          location: "Jamalpur town",
-          locationBn: "জামালপুর শহর"
+          "id": "jamalpur-pti-camp",
+          "name": "PTI Camp",
+          "nameBn": "পিটিআই ক্যাম্প",
+          "location": "Jamalpur town",
+          "locationBn": "জামালপুর শহর",
+          "adm3Pcode": "BGD.005.001.004",
+          "upazila": "Jamalpur Sadar",
+          "upazilaBn": "জামালপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.83786,
+            "lng": 89.97427
+          },
+          "precision": "upazila",
+          "category": "torture_and_killing_site"
         },
         {
-          name: "Bakshiganj Mass Grave",
-          nameBn: "বকশীগঞ্জ গণকবর",
-          location: "Bakshiganj",
-          locationBn: "বকশীগঞ্জ"
+          "id": "jamalpur-bakshiganj-mass-grave",
+          "name": "Bakshiganj Mass Grave",
+          "nameBn": "বকশীগঞ্জ গণকবর",
+          "location": "Bakshiganj",
+          "locationBn": "বকশীগঞ্জ",
+          "adm3Pcode": "BGD.005.001.001",
+          "upazila": "Bakshiganj",
+          "upazilaBn": "বকশীগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.18309,
+            "lng": 89.8701
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
         },
         {
-          name: "Ashek Mahmud College",
-          nameBn: "আশেক মাহমুদ কলেজ",
-          location: "College hostel",
-          locationBn: "কলেজের হোস্টেল"
+          "id": "jamalpur-ashek-mahmud-college",
+          "name": "Ashek Mahmud College",
+          "nameBn": "আশেক মাহমুদ কলেজ",
+          "location": "College hostel",
+          "locationBn": "কলেজের হোস্টেল",
+          "adm3Pcode": "BGD.005.001.004",
+          "upazila": "Jamalpur Sadar",
+          "upazilaBn": "জামালপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.931232,
+            "lng": 89.935313
+          },
+          "precision": "exact",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 17,
-      name: "Jhalakathi",
-      nameBn: "ঝালকাঠি",
-      division: "Barisal",
-      divisionBn: "বরিশাল",
-      siteCount: 6,
-      sites: [
+      "id": 17,
+      "adm2Pcode": "BGD.001.004",
+      "bbsCode": "BD1042",
+      "adm1Pcode": "BGD.001",
+      "name": "Jhalokati",
+      "nameBn": "ঝালকাঠি",
+      "division": "Barishal",
+      "divisionBn": "বরিশাল",
+      "centroid": {
+        "lng": 90.20167,
+        "lat": 22.60726
+      },
+      "siteCount": 6,
+      "sites": [
         {
-          name: "Sugandha River Killing Field",
-          nameBn: "সুগন্ধা নদী বধ্যভূমি",
-          location: "Jhalakathi municipal ferry ghat",
-          locationBn: "ঝালকাঠি পৌর খেয়াঘাট"
+          "id": "jhalokati-sugandha-river-killing-field",
+          "name": "Sugandha River Killing Field",
+          "nameBn": "সুগন্ধা নদী বধ্যভূমি",
+          "location": "Jhalakathi municipal ferry ghat",
+          "locationBn": "ঝালকাঠি পৌর খেয়াঘাট",
+          "adm3Pcode": "BGD.001.004.001",
+          "upazila": "Jhalokathi Sadar",
+          "upazilaBn": "ঝালকাঠি সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.70641,
+            "lng": 90.21923
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Gabkhan Killing Field",
-          nameBn: "গাবখান বধ্যভূমি",
-          location: "Under Gabkhan bridge",
-          locationBn: "গাবখান সেতুর নিচে"
+          "id": "jhalokati-gabkhan-killing-field",
+          "name": "Gabkhan Killing Field",
+          "nameBn": "গাবখান বধ্যভূমি",
+          "location": "Under Gabkhan bridge",
+          "locationBn": "গাবখান সেতুর নিচে",
+          "adm3Pcode": "BGD.001.004.001",
+          "upazila": "Jhalokathi Sadar",
+          "upazilaBn": "ঝালকাঠি সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.665743,
+            "lng": 90.132275
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Dumuria Killing Field",
-          nameBn: "ডুমুরিয়া বধ্যভূমি",
-          location: "Kirtipasha Union",
-          locationBn: "কীর্তিপাশা ইউনিয়ন"
+          "id": "jhalokati-dumuria-killing-field",
+          "name": "Dumuria Killing Field",
+          "nameBn": "ডুমুরিয়া বধ্যভূমি",
+          "location": "Kirtipasha Union",
+          "locationBn": "কীর্তিপাশা ইউনিয়ন",
+          "adm3Pcode": "BGD.001.004.001",
+          "upazila": "Jhalokathi Sadar",
+          "upazilaBn": "ঝালকাঠি সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.70641,
+            "lng": 90.21923
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Bhimruli Killing Field",
-          nameBn: "ভীমরুলি বধ্যভূমি",
-          location: "Kirtipasha",
-          locationBn: "কীর্তিপাশা"
+          "id": "jhalokati-bhimruli-killing-field",
+          "name": "Bhimruli Killing Field",
+          "nameBn": "ভীমরুলি বধ্যভূমি",
+          "location": "Kirtipasha",
+          "locationBn": "কীর্তিপাশা",
+          "adm3Pcode": "BGD.001.004.001",
+          "upazila": "Jhalokathi Sadar",
+          "upazilaBn": "ঝালকাঠি সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.70089,
+            "lng": 90.163631
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Ramanathpur Killing Field",
-          nameBn: "রমানাথপুর বধ্যভূমি",
-          location: "Sadar upazila",
-          locationBn: "সদর উপজেলা"
+          "id": "jhalokati-ramanathpur-killing-field",
+          "name": "Ramanathpur Killing Field",
+          "nameBn": "রমানাথপুর বধ্যভূমি",
+          "location": "Sadar upazila",
+          "locationBn": "সদর উপজেলা",
+          "adm3Pcode": "BGD.001.004.001",
+          "upazila": "Jhalokathi Sadar",
+          "upazilaBn": "ঝালকাঠি সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.70641,
+            "lng": 90.21923
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Shatibari Killing Field",
-          nameBn: "সটিবাড়ি বধ্যভূমি",
-          location: "Rajapur",
-          locationBn: "রাজাপুর"
+          "id": "jhalokati-shatibari-killing-field",
+          "name": "Shatibari Killing Field",
+          "nameBn": "সটিবাড়ি বধ্যভূমি",
+          "location": "Rajapur",
+          "locationBn": "রাজাপুর",
+          "adm3Pcode": "BGD.001.004.004",
+          "upazila": "Rajapur",
+          "upazilaBn": "রাজাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.57043,
+            "lng": 90.14356
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 18,
-      name: "Jhenaidah",
-      nameBn: "ঝিনাইদহ",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 4,
-      sites: [
+      "id": 18,
+      "adm2Pcode": "BGD.004.004",
+      "bbsCode": "BD4044",
+      "adm1Pcode": "BGD.004",
+      "name": "Jhenaidah",
+      "nameBn": "ঝিনাইদহ",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 89.1457,
+        "lat": 23.54418
+      },
+      "siteCount": 4,
+      "sites": [
         {
-          name: "Cadet College Killing Field",
-          nameBn: "ক্যাডেট কলেজ বধ্যভূমি",
-          location: "Jhenaidah Cadet College area",
-          locationBn: "ঝিনাইদহ ক্যাডেট কলেজ এলাকা"
+          "id": "jhenaidah-cadet-college-killing-field",
+          "name": "Cadet College Killing Field",
+          "nameBn": "ক্যাডেট কলেজ বধ্যভূমি",
+          "location": "Jhenaidah Cadet College area",
+          "locationBn": "ঝিনাইদহ ক্যাডেট কলেজ এলাকা",
+          "adm3Pcode": "BGD.004.004.002",
+          "upazila": "Jhenaidah Sadar",
+          "upazilaBn": "ঝিনাইদহ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.566967,
+            "lng": 89.177582
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Kamanna Mass Grave",
-          nameBn: "কামান্না গণকবর",
-          location: "Shailkupa",
-          locationBn: "শৈলকুপা"
+          "id": "jhenaidah-kamanna-mass-grave",
+          "name": "Kamanna Mass Grave",
+          "nameBn": "কামান্না গণকবর",
+          "location": "Shailkupa",
+          "locationBn": "শৈলকুপা",
+          "adm3Pcode": "BGD.004.004.006",
+          "upazila": "Shailkupa",
+          "upazilaBn": "শৈলকুপা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.627947,
+            "lng": 89.303509
+          },
+          "precision": "locality",
+          "category": "mass_grave"
         },
         {
-          name: "Kumar River Bridge",
-          nameBn: "কুমার নদ সেতু",
-          location: "Shailkupa",
-          locationBn: "শৈলকুপা"
+          "id": "jhenaidah-kumar-river-bridge",
+          "name": "Kumar River Bridge",
+          "nameBn": "কুমার নদ সেতু",
+          "location": "Shailkupa",
+          "locationBn": "শৈলকুপা",
+          "adm3Pcode": "BGD.004.004.006",
+          "upazila": "Shailkupa",
+          "upazilaBn": "শৈলকুপা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.68833,
+            "lng": 89.25407
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Abaipur Mass Grave",
-          nameBn: "আবাইপুর গণকবর",
-          location: "Shailkupa",
-          locationBn: "শৈলকুপা"
+          "id": "jhenaidah-abaipur-mass-grave",
+          "name": "Abaipur Mass Grave",
+          "nameBn": "আবাইপুর গণকবর",
+          "location": "Shailkupa",
+          "locationBn": "শৈলকুপা",
+          "adm3Pcode": "BGD.004.004.006",
+          "upazila": "Shailkupa",
+          "upazilaBn": "শৈলকুপা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.68833,
+            "lng": 89.25407
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
         }
       ]
     },
     {
-      id: 19,
-      name: "Tangail",
-      nameBn: "টাঙ্গাইল",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 4,
-      sites: [
+      "id": 19,
+      "adm2Pcode": "BGD.003.013",
+      "bbsCode": "BD3093",
+      "adm1Pcode": "BGD.003",
+      "name": "Tangail",
+      "nameBn": "টাঙ্গাইল",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 90.00361,
+        "lat": 24.36563
+      },
+      "siteCount": 4,
+      "sites": [
         {
-          name: "Water Tank Killing Field",
-          nameBn: "পানির ট্যাঙ্ক বধ্যভূমি",
-          location: "District Sadar, behind DC Quarters",
-          locationBn: "জেলা সদর, ডিসি কোয়ার্টারের পেছনে"
+          "id": "tangail-water-tank-killing-field",
+          "name": "Water Tank Killing Field",
+          "nameBn": "পানির ট্যাঙ্ক বধ্যভূমি",
+          "location": "District Sadar, behind DC Quarters",
+          "locationBn": "জেলা সদর, ডিসি কোয়ার্টারের পেছনে",
+          "adm3Pcode": "BGD.003.013.012",
+          "upazila": "Tangail Sadar",
+          "upazilaBn": "টাঙ্গাইল সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.248012,
+            "lng": 89.911682
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Mirzapur Killing Field",
-          nameBn: "মির্জাপুর বধ্যভূমি",
-          location: "Mirzapur Cadet College and Thana Sadar",
-          locationBn: "মির্জাপুর ক্যাডেট কলেজ ও থানা সদর"
+          "id": "tangail-mirzapur-killing-field",
+          "name": "Mirzapur Killing Field",
+          "nameBn": "মির্জাপুর বধ্যভূমি",
+          "location": "Mirzapur Cadet College and Thana Sadar",
+          "locationBn": "মির্জাপুর ক্যাডেট কলেজ ও থানা সদর",
+          "adm3Pcode": "BGD.003.013.009",
+          "upazila": "Mirzapur",
+          "upazilaBn": "মির্জাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.10429,
+            "lng": 90.09789
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Bangshahi River Killing Field",
-          nameBn: "বংশাই নদী বধ্যভূমি",
-          location: "Mirzapur",
-          locationBn: "মির্জাপুর"
+          "id": "tangail-bangshahi-river-killing-field",
+          "name": "Bangshahi River Killing Field",
+          "nameBn": "বংশাই নদী বধ্যভূমি",
+          "location": "Mirzapur",
+          "locationBn": "মির্জাপুর",
+          "adm3Pcode": "BGD.003.013.009",
+          "upazila": "Mirzapur",
+          "upazilaBn": "মির্জাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.10429,
+            "lng": 90.09789
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Nagarpur Killing Field",
-          nameBn: "নাগরপুর বধ্যভূমি",
-          location: "Nagarpur",
-          locationBn: "নাগরপুর"
+          "id": "tangail-nagarpur-killing-field",
+          "name": "Nagarpur Killing Field",
+          "nameBn": "নাগরপুর বধ্যভূমি",
+          "location": "Nagarpur",
+          "locationBn": "নাগরপুর",
+          "adm3Pcode": "BGD.003.013.010",
+          "upazila": "Nagarpur",
+          "upazilaBn": "নাগরপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.05326,
+            "lng": 89.87398
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 20,
-      name: "Thakurgaon",
-      nameBn: "ঠাকুরগাঁও",
-      division: "Rangpur",
-      divisionBn: "রংপুর",
-      siteCount: 5,
-      sites: [
+      "id": 20,
+      "adm2Pcode": "BGD.007.008",
+      "bbsCode": "BD5594",
+      "adm1Pcode": "BGD.007",
+      "name": "Thakurgaon",
+      "nameBn": "ঠাকুরগাঁও",
+      "division": "Rangpur",
+      "divisionBn": "রংপুর",
+      "centroid": {
+        "lng": 88.34435,
+        "lat": 26.0178
+      },
+      "siteCount": 5,
+      "sites": [
         {
-          name: "Tangon River Killing Field",
-          nameBn: "টাঙ্গন নদী বধ্যভূমি",
-          location: "Under the old bridge",
-          locationBn: "পুরানো সেতুর নিচে"
+          "id": "thakurgaon-tangon-river-killing-field",
+          "name": "Tangon River Killing Field",
+          "nameBn": "টাঙ্গন নদী বধ্যভূমি",
+          "location": "Under the old bridge",
+          "locationBn": "পুরানো সেতুর নিচে",
+          "adm3Pcode": "BGD.007.008.005",
+          "upazila": "Thakurgaon Sadar",
+          "upazilaBn": "ঠাকুরগাঁও সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.089297,
+            "lng": 88.438077
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Jagtha Killing Field",
-          nameBn: "জগথা বধ্যভূমি",
-          location: "Pirganj, rice mill area",
-          locationBn: "পীরগঞ্জ, রাইস মিল এলাকা"
+          "id": "thakurgaon-jagtha-killing-field",
+          "name": "Jagtha Killing Field",
+          "nameBn": "জগথা বধ্যভূমি",
+          "location": "Pirganj, rice mill area",
+          "locationBn": "পীরগঞ্জ, রাইস মিল এলাকা",
+          "adm3Pcode": "BGD.007.008.003",
+          "upazila": "Pirganj",
+          "upazilaBn": "পীরগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.85229,
+            "lng": 88.36175
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Khunia Dighi",
-          nameBn: "খুনিয়া দিঘি",
-          location: "Ranishankail (one of the largest killing fields)",
-          locationBn: "রানীশংকৈল (অন্যতম বৃহত্তম বধ্যভূমি)"
+          "id": "thakurgaon-khunia-dighi",
+          "name": "Khunia Dighi",
+          "nameBn": "খুনিয়া দিঘি",
+          "location": "Ranishankail (one of the largest killing fields)",
+          "locationBn": "রানীশংকৈল (অন্যতম বৃহত্তম বধ্যভূমি)",
+          "adm3Pcode": "BGD.007.008.004",
+          "upazila": "Ranishankail",
+          "upazilaBn": "রাণীশংকৈল",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.895636,
+            "lng": 88.249445
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Deshiapara Killing Field",
-          nameBn: "দেশিয়াপাড়া বধ্যভূমি",
-          location: "Ranishankail",
-          locationBn: "রানীশংকৈল"
+          "id": "thakurgaon-deshiapara-killing-field",
+          "name": "Deshiapara Killing Field",
+          "nameBn": "দেশিয়াপাড়া বধ্যভূমি",
+          "location": "Ranishankail",
+          "locationBn": "রানীশংকৈল",
+          "adm3Pcode": "BGD.007.008.004",
+          "upazila": "Ranishankail",
+          "upazilaBn": "রাণীশংকৈল",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.90152,
+            "lng": 88.25439
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         },
         {
-          name: "Jathibhanga Killing Field",
-          nameBn: "জাঠিভাঙ্গা বধ্যভূমি",
-          location: "Sadar upazila",
-          locationBn: "সদর উপজেলা",
-          casualties: 3000,
-          note: "Over 3000 people killed"
+          "id": "thakurgaon-jathibhanga-killing-field",
+          "name": "Jathibhanga Killing Field",
+          "nameBn": "জাঠিভাঙ্গা বধ্যভূমি",
+          "location": "Sadar upazila",
+          "locationBn": "সদর উপজেলা",
+          "adm3Pcode": "BGD.007.008.005",
+          "upazila": "Thakurgaon Sadar",
+          "upazilaBn": "ঠাকুরগাঁও সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.08602,
+            "lng": 88.46217
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "casualties": 3000,
+          "note": "Over 3000 people killed"
         }
       ]
     },
     {
-      id: 21,
-      name: "Dhaka",
-      nameBn: "ঢাকা",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 17,
-      sites: [
+      "id": 21,
+      "adm2Pcode": "BGD.003.001",
+      "bbsCode": "BD3026",
+      "adm1Pcode": "BGD.003",
+      "name": "Dhaka",
+      "nameBn": "ঢাকা",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 90.3574,
+        "lat": 23.76569
+      },
+      "siteCount": 17,
+      "sites": [
         {
-          name: "Rayerbazar Killing Field",
-          nameBn: "রায়েরবাজার বধ্যভূমি",
-          location: "Mohammadpur, Beri Bandh area",
-          locationBn: "মোহাম্মদপুর, বেড়িবাঁধ এলাকা",
-          note: "Major intellectuals killing field"
+          "id": "dhaka-rayerbazar-killing-field",
+          "name": "Rayerbazar Killing Field",
+          "nameBn": "রায়েরবাজার বধ্যভূমি",
+          "location": "Mohammadpur, Beri Bandh area",
+          "locationBn": "মোহাম্মদপুর, বেড়িবাঁধ এলাকা",
+          "adm3Pcode": "BGD.003.001.007",
+          "upazila": "Dhaka North City Corporation",
+          "upazilaBn": "ঢাকা উত্তর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.750833,
+            "lng": 90.357222
+          },
+          "precision": "exact",
+          "category": "killing_field",
+          "note": "Major intellectuals killing field"
         },
         {
-          name: "Jallad Khana Killing Field",
-          nameBn: "জল্লাদখানা বধ্যভূমি",
-          location: "Mirpur 10, Benarasi Palli",
-          locationBn: "মিরপুর ১০, বেনারসি পল্লী",
-          note: "Torture and execution center"
+          "id": "dhaka-jallad-khana-killing-field",
+          "name": "Jallad Khana Killing Field",
+          "nameBn": "জল্লাদখানা বধ্যভূমি",
+          "location": "Mirpur 10, Benarasi Palli",
+          "locationBn": "মিরপুর ১০, বেনারসি পল্লী",
+          "adm3Pcode": "BGD.003.001.007",
+          "upazila": "Dhaka North City Corporation",
+          "upazilaBn": "ঢাকা উত্তর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.811122,
+            "lng": 90.375213
+          },
+          "precision": "exact",
+          "category": "killing_field",
+          "note": "Torture and execution center"
         },
         {
-          name: "Mirpur Muslim Bazar",
-          nameBn: "মিরপুর মুসলিম বাজার",
-          location: "Mirpur No. 12",
-          locationBn: "মিরপুর ১২ নম্বর"
+          "id": "dhaka-mirpur-muslim-bazar",
+          "name": "Mirpur Muslim Bazar",
+          "nameBn": "মিরপুর মুসলিম বাজার",
+          "location": "Mirpur No. 12",
+          "locationBn": "মিরপুর ১২ নম্বর",
+          "adm3Pcode": "BGD.003.001.007",
+          "upazila": "Dhaka North City Corporation",
+          "upazilaBn": "ঢাকা উত্তর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.825104,
+            "lng": 90.370672
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Shyalbari Killing Field",
-          nameBn: "শিয়ালবাড়ি বধ্যভূমি",
-          location: "Mirpur",
-          locationBn: "মিরপুর"
+          "id": "dhaka-shialbari-killing-field",
+          "name": "Shialbari Killing Field",
+          "nameBn": "শিয়ালবাড়ি বধ্যভূমি",
+          "location": "Mirpur",
+          "locationBn": "মিরপুর",
+          "adm3Pcode": "BGD.003.001.007",
+          "upazila": "Dhaka North City Corporation",
+          "upazilaBn": "ঢাকা উত্তর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.809932,
+            "lng": 90.357906
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Harirrampur Killing Field",
-          nameBn: "হরিরামপুর বধ্যভূমি",
-          location: "Mirpur",
-          locationBn: "মিরপুর"
+          "id": "dhaka-harirampur-killing-field",
+          "name": "Harirampur Killing Field",
+          "nameBn": "হরিরামপুর বধ্যভূমি",
+          "location": "Mirpur",
+          "locationBn": "মিরপুর",
+          "adm3Pcode": "BGD.003.001.007",
+          "upazila": "Dhaka North City Corporation",
+          "upazilaBn": "ঢাকা উত্তর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.789578,
+            "lng": 90.340905
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Jagannath Hall Mass Grave",
-          nameBn: "জগন্নাথ হল গণকবর",
-          location: "Dhaka University",
-          locationBn: "ঢাকা বিশ্ববিদ্যালয়"
+          "id": "dhaka-jagannath-hall-mass-grave",
+          "name": "Jagannath Hall Mass Grave",
+          "nameBn": "জগন্নাথ হল গণকবর",
+          "location": "Dhaka University",
+          "locationBn": "ঢাকা বিশ্ববিদ্যালয়",
+          "adm3Pcode": "BGD.003.001.006",
+          "upazila": "Dhaka South City Corporation",
+          "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.729295,
+            "lng": 90.394053
+          },
+          "precision": "locality",
+          "category": "mass_grave"
         },
         {
-          name: "Rokeya Hall Mass Grave",
-          nameBn: "রোকেয়া হল গণকবর",
-          location: "Dhaka University",
-          locationBn: "ঢাকা বিশ্ববিদ্যালয়"
+          "id": "dhaka-rokeya-hall-mass-grave",
+          "name": "Rokeya Hall Mass Grave",
+          "nameBn": "রোকেয়া হল গণকবর",
+          "location": "Dhaka University",
+          "locationBn": "ঢাকা বিশ্ববিদ্যালয়",
+          "adm3Pcode": "BGD.003.001.006",
+          "upazila": "Dhaka South City Corporation",
+          "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.732409,
+            "lng": 90.393731
+          },
+          "precision": "locality",
+          "category": "mass_grave"
         },
         {
-          name: "Ramna Kalibari",
-          nameBn: "রমনা কালীবাড়ি",
-          location: "Adjacent to Suhrawardy Udyan",
-          locationBn: "সোহরাওয়ার্দী উদ্যান সংলগ্ন",
-          note: "Hindu temple destroyed, many killed"
+          "id": "dhaka-ramna-kalibari",
+          "name": "Ramna Kalibari",
+          "nameBn": "রমনা কালীবাড়ি",
+          "location": "Adjacent to Suhrawardy Udyan",
+          "locationBn": "সোহরাওয়ার্দী উদ্যান সংলগ্ন",
+          "adm3Pcode": "BGD.003.001.006",
+          "upazila": "Dhaka South City Corporation",
+          "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.730833,
+            "lng": 90.399722
+          },
+          "precision": "exact",
+          "category": "killing_field",
+          "note": "Hindu temple destroyed, many killed"
         },
         {
-          name: "Rajarbag Police Line",
-          nameBn: "রাজারবাগ পুলিশ লাইন",
-          location: "Police Line area",
-          locationBn: "পুলিশ লাইন এলাকা"
+          "id": "dhaka-rajarbag-police-line",
+          "name": "Rajarbag Police Line",
+          "nameBn": "রাজারবাগ পুলিশ লাইন",
+          "location": "Police Line area",
+          "locationBn": "পুলিশ লাইন এলাকা",
+          "adm3Pcode": "BGD.003.001.006",
+          "upazila": "Dhaka South City Corporation",
+          "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.739261,
+            "lng": 90.418357
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Dholpur Depot",
-          nameBn: "ধলপুর ডিপো",
-          location: "City Corporation garbage depot",
-          locationBn: "সিটি কর্পোরেশনের ময়লার ডিপো"
+          "id": "dhaka-dholpur-depot",
+          "name": "Dholpur Depot",
+          "nameBn": "ধলপুর ডিপো",
+          "location": "City Corporation garbage depot",
+          "locationBn": "সিটি কর্পোরেশনের ময়লার ডিপো",
+          "adm3Pcode": "BGD.003.001.006",
+          "upazila": "Dhaka South City Corporation",
+          "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.716723,
+            "lng": 90.433494
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Thatari Bazar",
-          nameBn: "ঠাটারীবাজার",
-          location: "Nawabpur Road",
-          locationBn: "নবাবপুর রোড"
+          "id": "dhaka-thatari-bazar",
+          "name": "Thatari Bazar",
+          "nameBn": "ঠাটারীবাজার",
+          "location": "Nawabpur Road",
+          "locationBn": "নবাবপুর রোড",
+          "adm3Pcode": "BGD.003.001.006",
+          "upazila": "Dhaka South City Corporation",
+          "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.721646,
+            "lng": 90.416369
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Sutapur Loharpul",
-          nameBn: "সূত্রাপুর লোহারপুল",
-          location: "Dholaikhal",
-          locationBn: "ধোলাইখাল"
+          "id": "dhaka-sutrapur-loharpul",
+          "name": "Sutrapur Loharpul",
+          "nameBn": "সূত্রাপুর লোহারপুল",
+          "location": "Dholaikhal",
+          "locationBn": "ধোলাইখাল",
+          "adm3Pcode": "BGD.003.001.006",
+          "upazila": "Dhaka South City Corporation",
+          "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.702023,
+            "lng": 90.420292
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Tejgaon Agricultural Institute",
-          nameBn: "তেজগাঁও কৃষি ইনুস্টিটিউট",
-          location: "Current Agricultural University area",
-          locationBn: "বর্তমান কৃষি বিশ্ববিদ্যালয় এলাকা"
+          "id": "dhaka-tejgaon-agricultural-institute",
+          "name": "Tejgaon Agricultural Institute",
+          "nameBn": "তেজগাঁও কৃষি ইনস্টিটিউট",
+          "location": "Current Agricultural University area",
+          "locationBn": "বর্তমান কৃষি বিশ্ববিদ্যালয় এলাকা",
+          "adm3Pcode": "BGD.003.001.007",
+          "upazila": "Dhaka North City Corporation",
+          "upazilaBn": "ঢাকা উত্তর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.771986,
+            "lng": 90.375502
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "MNA Hostel",
-          nameBn: "এম এন এ হোস্টেল",
-          location: "Parliament building area (old)",
-          locationBn: "সংসদ ভবন এলাকা (পুরাতন)"
+          "id": "dhaka-mna-hostel",
+          "name": "MNA Hostel",
+          "nameBn": "এম এন এ হোস্টেল",
+          "location": "Parliament building area (old)",
+          "locationBn": "সংসদ ভবন এলাকা (পুরাতন)",
+          "adm3Pcode": "BGD.003.001.007",
+          "upazila": "Dhaka North City Corporation",
+          "upazilaBn": "ঢাকা উত্তর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.762288,
+            "lng": 90.378548
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Jinjira Killing Field",
-          nameBn: "জিঞ্জিরা বধ্যভূমি",
-          location: "Keraniganj",
-          locationBn: "কেরানীগঞ্জ"
+          "id": "dhaka-jinjira-killing-field",
+          "name": "Jinjira Killing Field",
+          "nameBn": "জিঞ্জিরা বধ্যভূমি",
+          "location": "Keraniganj",
+          "locationBn": "কেরানীগঞ্জ",
+          "adm3Pcode": "BGD.003.001.003",
+          "upazila": "Keraniganj",
+          "upazilaBn": "কেরাণীগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.706387,
+            "lng": 90.395984
+          },
+          "precision": "locality",
+          "category": "killing_field"
         },
         {
-          name: "Savar Dairy Farm",
-          nameBn: "সাভার ডেইরি ফার্ম",
-          location: "Savar",
-          locationBn: "সাভার"
+          "id": "dhaka-savar-dairy-farm",
+          "name": "Savar Dairy Farm",
+          "nameBn": "সাভার ডেইরি ফার্ম",
+          "location": "Savar",
+          "locationBn": "সাভার",
+          "adm3Pcode": "BGD.003.001.005",
+          "upazila": "Savar",
+          "upazilaBn": "সাভার",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.880118,
+            "lng": 90.276602
+          },
+          "precision": "exact",
+          "category": "killing_field"
         },
         {
-          name: "Dhamrai Killing Field",
-          nameBn: "ধামরাই বধ্যভূমি",
-          location: "Kalampur Bazar and Bangshahi River",
-          locationBn: "কালামপুর বাজার ও বংশাই নদী"
+          "id": "dhaka-dhamrai-killing-field",
+          "name": "Dhamrai Killing Field",
+          "nameBn": "ধামরাই বধ্যভূমি",
+          "location": "Kalampur Bazar and Bangshahi River",
+          "locationBn": "কালামপুর বাজার ও বংশাই নদী",
+          "adm3Pcode": "BGD.003.001.001",
+          "upazila": "Dhamrai",
+          "upazilaBn": "ধামরাই",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.91835,
+            "lng": 90.21421
+          },
+          "precision": "upazila",
+          "category": "killing_field"
         }
       ]
     },
     {
-      id: 22,
-      name: "Dinajpur",
-      nameBn: "দিনাজপুর",
-      division: "Rangpur",
-      divisionBn: "রংপুর",
-      siteCount: 7,
-      sites: [
-        { name: "Kutibari Killing Field", nameBn: "কুটিবাড়ি বধ্যভূমি", location: "Dinajpur town", locationBn: "দিনাজপুর শহর" },
-        { name: "Railway Kitchen", nameBn: "রেলওয়ে কিচেন", location: "Railway Station area", locationBn: "রেলওয়ে স্টেশন এলাকা" },
-        { name: "Birol Killing Field", nameBn: "বিরল বধ্যভূমি", location: "Bohla village", locationBn: "বহলা গ্রাম" },
-        { name: "Parbatipur Home Signal", nameBn: "পার্বতীপুর হোম সিগন্যাল", location: "Railway Junction area", locationBn: "রেলওয়ে জংশন এলাকা" },
-        { name: "Chirirbandar JB School", nameBn: "চিরিরবন্দর জেবি স্কুল", location: "Chirirbandar", locationBn: "চিরিরবন্দর" },
-        { name: "Setabganj Killing Field", nameBn: "সেতাবগঞ্জ বধ্যভূমি", location: "Bochaganj", locationBn: "বোচাগঞ্জ" },
-        { name: "Chararhat Killing Field", nameBn: "চড়ারহাট বধ্যভূমি", location: "Nawabganj", locationBn: "নবাবগঞ্জ" }
+      "id": 22,
+      "adm2Pcode": "BGD.007.001",
+      "bbsCode": "BD5527",
+      "adm1Pcode": "BGD.007",
+      "name": "Dinajpur",
+      "nameBn": "দিনাজপুর",
+      "division": "Rangpur",
+      "divisionBn": "রংপুর",
+      "centroid": {
+        "lng": 88.64778,
+        "lat": 25.72171
+      },
+      "siteCount": 7,
+      "sites": [
+        {
+          "id": "dinajpur-kutibari-killing-field",
+          "name": "Kutibari Killing Field",
+          "nameBn": "কুটিবাড়ি বধ্যভূমি",
+          "location": "Dinajpur town",
+          "locationBn": "দিনাজপুর শহর",
+          "adm3Pcode": "BGD.007.001.011",
+          "upazila": "Dinajpur Sadar",
+          "upazilaBn": "দিনাজপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.55532,
+            "lng": 88.66269
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "dinajpur-railway-kitchen",
+          "name": "Railway Kitchen",
+          "nameBn": "রেলওয়ে কিচেন",
+          "location": "Railway Station area",
+          "locationBn": "রেলওয়ে স্টেশন এলাকা",
+          "adm3Pcode": "BGD.007.001.011",
+          "upazila": "Dinajpur Sadar",
+          "upazilaBn": "দিনাজপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.55532,
+            "lng": 88.66269
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "dinajpur-birol-killing-field",
+          "name": "Birol Killing Field",
+          "nameBn": "বিরল বধ্যভূমি",
+          "location": "Bohla village",
+          "locationBn": "বহলা গ্রাম",
+          "adm3Pcode": "BGD.007.001.003",
+          "upazila": "Birol",
+          "upazilaBn": "বিরল",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.63636,
+            "lng": 88.54662
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "dinajpur-parbatipur-home-signal",
+          "name": "Parbatipur Home Signal",
+          "nameBn": "পার্বতীপুর হোম সিগন্যাল",
+          "location": "Railway Junction area",
+          "locationBn": "রেলওয়ে জংশন এলাকা",
+          "adm3Pcode": "BGD.007.001.013",
+          "upazila": "Parbatipur",
+          "upazilaBn": "পার্বতীপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.653216,
+            "lng": 88.915503
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "dinajpur-chirirbandar-jb-school",
+          "name": "Chirirbandar JB School",
+          "nameBn": "চিরিরবন্দর জেবি স্কুল",
+          "location": "Chirirbandar",
+          "locationBn": "চিরিরবন্দর",
+          "adm3Pcode": "BGD.007.001.005",
+          "upazila": "Chirirbandar",
+          "upazilaBn": "চিরিরবন্দর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.65699,
+            "lng": 88.7762
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "dinajpur-setabganj-killing-field",
+          "name": "Setabganj Killing Field",
+          "nameBn": "সেতাবগঞ্জ বধ্যভূমি",
+          "location": "Bochaganj",
+          "locationBn": "বোচাগঞ্জ",
+          "adm3Pcode": "BGD.007.001.004",
+          "upazila": "Bochaganj",
+          "upazilaBn": "বোচাগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.801655,
+            "lng": 88.459478
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "dinajpur-chararhat-killing-field",
+          "name": "Chararhat Killing Field",
+          "nameBn": "চড়ারহাট বধ্যভূমি",
+          "location": "Nawabganj",
+          "locationBn": "নবাবগঞ্জ",
+          "adm3Pcode": "BGD.007.001.012",
+          "upazila": "Nababganj",
+          "upazilaBn": "নবাবগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.41912,
+            "lng": 89.0777
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 23,
-      name: "Naogaon",
-      nameBn: "নওগাঁ",
-      division: "Rajshahi",
-      divisionBn: "রাজশাহী",
-      siteCount: 7,
-      sites: [
-        { name: "Pakuria Killing Field", nameBn: "পাকুরিয়া বধ্যভূমি", location: "Manda", locationBn: "মান্দা" },
-        { name: "Taj Cinema Hall", nameBn: "তাজ সিনেমা হল", location: "Naogaon Sadar", locationBn: "নওগাঁ সদর" },
-        { name: "Balihar Killing Field", nameBn: "বলিহার বধ্যভূমি", location: "Balihar Rajbari area", locationBn: "বলিহার রাজবাড়ি এলাকা" },
-        { name: "Dogachi Killing Field", nameBn: "দোগাছি বধ্যভূমি", location: "Sadar upazila", locationBn: "সদর উপজেলা" },
-        { name: "Ataikula Mass Grave", nameBn: "আতাইকুলা গণকবর", location: "Raninagar", locationBn: "রানীনগর" },
-        { name: "Paharpur Killing Field", nameBn: "পাহাড়পুর বধ্যভূমি", location: "Badalgachi", locationBn: "বদলগাছি" },
-        { name: "Hapania Killing Field", nameBn: "হাপানিয়া বধ্যভূমি", location: "Sapahar", locationBn: "সাপাহার" }
+      "id": 23,
+      "adm2Pcode": "BGD.006.003",
+      "bbsCode": "BD5064",
+      "adm1Pcode": "BGD.006",
+      "name": "Naogaon",
+      "nameBn": "নওগাঁ",
+      "division": "Rajshahi",
+      "divisionBn": "রাজশাহী",
+      "centroid": {
+        "lng": 88.73185,
+        "lat": 24.92509
+      },
+      "siteCount": 7,
+      "sites": [
+        {
+          "id": "naogaon-pakuria-killing-field",
+          "name": "Pakuria Killing Field",
+          "nameBn": "পাকুরিয়া বধ্যভূমি",
+          "location": "Manda",
+          "locationBn": "মান্দা",
+          "adm3Pcode": "BGD.006.003.004",
+          "upazila": "Manda",
+          "upazilaBn": "মান্দা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.72153,
+            "lng": 88.68423
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "naogaon-taj-cinema-hall",
+          "name": "Taj Cinema Hall",
+          "nameBn": "তাজ সিনেমা হল",
+          "location": "Naogaon Sadar",
+          "locationBn": "নওগাঁ সদর",
+          "adm3Pcode": "BGD.006.003.006",
+          "upazila": "Naogaon Sadar",
+          "upazilaBn": "নওগাঁ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.807478,
+            "lng": 88.947779
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "naogaon-balihar-killing-field",
+          "name": "Balihar Killing Field",
+          "nameBn": "বলিহার বধ্যভূমি",
+          "location": "Balihar Rajbari area",
+          "locationBn": "বলিহার রাজবাড়ি এলাকা",
+          "adm3Pcode": "BGD.006.003.006",
+          "upazila": "Naogaon Sadar",
+          "upazilaBn": "নওগাঁ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.79511,
+            "lng": 88.91684
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "naogaon-dogachi-killing-field",
+          "name": "Dogachi Killing Field",
+          "nameBn": "দোগাছি বধ্যভূমি",
+          "location": "Sadar upazila",
+          "locationBn": "সদর উপজেলা",
+          "adm3Pcode": "BGD.006.003.006",
+          "upazila": "Naogaon Sadar",
+          "upazilaBn": "নওগাঁ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.79511,
+            "lng": 88.91684
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "naogaon-ataikula-mass-grave",
+          "name": "Ataikula Mass Grave",
+          "nameBn": "আতাইকুলা গণকবর",
+          "location": "Raninagar",
+          "locationBn": "রানীনগর",
+          "adm3Pcode": "BGD.006.003.010",
+          "upazila": "Raninagar",
+          "upazilaBn": "রাণীনগর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.7359,
+            "lng": 88.96608
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
+        },
+        {
+          "id": "naogaon-paharpur-killing-field",
+          "name": "Paharpur Killing Field",
+          "nameBn": "পাহাড়পুর বধ্যভূমি",
+          "location": "Badalgachi",
+          "locationBn": "বদলগাছি",
+          "adm3Pcode": "BGD.006.003.002",
+          "upazila": "Badalgachhi",
+          "upazilaBn": "বদলগাছী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.037672,
+            "lng": 88.9712
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "naogaon-hapania-killing-field",
+          "name": "Hapania Killing Field",
+          "nameBn": "হাপানিয়া বধ্যভূমি",
+          "location": "Sapahar",
+          "locationBn": "সাপাহার",
+          "adm3Pcode": "BGD.006.003.011",
+          "upazila": "Sapahar",
+          "upazilaBn": "সাপাহার",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.14876,
+            "lng": 88.53097
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 24,
-      name: "Narail",
-      nameBn: "নড়াইল",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 4,
-      sites: [
-        { name: "Dakbangla Killing Field", nameBn: "ডাকবাংলো বধ্যভূমি", location: "Narail Sadar, banks of Chitra River", locationBn: "নড়াইল সদর, চিত্রা নদীর পাড়" },
-        { name: "Launch Ghat Killing Field", nameBn: "লঞ্চঘাট বধ্যভূমি", location: "Banks of Chitra River, Judge Court area", locationBn: "চিত্রা নদীর পাড়, জজ কোর্ট এলাকা" },
-        { name: "Water Development Board", nameBn: "পানি উন্নয়ন বোর্ড", location: "Narail Sadar", locationBn: "নড়াইল সদর" },
-        { name: "Itna Massacre", nameBn: "ইটনা গণহত্যা", location: "Lohagara", locationBn: "লোহাগড়া", casualties: 39 }
+      "id": 24,
+      "adm2Pcode": "BGD.004.009",
+      "bbsCode": "BD4065",
+      "adm1Pcode": "BGD.004",
+      "name": "Narail",
+      "nameBn": "নড়াইল",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 89.55508,
+        "lat": 23.15019
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "narail-dakbangla-killing-field",
+          "name": "Dakbangla Killing Field",
+          "nameBn": "ডাকবাংলো বধ্যভূমি",
+          "location": "Narail Sadar, banks of Chitra River",
+          "locationBn": "নড়াইল সদর, চিত্রা নদীর পাড়",
+          "adm3Pcode": "BGD.004.009.003",
+          "upazila": "Narail Sadar",
+          "upazilaBn": "নড়াইল সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.1696,
+            "lng": 89.49851
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "narail-launch-ghat-killing-field",
+          "name": "Launch Ghat Killing Field",
+          "nameBn": "লঞ্চঘাট বধ্যভূমি",
+          "location": "Banks of Chitra River, Judge Court area",
+          "locationBn": "চিত্রা নদীর পাড়, জজ কোর্ট এলাকা",
+          "adm3Pcode": "BGD.004.009.003",
+          "upazila": "Narail Sadar",
+          "upazilaBn": "নড়াইল সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.1696,
+            "lng": 89.49851
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "narail-water-development-board",
+          "name": "Water Development Board",
+          "nameBn": "পানি উন্নয়ন বোর্ড",
+          "location": "Narail Sadar",
+          "locationBn": "নড়াইল সদর",
+          "adm3Pcode": "BGD.004.009.003",
+          "upazila": "Narail Sadar",
+          "upazilaBn": "নড়াইল সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.1696,
+            "lng": 89.49851
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "narail-itna-massacre",
+          "name": "Itna Massacre",
+          "nameBn": "ইটনা গণহত্যা",
+          "location": "Lohagara",
+          "locationBn": "লোহাগড়া",
+          "adm3Pcode": "BGD.004.009.002",
+          "upazila": "Lohagara",
+          "upazilaBn": "লোহাগড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.18819,
+            "lng": 89.64991
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "casualties": 39
+        }
       ]
     },
     {
-      id: 25,
-      name: "Narsingdi",
-      nameBn: "নরসিংদী",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 6,
-      sites: [
-        { name: "Telephone Exchange", nameBn: "টেলিফোন এক্সচেঞ্জ", location: "Narsingdi town", locationBn: "নরসিংদী শহর" },
-        { name: "Panchdona Bridge", nameBn: "পাঁচদোনা সেতু", location: "Panchdona", locationBn: "পাঁচদোনা" },
-        { name: "Khatehara Bridge", nameBn: "খাটেহারা সেতু", location: "Tarabo road", locationBn: "তারাবো সড়ক" },
-        { name: "Putia Killing Field", nameBn: "পুটিয়া বধ্যভূমি", location: "Shibpur", locationBn: "শিবপুর" },
-        { name: "Ghasirdia Killing Field", nameBn: "ঘাসিরদিয়া বধ্যভূমি", location: "Shibpur", locationBn: "শিবপুর" },
-        { name: "Belabo Killing Field", nameBn: "বেলাব বধ্যভূমি", location: "Banks of Arial Khan River", locationBn: "আড়িয়াল খাঁ নদীর তীর" }
+      "id": 25,
+      "adm2Pcode": "BGD.003.010",
+      "bbsCode": "BD3068",
+      "adm1Pcode": "BGD.003",
+      "name": "Narsingdi",
+      "nameBn": "নরসিংদী",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 90.78709,
+        "lat": 23.99507
+      },
+      "siteCount": 6,
+      "sites": [
+        {
+          "id": "narsingdi-telephone-exchange",
+          "name": "Telephone Exchange",
+          "nameBn": "টেলিফোন এক্সচেঞ্জ",
+          "location": "Narsingdi town",
+          "locationBn": "নরসিংদী শহর",
+          "adm3Pcode": "BGD.003.010.003",
+          "upazila": "Narsingdi Sadar",
+          "upazilaBn": "নরসিংদী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.85171,
+            "lng": 90.67366
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "narsingdi-panchdona-bridge",
+          "name": "Panchdona Bridge",
+          "nameBn": "পাঁচদোনা সেতু",
+          "location": "Panchdona",
+          "locationBn": "পাঁচদোনা",
+          "adm3Pcode": "BGD.003.010.003",
+          "upazila": "Narsingdi Sadar",
+          "upazilaBn": "নরসিংদী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.893549,
+            "lng": 90.664826
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "narsingdi-khatehara-bridge",
+          "name": "Khatehara Bridge",
+          "nameBn": "খাটেহারা সেতু",
+          "location": "Tarabo road",
+          "locationBn": "তারাবো সড়ক",
+          "adm3Pcode": "BGD.003.010.003",
+          "upazila": "Narsingdi Sadar",
+          "upazilaBn": "নরসিংদী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.85171,
+            "lng": 90.67366
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "narsingdi-putia-killing-field",
+          "name": "Putia Killing Field",
+          "nameBn": "পুটিয়া বধ্যভূমি",
+          "location": "Shibpur",
+          "locationBn": "শিবপুর",
+          "adm3Pcode": "BGD.003.010.006",
+          "upazila": "Shibpur",
+          "upazilaBn": "শিবপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.03878,
+            "lng": 90.73721
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "narsingdi-ghasirdia-killing-field",
+          "name": "Ghasirdia Killing Field",
+          "nameBn": "ঘাসিরদিয়া বধ্যভূমি",
+          "location": "Shibpur",
+          "locationBn": "শিবপুর",
+          "adm3Pcode": "BGD.003.010.006",
+          "upazila": "Shibpur",
+          "upazilaBn": "শিবপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.03878,
+            "lng": 90.73721
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "narsingdi-belabo-killing-field",
+          "name": "Belabo Killing Field",
+          "nameBn": "বেলাব বধ্যভূমি",
+          "location": "Banks of Arial Khan River",
+          "locationBn": "আড়িয়াল খাঁ নদীর তীর",
+          "adm3Pcode": "BGD.003.010.001",
+          "upazila": "Belabo",
+          "upazilaBn": "বেলাবো",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.104846,
+            "lng": 90.852046
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 26,
-      name: "Natore",
-      nameBn: "নাটোর",
-      division: "Rajshahi",
-      divisionBn: "রাজশাহী",
-      siteCount: 6,
-      sites: [
-        { name: "Phulbagan Killing Field", nameBn: "ফুলবাগান বধ্যভূমি", location: "Natore Rajbari/town area", locationBn: "নাটোর রাজবাড়ি/শহর এলাকা" },
-        { name: "Chhatni Mass Grave", nameBn: "ছাতনী গণকবর", location: "Sadar upazila", locationBn: "সদর উপজেলা" },
-        { name: "Gopalpur Sugar Mill", nameBn: "গোপালপুর সুগারমিল", location: "Lalpur (Shahid Sagar)", locationBn: "লালপুর (শহীদ সাগর)" },
-        { name: "Baura Rail Bridge", nameBn: "বাউড়া রেল ব্রিজ", location: "Lalpur", locationBn: "লালপুর" },
-        { name: "Moyna Mass Grave", nameBn: "ময়না গণকবর", location: "Lalpur", locationBn: "লালপুর" },
-        { name: "Dattapara Killing Field", nameBn: "দত্তপাড়া বধ্যভূমি", location: "Natore Sadar", locationBn: "নাটোর সদর" }
+      "id": 26,
+      "adm2Pcode": "BGD.006.004",
+      "bbsCode": "BD5069",
+      "adm1Pcode": "BGD.006",
+      "name": "Natore",
+      "nameBn": "নাটোর",
+      "division": "Rajshahi",
+      "divisionBn": "রাজশাহী",
+      "centroid": {
+        "lng": 89.07513,
+        "lat": 24.35265
+      },
+      "siteCount": 6,
+      "sites": [
+        {
+          "id": "natore-phulbagan-killing-field",
+          "name": "Phulbagan Killing Field",
+          "nameBn": "ফুলবাগান বধ্যভূমি",
+          "location": "Natore Rajbari/town area",
+          "locationBn": "নাটোর রাজবাড়ি/শহর এলাকা",
+          "adm3Pcode": "BGD.006.004.006",
+          "upazila": "Natore Sadar",
+          "upazilaBn": "নাটোর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.38907,
+            "lng": 89.02822
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "natore-chhatni-mass-grave",
+          "name": "Chhatni Mass Grave",
+          "nameBn": "ছাতনী গণকবর",
+          "location": "Sadar upazila",
+          "locationBn": "সদর উপজেলা",
+          "adm3Pcode": "BGD.006.004.006",
+          "upazila": "Natore Sadar",
+          "upazilaBn": "নাটোর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.43859,
+            "lng": 88.95283
+          },
+          "precision": "locality",
+          "category": "mass_grave"
+        },
+        {
+          "id": "natore-gopalpur-sugar-mill",
+          "name": "Gopalpur Sugar Mill",
+          "nameBn": "গোপালপুর সুগারমিল",
+          "location": "Lalpur (Shahid Sagar)",
+          "locationBn": "লালপুর (শহীদ সাগর)",
+          "adm3Pcode": "BGD.006.004.004",
+          "upazila": "Lalpur",
+          "upazilaBn": "লালপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.178105,
+            "lng": 88.965403
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "natore-baura-rail-bridge",
+          "name": "Baura Rail Bridge",
+          "nameBn": "বাউড়া রেল ব্রিজ",
+          "location": "Lalpur",
+          "locationBn": "লালপুর",
+          "adm3Pcode": "BGD.006.004.004",
+          "upazila": "Lalpur",
+          "upazilaBn": "লালপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.18246,
+            "lng": 88.9565
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "natore-moyna-mass-grave",
+          "name": "Moyna Mass Grave",
+          "nameBn": "ময়না গণকবর",
+          "location": "Lalpur",
+          "locationBn": "লালপুর",
+          "adm3Pcode": "BGD.006.004.004",
+          "upazila": "Lalpur",
+          "upazilaBn": "লালপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.18246,
+            "lng": 88.9565
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
+        },
+        {
+          "id": "natore-dattapara-killing-field",
+          "name": "Dattapara Killing Field",
+          "nameBn": "দত্তপাড়া বধ্যভূমি",
+          "location": "Natore Sadar",
+          "locationBn": "নাটোর সদর",
+          "adm3Pcode": "BGD.006.004.006",
+          "upazila": "Natore Sadar",
+          "upazilaBn": "নাটোর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.40167,
+            "lng": 89.031009
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 27,
-      name: "Narayanganj",
-      nameBn: "নারায়ণগঞ্জ",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 5,
-      sites: [
-        { name: "Fatulla Killing Field", nameBn: "ফতুল্লা বধ্যভূমি", location: "Panchabati, Hariharpara", locationBn: "পঞ্চবটি, হরিহরপাড়া" },
-        { name: "Shimrail Killing Field", nameBn: "শিমরাইল বধ্যভূমি", location: "Siddhirganj", locationBn: "সিদ্ধিরগঞ্জ" },
-        { name: "Adamjee Killing Field", nameBn: "আদমজী বধ্যভূমি", location: "Inside and outside Adamjee Jute Mill", locationBn: "আদমজী জুট মিলের ভেতর ও বাইরে" },
-        { name: "Bandar Ferry Ghat", nameBn: "বন্দর খেয়াঘাট", location: "East bank of Shitalakshya River", locationBn: "শীতলক্ষ্যা নদীর পূর্ব পাড়" },
-        { name: "Boktaboli Massacre", nameBn: "বক্তাবলী গণহত্যা", location: "Boktaboli Pargana", locationBn: "বক্তাবলী পরগনা" }
+      "id": 27,
+      "adm2Pcode": "BGD.003.009",
+      "bbsCode": "BD3067",
+      "adm1Pcode": "BGD.003",
+      "name": "Narayanganj",
+      "nameBn": "নারায়ণগঞ্জ",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 90.59048,
+        "lat": 23.74063
+      },
+      "siteCount": 5,
+      "sites": [
+        {
+          "id": "narayanganj-fatulla-killing-field",
+          "name": "Fatulla Killing Field",
+          "nameBn": "ফতুল্লা বধ্যভূমি",
+          "location": "Panchabati, Hariharpara",
+          "locationBn": "পঞ্চবটি, হরিহরপাড়া",
+          "adm3Pcode": "BGD.003.009.004",
+          "upazila": "Narayanganj Sadar",
+          "upazilaBn": "নারায়নগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.650351,
+            "lng": 90.475788
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "narayanganj-shimrail-killing-field",
+          "name": "Shimrail Killing Field",
+          "nameBn": "শিমরাইল বধ্যভূমি",
+          "location": "Siddhirganj",
+          "locationBn": "সিদ্ধিরগঞ্জ",
+          "adm3Pcode": "BGD.003.009.006",
+          "upazila": "Narayanganj City Corporation",
+          "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.702474,
+            "lng": 90.510585
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "narayanganj-adamjee-killing-field",
+          "name": "Adamjee Killing Field",
+          "nameBn": "আদমজী বধ্যভূমি",
+          "location": "Inside and outside Adamjee Jute Mill",
+          "locationBn": "আদমজী জুট মিলের ভেতর ও বাইরে",
+          "adm3Pcode": "BGD.003.009.006",
+          "upazila": "Narayanganj City Corporation",
+          "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.659295,
+            "lng": 90.51215
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "narayanganj-bandar-ferry-ghat",
+          "name": "Bandar Ferry Ghat",
+          "nameBn": "বন্দর খেয়াঘাট",
+          "location": "East bank of Shitalakshya River",
+          "locationBn": "শীতলক্ষ্যা নদীর পূর্ব পাড়",
+          "adm3Pcode": "BGD.003.009.006",
+          "upazila": "Narayanganj City Corporation",
+          "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 23.615178,
+            "lng": 90.50776
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "narayanganj-boktaboli-massacre",
+          "name": "Boktaboli Massacre",
+          "nameBn": "বক্তাবলী গণহত্যা",
+          "location": "Boktaboli Pargana",
+          "locationBn": "বক্তাবলী পরগনা",
+          "adm3Pcode": "BGD.003.009.004",
+          "upazila": "Narayanganj Sadar",
+          "upazilaBn": "নারায়নগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.6368,
+            "lng": 90.49028
+          },
+          "precision": "upazila",
+          "category": "massacre"
+        }
       ]
     },
     {
-      id: 28,
-      name: "Nilphamari",
-      nameBn: "নীলফামারী",
-      division: "Rangpur",
-      divisionBn: "রংপুর",
-      siteCount: 5,
-      sites: [
-        { name: "Saidpur Cantonment", nameBn: "সৈয়দপুর ক্যান্টনমেন্ট", location: "Golahat killing field (train killings)", locationBn: "গোলাহাট বধ্যভূমি (ট্রেনে হত্যা)" },
-        { name: "Saidpur Railway Workshop", nameBn: "সৈয়দপুর রেলওয়ে কারখানা", location: "Inside and outside the workshop", locationBn: "কারখানার ভেতরে ও বাইরে" },
-        { name: "Balakhana Killing Field", nameBn: "বালাখানা বধ্যভূমি", location: "Adjacent to Rangpur Cantonment", locationBn: "রংপুর ক্যান্টনমেন্ট সংলগ্ন" },
-        { name: "Dimla Killing Field", nameBn: "ডিমলা বধ্যভূমি", location: "Dimla and Jaldhaka", locationBn: "ডিমলা ও জলঢাকা" },
-        { name: "Jharuar Bil", nameBn: "ঝাড়ুয়ার বিল", location: "Saidpur", locationBn: "সৈয়দপুর" }
+      "id": 28,
+      "adm2Pcode": "BGD.007.005",
+      "bbsCode": "BD5573",
+      "adm1Pcode": "BGD.007",
+      "name": "Nilphamari",
+      "nameBn": "নীলফামারী",
+      "division": "Rangpur",
+      "divisionBn": "রংপুর",
+      "centroid": {
+        "lng": 88.93483,
+        "lat": 26.01685
+      },
+      "siteCount": 5,
+      "sites": [
+        {
+          "id": "nilphamari-saidpur-cantonment",
+          "name": "Saidpur Cantonment",
+          "nameBn": "সৈয়দপুর ক্যান্টনমেন্ট",
+          "location": "Golahat killing field (train killings)",
+          "locationBn": "গোলাহাট বধ্যভূমি (ট্রেনে হত্যা)",
+          "adm3Pcode": "BGD.007.005.006",
+          "upazila": "Saidpur",
+          "upazilaBn": "সৈয়দপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.761604,
+            "lng": 88.912612
+          },
+          "precision": "exact",
+          "category": "torture_and_killing_site"
+        },
+        {
+          "id": "nilphamari-saidpur-railway-workshop",
+          "name": "Saidpur Railway Workshop",
+          "nameBn": "সৈয়দপুর রেলওয়ে কারখানা",
+          "location": "Inside and outside the workshop",
+          "locationBn": "কারখানার ভেতরে ও বাইরে",
+          "adm3Pcode": "BGD.007.005.006",
+          "upazila": "Saidpur",
+          "upazilaBn": "সৈয়দপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.791,
+            "lng": 88.888
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "nilphamari-balakhana-killing-field",
+          "name": "Balakhana Killing Field",
+          "nameBn": "বালাখানা বধ্যভূমি",
+          "location": "Adjacent to Rangpur Cantonment",
+          "locationBn": "রংপুর ক্যান্টনমেন্ট সংলগ্ন",
+          "adm3Pcode": "BGD.007.005.006",
+          "upazila": "Saidpur",
+          "upazilaBn": "সৈয়দপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.77877,
+            "lng": 88.89971
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "nilphamari-dimla-killing-field",
+          "name": "Dimla Killing Field",
+          "nameBn": "ডিমলা বধ্যভূমি",
+          "location": "Dimla and Jaldhaka",
+          "locationBn": "ডিমলা ও জলঢাকা",
+          "adm3Pcode": "BGD.007.005.003",
+          "upazila": "Jaldhaka",
+          "upazilaBn": "জলঢাকা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.01987,
+            "lng": 89.01682
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "nilphamari-jharuar-bil",
+          "name": "Jharuar Bil",
+          "nameBn": "ঝাড়ুয়ার বিল",
+          "location": "Saidpur",
+          "locationBn": "সৈয়দপুর",
+          "adm3Pcode": "BGD.007.005.006",
+          "upazila": "Saidpur",
+          "upazilaBn": "সৈয়দপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.77877,
+            "lng": 88.89971
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 29,
-      name: "Netrokona",
-      nameBn: "নেত্রকোনা",
-      division: "Mymensingh",
-      divisionBn: "ময়মনসিংহ",
-      siteCount: 5,
-      sites: [
-        { name: "Jaria Killing Field", nameBn: "জারিয়া বধ্যভূমি", location: "Purbadhala, banks of Kangsha River", locationBn: "পূর্বধলা, কংস নদের তীর" },
-        { name: "Moktarpara Bridge", nameBn: "মোক্তারপাড়া সেতু", location: "Mogra River bridge", locationBn: "মগড়া নদীর ব্রিজ" },
-        { name: "Birishiri Killing Field", nameBn: "বিরিশিরি বধ্যভূমি", location: "Durgapur", locationBn: "দুর্গাপুর" },
-        { name: "Kalmakanda Killing Field", nameBn: "কলমাকান্দা বধ্যভূমি", location: "Banks of Ubdhakhali River", locationBn: "উবধাখালি নদীর পাড়" },
-        { name: "Barhatta Killing Field", nameBn: "বারহাট্টা বধ্যভূমি", location: "Barhatta", locationBn: "বারহাট্টা" }
+      "id": 29,
+      "adm2Pcode": "BGD.005.003",
+      "bbsCode": "BD4572",
+      "adm1Pcode": "BGD.005",
+      "name": "Netrakona",
+      "nameBn": "নেত্রকোণা",
+      "division": "Mymensingh",
+      "divisionBn": "ময়মনসিংহ",
+      "centroid": {
+        "lng": 90.76928,
+        "lat": 24.96298
+      },
+      "siteCount": 5,
+      "sites": [
+        {
+          "id": "netrakona-jaria-killing-field",
+          "name": "Jaria Killing Field",
+          "nameBn": "জারিয়া বধ্যভূমি",
+          "location": "Purbadhala, banks of Kangsha River",
+          "locationBn": "পূর্বধলা, কংস নদের তীর",
+          "adm3Pcode": "BGD.005.003.010",
+          "upazila": "Purbadhala",
+          "upazilaBn": "পূর্বধলা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.010165,
+            "lng": 90.64667
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "netrakona-moktarpara-bridge",
+          "name": "Moktarpara Bridge",
+          "nameBn": "মোক্তারপাড়া সেতু",
+          "location": "Mogra River bridge",
+          "locationBn": "মগড়া নদীর ব্রিজ",
+          "adm3Pcode": "BGD.005.003.009",
+          "upazila": "Netrakona Sadar",
+          "upazilaBn": "নেত্রকোণা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.8733,
+            "lng": 90.72652
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "netrakona-birishiri-killing-field",
+          "name": "Birishiri Killing Field",
+          "nameBn": "বিরিশিরি বধ্যভূমি",
+          "location": "Durgapur",
+          "locationBn": "দুর্গাপুর",
+          "adm3Pcode": "BGD.005.003.003",
+          "upazila": "Durgapur",
+          "upazilaBn": "দুর্গাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.108679,
+            "lng": 90.674389
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "netrakona-kalmakanda-killing-field",
+          "name": "Kalmakanda Killing Field",
+          "nameBn": "কলমাকান্দা বধ্যভূমি",
+          "location": "Banks of Ubdhakhali River",
+          "locationBn": "উবধাখালি নদীর পাড়",
+          "adm3Pcode": "BGD.005.003.005",
+          "upazila": "Kalmakanda",
+          "upazilaBn": "কলমাকান্দা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.07716,
+            "lng": 90.88826
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "netrakona-barhatta-killing-field",
+          "name": "Barhatta Killing Field",
+          "nameBn": "বারহাট্টা বধ্যভূমি",
+          "location": "Barhatta",
+          "locationBn": "বারহাট্টা",
+          "adm3Pcode": "BGD.005.003.002",
+          "upazila": "Barhatta",
+          "upazilaBn": "বারহাট্টা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.89167,
+            "lng": 90.89087
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 30,
-      name: "Noakhali",
-      nameBn: "নোয়াখালী",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 4,
-      sites: [
-        { name: "Sonapur Killing Field", nameBn: "সোনাপুর বধ্যভূমি", location: "Sonapur and Sripur", locationBn: "সোনাপুর ও শ্রীপুর" },
-        { name: "PTI Killing Field", nameBn: "পিটিআই বধ্যভূমি", location: "Maijdee", locationBn: "মাইজদী" },
-        { name: "Begumganj Technical", nameBn: "বেগমগঞ্জ টেকনিক্যাল", location: "Begumganj Chowrasta", locationBn: "বেগমগঞ্জ চৌরাস্তা" },
-        { name: "Kalapol Killing Field", nameBn: "কালাপোল বধ্যভূমি", location: "Begumganj", locationBn: "বেগমগঞ্জ" }
+      "id": 30,
+      "adm2Pcode": "BGD.002.010",
+      "bbsCode": "BD2075",
+      "adm1Pcode": "BGD.002",
+      "name": "Noakhali",
+      "nameBn": "নোয়াখালী",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 91.12285,
+        "lat": 22.83287
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "noakhali-sonapur-killing-field",
+          "name": "Sonapur Killing Field",
+          "nameBn": "সোনাপুর বধ্যভূমি",
+          "location": "Sonapur and Sripur",
+          "locationBn": "সোনাপুর ও শ্রীপুর",
+          "adm3Pcode": "BGD.002.010.009",
+          "upazila": "Noakhali Sadar",
+          "upazilaBn": "নোয়াখালী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.825407,
+            "lng": 91.101249
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "noakhali-pti-killing-field",
+          "name": "PTI Killing Field",
+          "nameBn": "পিটিআই বধ্যভূমি",
+          "location": "Maijdee",
+          "locationBn": "মাইজদী",
+          "adm3Pcode": "BGD.002.010.009",
+          "upazila": "Noakhali Sadar",
+          "upazilaBn": "নোয়াখালী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.80128,
+            "lng": 91.06216
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "noakhali-begumganj-technical",
+          "name": "Begumganj Technical",
+          "nameBn": "বেগমগঞ্জ টেকনিক্যাল",
+          "location": "Begumganj Chowrasta",
+          "locationBn": "বেগমগঞ্জ চৌরাস্তা",
+          "adm3Pcode": "BGD.002.010.001",
+          "upazila": "Begumganj",
+          "upazilaBn": "বেগমগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.944287,
+            "lng": 91.105306
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "noakhali-kalapol-killing-field",
+          "name": "Kalapol Killing Field",
+          "nameBn": "কালাপোল বধ্যভূমি",
+          "location": "Begumganj",
+          "locationBn": "বেগমগঞ্জ",
+          "adm3Pcode": "BGD.002.010.001",
+          "upazila": "Begumganj",
+          "upazilaBn": "বেগমগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.94639,
+            "lng": 91.12173
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 31,
-      name: "Panchagarh",
-      nameBn: "পঞ্চগড়",
-      division: "Rangpur",
-      divisionBn: "রংপুর",
-      siteCount: 3,
-      sites: [
-        { name: "Dhakkamara Killing Field", nameBn: "ধাক্কামারা বধ্যভূমি", location: "Panchagarh Sadar, banks of Karatoya River", locationBn: "পঞ্চগড় সদর, করতোয়া নদীর তীর" },
-        { name: "Chapchup Bil", nameBn: "চাপচুপ বিল", location: "Boda upazila", locationBn: "বোদা উপজেলা" },
-        { name: "Mirzapur Killing Field", nameBn: "মির্জাপুর বধ্যভূমি", location: "Atwari", locationBn: "আটোয়ারী" }
+      "id": 31,
+      "adm2Pcode": "BGD.007.006",
+      "bbsCode": "BD5577",
+      "adm1Pcode": "BGD.007",
+      "name": "Panchagarh",
+      "nameBn": "পঞ্চগড়",
+      "division": "Rangpur",
+      "divisionBn": "রংপুর",
+      "centroid": {
+        "lng": 88.57339,
+        "lat": 26.27837
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "panchagarh-dhakkamara-killing-field",
+          "name": "Dhakkamara Killing Field",
+          "nameBn": "ধাক্কামারা বধ্যভূমি",
+          "location": "Panchagarh Sadar, banks of Karatoya River",
+          "locationBn": "পঞ্চগড় সদর, করতোয়া নদীর তীর",
+          "adm3Pcode": "BGD.007.006.004",
+          "upazila": "Panchagarh Sadar",
+          "upazilaBn": "পঞ্চগড় সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.326964,
+            "lng": 88.549379
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "panchagarh-chapchup-bil",
+          "name": "Chapchup Bil",
+          "nameBn": "চাপচুপ বিল",
+          "location": "Boda upazila",
+          "locationBn": "বোদা উপজেলা",
+          "adm3Pcode": "BGD.007.006.002",
+          "upazila": "Boda",
+          "upazilaBn": "বোদা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.20072,
+            "lng": 88.55591
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "panchagarh-mirzapur-killing-field",
+          "name": "Mirzapur Killing Field",
+          "nameBn": "মির্জাপুর বধ্যভূমি",
+          "location": "Atwari",
+          "locationBn": "আটোয়ারী",
+          "adm3Pcode": "BGD.007.006.001",
+          "upazila": "Atowari",
+          "upazilaBn": "আটোয়ারী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.260698,
+            "lng": 88.449943
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 32,
-      name: "Patuakhali",
-      nameBn: "পটুয়াখালী",
-      division: "Barisal",
-      divisionBn: "বরিশাল",
-      siteCount: 4,
-      sites: [
-        { name: "Old Jail", nameBn: "পুরাতন জেলখানা", location: "Inside and outside the jail", locationBn: "জেলখানার ভেতরে ও বাইরে" },
-        { name: "WAPDA Colony", nameBn: "ওয়াপদা কলোনি", location: "Patuakhali town", locationBn: "পটুয়াখালী শহর" },
-        { name: "Itabaria Massacre", nameBn: "ইটাবাড়িয়া গণহত্যা", location: "Patuakhali Sadar", locationBn: "পটুয়াখালী সদর" },
-        { name: "Galachipa Killing Field", nameBn: "গলাচিপা বধ্যভূমি", location: "Panpatti area", locationBn: "পানপট্টি এলাকা" }
+      "id": 32,
+      "adm2Pcode": "BGD.001.005",
+      "bbsCode": "BD1078",
+      "adm1Pcode": "BGD.001",
+      "name": "Patuakhali",
+      "nameBn": "পটুয়াখালী",
+      "division": "Barishal",
+      "divisionBn": "বরিশাল",
+      "centroid": {
+        "lng": 90.44609,
+        "lat": 22.32985
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "patuakhali-old-jail",
+          "name": "Old Jail",
+          "nameBn": "পুরাতন জেলখানা",
+          "location": "Inside and outside the jail",
+          "locationBn": "জেলখানার ভেতরে ও বাইরে",
+          "adm3Pcode": "BGD.001.005.007",
+          "upazila": "Patuakhali Sadar",
+          "upazilaBn": "পটুয়াখালী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.3275,
+            "lng": 90.32277
+          },
+          "precision": "upazila",
+          "category": "torture_and_killing_site"
+        },
+        {
+          "id": "patuakhali-wapda-colony",
+          "name": "WAPDA Colony",
+          "nameBn": "ওয়াপদা কলোনি",
+          "location": "Patuakhali town",
+          "locationBn": "পটুয়াখালী শহর",
+          "adm3Pcode": "BGD.001.005.007",
+          "upazila": "Patuakhali Sadar",
+          "upazilaBn": "পটুয়াখালী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.3275,
+            "lng": 90.32277
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "patuakhali-itabaria-massacre",
+          "name": "Itabaria Massacre",
+          "nameBn": "ইটাবাড়িয়া গণহত্যা",
+          "location": "Patuakhali Sadar",
+          "locationBn": "পটুয়াখালী সদর",
+          "adm3Pcode": "BGD.001.005.007",
+          "upazila": "Patuakhali Sadar",
+          "upazilaBn": "পটুয়াখালী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.3275,
+            "lng": 90.32277
+          },
+          "precision": "upazila",
+          "category": "massacre"
+        },
+        {
+          "id": "patuakhali-galachipa-killing-field",
+          "name": "Galachipa Killing Field",
+          "nameBn": "গলাচিপা বধ্যভূমি",
+          "location": "Panpatti area",
+          "locationBn": "পানপট্টি এলাকা",
+          "adm3Pcode": "BGD.001.005.004",
+          "upazila": "Galachipa",
+          "upazilaBn": "গলাচিপা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.16705,
+            "lng": 90.4094
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 33,
-      name: "Pabna",
-      nameBn: "পাবনা",
-      division: "Rajshahi",
-      divisionBn: "রাজশাহী",
-      siteCount: 5,
-      sites: [
-        { name: "Santhia Killing Field", nameBn: "সাঁথিয়া বধ্যভূমি", location: "Dab Bagan and Koromja", locationBn: "ডাব বাগান ও করমজা" },
-        { name: "Ishwardi Killing Field", nameBn: "ঈশ্বরদী বধ্যভূমি", location: "Paksey Hardinge Bridge and Railway Locoshed", locationBn: "পাকশী হার্ডিঞ্জ ব্রিজ ও রেলওয়ে লোকোশেড" },
-        { name: "Nurpur Killing Field", nameBn: "নূরপুর বধ্যভূমি", location: "Pabna Sadar, Power House area", locationBn: "পাবনা সদর, পাওয়ার হাউজ এলাকা" },
-        { name: "Hadol Killing Field", nameBn: "হাদল বধ্যভূমি", location: "Faridpur upazila", locationBn: "ফরিদপুর উপজেলা" },
-        { name: "Nagarbari Ghat", nameBn: "নগরবাড়ি ঘাট", location: "Banks of Jamuna River", locationBn: "যমুনা নদীর তীর" }
+      "id": 33,
+      "adm2Pcode": "BGD.006.006",
+      "bbsCode": "BD5076",
+      "adm1Pcode": "BGD.006",
+      "name": "Pabna",
+      "nameBn": "পাবনা",
+      "division": "Rajshahi",
+      "divisionBn": "রাজশাহী",
+      "centroid": {
+        "lng": 89.36484,
+        "lat": 24.07501
+      },
+      "siteCount": 5,
+      "sites": [
+        {
+          "id": "pabna-santhia-killing-field",
+          "name": "Santhia Killing Field",
+          "nameBn": "সাঁথিয়া বধ্যভূমি",
+          "location": "Dab Bagan and Koromja",
+          "locationBn": "ডাব বাগান ও করমজা",
+          "adm3Pcode": "BGD.006.006.008",
+          "upazila": "Santhia",
+          "upazilaBn": "সাঁথিয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.05511,
+            "lng": 89.54988
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "pabna-ishwardi-killing-field",
+          "name": "Ishwardi Killing Field",
+          "nameBn": "ঈশ্বরদী বধ্যভূমি",
+          "location": "Paksey Hardinge Bridge and Railway Locoshed",
+          "locationBn": "পাকশী হার্ডিঞ্জ ব্রিজ ও রেলওয়ে লোকোশেড",
+          "adm3Pcode": "BGD.006.006.006",
+          "upazila": "Ishwardi",
+          "upazilaBn": "ঈশ্বরদী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.074,
+            "lng": 89.0345
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "pabna-nurpur-killing-field",
+          "name": "Nurpur Killing Field",
+          "nameBn": "নূরপুর বধ্যভূমি",
+          "location": "Pabna Sadar, Power House area",
+          "locationBn": "পাবনা সদর, পাওয়ার হাউজ এলাকা",
+          "adm3Pcode": "BGD.006.006.007",
+          "upazila": "Pabna Sadar",
+          "upazilaBn": "পাবনা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.97215,
+            "lng": 89.31683
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "pabna-hadol-killing-field",
+          "name": "Hadol Killing Field",
+          "nameBn": "হাদল বধ্যভূমি",
+          "location": "Faridpur upazila",
+          "locationBn": "ফরিদপুর উপজেলা",
+          "adm3Pcode": "BGD.006.006.005",
+          "upazila": "Faridpur",
+          "upazilaBn": "ফরিদপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.16063,
+            "lng": 89.44275
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "pabna-nagarbari-ghat",
+          "name": "Nagarbari Ghat",
+          "nameBn": "নগরবাড়ি ঘাট",
+          "location": "Banks of Jamuna River",
+          "locationBn": "যমুনা নদীর তীর",
+          "adm3Pcode": "BGD.006.006.002",
+          "upazila": "Bera",
+          "upazilaBn": "বেড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.951028,
+            "lng": 89.64848
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 34,
-      name: "Pirojpur",
-      nameBn: "পিরোজপুর",
-      division: "Barisal",
-      divisionBn: "বরিশাল",
-      siteCount: 3,
-      sites: [
-        { name: "Baleshwar Ferry Ghat", nameBn: "বলেশ্বর খেয়াঘাট", location: "Banks of Baleshwar River", locationBn: "বলেশ্বর নদীর তীর" },
-        { name: "Swarupkathi Killing Field", nameBn: "স্বরূপকাঠি বধ্যভূমি", location: "Swarupkathi (Nesarabad)", locationBn: "স্বরূপকাঠি (নেছারাবাদ)" },
-        { name: "Mathbaria Killing Field", nameBn: "মঠবাড়িয়া বধ্যভূমি", location: "Mirukhali and Sapleja", locationBn: "মিরুখালী ও সাপলেজা" }
+      "id": 34,
+      "adm2Pcode": "BGD.001.006",
+      "bbsCode": "BD1079",
+      "adm1Pcode": "BGD.001",
+      "name": "Pirojpur",
+      "nameBn": "পিরোজপুর",
+      "division": "Barishal",
+      "divisionBn": "বরিশাল",
+      "centroid": {
+        "lng": 90.0227,
+        "lat": 22.70954
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "pirojpur-baleshwar-ferry-ghat",
+          "name": "Baleshwar Ferry Ghat",
+          "nameBn": "বলেশ্বর খেয়াঘাট",
+          "location": "Banks of Baleshwar River",
+          "locationBn": "বলেশ্বর নদীর তীর",
+          "adm3Pcode": "BGD.001.006.005",
+          "upazila": "Pirojpur Sadar",
+          "upazilaBn": "পিরোজপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.62896,
+            "lng": 89.98312
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "pirojpur-swarupkathi-killing-field",
+          "name": "Swarupkathi Killing Field",
+          "nameBn": "স্বরূপকাঠি বধ্যভূমি",
+          "location": "Swarupkathi (Nesarabad)",
+          "locationBn": "স্বরূপকাঠি (নেছারাবাদ)",
+          "adm3Pcode": "BGD.001.006.006",
+          "upazila": "Nesarabad (Swarupkathi)",
+          "upazilaBn": "নেছারাবাদ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.74734,
+            "lng": 90.10144
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "pirojpur-mathbaria-killing-field",
+          "name": "Mathbaria Killing Field",
+          "nameBn": "মঠবাড়িয়া বধ্যভূমি",
+          "location": "Mirukhali and Sapleja",
+          "locationBn": "মিরুখালী ও সাপলেজা",
+          "adm3Pcode": "BGD.001.006.003",
+          "upazila": "Mathbaria",
+          "upazilaBn": "মঠবাড়ীয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.28759,
+            "lng": 89.95927
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 35,
-      name: "Faridpur",
-      nameBn: "ফরিদপুর",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 4,
-      sites: [
-        { name: "Stadium Killing Field", nameBn: "স্টেডিয়াম বধ্যভূমি", location: "Faridpur Stadium", locationBn: "ফরিদপুর স্টেডিয়াম" },
-        { name: "Alipur Killing Field", nameBn: "আলিপুর বধ্যভূমি", location: "Shahartoli", locationBn: "শহরতলী" },
-        { name: "Nagarkanda Killing Field", nameBn: "নগরকান্দা বধ্যভূমি", location: "Nagarkanda", locationBn: "নগরকান্দা" },
-        { name: "Bhanga Killing Field", nameBn: "ভাঙ্গা বধ্যভূমি", location: "Bhanga Thana", locationBn: "ভাঙ্গা থানা" }
+      "id": 35,
+      "adm2Pcode": "BGD.003.002",
+      "bbsCode": "BD3029",
+      "adm1Pcode": "BGD.003",
+      "name": "Faridpur",
+      "nameBn": "ফরিদপুর",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 89.87629,
+        "lat": 23.49555
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "faridpur-stadium-killing-field",
+          "name": "Stadium Killing Field",
+          "nameBn": "স্টেডিয়াম বধ্যভূমি",
+          "location": "Faridpur Stadium",
+          "locationBn": "ফরিদপুর স্টেডিয়াম",
+          "adm3Pcode": "BGD.003.002.005",
+          "upazila": "Faridpur Sadar",
+          "upazilaBn": "ফরিদপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.604167,
+            "lng": 89.844167
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "faridpur-alipur-killing-field",
+          "name": "Alipur Killing Field",
+          "nameBn": "আলিপুর বধ্যভূমি",
+          "location": "Shahartoli",
+          "locationBn": "শহরতলী",
+          "adm3Pcode": "BGD.003.002.005",
+          "upazila": "Faridpur Sadar",
+          "upazilaBn": "ফরিদপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.604319,
+            "lng": 89.830481
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "faridpur-nagarkanda-killing-field",
+          "name": "Nagarkanda Killing Field",
+          "nameBn": "নগরকান্দা বধ্যভূমি",
+          "location": "Nagarkanda",
+          "locationBn": "নগরকান্দা",
+          "adm3Pcode": "BGD.003.002.007",
+          "upazila": "Nagarkanda",
+          "upazilaBn": "নগরকান্দা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.41702,
+            "lng": 89.89021
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "faridpur-bhanga-killing-field",
+          "name": "Bhanga Killing Field",
+          "nameBn": "ভাঙ্গা বধ্যভূমি",
+          "location": "Bhanga Thana",
+          "locationBn": "ভাঙ্গা থানা",
+          "adm3Pcode": "BGD.003.002.002",
+          "upazila": "Bhanga",
+          "upazilaBn": "ভাঙ্গা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.3849,
+            "lng": 89.98028
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 36,
-      name: "Feni",
-      nameBn: "ফেনী",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 4,
-      sites: [
-        { name: "Feni College Killing Field", nameBn: "ফেনী কলেজ বধ্যভূমি", location: "College field and Old Airport", locationBn: "কলেজ মাঠ ও ওল্ড এয়ারপোর্ট" },
-        { name: "Daganbhuiya Killing Field", nameBn: "দাগনভূঞা বধ্যভূমি", location: "Daganbhuiya Bazar", locationBn: "দাগনভূঞা বাজার" },
-        { name: "Silonia Killing Field", nameBn: "সিলোনিয়া বধ্যভূমি", location: "Silonia High School field", locationBn: "সিলোনিয়া হাইস্কুল মাঠ" },
-        { name: "Parshuram Killing Field", nameBn: "পরশুরাম বধ্যভূমি", location: "Parshuram", locationBn: "পরশুরাম" }
+      "id": 36,
+      "adm2Pcode": "BGD.002.007",
+      "bbsCode": "BD2030",
+      "adm1Pcode": "BGD.002",
+      "name": "Feni",
+      "nameBn": "ফেনী",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 91.39668,
+        "lat": 22.97828
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "feni-feni-college-killing-field",
+          "name": "Feni College Killing Field",
+          "nameBn": "ফেনী কলেজ বধ্যভূমি",
+          "location": "College field and Old Airport",
+          "locationBn": "কলেজ মাঠ ও ওল্ড এয়ারপোর্ট",
+          "adm3Pcode": "BGD.002.007.003",
+          "upazila": "Feni Sadar",
+          "upazilaBn": "ফেনী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.012231,
+            "lng": 91.402071
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "feni-daganbhuiyan-killing-field",
+          "name": "Daganbhuiyan Killing Field",
+          "nameBn": "দাগনভূঞা বধ্যভূমি",
+          "location": "Daganbhuiyan Bazar",
+          "locationBn": "দাগনভূঞা বাজার",
+          "adm3Pcode": "BGD.002.007.002",
+          "upazila": "Daganbhuiyan",
+          "upazilaBn": "দাগনভূঞা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.9372,
+            "lng": 91.30269
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "feni-silonia-killing-field",
+          "name": "Silonia Killing Field",
+          "nameBn": "সিলোনিয়া বধ্যভূমি",
+          "location": "Silonia High School field",
+          "locationBn": "সিলোনিয়া হাইস্কুল মাঠ",
+          "adm3Pcode": "BGD.002.007.003",
+          "upazila": "Feni Sadar",
+          "upazilaBn": "ফেনী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.987333,
+            "lng": 91.415342
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "feni-parashuram-killing-field",
+          "name": "Parashuram Killing Field",
+          "nameBn": "পরশুরাম বধ্যভূমি",
+          "location": "Parashuram",
+          "locationBn": "পরশুরাম",
+          "adm3Pcode": "BGD.002.007.005",
+          "upazila": "Parashuram",
+          "upazilaBn": "পরশুরাম",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.21511,
+            "lng": 91.44372
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 37,
-      name: "Bogra",
-      nameBn: "বগুড়া",
-      division: "Rajshahi",
-      divisionBn: "রাজশাহী",
-      siteCount: 4,
-      sites: [
-        { name: "Aria Bazar", nameBn: "আড়িয়া বাজার", location: "Gabtali", locationBn: "গাবতলী" },
-        { name: "Railway Station", nameBn: "রেল স্টেশন", location: "Bogra Sadar", locationBn: "বগুড়া সদর" },
-        { name: "Matidali Killing Field", nameBn: "মাটিডালি বধ্যভূমি", location: "Bogra town", locationBn: "বগুড়া শহর" },
-        { name: "Sariakandi", nameBn: "সারিয়াকান্দি", location: "Char of Jamuna River", locationBn: "যমুনা নদীর চর" }
+      "id": 37,
+      "adm2Pcode": "BGD.006.001",
+      "bbsCode": "BD5010",
+      "adm1Pcode": "BGD.006",
+      "name": "Bogura",
+      "nameBn": "বগুড়া",
+      "division": "Rajshahi",
+      "divisionBn": "রাজশাহী",
+      "centroid": {
+        "lng": 89.37687,
+        "lat": 24.83238
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "bogura-aria-bazar",
+          "name": "Aria Bazar",
+          "nameBn": "আড়িয়া বাজার",
+          "location": "Gabtali",
+          "locationBn": "গাবতলী",
+          "adm3Pcode": "BGD.006.001.009",
+          "upazila": "Shajahanpur",
+          "upazilaBn": "শাজাহানপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.757138,
+            "lng": 89.400801
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "bogura-railway-station",
+          "name": "Railway Station",
+          "nameBn": "রেল স্টেশন",
+          "location": "Bogura Sadar",
+          "locationBn": "বগুড়া সদর",
+          "adm3Pcode": "BGD.006.001.002",
+          "upazila": "Bogura Sadar",
+          "upazilaBn": "বগুড়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.848569,
+            "lng": 89.366668
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "bogura-matidali-killing-field",
+          "name": "Matidali Killing Field",
+          "nameBn": "মাটিডালি বধ্যভূমি",
+          "location": "Bogura town",
+          "locationBn": "বগুড়া শহর",
+          "adm3Pcode": "BGD.006.001.002",
+          "upazila": "Bogura Sadar",
+          "upazilaBn": "বগুড়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.877291,
+            "lng": 89.356249
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "bogura-sariakandi",
+          "name": "Sariakandi",
+          "nameBn": "সারিয়াকান্দি",
+          "location": "Char of Jamuna River",
+          "locationBn": "যমুনা নদীর চর",
+          "adm3Pcode": "BGD.006.001.008",
+          "upazila": "Sariakandi",
+          "upazilaBn": "সারিয়াকান্দি",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.88751,
+            "lng": 89.56891
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 38,
-      name: "Barguna",
-      nameBn: "বরগুনা",
-      division: "Barisal",
-      divisionBn: "বরিশাল",
-      siteCount: 3,
-      sites: [
-        { name: "Jail Killing Field", nameBn: "জেলখানা বধ্যভূমি", location: "Barguna Jail and Bishkhali River", locationBn: "বরগুনা জেলখানা ও বিষখালী নদী" },
-        { name: "Pathorghata Killing Field", nameBn: "পাথরঘাটা বধ্যভূমি", location: "Pathorghata Khal", locationBn: "পাথরঘাটা খাল" },
-        { name: "Betagi Killing Field", nameBn: "বেতাগী বধ্যভূমি", location: "Betagi", locationBn: "বেতাগী" }
+      "id": 38,
+      "adm2Pcode": "BGD.001.001",
+      "bbsCode": "BD1004",
+      "adm1Pcode": "BGD.001",
+      "name": "Barguna",
+      "nameBn": "বরগুনা",
+      "division": "Barishal",
+      "divisionBn": "বরিশাল",
+      "centroid": {
+        "lng": 90.06128,
+        "lat": 22.10208
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "barguna-jail-killing-field",
+          "name": "Jail Killing Field",
+          "nameBn": "জেলখানা বধ্যভূমি",
+          "location": "Barguna Jail and Bishkhali River",
+          "locationBn": "বরগুনা জেলখানা ও বিষখালী নদী",
+          "adm3Pcode": "BGD.001.001.003",
+          "upazila": "Barguna Sadar",
+          "upazilaBn": "বরগুনা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.154275,
+            "lng": 90.12646
+          },
+          "precision": "exact",
+          "category": "torture_and_killing_site"
+        },
+        {
+          "id": "barguna-patharghata-killing-field",
+          "name": "Patharghata Killing Field",
+          "nameBn": "পাথরঘাটা বধ্যভূমি",
+          "location": "Patharghata Khal",
+          "locationBn": "পাথরঘাটা খাল",
+          "adm3Pcode": "BGD.001.001.005",
+          "upazila": "Patharghata",
+          "upazilaBn": "পাথরঘাটা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.03729,
+            "lng": 89.96871
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "barguna-betagi-killing-field",
+          "name": "Betagi Killing Field",
+          "nameBn": "বেতাগী বধ্যভূমি",
+          "location": "Betagi",
+          "locationBn": "বেতাগী",
+          "adm3Pcode": "BGD.001.001.004",
+          "upazila": "Betagi",
+          "upazilaBn": "বেতাগী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.4108,
+            "lng": 90.15984
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 39,
-      name: "Barisal",
-      nameBn: "বরিশাল",
-      division: "Barisal",
-      divisionBn: "বরিশাল",
-      siteCount: 4,
-      sites: [
-        { name: "WAPDA Killing Field", nameBn: "ওয়াপদা বধ্যভূমি", location: "Sagardi, Barisal town", locationBn: "সাগরদী, বরিশাল শহর" },
-        { name: "Kirtankhola Killing Field", nameBn: "কীর্তনখোলা বধ্যভূমি", location: "River bank and Steamer Ghat", locationBn: "নদীর পাড় ও স্টিমার ঘাট" },
-        { name: "Gournadi Killing Field", nameBn: "গৌরনদী বধ্যভূমি", location: "Gournadi College and surroundings", locationBn: "গৌরনদী কলেজ ও আশপাশ" },
-        { name: "Agailjhara", nameBn: "আগৈলঝাড়া", location: "Poysarhat", locationBn: "পয়সারহাট" }
+      "id": 39,
+      "adm2Pcode": "BGD.001.002",
+      "bbsCode": "BD1006",
+      "adm1Pcode": "BGD.001",
+      "name": "Barishal",
+      "nameBn": "বরিশাল",
+      "division": "Barishal",
+      "divisionBn": "বরিশাল",
+      "centroid": {
+        "lng": 90.4045,
+        "lat": 22.83797
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "barishal-wapda-killing-field",
+          "name": "WAPDA Killing Field",
+          "nameBn": "ওয়াপদা বধ্যভূমি",
+          "location": "Sagardi, Barishal town",
+          "locationBn": "সাগরদী, বরিশাল শহর",
+          "adm3Pcode": "BGD.001.002.011",
+          "upazila": "Barishal City Corporation",
+          "upazilaBn": "বরিশাল সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.681749,
+            "lng": 90.359439
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "barishal-kirtankhola-killing-field",
+          "name": "Kirtankhola Killing Field",
+          "nameBn": "কীর্তনখোলা বধ্যভূমি",
+          "location": "River bank and Steamer Ghat",
+          "locationBn": "নদীর পাড় ও স্টিমার ঘাট",
+          "adm3Pcode": "BGD.001.002.011",
+          "upazila": "Barishal City Corporation",
+          "upazilaBn": "বরিশাল সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.701,
+            "lng": 90.3735
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "barishal-gournadi-killing-field",
+          "name": "Gournadi Killing Field",
+          "nameBn": "গৌরনদী বধ্যভূমি",
+          "location": "Gournadi College and surroundings",
+          "locationBn": "গৌরনদী কলেজ ও আশপাশ",
+          "adm3Pcode": "BGD.001.002.005",
+          "upazila": "Gaurnadi",
+          "upazilaBn": "গৌরনদী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.97513,
+            "lng": 90.23097
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "barishal-agailjhara",
+          "name": "Agailjhara",
+          "nameBn": "আগৈলঝাড়া",
+          "location": "Poysarhat",
+          "locationBn": "পয়সারহাট",
+          "adm3Pcode": "BGD.001.002.001",
+          "upazila": "Agailjhara",
+          "upazilaBn": "আগৈলঝাড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.97185,
+            "lng": 90.15879
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 40,
-      name: "Bagerhat",
-      nameBn: "বাগেরহাট",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 4,
-      sites: [
-        { name: "Dakra Massacre", nameBn: "ডাকরা গণহত্যা", location: "Rampal", locationBn: "রামপাল", note: "Thousands killed" },
-        { name: "Chitalmari Killing Field", nameBn: "চিতলমারী বধ্যভূমি", location: "Chitalmari Bazar", locationBn: "চিতলমারী বাজার" },
-        { name: "Morrelganj Killing Field", nameBn: "মোড়েলগঞ্জ বধ্যভূমি", location: "Morrelganj Bazar and Ferry Ghat", locationBn: "মোড়েলগঞ্জ বাজার ও ফেরিঘাট" },
-        { name: "Kachua Killing Field", nameBn: "কচুয়া বধ্যভূমি", location: "Kachua", locationBn: "কচুয়া" }
+      "id": 40,
+      "adm2Pcode": "BGD.004.001",
+      "bbsCode": "BD4001",
+      "adm1Pcode": "BGD.004",
+      "name": "Bagerhat",
+      "nameBn": "বাগেরহাট",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 89.72955,
+        "lat": 22.59345
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "bagerhat-dakra-massacre",
+          "name": "Dakra Massacre",
+          "nameBn": "ডাকরা গণহত্যা",
+          "location": "Rampal",
+          "locationBn": "রামপাল",
+          "adm3Pcode": "BGD.004.001.008",
+          "upazila": "Rampal",
+          "upazilaBn": "রামপাল",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.58127,
+            "lng": 89.6723
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "note": "Thousands killed"
+        },
+        {
+          "id": "bagerhat-chitalmari-killing-field",
+          "name": "Chitalmari Killing Field",
+          "nameBn": "চিতলমারী বধ্যভূমি",
+          "location": "Chitalmari Bazar",
+          "locationBn": "চিতলমারী বাজার",
+          "adm3Pcode": "BGD.004.001.002",
+          "upazila": "Chitalmari",
+          "upazilaBn": "চিতলমারী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.78823,
+            "lng": 89.87858
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "bagerhat-morelganj-killing-field",
+          "name": "Morelganj Killing Field",
+          "nameBn": "মোড়েলগঞ্জ বধ্যভূমি",
+          "location": "Morelganj Bazar and Ferry Ghat",
+          "locationBn": "মোড়েলগঞ্জ বাজার ও ফেরিঘাট",
+          "adm3Pcode": "BGD.004.001.007",
+          "upazila": "Morelganj",
+          "upazilaBn": "মোড়েলগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.45165,
+            "lng": 89.85512
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "bagerhat-kachua-killing-field",
+          "name": "Kachua Killing Field",
+          "nameBn": "কচুয়া বধ্যভূমি",
+          "location": "Kachua",
+          "locationBn": "কচুয়া",
+          "adm3Pcode": "BGD.004.001.004",
+          "upazila": "Kachua",
+          "upazilaBn": "কচুয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.64994,
+            "lng": 89.88024
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 41,
-      name: "Bandarban",
-      nameBn: "বান্দরবান",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 1,
-      sites: [
-        { name: "Ruma and Rowangchhari", nameBn: "রুমা ও রোয়াংছড়ি", location: "Banks of Sangu River", locationBn: "সাঙ্গু নদীর তীর" }
+      "id": 41,
+      "adm2Pcode": "BGD.002.001",
+      "bbsCode": "BD2003",
+      "adm1Pcode": "BGD.002",
+      "name": "Bandarban",
+      "nameBn": "বান্দরবান",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 92.39398,
+        "lat": 21.68666
+      },
+      "siteCount": 1,
+      "sites": [
+        {
+          "id": "bandarban-ruma-and-rowangchhari",
+          "name": "Ruma and Rowangchhari",
+          "nameBn": "রুমা ও রোয়াংছড়ি",
+          "location": "Banks of Sangu River",
+          "locationBn": "সাঙ্গু নদীর তীর",
+          "adm3Pcode": "BGD.002.001.006",
+          "upazila": "Ruma",
+          "upazilaBn": "রুমা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.075493,
+            "lng": 92.33824
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 42,
-      name: "Brahmanbaria",
-      nameBn: "ব্রাহ্মণবাড়িয়া",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 4,
-      sites: [
-        { name: "Kurulia Khal", nameBn: "কুরুলিয়া খাল", location: "Brahmanbaria Sadar", locationBn: "ব্রাহ্মণবাড়িয়া সদর" },
-        { name: "Poirtola Killing Field", nameBn: "পৈরতলা বধ্যভূমি", location: "Adjacent to railway line", locationBn: "রেললাইন সংলগ্ন" },
-        { name: "Ashuganj Killing Field", nameBn: "আশুগঞ্জ বধ্যভূমি", location: "Banks of Meghna River and Silo", locationBn: "মেঘনা নদীর তীর ও সাইলো" },
-        { name: "Akhaura Killing Field", nameBn: "আখাউড়া বধ্যভূমি", location: "Adjacent to Khorompur Mazar and Gangasagar", locationBn: "খরমপুর মাজার সংলগ্ন ও গঙ্গাসাগর" }
+      "id": 42,
+      "adm2Pcode": "BGD.002.002",
+      "bbsCode": "BD2012",
+      "adm1Pcode": "BGD.002",
+      "name": "Brahmanbaria",
+      "nameBn": "ব্রাহ্মণবাড়িয়া",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 91.10736,
+        "lat": 23.95697
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "brahmanbaria-kurulia-khal",
+          "name": "Kurulia Khal",
+          "nameBn": "কুরুলিয়া খাল",
+          "location": "Brahmanbaria Sadar",
+          "locationBn": "ব্রাহ্মণবাড়িয়া সদর",
+          "adm3Pcode": "BGD.002.002.004",
+          "upazila": "Brahmanbaria Sadar",
+          "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.90878,
+            "lng": 91.1272
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "brahmanbaria-poirtola-killing-field",
+          "name": "Poirtola Killing Field",
+          "nameBn": "পৈরতলা বধ্যভূমি",
+          "location": "Adjacent to railway line",
+          "locationBn": "রেললাইন সংলগ্ন",
+          "adm3Pcode": "BGD.002.002.004",
+          "upazila": "Brahmanbaria Sadar",
+          "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.90878,
+            "lng": 91.1272
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "brahmanbaria-ashuganj-killing-field",
+          "name": "Ashuganj Killing Field",
+          "nameBn": "আশুগঞ্জ বধ্যভূমি",
+          "location": "Banks of Meghna River and Silo",
+          "locationBn": "মেঘনা নদীর তীর ও সাইলো",
+          "adm3Pcode": "BGD.002.002.005",
+          "upazila": "Ashuganj",
+          "upazilaBn": "আশুগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.0369,
+            "lng": 91.01031
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "brahmanbaria-akhaura-killing-field",
+          "name": "Akhaura Killing Field",
+          "nameBn": "আখাউড়া বধ্যভূমি",
+          "location": "Adjacent to Khorompur Mazar and Gangasagar",
+          "locationBn": "খরমপুর মাজার সংলগ্ন ও গঙ্গাসাগর",
+          "adm3Pcode": "BGD.002.002.001",
+          "upazila": "Akhaura",
+          "upazilaBn": "আখাউড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.831543,
+            "lng": 91.197719
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 43,
-      name: "Bhola",
-      nameBn: "ভোলা",
-      division: "Barisal",
-      divisionBn: "বরিশাল",
-      siteCount: 3,
-      sites: [
-        { name: "WAPDA Colony", nameBn: "ওয়াপদা কলোনি", location: "Bhola town", locationBn: "ভোলা শহর" },
-        { name: "Ferry Ghat Killing Field", nameBn: "খেয়াঘাট বধ্যভূমি", location: "Bhola Khal", locationBn: "ভোলা খাল" },
-        { name: "Borhanuddin", nameBn: "বোরহানউদ্দিন", location: "Borhanuddin Thana area", locationBn: "বোরহানউদ্দিন থানা এলাকা" }
+      "id": 43,
+      "adm2Pcode": "BGD.001.003",
+      "bbsCode": "BD1009",
+      "adm1Pcode": "BGD.001",
+      "name": "Bhola",
+      "nameBn": "ভোলা",
+      "division": "Barishal",
+      "divisionBn": "বরিশাল",
+      "centroid": {
+        "lng": 90.76579,
+        "lat": 22.50779
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "bhola-wapda-colony",
+          "name": "WAPDA Colony",
+          "nameBn": "ওয়াপদা কলোনি",
+          "location": "Bhola town",
+          "locationBn": "ভোলা শহর",
+          "adm3Pcode": "BGD.001.003.001",
+          "upazila": "Bhola Sadar",
+          "upazilaBn": "ভোলা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.75345,
+            "lng": 90.63497
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "bhola-ferry-ghat-killing-field",
+          "name": "Ferry Ghat Killing Field",
+          "nameBn": "খেয়াঘাট বধ্যভূমি",
+          "location": "Bhola Khal",
+          "locationBn": "ভোলা খাল",
+          "adm3Pcode": "BGD.001.003.001",
+          "upazila": "Bhola Sadar",
+          "upazilaBn": "ভোলা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.7805,
+            "lng": 90.646567
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "bhola-borhanuddin",
+          "name": "Borhanuddin",
+          "nameBn": "বোরহানউদ্দিন",
+          "location": "Borhanuddin Thana area",
+          "locationBn": "বোরহানউদ্দিন থানা এলাকা",
+          "adm3Pcode": "BGD.001.003.002",
+          "upazila": "Borhanuddin",
+          "upazilaBn": "বোরহান উদ্দিন",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.50125,
+            "lng": 90.72933
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 44,
-      name: "Mymensingh",
-      nameBn: "ময়মনসিংহ",
-      division: "Mymensingh",
-      divisionBn: "ময়মনসিংহ",
-      siteCount: 4,
-      sites: [
-        { name: "Agricultural University", nameBn: "কৃষি বিশ্ববিদ্যালয়", location: "University campus and Brahmaputra River", locationBn: "বিশ্ববিদ্যালয় চত্বর ও ব্রহ্মপুত্র নদ" },
-        { name: "Shambhuganj Killing Field", nameBn: "শম্ভুগঞ্জ বধ্যভূমি", location: "Shambhuganj Bridge area", locationBn: "শম্ভুগঞ্জ ব্রিজ এলাকা" },
-        { name: "Muktagacha", nameBn: "মুক্তাগাছা", location: "Zamindar Bari and Satrashia", locationBn: "জমিদার বাড়ি ও সত্রাশিয়া" },
-        { name: "Nandail", nameBn: "নান্দাইল", location: "Baruigram", locationBn: "বারুইগ্রাম" }
+      "id": 44,
+      "adm2Pcode": "BGD.005.002",
+      "bbsCode": "BD4561",
+      "adm1Pcode": "BGD.005",
+      "name": "Mymensingh",
+      "nameBn": "ময়মনসিংহ",
+      "division": "Mymensingh",
+      "divisionBn": "ময়মনসিংহ",
+      "centroid": {
+        "lng": 90.38372,
+        "lat": 24.6693
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "mymensingh-agricultural-university",
+          "name": "Agricultural University",
+          "nameBn": "কৃষি বিশ্ববিদ্যালয়",
+          "location": "University campus and Brahmaputra River",
+          "locationBn": "বিশ্ববিদ্যালয় চত্বর ও ব্রহ্মপুত্র নদ",
+          "adm3Pcode": "BGD.005.002.014",
+          "upazila": "Mymensingh City Corporation",
+          "upazilaBn": "ময়মনসিংহ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.723167,
+            "lng": 90.43032
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "mymensingh-shambhuganj-killing-field",
+          "name": "Shambhuganj Killing Field",
+          "nameBn": "শম্ভুগঞ্জ বধ্যভূমি",
+          "location": "Shambhuganj Bridge area",
+          "locationBn": "শম্ভুগঞ্জ ব্রিজ এলাকা",
+          "adm3Pcode": "BGD.005.002.014",
+          "upazila": "Mymensingh City Corporation",
+          "upazilaBn": "ময়মনসিংহ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.763296,
+            "lng": 90.449804
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "mymensingh-muktagacha",
+          "name": "Muktagacha",
+          "nameBn": "মুক্তাগাছা",
+          "location": "Zamindar Bari and Satrashia",
+          "locationBn": "জমিদার বাড়ি ও সত্রাশিয়া",
+          "adm3Pcode": "BGD.005.002.009",
+          "upazila": "Muktagachha",
+          "upazilaBn": "মুক্তাগাছা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.76516,
+            "lng": 90.25837
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "mymensingh-nandail",
+          "name": "Nandail",
+          "nameBn": "নান্দাইল",
+          "location": "Baruigram",
+          "locationBn": "বারুইগ্রাম",
+          "adm3Pcode": "BGD.005.002.010",
+          "upazila": "Nandail",
+          "upazilaBn": "নান্দাইল",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.57033,
+            "lng": 90.68667
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 45,
-      name: "Magura",
-      nameBn: "মাগুরা",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 3,
-      sites: [
-        { name: "PTI Killing Field", nameBn: "পিটিআই বধ্যভূমি", location: "Magura Sadar", locationBn: "মাগুরা সদর" },
-        { name: "Nabaganga River", nameBn: "নবগঙ্গা নদী", location: "River ghat area", locationBn: "নদীর ঘাট এলাকা" },
-        { name: "Sripur Killing Field", nameBn: "শ্রীপুর বধ্যভূমি", location: "Sripur Bahini Office", locationBn: "শ্রীপুর বাহিনী অফিস" }
+      "id": 45,
+      "adm2Pcode": "BGD.004.007",
+      "bbsCode": "BD4055",
+      "adm1Pcode": "BGD.004",
+      "name": "Magura",
+      "nameBn": "মাগুরা",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 89.40625,
+        "lat": 23.40851
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "magura-pti-killing-field",
+          "name": "PTI Killing Field",
+          "nameBn": "পিটিআই বধ্যভূমি",
+          "location": "Magura Sadar",
+          "locationBn": "মাগুরা সদর",
+          "adm3Pcode": "BGD.004.007.001",
+          "upazila": "Magura Sadar",
+          "upazilaBn": "মাগুরা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.46836,
+            "lng": 89.39868
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "magura-nabaganga-river",
+          "name": "Nabaganga River",
+          "nameBn": "নবগঙ্গা নদী",
+          "location": "River ghat area",
+          "locationBn": "নদীর ঘাট এলাকা",
+          "adm3Pcode": "BGD.004.007.001",
+          "upazila": "Magura Sadar",
+          "upazilaBn": "মাগুরা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.492625,
+            "lng": 89.379539
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "magura-sripur-killing-field",
+          "name": "Sripur Killing Field",
+          "nameBn": "শ্রীপুর বধ্যভূমি",
+          "location": "Sripur Bahini Office",
+          "locationBn": "শ্রীপুর বাহিনী অফিস",
+          "adm3Pcode": "BGD.004.007.004",
+          "upazila": "Sreepur",
+          "upazilaBn": "শ্রীপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.59218,
+            "lng": 89.39586
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 46,
-      name: "Madaripur",
-      nameBn: "মাদারীপুর",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 3,
-      sites: [
-        { name: "AR Howladar Jute Mill", nameBn: "এ আর হাওলাদার জুট মিল", location: "Inside the jute mill", locationBn: "জুট মিলের ভেতরে" },
-        { name: "Shakuni Lake", nameBn: "শকুনী লেক", location: "Madaripur town", locationBn: "মাদারীপুর শহর" },
-        { name: "Sendia Massacre", nameBn: "সেনদিয়া গণহত্যা", location: "Rajoir", locationBn: "রাজৈর" }
+      "id": 46,
+      "adm2Pcode": "BGD.003.006",
+      "bbsCode": "BD3054",
+      "adm1Pcode": "BGD.003",
+      "name": "Madaripur",
+      "nameBn": "মাদারীপুর",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 90.13914,
+        "lat": 23.21762
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "madaripur-ar-howladar-jute-mill",
+          "name": "AR Howladar Jute Mill",
+          "nameBn": "এ আর হাওলাদার জুট মিল",
+          "location": "Inside the jute mill",
+          "locationBn": "জুট মিলের ভেতরে",
+          "adm3Pcode": "BGD.003.006.003",
+          "upazila": "Madaripur Sadar",
+          "upazilaBn": "মাদারীপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.19778,
+            "lng": 90.19646
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "madaripur-shakuni-lake",
+          "name": "Shakuni Lake",
+          "nameBn": "শকুনী লেক",
+          "location": "Madaripur town",
+          "locationBn": "মাদারীপুর শহর",
+          "adm3Pcode": "BGD.003.006.003",
+          "upazila": "Madaripur Sadar",
+          "upazilaBn": "মাদারীপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.19778,
+            "lng": 90.19646
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "madaripur-sendia-massacre",
+          "name": "Sendia Massacre",
+          "nameBn": "সেনদিয়া গণহত্যা",
+          "location": "Rajoir",
+          "locationBn": "রাজৈর",
+          "adm3Pcode": "BGD.003.006.004",
+          "upazila": "Rajoir",
+          "upazilaBn": "রাজৈর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.2095,
+            "lng": 90.04741
+          },
+          "precision": "upazila",
+          "category": "massacre"
+        }
       ]
     },
     {
-      id: 47,
-      name: "Manikganj",
-      nameBn: "মানিকগঞ্জ",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 4,
-      sites: [
-        { name: "Saturia Killing Field", nameBn: "সাটুরিয়া বধ্যভূমি", location: "Saturia", locationBn: "সাটুরিয়া" },
-        { name: "Tara Ghat Killing Field", nameBn: "তরা ঘাট বধ্যভূমি", location: "Kaliganga River", locationBn: "কালিগঙ্গা নদী" },
-        { name: "PTI Killing Field", nameBn: "পিটিআই বধ্যভূমি", location: "Manikganj town", locationBn: "মানিকগঞ্জ শহর" },
-        { name: "Barangail Killing Field", nameBn: "বরংগাইল বধ্যভূমি", location: "Ghior", locationBn: "ঘিওর" }
+      "id": 47,
+      "adm2Pcode": "BGD.003.007",
+      "bbsCode": "BD3056",
+      "adm1Pcode": "BGD.003",
+      "name": "Manikganj",
+      "nameBn": "মানিকগঞ্জ",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 89.94563,
+        "lat": 23.83737
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "manikganj-saturia-killing-field",
+          "name": "Saturia Killing Field",
+          "nameBn": "সাটুরিয়া বধ্যভূমি",
+          "location": "Saturia",
+          "locationBn": "সাটুরিয়া",
+          "adm3Pcode": "BGD.003.007.005",
+          "upazila": "Saturia",
+          "upazilaBn": "সাটুরিয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.97143,
+            "lng": 90.03719
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "manikganj-tara-ghat-killing-field",
+          "name": "Tara Ghat Killing Field",
+          "nameBn": "তরা ঘাট বধ্যভূমি",
+          "location": "Kaliganga River",
+          "locationBn": "কালিগঙ্গা নদী",
+          "adm3Pcode": "BGD.003.007.002",
+          "upazila": "Ghior",
+          "upazilaBn": "ঘিওর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.861885,
+            "lng": 89.959922
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "manikganj-pti-killing-field",
+          "name": "PTI Killing Field",
+          "nameBn": "পিটিআই বধ্যভূমি",
+          "location": "Manikganj town",
+          "locationBn": "মানিকগঞ্জ শহর",
+          "adm3Pcode": "BGD.003.007.004",
+          "upazila": "Manikganj Sadar",
+          "upazilaBn": "মানিকগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.86948,
+            "lng": 89.998188
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "manikganj-barangail-killing-field",
+          "name": "Barangail Killing Field",
+          "nameBn": "বরংগাইল বধ্যভূমি",
+          "location": "Ghior",
+          "locationBn": "ঘিওর",
+          "adm3Pcode": "BGD.003.007.006",
+          "upazila": "Shibalay",
+          "upazilaBn": "শিবালয়",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.85233,
+            "lng": 89.87204
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 48,
-      name: "Munshiganj",
-      nameBn: "মুন্সীগঞ্জ",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 3,
-      sites: [
-        { name: "Keoar Killing Field", nameBn: "কেওয়ার বধ্যভূমি", location: "Sadar upazila", locationBn: "সদর উপজেলা" },
-        { name: "Bhoberchar Killing Field", nameBn: "ভবেরচর বধ্যভূমি", location: "Gazaria", locationBn: "গজারিয়া" },
-        { name: "C&B Ghat", nameBn: "সিঅ্যান্ডবি ঘাট", location: "Gazaria", locationBn: "গজারিয়া" }
+      "id": 48,
+      "adm2Pcode": "BGD.003.008",
+      "bbsCode": "BD3059",
+      "adm1Pcode": "BGD.003",
+      "name": "Munshiganj",
+      "nameBn": "মুন্সিগঞ্জ",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 90.31254,
+        "lat": 23.54556
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "munshiganj-keoar-killing-field",
+          "name": "Keoar Killing Field",
+          "nameBn": "কেওয়ার বধ্যভূমি",
+          "location": "Sadar upazila",
+          "locationBn": "সদর উপজেলা",
+          "adm3Pcode": "BGD.003.008.003",
+          "upazila": "Munshiganj Sadar",
+          "upazilaBn": "মুন্সিগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.52789,
+            "lng": 90.52253
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "munshiganj-bhoberchar-killing-field",
+          "name": "Bhoberchar Killing Field",
+          "nameBn": "ভবেরচর বধ্যভূমি",
+          "location": "Gazaria",
+          "locationBn": "গজারিয়া",
+          "adm3Pcode": "BGD.003.008.001",
+          "upazila": "Gazaria",
+          "upazilaBn": "গজারিয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.559117,
+            "lng": 90.655576
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "munshiganj-c-b-ghat",
+          "name": "C&B Ghat",
+          "nameBn": "সিঅ্যান্ডবি ঘাট",
+          "location": "Gazaria",
+          "locationBn": "গজারিয়া",
+          "adm3Pcode": "BGD.003.008.001",
+          "upazila": "Gazaria",
+          "upazilaBn": "গজারিয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.55769,
+            "lng": 90.65238
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 49,
-      name: "Meherpur",
-      nameBn: "মেহেরপুর",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 3,
-      sites: [
-        { name: "Meherpur College", nameBn: "মেহেরপুর কলেজ", location: "Mango orchard behind the college", locationBn: "কলেজের পেছনের আমবাগান" },
-        { name: "WAPDA Mor", nameBn: "ওয়াপদা মোড়", location: "Meherpur-Chuadanga road", locationBn: "মেহেরপুর-চুয়াডাঙ্গা সড়ক" },
-        { name: "Bhatpara Nilkuthi", nameBn: "ভাটপাড়া নীলকুঠি", location: "Gangni", locationBn: "গাংনী" }
+      "id": 49,
+      "adm2Pcode": "BGD.004.008",
+      "bbsCode": "BD4057",
+      "adm1Pcode": "BGD.004",
+      "name": "Meherpur",
+      "nameBn": "মেহেরপুর",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 88.68995,
+        "lat": 23.7753
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "meherpur-meherpur-college",
+          "name": "Meherpur College",
+          "nameBn": "মেহেরপুর কলেজ",
+          "location": "Mango orchard behind the college",
+          "locationBn": "কলেজের পেছনের আমবাগান",
+          "adm3Pcode": "BGD.004.008.003",
+          "upazila": "Meherpur Sadar",
+          "upazilaBn": "মেহেরপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.768291,
+            "lng": 88.64248
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "meherpur-wapda-mor",
+          "name": "WAPDA Mor",
+          "nameBn": "ওয়াপদা মোড়",
+          "location": "Meherpur-Chuadanga road",
+          "locationBn": "মেহেরপুর-চুয়াডাঙ্গা সড়ক",
+          "adm3Pcode": "BGD.004.008.003",
+          "upazila": "Meherpur Sadar",
+          "upazilaBn": "মেহেরপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.768819,
+            "lng": 88.636752
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "meherpur-bhatpara-nilkuthi",
+          "name": "Bhatpara Nilkuthi",
+          "nameBn": "ভাটপাড়া নীলকুঠি",
+          "location": "Gangni",
+          "locationBn": "গাংনী",
+          "adm3Pcode": "BGD.004.008.001",
+          "upazila": "Gangni",
+          "upazilaBn": "গাংনী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.843178,
+            "lng": 88.702015
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 50,
-      name: "Moulvibazar",
-      nameBn: "মৌলভীবাজার",
-      division: "Sylhet",
-      divisionBn: "সিলেট",
-      siteCount: 5,
-      sites: [
-        { name: "Shamshernagar Killing Field", nameBn: "শমশেরনগর বধ্যভূমি", location: "Airport area", locationBn: "বিমানবন্দর এলাকা" },
-        { name: "Panchgaon Massacre", nameBn: "পাঁচগাঁও গণহত্যা", location: "Rajnagar", locationBn: "রাজনগর", casualties: 59 },
-        { name: "Bharaura Killing Field", nameBn: "ভাড়াউড়া বধ্যভূমি", location: "Srimangal", locationBn: "শ্রীমঙ্গল" },
-        { name: "Dhorkapon Killing Field", nameBn: "ধরকাপন বধ্যভূমি", location: "Kulaura", locationBn: "কুলাউড়া" },
-        { name: "Juri Killing Field", nameBn: "জুড়ি বধ্যভূমি", location: "Juri", locationBn: "জুড়ি" }
+      "id": 50,
+      "adm2Pcode": "BGD.008.002",
+      "bbsCode": "BD6058",
+      "adm1Pcode": "BGD.008",
+      "name": "Moulvibazar",
+      "nameBn": "মৌলভীবাজার",
+      "division": "Sylhet",
+      "divisionBn": "সিলেট",
+      "centroid": {
+        "lng": 91.7865,
+        "lat": 24.4337
+      },
+      "siteCount": 5,
+      "sites": [
+        {
+          "id": "moulvibazar-shamshernagar-killing-field",
+          "name": "Shamshernagar Killing Field",
+          "nameBn": "শমশেরনগর বধ্যভূমি",
+          "location": "Airport area",
+          "locationBn": "বিমানবন্দর এলাকা",
+          "adm3Pcode": "BGD.008.002.003",
+          "upazila": "Kamalganj",
+          "upazilaBn": "কমলগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.39904,
+            "lng": 91.912727
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "moulvibazar-panchgaon-massacre",
+          "name": "Panchgaon Massacre",
+          "nameBn": "পাঁচগাঁও গণহত্যা",
+          "location": "Rajnagar",
+          "locationBn": "রাজনগর",
+          "adm3Pcode": "BGD.008.002.006",
+          "upazila": "Rajnagar",
+          "upazilaBn": "রাজনগর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.52286,
+            "lng": 91.87223
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "casualties": 59
+        },
+        {
+          "id": "moulvibazar-bharaura-killing-field",
+          "name": "Bharaura Killing Field",
+          "nameBn": "ভাড়াউড়া বধ্যভূমি",
+          "location": "Srimangal",
+          "locationBn": "শ্রীমঙ্গল",
+          "adm3Pcode": "BGD.008.002.007",
+          "upazila": "Sreemangal",
+          "upazilaBn": "শ্রীমঙ্গল",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.31854,
+            "lng": 91.729747
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "moulvibazar-dhorkapon-killing-field",
+          "name": "Dhorkapon Killing Field",
+          "nameBn": "ধরকাপন বধ্যভূমি",
+          "location": "Kulaura",
+          "locationBn": "কুলাউড়া",
+          "adm3Pcode": "BGD.008.002.004",
+          "upazila": "Kulaura",
+          "upazilaBn": "কুলাউড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.52263,
+            "lng": 92.03407
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "moulvibazar-juri-killing-field",
+          "name": "Juri Killing Field",
+          "nameBn": "জুড়ি বধ্যভূমি",
+          "location": "Juri",
+          "locationBn": "জুড়ি",
+          "adm3Pcode": "BGD.008.002.002",
+          "upazila": "Juri",
+          "upazilaBn": "জুড়ী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.59731,
+            "lng": 92.11877
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 51,
-      name: "Jessore",
-      nameBn: "যশোর",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 4,
-      sites: [
-        { name: "Shankarpur Killing Field", nameBn: "শংকরপুর বধ্যভূমি", location: "Jessore town", locationBn: "যশোর শহর" },
-        { name: "Jhikargacha Killing Field", nameBn: "ঝিকরগাছা বধ্যভূমি", location: "Jhikargacha Bazar and Bridge", locationBn: "ঝিকরগাছা বাজার ও ব্রিজ" },
-        { name: "Sharsha and Benapole", nameBn: "শার্শা ও বেনাপোল", location: "Kagajpukur and Navaron", locationBn: "কাগজপুকুর ও নাভারন" },
-        { name: "Chougachha Killing Field", nameBn: "চৌগাছা বধ্যভূমি", location: "Chougachha", locationBn: "চৌগাছা" }
+      "id": 51,
+      "adm2Pcode": "BGD.004.003",
+      "bbsCode": "BD4041",
+      "adm1Pcode": "BGD.004",
+      "name": "Jashore",
+      "nameBn": "যশোর",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 89.1986,
+        "lat": 23.10403
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "jashore-shankarpur-killing-field",
+          "name": "Shankarpur Killing Field",
+          "nameBn": "শংকরপুর বধ্যভূমি",
+          "location": "Jashore town",
+          "locationBn": "যশোর শহর",
+          "adm3Pcode": "BGD.004.003.006",
+          "upazila": "Jashore Sadar",
+          "upazilaBn": "যশোর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.19005,
+            "lng": 89.19723
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "jashore-jhikargachha-killing-field",
+          "name": "Jhikargachha Killing Field",
+          "nameBn": "ঝিকরগাছা বধ্যভূমি",
+          "location": "Jhikargachha Bazar and Bridge",
+          "locationBn": "ঝিকরগাছা বাজার ও ব্রিজ",
+          "adm3Pcode": "BGD.004.003.004",
+          "upazila": "Jhikargachha",
+          "upazilaBn": "ঝিকরগাছা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.10292,
+            "lng": 89.10072
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "jashore-sharsha-and-benapole",
+          "name": "Sharsha and Benapole",
+          "nameBn": "শার্শা ও বেনাপোল",
+          "location": "Kagajpukur and Navaron",
+          "locationBn": "কাগজপুকুর ও নাভারন",
+          "adm3Pcode": "BGD.004.003.008",
+          "upazila": "Sharsha",
+          "upazilaBn": "শার্শা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.083539,
+            "lng": 88.968486
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "jashore-chaugachha-killing-field",
+          "name": "Chaugachha Killing Field",
+          "nameBn": "চৌগাছা বধ্যভূমি",
+          "location": "Chaugachha",
+          "locationBn": "চৌগাছা",
+          "adm3Pcode": "BGD.004.003.003",
+          "upazila": "Chaugachha",
+          "upazilaBn": "চৌগাছা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.27016,
+            "lng": 89.0219
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 52,
-      name: "Rangpur",
-      nameBn: "রংপুর",
-      division: "Rangpur",
-      divisionBn: "রংপুর",
-      siteCount: 6,
-      sites: [
-        { name: "Town Hall Killing Field", nameBn: "টাউন হল বধ্যভূমি", location: "Rangpur town", locationBn: "রংপুর শহর" },
-        { name: "Nisbetganj Killing Field", nameBn: "নিসবেতগঞ্জ বধ্যভূমি", location: "Near Rangpur Cantonment", locationBn: "রংপুর সেনানিবাসের কাছে" },
-        { name: "Domdoma Killing Field", nameBn: "দমদমা বধ্যভূমি", location: "Domdoma Bridge", locationBn: "দমদমা ব্রিজ" },
-        { name: "Dokhiganj Crematorium", nameBn: "দখিগঞ্জ শ্মশান", location: "Rangpur town", locationBn: "রংপুর শহর" },
-        { name: "Sahebganj Killing Field", nameBn: "সাহেবগঞ্জ বধ্যভূমি", location: "Haragachh Road", locationBn: "হারাগাছ রোড" },
-        { name: "Lahirirhat Killing Field", nameBn: "লাহিড়ীরহাট বধ্যভূমি", location: "Sadar upazila", locationBn: "সদর উপজেলা" }
+      "id": 52,
+      "adm2Pcode": "BGD.007.007",
+      "bbsCode": "BD5585",
+      "adm1Pcode": "BGD.007",
+      "name": "Rangpur",
+      "nameBn": "রংপুর",
+      "division": "Rangpur",
+      "divisionBn": "রংপুর",
+      "centroid": {
+        "lng": 89.25195,
+        "lat": 25.67287
+      },
+      "siteCount": 6,
+      "sites": [
+        {
+          "id": "rangpur-town-hall-killing-field",
+          "name": "Town Hall Killing Field",
+          "nameBn": "টাউন হল বধ্যভূমি",
+          "location": "Rangpur town",
+          "locationBn": "রংপুর শহর",
+          "adm3Pcode": "BGD.007.007.009",
+          "upazila": "Rangpur City Corporation",
+          "upazilaBn": "রংপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 25.754033,
+            "lng": 89.251015
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "rangpur-nisbetganj-killing-field",
+          "name": "Nisbetganj Killing Field",
+          "nameBn": "নিসবেতগঞ্জ বধ্যভূমি",
+          "location": "Near Rangpur Cantonment",
+          "locationBn": "রংপুর সেনানিবাসের কাছে",
+          "adm3Pcode": "BGD.007.007.009",
+          "upazila": "Rangpur City Corporation",
+          "upazilaBn": "রংপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 25.75881,
+            "lng": 89.23951
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "rangpur-domdoma-killing-field",
+          "name": "Domdoma Killing Field",
+          "nameBn": "দমদমা বধ্যভূমি",
+          "location": "Domdoma Bridge",
+          "locationBn": "দমদমা ব্রিজ",
+          "adm3Pcode": "BGD.007.007.005",
+          "upazila": "Mithapukur",
+          "upazilaBn": "মিঠাপুকুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.679433,
+            "lng": 89.273717
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "rangpur-dokhiganj-crematorium",
+          "name": "Dokhiganj Crematorium",
+          "nameBn": "দখিগঞ্জ শ্মশান",
+          "location": "Rangpur town",
+          "locationBn": "রংপুর শহর",
+          "adm3Pcode": "BGD.007.007.009",
+          "upazila": "Rangpur City Corporation",
+          "upazilaBn": "রংপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 25.75881,
+            "lng": 89.23951
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "rangpur-sahebganj-killing-field",
+          "name": "Sahebganj Killing Field",
+          "nameBn": "সাহেবগঞ্জ বধ্যভূমি",
+          "location": "Haragachh Road",
+          "locationBn": "হারাগাছ রোড",
+          "adm3Pcode": "BGD.007.007.009",
+          "upazila": "Rangpur City Corporation",
+          "upazilaBn": "রংপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 25.75881,
+            "lng": 89.23951
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "rangpur-lahirirhat-killing-field",
+          "name": "Lahirirhat Killing Field",
+          "nameBn": "লাহিড়ীরহাট বধ্যভূমি",
+          "location": "Sadar upazila",
+          "locationBn": "সদর উপজেলা",
+          "adm3Pcode": "BGD.007.007.004",
+          "upazila": "Rangpur Sadar",
+          "upazilaBn": "রংপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.74263,
+            "lng": 89.1421
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 53,
-      name: "Rangamati",
-      nameBn: "রাঙ্গামাটি",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 2,
-      sites: [
-        { name: "Manikchhari Killing Field", nameBn: "মানিকছড়ি বধ্যভূমি", location: "Manikchhari", locationBn: "মানিকছড়ি" },
-        { name: "Notun Court Killing Field", nameBn: "নতুন কোর্ট বধ্যভূমি", location: "Rangamati town", locationBn: "রাঙ্গামাটি শহর" }
+      "id": 53,
+      "adm2Pcode": "BGD.002.011",
+      "bbsCode": "BD2084",
+      "adm1Pcode": "BGD.002",
+      "name": "Rangamati",
+      "nameBn": "রাঙ্গামাটি",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 92.23272,
+        "lat": 22.77195
+      },
+      "siteCount": 2,
+      "sites": [
+        {
+          "id": "rangamati-manikchhari-killing-field",
+          "name": "Manikchhari Killing Field",
+          "nameBn": "মানিকছড়ি বধ্যভূমি",
+          "location": "Manikchhari",
+          "locationBn": "মানিকছড়ি",
+          "adm3Pcode": "BGD.002.011.010",
+          "upazila": "Rangamati Sadar",
+          "upazilaBn": "রাঙ্গামাটি সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.59587,
+            "lng": 92.22668
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "rangamati-notun-court-killing-field",
+          "name": "Notun Court Killing Field",
+          "nameBn": "নতুন কোর্ট বধ্যভূমি",
+          "location": "Rangamati town",
+          "locationBn": "রাঙ্গামাটি শহর",
+          "adm3Pcode": "BGD.002.011.010",
+          "upazila": "Rangamati Sadar",
+          "upazilaBn": "রাঙ্গামাটি সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.59587,
+            "lng": 92.22668
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 54,
-      name: "Rajbari",
-      nameBn: "রাজবাড়ী",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 3,
-      sites: [
-        { name: "Goalanda Killing Field", nameBn: "গোয়ালন্দ বধ্যভূমি", location: "Banks of Padma River", locationBn: "পদ্মার পাড়" },
-        { name: "Locoshed Killing Field", nameBn: "লোকোশেড বধ্যভূমি", location: "Rajbari Railway", locationBn: "রাজবাড়ী রেলওয়ে" },
-        { name: "Bhandaria Killing Field", nameBn: "ভাণ্ডারিয়া বধ্যভূমি", location: "Rajbari Sadar", locationBn: "রাজবাড়ী সদর" }
+      "id": 54,
+      "adm2Pcode": "BGD.003.011",
+      "bbsCode": "BD3082",
+      "adm1Pcode": "BGD.003",
+      "name": "Rajbari",
+      "nameBn": "রাজবাড়ী",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 89.548,
+        "lat": 23.70748
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "rajbari-goalanda-killing-field",
+          "name": "Goalanda Killing Field",
+          "nameBn": "গোয়ালন্দ বধ্যভূমি",
+          "location": "Banks of Padma River",
+          "locationBn": "পদ্মার পাড়",
+          "adm3Pcode": "BGD.003.011.002",
+          "upazila": "Goalanda",
+          "upazilaBn": "গোয়ালন্দ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.72003,
+            "lng": 89.75893
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "rajbari-locoshed-killing-field",
+          "name": "Locoshed Killing Field",
+          "nameBn": "লোকোশেড বধ্যভূমি",
+          "location": "Rajbari Railway",
+          "locationBn": "রাজবাড়ী রেলওয়ে",
+          "adm3Pcode": "BGD.003.011.005",
+          "upazila": "Rajbari Sadar",
+          "upazilaBn": "রাজবাড়ী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.74794,
+            "lng": 89.65454
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "rajbari-bhandaria-killing-field",
+          "name": "Bhandaria Killing Field",
+          "nameBn": "ভাণ্ডারিয়া বধ্যভূমি",
+          "location": "Rajbari Sadar",
+          "locationBn": "রাজবাড়ী সদর",
+          "adm3Pcode": "BGD.003.011.005",
+          "upazila": "Rajbari Sadar",
+          "upazilaBn": "রাজবাড়ী সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.74794,
+            "lng": 89.65454
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 55,
-      name: "Rajshahi",
-      nameBn: "রাজশাহী",
-      division: "Rajshahi",
-      divisionBn: "রাজশাহী",
-      siteCount: 5,
-      sites: [
-        { name: "Joha Hall Killing Field", nameBn: "জোহা হল বধ্যভূমি", location: "Rajshahi University", locationBn: "রাজশাহী বিশ্ববিদ্যালয়" },
-        { name: "Bablabon Killing Field", nameBn: "বাবলাবন বধ্যভূমি", location: "Banks of Padma River", locationBn: "পদ্মার তীর" },
-        { name: "Upashahar Killing Field", nameBn: "উপশহর বধ্যভূমি", location: "Satellite Town", locationBn: "স্যাটেলাইট টাউন" },
-        { name: "Gogonbaria", nameBn: "গগনবাড়িয়া", location: "Paba upazila", locationBn: "পবা উপজেলা" },
-        { name: "Raninagar Killing Field", nameBn: "রানীনগর বধ্যভূমি", location: "Rajshahi town", locationBn: "রাজশাহী শহর" }
+      "id": 55,
+      "adm2Pcode": "BGD.006.007",
+      "bbsCode": "BD5081",
+      "adm1Pcode": "BGD.006",
+      "name": "Rajshahi",
+      "nameBn": "রাজশাহী",
+      "division": "Rajshahi",
+      "divisionBn": "রাজশাহী",
+      "centroid": {
+        "lng": 88.72893,
+        "lat": 24.47268
+      },
+      "siteCount": 5,
+      "sites": [
+        {
+          "id": "rajshahi-joha-hall-killing-field",
+          "name": "Joha Hall Killing Field",
+          "nameBn": "জোহা হল বধ্যভূমি",
+          "location": "Rajshahi University",
+          "locationBn": "রাজশাহী বিশ্ববিদ্যালয়",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.373056,
+            "lng": 88.644444
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "rajshahi-bablabon-killing-field",
+          "name": "Bablabon Killing Field",
+          "nameBn": "বাবলাবন বধ্যভূমি",
+          "location": "Banks of Padma River",
+          "locationBn": "পদ্মার তীর",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.378471,
+            "lng": 88.62258
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "rajshahi-upashahar-killing-field",
+          "name": "Upashahar Killing Field",
+          "nameBn": "উপশহর বধ্যভূমি",
+          "location": "Satellite Town",
+          "locationBn": "স্যাটেলাইট টাউন",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.380509,
+            "lng": 88.598535
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "rajshahi-gogonbaria",
+          "name": "Gogonbaria",
+          "nameBn": "গগনবাড়িয়া",
+          "location": "Paba upazila",
+          "locationBn": "পবা উপজেলা",
+          "adm3Pcode": "BGD.006.007.007",
+          "upazila": "Paba",
+          "upazilaBn": "পবা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.45694,
+            "lng": 88.61429
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "rajshahi-raninagar-killing-field",
+          "name": "Raninagar Killing Field",
+          "nameBn": "রানীনগর বধ্যভূমি",
+          "location": "Rajshahi town",
+          "locationBn": "রাজশাহী শহর",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.366797,
+            "lng": 88.619256
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 56,
-      name: "Lakshmipur",
-      nameBn: "লক্ষ্মীপুর",
-      division: "Chittagong",
-      divisionBn: "চট্টগ্রাম",
-      siteCount: 3,
-      sites: [
-        { name: "Madam Bridge Killing Field", nameBn: "মাদাম ব্রিজ বধ্যভূমি", location: "Lakshmipur-Begumganj road", locationBn: "লক্ষ্মীপুর-বেগমগঞ্জ সড়ক" },
-        { name: "Bashabari Killing Field", nameBn: "বাসাবাড়ি বধ্যভূমি", location: "Ramganj", locationBn: "রামগঞ্জ" },
-        { name: "Piarapur Bridge", nameBn: "পিয়ারাপুর ব্রিজ", location: "Raipur", locationBn: "রায়পুর" }
+      "id": 56,
+      "adm2Pcode": "BGD.002.009",
+      "bbsCode": "BD2051",
+      "adm1Pcode": "BGD.002",
+      "name": "Lakshmipur",
+      "nameBn": "লক্ষ্মীপুর",
+      "division": "Chattogram",
+      "divisionBn": "চট্টগ্রাম",
+      "centroid": {
+        "lng": 90.82773,
+        "lat": 22.91324
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "lakshmipur-madam-bridge-killing-field",
+          "name": "Madam Bridge Killing Field",
+          "nameBn": "মাদাম ব্রিজ বধ্যভূমি",
+          "location": "Lakshmipur-Begumganj road",
+          "locationBn": "লক্ষ্মীপুর-বেগমগঞ্জ সড়ক",
+          "adm3Pcode": "BGD.002.009.002",
+          "upazila": "Lakshmipur Sadar",
+          "upazilaBn": "লক্ষ্মীপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.942254,
+            "lng": 90.838198
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "lakshmipur-bashabari-killing-field",
+          "name": "Bashabari Killing Field",
+          "nameBn": "বাসাবাড়ি বধ্যভূমি",
+          "location": "Ramganj",
+          "locationBn": "রামগঞ্জ",
+          "adm3Pcode": "BGD.002.009.004",
+          "upazila": "Ramganj",
+          "upazilaBn": "রামগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.10268,
+            "lng": 90.85882
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "lakshmipur-piarapur-bridge",
+          "name": "Piarapur Bridge",
+          "nameBn": "পিয়ারাপুর ব্রিজ",
+          "location": "Raipur",
+          "locationBn": "রায়পুর",
+          "adm3Pcode": "BGD.002.009.003",
+          "upazila": "Raipur",
+          "upazilaBn": "রায়পুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.03839,
+            "lng": 90.76807
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 57,
-      name: "Lalmonirhat",
-      nameBn: "লালমনিরহাট",
-      division: "Rangpur",
-      divisionBn: "রংপুর",
-      siteCount: 3,
-      sites: [
-        { name: "Railway Killing Field", nameBn: "রেলওয়ে বধ্যভূমি", location: "Lalmonirhat Railway Station and Locoshed", locationBn: "লালমনিরহাট রেলওয়ে স্টেশন ও লোকোশেড" },
-        { name: "Tista Bridge Killing Field", nameBn: "তিস্তা ব্রিজ বধ্যভূমি", location: "Banks of Tista River", locationBn: "তিস্তা পাড়" },
-        { name: "Borokhata Killing Field", nameBn: "বড়খাতা বধ্যভূমি", location: "Hatibandha", locationBn: "হাতীবান্ধা" }
+      "id": 57,
+      "adm2Pcode": "BGD.007.004",
+      "bbsCode": "BD5552",
+      "adm1Pcode": "BGD.007",
+      "name": "Lalmonirhat",
+      "nameBn": "লালমনিরহাট",
+      "division": "Rangpur",
+      "divisionBn": "রংপুর",
+      "centroid": {
+        "lng": 89.40093,
+        "lat": 25.91673
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "lalmonirhat-railway-killing-field",
+          "name": "Railway Killing Field",
+          "nameBn": "রেলওয়ে বধ্যভূমি",
+          "location": "Lalmonirhat Railway Station and Locoshed",
+          "locationBn": "লালমনিরহাট রেলওয়ে স্টেশন ও লোকোশেড",
+          "adm3Pcode": "BGD.007.004.004",
+          "upazila": "Lalmonirhat Sadar",
+          "upazilaBn": "লালমনিরহাট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.911516,
+            "lng": 89.444672
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "lalmonirhat-tista-bridge-killing-field",
+          "name": "Tista Bridge Killing Field",
+          "nameBn": "তিস্তা ব্রিজ বধ্যভূমি",
+          "location": "Banks of Tista River",
+          "locationBn": "তিস্তা পাড়",
+          "adm3Pcode": "BGD.007.004.004",
+          "upazila": "Lalmonirhat Sadar",
+          "upazilaBn": "লালমনিরহাট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.800973,
+            "lng": 89.44579
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "lalmonirhat-borokhata-killing-field",
+          "name": "Borokhata Killing Field",
+          "nameBn": "বড়খাতা বধ্যভূমি",
+          "location": "Hatibandha",
+          "locationBn": "হাতীবান্ধা",
+          "adm3Pcode": "BGD.007.004.002",
+          "upazila": "Hatibandha",
+          "upazilaBn": "হাতীবান্ধা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.203815,
+            "lng": 89.110778
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 58,
-      name: "Shariatpur",
-      nameBn: "শরীয়তপুর",
-      division: "Dhaka",
-      divisionBn: "ঢাকা",
-      siteCount: 3,
-      sites: [
-        { name: "Mazar Killing Field", nameBn: "মাজার বধ্যভূমি", location: "Shariatpur Sadar", locationBn: "শরীয়তপুর সদর" },
-        { name: "Bhedarganj Killing Field", nameBn: "ভেদরগঞ্জ বধ্যভূমি", location: "Bhedarganj", locationBn: "ভেদরগঞ্জ" },
-        { name: "Monohor Bazar", nameBn: "মনোহর বাজার", location: "Sadar upazila", locationBn: "সদর উপজেলা" }
+      "id": 58,
+      "adm2Pcode": "BGD.003.012",
+      "bbsCode": "BD3086",
+      "adm1Pcode": "BGD.003",
+      "name": "Shariatpur",
+      "nameBn": "শরীয়তপুর",
+      "division": "Dhaka",
+      "divisionBn": "ঢাকা",
+      "centroid": {
+        "lng": 90.41808,
+        "lat": 23.2665
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "shariatpur-mazar-killing-field",
+          "name": "Mazar Killing Field",
+          "nameBn": "মাজার বধ্যভূমি",
+          "location": "Shariatpur Sadar",
+          "locationBn": "শরীয়তপুর সদর",
+          "adm3Pcode": "BGD.003.012.005",
+          "upazila": "Shariatpur Sadar",
+          "upazilaBn": "শরিয়তপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.19787,
+            "lng": 90.3333
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "shariatpur-bhedarganj-killing-field",
+          "name": "Bhedarganj Killing Field",
+          "nameBn": "ভেদরগঞ্জ বধ্যভূমি",
+          "location": "Bhedarganj",
+          "locationBn": "ভেদরগঞ্জ",
+          "adm3Pcode": "BGD.003.012.001",
+          "upazila": "Bhedarganj",
+          "upazilaBn": "ভেদরগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.19676,
+            "lng": 90.44541
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "shariatpur-monohor-bazar",
+          "name": "Monohor Bazar",
+          "nameBn": "মনোহর বাজার",
+          "location": "Sadar upazila",
+          "locationBn": "সদর উপজেলা",
+          "adm3Pcode": "BGD.003.012.005",
+          "upazila": "Shariatpur Sadar",
+          "upazilaBn": "শরিয়তপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.19787,
+            "lng": 90.3333
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 59,
-      name: "Sherpur",
-      nameBn: "শেরপুর",
-      division: "Mymensingh",
-      divisionBn: "ময়মনসিংহ",
-      siteCount: 3,
-      sites: [
-        { name: "Sohagpur Massacre", nameBn: "সোহাগপুর গণহত্যা", location: "Nalitabari (Widow Village)", locationBn: "নালিতাবাড়ী (বিধবা পল্লী)" },
-        { name: "Surjodi Killing Field", nameBn: "সুর্যদী বধ্যভূমি", location: "Sherpur Sadar", locationBn: "শেরপুর সদর" },
-        { name: "Ahmednagar Killing Field", nameBn: "আহমদনগর বধ্যভূমি", location: "Jhenaigati", locationBn: "ঝিনাইগাতী" }
+      "id": 59,
+      "adm2Pcode": "BGD.005.004",
+      "bbsCode": "BD4589",
+      "adm1Pcode": "BGD.005",
+      "name": "Sherpur",
+      "nameBn": "শেরপুর",
+      "division": "Mymensingh",
+      "divisionBn": "ময়মনসিংহ",
+      "centroid": {
+        "lng": 90.08052,
+        "lat": 25.07224
+      },
+      "siteCount": 3,
+      "sites": [
+        {
+          "id": "sherpur-sohagpur-massacre",
+          "name": "Sohagpur Massacre",
+          "nameBn": "সোহাগপুর গণহত্যা",
+          "location": "Nalitabari (Widow Village)",
+          "locationBn": "নালিতাবাড়ী (বিধবা পল্লী)",
+          "adm3Pcode": "BGD.005.004.003",
+          "upazila": "Nalitabari",
+          "upazilaBn": "নালিতাবাড়ী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.08966,
+            "lng": 90.1943
+          },
+          "precision": "upazila",
+          "category": "massacre"
+        },
+        {
+          "id": "sherpur-surjodi-killing-field",
+          "name": "Surjodi Killing Field",
+          "nameBn": "সুর্যদী বধ্যভূমি",
+          "location": "Sherpur Sadar",
+          "locationBn": "শেরপুর সদর",
+          "adm3Pcode": "BGD.005.004.004",
+          "upazila": "Sherpur Sadar",
+          "upazilaBn": "শেরপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.98786,
+            "lng": 90.04697
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "sherpur-ahmednagar-killing-field",
+          "name": "Ahmednagar Killing Field",
+          "nameBn": "আহমদনগর বধ্যভূমি",
+          "location": "Jhenaigati",
+          "locationBn": "ঝিনাইগাতী",
+          "adm3Pcode": "BGD.005.004.001",
+          "upazila": "Jhenaigati",
+          "upazilaBn": "ঝিনাইগাতী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.1845,
+            "lng": 90.06709
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 60,
-      name: "Satkhira",
-      nameBn: "সাতক্ষীরা",
-      division: "Khulna",
-      divisionBn: "খুলনা",
-      siteCount: 4,
-      sites: [
-        { name: "Jhaudanga Killing Field", nameBn: "ঝাউডাঙ্গা বধ্যভূমি", location: "Satkhira Sadar", locationBn: "সাতক্ষীরা সদর" },
-        { name: "Bokchora Killing Field", nameBn: "বকচরা বধ্যভূমি", location: "Satkhira Sadar", locationBn: "সাতক্ষীরা সদর" },
-        { name: "Bankal Killing Field", nameBn: "বাঁকাল বধ্যভূমি", location: "Satkhira town", locationBn: "সাতক্ষীরা শহর" },
-        { name: "Ashashuni Killing Field", nameBn: "আশাশুনি বধ্যভূমি", location: "Ashashuni", locationBn: "আশাশুনি" }
+      "id": 60,
+      "adm2Pcode": "BGD.004.010",
+      "bbsCode": "BD4087",
+      "adm1Pcode": "BGD.004",
+      "name": "Satkhira",
+      "nameBn": "সাতক্ষীরা",
+      "division": "Khulna",
+      "divisionBn": "খুলনা",
+      "centroid": {
+        "lng": 89.10028,
+        "lat": 22.6465
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "satkhira-jhaudanga-killing-field",
+          "name": "Jhaudanga Killing Field",
+          "nameBn": "ঝাউডাঙ্গা বধ্যভূমি",
+          "location": "Satkhira Sadar",
+          "locationBn": "সাতক্ষীরা সদর",
+          "adm3Pcode": "BGD.004.010.005",
+          "upazila": "Satkhira Sadar",
+          "upazilaBn": "সাতক্ষীরা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.771275,
+            "lng": 89.064617
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "satkhira-bokchora-killing-field",
+          "name": "Bokchora Killing Field",
+          "nameBn": "বকচরা বধ্যভূমি",
+          "location": "Satkhira Sadar",
+          "locationBn": "সাতক্ষীরা সদর",
+          "adm3Pcode": "BGD.004.010.005",
+          "upazila": "Satkhira Sadar",
+          "upazilaBn": "সাতক্ষীরা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.74216,
+            "lng": 89.02277
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "satkhira-bankal-killing-field",
+          "name": "Bankal Killing Field",
+          "nameBn": "বাঁকাল বধ্যভূমি",
+          "location": "Satkhira town",
+          "locationBn": "সাতক্ষীরা শহর",
+          "adm3Pcode": "BGD.004.010.005",
+          "upazila": "Satkhira Sadar",
+          "upazilaBn": "সাতক্ষীরা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.690109,
+            "lng": 89.05171
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "satkhira-ashashuni-killing-field",
+          "name": "Ashashuni Killing Field",
+          "nameBn": "আশাশুনি বধ্যভূমি",
+          "location": "Ashashuni",
+          "locationBn": "আশাশুনি",
+          "adm3Pcode": "BGD.004.010.001",
+          "upazila": "Ashashuni",
+          "upazilaBn": "আশাশুনি",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.52986,
+            "lng": 89.17652
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 61,
-      name: "Sylhet",
-      nameBn: "সিলেট",
-      division: "Sylhet",
-      divisionBn: "সিলেট",
-      siteCount: 5,
-      sites: [
-        { name: "Cadet College Killing Field", nameBn: "ক্যাডেট কলেজ বধ্যভূমি", location: "Sylhet Cadet College area", locationBn: "সিলেট ক্যাডেট কলেজ এলাকা" },
-        { name: "MC College Killing Field", nameBn: "এমসি কলেজ বধ্যভূমি", location: "MC College hostel", locationBn: "এমসি কলেজ ছাত্রাবাস" },
-        { name: "Khadimnagar Killing Field", nameBn: "খাদিমনগর বধ্যভূমি", location: "Tea garden area", locationBn: "চা বাগান এলাকা" },
-        { name: "Malnicharra Tea Garden", nameBn: "মালনিছড়া চা বাগান", location: "Sylhet suburb", locationBn: "সিলেট শহরতলী" },
-        { name: "Lakkatura Tea Garden", nameBn: "লাক্কাতুরা চা বাগান", location: "Sylhet suburb", locationBn: "সিলেট শহরতলী" }
+      "id": 61,
+      "adm2Pcode": "BGD.006.008",
+      "bbsCode": "BD5088",
+      "adm1Pcode": "BGD.006",
+      "name": "Sirajganj",
+      "nameBn": "সিরাজগঞ্জ",
+      "division": "Rajshahi",
+      "divisionBn": "রাজশাহী",
+      "centroid": {
+        "lng": 89.5857,
+        "lat": 24.37711
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "sirajganj-baghabari-killing-field",
+          "name": "Baghabari Killing Field",
+          "nameBn": "বাঘাবাড়ি বধ্যভূমি",
+          "location": "Shahjadpur",
+          "locationBn": "শাহজাদপুর",
+          "adm3Pcode": "BGD.006.008.006",
+          "upazila": "Shahjadpur",
+          "upazilaBn": "শাহজাদপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.133638,
+            "lng": 89.588199
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "sirajganj-china-bandh-killing-field",
+          "name": "China Bandh Killing Field",
+          "nameBn": "চায়না বাঁধ বধ্যভূমি",
+          "location": "Sirajganj Sadar",
+          "locationBn": "সিরাজগঞ্জ সদর",
+          "adm3Pcode": "BGD.006.008.007",
+          "upazila": "Sirajganj Sadar",
+          "upazilaBn": "সিরাজগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.486149,
+            "lng": 89.70003
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "sirajganj-barakandi-killing-field",
+          "name": "Barakandi Killing Field",
+          "nameBn": "বারাকান্দি বধ্যভূমি",
+          "location": "Ullapara",
+          "locationBn": "উল্লাপাড়া",
+          "adm3Pcode": "BGD.006.008.009",
+          "upazila": "Ullapara",
+          "upazilaBn": "উল্লাপাড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.31331,
+            "lng": 89.56968
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "sirajganj-ismailpur-killing-field",
+          "name": "Ismailpur Killing Field",
+          "nameBn": "ইসমাইলপুর বধ্যভূমি",
+          "location": "Tarash",
+          "locationBn": "তাড়াশ",
+          "adm3Pcode": "BGD.006.008.008",
+          "upazila": "Tarash",
+          "upazilaBn": "তাড়াশ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.42913,
+            "lng": 89.37045
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 62,
-      name: "Sirajganj",
-      nameBn: "সিরাজগঞ্জ",
-      division: "Rajshahi",
-      divisionBn: "রাজশাহী",
-      siteCount: 4,
-      sites: [
-        { name: "Baghabari Killing Field", nameBn: "বাঘাবাড়ি বধ্যভূমি", location: "Shahjadpur", locationBn: "শাহজাদপুর" },
-        { name: "China Bandh Killing Field", nameBn: "চায়না বাঁধ বধ্যভূমি", location: "Sirajganj Sadar", locationBn: "সিরাজগঞ্জ সদর" },
-        { name: "Barakandi Killing Field", nameBn: "বারাকান্দি বধ্যভূমি", location: "Ullapara", locationBn: "উল্লাপাড়া" },
-        { name: "Ismailpur Killing Field", nameBn: "ইসমাইলপুর বধ্যভূমি", location: "Tarash", locationBn: "তাড়াশ" }
+      "id": 62,
+      "adm2Pcode": "BGD.008.004",
+      "bbsCode": "BD6091",
+      "adm1Pcode": "BGD.008",
+      "name": "Sylhet",
+      "nameBn": "সিলেট",
+      "division": "Sylhet",
+      "divisionBn": "সিলেট",
+      "centroid": {
+        "lng": 91.9374,
+        "lat": 24.94602
+      },
+      "siteCount": 5,
+      "sites": [
+        {
+          "id": "sylhet-cadet-college-killing-field",
+          "name": "Cadet College Killing Field",
+          "nameBn": "ক্যাডেট কলেজ বধ্যভূমি",
+          "location": "Sylhet Cadet College area",
+          "locationBn": "সিলেট ক্যাডেট কলেজ এলাকা",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.946182,
+            "lng": 91.871091
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "sylhet-mc-college-killing-field",
+          "name": "MC College Killing Field",
+          "nameBn": "এমসি কলেজ বধ্যভূমি",
+          "location": "MC College hostel",
+          "locationBn": "এমসি কলেজ ছাত্রাবাস",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.901187,
+            "lng": 91.897495
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "sylhet-khadimnagar-killing-field",
+          "name": "Khadimnagar Killing Field",
+          "nameBn": "খাদিমনগর বধ্যভূমি",
+          "location": "Tea garden area",
+          "locationBn": "চা বাগান এলাকা",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "sylhet-malnicharra-tea-garden",
+          "name": "Malnicharra Tea Garden",
+          "nameBn": "মালনিছড়া চা বাগান",
+          "location": "Sylhet suburb",
+          "locationBn": "সিলেট শহরতলী",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.930278,
+            "lng": 91.866667
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        },
+        {
+          "id": "sylhet-lakkatura-tea-garden",
+          "name": "Lakkatura Tea Garden",
+          "nameBn": "লাক্কাতুরা চা বাগান",
+          "location": "Sylhet suburb",
+          "locationBn": "সিলেট শহরতলী",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.920556,
+            "lng": 91.874167
+          },
+          "precision": "exact",
+          "category": "killing_field"
+        }
       ]
     },
     {
-      id: 63,
-      name: "Sunamganj",
-      nameBn: "সুনামগঞ্জ",
-      division: "Sylhet",
-      divisionBn: "সিলেট",
-      siteCount: 4,
-      sites: [
-        { name: "Dolura Mass Grave", nameBn: "ডলুরা গণকবর", location: "Dolura border", locationBn: "ডলুরা সীমান্ত" },
-        { name: "PTI Killing Field", nameBn: "পিটিআই বধ্যভূমি", location: "Sunamganj town", locationBn: "সুনামগঞ্জ শহর" },
-        { name: "Chhatak Cement Factory", nameBn: "ছাতক সিমেন্ট ফ্যাক্টরি", location: "Chhatak", locationBn: "ছাতক" },
-        { name: "Raniganj Massacre", nameBn: "রানিগঞ্জ গণহত্যা", location: "Jagannathpur", locationBn: "জগন্নাথপুর" }
+      "id": 63,
+      "adm2Pcode": "BGD.008.003",
+      "bbsCode": "BD6090",
+      "adm1Pcode": "BGD.008",
+      "name": "Sunamganj",
+      "nameBn": "সুনামগঞ্জ",
+      "division": "Sylhet",
+      "divisionBn": "সিলেট",
+      "centroid": {
+        "lng": 91.37665,
+        "lat": 24.92523
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "sunamganj-dolura-mass-grave",
+          "name": "Dolura Mass Grave",
+          "nameBn": "ডলুরা গণকবর",
+          "location": "Dolura border",
+          "locationBn": "ডলুরা সীমান্ত",
+          "adm3Pcode": "BGD.008.003.011",
+          "upazila": "Sunamganj Sadar",
+          "upazilaBn": "সুনামগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.01075,
+            "lng": 91.36866
+          },
+          "precision": "upazila",
+          "category": "mass_grave"
+        },
+        {
+          "id": "sunamganj-pti-killing-field",
+          "name": "PTI Killing Field",
+          "nameBn": "পিটিআই বধ্যভূমি",
+          "location": "Sunamganj town",
+          "locationBn": "সুনামগঞ্জ শহর",
+          "adm3Pcode": "BGD.008.003.011",
+          "upazila": "Sunamganj Sadar",
+          "upazilaBn": "সুনামগঞ্জ সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.01075,
+            "lng": 91.36866
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "sunamganj-chhatak-cement-factory",
+          "name": "Chhatak Cement Factory",
+          "nameBn": "ছাতক সিমেন্ট ফ্যাক্টরি",
+          "location": "Chhatak",
+          "locationBn": "ছাতক",
+          "adm3Pcode": "BGD.008.003.002",
+          "upazila": "Chhatak",
+          "upazilaBn": "ছাতক",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.015943,
+            "lng": 91.642648
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "sunamganj-raniganj-massacre",
+          "name": "Raniganj Massacre",
+          "nameBn": "রানিগঞ্জ গণহত্যা",
+          "location": "Jagannathpur",
+          "locationBn": "জগন্নাথপুর",
+          "adm3Pcode": "BGD.008.003.006",
+          "upazila": "Jagannathpur",
+          "upazilaBn": "জগন্নাথপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.78191,
+            "lng": 91.55702
+          },
+          "precision": "upazila",
+          "category": "massacre"
+        }
       ]
     },
     {
-      id: 64,
-      name: "Habiganj",
-      nameBn: "হবিগঞ্জ",
-      division: "Sylhet",
-      divisionBn: "সিলেট",
-      siteCount: 4,
-      sites: [
-        { name: "Chunarughat Killing Field", nameBn: "চুনারুঘাট বধ্যভূমি", location: "Chunarughat Thana", locationBn: "চুনারুঘাট থানা" },
-        { name: "Teliapara Killing Field", nameBn: "তেলিয়াপাড়া বধ্যভূমি", location: "Madhabpur, Tea garden", locationBn: "মাধবপুর, চা বাগান" },
-        { name: "Foyzabad Hill", nameBn: "ফয়েজাবাদ হিল", location: "Bahubal", locationBn: "বাহুবল" },
-        { name: "Krishnapur Massacre", nameBn: "কৃষ্ণপুর গণহত্যা", location: "Lakhai", locationBn: "লাখাই" }
+      "id": 64,
+      "adm2Pcode": "BGD.008.001",
+      "bbsCode": "BD6036",
+      "adm1Pcode": "BGD.008",
+      "name": "Habiganj",
+      "nameBn": "হবিগঞ্জ",
+      "division": "Sylhet",
+      "divisionBn": "সিলেট",
+      "centroid": {
+        "lng": 91.42353,
+        "lat": 24.4673
+      },
+      "siteCount": 4,
+      "sites": [
+        {
+          "id": "habiganj-chunarughat-killing-field",
+          "name": "Chunarughat Killing Field",
+          "nameBn": "চুনারুঘাট বধ্যভূমি",
+          "location": "Chunarughat Thana",
+          "locationBn": "চুনারুঘাট থানা",
+          "adm3Pcode": "BGD.008.001.004",
+          "upazila": "Chunarughat",
+          "upazilaBn": "চুনারুঘাট",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.19732,
+            "lng": 91.52024
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "habiganj-teliapara-killing-field",
+          "name": "Teliapara Killing Field",
+          "nameBn": "তেলিয়াপাড়া বধ্যভূমি",
+          "location": "Madhabpur, Tea garden",
+          "locationBn": "মাধবপুর, চা বাগান",
+          "adm3Pcode": "BGD.008.001.007",
+          "upazila": "Madhabpur",
+          "upazilaBn": "মাধবপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.130425,
+            "lng": 91.366041
+          },
+          "precision": "locality",
+          "category": "killing_field"
+        },
+        {
+          "id": "habiganj-foyzabad-hill",
+          "name": "Foyzabad Hill",
+          "nameBn": "ফয়েজাবাদ হিল",
+          "location": "Bahubal",
+          "locationBn": "বাহুবল",
+          "adm3Pcode": "BGD.008.001.002",
+          "upazila": "Bahubal",
+          "upazilaBn": "বাহুবল",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.33862,
+            "lng": 91.53863
+          },
+          "precision": "upazila",
+          "category": "killing_field"
+        },
+        {
+          "id": "habiganj-krishnapur-massacre",
+          "name": "Krishnapur Massacre",
+          "nameBn": "কৃষ্ণপুর গণহত্যা",
+          "location": "Lakhai",
+          "locationBn": "লাখাই",
+          "adm3Pcode": "BGD.008.001.006",
+          "upazila": "Lakhai",
+          "upazilaBn": "লাখাই",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.2848,
+            "lng": 91.25069
+          },
+          "precision": "upazila",
+          "category": "massacre"
+        }
       ]
     }
   ]
 };
 
-// Export for use in other modules
+// Export for use in Node.js scripts and tests
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = genocideData;
 }
