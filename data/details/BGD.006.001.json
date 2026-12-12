@@ -1,0 +1,670 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.006.001",
+    "district": "Bogura",
+    "districtBn": "বগুড়া",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "bogura-railway-station": {
+      "summaryBn": "বগুড়া শহরের সেউজগাড়ি এলাকার রেলওয়ে স্টেশনে অবস্থিত দোতলা এসডিও বাংলো এবং সংলগ্ন রেলওয়ে কলোনি মুক্তিযুদ্ধকালে পাকিস্তানি বাহিনী ও রাজাকারদের ভয়াবহ নির্যাতন ও হত্যাযজ্ঞের কেন্দ্র ছিল। এসডিও বাংলোর দোতলায় ও বাইরের রান্নাঘরের পাশে স্বাধীনতাকামী বাঙালিদের হাত-মুখ বেঁধে ছুরিকাঘাত ও জবাই করে প্রায় ৫০০ মানুষের লাশ ২০ গজ দূরের কূপে ফেলে দেওয়া হয়, এবং দেশ স্বাধীন হওয়ার পর সেখান থেকে অসংখ্য কঙ্কাল উদ্ধার হয়। এছাড়া ৩০ এপ্রিল ১৯৭১ শুক্রবার রেলওয়ে স্টেশন ও আশপাশ থেকে ধরে আনা চক সূত্রাপুরের ৬ জন পরিচিত ব্যক্তি ও ১ জন অজ্ঞাতনামাসহ মোট ৭ জনকে রেল কলোনির পুকুরপাড়ে গুলি করে হত্যা করে মাটিচাপা দেওয়া হয়, যেখানে ২০০২ সালে একটি স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "Located at Bogura Railway Station in Seujgari, the two-story Railway SDO Bungalow and adjacent Railway Colony served as major torture and execution grounds for Pakistani troops and Razakars in 1971. Detainees were bound, gagged, stabbed, and slaughtered inside the bungalow and near its outdoor kitchen—leaving walls and floors caked with blood—before around 500 bodies were dumped into a well 20 yards away, where numerous skeletons were found after liberation. Separately, on Friday 30 April 1971, soldiers rounded up seven men (six residents of Chak Sutrapur and one unidentified victim) near the station, shot them at the Railway Colony pond bank, and buried them on the spot, where a memorial was built in 2002.",
+      "date": {
+        "iso": "1971-04-30",
+        "displayBn": "৩০ এপ্রিল ১৯৭১ ও মুক্তিযুদ্ধজুড়ে",
+        "displayEn": "30 April 1971 & throughout 1971"
+      },
+      "casualties": {
+        "min": 500,
+        "max": null,
+        "displayBn": "প্রায় ৫০০+ (এসডিও বাংলো কূপে ~৫০০ ও রেল কলোনি পুকুরপাড়ে ৭ জন)",
+        "displayEn": "~500+ (~500 at SDO Bungalow well & 7 at Railway Colony pond)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "~500",
+            "note": "Milon Rahman entry recording ~500 slaughtered at Railway Station SDO Bungalow and dumped into its nearby well"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7 (6 named Chak Sutrapur residents + 1 unidentified)",
+            "note": "Archive post #371661 citing freedom fighter Abdul Rashid Sheikh on 30 April 1971 Railway Colony pond-bank execution"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars"],
+      "namedMartyrs": [
+        "আব্দুস সাত্তার",
+        "মাওলানা আবদুল কাদের",
+        "আব্দুস সালাম",
+        "আবদুল গণি",
+        "আবদুল মতিন সুজা",
+        "মোহন আলী শেখ (বাচ্চা)"
+      ],
+      "memorialStatus": "Memorial built in 2002 at the Railway Colony pond-bank site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মিলন রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497632,
+          "archiveUrl": "https://songramernotebook.com/archives/497632",
+          "evidenceSnippetBn": "এসডিও বাংলো বধ্যভূমিতে হত্যার শিকার প্রায় ৫০০ মানুষের লাশ ঘাতকরা কুয়োতে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371661,
+          "archiveUrl": "https://songramernotebook.com/archives/371661",
+          "evidenceSnippetBn": "রেল কলোনির পুকুরপাড়ে ৭ জনকে গুলি করে হত্যা করে পাক সেনারা।"
+        }
+      ]
+    },
+    "bogura-sadhur-ashram-ganguli-bagan": {
+      "summaryBn": "বগুড়া শহরের সেউজগাড়ি প্রান্তে পাশাপাশি অবস্থিত ঐতিহাসিক আনন্দ আশ্রম (স্থানীয়ভাবে সাধুর আশ্রম নামে পরিচিত) ও সংলগ্ন নয় বিঘা আয়তনের গাঙ্গুলি বাগান (এসপি বাগান) মুক্তিযুদ্ধকালে পাকিস্তানি বাহিনীর ঘাঁটি, গোলাবারুদের গুদাম ও বধ্যভূমি ছিল। রাজাকারদের সহায়তায় ধরে আনা মুক্তিযোদ্ধা, সাধারণ বাঙালি এবং এমনকি একটি ছোট শিশুকে হত্যা করে আশ্রমের পূর্ব পাশের বাগানের পাতকুয়ো বা বদ্ধ কূপে ফেলে দেওয়া হতো। পাকিস্তানি সেনারা আশ্রমে অভিযান চালিয়ে রাতের খাবাররত অবস্থায় থাকা তিন সাধু—সুন্দর সাধু, মঙ্গল সাধু ও মুনেন্দ্রনাথ সরকারকে—বগুড়া রেলস্টেশনের পশ্চিমে সরকারি আযিযুল হক (ডিগ্রি) কলেজ সড়কের পাশে নিয়ে গুলি করে হত্যা ও মাটিচাপা দেয়; বেঁচে যাওয়া সাধু যুগলকিশোর গোস্বামী এ বর্বরতার সাক্ষ্য দেন।",
+      "summaryEn": "On the edge of Seujgari in Bogura town, the contiguous Ananda Ashram (locally called Sadhur Ashram) and adjacent nine-bigha Ganguli Bagan (also known as SP Bagan) served as a Pakistan Army camp, munitions depot, and killing field during 1971. Collaborators delivered freedom fighters and civilians—including a small child crying for its parents—who were shot or slaughtered and thrown into a well inside the garden east of the ashram. In a raid on the ashram during dinner, Pakistani troops abducted three of the four resident sadhus—Sundar Sadhu, Mangal Sadhu, and Munendranath Sarkar—shot them along the Govt. Azizul Haque (Degree) College road west of Bogura Railway Station, and buried them beside the road, as testified by surviving monk Jugalkishor Goswami; no memorial has been built.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 3,
+        "max": null,
+        "displayBn": "বহু মানুষ (৩ সাধুসহ অসংখ্য নিরস্ত্র বাঙালি ও শিশু)",
+        "displayEn": "Numerous victims (including 3 named sadhus & many dumped in the well)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Numerous civilians plus 3 named sadhus",
+            "note": "Milon Rahman entry on Sadhur Ashram killing field and well"
+          },
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Numerous civilians killed and dumped into the SP Bagan / Ganguli Bagan well",
+            "note": "Milon Rahman entry on SP Bagan (Ganguli Bagan) killing field"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "3 named sadhus plus daily victims including a child thrown into the closed well",
+            "note": "Parallel entries by Sukumar Biswas (Degree College Mass Grave) and Dr. M. A. Hasan (Ganguli Bagan) citing survivor Jugalkishor Goswami"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3 named sadhus plus numerous freedom fighters and civilians at the well",
+            "note": "Archive post #371664 citing local journalist Sajjad Hossain Santosh"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars"],
+      "namedMartyrs": ["সুন্দর সাধু", "মঙ্গল সাধু", "মুনেন্দ্রনাথ সরকার"],
+      "memorialStatus": "No memorial constructed (per Gyankosh Vol. 6 and archive reports).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মিলন রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500999,
+          "archiveUrl": "https://songramernotebook.com/archives/500999",
+          "evidenceSnippetBn": "পাকসেনারা ৩ জন সাধুকে ধরে নিয়ে সরকারি আযিযুল হক কলেজের পাশের রাস্তা অর্থাৎ বগুড়া রেলস্টেশনের পশ্চিম দিকে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মিলন রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497661,
+          "archiveUrl": "https://songramernotebook.com/archives/497661",
+          "evidenceSnippetBn": "রাজাকাররা সাধারণ মানুষদের ধরে এনে পাকহানাদারের হাতে তুলে দিত। এখানে তাদের হত্যা করে পাতকুয়োয় ফেলে দেয়া হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484675,
+          "archiveUrl": "https://songramernotebook.com/archives/484675",
+          "evidenceSnippetBn": "হানাদার বাহিনী তিনজন সাধুকে বগুড়া রেল স্টেশনের পশ্চিম দিকে ডিগ্রি কলেজ সড়কের পাশে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484471,
+          "archiveUrl": "https://songramernotebook.com/archives/484471",
+          "evidenceSnippetBn": "এই দুই ঐতিহাসিক বাগানের মাঝখানে গাঙুলী বাগান বগুড়ার অন্যতম বধ্যভূমি।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371664,
+          "archiveUrl": "https://songramernotebook.com/archives/371664",
+          "evidenceSnippetBn": "কেউ বলে গাঙ্গুলী বাগান বললেও বগুড়া সদরের সেউজগাড়ী এলাকায় জায়গাটি এখন সাধুর আশ্রম নামেই পরিচিত।"
+        }
+      ]
+    },
+    "bogura-police-lines-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে বগুড়া পুলিশ লাইন্সে পাকিস্তানি সেনাবাহিনীর একটি শক্তিশালী সামরিক ক্যাম্প স্থাপিত হয়। হানাদাররা স্থানীয় সহযোগীদের সহায়তায় বিভিন্ন স্থান থেকে নিরস্ত্র বাঙালি ও পুলিশ সদস্যদের ধরে এনে এ ক্যাম্পে গুলি করে হত্যা করত, যদিও মোট নিহতের সুনির্দিষ্ট সংখ্যা নির্ণয় করা যায়নি। বগুড়া পুলিশ লাইন্স স্মৃতিস্তম্ভে ২৬ মার্চ থেকে ১২ ডিসেম্বর ১৯৭১ পর্যন্ত বগুড়ায় কর্মরত ২২ জন শহীদ পুলিশ সদস্যের নাম লিপিবদ্ধ রয়েছে, যাঁদের একাংশ পুলিশ লাইন্সে এবং অন্যরা জেলার বিভিন্ন স্থানে দায়িত্ব পালনকালে শহীদ হন।",
+      "summaryEn": "During the 1971 Liberation War, the Pakistan Army maintained a major military camp at Bogura Police Lines. With the aid of local collaborators, soldiers brought detained civilians and police personnel from across the area to the camp and executed them by gunfire, though the total number of victims remains unestablished. A memorial monument at Bogura Police Lines lists 22 police personnel serving in Bogura who were martyred between 26 March and 12 December 1971, some killed at Police Lines and others while on duty elsewhere in the district.",
+      "date": {
+        "iso": null,
+        "displayBn": "২৬ মার্চ – ১২ ডিসেম্বর ১৯৭১",
+        "displayEn": "26 March – 12 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (স্মৃতিস্তম্ভে ২২ জন শহীদ পুলিশ সদস্যের তালিকা)",
+        "displayEn": "Numerous victims (22 martyred police personnel listed on memorial, including some killed elsewhere in Bogura)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Unspecified number killed at Police Lines; 22 martyred Bogura police personnel listed on memorial",
+            "note": "Milon Rahman entry explicitly notes total killed is unknown and not all 22 listed officers died inside Police Lines"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Local collaborators"],
+      "namedMartyrs": [
+        "সামসুদ্দিন সরকার (সিআইবি)",
+        "আব্দুল কাদের (এএসআই)",
+        "গুলজার হোসেন (কনস্টেবল)",
+        "খোদা বক্স",
+        "চান মিয়া",
+        "আব্দুল করিম",
+        "ইসমাইল হোসেন",
+        "খোন্দকার আব্দুল আজিজ",
+        "হারুনার রশীদ",
+        "আনোয়ার সরকার"
+      ],
+      "memorialStatus": "Memorial monument stands at Bogura Police Lines inscribed with 22 martyred police personnel.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মিলন রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501002,
+          "archiveUrl": "https://songramernotebook.com/archives/501002",
+          "evidenceSnippetBn": "হানাদাররা তাদের সহযোগীদের সহায়তায় বিভিন্ন স্থান থেকে লোকজন ধরে এনে এ ক্যাম্পে গুলি করে হত্যা করত।"
+        }
+      ]
+    },
+    "bogura-ramshahar-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ৬ ডিসেম্বর গভীর রাতে স্থানীয় রাজাকার মতিউর রহমান, জাবেদ আলী ও ওসমান মাওলানার প্রত্যক্ষ সহযোগিতায় পাকিস্তানি সেনারা বগুড়া সদর উপজেলার রামশহরের একটি পাড়া ঘেরাও করে। মুক্তিযোদ্ধাদের আত্মীয় ও সহযোগী আখ্যা দিয়ে তারা আপন তিন ভাই মো. আবদুস সালাম, মো. বেলায়েত হোসেন ও খলিলুর রহমানসহ একই পরিবারের মোট ১১ জন সদস্যকে নির্বিচারে গুলি করে হত্যা করে। হত্যাকাণ্ডের পর এলাকাবাসী ১১ শহীদের মরদেহ একত্রিত করে বাড়ির পাশেই গণকবরে সমাহিত করেন।",
+      "summaryEn": "Late at night on 6 December 1971, guided directly by local Razakars Matiur Rahman, Jabed Ali, and Osman Maulana, Pakistani soldiers surrounded a neighborhood in Ramshahar (Bogura Sadar). Accusing the residents of being relatives and supporters of freedom fighters, troops indiscriminately shot dead 11 members of the extended family, including three brothers—Md. Abdus Salam, Md. Belayet Hossain, and Khalilur Rahman. Local villagers gathered all 11 bodies and buried them together in a mass grave beside the homestead.",
+      "date": {
+        "iso": "1971-12-06",
+        "displayBn": "৬ ডিসেম্বর ১৯৭১",
+        "displayEn": "6 December 1971"
+      },
+      "casualties": {
+        "min": 11,
+        "max": 11,
+        "displayBn": "১১ জন",
+        "displayEn": "11",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "11 (all named)",
+            "note": "Sukumar Biswas entry citing Hasibur Rahman Bilu"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars (Matiur Rahman, Jabed Ali, Osman Maulana)"],
+      "namedMartyrs": [
+        "মো. আবদুস সালাম",
+        "মো. বেলায়েত হোসেন",
+        "খলিলুর রহমান",
+        "মো. জাহেদুর রহমান",
+        "দবির উদ্দিন",
+        "মো. আজগর আলী",
+        "মোহাম্মদ হাবিবুর রহমান",
+        "মো. মজিবুর রহমান",
+        "মো. বুলু মিয়া",
+        "মো. হায়দার আলী",
+        "মো. মোকসেদ আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485497,
+          "archiveUrl": "https://songramernotebook.com/archives/485497",
+          "evidenceSnippetBn": "বগুড়ার রামশহরে রয়েছে ১১ জন শহীদের গণকবর।"
+        }
+      ]
+    },
+    "bogura-virginia-tobacco-mill": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে বগুড়ার ভার্জিনিয়া টোব্যাকো মিলে সংখ্যাগরিষ্ঠ বিহারি শ্রমিকরা স্বল্পসংখ্যক বাঙালি শ্রমিক এবং বাইরে থেকে আনা বহু মানুষকে মিলের যন্ত্রপাতি ব্যবহার করে ও বয়লারে পুড়িয়ে নির্মমভাবে হত্যা করে। মিল মসজিদের ৮৫ বছর বয়সী ইমাম মাজেদ আলীর সাক্ষ্য অনুযায়ী, ৩৫–৪০ জন বাঙালি শ্রমিকসহ প্রায় ১০০ জনের লাশ মিল চত্বরের দক্ষিণ-পশ্চিম কোণ, সোপ ফ্যাক্টরির পূর্ব-দক্ষিণ কোণ, পাওয়ার সেকশনসংলগ্ন গুদামের সামনে ও বয়লারের পাশে গুম করে গণকবর দেওয়া হয়। নিহতদের মধ্যে মিল মসজিদের ইমাম হাফেজ হোসেন আহাম্মদ ও মুক্তিযোদ্ধা শ্রমিক বাবুল মিয়ার পরিচয় শনাক্ত হয়েছে এবং তাঁদের কবর দুটি পাকা করে চিহ্নিত রাখা হয়েছে।",
+      "summaryEn": "During the 1971 Liberation War, majority Bihari workers at Bogura's Virginia Tobacco Mill brutally murdered minority Bengali mill hands and outsiders brought into the compound using factory machinery and burning victims in boilers. According to 85-year-old eyewitness Majed Ali, Imam of the mill mosque, roughly 100 bodies—including 35–40 mill workers—were buried across four killing spots inside the grounds (the southwest corner, southeast of the soap factory, in front of the power-section warehouse, and beside the boiler). Two martyrs, mill mosque imam Hafez Hossain Ahammad and freedom-fighter worker Babul Mia, were identified and their graves paved and marked.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "প্রায় ১০০ জন (৩৫–৪০ জন মিলের শ্রমিক ও বাকিরা বহিরাগত)",
+        "displayEn": "~100 (35–40 mill workers and the rest outsiders)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~100 (35–40 mill workers + outsiders)",
+            "note": "Rafiqul Akbar entry citing eyewitness mill mosque Imam Majed Ali (age 85)"
+          }
+        ]
+      },
+      "perpetrators": ["Bihari mill workers (collaborators)"],
+      "namedMartyrs": ["হাফেজ হোসেন আহাম্মদ", "বাবুল মিয়া"],
+      "memorialStatus": "Graves of martyred Imam Hafez Hossain Ahammad and freedom-fighter worker Babul Mia are paved and marked; four killing spots documented inside the mill compound.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485294,
+          "archiveUrl": "https://songramernotebook.com/archives/485294",
+          "evidenceSnippetBn": "গুম করা এ লাশের সংখ্যা প্রায় ১০০। এর মধ্যে মিলের শ্রমিক ৩৫-৪০ জন, বাকিরা বাইরের।"
+        }
+      ]
+    },
+    "bogura-chelopara-shanti-nursery": {
+      "summaryBn": "১৯৭১ সালের ২৪ এপ্রিল থেকে বগুড়া সদর উপজেলার চেলপাড়া, নড়িওলি (নারুলী), ইছাইদহ ও আকাশতারাসহ আশপাশের গ্রামগুলোতে পাকিস্তানি সেনাবাহিনী ব্যাপক অভিযান চালিয়ে নিরীহ বাঙালিদের ধরে আনে। এভাবে প্রায় ১৩০ জন মানুষকে চেলপাড়ার শান্তি নার্সারির কাছে জড়ো করে নির্বিচারে গুলি চালানো হয়। গুলি লাগার আগেই মাটিতে পড়ে গিয়ে বেঁচে যাওয়া প্রত্যক্ষদর্শী আলী জানান, গুলিতে আহত ও অর্ধমৃত বহু মানুষকে এখানে জীবিত অবস্থাতেই মাটিচাপা দেওয়া হয়েছিল।",
+      "summaryEn": "Beginning on 24 April 1971, Pakistani soldiers raided Chelopara, Narioli (Naruli), Ichaidaha, Akashtara, and neighboring settlements in Bogura Sadar, rounding up unarmed Bengalis. Roughly 130 captives were assembled near Shanti Nursery in Chelopara and mowed down by gunfire. Eyewitness survivor Ali, who dropped to the ground before being struck, testified that many wounded, half-dead victims were buried alive in the mass grave.",
+      "date": {
+        "iso": "1971-04-24",
+        "displayBn": "২৪ এপ্রিল ১৯৭১ (ও তৎপরবর্তী)",
+        "displayEn": "24 April 1971 (onwards)"
+      },
+      "casualties": {
+        "min": 130,
+        "max": null,
+        "displayBn": "প্রায় ১৩০ জন",
+        "displayEn": "~130",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~130 gathered and shot (eyewitness Ali survived)",
+            "note": "Dr. M. A. Hasan entry recording survivors' account that wounded victims were buried alive"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484597,
+          "archiveUrl": "https://songramernotebook.com/archives/484597",
+          "evidenceSnippetBn": "এভাবে প্রায় ১৩০ জনকে শান্তি নার্সারির নিকট জড়ো করা হয়। এরপর শুরু হয় হত্যাযজ্ঞ।"
+        }
+      ]
+    },
+    "bogura-amtala-mass-grave": {
+      "summaryBn": "বগুড়া সদর উপজেলার ফুলবাড়ি উত্তরপাড়ায় আযীযুল হক কলেজের পেছনে আমতলা এলাকায় ২৯ জন শহীদের একটি গণকবর রয়েছে। স্থানীয় তথ্যদাতা আব্দুল বারি ও আব্দুল জলিল এই গণকবরের তথ্য নথিভুক্ত করেন। একই বিবরণে বগুড়া শহরের সার্কিট হাউস, পুলিশ লাইন, রেলওয়ে মাঠ ও স্টেশন সংলগ্ন এলাকা, ওয়াপদা ও এতিমখানাসহ জেলার বিভিন্ন স্থানে অসংখ্য নারী-পুরুষকে নির্যাতনের পর হত্যা করে মাটিচাপা দেওয়ার কথা উল্লেখ করা হয়েছে।",
+      "summaryEn": "Located behind Azizul Haque College in Phulbari Uttarpara (Bogura Sadar), the Amtala Mass Grave holds the remains of 29 martyrs killed during the 1971 Liberation War. Local informants Abdul Bari and Abdul Jalil documented the site. The same archival entry notes widespread additional killing fields and mass graves across Bogura, including the Circuit House, Police Lines, Railway Ground, WAPDA, and Etimkhana.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 29,
+        "max": 29,
+        "displayBn": "২৯ জন",
+        "displayEn": "29",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "29",
+            "note": "M. A. Hasan entry citing local informants Abdul Bari and Abdul Jalil"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484196,
+          "archiveUrl": "https://songramernotebook.com/archives/484196",
+          "evidenceSnippetBn": "ফুলবাড়ি (বগুড়া) উত্তরপাড়া আযীযুল হক কলেজের পেছনে ২৯ জনের একটি গনকবরের তথ্য দিয়েছেন আব্দুল বারি ও আব্দুল জলিল।"
+        }
+      ]
+    },
+    "bogura-paschim-bharanshahi-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ৩ নভেম্বর ধুনটে দিনব্যাপী সম্মুখযুদ্ধে পরাজিত হওয়ার পর রাতেই স্থানীয় রাজাকার-আলবদরদের তথ্যে পাকিস্তানি সেনারা কান্তগর, মাজবাড়ি, চান্দারপাড়া ও শিয়ালীসহ বিভিন্ন গ্রামে হানা দিয়ে ঘুমন্ত মুক্তিযোদ্ধাদের আটক করে ধুনট থানা ভবনের ২০০ গজ দূরের ক্যাম্পে অমানুষিক নির্যাতন চালায়। সূত্রভেদে ৪ নভেম্বর ভোরে অথবা ৫ নভেম্বর পশ্চিম ভরনশাহী গ্রামের জালাল মণ্ডলের জমিতে ২১ থেকে ২৮ জন মুক্তিযোদ্ধাকে সারিবদ্ধভাবে দাঁড় করিয়ে ব্রাশফায়ারে হত্যা করে গণকবর দেওয়া হয়; আটক ২৯ জনের মধ্যে নুরুল ইসলাম নামে একজন পালাতে সক্ষম হন বলে মুক্তিযোদ্ধা আবদুল মজিদ জানান। জহির উদ্দিন ও মোস্তাফিজুর রহমানসহ ৭ শহীদের নাম-পরিচয় শনাক্ত হয়েছে; স্বাধীনতার পর প্রাচীরবেষ্টিত দেয়ালে ১৪ শহীদের নাম খোদাই করা হলেও একটি গণকবর অরক্ষিত রয়েছে এবং চাতাল-গুদাম নির্মাণে স্থানটি আড়াল হয়ে পড়েছে।",
+      "summaryEn": "Following a day-long pitched battle in Dhunat on 3 November 1971, Pakistani troops guided by local Razakars and Al-Badr raided homes in Kantagar, Majbari, Chandarpara, Shiyali, and neighboring villages, capturing sleeping freedom fighters and torturing them at a camp 200 yards from Dhunat Thana. On the dawn of 4 November (per eyewitness freedom fighter Abdul Majid, who reports 29 captured, 1 escaped, and 28 shot dead) or 5 November (per Gyankosh Vol. 5, recording 21 executed), soldiers lined up and gunned down the captives on Jalal Mandal's land in Paschim Bharanshahi village and buried them in mass graves. Seven martyrs are individually identified and 14 names were engraved on a post-independence boundary wall, though one mass grave remains neglected and obscured by a private rice mill and warehouse.",
+      "date": {
+        "iso": "1971-11-04",
+        "displayBn": "৪–৫ নভেম্বর ১৯৭১ (সূত্রভেদে ৪ বা ৫ নভেম্বর)",
+        "displayEn": "4–5 November 1971 (4 or 5 Nov across sources)"
+      },
+      "casualties": {
+        "min": 21,
+        "max": 28,
+        "displayBn": "২১–২৮ জন মুক্তিযোদ্ধা",
+        "displayEn": "21–28 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "21 (14 names engraved on wall; 7 named in text)",
+            "note": "Ahmed Sharif entry dating the massacre to 5 November 1971"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "28 (29 captured, 1 escaped; 7 named + 21 unidentified)",
+            "note": "Archive post #371662 citing Gosaibari Union freedom fighter Abdul Majid, dating the execution to dawn of 4 November 1971"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars & Al-Badr"],
+      "namedMartyrs": [
+        "জহির উদ্দিন",
+        "মোস্তাফিজুর রহমান",
+        "জিল্লুর রহমান",
+        "ফরহাদ আলী (ফরহাদ হোসেন)",
+        "পর্বত আলী",
+        "আব্দুল লতিফ",
+        "নুরুল ইসলাম"
+      ],
+      "memorialStatus": "Boundary wall built after independence with 14 names engraved; one grave paved and the other neglected, now encircled and obscured by a local rice mill and warehouse.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500503,
+          "archiveUrl": "https://songramernotebook.com/archives/500503",
+          "evidenceSnippetBn": "৫ই নভেম্বর পাকিস্তানি সেনারা পশ্চিম ভরনশাহী গ্রামে ২১ জন মুক্তিযোদ্ধাকে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371662,
+          "archiveUrl": "https://songramernotebook.com/archives/371662",
+          "evidenceSnippetBn": "৪ নভেম্বর ভোরে পশ্চিম ভরনশাহী গ্রামের জালাল মণ্ডলের জমিতে ২৮ মুক্তিযোদ্ধাকে সারিবদ্ধ করানো হয়। ব্রাশফায়ার করে মুক্তিসেনাদের হত্যা করে হানাদাররা।"
+        }
+      ]
+    },
+    "bogura-padmapukur-killing-field": {
+      "summaryBn": "দুপচাঁচিয়া-তালোড়া সড়কের মাঝপথে ভেলুরচক মোড়ে নির্জন পদ্মপুকুর পাড়ে ১৯৭১ সালের সেপ্টেম্বর মাসে তালোড়া হাইস্কুল ক্যাম্পের পাকিস্তানি সেনারা স্থানীয় রাজাকারদের সহায়তায় নৃশংস হত্যাকাণ্ড চালায়। সেপ্টেম্বরের শুরুতে অজ্ঞাত দুজন এবং দ্বিতীয় সপ্তাহে আরও ১২ জনকে সারিবদ্ধভাবে গুলি করে হত্যা করে ভেলুরচক গ্রামবাসীকে দিয়ে পুকুরপাড়ে গণকবর দেওয়া হয়; ওই রাতেই গুনাহার ইউনিয়নের কেউৎ গ্রামের একই পরিবারের চার সদস্য রবিয়া মণ্ডল, মকবুল মণ্ডল, আবদুস সালাম ও তছলিম উদ্দিনকে বাড়ি থেকে ধরে এনে পদ্মপুকুর পাড়ে গুলি করে হত্যা করা হয়। নব্বইয়ের দশকে উপজেলা প্রশাসন স্থানটি বধ্যভূমি হিসেবে চিহ্নিত করে একটি স্মৃতিস্তম্ভ নির্মাণ করেছে।",
+      "summaryEn": "In September 1971, Pakistani soldiers stationed at Talora High School assisted by local Razakars carried out night-time executions at secluded Padmapukur (Bhelurchak Mor, midway along the Dupchanchia–Talora road). After shooting two unidentified captives in early September and lining up 12 more in the second week—forcing elderly villagers from Bhelurchak to dig the mass grave—troops that same night abducted and shot four members of one family from Keut village (Gunahar Union) on the pond bank. In the 1990s, the Upazila administration demarcated the killing field and erected a memorial pillar where annual Independence and Victory Day tributes are paid.",
+      "date": {
+        "iso": "1971-09",
+        "displayBn": "সেপ্টেম্বর ১৯৭১",
+        "displayEn": "September 1971"
+      },
+      "casualties": {
+        "min": 14,
+        "max": 18,
+        "displayBn": "১৪–১৮ জন",
+        "displayEn": "14–18",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "14 (2 in early Sept + 12 in 2nd week of Sept) plus 4 named Keut family members killed the same night",
+            "note": "Anisul Islam Liton entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "14",
+            "note": "M. Sarwar Khan entry corroborating a killing field of 14 martyrs at Padmapukur along Dupchanchia–Talora road (alongside Chowdhurybari)"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars & non-Bengali collaborators"],
+      "namedMartyrs": ["রবিয়া মণ্ডল", "মকবুল মণ্ডল", "আবদুস সালাম", "তছলিম উদ্দিন"],
+      "memorialStatus": "Memorial pillar constructed by Dupchanchia Upazila administration in the 1990s; wreaths laid annually on Independence Day and Victory Day.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "আনিছুল ইসলাম লিটন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500470,
+          "archiveUrl": "https://songramernotebook.com/archives/500470",
+          "evidenceSnippetBn": "সেপ্টেম্বর মাসের দ্বিতীয় সপ্তাহে অপর এক রাতে তারা ১২ জন লোককে ধরে এনে সারিবদ্ধ করে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে। এভাবে ১৪ জন লোক তাদের নির্মম হত্যাকাণ্ডের শিকার হন।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "এম. সরওয়ার খান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484843,
+          "archiveUrl": "https://songramernotebook.com/archives/484843",
+          "evidenceSnippetBn": "বগুড়ার দুপচাঁচিয়া উপজেলা সদরের চৌধুরীবাড়ি ও দুপচাঁচিয়া-তালোড়া সড়ক সংলগ্ন পদ্মপুকুরে পাকিস্তানি হানাদার ও তাদের দোসরদের হাতে নিহত ১৪ জনের বধ্যভূমি রয়েছে।"
+        }
+      ]
+    },
+    "bogura-dupchanchia-chowdhurybari-massacre": {
+      "summaryBn": "১৯৭১ সালের ২৬ এপ্রিল সন্ধ্যায় পাকিস্তানি বাহিনী দুপচাঁচিয়া সদরে অবস্থান নেওয়ার পরদিন ২৭ এপ্রিল স্থানীয় দোসরদের মদদে উপজেলা সদরের চৌধুরীপাড়ার যোগেন্দ্রনাথ চৌধুরী ওরফে ক্ষিতিশ চৌধুরীর বাড়িতে হত্যাযজ্ঞ চালায়। সে সময় বগুড়া শহরের দত্তবাড়ি এলাকার বেণী কুণ্ডু লেনের বাসিন্দা মন্মথনাথ কুণ্ডু সপরিবারে ক্ষিতিশ চৌধুরীর বাড়িতে আশ্রয় নিয়েছিলেন। একই দিনে হানাদার বাহিনী ও তাদের সহযোগীরা দুপচাঁচিয়া বাজার এলাকায় ব্যাপক অগ্নিসংযোগ, লুটতরাজ ও হত্যাকাণ্ড সংঘটিত করে।",
+      "summaryEn": "After taking position in Dupchanchia Sadar on the evening of 26 April 1971, Pakistani forces aided by local collaborators carried out a massacre on 27 April at the residence of Jogendranath Chowdhury (alias Khitish Chowdhury) in Chowdhury Para. Displaced relatives from Beni Kundu Lane in Bogura town—including Manmathanath Kundu and his family—had taken refuge inside the house after fleeing earlier advances. That same day, soldiers and collaborators also subjected Dupchanchia Bazar to arson, looting, and killings.",
+      "date": {
+        "iso": "1971-04-27",
+        "displayBn": "২৭ এপ্রিল ১৯৭১",
+        "displayEn": "27 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (চৌধুরীবাড়ি ও পদ্মপুকুর মিলিয়ে ১৪ জনের বধ্যভূমি উল্লিখিত)",
+        "displayEn": "Multiple victims (source cites 14 killed across Chowdhurybari and Padmapukur)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "14 combined across Chowdhurybari & Padmapukur",
+            "note": "M. Sarwar Khan entry documenting 27 April 1971 massacre at Chowdhury Para and Dupchanchia Bazar"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Local collaborators"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "এম. সরওয়ার খান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484843,
+          "archiveUrl": "https://songramernotebook.com/archives/484843",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৭ এপ্রিল পাকিস্তানি হানাদার বাহিনী তাদের এদেশীয় দোসরদের মদদে দুপচাঁচিয়া উপজেলা সদরের চৌধুরী পাড়ার যোগেন্দ্রনাথ চৌধুরী ওরফে ক্ষিতিশ চৌধুরীর বাড়িতে হত্যাযজ্ঞ চালিয়েছিল।"
+        }
+      ]
+    },
+    "bogura-darimukunda-massacre": {
+      "summaryBn": "১৯৭১ সালের ২৬ এপ্রিল বগুড়ার শেরপুর উপজেলার কল্যাণী ও ঘোগা অঞ্চলে ধ্বংসযজ্ঞ চালানোর ধারাবাহিকতায় সাতজন পাকিস্তানি সেনা দাড়িমুকুন্দ গ্রামে হানা দেয়। প্রত্যক্ষদর্শী ও বেঁচে যাওয়া গ্রামবাসী হাবিবুর রহমানের (৭১) বিবরণ অনুযায়ী, সেনারা গ্রামবাসীকে ডেকে গ্রামের প্রবেশপথের দুই ধারে সারিবদ্ধভাবে দাঁড় করিয়ে নির্বিচারে গুলি চালায় এবং পেট্রোল ঢেলে প্রতিটি বাড়িঘর পুড়িয়ে দেয়। এ হত্যাকাণ্ডে ২৪ থেকে ২৬ জন নিরীহ মানুষ শহীদ হন, যাঁদের মরদেহ পাকসেনারা চলে যাওয়ার পর আতঙ্কিত গ্রামবাসীরা ঘটনাস্থলের পাশেই গণকবরে সমাহিত করেন।",
+      "summaryEn": "On 26 April 1971, amidst Pakistani raids targeting Sherpur villages including Kalyani and Ghoga (beginning with the burning of local Liberation War organizer Aman Ullah Khan's house), seven Pakistani soldiers stormed Darimukunda village. According to 71-year-old survivor Habibur Rahman, troops assembled residents along both sides of the village entrance, opened fire on them, and torched every home with petrol. Between 24 and 26 unarmed villagers were killed and later buried by surviving residents in a mass grave beside the execution spot.",
+      "date": {
+        "iso": "1971-04-26",
+        "displayBn": "২৬ এপ্রিল ১৯৭১",
+        "displayEn": "26 April 1971"
+      },
+      "casualties": {
+        "min": 24,
+        "max": 26,
+        "displayBn": "২৪–২৬ জন",
+        "displayEn": "24–26",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "24 shot / 26 buried beside site",
+            "note": "Editorial compilation entry citing 71-year-old Darimukunda survivor Habibur Rahman"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485163,
+          "archiveUrl": "https://songramernotebook.com/archives/485163",
+          "evidenceSnippetBn": "দাড়িমুকুন্দ গ্রামের সেদিন ভাগ্যক্রমে বেঁচে যাওয়া হাবিবুর রহমান (৭১) জানান, দিনটি ছিল ১৯৭১ সালের ২৬ এপ্রিল।"
+        }
+      ]
+    },
+    "bogura-bagra-colony-brick-kiln-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে শেরপুর উপজেলার বাগড়া কলোনির দুশতাধিক স্বাধীনতাকামী গ্রামবাসী সদর আলী সরকারসহ গ্রামের পাশের প্রধান সড়কে মিছিল বের করলে স্থানীয় স্বাধীনতাবিরোধীরা পাকিস্তানি বাহিনীকে খবর দেয়। দুপুর ১২টার দিকে পাকসেনারা মিছিলকারীদের ঘেরাও করে মনছেরের ইটভাটায় ধরে নিয়ে যায় এবং সারিবদ্ধভাবে বসিয়ে রেখে প্রথমে বোমা বিস্ফোরণ ও পরে আহতদের ওপর মেশিনগানের গুলি চালায়। এ নৃশংস গণহত্যায় প্রায় ৫০ থেকে ৬০ জন বাঙালি শহীদ হন, যাঁদের মধ্যে ১০–১২ জনকে গ্রামের পূর্বপাশে তালগাছঘেরা একটি ভিটায় গণকবর দেওয়া হয়।",
+      "summaryEn": "During the 1971 Liberation War, over 200 residents of Bagra Colony in Sherpur Upazila—including eyewitness Farid's father Sadar Ali Sarkar—marched along the main road in support of independence until anti-liberation collaborators alerted the Pakistan Army. Around noon, soldiers encircled the marchers, drove them into Monser's brick kiln, forced them to sit in rows, detonated bombs among them, and raked the wounded with machine-gun fire. Roughly 50–60 Bengalis were martyred; villagers buried 10–12 of the dead together on a palm-tree-ringed mound east of the village.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 50,
+        "max": 60,
+        "displayBn": "প্রায় ৫০–৬০ জন (১০–১২ জন পূর্বপাশের ভিটায় সমাহিত)",
+        "displayEn": "~50–60 (10–12 buried in a mass grave east of the village)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~50–60 killed (10–12 buried together east of village)",
+            "note": "Editorial compilation entry citing local witness Farid"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Local anti-liberation collaborators"],
+      "namedMartyrs": [],
+      "memorialStatus": "Mass grave of 10–12 martyrs east of the village remains unmarked, surrounded by palm trees.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485163,
+          "archiveUrl": "https://songramernotebook.com/archives/485163",
+          "evidenceSnippetBn": "এ ঘটনায় প্রায় ৫০-৬০ জন বাঙালি শহীদ হন। তবে গ্রামের পূর্বপাশে একটি ভিটায় এক জায়গায় ১০-১২ জনকে কবর দেয়া হয়েছে বলে গ্রামের বাসিন্দারা জানিয়েছেন।"
+        }
+      ]
+    },
+    "bogura-shibganj-wapda-drain-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে বগুড়ার শিবগঞ্জ থানায় পাকিস্তানি হানাদার বাহিনীর ক্যাম্প ছিল, যেখানে স্থানীয় রাজাকার মোবারক, জহুরুল আলী, মহিয়ার রহমান, ওয়াজেদ মিয়া, সুলতান, আহমদ, দলিল দফাদার, আশরাফ দফাদার ও মোখলেছার রহমানের সহযোগিতায় দূর-দূরান্ত থেকে হিন্দু-মুসলমান নির্বিশেষে নিরীহ মানুষজনকে ধরে এনে হত্যা করা হতো। হত্যার পর শহীদদের মরদেহ কখনো থানার পেছনে ওয়াপদার ড্রেনে ফেলে দেওয়া হতো, আবার কখনো মাটিতে গর্ত খুঁড়ে পুঁতে রাখা হতো। বহু অজ্ঞাতনামা শহীদের পাশাপাশি আশপাশের এলাকার বাদল মহন্ত, শংকর সাহা ও বিশ্বনাথ দত্তসহ ৯ জন শহীদের নাম-পরিচয় শনাক্ত করা সম্ভব হয়েছে।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani forces stationed at Shibganj Thana—assisted by local Razakars including Mobarak, Jahurul Ali, Mohiar Rahman, Wazed Mia, Sultan, Ahmad, Dalil Dafadar, Ashraf Dafadar, and Mokhlesar Rahman—abducted pro-independence Hindu and Muslim civilians from across the area and executed them at the camp. Victims' bodies were either dumped into the WAPDA drain behind the police station or buried in dug pits. Because detainees were brought from distant places, the exact toll remains unknown, though nine nearby martyrs have been identified by name.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 9,
+        "max": null,
+        "displayBn": "বহু মানুষ (৯ জন চিহ্নিত)",
+        "displayEn": "Numerous victims (9 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Unknown total (9 nearby martyrs named)",
+            "note": "Ahmed Sharif entry noting victims were brought from distant areas"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local Razakars (Mobarak, Jahurul Ali, Mohiar Rahman, Wazed Mia, Sultan, Ahmad, Dalil Dafadar, Ashraf Dafadar, Mokhlesar Rahman)"
+      ],
+      "namedMartyrs": [
+        "বাদল মহন্ত",
+        "মতি",
+        "কৃপা",
+        "ছলে",
+        "শংকর সাহা",
+        "বাদল দাস",
+        "অতুল দাস",
+        "বিশ্বনাথ দত্ত (আচলাই)",
+        "আবুল (বনতেগাড়ি)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503562,
+          "archiveUrl": "https://songramernotebook.com/archives/503562",
+          "evidenceSnippetBn": "হত্যার পর তাদের লাশ কখনো থানার পেছনে ওয়াপদার ড্রেনে ফেলে দিত, আবার কখনো মাটিতে গর্ত করে পুঁতে রাখত।"
+        }
+      ]
+    },
+    "bogura-shibganj-majumdar-para": {
+      "summaryBn": "১৯৭১ সালের ৪ এপ্রিল বগুড়ার শিবগঞ্জ উপজেলা সদর থেকে ২০ কিলোমিটার পশ্চিমে ময়দানহাটা গ্রামের মজুমদার পাড়ায় চিহ্নিত রাজাকার আবুল হোসেন ও স্থানীয় এক সহযোগীর নেতৃত্বে পাকিস্তানি সেনা ও রাজাকাররা রামাচরণ মজুমদারের বাড়ি ও আশপাশে হামলা, লুটপাট ও অগ্নিসংযোগ চালায়। মুক্তিযোদ্ধা মির্জারুল আলম চৌধুরী (শাহজাদা)-র বিবরণ অনুযায়ী, ভূস্বামী রামাচরণ কোনোমতে প্রাণ নিয়ে পালিয়ে গেলেও পাকসেনারা মুক্তিযোদ্ধা কমান্ডার আব্দুস সাত্তার ও তুষার কান্তি মজুমদারসহ ১৮ জনকে এক লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে। এ বধ্যভূমিতে কোনো স্মৃতিসৌধ নির্মিত হয়নি; বরং শহীদ পরিবারগুলোর জমিজমা দখল হয়ে যাওয়ার অভিযোগ রয়েছে।",
+      "summaryEn": "On 4 April 1971, Pakistani soldiers and Razakars led by local collaborator Abul Hossain and a local representative raided Ramacharan Majumdar's homestead and surrounding houses in Majumdar Para of Moydanhatta village, 20 km west of Shibganj headquarters, looting and setting fire to homes. According to local freedom fighter Mirjarul Alam Chowdhury (Shahjada), while landowner Ramacharan managed to flee, troops lined up 18 people—including freedom-fighter commander Abdus Sattar and Tushar Kanti Majumdar—and shot them all dead. No memorial has been built at the site, and miscreants reportedly encroached upon the land belonging to Ramacharan Majumdar and other martyred families.",
+      "date": {
+        "iso": "1971-04-04",
+        "displayBn": "৪ এপ্রিল ১৯৭১",
+        "displayEn": "4 April 1971"
+      },
+      "casualties": {
+        "min": 18,
+        "max": 18,
+        "displayBn": "১৮ জন",
+        "displayEn": "18",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "18 (all named)",
+            "note": "Archive post #371660 citing Shibganj freedom fighter Mirjarul Alam Chowdhury (Shahjada)"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars (Abul Hossain and a local collaborator)"],
+      "namedMartyrs": [
+        "মুক্তিযোদ্ধা কমান্ডার আব্দুস সাত্তার",
+        "তুষার কান্তি মজুমদার",
+        "অরুন কান্তি",
+        "পাঁচকড়ি",
+        "সুরেশা",
+        "দিপু ঘোষ",
+        "চেরু ঘোষ",
+        "করুণ কান্তি",
+        "বন বাহাদুর",
+        "আবদুল জোব্বার"
+      ],
+      "memorialStatus": "No memorial constructed; miscreants reportedly encroached upon the land of Ramacharan Majumdar and other martyrs.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371660,
+          "archiveUrl": "https://songramernotebook.com/archives/371660",
+          "evidenceSnippetBn": "সেখানে পাক সেনারা ১৮ জনকে এক লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        }
+      ]
+    }
+  }
+}

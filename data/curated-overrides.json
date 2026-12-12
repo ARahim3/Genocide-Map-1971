@@ -234,6 +234,13 @@
       "precision": "locality",
       "source": "osm-verified",
       "label": "Kirtankhola River Bank / Barishal Steamer Ghat area"
+    },
+    "bogura-railway-station": {
+      "lat": 24.848569,
+      "lng": 89.366668,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "Bogura Railway Station & adjacent SDO Bungalow / Railway Colony, Seujgari"
     }
   }
 }

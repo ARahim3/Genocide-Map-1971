@@ -4,6 +4,14 @@
     "description": "Canonical bibliography of primary books, encyclopedias, newspapers, local documentation, and digital archives cited in Genocide-Map-1971."
   },
   "sources": {
+    "gyankosh-vol1": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 1)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (১ম খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "1",
+      "type": "encyclopedia"
+    },
     "gyankosh-vol2": {
       "title": "Encyclopedia of Bangladesh Liberation War (Vol. 2)",
       "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (২য় খণ্ড)",
@@ -18,6 +26,14 @@
       "publisher": "Asiatic Society of Bangladesh",
       "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
       "volume": "3",
+      "type": "encyclopedia"
+    },
+    "gyankosh-vol5": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 5)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (৫ম খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "5",
       "type": "encyclopedia"
     },
     "gyankosh-vol6": {
@@ -58,6 +74,22 @@
       "editor": "Prof. Muntasir Mamoon",
       "editorBn": "অধ্যাপক মুনতাসীর মামুন",
       "volume": "2",
+      "type": "book"
+    },
+    "muktijuddho-kosh-vol3": {
+      "title": "Muktijuddho Kosh (Vol. 3)",
+      "titleBn": "মুক্তিযুদ্ধ কোষ (তৃতীয় খণ্ড)",
+      "editor": "Prof. Muntasir Mamoon",
+      "editorBn": "অধ্যাপক মুনতাসীর মামুন",
+      "volume": "3",
+      "type": "book"
+    },
+    "dalilpatra-vol8": {
+      "title": "Bangladesher Swadhinata Juddho Dalilpatra (Vol. 8)",
+      "titleBn": "বাংলাদেশের স্বাধীনতা যুদ্ধ দলিলপত্র (অষ্টম খণ্ড)",
+      "editor": "Hasan Hafizur Rahman",
+      "editorBn": "হাসান হাফিজুর রহমান",
+      "volume": "8",
       "type": "book"
     },
     "biswas-2000": {
@@ -108,6 +140,40 @@
       "title": "Ekattorer Rokktakto Charbaria & Eyewitness Accounts",
       "titleBn": "একাত্তরের রক্তাক্ত চরবাড়িয়া ও প্রত্যক্ষদর্শীরা",
       "type": "book"
+    },
+    "joydul-muktijuddhe-brahmanbaria": {
+      "title": "Muktijuddhe Brahmanbaria",
+      "titleBn": "মুক্তিযুদ্ধে ব্রাহ্মণবাড়িয়া",
+      "author": "Joydul Hossain",
+      "authorBn": "জয়দুল হোসেন",
+      "publisher": "Gatidhara",
+      "publisherBn": "গতিধারা",
+      "year": 2011,
+      "type": "book"
+    },
+    "daily-purbodesh-1972-01-17": {
+      "title": "Daily Purbodesh (17 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (১৭ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-02-13": {
+      "title": "Daily Purbodesh (13 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (১৩ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-02-17": {
+      "title": "Daily Purbodesh (17 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (১৭ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-02-26": {
+      "title": "Dainik Bangla (26 February 1972)",
+      "titleBn": "দৈনিক বাংলা (২৬ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
     },
     "daily-sangbad-1993-12-13": {
       "title": "Daily Sangbad (13 December 1993)",

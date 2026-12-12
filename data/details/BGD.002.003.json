@@ -1,0 +1,426 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.002.003",
+    "district": "Chandpur",
+    "districtBn": "চাঁদপুর",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "chandpur-barstation-killing-field": {
+      "summaryBn": "১৯৭১ সালের ৭ এপ্রিলের পর মেজর ইফতেখারের নেতৃত্বে পাকিস্তানি সেনারা চাঁদপুর দখল করে এবং ১০ এপ্রিল থেকে সান্ধ্য আইন জারি করে শহরজুড়ে হত্যাযজ্ঞ শুরু করে। চাঁদপুর বড়স্টেশন (রেলওয়ে স্টেশন) এলাকা, রেস্ট হাউস, ওয়েটিং রুম, জিআরপি হাজত, আক্কাস আলী হাইস্কুল ও ফিশিং কর্পোরেশনের গুদামের পেছনের আমগাছের নিচে অসংখ্য বাঙালিকে নির্যাতন ও হত্যা করে তারে বেঁধে মেঘনা নদীতে ভাসিয়ে দেওয়া হতো; পুরান বাজার নূরিয়া হাইস্কুলে ছিল আলবদর ক্যাম্প। রেলের ডোম ছনুয়া ও গয়াপ্রসাদকে গভীর রাতে ডেকে রক্তাক্ত লাশের স্তূপ নদীতে ফেলতে বাধ্য করা হতো; ডা. এম. এ. হাসানের হিসাবমতে চাঁদপুর শহর ও স্টেশন বধ্যভূমিতে প্রায় পাঁচ হাজার নিরপরাধ বাঙালিকে হত্যা করা হয় এবং শহীদদের স্মরণে মেঘনা তীরে ‘রক্তধারা’ স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "After Pakistani troops under Major Iftekhar occupied Chandpur following 7 April 1971 and imposed curfew on 10 April, the Chandpur Boro Station (Railway Station) complex along the Meghna Molhead became a notorious slaughterhouse and torture hub alongside camps at the Technical School, Nuria High School (Al-Badr), Akkas Ali High School, and GRP lockup. Civilians seized from trains, launches, and villages were tortured in station waiting rooms and executed beneath a mango tree behind the Fishing Corporation warehouse before bodies were wired together and thrown into the Meghna River; railway sweepers Chanua and Gayaprasad were forced at night to haul away mounds of corpses. Dr. M. A. Hasan estimates roughly 5,000 unarmed Bengalis were killed across the Chandpur town and station killing fields; the 'Raktadhara' memorial stands on the Meghna riverbank at Boro Station.",
+      "date": {
+        "iso": "1971-04-10",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (১০ এপ্রিল সান্ধ্য আইন ও গণহত্যা শুরু)",
+        "displayEn": "April – December 1971 (curfew & massacres from 10 April)"
+      },
+      "casualties": {
+        "min": 5000,
+        "max": null,
+        "displayBn": "প্রায় ৫,০০০ (চাঁদপুর শহর ও বড়স্টেশন বধ্যভূমিতে)",
+        "displayEn": "~5,000 (Chandpur town & Boro Station complex)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~5,000",
+            "note": "Dr. M. A. Hasan entry recording ~5,000 unarmed Bengalis killed and dumped into the Meghna"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless victims dumped into the Meghna River",
+            "note": "Sukumar Biswas entry & p. 77 documentation citing railway sweepers Chanua and Gayaprasad"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Iftekhar)",
+        "Al-Badr & Peace Committee collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "'Raktadhara' memorial monument erected on the Meghna riverbank at Boro Station Molhead.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485541,
+          "archiveUrl": "https://songramernotebook.com/archives/485541",
+          "evidenceSnippetBn": "একটি আমগাছের নিচে ফিশিং কর্পোরেশনের গুদামের পেছনেই দুর্ভাগাদের হত্যা করে একই তারে গ্রথিত করে নদীতে ফেলে দিত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484565,
+          "archiveUrl": "https://songramernotebook.com/archives/484565",
+          "evidenceSnippetBn": "পাকবাহিনীর সহযোগিতায় তাদের দোসররা এখানকার পাঁচ হাজার নিরপরাধ বাঙালিকে হত্যা করে নদীতে ফেলে দেয় বলে মনে করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৭৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370774,
+          "archiveUrl": "https://songramernotebook.com/archives/370774",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধে এই বধ্যভূমির অগণন শহীদ স্মরণে বড় স্টেশন এলাকায় মেঘনা নদী তীরে নির্মিত হচ্ছে ‘রক্তধারা’ স্মৃতিস্তম্ভ।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370774,
+          "archiveUrl": "https://songramernotebook.com/archives/370774",
+          "evidenceSnippetBn": "চাঁদপুর রেলওয়ে স্টেশন এলাকায় রয়েছে বধ্যভূমি। এখানে একটি কসাইখানাও ছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "১১৩-১১৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370774,
+          "archiveUrl": "https://songramernotebook.com/archives/370774",
+          "evidenceSnippetBn": "রেলের ডোম ছনুয়া ও গয়াকে বাসা থেকে ধরে নিয়ে গিয়ে এসব লাশ সরাতে বাধ্য করা হতো।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370774,
+          "archiveUrl": "https://songramernotebook.com/archives/370774",
+          "evidenceSnippetBn": "অসংখ্য বাঙালির লাশ এ বধ্যভূমিতে পড়ে থাকতে দেখা যায়।"
+        }
+      ]
+    },
+    "chandpur-katakhali-bazar": {
+      "summaryBn": "হাইমচর উপজেলার কাটাখালী বাজারের ওয়াপদা খাল মুক্তিযুদ্ধকালে পাকিস্তানি বাহিনীর নির্যাতন ও হত্যাকেন্দ্র ছিল। প্রত্যক্ষদর্শী মনা ব্যাপারী ও আ. সোবাহানের ভাষ্যমতে, ১৯৭১ সালের ১৪ আগস্ট সকালে কাটাখালী বাজার আওয়ামী লীগ কার্যালয়ে মুক্তিযোদ্ধাদের অবস্থান লক্ষ্য করে পাকিস্তানি সেনারা বাজারে হামলা, লুটপাট, অগ্নিসংযোগ ও হত্যাযজ্ঞ চালায়। সেদিন ছাত্র মুক্তিযোদ্ধা মুকবল পাটওয়ারী জীবন বাঁচাতে ওয়াপদা খালে ঝাঁপ দিলে হানাদাররা তাঁকে খালের ভেতরেই গুলি করে হত্যা করে।",
+      "summaryEn": "During 1971, the WAPDA canal at Katakhali Bazar in Haimchar Upazila served as a Pakistani torture and killing site. According to eyewitnesses Mona Bepari and A. Sobahan, on the morning of 14 August 1971 Pakistani troops raided Katakhali Bazar targeting freedom fighters based at the local Awami League office, carrying out looting, arson, and killings. Student freedom fighter Mukbol Patwari jumped into the WAPDA canal to escape and was shot dead in the water.",
+      "date": {
+        "iso": "1971-08-14",
+        "displayBn": "১৪ আগস্ট ১৯৭১",
+        "displayEn": "14 August 1971"
+      },
+      "casualties": {
+        "min": 1,
+        "max": null,
+        "displayBn": "মুক্তিযোদ্ধা মুকবল পাটওয়ারী ও অন্যান্য নিরস্ত্র বাঙালি",
+        "displayEn": "Freedom fighter Mukbol Patwari & other victims",
+        "perSource": []
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": ["মুকবল পাটওয়ারী"],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370759,
+          "archiveUrl": "https://songramernotebook.com/archives/370759",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালীন ১৪ অগাস্ট সকালে পাকবাহিনী কাটাখালী বাজারে আক্রমণ চালায়।"
+        }
+      ]
+    },
+    "chandpur-dakbangla-killing-field": {
+      "summaryBn": "ফরিদগঞ্জ উপজেলা সদরের পশ্চিম বাজারে ডাকাতিয়া নদীর কোল ঘেঁষে অবস্থিত ডাকবাংলো চত্বর ছিল মুক্তিযুদ্ধকালে পাকিস্তানি হানাদার বাহিনীর প্রধান নির্যাতন ও হত্যাকেন্দ্র। উপজেলার বিভিন্ন এলাকা থেকে শত শত নারী-পুরুষকে এখানে ধরে এনে নির্যাতন শেষে হাত-পা বেঁধে নির্মমভাবে হত্যা করে ডাকাতিয়া নদীতে নিক্ষেপ করা হতো।",
+      "summaryEn": "Situated beside the Dakatia River in the western market area of Faridganj Sadar, the Dakbangla compound operated as a Pakistani torture and execution center throughout 1971. Hundreds of men and women abducted from across Faridganj were tortured here, bound hand and foot, murdered, and cast into the Dakatia River.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "শত শত নারী-পুরুষ",
+        "displayEn": "Hundreds of civilians",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Hundreds of men and women",
+            "note": "Documented on p. 77 alongside Dr. M. A. Hasan (p. 384)"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৭৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370760,
+          "archiveUrl": "https://songramernotebook.com/archives/370760",
+          "evidenceSnippetBn": "যুদ্ধকালীন এখানে শত শত নারী-পুরুষকে নৃশংসভাবে হত্যা করে পাখানাদার বাহিনী নদীতে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370760,
+          "archiveUrl": "https://songramernotebook.com/archives/370760",
+          "evidenceSnippetBn": "ফরিদগঞ্জ উপজেলা সদরের পশ্চিম বাজারে নির্জন পরিবেশে ডাকাতিয়া নদীর কোল ঘেঁষে ডাকবাংলোটির অবস্থান।"
+        }
+      ]
+    },
+    "chandpur-nasirkot-killing-field": {
+      "summaryBn": "১৯৭১ সালের নভেম্বরের শেষদিকে হাজীগঞ্জ উপজেলার নাসিরকোর্ট উচ্চ বিদ্যালয় প্রাঙ্গণে পাকিস্তানি হানাদার বাহিনীর গুলিতে শহীদ ৯ জনকে সমাহিত করা হয়। স্বাধীনতার পর গণকবরটি চিহ্নিত করা হয় এবং এম. এ. মতিন, জয়নাল আবেদীন ও জাহাঙ্গীর আলমসহ ৯ শহীদের নাম নথিভুক্ত হয়েছে।",
+      "summaryEn": "In late November 1971, nine victims shot dead by Pakistani forces were buried on the grounds of Nasirkot High School in Hajiganj Upazila. The mass grave was identified after independence and all nine martyrs—including M. A. Matin, Joynal Abedin, and Jahangir Alam—were documented by Dr. Sukumar Biswas.",
+      "date": {
+        "iso": "1971-11",
+        "displayBn": "নভেম্বর ১৯৭১ (শেষদিক)",
+        "displayEn": "Late November 1971"
+      },
+      "casualties": {
+        "min": 9,
+        "max": 9,
+        "displayBn": "৯ জন",
+        "displayEn": "9",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "9 (all named)",
+            "note": "Sukumar Biswas, pp. 432–433"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [
+        "এম. এ. মতিন",
+        "জয়নাল আবেদীন",
+        "জাহাঙ্গীর আলম",
+        "এস. এম. জহিরুল হক",
+        "মো. জয়নাল আবেদীন",
+        "আবু তাহের",
+        "এমদাদুল হক",
+        "আ. রশিদ",
+        "ইলিয়াছ হুছাইন"
+      ],
+      "memorialStatus": "Identified after independence on Nasirkot High School grounds.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৪৩২-৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370761,
+          "archiveUrl": "https://songramernotebook.com/archives/370761",
+          "evidenceSnippetBn": "হাজীগঞ্জ উপজেলার নাসিরকোর্ট উচ্চ বিদ্যালয় প্রাঙ্গণে ৭১’র নভেম্বরের শেষদিকে পাকহানাদার বাহিনীর গুলিতে শহীদ ৯ জনকে কবর দেয়া হয়।"
+        }
+      ]
+    },
+    "chandpur-meher-rail-station": {
+      "summaryBn": "শাহরাস্তি উপজেলায় চাঁদপুর-লাকসাম রেলপথে অবস্থিত মেহের রেলস্টেশনে পাকিস্তানি হানাদার বাহিনী ঘাঁটি স্থাপন করে। নিকটবর্তী সূয়াপাড়া গ্রামের প্রত্যক্ষদর্শী ছেলামত উল্যাহ পাটোয়ারী ও আব্দুস সালামের বিবরণ অনুযায়ী, রাজাকারদের ইন্ধনে নিরীহ মানুষদের ধরে এনে স্টেশনের পূর্ব পাশের আমগাছে উল্টো করে ঝুলিয়ে নির্যাতন করা হতো এবং স্টেশনের পশ্চিম পাশে রেললাইনের দক্ষিণে ৪–৫ জন করে গুলি করে গর্তে ফেলে রাখা হতো; পূর্ব পাশের একটি গর্তেই ২০–২৫ জনকে একসাথে মাটিচাপা দিয়ে গণকবর দেওয়া হয়।",
+      "summaryEn": "Pakistani troops established a garrison at Meher Railway Station along the Chandpur–Laksham line in Shahrasti Upazila. Local eyewitnesses Selamat Ullah Patwari and Abdus Salam of adjacent Suapara village recounted how soldiers, prompted by Razakars, hung captives upside down from a mango tree east of the station, shot groups of four to five victims south of the tracks on the western side—firing again into the pit if anyone moved—and buried 20–25 victims in a single mass grave east of the station.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 20,
+        "max": null,
+        "displayBn": "২০–২৫+ জন (একই গণকবরে ২০–২৫ জন ও আশপাশে আরও বহু)",
+        "displayEn": "20–25+ (20–25 in one mass pit, plus repeated executions)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "20–25 buried in a single pit east of the station, plus repeated groups of 4–5 shot west of the station",
+            "note": "Eyewitness testimonies of Selamat Ullah Patwari and Abdus Salam of Suapara village"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370762,
+          "archiveUrl": "https://songramernotebook.com/archives/370762",
+          "evidenceSnippetBn": "আমি দেখেছি, মেহের স্টেশনের পূর্ব পাশে একই গর্তে ২০/২৫ জনকে মাটি চাপা দিয়ে গণকবর দেওয়া হয়”।"
+        }
+      ]
+    },
+    "chandpur-chandrakandi-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১৩ সেপ্টেম্বর মতলব উত্তর উপজেলার সাদুল্যাহপুর ইউনিয়নের চান্দ্রাকান্দি গ্রামের চার মুক্তিযোদ্ধা—সিরাজুল হক, আবদুল আউয়াল, সাইজুদ্দিন ভূঁইয়া ও দুধ মিয়া ব্যাপারী—ভারত থেকে প্রশিক্ষণ শেষে দেশে ফেরার পথে পাকিস্তানি সেনাদের গুলিতে শহীদ হন। একই ঘটনায় গুলিবিদ্ধ হয়ে বেঁচে যাওয়া মুক্তিযোদ্ধা আবদুল মতিন স্বাধীনতার পর গ্রামে এসে তাঁদের শাহাদাতের খবর জানান; পরে এলাকাবাসী ও সহযোদ্ধারা শহীদদের হাড়গোড় ও মাথার খুলি সংগ্রহ করে চান্দ্রাকান্দি গ্রামে গণকবরে সমাহিত করেন।",
+      "summaryEn": "On 13 September 1971, four freedom fighters from Chandrakandi village (Sadullahpur Union, Matlab Uttar)—Sirajul Haque, Abdul Awal, Saizuddin Bhuiyan, and Dudh Mia Bepari—were shot dead by Pakistani soldiers while returning from training in India; fellow fighter Abdul Matin survived gunshot wounds and reported their deaths after independence. Villagers and comrade Munshi Ismail Hossain recovered their skeletal remains and interred them in a mass grave at Chandrakandi, which long remained neglected.",
+      "date": {
+        "iso": "1971-09-13",
+        "displayBn": "১৩ সেপ্টেম্বর ১৯৭১",
+        "displayEn": "13 September 1971"
+      },
+      "casualties": {
+        "min": 4,
+        "max": 4,
+        "displayBn": "৪ জন মুক্তিযোদ্ধা",
+        "displayEn": "4 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "4 (all named)",
+            "note": "Testimony of fellow freedom fighter Munshi Ismail Hossain and brother Mujibur Rahman Bhuiyan"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [
+        "সিরাজুল হক",
+        "আবদুল আউয়াল",
+        "সাইজুদ্দিন ভূঁইয়া",
+        "দুধ মিয়া ব্যাপারী"
+      ],
+      "memorialStatus": "Mass grave holding the four freedom fighters' remains; long remained unpreserved without state care.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370773,
+          "archiveUrl": "https://songramernotebook.com/archives/370773",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৩ সেপ্টেম্বর মুক্তিযুদ্ধে মতলব উত্তর উপজেলার সাদুল্যাহপুর ইউনিয়নের চান্দ্রাকান্দি গ্রামের চার মুক্তিযোদ্ধা শহীদ হন।"
+        }
+      ]
+    },
+    "chandpur-prasannapur-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ৮ ডিসেম্বর মুক্তিযুদ্ধের শেষ প্রান্তে পাকিস্তানি হানাদার বাহিনী শাহরাস্তি উপজেলার রায়শ্রী দক্ষিণ ইউনিয়নের প্রসন্নপুর গ্রামে লুটপাট, অগ্নিসংযোগ ও নৃশংস গণহত্যা চালায়। এতে নিহত ৮ জন নিরস্ত্র গ্রামবাসীকে প্রসন্নপুর মৌজার বৈরাগী বাড়ি সংলগ্ন নাজিম আলী ব্যাপারী বাড়িতে গণকবরে সমাহিত করা হয়। দীর্ঘদিন অবহেলিত থাকার পর স্থানীয় সাংবাদিক ও মুক্তিযোদ্ধাদের উদ্যোগে চাঁদপুর জেলা পরিষদের অনুদানে গণকবরের চারপাশে সীমানাদেয়াল নির্মিত হয়েছে, যদিও কোনো স্মৃতিস্তম্ভ বা তোরণ এখনো তৈরি হয়নি।",
+      "summaryEn": "On 8 December 1971, in the closing days of the Liberation War, Pakistani forces raided Prasannapur village (Rayshree Dakshin Union, Shahrasti), burning homes and killing eight unarmed villagers. The eight victims—including women and children—were buried in a mass grave at Nazim Ali Bepari's homestead beside Bairagi Bari. Following advocacy by local journalists and freedom fighters, Chandpur Zila Parishad built a boundary wall around the grave, though no monument or memorial gate yet exists.",
+      "date": {
+        "iso": "1971-12-08",
+        "displayBn": "৮ ডিসেম্বর ১৯৭১",
+        "displayEn": "8 December 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": 8,
+        "displayBn": "৮ জন",
+        "displayEn": "8",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "8 (all named)",
+            "note": "Md. Mizanur Rahman entry recording 8 villagers killed on 8 December 1971"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [
+        "মো. নাজিম আলী",
+        "মো. মোজাপ্পর আলী",
+        "রফিকুল ইসলাম",
+        "আবদুল গণি",
+        "রুপজান বিবি",
+        "খুকি",
+        "হাসিয়া আক্তার",
+        "মানিয়া আক্তার"
+      ],
+      "memorialStatus": "Boundary wall built with Chandpur Zila Parishad funding; no monument or archway constructed yet.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. মিজানুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500794,
+          "archiveUrl": "https://songramernotebook.com/archives/500794",
+          "evidenceSnippetBn": "৮ই ডিসেম্বর শাহরাস্তি উপজেলার রায়শ্রী দক্ষিণ ইউনিয়নের অন্তর্গত প্রসন্নপুর গ্রাম এবং এর খিলাবাজার ও কাইথড়া (বর্তমান নাম আহম্মদনগর)-য় এক নারকীয় হত্যাকাণ্ড, লুটপাট ও অগ্নিসংযোগের মতো হৃদয় বিদারক ঘটনা ঘটে।"
+        }
+      ]
+    },
+    "chandpur-ahammadnagar-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ৮ ডিসেম্বর ডাকাতিয়া নদীর দক্ষিণ পাড়ে মুক্তিযোদ্ধাদের নিরাপদ অবস্থান থাকায় ক্ষিপ্ত পাকিস্তানি সেনারা শাহরাস্তি উপজেলার প্রসন্নপুরের পাশাপাশি লাগোয়া আহম্মদনগর (পূর্বের খিলাবাজার ও কাইথড়া) গ্রামেও ভয়াবহ গণহত্যা ও অগ্নিসংযোগ চালায়। এতে নিহত ২৫ জন নিরস্ত্র গ্রামবাসীকে আহম্মদনগর পশ্চিম ভূঁইয়া বাড়ি কবরস্থানে গণকবর দেওয়া হয়। পরবর্তীকালে চাঁদপুর জেলা পরিষদের তত্ত্বাবধানে গণকবরটির চারপাশে বেষ্টনী তৈরি করা হলেও কোনো স্মৃতিস্তম্ভ বা তোরণ নির্মিত হয়নি।",
+      "summaryEn": "On 8 December 1971, enraged by freedom fighters' strongholds south of the Dakatia River, Pakistani troops accompanied their Prasannapur raid with a sweeping massacre and arson attack on neighboring Ahammadnagar (formerly Khilabazar and Kaithara) in Shahrasti Upazila. Twenty-five villagers—men, women, and whole families from Kaithara—were killed and buried together at Ahammadnagar West Bhuiyan Bari graveyard. Chandpur Zila Parishad later erected a perimeter enclosure, though no monument or gate has been built.",
+      "date": {
+        "iso": "1971-12-08",
+        "displayBn": "৮ ডিসেম্বর ১৯৭১",
+        "displayEn": "8 December 1971"
+      },
+      "casualties": {
+        "min": 25,
+        "max": 25,
+        "displayBn": "২৫ জন",
+        "displayEn": "25",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "25 (all named)",
+            "note": "Md. Mizanur Rahman entry recording 25 villagers killed on 8 December 1971"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [
+        "টুকু গাজী",
+        "হাছান আহমেদ",
+        "আবদুস সাত্তার",
+        "রমজান আলী",
+        "ওসমান আলী",
+        "মোহাম্মদ আলী",
+        "খুরশিদা বেগম",
+        "কুলছুম বেগম",
+        "রাবিয়া বেগম",
+        "জাকির হোসেন"
+      ],
+      "memorialStatus": "Perimeter enclosure built under Chandpur Zila Parishad supervision; no monument or gate yet.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "মো. মিজানুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497340,
+          "archiveUrl": "https://songramernotebook.com/archives/497340",
+          "evidenceSnippetBn": "এখানে মুক্তিযুদ্ধের সময় পাকসেনাদের দ্বারা নিহত ২৫ জন গ্রামবাসীকে গণকবর দেয়া হয়।"
+        }
+      ]
+    },
+    "chandpur-chitoshi-kheya-ghat-kakoia-bridge": {
+      "summaryBn": "শাহরাস্তি উপজেলার চিতোষী রেলস্টেশন সংলগ্ন চিতোষী খেয়াঘাট এবং সামান্য দূরে অবস্থিত কাকৈয়া ব্রিজ মুক্তিযুদ্ধের নয় মাসজুড়ে হাজীগঞ্জ ও লাকসাম অঞ্চলের অন্যতম ভয়াবহ দুটি বধ্যভূমি ছিল। আশপাশের গ্রামবাসীর বিবরণ অনুযায়ী, প্রতিরাতে অসংখ্য নারী, পুরুষ ও শিশুকে বেঁধে এখানে এনে নির্মমভাবে গুলি করে হত্যা করে লাশ ডাকাতিয়া নদীতে ভাসিয়ে দেওয়া হতো; নয় মাসের প্রায় কোনো দিনই এ দুটি বধ্যভূমিতে হত্যাযজ্ঞ থামেনি এবং হাজার হাজার মানুষ এখানে শহীদ হন।",
+      "summaryEn": "Located near Chitoshi Railway Station along the Dakatia River in Shahrasti Upazila (formerly part of Hajiganj bordering Laksham), Chitoshi Kheya Ghat and nearby Kakoia Bridge were two notorious killing fields active almost every night across all nine months of 1971. Local residents reported that crowds of bound men, women, and children were marched there nightly, executed amid bursts of gunfire, and their bodies cast into the Dakatia River, claiming thousands of lives.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (নয় মাসজুড়ে)",
+        "displayEn": "1971 (throughout all 9 months)"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "হাজার হাজার নারী-পুরুষ ও শিশু",
+        "displayEn": "Thousands of men, women & children",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Thousands",
+            "note": "Dr. M. A. Hasan entry documenting nightly executions over nine months"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Local collaborators"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484560,
+          "archiveUrl": "https://songramernotebook.com/archives/484560",
+          "evidenceSnippetBn": "চিতোষী খেয়াঘাট ও কাকৈয়া ব্রিজ দুটি বধ্যভূমির নাম। চিতোষী স্টেশন থেকে খানিকটা হাঁটলেই কাকৈয়া ব্রিজ। এ দুটি বধ্যভূমিতে হাজার হাজার নারী-পুরুষকে হত্যা করা হয়েছে।"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.001.003",
+    "district": "Bhola",
+    "districtBn": "ভোলা",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "bhola-wapda-colony": {
+      "summaryBn": "১৯৭১ সালের মে মাসের শুরুতে পাকিস্তানি বাহিনী ভোলা শহরে প্রবেশ করে পানি উন্নয়ন বোর্ড (ওয়াপদা) কলোনির অতিথিশালা ও ভবনগুলোতে মেজর জাহানজেব খানের নেতৃত্বে সামরিক ক্যাম্প ও নির্যাতনকেন্দ্র স্থাপন করে। জুন থেকে ৯ ডিসেম্বর পর্যন্ত—বিশেষত অক্টোবর ও নভেম্বরে—প্রতিরাতে ১০ থেকে ১৫ জন বন্দিকে নির্যাতন ও বেয়নেটে খুঁচিয়ে হত্যা করে কলোনির পূর্ব সীমানাপ্রাচীর-সংলগ্ন যোগীরঘোল এলাকার নিচু জমিতে গণকবর দেওয়া হয়; অতিথি ভবনে ক্যাপ্টেন মুনীর হোসেন ও সুবেদার সিদ্দিক বহু নারীকে নির্যাতন শেষে হত্যা করে। রাজাকার কমান্ডার আবদুল্লাহ মৌলভী ও শান্তি কমিটির সহযোগিতায় পরিচালিত এ বধ্যভূমিতে ১০ ডিসেম্বর ভোলা মুক্ত হওয়ার পর অসংখ্য নরকঙ্কাল পাওয়া যায়; পরে জেলা প্রশাসনের উদ্যোগে যোগীরঘোল বধ্যভূমি ও গণকবর সীমানাপ্রাচীর দিয়ে সংরক্ষণ করা হয়েছে।",
+      "summaryEn": "After entering Bhola town in early May 1971, Pakistani forces under Major Jahanjeb Khan turned the Water Development Board (WAPDA) Colony rest house and eastern buildings into a fortified camp and torture center. From late June through 9 December (peaking in October–November), soldiers killed an estimated 10–15 captives nightly—often by bayoneting—assisted by Razakar commander Abdullah Moulvi, and buried the bodies just outside the eastern boundary wall at the adjacent Jogirghol mass grave, while Captain Munir Hossain and Subedar Siddiq systematically abused and murdered abducted women inside the rest house. After Bhola's liberation on 10 December, numerous human skeletons were recovered; the Jogirghol killing field and mass grave beside the WAPDA wall was subsequently walled and preserved by the district administration.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে – ৯ ডিসেম্বর ১৯৭১ (তীব্রতা অক্টোবর–নভেম্বর)",
+        "displayEn": "May – 9 December 1971 (peak Oct–Nov)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (প্রতিরাতে ১০–১৫ জন; ২৬+ শহীদের নাম শনাক্ত)",
+        "displayEn": "Hundreds / uncounted (10–15 nightly; 26+ named martyrs)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Uncounted (26 named martyrs in Jogirghol mass grave)",
+            "note": "Md. Rafiqul Islam notes exact count cannot be determined due to river erosion and displacement; killings lasted late June to 9 Dec 1971"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "10–15 killed every night (Liberation War Museum compilation)",
+            "note": "Cited in archive post #371769 alongside Hasan (2001), Muktijuddho Kosh Vol. 3, Dalilpatra Vol. 8, and Daily Purbodesh (17 Feb 1972)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Jahanjeb Khan, Capt. Munir Hossain, Subedar Siddiq)",
+        "Razakars (Commander Abdullah Moulvi) & Peace Committee"
+      ],
+      "namedMartyrs": [
+        "ডা. আমিনউদ্দিন",
+        "মাওলানা আবদুস সোবহান",
+        "মোহাম্মদ রফিকুল ইসলাম",
+        "আতাউর রহমান",
+        "শেফালী পাল",
+        "মোহাম্মদ উল্লাহ কন্ট্রাক্টর",
+        "কৃষ্ণকান্ত ভক্ত",
+        "চিন্তাহরণ গাঙ্গুলী",
+        "মালতী রাণী",
+        "শোভা রাণী"
+      ],
+      "memorialStatus": "Jogirghol killing field & mass grave beside the WAPDA Colony eastern wall is enclosed by a boundary wall and preserved by the Bhola District Administration.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "মো. রফিকুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502893,
+          "archiveUrl": "https://songramernotebook.com/archives/502893",
+          "evidenceSnippetBn": "পার্শ্ববর্তী ওয়াপদা প্রাঙ্গণেও অনেককে হত্যা করে এখানে এনে কবর দেয়া হয়। রাজাকার কমান্ডার আবদুল্লাহ মৌলভী জল্লাদ হিসেবে তাদের সহায়তা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৩-১১৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371769,
+          "archiveUrl": "https://songramernotebook.com/archives/371769",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, এইকেন্দ্রে প্রত্যেক রাতেই ১০/১৫জন করে বাঙালিকে পাকসেনারা হত্যা করত।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371769,
+          "archiveUrl": "https://songramernotebook.com/archives/371769",
+          "evidenceSnippetBn": "পানি উন্নয়ন বিভাগের পুব পাশে দু’টি ঘরই ছিল পাক বাহিনীর নির্যাতন কেন্দ্র।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "২০৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371769,
+          "archiveUrl": "https://songramernotebook.com/archives/371769",
+          "evidenceSnippetBn": "এখানে রাতের পর রাত ক্যাপ্টেন মুনীর হোসেন এবং সুবেদার সিদ্দিক অসংখ্য নারীকে ধর্ষণ শেষে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৮৬-৪৮৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371769,
+          "archiveUrl": "https://songramernotebook.com/archives/371769",
+          "evidenceSnippetBn": "পাক বাহিনীর কমান্ডার মেজর জাহান জেব খান এই রেস্ট হাউজে অবস্থান করতেন।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-17",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371769,
+          "archiveUrl": "https://songramernotebook.com/archives/371769",
+          "evidenceSnippetBn": "রাজাকারদের সহযোগিতায় ভোলার বিভিন্ন স্থান থেকে বহু মানুষকে ধরে এনে এখানে নির্যাতন শেষে হত্যা করে পানি উন্নয়ন বিভাগ প্রাঙ্গনের পুব পাশের সীমানা প্রাচীরের বাইরে মাটিতে পুঁতে রাখতো।"
+        }
+      ]
+    },
+    "bhola-ferry-ghat-killing-field": {
+      "summaryBn": "ভোলা সদর উপজেলার তেঁতুলিয়া নদী, ভোলা খাল ও বেতুয়া খালের ত্রিমোহনীতে অবস্থিত ভোলা খেয়াঘাট দিয়ে পাকিস্তানি বাহিনী প্রথম ভোলায় প্রবেশ করে এবং জুনের দ্বিতীয় সপ্তাহ থেকে নভেম্বর ১৯৭১ পর্যন্ত এটিকে প্রধান বধ্যভূমি হিসেবে ব্যবহার করে। ভোলা থানা ও ওয়াপদা নির্যাতনকেন্দ্র থেকে গভীর রাতে বন্দিদের চারদিক বন্ধ গাড়িতে এনে চোখ-মুখ ও হাত পিছমোড়া করে বেঁধে কোমরপানিতে বা তীরে দাঁড় করিয়ে ব্রাশফায়ারে হত্যা করে লাশ নদীতে ভাসিয়ে দেওয়া হতো। স্থানীয়দের ভাষ্যমতে এখানে কয়েকশ নিরস্ত্র বাঙালিকে হত্যা করা হয়েছে; ৩০ জনের বেশি শহীদের নাম শনাক্ত হয়েছে এবং বিজয় ডাক্তার ও সৈয়দ মালসহ অন্তত ৫ জন গুলিবিদ্ধ হয়েও অলৌকিকভাবে বেঁচে যান।",
+      "summaryEn": "Situated at the confluence of the Tetulia River, Bhola Khal, and Betua Khal, Bhola Ferry Ghat (Kheyaghat) served as a major nightly execution site from mid-June through November 1971. Pakistani soldiers transported detainees from Bhola Thana and the WAPDA torture camp in enclosed vehicles, bound and blindfolded them, shot them standing in waist-deep water or along the bank—often slashing their bodies with bayonets when currents were low—and cast the corpses into the river. Local accounts estimate several hundred civilians were killed here, with over 30 martyrs identified and at least five survivors (including Bijoy Doctor and Syed Mal) escaping despite gunshot wounds.",
+      "date": {
+        "iso": "1971-06",
+        "displayBn": "জুন – নভেম্বর ১৯৭১",
+        "displayEn": "June – November 1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "কয়েকশ (৩০+ শহীদের নাম শনাক্ত)",
+        "displayEn": "Several hundred (30+ martyrs identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "Several hundred (30+ named martyrs, 5 named survivors)",
+            "note": "Md. Rafiqul Islam entry documenting mid-June to November 1971 executions"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Commander Abdullah Moulvi, Nuru Dafadar, PNG Kalu, Mohammad Toni, Sadhu, Mojibal Bihari)"
+      ],
+      "namedMartyrs": [
+        "জালাল আহম্মদ",
+        "নাসিরউদ্দিন",
+        "বিনোদ বিহারী দাস",
+        "রাধাগোবিন্দ দেব",
+        "রজনীকান্ত মহাজন",
+        "বীরেন কর্মকার",
+        "সুবোধ সাহা",
+        "কিশোরী মোহন দে মাস্টার",
+        "ভবতোষ কর্মকার",
+        "মনোরঞ্জন দেবনাথ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মো. রফিকুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501876,
+          "archiveUrl": "https://songramernotebook.com/archives/501876",
+          "evidenceSnippetBn": "স্থানীয়দের মতে ভোলা খেয়াঘাটে কয়েকশ মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371773,
+          "archiveUrl": "https://songramernotebook.com/archives/371773",
+          "evidenceSnippetBn": "এছাড়া পাক বাহিনী ভোলায় তাঁদের নির্যাতন কেন্দ্রে অনেককে নির্যাতন শেষে চারদিক বন্ধ গাড়িতে করে নিয়ে যেন ভোলা খেয়া ঘাটে। সেখানে তাঁদের লাইনে দাঁড় করিয়ে গুলি করে ফেলে দেওয়া হতো।"
+        }
+      ]
+    }
+  }
+}
