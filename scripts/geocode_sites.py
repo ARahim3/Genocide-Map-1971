@@ -95,6 +95,8 @@ GENERIC_EN = {
     "telephone", "exchange", "custom", "forest", "municipal", "cement", "dairy",
     "farm", "aluminum", "cigarette", "newsprint", "locoshed", "signal",
     "quarter", "quarters", "bahini", "pargana", "parishad", "corporation",
+    "nursery", "agro", "bhuiyan", "chowdhury", "sarkar", "sardar", "bepari",
+    "mandal", "mondol", "patwari", "majumdar", "howlader", "khan", "mia", "ali",
 }
 
 GENERIC_BN = {
@@ -117,6 +119,8 @@ GENERIC_BN = {
     "গণহত্যা", "স্মৃতিসৌধ", "শহীদ", "মুক্তিযুদ্ধ", "তীরে", "পাড়", "পাড়ে", "নিচে",
     "পেছনে", "পিছনে", "সামনে", "ভেতরে", "বাইরে", "পাশে", "সংলগ্ন", "আশপাশ",
     "সিটি", "কর্পোরেশন", "মহাশ্মশান", "জুট", "সুগার", "চিনি", "সিমেন্ট",
+    "নার্সারি", "খেলার", "ভূঁইয়া", "চৌধুরী", "সরকার", "সর্দার", "ব্যাপারী",
+    "মণ্ডল", "মন্ডল", "পাটোয়ারী", "মজুমদার", "হাওলাদার", "খান", "মিয়া", "আলী",
 }
 
 # Specific facility pairs allowed to match when the site itself names that exact facility
@@ -271,7 +275,8 @@ def admin_tokens(site: dict[str, Any]) -> set[str]:
         "pathorghata", "chougachha", "jhikargacha", "rauzan", "rupsha",
         "mahalchari", "muktagacha", "swarupkathi", "belabo", "paikgacha",
         "daganbhuiya", "parshuram", "হোমনার", "বেলাবো", "স্বরূপকাঠি",
-        "মঠবাড়িয়া", "টেকনাফ", "জুড়ি",
+        "মঠবাড়িয়া", "টেকনাফ", "জুড়ি", "dupchanchia", "দুপচাঁচিয়া",
+        "bancharampur", "বাঞ্ছারামপুর", "brahmanbaria",
     })
     return toks
 
@@ -552,9 +557,9 @@ def geocode_all(
             else:
                 try:
                     hits = query_photon(q, dist_bbox, bias_pt["lat"], bias_pt["lng"])
+                    cache[cache_key] = hits
                 except Exception:
                     hits = []
-                cache[cache_key] = hits
                 time.sleep(0.22)
 
             # Strictly require point inside expected ADM3 (no silent wrong-upazila jumps!)
@@ -584,9 +589,9 @@ def geocode_all(
                 else:
                     try:
                         hits = query_nominatim(q, dist_bbox)
+                        cache[cache_key] = hits
                     except Exception:
                         hits = []
-                    cache[cache_key] = hits
                     time.sleep(1.05)
 
                 for h in hits:
