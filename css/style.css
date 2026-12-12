@@ -97,6 +97,17 @@ body {
     fill: #7fb07e;
 }
 
+.district:focus {
+    outline: none;
+}
+
+.district:focus-visible {
+    outline: none;
+    stroke: #8b0000;
+    stroke-width: 2;
+    filter: brightness(1.08);
+}
+
 .district.active {
     fill: #8b0000;
     stroke: #5c0000;
@@ -173,7 +184,18 @@ body {
 .site-name {
     font-weight: 600;
     color: #333;
-    margin-bottom: 4px;
+    margin-bottom: 3px;
+}
+
+.site-upazila {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #5c4033;
+    background: #ece6de;
+    padding: 1px 8px;
+    border-radius: 4px;
+    margin-bottom: 5px;
 }
 
 .site-location {

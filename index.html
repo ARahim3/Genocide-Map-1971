@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="bn">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -43,7 +43,7 @@
             <header class="header">
                 <h1>১৯৭১ সালের গণহত্যার মানচিত্র</h1>
                 <p class="subtitle">বাংলাদেশের ৬৪ জেলায় ৫৫০+ বধ্যভূমি</p>
-                <button class="lang-btn" id="langToggle">English</button>
+                <button class="lang-btn" id="langToggle" type="button">English</button>
             </header>
 
             <!-- Main Content -->
@@ -52,8 +52,10 @@
                 <div class="map-section">
                     <svg
                         id="bangladesh-map"
-                        viewBox="0 0 800 900"
+                        viewBox="0 0 425 600"
                         class="bangladesh-svg"
+                        role="group"
+                        aria-label="বাংলাদেশের মানচিত্র — যেকোনো জেলা নির্বাচন করুন"
                     >
                         <!-- Bangladesh outline and districts will be here -->
                     </svg>
@@ -63,7 +65,7 @@
                 <div class="info-panel" id="infoPanel">
                     <div class="info-default" id="infoDefault">
                         <p>মানচিত্রে যেকোনো জেলায় ক্লিক করুন</p>
-                        <p class="info-en">Click any district on the map</p>
+                        <p class="info-en" lang="en">Click any district on the map</p>
                     </div>
                     <div
                         class="info-content"

@@ -1,30 +1,55 @@
 # Scars of a Nation: 1971 Bangladesh Genocide Interactive Map
 
-An interactive web map documenting 550+ mass killing sites across Bangladesh during the 1971 Liberation War genocide.
-
+An interactive web map documenting 1971 Liberation War mass killing sites (বধ্যভূমি) across all 64 districts of Bangladesh.
 
 ## Project Structure
 
 ```
-Genocide71/
-├── index.html              # Main page
-├── README.md              # This file
-├── TODO.md                # Remaining work tracker
+Genocide-Map-1971/
+├── index.html                    # Main page (Bangla default + English toggle)
 ├── css/
-│   └── style.css          # All styling
+│   └── style.css                 # Styling
 ├── js/
-│   ├── app.js             # Main initialization
-│   ├── map.js             # Leaflet map logic
-│   ├── data.js            # Genocide sites data (21/64 districts)
-│   ├── search.js          # Search functionality
-│   └── i18n.js            # Bilingual translations
+│   ├── app.js                    # Language toggle & UI initialization
+│   ├── map-svg.js                # SVG map renderer (P-code lookup, cos(lat)-corrected projection)
+│   └── data.js                   # Auto-generated frontend bundle (built from data/sites.json)
 ├── data/
-│   └── districts.geojson  # Bangladesh district boundaries
+│   ├── divisions.geojson         # 8 Divisions (ADM1) — topology-preserving simplified
+│   ├── districts.geojson         # 64 Districts (ADM2) — topology-preserving simplified
+│   ├── upazilas.geojson          # 495 Upazilas + 12 City Corporations (ADM3)
+│   ├── admin-lookup.json         # Bilingual EN/BN hierarchy, P-codes, BBS codes, centroids & HQ points
+│   ├── sites.json                # Canonical extensible dataset (338 sites, ADM1/2/3 P-codes, coordinates, precision)
+│   ├── sites.geojson             # Auto-generated GeoJSON Point layer for WebGIS / GitHub preview
+│   └── curated-overrides.json    # Human/archival verified GPS coordinates (preserved across geocode runs)
+├── scripts/
+│   ├── build_boundaries.py       # Rebuild optimized ADM1/2/3 GeoJSON + admin-lookup.json from HDX COD-AB
+│   ├── geocode_sites.py          # Spatially verified OSM geocoder (point-in-polygon checked)
+│   └── validate_and_build.py     # Validate sites.json spatially and rebuild data/sites.geojson + js/data.js
 └── assets/
-    └── icons/             # (For future use)
+    ├── favicon.png
+    ├── social-preview.png
+    └── icons/
 ```
 
+## Geospatial Data & Attribution
 
+- **Administrative Boundaries (ADM1 / ADM2 / ADM3):** Sourced from [UN OCHA HDX COD-AB (`cod-ab-bgd`)](https://data.humdata.org/dataset/cod-ab-bgd), originally compiled by the **Bangladesh Bureau of Statistics (BBS)** (CC BY-IGO). Includes all **8 Divisions**, **64 Districts**, and **507 ADM3 units** (**495 Upazilas** including newer ones such as Madhyanagar, Eidgaon, and Dasar, plus **12 City Corporations**) with post-2018 official English spellings and canonical P-codes.
+- **Bilingual Bangla Names:** Enriched from BBS / [`nuhil/bangladesh-geocode`](https://github.com/nuhil/bangladesh-geocode) with Unicode NFC normalization.
+- **Site Coordinates & Precision:** Every site in `data/sites.json` carries a `precision` flag (`exact`, `locality`, or `upazila`) and is spatially verified via point-in-polygon against both its District (ADM2) and Upazila / City Corporation (ADM3) polygon.
+
+## Data Maintenance Pipeline (Python 3 stdlib — zero dependencies)
+
+When adding new sites or updating `data/sites.json`:
+
+```bash
+# 1. Geocode any newly added sites missing exact/locality coordinates
+python3 scripts/geocode_sites.py
+
+# 2. Validate P-codes, Unicode, and point-in-polygon integrity, then rebuild data/sites.geojson & js/data.js
+python3 scripts/validate_and_build.py
+```
+
+To add human-verified GPS coordinates that automated geocoding should never overwrite, add an entry by site `id` in `data/curated-overrides.json` and re-run both commands.
 
 ---
 

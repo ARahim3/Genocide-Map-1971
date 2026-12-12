@@ -1,26 +1,8 @@
 // Bangladesh Map SVG Generator from GeoJSON
-// Converts real geographical coordinates to SVG paths
+// Uses canonical HDX/BBS P-codes (adm2Pcode) and cos(lat)-corrected projection
 
 let geojsonData = null;
-let selectedDistrictName = null;
-
-// Name mapping: GeoJSON name -> data.js name
-// Fixes spelling differences between the two sources
-const districtNameMap = {
-  "Chittagong": "Chattogram",
-  "Comilla": "Cumilla",
-  "Jhalokati": "Jhalakathi",
-  "Khagrachhari": "Khagrachari",
-  "Maulvibazar": "Moulvibazar",
-  "Nawabganj": "Chapai Nawabganj",
-  "Netrakona": "Netrokona",
-  "Brahamanbaria": "Brahmanbaria"
-};
-
-// Get the correct name for data.js lookup
-function getDataName(geojsonName) {
-  return districtNameMap[geojsonName] || geojsonName;
-}
+let selectedDistrictPcode = null;
 
 // Load and render the map
 async function initMap() {
@@ -33,21 +15,18 @@ async function initMap() {
   }
 }
 
-// Project geographic coordinates to SVG coordinates
-function projectCoords(lon, lat, bounds, width, height) {
-  const x = ((lon - bounds.minLon) / (bounds.maxLon - bounds.minLon)) * width;
-  const y = height - ((lat - bounds.minLat) / (bounds.maxLat - bounds.minLat)) * height;
-  return [x, y];
+// Lookup district data by canonical adm2Pcode
+function getDistrictByPcode(pcode) {
+  return genocideData.districts.find(d => d.adm2Pcode === pcode);
 }
 
-// Calculate bounds of all coordinates
+// Calculate bounds and cos(lat) aspect factor for accurate equirectangular projection
 function calculateBounds(features) {
   let minLon = Infinity, maxLon = -Infinity;
   let minLat = Infinity, maxLat = -Infinity;
 
   features.forEach(feature => {
-    const coords = feature.geometry.coordinates;
-    processCoords(coords, (lon, lat) => {
+    processCoords(feature.geometry.coordinates, (lon, lat) => {
       minLon = Math.min(minLon, lon);
       maxLon = Math.max(maxLon, lon);
       minLat = Math.min(minLat, lat);
@@ -55,16 +34,25 @@ function calculateBounds(features) {
     });
   });
 
-  // Add some padding
-  const padLon = (maxLon - minLon) * 0.02;
-  const padLat = (maxLat - minLat) * 0.02;
+  const padLon = (maxLon - minLon) * 0.025;
+  const padLat = (maxLat - minLat) * 0.025;
+  const midLat = (minLat + maxLat) / 2;
+  const cosLat = Math.cos((midLat * Math.PI) / 180);
 
   return {
     minLon: minLon - padLon,
     maxLon: maxLon + padLon,
     minLat: minLat - padLat,
-    maxLat: maxLat + padLat
+    maxLat: maxLat + padLat,
+    cosLat
   };
+}
+
+// Project geographic coordinates to SVG coordinates preserving true geographic aspect ratio
+function projectCoords(lon, lat, bounds, width, height) {
+  const x = ((lon - bounds.minLon) / (bounds.maxLon - bounds.minLon)) * width;
+  const y = height - ((lat - bounds.minLat) / (bounds.maxLat - bounds.minLat)) * height;
+  return [x, y];
 }
 
 // Process nested coordinate arrays
@@ -76,8 +64,8 @@ function processCoords(coords, callback) {
   }
 }
 
-// Convert coordinates to SVG path
-function coordsToPath(coords, bounds, width, height) {
+// Convert GeoJSON Polygon / MultiPolygon coordinates to SVG path
+function coordsToPath(geometry, bounds, width, height) {
   const paths = [];
 
   function processRing(ring) {
@@ -94,15 +82,17 @@ function coordsToPath(coords, bounds, width, height) {
     });
   }
 
-  if (coords[0] && coords[0][0] && typeof coords[0][0][0] === 'number') {
-    // Polygon
-    processPolygon(coords);
-  } else {
-    // MultiPolygon
-    coords.forEach(polygon => processPolygon(polygon));
+  if (geometry.type === 'Polygon') {
+    processPolygon(geometry.coordinates);
+  } else if (geometry.type === 'MultiPolygon') {
+    geometry.coordinates.forEach(polygon => processPolygon(polygon));
   }
 
   return paths.join(' ');
+}
+
+function getDistrictLabel(props) {
+  return currentLang === 'bn' ? (props.nameBn || props.name) : props.name;
 }
 
 // Render the SVG map
@@ -110,32 +100,48 @@ function renderMap() {
   const svg = document.getElementById('bangladesh-map');
   if (!svg || !geojsonData) return;
 
-  const width = 500;
-  const height = 600;
-  svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
-
   const bounds = calculateBounds(geojsonData.features);
+  const dLon = (bounds.maxLon - bounds.minLon) * bounds.cosLat;
+  const dLat = bounds.maxLat - bounds.minLat;
+
+  const height = 600;
+  const width = Math.round(height * (dLon / dLat));
+  svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
 
   // Clear existing
   svg.innerHTML = '';
 
   // Create paths for each district
   geojsonData.features.forEach(feature => {
-    const districtName = feature.properties.ADM2_EN;
-    const divisionName = feature.properties.ADM1_EN;
+    const props = feature.properties;
+    const pcode = props.adm2Pcode;
 
-    const pathData = coordsToPath(feature.geometry.coordinates, bounds, width, height);
+    const pathData = coordsToPath(feature.geometry, bounds, width, height);
 
     const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
     path.setAttribute('d', pathData);
     path.setAttribute('class', 'district');
-    path.setAttribute('data-name', districtName);
-    path.setAttribute('data-division', divisionName);
+    path.setAttribute('data-pcode', pcode);
+    path.setAttribute('data-name', props.name);
+    path.setAttribute('data-name-bn', props.nameBn || '');
+    path.setAttribute('data-division', props.division);
+    path.setAttribute('role', 'button');
+    path.setAttribute('tabindex', '0');
+    path.setAttribute('aria-pressed', 'false');
+    path.setAttribute('aria-label', getDistrictLabel(props));
 
-    // Event handlers
-    path.addEventListener('click', () => selectDistrict(districtName, divisionName));
-    path.addEventListener('mouseenter', (e) => showTooltip(e, districtName));
+    // Pointer & keyboard handlers
+    path.addEventListener('click', () => selectDistrict(pcode, props));
+    path.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        selectDistrict(pcode, props);
+      }
+    });
+    path.addEventListener('mouseenter', (e) => showTooltip(e, props));
+    path.addEventListener('mousemove', (e) => moveTooltip(e));
     path.addEventListener('mouseleave', hideTooltip);
+    path.addEventListener('blur', hideTooltip);
 
     svg.appendChild(path);
   });
@@ -145,21 +151,51 @@ function renderMap() {
     const tooltip = document.createElement('div');
     tooltip.id = 'tooltip';
     tooltip.className = 'map-tooltip';
+    tooltip.setAttribute('role', 'tooltip');
     document.body.appendChild(tooltip);
   }
 }
 
-// Show tooltip
-function showTooltip(event, name) {
-  const tooltip = document.getElementById('tooltip');
-  const dataName = getDataName(name);
-  const district = genocideData.districts.find(d => d.name === dataName);
-  const displayName = currentLang === 'bn' && district ? district.nameBn : dataName;
+// Refresh accessible labels and active panel when switching languages
+function refreshMapLanguage() {
+  const svg = document.getElementById('bangladesh-map');
+  if (svg) {
+    svg.setAttribute(
+      'aria-label',
+      currentLang === 'bn'
+        ? 'বাংলাদেশের মানচিত্র — যেকোনো জেলা নির্বাচন করুন'
+        : 'Map of Bangladesh — select any district'
+    );
+  }
 
-  tooltip.textContent = displayName;
-  tooltip.style.left = (event.pageX + 10) + 'px';
-  tooltip.style.top = (event.pageY - 30) + 'px';
+  document.querySelectorAll('.district').forEach(path => {
+    const name = path.getAttribute('data-name');
+    const nameBn = path.getAttribute('data-name-bn');
+    path.setAttribute('aria-label', currentLang === 'bn' ? (nameBn || name) : name);
+  });
+
+  if (selectedDistrictPcode) {
+    const district = getDistrictByPcode(selectedDistrictPcode);
+    if (district) {
+      showDistrictInfo(district);
+    }
+  }
+}
+
+// Show tooltip
+function showTooltip(event, props) {
+  const tooltip = document.getElementById('tooltip');
+  if (!tooltip) return;
+  tooltip.textContent = getDistrictLabel(props);
+  moveTooltip(event);
   tooltip.classList.add('visible');
+}
+
+function moveTooltip(event) {
+  const tooltip = document.getElementById('tooltip');
+  if (!tooltip) return;
+  tooltip.style.left = (event.clientX + 12) + 'px';
+  tooltip.style.top = (event.clientY - 32) + 'px';
 }
 
 function hideTooltip() {
@@ -168,24 +204,25 @@ function hideTooltip() {
 }
 
 // Select district and show info
-function selectDistrict(name, division) {
-  // Remove previous selection
-  document.querySelectorAll('.district').forEach(d => d.classList.remove('active'));
+function selectDistrict(pcode, props) {
+  document.querySelectorAll('.district').forEach(d => {
+    d.classList.remove('active');
+    d.setAttribute('aria-pressed', 'false');
+  });
 
-  // Add active class
-  const selected = document.querySelector(`.district[data-name="${name}"]`);
-  if (selected) selected.classList.add('active');
+  const selected = document.querySelector(`.district[data-pcode="${pcode}"]`);
+  if (selected) {
+    selected.classList.add('active');
+    selected.setAttribute('aria-pressed', 'true');
+  }
 
-  selectedDistrictName = name;
+  selectedDistrictPcode = pcode;
 
-  // Find district data using mapped name
-  const dataName = getDataName(name);
-  const district = genocideData.districts.find(d => d.name === dataName);
-
+  const district = getDistrictByPcode(pcode);
   if (district) {
     showDistrictInfo(district);
   } else {
-    showPlaceholderInfo(name, division);
+    showPlaceholderInfo(props);
   }
 }
 
@@ -200,12 +237,12 @@ function showDistrictInfo(district) {
   infoDefault.style.display = 'none';
   infoContent.style.display = 'block';
 
-  const name = currentLang === 'bn' ? district.nameBn : district.name;
-  districtName.textContent = name;
+  districtName.textContent = currentLang === 'bn' ? district.nameBn : district.name;
 
+  const divLabel = currentLang === 'bn' ? `${district.divisionBn} বিভাগ` : `${district.division} Division`;
   const countText = currentLang === 'bn'
-    ? `${district.siteCount}টি বধ্যভূমি নথিভুক্ত`
-    : `${district.siteCount} documented killing fields`;
+    ? `${divLabel} • ${district.siteCount}টি বধ্যভূমি নথিভুক্ত`
+    : `${divLabel} • ${district.siteCount} documented killing fields`;
   siteCount.textContent = countText;
 
   sitesList.innerHTML = '';
@@ -218,11 +255,20 @@ function showDistrictInfo(district) {
     siteName.className = 'site-name';
     siteName.textContent = currentLang === 'bn' ? site.nameBn : site.name;
 
+    siteItem.appendChild(siteName);
+
+    if (site.upazila || site.upazilaBn) {
+      const siteUpazila = document.createElement('div');
+      siteUpazila.className = 'site-upazila';
+      siteUpazila.textContent = currentLang === 'bn'
+        ? (site.upazilaBn || site.upazila)
+        : site.upazila;
+      siteItem.appendChild(siteUpazila);
+    }
+
     const siteLocation = document.createElement('div');
     siteLocation.className = 'site-location';
     siteLocation.textContent = currentLang === 'bn' ? site.locationBn : site.location;
-
-    siteItem.appendChild(siteName);
     siteItem.appendChild(siteLocation);
 
     if (site.casualties) {
@@ -238,8 +284,8 @@ function showDistrictInfo(district) {
   });
 }
 
-// Placeholder for districts not yet in data
-function showPlaceholderInfo(name, division) {
+// Placeholder for districts without site records
+function showPlaceholderInfo(props) {
   const infoDefault = document.getElementById('infoDefault');
   const infoContent = document.getElementById('infoContent');
   const districtNameEl = document.getElementById('districtName');
@@ -249,10 +295,10 @@ function showPlaceholderInfo(name, division) {
   infoDefault.style.display = 'none';
   infoContent.style.display = 'block';
 
-  // Use mapped name for display
-  const dataName = getDataName(name);
-  districtNameEl.textContent = dataName;
-  siteCount.textContent = division + ' Division';
+  districtNameEl.textContent = getDistrictLabel(props);
+  siteCount.textContent = currentLang === 'bn'
+    ? `${props.divisionBn} বিভাগ`
+    : `${props.division} Division`;
   sitesList.innerHTML = `<p class="placeholder-text">${currentLang === 'bn'
       ? 'এই জেলার তথ্য শীঘ্রই যুক্ত হবে...'
       : 'Data for this district coming soon...'
@@ -261,10 +307,13 @@ function showPlaceholderInfo(name, division) {
 
 // Deselect currently selected district
 function deselectDistrict() {
-  if (!selectedDistrictName) return;
+  if (!selectedDistrictPcode) return;
 
-  document.querySelectorAll('.district').forEach(d => d.classList.remove('active'));
-  selectedDistrictName = null;
+  document.querySelectorAll('.district').forEach(d => {
+    d.classList.remove('active');
+    d.setAttribute('aria-pressed', 'false');
+  });
+  selectedDistrictPcode = null;
 
   const infoDefault = document.getElementById('infoDefault');
   const infoContent = document.getElementById('infoContent');
@@ -279,7 +328,7 @@ function deselectDistrict() {
 document.addEventListener('click', (e) => {
   const isDistrict = e.target.closest('.district');
   const isInfoPanel = e.target.closest('.info-panel');
-  const isLangBtn = e.target.closest('.lang-btn'); // Also ignore lang button
+  const isLangBtn = e.target.closest('.lang-btn');
 
   if (!isDistrict && !isInfoPanel && !isLangBtn) {
     deselectDistrict();

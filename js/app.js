@@ -3,7 +3,6 @@
 let currentLang = 'bn'; // Default to Bangla
 
 document.addEventListener('DOMContentLoaded', function() {
-  // Language toggle
   const langToggle = document.getElementById('langToggle');
   if (langToggle) {
     langToggle.addEventListener('click', toggleLanguage);
@@ -12,6 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 function toggleLanguage() {
   currentLang = currentLang === 'bn' ? 'en' : 'bn';
+  document.documentElement.lang = currentLang;
 
   const langBtn = document.getElementById('langToggle');
   const header = document.querySelector('.header h1');
@@ -36,20 +36,15 @@ function toggleLanguage() {
     subtitle.textContent = 'বাংলাদেশের ৬৪ জেলায় ৫৫০+ বধ্যভূমি';
     statLabels[0].textContent = 'জেলা';
     statLabels[1].textContent = 'বধ্যভূমি';
-    statLabels[2].textContent = 'শহীদ';
+    statLabels[2].textContent = 'শহীদ (শুধু বধ্যভূমির হিসেবেই)';
 
     if (infoDefault.style.display !== 'none') {
-      infoDefault.innerHTML = '<p>মানচিত্রে যেকোনো জেলায় ক্লিক করুন</p><p class="info-en">Click any district on the map</p>';
+      infoDefault.innerHTML = '<p>মানচিত্রে যেকোনো জেলায় ক্লিক করুন</p><p class="info-en" lang="en">Click any district on the map</p>';
     }
   }
 
-  // Refresh displayed district info if any
-  const activeDistrict = document.querySelector('.district.active');
-  if (activeDistrict) {
-    const id = parseInt(activeDistrict.getAttribute('data-id'));
-    const district = genocideData.districts.find(d => d.id === id);
-    if (district) {
-      showDistrictInfo(district);
-    }
+  // Refresh map accessible labels and currently selected district info panel
+  if (typeof refreshMapLanguage === 'function') {
+    refreshMapLanguage();
   }
 }
