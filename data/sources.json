@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "description": "Canonical bibliography of primary books, encyclopedias, newspapers, local documentation, and digital archives cited in Genocide-Map-1971."
+  },
+  "sources": {
+    "gyankosh-vol2": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 2)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (২য় খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "2",
+      "type": "encyclopedia"
+    },
+    "gyankosh-vol3": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 3)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (৩য় খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "3",
+      "type": "encyclopedia"
+    },
+    "gyankosh-vol6": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 6)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (৬ষ্ঠ খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "6",
+      "type": "encyclopedia"
+    },
+    "gyankosh-vol7": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 7)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (৭ম খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "7",
+      "type": "encyclopedia"
+    },
+    "gyankosh-vol9": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 9)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (৯ম খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "9",
+      "type": "encyclopedia"
+    },
+    "gyankosh-vol10": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 10)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (১০ম খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "10",
+      "type": "encyclopedia"
+    },
+    "muktijuddho-kosh-vol2": {
+      "title": "Muktijuddho Kosh (Vol. 2)",
+      "titleBn": "মুক্তিযুদ্ধ কোষ (দ্বিতীয় খণ্ড)",
+      "editor": "Prof. Muntasir Mamoon",
+      "editorBn": "অধ্যাপক মুনতাসীর মামুন",
+      "volume": "2",
+      "type": "book"
+    },
+    "biswas-2000": {
+      "title": "Ekattorer Badhyabhumi O Gonokobor",
+      "titleBn": "একাত্তরের বধ্যভূমি ও গণকবর",
+      "author": "Dr. Sukumar Biswas",
+      "authorBn": "ড. সুকুমার বিশ্বাস",
+      "publisher": "Anupam Prokashoni",
+      "year": 2000,
+      "type": "book"
+    },
+    "hasan-2001": {
+      "title": "Juddhoaporadh, Gonohatya O Bicharer Onneshon",
+      "titleBn": "যুদ্ধাপরাধ, গণহত্যা ও বিচারের অন্বেষণ",
+      "author": "Dr. M. A. Hasan",
+      "authorBn": "ডা. এম. এ. হাসান",
+      "type": "book"
+    },
+    "sarkar-ekattorer-bagerhat": {
+      "title": "Ekattorer Bagerhat",
+      "titleBn": "একাত্তরের বাগেরহাট",
+      "author": "Swarochish Sarkar",
+      "authorBn": "স্বরোচিষ সরকার",
+      "type": "book"
+    },
+    "mia-bagerhater-itihas-v2": {
+      "title": "Bagerhater Itihas (Vol. 2)",
+      "titleBn": "বাগেরহাটের ইতিহাস (দ্বিতীয় খণ্ড)",
+      "author": "Dr. Sheikh Gaus Mia",
+      "authorBn": "ড. শেখ গাউস মিয়া",
+      "volume": "2",
+      "type": "book"
+    },
+    "muktijuddhe-kachua-1999": {
+      "title": "Muktijuddhe Kachua",
+      "titleBn": "মুক্তিযুদ্ধে কচুয়া",
+      "editor": "Editorial Board",
+      "editorBn": "সম্পাদনা পরিষদ",
+      "year": 1999,
+      "type": "book"
+    },
+    "regional-history-bd": {
+      "title": "Regional History of Bangladesh Liberation War",
+      "titleBn": "বাংলাদেশের মুক্তিযুদ্ধের আঞ্চলিক ইতিহাস",
+      "type": "book"
+    },
+    "ekattorer-rokktakto-charbaria": {
+      "title": "Ekattorer Rokktakto Charbaria & Eyewitness Accounts",
+      "titleBn": "একাত্তরের রক্তাক্ত চরবাড়িয়া ও প্রত্যক্ষদর্শীরা",
+      "type": "book"
+    },
+    "daily-sangbad-1993-12-13": {
+      "title": "Daily Sangbad (13 December 1993)",
+      "titleBn": "দৈনিক সংবাদ (১৩ ডিসেম্বর ১৯৯৩)",
+      "year": 1993,
+      "type": "newspaper"
+    },
+    "barishal-field-reports": {
+      "title": "Barishal Field Documentation & Eyewitness Accounts",
+      "titleBn": "বরিশাল অঞ্চলের সরেজমিন প্রতিবেদন ও প্রত্যক্ষদর্শীর সাক্ষ্য",
+      "type": "field_report"
+    },
+    "songramernotebook": {
+      "title": "Songramer Notebook Digital Archive",
+      "titleBn": "সংগ্রামের নোটবুক ডিজিটাল আর্কাইভ",
+      "url": "https://songramernotebook.com",
+      "type": "digital_archive"
+    }
+  }
+}

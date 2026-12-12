@@ -77,7 +77,7 @@ GENERIC_EN = {
     "suburb", "union", "village", "para", "ward", "currently", "office", "pits",
     "ground", "bodies", "burned", "boilers", "guards", "killed", "people",
     "road", "rd", "street", "highway", "bridge", "br", "bazar", "bazaar",
-    "market", "hat", "haat", "school", "college", "university", "hospital",
+    "market", "hat", "haat", "school", "college", "university", "madrasa", "hospital",
     "clinic", "mosque", "masjid", "temple", "mandir", "mazar", "church",
     "graveyard", "crematorium", "colony", "estate", "housing", "line", "station",
     "junction", "rail", "railway", "bus", "stop", "stand", "ghat", "ferry",
@@ -99,7 +99,7 @@ GENERIC_EN = {
 
 GENERIC_BN = {
     "সড়ক", "মহাসড়ক", "রোড", "সেতু", "ব্রিজ", "পুল", "বাজার", "হাট", "মার্কেট",
-    "স্কুল", "বিদ্যালয়", "কলেজ", "বিশ্ববিদ্যালয়", "হাসপাতাল", "মসজিদ", "মন্দির",
+    "স্কুল", "বিদ্যালয়", "কলেজ", "বিশ্ববিদ্যালয়", "মাদ্রাসা", "হাসপাতাল", "মসজিদ", "মন্দির",
     "মাজার", "কবরস্থান", "শ্মশান", "শ্মশানঘাট", "পাড়া", "গ্রাম", "ইউনিয়ন",
     "ওয়ার্ড", "শহর", "এলাকা", "শহরতলী", "কলোনি", "আবাসিক", "লাইন", "অফিস",
     "দপ্তর", "স্টেশন", "ষ্টেশন", "জংশন", "রেল", "রেলওয়ে", "বাস", "স্টপ", "ঘাট",
@@ -433,7 +433,7 @@ def query_photon(q: str, bbox: tuple[float, float, float, float], bias_lat: floa
         "lat": f"{bias_lat:.4f}",
         "lon": f"{bias_lng:.4f}",
     })
-    data = http_get_json(f"https://photon.komoot.io/api/?{params}", timeout=15)
+    data = http_get_json(f"https://photon.komoot.io/api/?{params}", timeout=8)
     out = []
     for f in data.get("features", []):
         coords = f.get("geometry", {}).get("coordinates")
@@ -486,6 +486,7 @@ def geocode_all(
     force: bool = False,
     cache_only: bool = False,
     use_nominatim_fallback: bool = True,
+    only_districts: set[str] | None = None,
 ) -> None:
     doc = json.loads(sites_path.read_text(encoding="utf-8"))
     districts_gj = json.loads(districts_path.read_text(encoding="utf-8"))
@@ -505,6 +506,9 @@ def geocode_all(
 
     for idx, site in enumerate(doc["sites"], 1):
         sid = site["id"]
+        if only_districts and site["district"].lower() not in only_districts and site["adm2Pcode"].lower() not in only_districts:
+            stats[site.get("precision", "upazila")] += 1
+            continue
         dist_code = site["adm2Pcode"]
         upa_code = site["adm3Pcode"]
         upa_meta = upa_lookup[upa_code]
@@ -621,6 +625,11 @@ def geocode_all(
             site["geocodeQuery"] = None
             stats["upazila"] += 1
 
+        if only_districts or idx % 15 == 0:
+            if not cache_only:
+                cache_path.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+            print(f"  [{site['precision']:8s}] {sid} -> {site.get('geocodeQuery') or site['geocodeSource']}", flush=True)
+
     if not cache_only:
         cache_path.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
     sites_path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -645,7 +654,9 @@ def main() -> None:
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--cache-only", action="store_true", help="Re-evaluate strictly from local cache (no network)")
     parser.add_argument("--no-nominatim", action="store_true")
+    parser.add_argument("--district", nargs="*", dest="districts_filter", help="Limit geocoding to specific district name(s) or adm2Pcode(s)")
     args = parser.parse_args()
+    only_dists = {d.lower() for d in args.districts_filter} if args.districts_filter else None
     geocode_all(
         args.sites,
         args.districts,
@@ -656,6 +667,7 @@ def main() -> None:
         force=args.force,
         cache_only=args.cache_only,
         use_nominatim_fallback=not args.no_nominatim,
+        only_districts=only_dists,
     )
 
 
