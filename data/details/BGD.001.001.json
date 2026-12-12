@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.001.001",
+    "district": "Barguna",
+    "districtBn": "বরগুনা",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "barguna-jail-killing-field": {
+      "summaryBn": "১৯৭১ সালের মে মাসে পাকিস্তানি বাহিনী ও স্থানীয় সহযোগীরা বরগুনা শহর ও নাথপাড়া ঘেরাও করে শতাধিক নারী-পুরুষকে বরগুনা কারাগারে আটক রাখে এবং নারীদের সিএন্ডবি/পিডব্লিউডি ডাকবাংলোয় নির্যাতন করে। ২৯ ও ৩০ মে পটুয়াখালী জেলা সামরিক আইন প্রশাসক মেজর নাদের পারভেজের নেতৃত্বে জেলখানার ভেতরে প্রহসনমূলক বিচারের পর ৭২ থেকে ৭৬ জন নিরস্ত্র বাঙালিকে গুলি করে হত্যা করে গণকবরে মাটিচাপা দেওয়া হয়। পাঁচটি গুলি খেয়েও মাইঠা গ্রামের ফারুকুল ইসলাম অলৌকিকভাবে বেঁচে যান। ১৯৯২ সালে শহীদ স্মৃতি সড়কে কারাগারের দক্ষিণ পাশে ৭৮ শহীদের নামসংবলিত স্মৃতিসৌধ নির্মিত হয়।",
+      "summaryEn": "In late May 1971, Pakistani forces and collaborators rounded up over a hundred civilians in Barguna town and Nathpara, detaining them inside Barguna Jail while abusing abducted women at the PWD/C&B Dakbangla. On 29–30 May, under Patuakhali martial law administrator Major Nader Parvez, soldiers executed 72–76 unarmed detainees inside the jail and buried them in a mass grave; eyewitness Farukul Islam survived five gunshot wounds. In 1992, a memorial inscribed with 78 martyrs' names was erected south of the prison along Shaheed Smriti Road.",
+      "date": {
+        "iso": "1971-05-29",
+        "displayBn": "২৯–৩০ মে ১৯৭১",
+        "displayEn": "29–30 May 1971"
+      },
+      "casualties": {
+        "min": 72,
+        "max": 78,
+        "displayBn": "৭২–৭৮ জন",
+        "displayEn": "72–78",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "76",
+            "note": "Dr. M. A. Hasan entry records 76 killed on 29–30 May"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "72 in jail (55 on 29 May + 17 on 30 May); 78 names inscribed on 1992 memorial",
+            "note": "Archive post #371665 citing eyewitness Farukul Islam"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army (Major Nader Parvez, Capt. Shafayat)", "Local collaborators"],
+      "namedMartyrs": ["কৃষ্ণ দাস (কেষ্ট ডাক্তার)", "লক্ষণ দাস", "অরুণ দাস", "নাসির", "শানু"],
+      "memorialStatus": "Memorial built in 1992 beside the mass grave south of Barguna Jail (78 names inscribed).",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484616,
+          "archiveUrl": "https://songramernotebook.com/archives/484616",
+          "evidenceSnippetBn": "২৯ ও ৩০ মে জেলখানার ভেতর গুলি করে ৭৬ জনকে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371665,
+          "archiveUrl": "https://songramernotebook.com/archives/371665",
+          "evidenceSnippetBn": "বরগুনা কারাগারে ৭২ জন ও অন্য ৬ জনসহ ৭৮ জনের নাম উল্লেখ করে বরগুনা গণকবরের পাশে একটি স্মৃতিসৌধ নির্মাণ করা হয়েছে।"
+        }
+      ]
+    },
+    "barguna-bishkhali-riverbank": {
+      "summaryBn": "১৯৭১ সালের ২৬ এপ্রিল বরগুনা মহকুমা সদর দখলের পর ১৫ মে পটুয়াখালী জেলা সামরিক আইন প্রশাসক মেজর নাদের পারভেজের নেতৃত্বে পাথরঘাটা থানার বেশ কয়েকজন বন্দিকে বিষখালী নদীর তীরে নির্মমভাবে হত্যা করা হয়। এছাড়া খাকদোন নদীর তীরে তৎকালীন এসডিও ঘাটে আয়লাপাতাকাটা ইউপি চেয়ারম্যান আব্দুর রশিদ মাজেদ ও মুক্তিযোদ্ধা আবু তাহের এবং পুরাতন খেয়াঘাটে কাকচিড়ার মুক্তিযোদ্ধা মজিবর রহমান কনককে গুলি করে হত্যা করা হয়।",
+      "summaryEn": "After occupying Barguna subdivision on 26 April 1971, Pakistani troops led by Major Nader Parvez executed several detainees brought from Patharghata along the Bishkhali riverbank on 15 May. Around the same period, UP Chairman Abdur Rashid Mazed and freedom fighter Abu Taher were shot at the SDO Ghat on the Khakdon River, and freedom fighter Mojibor Rahman Konok was killed at Barguna Old Ferry Ghat.",
+      "date": {
+        "iso": "1971-05-15",
+        "displayBn": "১৫ মে ১৯৭১",
+        "displayEn": "15 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নিরস্ত্র বাঙালি ও মুক্তিযোদ্ধা",
+        "displayEn": "Multiple civilians & freedom fighters",
+        "perSource": []
+      },
+      "perpetrators": ["Pakistan Army (Major Nader Parvez)", "Local Peace Committee collaborators"],
+      "namedMartyrs": ["আব্দুর রশিদ মাজেদ", "আবু তাহের", "মজিবর রহমান কনক", "সিদ্দিকুর রহমান পনু"],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371668,
+          "archiveUrl": "https://songramernotebook.com/archives/371668",
+          "evidenceSnippetBn": "পরদিন ১৫ মে পাথরঘাটা থানার বেশ কয়েকজনকে ধরে এনে বিষখালী নদীর তীরে নির্মমভাবে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "barguna-singrabunia-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১০ অক্টোবর বালেশ্বর নদী হয়ে হরেরখাল দিয়ে গানবোটে আসা পাকিস্তানি সেনারা স্থানীয় শান্তি কমিটির চেয়ারম্যান মকবুল হোসেনের নির্দেশে পাথরঘাটা উপজেলার নাচনাপাড়া ইউনিয়নের সিংড়াবুনিয়া গ্রামে হানা দেয়। মুক্তিযোদ্ধাদের সহযোগিতার অভিযোগে পরিবারের সদস্যদের সামনেই সাতজন নিরীহ গ্রামবাসীকে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে হত্যা করে এবং একই গর্তে পুঁতে রাখে। স্থানটি চিহ্নিত হলেও দীর্ঘদিন অরক্ষিত ও ঝোপজঙ্গলে ঢাকা রয়েছে।",
+      "summaryEn": "On 10 October 1971, Pakistani troops arrived by gunboat via the Baleshwar River and Harer Khal and raided Singrabunia village (Nachnapara Union, Patharghata) at the behest of local Peace Committee chairman Mokbul Hossain. Accused of assisting freedom fighters, seven unarmed villagers were lined up and shot dead in front of their families and buried in a single pit; though identified, the mass grave remains largely neglected without a permanent monument.",
+      "date": {
+        "iso": "1971-10-10",
+        "displayBn": "১০ অক্টোবর ১৯৭১",
+        "displayEn": "10 October 1971"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন",
+        "displayEn": "7",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7",
+            "note": "7 freedom-fighter supporters killed (5 individually named)"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Peace Committee (Chairman Mokbul Hossain)"],
+      "namedMartyrs": ["ক্ষিরোধ চন্দ্র ব্যাপারী", "লক্ষ্মী কান্ত গয়ালী", "অশ্বিনী কুমার বালা", "মনোরঞ্জন ব্যাপারী", "অনন্ত কুমার হাওলাদার"],
+      "memorialStatus": "Identified as a mass grave but overgrown and lacking a permanent monument.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371663,
+          "archiveUrl": "https://songramernotebook.com/archives/371663",
+          "evidenceSnippetBn": "বরগুনার পাথরঘাটা উপজেলার নাচনাপাড়া ইউনিয়নের সিংড়াবুনিয়া গ্রামে সাত শহীদদের গণকবর।"
+        }
+      ]
+    }
+  }
+}

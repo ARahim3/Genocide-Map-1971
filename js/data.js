@@ -1,5 +1,5 @@
-// AUTO-GENERATED from data/sites.json and data/admin-lookup.json
-// Do not edit by hand — update data/sites.json and run:
+// AUTO-GENERATED from data/sites.json, data/details/*.json, and data/admin-lookup.json
+// Do not edit by hand — update data/sites.json or data/details/ and run:
 //   python3 scripts/validate_and_build.py
 
 const genocideData = {
@@ -7,12 +7,13 @@ const genocideData = {
     "schemaVersion": "1.0.0",
     "adminBoundarySource": "UN OCHA HDX COD-AB (Bangladesh Bureau of Statistics / BBS)",
     "datasetSlug": "cod-ab-bgd",
-    "totalSites": 338,
+    "totalSites": 370,
     "precisionLevels": {
       "exact": "Verified specific landmark, memorial, building, bridge, ghat, or institution",
       "locality": "Verified village, union, neighborhood, bazar, or town locality",
       "upazila": "Upazila or City Corporation headquarters/centroid (sub-location approximate)"
-    }
+    },
+    "enrichedSites": 38
   },
   "intro": {
     "title": "Scars of a Nation: Mapping the 1971 Killing Fields of Bangladesh",
@@ -22,12 +23,13 @@ const genocideData = {
   },
   "stats": {
     "totalDistricts": 64,
-    "documentedSites": 338,
-    "mappedUpazilas": 197,
+    "documentedSites": 370,
+    "enrichedSites": 38,
+    "mappedUpazilas": 208,
     "precisionBreakdown": {
-      "exact": 66,
-      "locality": 90,
-      "upazila": 182
+      "exact": 71,
+      "locality": 101,
+      "upazila": 198
     },
     "estimatedCasualties": "1.5M+",
     "coverage": "100% of Bangladesh"
@@ -47,6 +49,7 @@ const genocideData = {
         "lat": 21.55527
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "coxs-bazar-rest-house-killing-field",
@@ -63,7 +66,9 @@ const genocideData = {
             "lng": 92.01249
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "coxs-bazar-teknaf-killing-field",
@@ -80,7 +85,9 @@ const genocideData = {
             "lng": 92.294925
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "coxs-bazar-maheshkhali-killing-field",
@@ -97,7 +104,9 @@ const genocideData = {
             "lng": 91.974811
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "coxs-bazar-moddhom-nuniachhara",
@@ -114,7 +123,9 @@ const genocideData = {
             "lng": 92.01249
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -132,6 +143,7 @@ const genocideData = {
         "lat": 24.40109
       },
       "siteCount": 5,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "kishoreganj-baroitola-massacre",
@@ -149,6 +161,8 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0,
           "casualties": 365
         },
         {
@@ -166,7 +180,9 @@ const genocideData = {
             "lng": 90.652629
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kishoreganj-itna-boyra-killing-field",
@@ -183,7 +199,9 @@ const genocideData = {
             "lng": 91.09704
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kishoreganj-sholmara-killing-field",
@@ -200,7 +218,9 @@ const genocideData = {
             "lng": 90.77716
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kishoreganj-panaullahchar-algar",
@@ -217,7 +237,9 @@ const genocideData = {
             "lng": 90.98002
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -235,6 +257,7 @@ const genocideData = {
         "lat": 25.7417
       },
       "siteCount": 16,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "kurigram-kurigram-jail",
@@ -251,7 +274,9 @@ const genocideData = {
             "lng": 89.63296
           },
           "precision": "exact",
-          "category": "torture_and_killing_site"
+          "category": "torture_and_killing_site",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-circuit-house-killing-field",
@@ -268,7 +293,9 @@ const genocideData = {
             "lng": 89.65523
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-hatiar-dagarkuti",
@@ -286,6 +313,8 @@ const genocideData = {
           },
           "precision": "locality",
           "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0,
           "casualties": 697
         },
         {
@@ -303,7 +332,9 @@ const genocideData = {
             "lng": 89.65523
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-riverview-high-school",
@@ -320,7 +351,9 @@ const genocideData = {
             "lng": 89.65523
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-co-office-killing-field",
@@ -337,7 +370,9 @@ const genocideData = {
             "lng": 89.66385
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-judge-court-pond",
@@ -354,7 +389,9 @@ const genocideData = {
             "lng": 89.65523
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-dakbangla-mass-grave",
@@ -371,7 +408,9 @@ const genocideData = {
             "lng": 89.6191
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-mondoler-hat-killing-field",
@@ -388,7 +427,9 @@ const genocideData = {
             "lng": 89.6191
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-char-berubari-killing-field",
@@ -405,7 +446,9 @@ const genocideData = {
             "lng": 89.748188
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-nageshwari-thana-school",
@@ -422,7 +465,9 @@ const genocideData = {
             "lng": 89.68958
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-kodalkathi-killing-field",
@@ -439,7 +484,9 @@ const genocideData = {
             "lng": 89.776012
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-kathalbari-killing-field",
@@ -456,7 +503,9 @@ const genocideData = {
             "lng": 89.588027
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-chilmari-balabari",
@@ -473,7 +522,9 @@ const genocideData = {
             "lng": 89.668087
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-belgacha-killing-field",
@@ -490,7 +541,9 @@ const genocideData = {
             "lng": 89.613556
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kurigram-rajarhat-thatmari",
@@ -507,7 +560,9 @@ const genocideData = {
             "lng": 89.54466
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -525,6 +580,7 @@ const genocideData = {
         "lat": 23.58781
       },
       "siteCount": 9,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "cumilla-mainamati-cantonment-killing-field",
@@ -541,7 +597,9 @@ const genocideData = {
             "lng": 91.119998
           },
           "precision": "exact",
-          "category": "torture_and_killing_site"
+          "category": "torture_and_killing_site",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "cumilla-laksam-cigarette-factory",
@@ -558,7 +616,9 @@ const genocideData = {
             "lng": 91.1283
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "cumilla-beltoli-killing-field",
@@ -575,7 +635,9 @@ const genocideData = {
             "lng": 91.11983
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "cumilla-dhananjoys-khondokar-house",
@@ -592,7 +654,9 @@ const genocideData = {
             "lng": 91.11822
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "cumilla-mudaffarganj-nagaripara",
@@ -609,7 +673,9 @@ const genocideData = {
             "lng": 91.080743
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "cumilla-homna-killing-field",
@@ -626,7 +692,9 @@ const genocideData = {
             "lng": 90.7801
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "cumilla-rasulpur-dishabondor-killing-field",
@@ -643,7 +711,9 @@ const genocideData = {
             "lng": 91.165818
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "cumilla-haratoli-mass-grave",
@@ -660,7 +730,9 @@ const genocideData = {
             "lng": 91.11983
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "cumilla-betiyara-mass-grave",
@@ -677,7 +749,9 @@ const genocideData = {
             "lng": 91.336386
           },
           "precision": "exact",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -695,6 +769,7 @@ const genocideData = {
         "lat": 24.00782
       },
       "siteCount": 7,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "kushtia-police-line-killing-field",
@@ -711,7 +786,9 @@ const genocideData = {
             "lng": 89.06137
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kushtia-roxy-cinema-alley",
@@ -728,7 +805,9 @@ const genocideData = {
             "lng": 89.06137
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kushtia-gorai-river-char",
@@ -745,7 +824,9 @@ const genocideData = {
             "lng": 89.06137
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kushtia-housing-estate-killing-field",
@@ -762,7 +843,9 @@ const genocideData = {
             "lng": 89.136359
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kushtia-station-road-warehouse",
@@ -779,7 +862,9 @@ const genocideData = {
             "lng": 89.06137
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kushtia-mahashashan-killing-field",
@@ -796,7 +881,9 @@ const genocideData = {
             "lng": 89.06137
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "kushtia-jewel-aluminum-factory",
@@ -813,7 +900,9 @@ const genocideData = {
             "lng": 89.06137
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -831,6 +920,7 @@ const genocideData = {
         "lat": 23.24577
       },
       "siteCount": 1,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "khagrachhari-telang-tanga-killing-field",
@@ -847,7 +937,9 @@ const genocideData = {
             "lng": 92.02941
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -865,6 +957,7 @@ const genocideData = {
         "lat": 22.79813
       },
       "siteCount": 15,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "khulna-railway-station-killing-field",
@@ -881,7 +974,9 @@ const genocideData = {
             "lng": 89.5564
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-rail-colony-pond",
@@ -898,7 +993,9 @@ const genocideData = {
             "lng": 89.53413
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-forest-ghat-killing-field",
@@ -915,7 +1012,9 @@ const genocideData = {
             "lng": 89.570418
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-gallamari-killing-field",
@@ -932,7 +1031,9 @@ const genocideData = {
             "lng": 89.541152
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-custom-ghat-killing-field",
@@ -949,7 +1050,9 @@ const genocideData = {
             "lng": 89.53413
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-crescent-jute-mill",
@@ -966,7 +1069,9 @@ const genocideData = {
             "lng": 89.547161
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-kantapur-killing-field",
@@ -983,7 +1088,9 @@ const genocideData = {
             "lng": 89.60782
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-charerhat-killing-field",
@@ -1000,7 +1107,9 @@ const genocideData = {
             "lng": 89.546262
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-platinum-jute-mill",
@@ -1017,7 +1126,9 @@ const genocideData = {
             "lng": 89.548023
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-newsprint-mill",
@@ -1034,7 +1145,9 @@ const genocideData = {
             "lng": 89.53413
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-chuknagar-massacre",
@@ -1052,6 +1165,8 @@ const genocideData = {
           },
           "precision": "exact",
           "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0,
           "casualties": 10000,
           "note": "Considered one of the largest single-day massacres"
         },
@@ -1070,7 +1185,9 @@ const genocideData = {
             "lng": 89.479122
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-azgara-killing-field",
@@ -1087,7 +1204,9 @@ const genocideData = {
             "lng": 89.60782
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-sener-bazar-killing-field",
@@ -1104,7 +1223,9 @@ const genocideData = {
             "lng": 89.569085
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "khulna-paikgacha-killing-field",
@@ -1121,7 +1242,9 @@ const genocideData = {
             "lng": 89.31897
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -1139,6 +1262,7 @@ const genocideData = {
         "lat": 25.30649
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "gaibandha-stadium-killing-field",
@@ -1155,7 +1279,9 @@ const genocideData = {
             "lng": 89.544166
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gaibandha-saghata-sujalpur",
@@ -1172,7 +1298,9 @@ const genocideData = {
             "lng": 89.57392
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gaibandha-kamarjani-killing-field",
@@ -1189,7 +1317,9 @@ const genocideData = {
             "lng": 89.650038
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gaibandha-gobindaganj-katakhali",
@@ -1206,7 +1336,9 @@ const genocideData = {
             "lng": 89.389486
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -1224,6 +1356,7 @@ const genocideData = {
         "lat": 24.10465
       },
       "siteCount": 7,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "gazipur-tongi-killing-field",
@@ -1240,7 +1373,9 @@ const genocideData = {
             "lng": 90.380232
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gazipur-arichpur-killing-field",
@@ -1257,7 +1392,9 @@ const genocideData = {
             "lng": 90.405415
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gazipur-sripur-killing-field",
@@ -1274,7 +1411,9 @@ const genocideData = {
             "lng": 90.4782
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gazipur-isarkandi-mass-grave",
@@ -1291,7 +1430,9 @@ const genocideData = {
             "lng": 90.38188
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gazipur-joydebpur-rajbari",
@@ -1308,7 +1449,9 @@ const genocideData = {
             "lng": 90.424722
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gazipur-kaliganj-killing-field",
@@ -1325,7 +1468,9 @@ const genocideData = {
             "lng": 90.56522
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gazipur-kapasia-killing-field",
@@ -1342,7 +1487,9 @@ const genocideData = {
             "lng": 90.5663
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -1360,6 +1507,7 @@ const genocideData = {
         "lat": 22.99938
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "gopalganj-joy-bangla-pond",
@@ -1376,7 +1524,9 @@ const genocideData = {
             "lng": 89.8165
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gopalganj-bhatiapara-mass-grave",
@@ -1393,7 +1543,9 @@ const genocideData = {
             "lng": 89.710106
           },
           "precision": "locality",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gopalganj-bonbari-killing-field",
@@ -1410,7 +1562,9 @@ const genocideData = {
             "lng": 89.86968
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "gopalganj-kolabari-killing-field",
@@ -1427,7 +1581,9 @@ const genocideData = {
             "lng": 90.00035
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -1445,6 +1601,7 @@ const genocideData = {
         "lat": 22.29865
       },
       "siteCount": 23,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "chattogram-pahartali-killing-field",
@@ -1461,7 +1618,9 @@ const genocideData = {
             "lng": 91.785793
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-ambagan-killing-field",
@@ -1478,7 +1637,9 @@ const genocideData = {
             "lng": 91.799773
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-foys-lake-killing-field",
@@ -1495,7 +1656,9 @@ const genocideData = {
             "lng": 91.787963
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-shershah-colony",
@@ -1512,7 +1675,9 @@ const genocideData = {
             "lng": 91.814252
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-chandgaon-killing-field",
@@ -1529,7 +1694,9 @@ const genocideData = {
             "lng": 91.846789
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-lalkhan-bazar",
@@ -1546,7 +1713,9 @@ const genocideData = {
             "lng": 91.821404
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-halishahar-killing-field",
@@ -1563,7 +1732,9 @@ const genocideData = {
             "lng": 91.782474
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-kalurghat-killing-field",
@@ -1580,7 +1751,9 @@ const genocideData = {
             "lng": 91.8845
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-circuit-house-killing-field",
@@ -1597,7 +1770,9 @@ const genocideData = {
             "lng": 91.824632
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-mirsarai-killing-field",
@@ -1614,7 +1789,9 @@ const genocideData = {
             "lng": 91.53447
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-sitakunda-hill",
@@ -1631,7 +1808,9 @@ const genocideData = {
             "lng": 91.676
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-jhautola-killing-field",
@@ -1648,7 +1827,9 @@ const genocideData = {
             "lng": 91.808155
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-nasirabad-killing-field",
@@ -1665,7 +1846,9 @@ const genocideData = {
             "lng": 91.824192
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-shibnath-hill",
@@ -1682,7 +1865,9 @@ const genocideData = {
             "lng": 91.65866
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-jorarganj-killing-field",
@@ -1699,7 +1884,9 @@ const genocideData = {
             "lng": 91.53447
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-west-hinguli",
@@ -1716,7 +1903,9 @@ const genocideData = {
             "lng": 91.548131
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-dampara-killing-field",
@@ -1733,7 +1922,9 @@ const genocideData = {
             "lng": 91.822839
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-panchlaish-killing-field",
@@ -1750,7 +1941,9 @@ const genocideData = {
             "lng": 91.834356
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-kamantila-killing-field",
@@ -1767,7 +1960,9 @@ const genocideData = {
             "lng": 91.825232
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-borpukurpara-mass-grave",
@@ -1784,7 +1979,9 @@ const genocideData = {
             "lng": 91.94783
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-nathpara-killing-field",
@@ -1801,7 +1998,9 @@ const genocideData = {
             "lng": 91.94783
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-shakpura-killing-field",
@@ -1818,7 +2017,9 @@ const genocideData = {
             "lng": 91.913684
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chattogram-unoshottoor-para",
@@ -1835,7 +2036,9 @@ const genocideData = {
             "lng": 91.92076
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -1853,6 +2056,7 @@ const genocideData = {
         "lat": 23.26635
       },
       "siteCount": 6,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "chandpur-barstation-killing-field",
@@ -1869,7 +2073,9 @@ const genocideData = {
             "lng": 90.642
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chandpur-katakhali-bazar",
@@ -1886,7 +2092,9 @@ const genocideData = {
             "lng": 90.649786
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chandpur-dakbangla-killing-field",
@@ -1903,7 +2111,9 @@ const genocideData = {
             "lng": 90.7548
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chandpur-nasirkot-killing-field",
@@ -1920,7 +2130,9 @@ const genocideData = {
             "lng": 90.781083
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chandpur-meher-rail-station",
@@ -1937,7 +2149,9 @@ const genocideData = {
             "lng": 90.95034
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chandpur-chandrakandi-mass-grave",
@@ -1954,7 +2168,9 @@ const genocideData = {
             "lng": 90.627725
           },
           "precision": "locality",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -1972,6 +2188,7 @@ const genocideData = {
         "lat": 24.72414
       },
       "siteCount": 11,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "chapainababganj-shamshanghat-killing-field",
@@ -1988,7 +2205,9 @@ const genocideData = {
             "lng": 88.24639
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-rehaichar-killing-field",
@@ -2005,7 +2224,9 @@ const genocideData = {
             "lng": 88.257961
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-barogharia-mass-grave",
@@ -2022,7 +2243,9 @@ const genocideData = {
             "lng": 88.253671
           },
           "precision": "exact",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-rohanpur-ab-school",
@@ -2039,7 +2262,9 @@ const genocideData = {
             "lng": 88.3242
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-rohanpur-stationpara",
@@ -2056,7 +2281,9 @@ const genocideData = {
             "lng": 88.319461
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-tikarampur",
@@ -2073,7 +2300,9 @@ const genocideData = {
             "lng": 88.3242
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-jinarpur-mass-grave",
@@ -2090,7 +2319,9 @@ const genocideData = {
             "lng": 88.3242
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-enayetpur-mass-grave",
@@ -2107,7 +2338,9 @@ const genocideData = {
             "lng": 88.399619
           },
           "precision": "locality",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-boalia-mass-grave",
@@ -2124,7 +2357,9 @@ const genocideData = {
             "lng": 88.287981
           },
           "precision": "locality",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-kasimpur-killing-field",
@@ -2141,7 +2376,9 @@ const genocideData = {
             "lng": 88.1583
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chapainababganj-sonamasjid-mass-grave",
@@ -2158,7 +2395,9 @@ const genocideData = {
             "lng": 88.143896
           },
           "precision": "locality",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -2176,6 +2415,7 @@ const genocideData = {
         "lat": 23.65408
       },
       "siteCount": 7,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "chuadanga-alamdanga-killing-field",
@@ -2192,7 +2432,9 @@ const genocideData = {
             "lng": 88.94474
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chuadanga-wapda-guard-quarter",
@@ -2209,7 +2451,9 @@ const genocideData = {
             "lng": 88.94474
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chuadanga-chuadanga-sadar-hospital",
@@ -2226,7 +2470,9 @@ const genocideData = {
             "lng": 88.847362
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chuadanga-south-hospital-para",
@@ -2243,7 +2489,9 @@ const genocideData = {
             "lng": 88.88462
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chuadanga-thana-council-para",
@@ -2260,7 +2508,9 @@ const genocideData = {
             "lng": 88.88462
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chuadanga-natudah-killing-field",
@@ -2277,7 +2527,9 @@ const genocideData = {
             "lng": 88.80023
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "chuadanga-dashmile-killing-field",
@@ -2294,7 +2546,9 @@ const genocideData = {
             "lng": 88.858191
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -2312,6 +2566,7 @@ const genocideData = {
         "lat": 25.09023
       },
       "siteCount": 6,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "joypurhat-pagla-dewan-killing-field",
@@ -2328,7 +2583,9 @@ const genocideData = {
             "lng": 89.04125
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "joypurhat-korai-kadirpur",
@@ -2346,6 +2603,8 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0,
           "casualties": 371
         },
         {
@@ -2363,7 +2622,9 @@ const genocideData = {
             "lng": 89.023636
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "joypurhat-sugar-mill-dome",
@@ -2380,7 +2641,9 @@ const genocideData = {
             "lng": 89.04125
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "joypurhat-akkelpur-killing-field",
@@ -2397,7 +2660,9 @@ const genocideData = {
             "lng": 89.01694
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "joypurhat-panchbibi-killing-field",
@@ -2414,7 +2679,9 @@ const genocideData = {
             "lng": 89.01967
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -2432,6 +2699,7 @@ const genocideData = {
         "lat": 25.08818
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "jamalpur-shamshanghat-killing-field",
@@ -2448,7 +2716,9 @@ const genocideData = {
             "lng": 89.97427
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jamalpur-pti-camp",
@@ -2465,7 +2735,9 @@ const genocideData = {
             "lng": 89.97427
           },
           "precision": "upazila",
-          "category": "torture_and_killing_site"
+          "category": "torture_and_killing_site",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jamalpur-bakshiganj-mass-grave",
@@ -2482,7 +2754,9 @@ const genocideData = {
             "lng": 89.8701
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jamalpur-ashek-mahmud-college",
@@ -2499,7 +2773,9 @@ const genocideData = {
             "lng": 89.935313
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -2517,6 +2793,7 @@ const genocideData = {
         "lat": 22.60726
       },
       "siteCount": 6,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "jhalokati-sugandha-river-killing-field",
@@ -2533,7 +2810,9 @@ const genocideData = {
             "lng": 90.21923
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jhalokati-gabkhan-killing-field",
@@ -2550,7 +2829,9 @@ const genocideData = {
             "lng": 90.132275
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jhalokati-dumuria-killing-field",
@@ -2567,7 +2848,9 @@ const genocideData = {
             "lng": 90.21923
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jhalokati-bhimruli-killing-field",
@@ -2584,7 +2867,9 @@ const genocideData = {
             "lng": 90.163631
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jhalokati-ramanathpur-killing-field",
@@ -2601,7 +2886,9 @@ const genocideData = {
             "lng": 90.21923
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jhalokati-shatibari-killing-field",
@@ -2618,7 +2905,9 @@ const genocideData = {
             "lng": 90.14356
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -2636,6 +2925,7 @@ const genocideData = {
         "lat": 23.54418
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "jhenaidah-cadet-college-killing-field",
@@ -2652,7 +2942,9 @@ const genocideData = {
             "lng": 89.177582
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jhenaidah-kamanna-mass-grave",
@@ -2669,7 +2961,9 @@ const genocideData = {
             "lng": 89.303509
           },
           "precision": "locality",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jhenaidah-kumar-river-bridge",
@@ -2686,7 +2980,9 @@ const genocideData = {
             "lng": 89.25407
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jhenaidah-abaipur-mass-grave",
@@ -2703,7 +2999,9 @@ const genocideData = {
             "lng": 89.25407
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -2721,6 +3019,7 @@ const genocideData = {
         "lat": 24.36563
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "tangail-water-tank-killing-field",
@@ -2737,7 +3036,9 @@ const genocideData = {
             "lng": 89.911682
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "tangail-mirzapur-killing-field",
@@ -2754,7 +3055,9 @@ const genocideData = {
             "lng": 90.09789
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "tangail-bangshahi-river-killing-field",
@@ -2771,7 +3074,9 @@ const genocideData = {
             "lng": 90.09789
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "tangail-nagarpur-killing-field",
@@ -2788,7 +3093,9 @@ const genocideData = {
             "lng": 89.87398
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -2806,6 +3113,7 @@ const genocideData = {
         "lat": 26.0178
       },
       "siteCount": 5,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "thakurgaon-tangon-river-killing-field",
@@ -2822,7 +3130,9 @@ const genocideData = {
             "lng": 88.438077
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "thakurgaon-jagtha-killing-field",
@@ -2839,7 +3149,9 @@ const genocideData = {
             "lng": 88.36175
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "thakurgaon-khunia-dighi",
@@ -2856,7 +3168,9 @@ const genocideData = {
             "lng": 88.249445
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "thakurgaon-deshiapara-killing-field",
@@ -2873,7 +3187,9 @@ const genocideData = {
             "lng": 88.25439
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "thakurgaon-jathibhanga-killing-field",
@@ -2891,6 +3207,8 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0,
           "casualties": 3000,
           "note": "Over 3000 people killed"
         }
@@ -2910,6 +3228,7 @@ const genocideData = {
         "lat": 23.76569
       },
       "siteCount": 17,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "dhaka-rayerbazar-killing-field",
@@ -2927,6 +3246,8 @@ const genocideData = {
           },
           "precision": "exact",
           "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0,
           "note": "Major intellectuals killing field"
         },
         {
@@ -2945,6 +3266,8 @@ const genocideData = {
           },
           "precision": "exact",
           "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0,
           "note": "Torture and execution center"
         },
         {
@@ -2962,7 +3285,9 @@ const genocideData = {
             "lng": 90.370672
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-shialbari-killing-field",
@@ -2979,7 +3304,9 @@ const genocideData = {
             "lng": 90.357906
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-harirampur-killing-field",
@@ -2996,7 +3323,9 @@ const genocideData = {
             "lng": 90.340905
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-jagannath-hall-mass-grave",
@@ -3013,7 +3342,9 @@ const genocideData = {
             "lng": 90.394053
           },
           "precision": "locality",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-rokeya-hall-mass-grave",
@@ -3030,7 +3361,9 @@ const genocideData = {
             "lng": 90.393731
           },
           "precision": "locality",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-ramna-kalibari",
@@ -3048,6 +3381,8 @@ const genocideData = {
           },
           "precision": "exact",
           "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0,
           "note": "Hindu temple destroyed, many killed"
         },
         {
@@ -3065,7 +3400,9 @@ const genocideData = {
             "lng": 90.418357
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-dholpur-depot",
@@ -3082,7 +3419,9 @@ const genocideData = {
             "lng": 90.433494
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-thatari-bazar",
@@ -3099,7 +3438,9 @@ const genocideData = {
             "lng": 90.416369
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-sutrapur-loharpul",
@@ -3116,7 +3457,9 @@ const genocideData = {
             "lng": 90.420292
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-tejgaon-agricultural-institute",
@@ -3133,7 +3476,9 @@ const genocideData = {
             "lng": 90.375502
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-mna-hostel",
@@ -3150,7 +3495,9 @@ const genocideData = {
             "lng": 90.378548
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-jinjira-killing-field",
@@ -3167,7 +3514,9 @@ const genocideData = {
             "lng": 90.395984
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-savar-dairy-farm",
@@ -3184,7 +3533,9 @@ const genocideData = {
             "lng": 90.276602
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dhaka-dhamrai-killing-field",
@@ -3201,7 +3552,9 @@ const genocideData = {
             "lng": 90.21421
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -3219,6 +3572,7 @@ const genocideData = {
         "lat": 25.72171
       },
       "siteCount": 7,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "dinajpur-kutibari-killing-field",
@@ -3235,7 +3589,9 @@ const genocideData = {
             "lng": 88.66269
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dinajpur-railway-kitchen",
@@ -3252,7 +3608,9 @@ const genocideData = {
             "lng": 88.66269
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dinajpur-birol-killing-field",
@@ -3269,7 +3627,9 @@ const genocideData = {
             "lng": 88.54662
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dinajpur-parbatipur-home-signal",
@@ -3286,7 +3646,9 @@ const genocideData = {
             "lng": 88.915503
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dinajpur-chirirbandar-jb-school",
@@ -3303,7 +3665,9 @@ const genocideData = {
             "lng": 88.7762
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dinajpur-setabganj-killing-field",
@@ -3320,7 +3684,9 @@ const genocideData = {
             "lng": 88.459478
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "dinajpur-chararhat-killing-field",
@@ -3337,7 +3703,9 @@ const genocideData = {
             "lng": 89.0777
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -3355,6 +3723,7 @@ const genocideData = {
         "lat": 24.92509
       },
       "siteCount": 7,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "naogaon-pakuria-killing-field",
@@ -3371,7 +3740,9 @@ const genocideData = {
             "lng": 88.68423
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "naogaon-taj-cinema-hall",
@@ -3388,7 +3759,9 @@ const genocideData = {
             "lng": 88.947779
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "naogaon-balihar-killing-field",
@@ -3405,7 +3778,9 @@ const genocideData = {
             "lng": 88.91684
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "naogaon-dogachi-killing-field",
@@ -3422,7 +3797,9 @@ const genocideData = {
             "lng": 88.91684
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "naogaon-ataikula-mass-grave",
@@ -3439,7 +3816,9 @@ const genocideData = {
             "lng": 88.96608
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "naogaon-paharpur-killing-field",
@@ -3456,7 +3835,9 @@ const genocideData = {
             "lng": 88.9712
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "naogaon-hapania-killing-field",
@@ -3473,7 +3854,9 @@ const genocideData = {
             "lng": 88.53097
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -3491,6 +3874,7 @@ const genocideData = {
         "lat": 23.15019
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "narail-dakbangla-killing-field",
@@ -3507,7 +3891,9 @@ const genocideData = {
             "lng": 89.49851
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narail-launch-ghat-killing-field",
@@ -3524,7 +3910,9 @@ const genocideData = {
             "lng": 89.49851
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narail-water-development-board",
@@ -3541,7 +3929,9 @@ const genocideData = {
             "lng": 89.49851
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narail-itna-massacre",
@@ -3559,6 +3949,8 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0,
           "casualties": 39
         }
       ]
@@ -3577,6 +3969,7 @@ const genocideData = {
         "lat": 23.99507
       },
       "siteCount": 6,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "narsingdi-telephone-exchange",
@@ -3593,7 +3986,9 @@ const genocideData = {
             "lng": 90.67366
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narsingdi-panchdona-bridge",
@@ -3610,7 +4005,9 @@ const genocideData = {
             "lng": 90.664826
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narsingdi-khatehara-bridge",
@@ -3627,7 +4024,9 @@ const genocideData = {
             "lng": 90.67366
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narsingdi-putia-killing-field",
@@ -3644,7 +4043,9 @@ const genocideData = {
             "lng": 90.73721
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narsingdi-ghasirdia-killing-field",
@@ -3661,7 +4062,9 @@ const genocideData = {
             "lng": 90.73721
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narsingdi-belabo-killing-field",
@@ -3678,7 +4081,9 @@ const genocideData = {
             "lng": 90.852046
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -3696,6 +4101,7 @@ const genocideData = {
         "lat": 24.35265
       },
       "siteCount": 6,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "natore-phulbagan-killing-field",
@@ -3712,7 +4118,9 @@ const genocideData = {
             "lng": 89.02822
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "natore-chhatni-mass-grave",
@@ -3729,7 +4137,9 @@ const genocideData = {
             "lng": 88.95283
           },
           "precision": "locality",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "natore-gopalpur-sugar-mill",
@@ -3746,7 +4156,9 @@ const genocideData = {
             "lng": 88.965403
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "natore-baura-rail-bridge",
@@ -3763,7 +4175,9 @@ const genocideData = {
             "lng": 88.9565
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "natore-moyna-mass-grave",
@@ -3780,7 +4194,9 @@ const genocideData = {
             "lng": 88.9565
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "natore-dattapara-killing-field",
@@ -3797,7 +4213,9 @@ const genocideData = {
             "lng": 89.031009
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -3815,6 +4233,7 @@ const genocideData = {
         "lat": 23.74063
       },
       "siteCount": 5,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "narayanganj-fatulla-killing-field",
@@ -3831,7 +4250,9 @@ const genocideData = {
             "lng": 90.475788
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narayanganj-shimrail-killing-field",
@@ -3848,7 +4269,9 @@ const genocideData = {
             "lng": 90.510585
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narayanganj-adamjee-killing-field",
@@ -3865,7 +4288,9 @@ const genocideData = {
             "lng": 90.51215
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narayanganj-bandar-ferry-ghat",
@@ -3882,7 +4307,9 @@ const genocideData = {
             "lng": 90.50776
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "narayanganj-boktaboli-massacre",
@@ -3899,7 +4326,9 @@ const genocideData = {
             "lng": 90.49028
           },
           "precision": "upazila",
-          "category": "massacre"
+          "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -3917,6 +4346,7 @@ const genocideData = {
         "lat": 26.01685
       },
       "siteCount": 5,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "nilphamari-saidpur-cantonment",
@@ -3933,7 +4363,9 @@ const genocideData = {
             "lng": 88.912612
           },
           "precision": "exact",
-          "category": "torture_and_killing_site"
+          "category": "torture_and_killing_site",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "nilphamari-saidpur-railway-workshop",
@@ -3950,7 +4382,9 @@ const genocideData = {
             "lng": 88.888
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "nilphamari-balakhana-killing-field",
@@ -3967,7 +4401,9 @@ const genocideData = {
             "lng": 88.89971
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "nilphamari-dimla-killing-field",
@@ -3984,7 +4420,9 @@ const genocideData = {
             "lng": 89.01682
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "nilphamari-jharuar-bil",
@@ -4001,7 +4439,9 @@ const genocideData = {
             "lng": 88.89971
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -4019,6 +4459,7 @@ const genocideData = {
         "lat": 24.96298
       },
       "siteCount": 5,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "netrakona-jaria-killing-field",
@@ -4035,7 +4476,9 @@ const genocideData = {
             "lng": 90.64667
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "netrakona-moktarpara-bridge",
@@ -4052,7 +4495,9 @@ const genocideData = {
             "lng": 90.72652
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "netrakona-birishiri-killing-field",
@@ -4069,7 +4514,9 @@ const genocideData = {
             "lng": 90.674389
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "netrakona-kalmakanda-killing-field",
@@ -4086,7 +4533,9 @@ const genocideData = {
             "lng": 90.88826
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "netrakona-barhatta-killing-field",
@@ -4103,7 +4552,9 @@ const genocideData = {
             "lng": 90.89087
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -4121,6 +4572,7 @@ const genocideData = {
         "lat": 22.83287
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "noakhali-sonapur-killing-field",
@@ -4137,7 +4589,9 @@ const genocideData = {
             "lng": 91.101249
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "noakhali-pti-killing-field",
@@ -4154,7 +4608,9 @@ const genocideData = {
             "lng": 91.06216
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "noakhali-begumganj-technical",
@@ -4171,7 +4627,9 @@ const genocideData = {
             "lng": 91.105306
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "noakhali-kalapol-killing-field",
@@ -4188,7 +4646,9 @@ const genocideData = {
             "lng": 91.12173
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -4206,6 +4666,7 @@ const genocideData = {
         "lat": 26.27837
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "panchagarh-dhakkamara-killing-field",
@@ -4222,7 +4683,9 @@ const genocideData = {
             "lng": 88.549379
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "panchagarh-chapchup-bil",
@@ -4239,7 +4702,9 @@ const genocideData = {
             "lng": 88.55591
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "panchagarh-mirzapur-killing-field",
@@ -4256,7 +4721,9 @@ const genocideData = {
             "lng": 88.449943
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -4274,6 +4741,7 @@ const genocideData = {
         "lat": 22.32985
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "patuakhali-old-jail",
@@ -4290,7 +4758,9 @@ const genocideData = {
             "lng": 90.32277
           },
           "precision": "upazila",
-          "category": "torture_and_killing_site"
+          "category": "torture_and_killing_site",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "patuakhali-wapda-colony",
@@ -4307,7 +4777,9 @@ const genocideData = {
             "lng": 90.32277
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "patuakhali-itabaria-massacre",
@@ -4324,7 +4796,9 @@ const genocideData = {
             "lng": 90.32277
           },
           "precision": "upazila",
-          "category": "massacre"
+          "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "patuakhali-galachipa-killing-field",
@@ -4341,7 +4815,9 @@ const genocideData = {
             "lng": 90.4094
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -4359,6 +4835,7 @@ const genocideData = {
         "lat": 24.07501
       },
       "siteCount": 5,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "pabna-santhia-killing-field",
@@ -4375,7 +4852,9 @@ const genocideData = {
             "lng": 89.54988
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "pabna-ishwardi-killing-field",
@@ -4392,7 +4871,9 @@ const genocideData = {
             "lng": 89.0345
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "pabna-nurpur-killing-field",
@@ -4409,7 +4890,9 @@ const genocideData = {
             "lng": 89.31683
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "pabna-hadol-killing-field",
@@ -4426,7 +4909,9 @@ const genocideData = {
             "lng": 89.44275
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "pabna-nagarbari-ghat",
@@ -4443,7 +4928,9 @@ const genocideData = {
             "lng": 89.64848
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -4460,7 +4947,8 @@ const genocideData = {
         "lng": 90.0227,
         "lat": 22.70954
       },
-      "siteCount": 3,
+      "siteCount": 4,
+      "enrichedCount": 1,
       "sites": [
         {
           "id": "pirojpur-baleshwar-ferry-ghat",
@@ -4477,7 +4965,9 @@ const genocideData = {
             "lng": 89.98312
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "pirojpur-swarupkathi-killing-field",
@@ -4494,7 +4984,9 @@ const genocideData = {
             "lng": 90.10144
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "pirojpur-mathbaria-killing-field",
@@ -4507,11 +4999,41 @@ const genocideData = {
           "upazilaBn": "মঠবাড়ীয়া",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.28759,
-            "lng": 89.95927
+            "lat": 22.345538,
+            "lng": 90.017928
           },
-          "precision": "upazila",
-          "category": "killing_field"
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
+        },
+        {
+          "id": "pirojpur-atghar-kuriana-peyarabagan",
+          "name": "Atghar Kuriana Guava Orchard Killing Field",
+          "nameBn": "আটঘর কুড়িয়ানা পেয়ারাবাগান বধ্যভূমি",
+          "location": "Atghar Kuriana guava orchards, Nesarabad (Swarupkathi)",
+          "locationBn": "আটঘর কুড়িয়ানা পেয়ারাবাগান, নেছারাবাদ (স্বরূপকাঠি)",
+          "adm3Pcode": "BGD.001.006.006",
+          "upazila": "Nesarabad (Swarupkathi)",
+          "upazilaBn": "নেছারাবাদ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.742328,
+            "lng": 90.15821
+          },
+          "precision": "locality",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 483,
+          "casualtiesDisplayBn": "৪৮৩+",
+          "casualtiesDisplayEn": "483+",
+          "date": "1971-06-07",
+          "dateDisplayBn": "৭, ৯ ও ১০ জুন ১৯৭১",
+          "dateDisplayEn": "7, 9 & 10 June 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
         }
       ]
     },
@@ -4529,6 +5051,7 @@ const genocideData = {
         "lat": 23.49555
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "faridpur-stadium-killing-field",
@@ -4545,7 +5068,9 @@ const genocideData = {
             "lng": 89.844167
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "faridpur-alipur-killing-field",
@@ -4562,7 +5087,9 @@ const genocideData = {
             "lng": 89.830481
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "faridpur-nagarkanda-killing-field",
@@ -4579,7 +5106,9 @@ const genocideData = {
             "lng": 89.89021
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "faridpur-bhanga-killing-field",
@@ -4596,7 +5125,9 @@ const genocideData = {
             "lng": 89.98028
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -4614,6 +5145,7 @@ const genocideData = {
         "lat": 22.97828
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "feni-feni-college-killing-field",
@@ -4630,7 +5162,9 @@ const genocideData = {
             "lng": 91.402071
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "feni-daganbhuiyan-killing-field",
@@ -4647,7 +5181,9 @@ const genocideData = {
             "lng": 91.30269
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "feni-silonia-killing-field",
@@ -4664,7 +5200,9 @@ const genocideData = {
             "lng": 91.415342
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "feni-parashuram-killing-field",
@@ -4681,7 +5219,9 @@ const genocideData = {
             "lng": 91.44372
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -4699,6 +5239,7 @@ const genocideData = {
         "lat": 24.83238
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "bogura-aria-bazar",
@@ -4715,7 +5256,9 @@ const genocideData = {
             "lng": 89.400801
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "bogura-railway-station",
@@ -4732,7 +5275,9 @@ const genocideData = {
             "lng": 89.366668
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "bogura-matidali-killing-field",
@@ -4749,7 +5294,9 @@ const genocideData = {
             "lng": 89.356249
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "bogura-sariakandi",
@@ -4766,7 +5313,9 @@ const genocideData = {
             "lng": 89.56891
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -4783,7 +5332,8 @@ const genocideData = {
         "lng": 90.06128,
         "lat": 22.10208
       },
-      "siteCount": 3,
+      "siteCount": 5,
+      "enrichedCount": 3,
       "sites": [
         {
           "id": "barguna-jail-killing-field",
@@ -4800,7 +5350,19 @@ const genocideData = {
             "lng": 90.12646
           },
           "precision": "exact",
-          "category": "torture_and_killing_site"
+          "category": "torture_and_killing_site",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 72,
+          "casualtiesDisplayBn": "৭২–৭৮ জন",
+          "casualtiesDisplayEn": "72–78",
+          "date": "1971-05-29",
+          "dateDisplayBn": "২৯–৩০ মে ১৯৭১",
+          "dateDisplayEn": "29–30 May 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "songramernotebook"
+          ]
         },
         {
           "id": "barguna-patharghata-killing-field",
@@ -4817,7 +5379,9 @@ const genocideData = {
             "lng": 89.96871
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "barguna-betagi-killing-field",
@@ -4834,7 +5398,64 @@ const genocideData = {
             "lng": 90.15984
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
+        },
+        {
+          "id": "barguna-bishkhali-riverbank",
+          "name": "Bishkhali & Khakdon Riverbank Killing Field",
+          "nameBn": "বিষখালী নদীর তীরের বধ্যভূমি",
+          "location": "Bishkhali riverbank, SDO Ghat on Khakdon River & Barguna Old Ferry Ghat",
+          "locationBn": "বিষখালী নদীর তীর, খাকদোন নদীর এসডিও ঘাট ও পুরাতন খেয়াঘাট, বরগুনা",
+          "adm3Pcode": "BGD.001.001.003",
+          "upazila": "Barguna Sadar",
+          "upazilaBn": "বরগুনা সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.0484,
+            "lng": 89.998725
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "বহু নিরস্ত্র বাঙালি ও মুক্তিযোদ্ধা",
+          "casualtiesDisplayEn": "Multiple civilians & freedom fighters",
+          "date": "1971-05-15",
+          "dateDisplayBn": "১৫ মে ১৯৭১",
+          "dateDisplayEn": "15 May 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "barguna-singrabunia-mass-grave",
+          "name": "Singrabunia Mass Grave",
+          "nameBn": "সিংড়াবুনিয়া গণকবর",
+          "location": "Singrabunia village, Nachnapara Union, Patharghata",
+          "locationBn": "সিংড়াবুনিয়া গ্রাম, নাচনাপাড়া ইউনিয়ন, পাথরঘাটা",
+          "adm3Pcode": "BGD.001.001.005",
+          "upazila": "Patharghata",
+          "upazilaBn": "পাথরঘাটা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.174789,
+            "lng": 89.964473
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 7,
+          "casualtiesDisplayBn": "৭ জন",
+          "casualtiesDisplayEn": "7",
+          "date": "1971-10-10",
+          "dateDisplayBn": "১০ অক্টোবর ১৯৭১",
+          "dateDisplayEn": "10 October 1971",
+          "sources": [
+            "songramernotebook"
+          ]
         }
       ]
     },
@@ -4851,7 +5472,8 @@ const genocideData = {
         "lng": 90.4045,
         "lat": 22.83797
       },
-      "siteCount": 4,
+      "siteCount": 21,
+      "enrichedCount": 19,
       "sites": [
         {
           "id": "barishal-wapda-killing-field",
@@ -4868,7 +5490,20 @@ const genocideData = {
             "lng": 90.359439
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualties": 3000,
+          "casualtiesDisplayBn": "প্রায় ৩,০০০ জন",
+          "casualtiesDisplayEn": "~3,000",
+          "date": "1971-04-25",
+          "dateDisplayBn": "২৫ এপ্রিল – ৮ ডিসেম্বর ১৯৭১",
+          "dateDisplayEn": "25 April – 8 December 1971",
+          "sources": [
+            "gyankosh-vol2",
+            "muktijuddho-kosh-vol2",
+            "barishal-field-reports"
+          ]
         },
         {
           "id": "barishal-kirtankhola-killing-field",
@@ -4885,7 +5520,9 @@ const genocideData = {
             "lng": 90.3735
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "barishal-gournadi-killing-field",
@@ -4898,11 +5535,22 @@ const genocideData = {
           "upazilaBn": "গৌরনদী",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.97513,
-            "lng": 90.23097
+            "lat": 22.97338,
+            "lng": 90.221435
           },
-          "precision": "upazila",
-          "category": "killing_field"
+          "precision": "exact",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 1200,
+          "casualtiesDisplayBn": "প্রায় ১,২০০ (গৌরনদীর ৪ বধ্যভূমিতে সম্মিলিত)",
+          "casualtiesDisplayEn": "~1,200 (combined across Gaurnadi's 4 killing fields)",
+          "date": "1971-05",
+          "dateDisplayBn": "মে – ডিসেম্বর ১৯৭১ (বিশেষত ১৪ মে)",
+          "dateDisplayEn": "May – December 1971 (notably 14 May)",
+          "sources": [
+            "barishal-field-reports"
+          ]
         },
         {
           "id": "barishal-agailjhara",
@@ -4919,7 +5567,489 @@ const genocideData = {
             "lng": 90.15879
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
+        },
+        {
+          "id": "barishal-c-and-b-bridge-1",
+          "name": "C&B Bridge No. 1 Killing Field",
+          "nameBn": "সিএন্ডবি ১নং পুল বধ্যভূমি",
+          "location": "Bridge No. 1 over Sagardi Khal on C&B Road, Barishal city",
+          "locationBn": "সাগরদী খালের ওপর সিএন্ডবি ১নং পুল, বরিশাল শহর",
+          "adm3Pcode": "BGD.001.002.011",
+          "upazila": "Barishal City Corporation",
+          "upazilaBn": "বরিশাল সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 22.692675,
+            "lng": 90.354682
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 1,
+          "casualtiesDisplayBn": "অ্যাডভোকেট জিতেন্দ্রলাল দত্তসহ অনেকে",
+          "casualtiesDisplayEn": "Advocate Jitendralal Dutta & many others",
+          "date": "1971-10-15",
+          "dateDisplayBn": "১৫ অক্টোবর ১৯৭১ (ও মুক্তিযুদ্ধজুড়ে)",
+          "dateDisplayEn": "15 October 1971 (and ongoing)",
+          "sources": [
+            "gyankosh-vol10"
+          ]
+        },
+        {
+          "id": "barishal-charbaria-mannan-howladar-bari",
+          "name": "Mannan Howladar Bari Killing Field (Charbaria)",
+          "nameBn": "মন্নান হাওলাদারের বাড়ির বধ্যভূমি (চরবাড়িয়া)",
+          "location": "Taltali, adjacent to Charbaria Govt. Primary & Secondary School, Barishal Sadar",
+          "locationBn": "তালতলী, চরবাড়িয়া সরকারি প্রাথমিক ও মাধ্যমিক বিদ্যালয় সংলগ্ন, বরিশাল সদর",
+          "adm3Pcode": "BGD.001.002.007",
+          "upazila": "Barishal Sadar (Kotwali)",
+          "upazilaBn": "বরিশাল সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.68691,
+            "lng": 90.37793
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 47,
+          "casualtiesDisplayBn": "৪৭ জন",
+          "casualtiesDisplayEn": "47",
+          "date": "1971-04-25",
+          "dateDisplayBn": "২৫ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "25 April 1971",
+          "sources": [
+            "ekattorer-rokktakto-charbaria"
+          ]
+        },
+        {
+          "id": "barishal-charkaua-moslem-mia-bari",
+          "name": "Moslem Mia Bari Killing Field (Charkaua)",
+          "nameBn": "মোসলেম মিয়ার বাড়ি বধ্যভূমি (চরকাউয়া)",
+          "location": "Charkaua Union, Barishal Sadar",
+          "locationBn": "চরকাউয়া ইউনিয়ন, বরিশাল সদর",
+          "adm3Pcode": "BGD.001.002.007",
+          "upazila": "Barishal Sadar (Kotwali)",
+          "upazilaBn": "বরিশাল সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.68691,
+            "lng": 90.37793
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 40,
+          "casualtiesDisplayBn": "৪০ জন",
+          "casualtiesDisplayEn": "40",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "barishal-field-reports"
+          ]
+        },
+        {
+          "id": "barishal-cadet-college-killing-field",
+          "name": "Barishal Cadet College Killing Field",
+          "nameBn": "বরিশাল ক্যাডেট কলেজ বধ্যভূমি",
+          "location": "Barishal Cadet College campus (Sat Mile, Dhaka–Barishal Highway), Babuganj",
+          "locationBn": "বরিশাল ক্যাডেট কলেজ চত্বর (সাত মাইল, ঢাকা-বরিশাল মহাসড়ক), বাবুগঞ্জ",
+          "adm3Pcode": "BGD.001.002.002",
+          "upazila": "Babuganj",
+          "upazilaBn": "বাবুগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.780382,
+            "lng": 90.306189
+          },
+          "precision": "exact",
+          "category": "torture_and_killing_site",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 100,
+          "casualtiesDisplayBn": "শতাধিক",
+          "casualtiesDisplayEn": "100+",
+          "date": "1971-09-05",
+          "dateDisplayBn": "সেপ্টেম্বর ১৯৭১ (বিশেষত ৫ সেপ্টেম্বর)",
+          "dateDisplayEn": "September 1971 (notably 5 September)",
+          "sources": [
+            "gyankosh-vol6",
+            "barishal-field-reports"
+          ]
+        },
+        {
+          "id": "barishal-hatem-peoner-ghatla",
+          "name": "Hatem Peoner Ghatla Killing Field",
+          "nameBn": "হাতেম পিয়নের ঘাটলা বধ্যভূমি",
+          "location": "Canal ghat north of Gaurnadi Govt. College camp, Gaurnadi",
+          "locationBn": "গৌরনদী কলেজ ক্যাম্পের উত্তর পাশে খালের ঘাটলা, গৌরনদী",
+          "adm3Pcode": "BGD.001.002.005",
+          "upazila": "Gaurnadi",
+          "upazilaBn": "গৌরনদী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.97513,
+            "lng": 90.23097
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 200,
+          "casualtiesDisplayBn": "কয়েকশ জন",
+          "casualtiesDisplayEn": "Several hundred",
+          "date": "1971-05",
+          "dateDisplayBn": "মে – ডিসেম্বর ১৯৭১",
+          "dateDisplayEn": "May – December 1971",
+          "sources": [
+            "gyankosh-vol10",
+            "barishal-field-reports"
+          ]
+        },
+        {
+          "id": "barishal-goynaghata-bridge",
+          "name": "Goynaghata Bridge Killing Field",
+          "nameBn": "গয়নাঘাটা ব্রিজ বধ্যভূমি",
+          "location": "Goynaghata Bridge over Goynaghata Khal near Gaurnadi College",
+          "locationBn": "গয়নাঘাটা খালের ওপর গয়নাঘাটা ব্রিজ, গৌরনদী",
+          "adm3Pcode": "BGD.001.002.005",
+          "upazila": "Gaurnadi",
+          "upazilaBn": "গৌরনদী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.97513,
+            "lng": 90.23097
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 200,
+          "casualtiesDisplayBn": "কয়েকশ জন (১৭ জন চিহ্নিত)",
+          "casualtiesDisplayEn": "Several hundred (17 identified)",
+          "date": "1971-04-25",
+          "dateDisplayBn": "২৫ এপ্রিল – ৮ ডিসেম্বর ১৯৭১ (বিশেষত ২১ জুলাই)",
+          "dateDisplayEn": "25 April – 8 December 1971 (notably 21 July)",
+          "sources": [
+            "gyankosh-vol3",
+            "barishal-field-reports"
+          ]
+        },
+        {
+          "id": "barishal-batajor-morar-bhita",
+          "name": "Batajor Morar Bhita Killing Field",
+          "nameBn": "বাটাজোর মরার ভিটা বধ্যভূমি",
+          "location": "Batajor, Gaurnadi",
+          "locationBn": "বাটাজোর, গৌরনদী",
+          "adm3Pcode": "BGD.001.002.005",
+          "upazila": "Gaurnadi",
+          "upazilaBn": "গৌরনদী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.918737,
+            "lng": 90.254251
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "গৌরনদীর ৪ বধ্যভূমিতে সম্মিলিত ~১,২০০",
+          "casualtiesDisplayEn": "Part of ~1,200 across Gaurnadi's 4 killing fields",
+          "date": "1971-05",
+          "dateDisplayBn": "মে – ডিসেম্বর ১৯৭১",
+          "dateDisplayEn": "May – December 1971",
+          "sources": [
+            "barishal-field-reports"
+          ]
+        },
+        {
+          "id": "barishal-rajihar-christianbari-mass-grave",
+          "name": "Rajihar Christianbari Mass Grave",
+          "nameBn": "রাজিহার খ্রিস্টানবাড়ি গণকবর",
+          "location": "Halder Bari, Rajihar, Agailjhara",
+          "locationBn": "হালদার বাড়ি, রাজিহার, আগৈলঝাড়া",
+          "adm3Pcode": "BGD.001.002.001",
+          "upazila": "Agailjhara",
+          "upazilaBn": "আগৈলঝাড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.008136,
+            "lng": 90.160401
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 7,
+          "casualtiesDisplayBn": "৭ জন",
+          "casualtiesDisplayEn": "7",
+          "date": "1971-06-17",
+          "dateDisplayBn": "১৭ জুন ১৯৭১",
+          "dateDisplayEn": "17 June 1971",
+          "sources": [
+            "gyankosh-vol9"
+          ]
+        },
+        {
+          "id": "barishal-ketnar-bil-ketnarkola",
+          "name": "Ketnar Bil & Ketnarkola Mass Graves",
+          "nameBn": "কেতনার বিল ও কেতনারকোলা গণকবর",
+          "location": "Ketnar Bil & Ketnarkola (Rajihar / Chengutia), Agailjhara",
+          "locationBn": "কেতনার বিল ও কেতনারকোলা (রাজিহার / চেংগুটিয়া), আগৈলঝাড়া",
+          "adm3Pcode": "BGD.001.002.001",
+          "upazila": "Agailjhara",
+          "upazilaBn": "আগৈলঝাড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.97185,
+            "lng": 90.15879
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 311,
+          "casualtiesDisplayBn": "৩১১+ (গণকবরে চিহ্নিত) থেকে সহস্রাধিক",
+          "casualtiesDisplayEn": "311+ in documented pits to 1,000+",
+          "date": "1971-05-15",
+          "dateDisplayBn": "১ জ্যৈষ্ঠ ১৩৭৮ (মে ১৯৭১)",
+          "dateDisplayEn": "Mid-May 1971 (1 Jaishtha 1378)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "barishal-kathira-bazar-killing-field",
+          "name": "Kathira Bazar & Church Pond Killing Field",
+          "nameBn": "কাঠিরা বাজার বধ্যভূমি",
+          "location": "Kathira Bazar and pond in front of Kathira church, Agailjhara",
+          "locationBn": "কাঠিরা বাজার ও গির্জার সামনের ডোবা, আগৈলঝাড়া",
+          "adm3Pcode": "BGD.001.002.001",
+          "upazila": "Agailjhara",
+          "upazilaBn": "আগৈলঝাড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.97185,
+            "lng": 90.15879
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 45,
+          "casualtiesDisplayBn": "৪৫–৪৭ জন (কাঠিরা গ্রামে)",
+          "casualtiesDisplayEn": "45–47 (at Kathira)",
+          "date": "1971-05-20",
+          "dateDisplayBn": "২০ মে ১৯৭১",
+          "dateDisplayEn": "20 May 1971",
+          "sources": [
+            "barishal-field-reports",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "barishal-kalaskathi-killing-field",
+          "name": "Kalaskathi Massacre & Killing Field",
+          "nameBn": "কলসকাঠী বধ্যভূমি ও গণহত্যা",
+          "location": "Kalaskathi Bandar, Bakerganj",
+          "locationBn": "কলসকাঠী বন্দর, বাকেরগঞ্জ",
+          "adm3Pcode": "BGD.001.002.003",
+          "upazila": "Bakerganj",
+          "upazilaBn": "বাকেরগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.533843,
+            "lng": 90.351526
+          },
+          "precision": "exact",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 400,
+          "casualtiesDisplayBn": "প্রায় ৪০০ জন",
+          "casualtiesDisplayEn": "~400",
+          "date": "1971-05-28",
+          "dateDisplayBn": "২৮ মে ১৯৭১",
+          "dateDisplayEn": "28 May 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "barishal-bebaj-massacre",
+          "name": "Bebaj Massacre",
+          "nameBn": "বেবাজ গণহত্যা ও বধ্যভূমি",
+          "location": "Bebaj, Bakerganj",
+          "locationBn": "বেবাজ, বাকেরগঞ্জ",
+          "adm3Pcode": "BGD.001.002.003",
+          "upazila": "Bakerganj",
+          "upazilaBn": "বাকেরগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.54032,
+            "lng": 90.33222
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 200,
+          "casualtiesDisplayBn": "২০০+",
+          "casualtiesDisplayEn": "200+",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "barishal-shyampur-killing-field",
+          "name": "Shyampur Killing Field",
+          "nameBn": "শ্যামপুর বধ্যভূমি",
+          "location": "Shyampur, Bakerganj",
+          "locationBn": "শ্যামপুর, বাকেরগঞ্জ",
+          "adm3Pcode": "BGD.001.002.003",
+          "upazila": "Bakerganj",
+          "upazilaBn": "বাকেরগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.54032,
+            "lng": 90.33222
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 30,
+          "casualtiesDisplayBn": "৩০–৪০ জন",
+          "casualtiesDisplayEn": "30–40",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "barishal-muladi-patarchar-beltala",
+          "name": "Patarchar (Mahilgudi) & Beltala Killing Fields",
+          "nameBn": "পাতারচর (মহিলগুদি) ও বেলতলা বধ্যভূমি",
+          "location": "Mahilgudi (Patarchar) and Beltala, Muladi municipal area",
+          "locationBn": "মহিলগুদি (পাতারচর) ও বেলতলা, মুলাদী পৌর এলাকা",
+          "adm3Pcode": "BGD.001.002.009",
+          "upazila": "Muladi",
+          "upazilaBn": "মুলাদী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.91328,
+            "lng": 90.4108
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 70,
+          "casualtiesDisplayBn": "৭০ জন (মহিলগুদি ৫০, বেলতলা ২০)",
+          "casualtiesDisplayEn": "70 (50 at Mahilgudi, 20 at Beltala)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "barishal-field-reports"
+          ]
+        },
+        {
+          "id": "barishal-ujirpur-barakotha-killing-fields",
+          "name": "Barakotha & Khatialpara Killing Fields",
+          "nameBn": "বরাকোটা ও খাটিয়ালপাড়া বধ্যভূমি",
+          "location": "Barakotha Muktijoddha Milan Kendra, Khatialpara, Malikbari & Halder Bari, Ujirpur",
+          "locationBn": "বরাকোটা মুক্তিযোদ্ধা মিলন কেন্দ্র, খাটিয়ালপাড়া, মালিকবাড়ি ও হালদার বাড়ি, উজিরপুর",
+          "adm3Pcode": "BGD.001.002.010",
+          "upazila": "Ujirpur",
+          "upazilaBn": "উজিরপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.82378,
+            "lng": 90.25056
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 91,
+          "casualtiesDisplayBn": "প্রায় ৯১ জন",
+          "casualtiesDisplayEn": "~91",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "barishal-field-reports"
+          ]
+        },
+        {
+          "id": "barishal-banaripara-gava-killing-fields",
+          "name": "Gava & Narerkathi Killing Fields",
+          "nameBn": "গাভা ও নরেরকাঠি বধ্যভূমি",
+          "location": "Dakshin Gava Narerkathi, Gava Bazar, Bilbari, Baoiner Hat & Ramchandrapur Birmahal, Banaripara",
+          "locationBn": "দক্ষিণ গাভা নরেরকাঠি, গাভা বাজার, বিলবাড়ি, বাওইনের হাট ও রামচন্দ্রপুর বীরমহল, বানারীপাড়া",
+          "adm3Pcode": "BGD.001.002.004",
+          "upazila": "Banaripara",
+          "upazilaBn": "বানারীপাড়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.78349,
+            "lng": 90.15941
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 227,
+          "casualtiesDisplayBn": "২২৭+",
+          "casualtiesDisplayEn": "227+",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "barishal-field-reports"
+          ]
+        },
+        {
+          "id": "barishal-mehendiganj-badirpur-pul",
+          "name": "Badirpur Pul, Girls' School Khal & Thana Khal Killing Fields",
+          "nameBn": "বদিরপুর পুল, বালিকা বিদ্যালয় খাল ও থানা খাল বধ্যভূমি",
+          "location": "Badirpur Bridge, Girls' School canal mouth & Thana Khal, Mehendiganj",
+          "locationBn": "বদিরপুর পুল, বালিকা বিদ্যালয় সংলগ্ন খালের মুখ ও থানা খাল, মেহেন্দিগঞ্জ",
+          "adm3Pcode": "BGD.001.002.008",
+          "upazila": "Mehendiganj",
+          "upazilaBn": "মেহেন্দিগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.82326,
+            "lng": 90.5276
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 100,
+          "casualtiesDisplayBn": "শতাধিক (১৯ ডিসেম্বর শত শত নরকঙ্কাল উদ্ধার)",
+          "casualtiesDisplayEn": "Hundreds (hundreds of skeletons recovered 19 Dec 1971)",
+          "date": "1971-05",
+          "dateDisplayBn": "মে – ডিসেম্বর ১৯৭১",
+          "dateDisplayEn": "May – December 1971",
+          "sources": [
+            "barishal-field-reports"
+          ]
         }
       ]
     },
@@ -4936,7 +6066,8 @@ const genocideData = {
         "lng": 89.72955,
         "lat": 22.59345
       },
-      "siteCount": 4,
+      "siteCount": 16,
+      "enrichedCount": 15,
       "sites": [
         {
           "id": "bagerhat-dakra-massacre",
@@ -4954,7 +6085,18 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "massacre",
-          "note": "Thousands killed"
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 646,
+          "casualtiesDisplayBn": "৬৪৬+ (প্রায় ২০০ কালীবাড়ি গণকবরে)",
+          "casualtiesDisplayEn": "646+ (~200 buried at Kalibari)",
+          "date": "1971-05-21",
+          "dateDisplayBn": "২১ মে ১৯৭১",
+          "dateDisplayEn": "21 May 1971",
+          "note": "Thousands killed",
+          "sources": [
+            "sarkar-ekattorer-bagerhat"
+          ]
         },
         {
           "id": "bagerhat-chitalmari-killing-field",
@@ -4971,7 +6113,19 @@ const genocideData = {
             "lng": 89.87858
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 25,
+          "casualtiesDisplayBn": "২৫–৩০ জন (সূত্রভেদে ভিন্নমত)",
+          "casualtiesDisplayEn": "25–30 (disputed across sources)",
+          "date": "1971-05",
+          "dateDisplayBn": "মে ও ২০ জুন ১৯৭১",
+          "dateDisplayEn": "May & 20 June 1971",
+          "sources": [
+            "mia-bagerhater-itihas-v2",
+            "sarkar-ekattorer-bagerhat"
+          ]
         },
         {
           "id": "bagerhat-morelganj-killing-field",
@@ -4984,11 +6138,13 @@ const genocideData = {
           "upazilaBn": "মোড়েলগঞ্জ",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.45165,
-            "lng": 89.85512
+            "lat": 22.443539,
+            "lng": 89.827163
           },
-          "precision": "upazila",
-          "category": "killing_field"
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "bagerhat-kachua-killing-field",
@@ -5005,7 +6161,366 @@ const genocideData = {
             "lng": 89.88024
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 12,
+          "casualtiesDisplayBn": "বহু নিরস্ত্র মানুষ (১২ জন চিহ্নিত)",
+          "casualtiesDisplayEn": "Numerous civilians (12 identified)",
+          "date": "1971-08-27",
+          "dateDisplayBn": "২৭ আগস্ট – ডিসেম্বর ১৯৭১ (বিশেষত ২২ নভেম্বর)",
+          "dateDisplayEn": "27 August – December 1971 (notably 22 November)",
+          "sources": [
+            "gyankosh-vol7",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "bagerhat-hoglabunia-mass-grave",
+          "name": "Hoglabunia Mass Grave",
+          "nameBn": "হোগলাবুনিয়া গণকবর",
+          "location": "Boro Badura village, Hoglabunia Union, Morelganj",
+          "locationBn": "বড় বাদুরা গ্রাম, হোগলাবুনিয়া ইউনিয়ন, মোড়েলগঞ্জ",
+          "adm3Pcode": "BGD.004.001.007",
+          "upazila": "Morelganj",
+          "upazilaBn": "মোড়েলগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.45165,
+            "lng": 89.85512
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 8,
+          "casualtiesDisplayBn": "৮ জন",
+          "casualtiesDisplayEn": "8",
+          "date": "1971-07",
+          "dateDisplayBn": "জুলাই ১৯৭১ (প্রথম দিকে)",
+          "dateDisplayEn": "Early July 1971",
+          "sources": [
+            "gyankosh-vol10"
+          ]
+        },
+        {
+          "id": "bagerhat-mongla-harbour-jetty",
+          "name": "Harbour Jetty (Ismail's Jetty) Killing Field",
+          "nameBn": "হারবার জেটি (ইসমাইলের জেটি) বধ্যভূমি",
+          "location": "Signal Tower area near Naval Gate, east bank of Pashur River, Mongla Port",
+          "locationBn": "নৌবাহিনী গেট সংলগ্ন সিগনাল টাওয়ার এলাকা, পশুর নদীর পূর্বতীর, মংলা বন্দর",
+          "adm3Pcode": "BGD.004.001.006",
+          "upazila": "Mongla",
+          "upazilaBn": "মোংলা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.46792,
+            "lng": 89.60401
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 1000,
+          "casualtiesDisplayBn": "কয়েক হাজার (প্রত্যক্ষদর্শী মতে)",
+          "casualtiesDisplayEn": "Several thousand (per survivor account)",
+          "date": "1971-04-25",
+          "dateDisplayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (বিশেষত ২৫ এপ্রিল ও ৩০ অক্টোবর)",
+          "dateDisplayEn": "April – December 1971 (notably 25 April & 30 October)",
+          "sources": [
+            "gyankosh-vol10",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "bagerhat-mongla-bagerhat-jetty",
+          "name": "Bagerhat Jetty Killing Field",
+          "nameBn": "বাগেরহাট জেটি বধ্যভূমি",
+          "location": "Madrasa Road, Mongla Port Pourashava (opposite Bangladesh Krishi Bank)",
+          "locationBn": "মাদ্রাসা রোড, মংলা বন্দর পৌরসভা (বাংলাদেশ কৃষি ব্যাংকের সামনে)",
+          "adm3Pcode": "BGD.004.001.006",
+          "upazila": "Mongla",
+          "upazilaBn": "মোংলা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.46792,
+            "lng": 89.60401
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 100,
+          "casualtiesDisplayBn": "প্রায় ১০০ জন",
+          "casualtiesDisplayEn": "~100",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "gyankosh-vol6"
+          ]
+        },
+        {
+          "id": "bagerhat-chulkathi-killing-field",
+          "name": "Chulkathi Bazar Killing Field",
+          "nameBn": "চুলকাঠি বাজার বধ্যভূমি",
+          "location": "Chulkathi Bazar wooden bridge, Bagerhat Sadar",
+          "locationBn": "চুলকাঠি বাজার কাঠের ব্রিজ, বাগেরহাট সদর",
+          "adm3Pcode": "BGD.004.001.001",
+          "upazila": "Bagerhat Sadar",
+          "upazilaBn": "বাগেরহাট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.690896,
+            "lng": 89.649261
+          },
+          "precision": "exact",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 11,
+          "casualtiesDisplayBn": "১১+ জন (চিহ্নিত ১১ জন)",
+          "casualtiesDisplayEn": "11+ (11 identified)",
+          "date": "1971-10-14",
+          "dateDisplayBn": "১৪ অক্টোবর ১৯৭১ (ও অক্টোবরজুড়ে)",
+          "dateDisplayEn": "14 October 1971 (and throughout October)",
+          "sources": [
+            "gyankosh-vol3"
+          ]
+        },
+        {
+          "id": "bagerhat-rampal-dakbangla-ghat",
+          "name": "Rampal Dakbangla Ghat Killing Field",
+          "nameBn": "রামপাল ডাকবাংলো ঘাট বধ্যভূমি",
+          "location": "River ghat in front of Rampal Upazila Dakbangla",
+          "locationBn": "রামপাল উপজেলা সদরের ডাকবাংলোর সামনের নদীর ঘাট",
+          "adm3Pcode": "BGD.004.001.008",
+          "upazila": "Rampal",
+          "upazilaBn": "রামপাল",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.58127,
+            "lng": 89.6723
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 5,
+          "casualtiesDisplayBn": "বহু মানুষ (১৫ অক্টোবর ৫ জন চিহ্নিত)",
+          "casualtiesDisplayEn": "Numerous victims (5 named on 15 October)",
+          "date": "1971-10-15",
+          "dateDisplayBn": "১৫ অক্টোবর ১৯৭১ (ও মুক্তিযুদ্ধজুড়ে)",
+          "dateDisplayEn": "15 October 1971 (and ongoing)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "regional-history-bd"
+          ]
+        },
+        {
+          "id": "bagerhat-mansa-bahirdia-killing-field",
+          "name": "Mansa-Bahirdia Massacre & Killing Field",
+          "nameBn": "মানসা গণহত্যা ও বধ্যভূমি",
+          "location": "Bahirdia-Mansa Union Parishad compound, Fakirhat",
+          "locationBn": "৫নং বাহিরদিয়া-মানসা ইউনিয়ন পরিষদ চত্বর, ফকিরহাট",
+          "adm3Pcode": "BGD.004.001.003",
+          "upazila": "Fakirhat",
+          "upazilaBn": "ফকিরহাট",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.794257,
+            "lng": 89.673533
+          },
+          "precision": "exact",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 9,
+          "casualtiesDisplayBn": "৯ জন (৭ জন স্কুলশিক্ষকসহ)",
+          "casualtiesDisplayEn": "9 (including 7 schoolteachers)",
+          "date": "1971-08-25",
+          "dateDisplayBn": "২৫ আগস্ট ১৯৭১",
+          "dateDisplayEn": "25 August 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "bagerhat-maghia-killing-field",
+          "name": "Maghia Killing Field",
+          "nameBn": "মঘিয়া বধ্যভূমি ও গণহত্যা",
+          "location": "Canal bank at Maghia village (3 km NW of Kachua)",
+          "locationBn": "মঘিয়া গ্রামের খালপাড় (কচুয়া থেকে ৩ কিমি উত্তর-পশ্চিমে)",
+          "adm3Pcode": "BGD.004.001.004",
+          "upazila": "Kachua",
+          "upazilaBn": "কচুয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.676669,
+            "lng": 89.915671
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 15,
+          "casualtiesDisplayBn": "১৫–৩০ জন",
+          "casualtiesDisplayEn": "15–30",
+          "date": "1971-10-15",
+          "dateDisplayBn": "১৫ অক্টোবর ১৯৭১ (২৮ আশ্বিন ১৩৭৮)",
+          "dateDisplayEn": "15 October 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "sarkar-ekattorer-bagerhat"
+          ]
+        },
+        {
+          "id": "bagerhat-sadar-dakbangla-daratana",
+          "name": "Bagerhat Dakbangla & Daratana Ghat Killing Fields",
+          "nameBn": "বাগেরহাট ডাকবাংলো ও দড়াটানা ঘাট বধ্যভূমি",
+          "location": "Bagerhat Dakbangla Ghat, Rasik Pramanik Building, Mozam Doctor's Chamber Ghat & WAPDA Rest House",
+          "locationBn": "বাগেরহাট ডাকবাংলো ঘাট, রসিক প্রামাণিকের ভবন, মোজাম ডাক্তারের ঘাট ও ওয়াপদা রেস্ট হাউস",
+          "adm3Pcode": "BGD.004.001.001",
+          "upazila": "Bagerhat Sadar",
+          "upazilaBn": "বাগেরহাট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.68234,
+            "lng": 89.77681
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 50,
+          "casualtiesDisplayBn": "৫০+ (২৪ এপ্রিল) ও অসংখ্য পরবর্তী হত্যাকাণ্ড",
+          "casualtiesDisplayEn": "50+ on 24 April plus numerous ongoing executions",
+          "date": "1971-04-24",
+          "dateDisplayBn": "২৪ এপ্রিল – ১৭ ডিসেম্বর ১৯৭১",
+          "dateDisplayEn": "24 April – 17 December 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "bagerhat-depara-killing-field",
+          "name": "Depara Killing Field",
+          "nameBn": "দেপাড়া বধ্যভূমি",
+          "location": "Depara, Gotapara Union, Bagerhat Sadar",
+          "locationBn": "দেপাড়া, গোটাপাড়া ইউনিয়ন, বাগেরহাট সদর",
+          "adm3Pcode": "BGD.004.001.001",
+          "upazila": "Bagerhat Sadar",
+          "upazilaBn": "বাগেরহাট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.684062,
+            "lng": 89.779616
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualtiesDisplayBn": "অনির্ধারিত",
+          "casualtiesDisplayEn": "Unspecified",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "daily-sangbad-1993-12-13"
+          ]
+        },
+        {
+          "id": "bagerhat-kandapara-bazar-killing-field",
+          "name": "Kandapara Bazar Killing Field",
+          "nameBn": "কান্দাপাড়া বাজার বধ্যভূমি",
+          "location": "Kandapara Bazar on Bagerhat–Chitalmari road, Kachua",
+          "locationBn": "কান্দাপাড়া বাজার, বাগেরহাট-চিতলমারী সড়ক, কচুয়া",
+          "adm3Pcode": "BGD.004.001.004",
+          "upazila": "Kachua",
+          "upazilaBn": "কচুয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.64994,
+            "lng": 89.88024
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 5,
+          "casualties": 19,
+          "casualtiesDisplayBn": "১৯–২৫ জন",
+          "casualtiesDisplayEn": "19–25",
+          "date": "1971-06-18",
+          "dateDisplayBn": "১৮ জুন ১৯৭১",
+          "dateDisplayEn": "18 June 1971",
+          "sources": [
+            "mia-bagerhater-itihas-v2",
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddhe-kachua-1999",
+            "sarkar-ekattorer-bagerhat"
+          ]
+        },
+        {
+          "id": "bagerhat-bogi-massacre",
+          "name": "Bogi Massacre",
+          "nameBn": "বগী গণহত্যা",
+          "location": "Near Bogi Port and Gabtala Sluicegate, Sharankhola",
+          "locationBn": "বগী বন্দর ও গাবতলা স্লুইসগেট সংলগ্ন এলাকা, শরণখোলা",
+          "adm3Pcode": "BGD.004.001.009",
+          "upazila": "Sharankhola",
+          "upazilaBn": "শরণখোলা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.223306,
+            "lng": 89.830017
+          },
+          "precision": "locality",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 5,
+          "casualtiesDisplayBn": "৫ জন",
+          "casualtiesDisplayEn": "5",
+          "date": "1971-10-21",
+          "dateDisplayBn": "২১ অক্টোবর ১৯৭১",
+          "dateDisplayEn": "21 October 1971",
+          "sources": [
+            "sarkar-ekattorer-bagerhat"
+          ]
+        },
+        {
+          "id": "bagerhat-shakharikathi-massacre",
+          "name": "Shakharikathi Massacre & Mass Grave",
+          "nameBn": "শাখারীকাঠি গণহত্যা ও গণকবর",
+          "location": "Shakharikathi Hat & Bishkhali canal bank (Ramchandrapur), Kachua",
+          "locationBn": "শাখারীকাঠি হাট ও বিষখালী খালপাড় (রামচন্দ্রপুর), কচুয়া",
+          "adm3Pcode": "BGD.004.001.004",
+          "upazila": "Kachua",
+          "upazilaBn": "কচুয়া",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 22.64994,
+            "lng": 89.88024
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualties": 42,
+          "casualtiesDisplayBn": "৪২+ (৮২ জনকে বেঁধে গুলি করা হয়)",
+          "casualtiesDisplayEn": "42+ buried (82 bound and fired upon)",
+          "date": "1971-11-05",
+          "dateDisplayBn": "৫ নভেম্বর ১৯৭১",
+          "dateDisplayEn": "5 November 1971",
+          "sources": [
+            "mia-bagerhater-itihas-v2",
+            "biswas-2000",
+            "hasan-2001",
+            "sarkar-ekattorer-bagerhat"
+          ]
         }
       ]
     },
@@ -5023,6 +6538,7 @@ const genocideData = {
         "lat": 21.68666
       },
       "siteCount": 1,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "bandarban-ruma-and-rowangchhari",
@@ -5039,7 +6555,9 @@ const genocideData = {
             "lng": 92.33824
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5057,6 +6575,7 @@ const genocideData = {
         "lat": 23.95697
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "brahmanbaria-kurulia-khal",
@@ -5073,7 +6592,9 @@ const genocideData = {
             "lng": 91.1272
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "brahmanbaria-poirtola-killing-field",
@@ -5090,7 +6611,9 @@ const genocideData = {
             "lng": 91.1272
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "brahmanbaria-ashuganj-killing-field",
@@ -5107,7 +6630,9 @@ const genocideData = {
             "lng": 91.01031
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "brahmanbaria-akhaura-killing-field",
@@ -5124,7 +6649,9 @@ const genocideData = {
             "lng": 91.197719
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5142,6 +6669,7 @@ const genocideData = {
         "lat": 22.50779
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "bhola-wapda-colony",
@@ -5158,7 +6686,9 @@ const genocideData = {
             "lng": 90.63497
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "bhola-ferry-ghat-killing-field",
@@ -5175,7 +6705,9 @@ const genocideData = {
             "lng": 90.646567
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "bhola-borhanuddin",
@@ -5192,7 +6724,9 @@ const genocideData = {
             "lng": 90.72933
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5210,6 +6744,7 @@ const genocideData = {
         "lat": 24.6693
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "mymensingh-agricultural-university",
@@ -5226,7 +6761,9 @@ const genocideData = {
             "lng": 90.43032
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "mymensingh-shambhuganj-killing-field",
@@ -5243,7 +6780,9 @@ const genocideData = {
             "lng": 90.449804
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "mymensingh-muktagacha",
@@ -5260,7 +6799,9 @@ const genocideData = {
             "lng": 90.25837
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "mymensingh-nandail",
@@ -5277,7 +6818,9 @@ const genocideData = {
             "lng": 90.68667
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5295,6 +6838,7 @@ const genocideData = {
         "lat": 23.40851
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "magura-pti-killing-field",
@@ -5311,7 +6855,9 @@ const genocideData = {
             "lng": 89.39868
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "magura-nabaganga-river",
@@ -5328,7 +6874,9 @@ const genocideData = {
             "lng": 89.379539
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "magura-sripur-killing-field",
@@ -5345,7 +6893,9 @@ const genocideData = {
             "lng": 89.39586
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5363,6 +6913,7 @@ const genocideData = {
         "lat": 23.21762
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "madaripur-ar-howladar-jute-mill",
@@ -5379,7 +6930,9 @@ const genocideData = {
             "lng": 90.19646
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "madaripur-shakuni-lake",
@@ -5396,7 +6949,9 @@ const genocideData = {
             "lng": 90.19646
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "madaripur-sendia-massacre",
@@ -5413,7 +6968,9 @@ const genocideData = {
             "lng": 90.04741
           },
           "precision": "upazila",
-          "category": "massacre"
+          "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5431,6 +6988,7 @@ const genocideData = {
         "lat": 23.83737
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "manikganj-saturia-killing-field",
@@ -5447,7 +7005,9 @@ const genocideData = {
             "lng": 90.03719
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "manikganj-tara-ghat-killing-field",
@@ -5464,7 +7024,9 @@ const genocideData = {
             "lng": 89.959922
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "manikganj-pti-killing-field",
@@ -5481,7 +7043,9 @@ const genocideData = {
             "lng": 89.998188
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "manikganj-barangail-killing-field",
@@ -5498,7 +7062,9 @@ const genocideData = {
             "lng": 89.87204
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5516,6 +7082,7 @@ const genocideData = {
         "lat": 23.54556
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "munshiganj-keoar-killing-field",
@@ -5532,7 +7099,9 @@ const genocideData = {
             "lng": 90.52253
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "munshiganj-bhoberchar-killing-field",
@@ -5549,7 +7118,9 @@ const genocideData = {
             "lng": 90.655576
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "munshiganj-c-b-ghat",
@@ -5566,7 +7137,9 @@ const genocideData = {
             "lng": 90.65238
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5584,6 +7157,7 @@ const genocideData = {
         "lat": 23.7753
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "meherpur-meherpur-college",
@@ -5600,7 +7174,9 @@ const genocideData = {
             "lng": 88.64248
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "meherpur-wapda-mor",
@@ -5617,7 +7193,9 @@ const genocideData = {
             "lng": 88.636752
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "meherpur-bhatpara-nilkuthi",
@@ -5634,7 +7212,9 @@ const genocideData = {
             "lng": 88.702015
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5652,6 +7232,7 @@ const genocideData = {
         "lat": 24.4337
       },
       "siteCount": 5,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "moulvibazar-shamshernagar-killing-field",
@@ -5668,7 +7249,9 @@ const genocideData = {
             "lng": 91.912727
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "moulvibazar-panchgaon-massacre",
@@ -5686,6 +7269,8 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0,
           "casualties": 59
         },
         {
@@ -5703,7 +7288,9 @@ const genocideData = {
             "lng": 91.729747
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "moulvibazar-dhorkapon-killing-field",
@@ -5720,7 +7307,9 @@ const genocideData = {
             "lng": 92.03407
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "moulvibazar-juri-killing-field",
@@ -5737,7 +7326,9 @@ const genocideData = {
             "lng": 92.11877
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5755,6 +7346,7 @@ const genocideData = {
         "lat": 23.10403
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "jashore-shankarpur-killing-field",
@@ -5771,7 +7363,9 @@ const genocideData = {
             "lng": 89.19723
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jashore-jhikargachha-killing-field",
@@ -5788,7 +7382,9 @@ const genocideData = {
             "lng": 89.10072
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jashore-sharsha-and-benapole",
@@ -5805,7 +7401,9 @@ const genocideData = {
             "lng": 88.968486
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "jashore-chaugachha-killing-field",
@@ -5822,7 +7420,9 @@ const genocideData = {
             "lng": 89.0219
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5840,6 +7440,7 @@ const genocideData = {
         "lat": 25.67287
       },
       "siteCount": 6,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "rangpur-town-hall-killing-field",
@@ -5856,7 +7457,9 @@ const genocideData = {
             "lng": 89.251015
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rangpur-nisbetganj-killing-field",
@@ -5873,7 +7476,9 @@ const genocideData = {
             "lng": 89.23951
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rangpur-domdoma-killing-field",
@@ -5890,7 +7495,9 @@ const genocideData = {
             "lng": 89.273717
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rangpur-dokhiganj-crematorium",
@@ -5907,7 +7514,9 @@ const genocideData = {
             "lng": 89.23951
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rangpur-sahebganj-killing-field",
@@ -5924,7 +7533,9 @@ const genocideData = {
             "lng": 89.23951
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rangpur-lahirirhat-killing-field",
@@ -5941,7 +7552,9 @@ const genocideData = {
             "lng": 89.1421
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -5959,6 +7572,7 @@ const genocideData = {
         "lat": 22.77195
       },
       "siteCount": 2,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "rangamati-manikchhari-killing-field",
@@ -5975,7 +7589,9 @@ const genocideData = {
             "lng": 92.22668
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rangamati-notun-court-killing-field",
@@ -5992,7 +7608,9 @@ const genocideData = {
             "lng": 92.22668
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6010,6 +7628,7 @@ const genocideData = {
         "lat": 23.70748
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "rajbari-goalanda-killing-field",
@@ -6026,7 +7645,9 @@ const genocideData = {
             "lng": 89.75893
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rajbari-locoshed-killing-field",
@@ -6043,7 +7664,9 @@ const genocideData = {
             "lng": 89.65454
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rajbari-bhandaria-killing-field",
@@ -6060,7 +7683,9 @@ const genocideData = {
             "lng": 89.65454
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6078,6 +7703,7 @@ const genocideData = {
         "lat": 24.47268
       },
       "siteCount": 5,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "rajshahi-joha-hall-killing-field",
@@ -6094,7 +7720,9 @@ const genocideData = {
             "lng": 88.644444
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rajshahi-bablabon-killing-field",
@@ -6111,7 +7739,9 @@ const genocideData = {
             "lng": 88.62258
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rajshahi-upashahar-killing-field",
@@ -6128,7 +7758,9 @@ const genocideData = {
             "lng": 88.598535
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rajshahi-gogonbaria",
@@ -6145,7 +7777,9 @@ const genocideData = {
             "lng": 88.61429
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "rajshahi-raninagar-killing-field",
@@ -6162,7 +7796,9 @@ const genocideData = {
             "lng": 88.619256
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6180,6 +7816,7 @@ const genocideData = {
         "lat": 22.91324
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "lakshmipur-madam-bridge-killing-field",
@@ -6196,7 +7833,9 @@ const genocideData = {
             "lng": 90.838198
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "lakshmipur-bashabari-killing-field",
@@ -6213,7 +7852,9 @@ const genocideData = {
             "lng": 90.85882
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "lakshmipur-piarapur-bridge",
@@ -6230,7 +7871,9 @@ const genocideData = {
             "lng": 90.76807
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6248,6 +7891,7 @@ const genocideData = {
         "lat": 25.91673
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "lalmonirhat-railway-killing-field",
@@ -6264,7 +7908,9 @@ const genocideData = {
             "lng": 89.444672
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "lalmonirhat-tista-bridge-killing-field",
@@ -6281,7 +7927,9 @@ const genocideData = {
             "lng": 89.44579
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "lalmonirhat-borokhata-killing-field",
@@ -6298,7 +7946,9 @@ const genocideData = {
             "lng": 89.110778
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6316,6 +7966,7 @@ const genocideData = {
         "lat": 23.2665
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "shariatpur-mazar-killing-field",
@@ -6332,7 +7983,9 @@ const genocideData = {
             "lng": 90.3333
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "shariatpur-bhedarganj-killing-field",
@@ -6349,7 +8002,9 @@ const genocideData = {
             "lng": 90.44541
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "shariatpur-monohor-bazar",
@@ -6366,7 +8021,9 @@ const genocideData = {
             "lng": 90.3333
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6384,6 +8041,7 @@ const genocideData = {
         "lat": 25.07224
       },
       "siteCount": 3,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "sherpur-sohagpur-massacre",
@@ -6400,7 +8058,9 @@ const genocideData = {
             "lng": 90.1943
           },
           "precision": "upazila",
-          "category": "massacre"
+          "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sherpur-surjodi-killing-field",
@@ -6417,7 +8077,9 @@ const genocideData = {
             "lng": 90.04697
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sherpur-ahmednagar-killing-field",
@@ -6434,7 +8096,9 @@ const genocideData = {
             "lng": 90.06709
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6452,6 +8116,7 @@ const genocideData = {
         "lat": 22.6465
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "satkhira-jhaudanga-killing-field",
@@ -6468,7 +8133,9 @@ const genocideData = {
             "lng": 89.064617
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "satkhira-bokchora-killing-field",
@@ -6485,7 +8152,9 @@ const genocideData = {
             "lng": 89.02277
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "satkhira-bankal-killing-field",
@@ -6502,7 +8171,9 @@ const genocideData = {
             "lng": 89.05171
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "satkhira-ashashuni-killing-field",
@@ -6519,7 +8190,9 @@ const genocideData = {
             "lng": 89.17652
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6537,6 +8210,7 @@ const genocideData = {
         "lat": 24.37711
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "sirajganj-baghabari-killing-field",
@@ -6553,7 +8227,9 @@ const genocideData = {
             "lng": 89.588199
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sirajganj-china-bandh-killing-field",
@@ -6570,7 +8246,9 @@ const genocideData = {
             "lng": 89.70003
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sirajganj-barakandi-killing-field",
@@ -6587,7 +8265,9 @@ const genocideData = {
             "lng": 89.56968
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sirajganj-ismailpur-killing-field",
@@ -6604,7 +8284,9 @@ const genocideData = {
             "lng": 89.37045
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6622,6 +8304,7 @@ const genocideData = {
         "lat": 24.94602
       },
       "siteCount": 5,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "sylhet-cadet-college-killing-field",
@@ -6638,7 +8321,9 @@ const genocideData = {
             "lng": 91.871091
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sylhet-mc-college-killing-field",
@@ -6655,7 +8340,9 @@ const genocideData = {
             "lng": 91.897495
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sylhet-khadimnagar-killing-field",
@@ -6672,7 +8359,9 @@ const genocideData = {
             "lng": 91.86144
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sylhet-malnicharra-tea-garden",
@@ -6689,7 +8378,9 @@ const genocideData = {
             "lng": 91.866667
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sylhet-lakkatura-tea-garden",
@@ -6706,7 +8397,9 @@ const genocideData = {
             "lng": 91.874167
           },
           "precision": "exact",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6724,6 +8417,7 @@ const genocideData = {
         "lat": 24.92523
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "sunamganj-dolura-mass-grave",
@@ -6740,7 +8434,9 @@ const genocideData = {
             "lng": 91.36866
           },
           "precision": "upazila",
-          "category": "mass_grave"
+          "category": "mass_grave",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sunamganj-pti-killing-field",
@@ -6757,7 +8453,9 @@ const genocideData = {
             "lng": 91.36866
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sunamganj-chhatak-cement-factory",
@@ -6774,7 +8472,9 @@ const genocideData = {
             "lng": 91.642648
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "sunamganj-raniganj-massacre",
@@ -6791,7 +8491,9 @@ const genocideData = {
             "lng": 91.55702
           },
           "precision": "upazila",
-          "category": "massacre"
+          "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     },
@@ -6809,6 +8511,7 @@ const genocideData = {
         "lat": 24.4673
       },
       "siteCount": 4,
+      "enrichedCount": 0,
       "sites": [
         {
           "id": "habiganj-chunarughat-killing-field",
@@ -6825,7 +8528,9 @@ const genocideData = {
             "lng": 91.52024
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "habiganj-teliapara-killing-field",
@@ -6842,7 +8547,9 @@ const genocideData = {
             "lng": 91.366041
           },
           "precision": "locality",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "habiganj-foyzabad-hill",
@@ -6859,7 +8566,9 @@ const genocideData = {
             "lng": 91.53863
           },
           "precision": "upazila",
-          "category": "killing_field"
+          "category": "killing_field",
+          "hasDetails": false,
+          "citationCount": 0
         },
         {
           "id": "habiganj-krishnapur-massacre",
@@ -6876,7 +8585,9 @@ const genocideData = {
             "lng": 91.25069
           },
           "precision": "upazila",
-          "category": "massacre"
+          "category": "massacre",
+          "hasDetails": false,
+          "citationCount": 0
         }
       ]
     }

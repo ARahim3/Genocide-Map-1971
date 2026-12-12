@@ -1,0 +1,746 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.001",
+    "district": "Bagerhat",
+    "districtBn": "বাগেরহাট",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "bagerhat-dakra-massacre": {
+      "summaryBn": "১৯৭১ সালের ২১ মে (৬ জ্যৈষ্ঠ ১৩৭৮) দুপুর ১টা থেকে ৩টা পর্যন্ত বাগেরহাটের রাজাকার কমান্ডার রজ্জব আলী ফকিরের বাহিনী রামপাল উপজেলার পেড়িখালী ইউনিয়নের ডাকরা গ্রামে ভয়াবহ গণহত্যা চালায়। ভারতে আশ্রয়ের উদ্দেশ্যে মংলা নদী, মাদারতলা নদী ও কুমারখালী খালের তীরে শতাধিক নৌকায় ও ডাকরা কালীবাড়িতে জড়ো হওয়া অসংখ্য হিন্দু পরিবারকে গুলি ও জবাই করে হত্যা করা হয়। পেড়িখালী ইউপি চেয়ারম্যান শেখ নজরুল ইসলামের মতে কমপক্ষে ৬৪৬ জন শহীদ হন এবং পরদিন প্রায় দুইশ লাশ কালীবাড়ি চত্বরে মাটিচাপা দেওয়া হয়, যা পরবর্তীকালে মংলা নদীর ভাঙনে বিলীন হয়ে গেছে।",
+      "summaryEn": "On 21 May 1971 between 1:00 and 3:00 PM, Razakar commander Rajjab Ali Fakir's militia carried out a massive massacre in Dakra village (Perikhali Union, Rampal). Hundreds of displaced Hindu families gathered in boats along the Mongla River, Madartala River, and Kumarkhali Khal and at the Dakra Kalibari temple were shot and slaughtered. Former UP Chairman Sheikh Nazrul Islam estimated at least 646 killed; around 200 bodies buried at the Kalibari compound were later lost to Mongla River erosion.",
+      "date": {
+        "iso": "1971-05-21",
+        "displayBn": "২১ মে ১৯৭১",
+        "displayEn": "21 May 1971"
+      },
+      "casualties": {
+        "min": 646,
+        "max": null,
+        "displayBn": "৬৪৬+ (প্রায় ২০০ কালীবাড়ি গণকবরে)",
+        "displayEn": "646+ (~200 buried at Kalibari)",
+        "perSource": [
+          {
+            "sourceId": "sarkar-ekattorer-bagerhat",
+            "estimate": "646+ (UP Chairman Sheikh Nazrul Islam); ~200 buried at Kalibari compound",
+            "note": "Many additional bodies drifted down the Mongla and Madartala rivers"
+          }
+        ]
+      },
+      "perpetrators": ["Razakar Bahini (Commander Rajjab Ali Fakir, Akij Uddin, Majid Koshai)"],
+      "namedMartyrs": [],
+      "memorialStatus": "Original Kalibari temple and mass grave eroded into the Mongla River.",
+      "citations": [
+        {
+          "sourceId": "sarkar-ekattorer-bagerhat",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371704,
+          "archiveUrl": "https://songramernotebook.com/archives/371704",
+          "evidenceSnippetBn": "ওই দিন কমপক্ষে ৬৪৬ জন মানুষকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "bagerhat-chitalmari-killing-field": {
+      "summaryBn": "মধুমতী নদীর তীরে চিতলমারী (১৯৭১ সালে কচুয়া থানার অন্তর্গত) যুদ্ধের শুরু থেকেই মুক্তাঞ্চল ও মুক্তিযোদ্ধাদের ঘাঁটি ছিল। মে ১৯৭১-এ রাজাকারদের সহযোগিতায় পাকিস্তানি সেনারা হামলা চালিয়ে চিতলমারী বাজার পুড়িয়ে দেয় এবং ২৫–৩০ জনকে হত্যা করে বলে ড. শেখ গাউস মিয়ার গ্রন্থে উল্লেখ রয়েছে; অন্যদিকে স্বরোচিষ সরকার ২০ জুনের সম্মিলিত অভিযানের বিবরণে বাজার অগ্নিসংযোগ বা ২৫–৩০ জন হত্যার তথ্য নেই বলে উল্লেখ করেন।",
+      "summaryEn": "Located on the Madhumati River (part of Kachua Thana in 1971), Chitalmari was an early liberated zone hosting a Mukti Bahini camp. Dr. Sheikh Gaus Mia records a May 1971 raid by Pakistani forces and Razakars burning Chitalmari Bazar and killing 25–30 people, whereas Swarochish Sarkar documents a coordinated 20 June multi-district military advance without confirming the May burning or casualty figure.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ও ২০ জুন ১৯৭১",
+        "displayEn": "May & 20 June 1971"
+      },
+      "casualties": {
+        "min": 25,
+        "max": 30,
+        "displayBn": "২৫–৩০ জন (সূত্রভেদে ভিন্নমত)",
+        "displayEn": "25–30 (disputed across sources)",
+        "perSource": [
+          {
+            "sourceId": "mia-bagerhater-itihas-v2",
+            "page": "267-268",
+            "estimate": "25-30",
+            "note": "Records May 1971 raid burning Chitalmari Bazar and killing 25–30"
+          },
+          {
+            "sourceId": "sarkar-ekattorer-bagerhat",
+            "page": "261-262",
+            "estimate": "unconfirmed",
+            "note": "Documents 20 June advance; does not corroborate 25–30 killed or market burning"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "mia-bagerhater-itihas-v2",
+          "entryAuthorBn": null,
+          "page": "২৬৭-২৬৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371739,
+          "archiveUrl": "https://songramernotebook.com/archives/371739",
+          "evidenceSnippetBn": "পাকসেনারা চিতলমারি বাজার আগুনে ভস্মীভূত করে। তারা ২৫/৩০ জন লোককে হত্যা করে।"
+        },
+        {
+          "sourceId": "sarkar-ekattorer-bagerhat",
+          "entryAuthorBn": null,
+          "page": "২৬১-২৬২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371739,
+          "archiveUrl": "https://songramernotebook.com/archives/371739",
+          "evidenceSnippetBn": "একাত্তরের বাগেরহাট – স্বরোচিষ সরকার, পৃ.-২৬১-২৬২"
+        }
+      ]
+    },
+    "bagerhat-kachua-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৭ আগস্ট রাজাকার কমান্ডার মো. মনিরুজ্জামানের নেতৃত্বে কচুয়া থানা সদরের তৎকালীন সিও অফিস দখল করে রাজাকার ক্যাম্প স্থাপন করা হয়, যার সদস্যসংখ্যা ৪১ থেকে বেড়ে ডিসেম্বরে ১৪১ জনে দাঁড়ায়। ক্যাম্পের সামনে ভৈরব নদের ঘাটের কাঠের সিঁড়িতে এবং কচুয়া বাজারে গুড়ের হাটে ২২ নভেম্বরসহ বিভিন্ন সময়ে নিরস্ত্র গ্রামবাসীদের চোখ বেঁধে গুলি ও জবাই করে নদীতে ভাসিয়ে দেওয়া হয়। ১২ জন শহীদের নাম-পরিচয় নথিভুক্ত হয়েছে।",
+      "summaryEn": "On 27 August 1971, Razakar commander Md. Moniruzzaman established a thana camp inside the Kachua Sadar CO Office (growing from 41 to 141 militiamen by December). Directly outside at the wooden steps of Bhairab River Ghat—and at Kachua Bazar's Gur Hat on 22 November—collaborators led by Siraj Master and local Razakars tortured, blindfolded, shot, and slaughtered civilians before dumping bodies into the Bhairab River. Twelve martyrs are identified by name.",
+      "date": {
+        "iso": "1971-08-27",
+        "displayBn": "২৭ আগস্ট – ডিসেম্বর ১৯৭১ (বিশেষত ২২ নভেম্বর)",
+        "displayEn": "27 August – December 1971 (notably 22 November)"
+      },
+      "casualties": {
+        "min": 12,
+        "max": null,
+        "displayBn": "বহু নিরস্ত্র মানুষ (১২ জন চিহ্নিত)",
+        "displayEn": "Numerous civilians (12 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "12 named martyrs plus many unidentified",
+            "note": "Tapas Kumar Biswas entry on Bhairab River Ghat killing field"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "11 named martyrs",
+            "note": "Swarochish Sarkar entry on Kachua CO Office camp killing field"
+          }
+        ]
+      },
+      "perpetrators": ["Razakar Bahini (Commander Md. Moniruzzaman, Deputy Commander Sirajul Haque / Siraj Master)"],
+      "namedMartyrs": [
+        "হাশেম আলী শেখ",
+        "সতীশচন্দ্র মণ্ডল",
+        "মোহাম্মদ হাবিব শেখ",
+        "মণীন্দ্রনাথ সাহা",
+        "শফিউদ্দিন মৃধা",
+        "শাহজাহান মৃধা",
+        "অনিল চন্দ্র হালদার",
+        "আজহার আলী সরদার",
+        "ধলু সরদার",
+        "বাবু খাঁ",
+        "সুলতান সরদার",
+        "আব্দুল লতিফ তালুকদার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "তাপস কুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501884,
+          "archiveUrl": "https://songramernotebook.com/archives/501884",
+          "evidenceSnippetBn": "২৭শে আগস্ট কচুয়া থানা সদরে রাজাকার ক্যাম্প স্থাপিত হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "স্বরোচিষ সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484253,
+          "archiveUrl": "https://songramernotebook.com/archives/484253",
+          "evidenceSnippetBn": "তৎকালীন সিও অফিসের একটি ভবন তারা দখল করে নিয়েছিল।"
+        }
+      ]
+    },
+    "bagerhat-hoglabunia-mass-grave": {
+      "summaryBn": "১৯৭১ সালের জুলাই মাসের প্রথম দিকে পাকিস্তানি বাহিনী ও রাজাকাররা মোড়েলগঞ্জ উপজেলার হোগলাবুনিয়া ইউনিয়নের বড় বাদুরা গ্রামের বাছাড় বাড়িতে আক্রমণ চালায়। এ হামলায় হোগলাবুনিয়া, সুতালড়ি ও কালাইয়া গ্রামের ৮ জন নিরীহ গ্রামবাসী শহীদ হন এবং তাঁদের হোগলাবুনিয়ায় গণকবরে সমাহিত করা হয়।",
+      "summaryEn": "In early July 1971, Pakistani troops and Razakars raided the Bachhar household in Boro Badura village (Hoglabunia Union, Morelganj), killing eight unarmed villagers from Hoglabunia, Sutalari, and Kalaiya who were buried together in the Hoglabunia mass grave.",
+      "date": {
+        "iso": "1971-07",
+        "displayBn": "জুলাই ১৯৭১ (প্রথম দিকে)",
+        "displayEn": "Early July 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": 8,
+        "displayBn": "৮ জন",
+        "displayEn": "8",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "8",
+            "note": "All 8 martyrs named by author Sheikh Mashiur Rahman"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars"],
+      "namedMartyrs": [
+        "রবীন্দ্রনাথ ঢালী",
+        "শশধর মিস্ত্রী",
+        "ক্ষীরদ ঢালী",
+        "অধীর চন্দ্র বাছাড়",
+        "চিত্তরঞ্জন বাছাড়",
+        "নিরঞ্জন বাছাড়",
+        "নারায়ণ খরাতী",
+        "চিত্তরঞ্জন মিস্ত্রী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "শেখ মশিউর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504459,
+          "archiveUrl": "https://songramernotebook.com/archives/504459",
+          "evidenceSnippetBn": "ঘটনার দিন পাকবাহিনী ও রাজাকাররা হোগলাবুনিয়া ইউনিয়নের বড় বাদুরা গ্রামের বাছাড় বাড়িতে আক্রমণ করে। এতে ৮ জন নিরীহ গ্রামবাসী হত্যার শিকার হন।"
+        }
+      ]
+    },
+    "bagerhat-mongla-harbour-jetty": {
+      "summaryBn": "মংলা বন্দরের নৌবাহিনী গেটের কাছে সিগনাল টাওয়ার এলাকায় পশুর নদীর পূর্বতীরে অবস্থিত হারবার জেটি (‘ইসমাইলের জেটি’) ছিল মংলা অঞ্চলের বৃহত্তম বধ্যভূমি। মুক্তিযুদ্ধের নয় মাস জুড়ে পাকিস্তানি বাহিনী ও হারবার মাস্টার রাজাকার আয়ুব আলীর সহযোগীরা চট্টগ্রাম-নোয়াখালী অঞ্চলের বন্দর শ্রমিক, শ্রমিক নেতা সৈয়দ আলী সরদার ও মুক্তিযোদ্ধা আলী কেরানীসহ অসংখ্য মানুষকে এখানে হত্যা করে নদীতে ফেলে দেয়। ৩০ অক্টোবর রাতে আরও ৮ জনের সঙ্গে গুলিবিদ্ধ হয়েও মুজিব বাহিনীর যোদ্ধা মোহাম্মদ আব্দুল কুদ্দুস প্রাণে বেঁচে যান; তাঁর মতে এখানে কয়েক হাজার মানুষ শহীদ হন। এ ছাড়া ২৫ এপ্রিল শেহালাবুনিয়া পোদ্দার বাড়িতে ৫ জনকে হত্যা করা হয়।",
+      "summaryEn": "Situated on the east bank of the Pashur River near the Naval Gate Signal Tower, Harbour Jetty ('Ismail's Jetty') was Mongla Port's largest killing field. Throughout the war, Pakistani troops assisted by collaborator harbour master Ayub Ali executed port workers (largely from Chattogram and Noakhali), labour leader Syed Ali Sardar, and freedom fighter Ali Kerani, dumping bodies into the river. Mujib Bahini fighter Md. Abdul Quddus miraculously survived a mass execution of nine detainees on 30 October 1971 and estimated thousands were killed here over the nine months; an earlier 25 April raid at Shehalabunia Poddar Bari also killed five.",
+      "date": {
+        "iso": "1971-04-25",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (বিশেষত ২৫ এপ্রিল ও ৩০ অক্টোবর)",
+        "displayEn": "April – December 1971 (notably 25 April & 30 October)"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "কয়েক হাজার (প্রত্যক্ষদর্শী মতে)",
+        "displayEn": "Several thousand (per survivor account)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Several thousand over 9 months",
+            "note": "Survivor Md. Abdul Quddus account recorded by Manoj Kanti Biswas"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Large number of port workers + 5 at Shehalabunia Poddar Bari on 25 April",
+            "note": "Swarochish Sarkar entry"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Harbour Master Ayub Ali & local collaborators", "Nasim Khan"],
+      "namedMartyrs": ["সৈয়দ আলী সরদার", "আলী কেরানী"],
+      "memorialStatus": "No physical trace remains; river silting turned the former jetty area into residential land.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মনোজ কান্তি বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504390,
+          "archiveUrl": "https://songramernotebook.com/archives/504390",
+          "evidenceSnippetBn": "মোহাম্মদ আব্দুল কুদ্দুসের মতে, মুক্তিযুদ্ধের নয় মাসে হারবার জেটি বধ্যভূমিতে কয়েক হাজার লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "স্বরোচিষ সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485319,
+          "archiveUrl": "https://songramernotebook.com/archives/485319",
+          "evidenceSnippetBn": "মংলা বন্দরের বৃহত্তম বধ্যভূমি ছিল বন্দরের পশ্চিমাংশে পশুর নদীর পূব তীরে সিগনাল টাওয়ার এলাকায় ইসমাইল সাহেবের জেটিতে।"
+        }
+      ]
+    },
+    "bagerhat-mongla-bagerhat-jetty": {
+      "summaryBn": "মংলা বন্দর পৌরসভার মাদ্রাসা রোডে বর্তমান বাংলাদেশ কৃষি ব্যাংকের সামনে অবস্থিত বাগেরহাট জেটিতে মুক্তিযুদ্ধকালে স্বাধীনতার পক্ষের বন্দর শ্রমিকদের সঙ্গে পাকিস্তানি সেনাদের একাধিক সংঘর্ষ ও হত্যাকাণ্ড ঘটে। বরিশাল, চট্টগ্রাম ও নোয়াখালী থেকে আসা অস্থায়ী শ্রমিকসহ স্থানীয় টিকিট মান্দার এবং আনুমানিক কম-বেশি ১০০ জন এখানে শহীদ হন। নদী ভরাট হয়ে যাওয়ায় জেটির কোনো চিহ্ন বর্তমানে অবশিষ্ট নেই।",
+      "summaryEn": "Located on Madrasa Road in front of the present Bangladesh Krishi Bank in Mongla Pourashava, the historic Bagerhat Launch Jetty saw repeated clashes and executions targeting pro-liberation port workers from Barishal, Chattogram, and Noakhali. Roughly 100 people—including a local victim named Ticket Mandar—are estimated to have been killed here; the former river jetty has since silted over into residential land.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": 100,
+        "displayBn": "প্রায় ১০০ জন",
+        "displayEn": "~100",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "~100",
+            "note": "Manoj Kanti Biswas entry"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": ["টিকিট মান্দার"],
+      "memorialStatus": "No physical trace remains due to river silting and urban settlement.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মনোজ কান্তি বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501283,
+          "archiveUrl": "https://songramernotebook.com/archives/501283",
+          "evidenceSnippetBn": "ধারণা করা হয়, পাকবাহিনীর হাতে এ জেটিতে কম-বেশি ১০০ লোক শহীদ হন।"
+        }
+      ]
+    },
+    "bagerhat-chulkathi-killing-field": {
+      "summaryBn": "বাগেরহাট সদরের চুলকাঠি বাজারে মুক্তিযোদ্ধাদের ক্যাম্পের সঙ্গে সংঘর্ষের পর ১৯৭১ সালের ১৪ অক্টোবর রাজাকার কমান্ডার শেখ সিরাজুল হক ওরফে সিরাজ মাস্টারের নেতৃত্বে রাজাকাররা চুলকাঠি বাজার ও আশপাশে গণহত্যা, অগ্নিসংযোগ ও লুণ্ঠন চালায়। নিরীহ গ্রামবাসীদের ধরে চুলকাঠি কাঠের ব্রিজের ওপর বেয়নেট দিয়ে হত্যা করে খালে ফেলে দেওয়া হয়। ১১ জন শহীদের পরিচয় জানা গেছে এবং তাঁদের স্মরণে চুলকাঠি বাজারে একটি স্মৃতিফলক নির্মিত হয়েছে।",
+      "summaryEn": "Following clashes with a Mukti Bahini camp in early October and on 13 October 1971, Razakar commander Sheikh Sirajul Haque ('Siraj Master', later sentenced for crimes against humanity) led a brutal raid on Chulkathi Bazar on 14 October, burning homes and bayoneting civilians to death atop the Chulkathi wooden bridge before throwing bodies into the canal. Eleven martyrs are identified and commemorated on a memorial plaque at Chulkathi Bazar.",
+      "date": {
+        "iso": "1971-10-14",
+        "displayBn": "১৪ অক্টোবর ১৯৭১ (ও অক্টোবরজুড়ে)",
+        "displayEn": "14 October 1971 (and throughout October)"
+      },
+      "casualties": {
+        "min": 11,
+        "max": null,
+        "displayBn": "১১+ জন (চিহ্নিত ১১ জন)",
+        "displayEn": "11+ (11 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "11 named martyrs plus FF Yusuf killed earlier in October",
+            "note": "Moniruzzaman Shahin entry"
+          }
+        ]
+      },
+      "perpetrators": ["Razakar Bahini (Commander Sheikh Sirajul Haque / Siraj Master)"],
+      "namedMartyrs": [
+        "যজ্ঞেশ্বর পাল",
+        "দুর্গাচরণ দেবনাথ",
+        "সুনীল কুমার দেবনাথ",
+        "সন্তোষ দেবনাথ",
+        "রাখাল চন্দ্র দেবনাথ",
+        "খোরশেদ মল্লিক",
+        "শশী ভূষণ দাস",
+        "বাসুদেব দাস",
+        "দুলাল চন্দ্র দেবনাথ",
+        "বিজয় কৃষ্ণ দাস",
+        "মন্মথ দেবনাথ"
+      ],
+      "memorialStatus": "Memorial plaque constructed at Chulkathi Bazar.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499057,
+          "archiveUrl": "https://songramernotebook.com/archives/499057",
+          "evidenceSnippetBn": "১৪ই অক্টোবর চুলকাঠি বাজার এবং আশেপাশের এলাকায় গণহত্যা, অগ্নিসংযোগ এবং লুণ্ঠন চালায়।"
+        }
+      ]
+    },
+    "bagerhat-rampal-dakbangla-ghat": {
+      "summaryBn": "রামপাল উপজেলা সদরের ডাকবাংলোর সামনের নদীর ঘাট ছিল রাজাকার বাহিনীর অন্যতম প্রধান বধ্যভূমি, যেখানে ইসলামাবাদ গ্রামের রাজাকার জল্লাদ হামিদ শেখ (‘কুড়াল হামিদ’) কুঠার দিয়ে কুপিয়ে বন্দিদের হত্যা করে নদীতে ভাসিয়ে দিত। ১৯৭১ সালের ১৫ অক্টোবর গিলাতলা বাজার থেকে গিলাতলা ও সুন্দরপুর গ্রামের ৬ জনকে ধরে এনে সন্ধ্যায় এই ঘাটে কুপিয়ে হত্যা করা হয়; তাঁদের মধ্যে অজিত পাল আহত অবস্থায় নদীতে ভেসে প্রাণে বেঁচে যান।",
+      "summaryEn": "The river ghat in front of the Rampal Sadar Dakbangla served as a regular execution site for local Razakars, where executioner Hamid Sheikh ('Kural Hamid') murdered captives with an axe and dumped bodies in the river. On 15 October 1971, six men abducted from Gilatala Bazar (from Gilatala and Sundarpur villages) were brought here at dusk; five were executed while Ajit Pal survived wounded after slipping into the river.",
+      "date": {
+        "iso": "1971-10-15",
+        "displayBn": "১৫ অক্টোবর ১৯৭১ (ও মুক্তিযুদ্ধজুড়ে)",
+        "displayEn": "15 October 1971 (and ongoing)"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "বহু মানুষ (১৫ অক্টোবর ৫ জন চিহ্নিত)",
+        "displayEn": "Numerous victims (5 named on 15 October)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "5 killed on 15 Oct (6 abducted, Ajit Pal survived) plus ongoing executions",
+            "note": "Swarochish Sarkar entry"
+          },
+          {
+            "sourceId": "regional-history-bd",
+            "estimate": "5 killed on 15 Oct (names all 6 abducted)",
+            "note": "Archive post #371736"
+          }
+        ]
+      },
+      "perpetrators": ["Rampal Razakar Bahini (Hamid Sheikh / 'Kural Hamid')"],
+      "namedMartyrs": ["তারক নাথ পাল", "বিজন কুমার পাল", "প্রভাত কুমার পাল", "কুঞ্জবিহারী পাল", "মতিলাল পাল"],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "স্বরোচিষ সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485500,
+          "archiveUrl": "https://songramernotebook.com/archives/485500",
+          "evidenceSnippetBn": "বাগেরহাটের রামপাল ডাকবাংলোর সামনের নদীর ঘাট ছিল মুক্তিযুদ্ধের সময়ে রাজাকারদের ব্যবহার্য একটি উল্লেখযোগ্য বধ্যভূমি।"
+        },
+        {
+          "sourceId": "regional-history-bd",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371736,
+          "archiveUrl": "https://songramernotebook.com/archives/371736",
+          "evidenceSnippetBn": "১৫ অক্টোবর ২৮ আশ্বিন বেলা দুইটার দিকে রাজাকাররা গিলাতলা বাজার থেকে গিলাতলা গ্রামের তারক নাথ পাল, বিজন কুমার পাল ও প্রভাত কুমার পাল"
+        }
+      ]
+    },
+    "bagerhat-mansa-bahirdia-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৫ আগস্ট ফকিরহাট বাজার পোস্ট অফিসে বেতনের টাকা তুলতে আসা মোল্লাহাট থানা এলাকার ৭ জন স্কুলশিক্ষক, ১ জন পোস্ট অফিস কর্মচারী ও ১ জন ইউপি সদস্যসহ মোট ৯ জন নিরীহ ব্যক্তিকে ধরে নিয়ে ফকিরহাটের ৫নং বাহিরদিয়া-মানসা ইউনিয়ন পরিষদ চত্বরের পাশে (বর্তমান পারিবারিক স্বাস্থ্য ক্লিনিকের সামনে) পাকসেনা ও রাজাকাররা গুলি করে হত্যা করে।",
+      "summaryEn": "On 25 August 1971, Pakistani soldiers and Razakars abducted nine civilians from the Fakirhat Bazar Post Office—seven schoolteachers from Mollahat who had come to collect their salaries, one postal employee, and one Union Parishad member—and shot them dead beside the Bahirdia-Mansa Union Parishad compound (now in front of the Family Health Clinic) in Fakirhat.",
+      "date": {
+        "iso": "1971-08-25",
+        "displayBn": "২৫ আগস্ট ১৯৭১",
+        "displayEn": "25 August 1971"
+      },
+      "casualties": {
+        "min": 9,
+        "max": 9,
+        "displayBn": "৯ জন (৭ জন স্কুলশিক্ষকসহ)",
+        "displayEn": "9 (including 7 schoolteachers)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "9",
+            "note": "Sheikh Gaus Mia entry"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "শেখ গাউস মিয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485377,
+          "archiveUrl": "https://songramernotebook.com/archives/485377",
+          "evidenceSnippetBn": "এখানে পাকসেনা ও রাজাকারেরা ৯ জন নিরীহ ব্যক্তিকে হত্যা করে বলে জানা যায়। এর মধ্যে ৭ জনই ছিলেন স্কুল শিক্ষক।"
+        }
+      ]
+    },
+    "bagerhat-maghia-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৫ অক্টোবর (২৮ আশ্বিন ১৩৭৮) কচুয়া উপজেলার ভাসা বাজারের সাপ্তাহিক হাট থেকে কচুয়া থানার রাজাকার বাহিনী ২৫–৩০ জন গ্রামবাসীকে আটক করে কচুয়ার দিকে নিয়ে যাওয়ার পথে মঘিয়া গ্রামের খালপাড়ে একে একে জবাই, গুলি ও বেয়নেট দিয়ে হত্যা করে খালে ফেলে দেয়। নিহতরা ভাসা, সানপুকুরিয়া, আন্ধারমানিক, সিটাবাড়ি, রথখোলা ও পাতিলাখালী গ্রামের বাসিন্দা ছিলেন এবং স্বরোচিষ সরকারের গ্রন্থ অনুযায়ী এদিন অন্তত ১৫ জন শহীদ হন।",
+      "summaryEn": "On 15 October 1971 (28 Ashwin 1378), Kachua Thana Razakars detained 25–30 villagers at Bhasha Bazar's weekly market and marched them toward Kachua. By dusk at a canal beside Maghia village (3 km northwest of Kachua), the militiamen executed victims—including Hareram Mondal and residents of Bhasha, Sanpukuria, Andharmanik, Sitabari, Rathkhola, and Patilakhali—by shooting, bayoneting, and slaughtering them; Swarochish Sarkar records 15 killed that day.",
+      "date": {
+        "iso": "1971-10-15",
+        "displayBn": "১৫ অক্টোবর ১৯৭১ (২৮ আশ্বিন ১৩৭৮)",
+        "displayEn": "15 October 1971"
+      },
+      "casualties": {
+        "min": 15,
+        "max": 30,
+        "displayBn": "১৫–৩০ জন",
+        "displayEn": "15–30",
+        "perSource": [
+          {
+            "sourceId": "sarkar-ekattorer-bagerhat",
+            "estimate": "15 killed (out of 25-30 abducted from Bhasha Bazar)",
+            "note": "Some Muslim detainees were released after torture"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "25-30 tied and killed at canal plus others on separate days",
+            "note": "Sheikh Gaus Mia entry"
+          }
+        ]
+      },
+      "perpetrators": ["Kachua Thana Razakar Bahini"],
+      "namedMartyrs": ["হরেরাম মণ্ডল"],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "শেখ গাউস মিয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485317,
+          "archiveUrl": "https://songramernotebook.com/archives/485317",
+          "evidenceSnippetBn": "মঘিয়া গ্রামের পাশ দিয়ে বয়ে যাওয়া খালের পাশে একটি গাছের সাথে ২৫-৩০ জন লোককে রাজাকাররা বেঁধে রাখে।"
+        },
+        {
+          "sourceId": "sarkar-ekattorer-bagerhat",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371735,
+          "archiveUrl": "https://songramernotebook.com/archives/371735",
+          "evidenceSnippetBn": "১৫ অক্টোবর ২৮ আশ্বিন শুক্রুবার কচুয়া উপজেলার তিন কিলোমিটার উত্তর পশ্চিমে মঘিয়া গ্রামে ১৫ জনকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "bagerhat-sadar-dakbangla-daratana": {
+      "summaryBn": "১৯৭১ সালের ২৪ এপ্রিল বাগেরহাট শহরে প্রবেশের সময় পাকিস্তানি বাহিনী মির্জাপুর, কাড়াপাড়া, বাদেকাড়াপাড়া, ফুলতলা, দশানী ও শহরে অর্ধশতাধিক সাধারণ মানুষকে হত্যা করে। ১০ মে আমলাপাড়ার মদনের মাঠে ওয়াপদা রেস্ট হাউসে পাকসেনাদের ক্যাম্প স্থাপনের পর বাগেরহাট ডাকবাংলোর ঘাট, রসিক প্রামাণিকের ভবন (রাজাকার কমান্ডার রজ্জব আলীর সদর দপ্তর) এবং মোজাম ডাক্তারের চেম্বারের দড়াটানা নদীর ঘাট ১৭ ডিসেম্বর পর্যন্ত রাজাকারদের প্রধান বধ্যভূমিতে পরিণত হয়। ৬ মে বলরাম সাহা ও তাঁর তিন সঙ্গীকে গুলি করে দড়াটানা নদীতে ফেলা হয় এবং মে মাসের মাঝামাঝি খোকা মালো, পীযূষ, পলাশ ও রতনকে হত্যা করা হয়।",
+      "summaryEn": "Entering Bagerhat town on 24 April 1971, Pakistani forces killed around 50 civilians across Mirzapur, Karapara, Phultala, Dashani, and the town center. After setting up camp at the WAPDA Rest House (Modoner Math) on 10 May, Bagerhat Dakbangla Ghat, Rasik Pramanik's building (HQ of Razakar commander Rajjab Ali Fakir), and Mozam Doctor's Chamber Ghat on the Daratana River functioned as ongoing killing fields until 17 December, where victims including merchant Balaram Saha and three companions were executed and thrown into the river.",
+      "date": {
+        "iso": "1971-04-24",
+        "displayBn": "২৪ এপ্রিল – ১৭ ডিসেম্বর ১৯৭১",
+        "displayEn": "24 April – 17 December 1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": null,
+        "displayBn": "৫০+ (২৪ এপ্রিল) ও অসংখ্য পরবর্তী হত্যাকাণ্ড",
+        "displayEn": "50+ on 24 April plus numerous ongoing executions",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~50 on 24 April plus ongoing killings through 17 December",
+            "note": "Swarochish Sarkar entry"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakar Bahini (Rajjab Ali Fakir)"],
+      "namedMartyrs": ["বলরাম সাহা", "খোকা মালো", "পীযূষ", "পলাশ", "রতন", "ফগ ডাক্তার", "যশোদা দর্জি"],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "স্বরোচিষ সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485199,
+          "archiveUrl": "https://songramernotebook.com/archives/485199",
+          "evidenceSnippetBn": "এদিন তারা মির্জাপুর, কাড়াপাড়া, বাদেকাড়াপাড়া, ফুলতলা, দশানী ও বাগেরহাট শহরে অর্ধশতাধিক সাধারণ মানুষকে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "bagerhat-depara-killing-field": {
+      "summaryBn": "বাগেরহাট সদর উপজেলার গোটাপাড়া ইউনিয়নের দেপাড়া এলাকায় মুক্তিযুদ্ধকালে পাকিস্তানি হানাদার বাহিনী হত্যাকাণ্ড চালায় এবং স্থানটি বধ্যভূমি হিসেবে নথিভুক্ত হয়েছে। মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র অনুযায়ী সুকুমার বিশ্বাস, ডা. এম. এ. হাসান ও দৈনিক সংবাদে এই বধ্যভূমির উল্লেখ রয়েছে।",
+      "summaryEn": "Located in Depara (Gotapara Union, Bagerhat Sadar), this documented 1971 killing field was a site of Pakistani military executions recorded in Liberation War Museum references, Sukumar Biswas (pp. 431, 444), Dr. M. A. Hasan (p. 395), and Daily Sangbad.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনির্ধারিত",
+        "displayEn": "Unspecified",
+        "perSource": []
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৪৩১, ৪৪৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371738,
+          "archiveUrl": "https://songramernotebook.com/archives/371738",
+          "evidenceSnippetBn": "একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৪৩১, ৪৪৪"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371738,
+          "archiveUrl": "https://songramernotebook.com/archives/371738",
+          "evidenceSnippetBn": "যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৩৯৫"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-12-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371738,
+          "archiveUrl": "https://songramernotebook.com/archives/371738",
+          "evidenceSnippetBn": "দৈনিক সংবাদ, ১৩ ডিসেম্বর ১৯৯৩"
+        }
+      ]
+    },
+    "bagerhat-kandapara-bazar-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৮ জুন বাগেরহাট-চিতলমারী সড়কের পাশে কচুয়ার কান্দাপাড়া গ্রামে (বাগেরহাট শহর থেকে ৮–৯ কিমি উত্তরে) পাকিস্তানি সেনা ও দুই দিক থেকে আসা রাজাকার বাহিনী হামলা চালায়। মুক্তিযোদ্ধাদের ঘাঁটি থাকা পাশের বেশরগাতি গ্রামসহ এলাকার নিরস্ত্র মানুষকে ধরে এনে কান্দাপাড়া বাজারে গুলি ও জবাই করে হত্যা করা হয়। বিভিন্ন ঐতিহাসিক গ্রন্থ অনুযায়ী এদিন ১৯ থেকে ২৫ জন শহীদ হন।",
+      "summaryEn": "On 18 June 1971, Pakistani forces and two converging columns of Razakars raided Kandapara (8–9 km north of Bagerhat town along the Bagerhat–Chitalmari road) and neighboring Beshargati, where freedom fighters maintained a base. Captives were brought to Kandapara Bazar and executed by gunfire and slaughter, with sources documenting between 19 and 25 civilians killed.",
+      "date": {
+        "iso": "1971-06-18",
+        "displayBn": "১৮ জুন ১৯৭১",
+        "displayEn": "18 June 1971"
+      },
+      "casualties": {
+        "min": 19,
+        "max": 25,
+        "displayBn": "১৯–২৫ জন",
+        "displayEn": "19–25",
+        "perSource": [
+          {
+            "sourceId": "mia-bagerhater-itihas-v2",
+            "page": "273",
+            "estimate": "~19",
+            "note": "Liberation War Museum compilation citing Mia, Biswas, Hasan & Muktijuddhe Kachua"
+          },
+          {
+            "sourceId": "sarkar-ekattorer-bagerhat",
+            "page": "259-261",
+            "estimate": "25",
+            "note": "Records 25 civilians rounded up from Beshargati and killed at Kandapara Bazar"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakar Bahini"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "mia-bagerhater-itihas-v2",
+          "entryAuthorBn": null,
+          "page": "২৭৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371737,
+          "archiveUrl": "https://songramernotebook.com/archives/371737",
+          "evidenceSnippetBn": "আনুমানিক ১৯ জনকে হত্যা করে সেদিন।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৪৪৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371737,
+          "archiveUrl": "https://songramernotebook.com/archives/371737",
+          "evidenceSnippetBn": "একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৪৪৪"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371737,
+          "archiveUrl": "https://songramernotebook.com/archives/371737",
+          "evidenceSnippetBn": "যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৩৯৫"
+        },
+        {
+          "sourceId": "muktijuddhe-kachua-1999",
+          "entryAuthorBn": null,
+          "page": "৭৩-৮০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371737,
+          "archiveUrl": "https://songramernotebook.com/archives/371737",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধে কচুয়া, সম্পাদনা পরিষদ, (ঢাকা ১৯৯৯), পৃ.-৭৩-৮০"
+        },
+        {
+          "sourceId": "sarkar-ekattorer-bagerhat",
+          "entryAuthorBn": null,
+          "page": "২৫৯-২৬১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371737,
+          "archiveUrl": "https://songramernotebook.com/archives/371737",
+          "evidenceSnippetBn": "১৮ জুন সকাল থেকে দুপুর পর্যন্ত বেশরগাতি গ্রাম থেকে ২৫ জনকে বেঁধে জড়ো করে। কান্দাপাড়া বাজারে এঁদের গুলি ও জবাই করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "bagerhat-bogi-massacre": {
+      "summaryBn": "১৯৭১ সালের ২১ অক্টোবর (৩ কার্তিক, রমজানের প্রথম দিন) বগী বন্দরের কাছে সুন্দরবনের মুক্তিযোদ্ধাদের সঙ্গে সংঘর্ষের পর গানবোট থেকে শরণখোলা উপজেলার গাবতলা স্লুইসগেটের কাছে নেমে পাকিস্তানি সেনারা বগী গ্রামের দিকে ব্রাশফায়ার করে অগ্রসর হয়। মাঠে বীজতলার কাজে থাকা বগী গ্রামের হিঙ্গুল তালুকদার, আখতার তালুকদার, সোহরাব হোসেন, দেলোয়ার হোসেন এবং গাবতলা গ্রামের মন্তাজ মোল্লা গুলিতে ঘটনাস্থলেই শহীদ হন।",
+      "summaryEn": "On 21 October 1971 (first day of Ramadan), after clashing with Sundarbans freedom fighters near Bogi Port, Pakistani soldiers disembarked from a gunboat near Gabtala Sluicegate in Sharankhola and opened indiscriminate fire advancing toward Bogi village. Five farmers working in seedbeds—Hingul Talukdar, Akhtar Talukdar, Sohrab Hossain, Delwar Hossain, and Montaj Molla—were killed on the spot.",
+      "date": {
+        "iso": "1971-10-21",
+        "displayBn": "২১ অক্টোবর ১৯৭১",
+        "displayEn": "21 October 1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 5,
+        "displayBn": "৫ জন",
+        "displayEn": "5",
+        "perSource": [
+          {
+            "sourceId": "sarkar-ekattorer-bagerhat",
+            "estimate": "5",
+            "note": "5 named farmers from Bogi and Gabtala villages"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": ["হিঙ্গুল তালুকদার", "আখতার তালুকদার", "সোহরাব হোসেন", "দেলোয়ার হোসেন", "মন্তাজ মোল্লা"],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "sarkar-ekattorer-bagerhat",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 9347,
+          "archiveUrl": "https://songramernotebook.com/archives/9347",
+          "evidenceSnippetBn": "বাগেরহাটের শরণখোলা উপজেলার গাবতলা স্লুইসগেটের কাছে নেমে পাকসেনারা ব্রাশফায়ার করতে করতে বগী গ্রামের দিকে অগ্রসর হয়।"
+        }
+      ]
+    },
+    "bagerhat-shakharikathi-massacre": {
+      "summaryBn": "দৈবজ্ঞহাটি রাজাকার ক্যাম্পে ৪ নভেম্বর রাতের যুদ্ধের পরের দিন ৫ নভেম্বর ১৯৭১ শুক্রবার শতাধিক সশস্ত্র রাজাকার কচুয়া উপজেলার শাখারীকাঠি হাট ঘেরাও করে ৮২ জন নিরীহ মানুষকে বেঁধে বিষখালী খালপাড়ে নিয়ে ব্রাশফায়ার করে। কয়েকজন বেঁচে গেলেও পরদিন ৪২টি লাশ বিষখালী নদীর চরে ও রামচন্দ্রপুর গ্রামের প্রান্তে গণকবরে মাটিচাপা দেওয়া হয়। ১৯৯২ সালের ৫ নভেম্বর শহীদ নিরঞ্জন দাসের ভাই মনোরঞ্জন দাসের উদ্যোগে গণকবরে স্মৃতিসৌধ এবং ১৯৯৮ সালের ডিসেম্বরে সরকারি অর্থায়নে শাখারীকাঠি বাজারে স্মারকস্তম্ভ নির্মিত হয়।",
+      "summaryEn": "On Friday, 5 November 1971—the day after an overnight battle at Daibagyahati Razakar camp—over a hundred armed Razakars surrounded Shakharikathi Hat in Kachua, bound 82 civilians, and marched them to the Bishkhali canal bank where they opened fire on a whistle signal. While a few survived, 42 bodies were buried the next day in mass graves along the Bishkhali riverbar and Ramchandrapur; memorials were erected in 1992 (private initiative) and December 1998 (government-funded).",
+      "date": {
+        "iso": "1971-11-05",
+        "displayBn": "৫ নভেম্বর ১৯৭১",
+        "displayEn": "5 November 1971"
+      },
+      "casualties": {
+        "min": 42,
+        "max": 82,
+        "displayBn": "৪২+ (৮২ জনকে বেঁধে গুলি করা হয়)",
+        "displayEn": "42+ buried (82 bound and fired upon)",
+        "perSource": [
+          {
+            "sourceId": "mia-bagerhater-itihas-v2",
+            "page": "268-269",
+            "estimate": "42 bodies buried out of 82 bound",
+            "note": "Eyewitness Abdul Khalek account"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "page": "310-316",
+            "estimate": "42 bodies buried",
+            "note": "Liberation War Museum cited reference"
+          }
+        ]
+      },
+      "perpetrators": ["Morelganj & Kachua Razakar Bahini"],
+      "namedMartyrs": ["নিরঞ্জন দাস"],
+      "memorialStatus": "Private monument built on 5 Nov 1992 at the mass grave; government memorial pillar built at Shakharikathi Bazar in Dec 1998.",
+      "citations": [
+        {
+          "sourceId": "mia-bagerhater-itihas-v2",
+          "entryAuthorBn": null,
+          "page": "২৬৮-২৬৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371733,
+          "archiveUrl": "https://songramernotebook.com/archives/371733",
+          "evidenceSnippetBn": "সেদিন ৪২টি লাশ বিষখালী নদীর চরে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩১০-৩১৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371733,
+          "archiveUrl": "https://songramernotebook.com/archives/371733",
+          "evidenceSnippetBn": "একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৩১০-৩১৬"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371733,
+          "archiveUrl": "https://songramernotebook.com/archives/371733",
+          "evidenceSnippetBn": "যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৩৯৫"
+        },
+        {
+          "sourceId": "sarkar-ekattorer-bagerhat",
+          "entryAuthorBn": null,
+          "page": "২৭৫-২৭৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371733,
+          "archiveUrl": "https://songramernotebook.com/archives/371733",
+          "evidenceSnippetBn": "একাত্তরের বাগেরহাট – স্বরোচিষ সরকার, পৃ.-২৭৫-২৭৭"
+        }
+      ]
+    }
+  }
+}

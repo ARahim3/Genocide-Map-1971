@@ -1,0 +1,810 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.001.002",
+    "district": "Barishal",
+    "districtBn": "বরিশাল",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "barishal-wapda-killing-field": {
+      "summaryBn": "কীর্তনখোলা ও সাগরদী খালের তীরে বরিশাল সিটি কর্পোরেশনের ১২নং ওয়ার্ডে অবস্থিত ওয়াপদা (পানি উন্নয়ন বোর্ড) কলোনি ও সংলগ্ন ত্রিশ গোডাউন কম্পাউন্ড ছিল ১৯৭১ সালে দক্ষিণাঞ্চলে পাকিস্তানি সেনাবাহিনীর বৃহত্তম সামরিক ঘাঁটি, নির্যাতনকেন্দ্র ও বধ্যভূমি। ২৫ এপ্রিল বরিশাল দখলের পর থেকে ৮ ডিসেম্বর মুক্ত হওয়া পর্যন্ত (১৯ ডিসেম্বর আত্মসমর্পণ) এখানে প্রায় ৩,০০০ নিরস্ত্র বাঙালিকে নির্যাতনের পর সাগরদী খালের পরিত্যক্ত সেতু ও ত্রিশ গোডাউনের পেছনের প্রায় ২০ বিঘা এলাকাজুড়ে হত্যা করে মাটিচাপা দেওয়া বা নদীতে ভাসিয়ে দেওয়া হয়।",
+      "summaryEn": "Located in Ward 12 along the Kirtankhola River and Sagardi Khal, the WAPDA Colony and adjacent Trish Godown compound formed the Pakistan Army's largest military headquarters, torture complex, and killing field in southern Bangladesh. From 25 April until Barishal's liberation on 8 December 1971 (with remaining forces surrendering on 19 December), roughly 3,000 unarmed civilians were tortured in residential bunkers and executed on the derelict Sagardi Khal bridge and across 20 bighas behind Trish Godown.",
+      "date": {
+        "iso": "1971-04-25",
+        "displayBn": "২৫ এপ্রিল – ৮ ডিসেম্বর ১৯৭১",
+        "displayEn": "25 April – 8 December 1971"
+      },
+      "casualties": {
+        "min": 3000,
+        "max": null,
+        "displayBn": "প্রায় ৩,০০০ জন",
+        "displayEn": "~3,000",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "~3,000 (20-25 killed daily at peak)",
+            "note": "Md. Masudur Rahman entry naming 13 martyrs and Pakistani commanding officers"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Major district mass grave across ~20 bighas behind Trish Godown",
+            "note": "Dr. M. A. Hasan entry"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army (Col. Atiq Malik, Maj. Yahya Hamid, Maj. Jamil, Capt. Kahar, Capt. Ejaz)", "Peace Committee, Razakars & Al-Badr"],
+      "namedMartyrs": [
+        "মুজিবুর রহমান কাঞ্চন",
+        "কাজী আজিজুল ইসলাম",
+        "এস এম আলমগীর",
+        "এডভোকেট জিতেন্দ্রলাল দত্ত",
+        "এ কে এম শাহজাহান",
+        "আবদুল মালেক",
+        "আনোয়ার হোসেন মল্লিক",
+        "চিন্তাহরণ রায়",
+        "গণপতি চক্রবর্তী",
+        "সাহাবুদ্দিন আহমেদ তপন",
+        "নিরেন চন্দ্র ঘোষ",
+        "সৈয়দ নজরুল ইসলাম",
+        "আবদুস শুক্কুর বেপারী"
+      ],
+      "memorialStatus": "Preserved as Smriti 71 Torture Center & Killing Field memorial; several 1971 bunkers remain standing.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মো. মাসুদুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497655,
+          "archiveUrl": "https://songramernotebook.com/archives/497655",
+          "evidenceSnippetBn": "এটি ছিল দক্ষিণ অঞ্চলের সবচেয়ে বড় সামরিক স্থাপনা এবং গণহত্যা ও নির্যাতন কেন্দ্র। মুক্তিযুদ্ধের সময় এখানে ৩ হাজারের মতো লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484819,
+          "archiveUrl": "https://songramernotebook.com/archives/484819",
+          "evidenceSnippetBn": "বরিশালের ত্রিশ গোডাউন কম্পাউন্ডের পেছনের গেট থেকে নদীর ঘাট পর্যন্ত প্রায় বিশ বিঘার মতো ধানি জমির পুরোটাই বরিশালের মূল গণকবর ও বধ্যভূমি এলাকা।"
+        },
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "প্রত্যক্ষদর্শী আনোয়ার হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371667,
+          "archiveUrl": "https://songramernotebook.com/archives/371667",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধের সমর্থনকারী কিংবা পাকিস্তানের বিরোধীতাকারীদের হত্যা করা হতো ত্রিশ গোডাউন কম্পাউন্ডের পানি উন্নয়ন বোর্ডের একটি পরিত্যক্ত ভবনে।"
+        }
+      ]
+    },
+    "barishal-c-and-b-bridge-1": {
+      "summaryBn": "বরিশাল শহরের সিএন্ডবি মহাসড়কে সাগরদী খালের ওপর অবস্থিত ১নং পুল ছিল পাকিস্তানি বাহিনীর অন্যতম বধ্যভূমি। ১ জুন নলছিটি থেকে ধরে এনে ত্রিশ গোডাউনে নির্যাতনের পর মুক্তি পাওয়া বরিশাল বারের প্রখ্যাত আইনজীবী জিতেন্দ্রলাল দত্ত ও তাঁর পুত্র মিহিরলাল দত্তকে ১৫ অক্টোবর রাতে আগরপুর রোডের বাসা থেকে পুনরায় আটক করে এখানে নিয়ে আসা হয়; রাজাকাররা জিতেন্দ্রলাল দত্তকে গুলি করে খালে ভাসিয়ে দেয় এবং গুলিবিদ্ধ মিহিরলাল দত্ত খালে ঝাঁপ দিয়ে বেঁচে যান।",
+      "summaryEn": "Bridge No. 1 over Sagardi Khal on Barishal's C&B Highway was used repeatedly by Pakistani forces and collaborators for executions. On the night of 15 October 1971, prominent Barishal Bar lawyer Advocate Jitendralal Dutta and his son Mihirlal—who had previously endured torture at Trish Godown after their 1 June abduction—were arrested from Agarpur Road and brought here; Jitendralal was shot dead and thrown into the canal while Mihirlal survived by jumping into the water.",
+      "date": {
+        "iso": "1971-10-15",
+        "displayBn": "১৫ অক্টোবর ১৯৭১ (ও মুক্তিযুদ্ধজুড়ে)",
+        "displayEn": "15 October 1971 (and ongoing)"
+      },
+      "casualties": {
+        "min": 1,
+        "max": null,
+        "displayBn": "অ্যাডভোকেট জিতেন্দ্রলাল দত্তসহ অনেকে",
+        "displayEn": "Advocate Jitendralal Dutta & many others",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Many victims (Adv. Jitendralal Dutta named)",
+            "note": "Moniruzzaman Shahin entry"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars"],
+      "namedMartyrs": ["এডভোকেট জিতেন্দ্রলাল দত্ত"],
+      "memorialStatus": "Unpreserved (no conservation initiative documented in Gyankosh Vol. 10).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503908,
+          "archiveUrl": "https://songramernotebook.com/archives/503908",
+          "evidenceSnippetBn": "১৫ই অক্টোবর রাতে বরিশাল শহরের আগরপুর রোডের বাসা থেকে পাকস্তানি সৈন্যরা জিতেন্দ্রলাল দত্ত এবং মিহিরলাল দত্তকে গ্রেফতার করে শহরের ১নং সিএন্ডবি পুল বধ্যভূমিতে নিয়ে যায়।"
+        }
+      ]
+    },
+    "barishal-charbaria-mannan-howladar-bari": {
+      "summaryBn": "১৯৭১ সালের ২৫ এপ্রিল বিমান ও গানবোট হামলার মধ্য দিয়ে বরিশাল সদর উপজেলার চরবাড়িয়া তালতলী এলাকায় অবতরণ করে পাকিস্তানি সেনাবাহিনী নির্বিচারে গুলি, বেয়নেট চার্জ ও অগ্নিসংযোগ চালায়। চরবাড়িয়া সরকারি প্রাথমিক ও মাধ্যমিক বিদ্যালয় সংলগ্ন মন্নান হাওলাদারের বাড়িতে আত্মরক্ষার জন্য রিকশাচালক ছত্তার রাড়ীর খনন করা ট্রেঞ্চে ৭ জনসহ ওই এলাকায় মোট ৪৭ জন নিরীহ গ্রামবাসীকে হত্যা করা হয়।",
+      "summaryEn": "Landing at Charbaria Taltali in Barishal Sadar under air and gunboat bombardment on 25 April 1971, Pakistani soldiers swept through local homes firing and bayoneting residents. At Mannan Howladar's house near the Charbaria Government Primary and Secondary School, troops killed 47 civilians—including seven sheltering in a trench dug by rickshaw puller Sattar Rari—and torched homes and fields.",
+      "date": {
+        "iso": "1971-04-25",
+        "displayBn": "২৫ এপ্রিল ১৯৭১",
+        "displayEn": "25 April 1971"
+      },
+      "casualties": {
+        "min": 47,
+        "max": 47,
+        "displayBn": "৪৭ জন",
+        "displayEn": "47",
+        "perSource": [
+          {
+            "sourceId": "ekattorer-rokktakto-charbaria",
+            "estimate": "47 (including 7 inside Sattar Rari's trench)",
+            "note": "Archive post #371666"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "ekattorer-rokktakto-charbaria",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371666,
+          "archiveUrl": "https://songramernotebook.com/archives/371666",
+          "evidenceSnippetBn": "পাক বাহিনী সেখানে ৭জন সহ ওই এলাকায় ৪৭ জনকে হত্যা করে।"
+        }
+      ]
+    },
+    "barishal-charkaua-moslem-mia-bari": {
+      "summaryBn": "বরিশাল সদর উপজেলার চরকাউয়া ইউনিয়নে মোসলেম মিয়ার বাড়িতে পাকিস্তানি হানাদার বাহিনী হানা দিয়ে নির্বিচারে ৪০ জন নিরস্ত্র মানুষকে হত্যা করে।",
+      "summaryEn": "During a raid on Moslem Mia's household in Charkaua Union of Barishal Sadar, Pakistani troops indiscriminately executed 40 civilians.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 40,
+        "max": 40,
+        "displayBn": "৪০ জন",
+        "displayEn": "40",
+        "perSource": [
+          {
+            "sourceId": "barishal-field-reports",
+            "estimate": "40",
+            "note": "Journalist Sushanta Das report"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সাংবাদিক সুশান্ত দাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371696,
+          "archiveUrl": "https://songramernotebook.com/archives/371696",
+          "evidenceSnippetBn": "সদর উপজেলার চরকাউয়া ইউনিয়নে মোসলেম ম্যার বাড়িতে হানাদাররা হানা দিয়ে যাকে পেয়েছে তাকে হত্যা করেছে। এই বাড়িতে ৪০ জনকে হত্যা করে পাক সেনারা।"
+        }
+      ]
+    },
+    "barishal-cadet-college-killing-field": {
+      "summaryBn": "১৯৭১ সালের সেপ্টেম্বরের প্রথম দিকে ঢাকা-বরিশাল মহাসড়কের বাবুগঞ্জ উপজেলার সাত মাইল এলাকায় অবস্থিত বরিশাল ক্যাডেট কলেজে ঘাঁটি গেড়ে পাকিস্তানি সেনারা স্থানীয় রাজাকারদের সহায়তায় আশপাশের গ্রামে গণহত্যা ও লুণ্ঠন চালায়। ৫ সেপ্টেম্বর মোহনগঞ্জ হাটের দিন দূর-দূরান্তের শতাধিক মানুষকে ধরে এনে কলেজের পেছনের পুকুরপাড়ে গুলি ও বেয়নেট দিয়ে হত্যা করে ডোবায় ফেলে দেয়; বিজয়ের পর সেখান থেকে বহু মাথার খুলি ও হাড়গোড় উদ্ধার হয়।",
+      "summaryEn": "Establishing a camp at Barishal Cadet College (Sat Mile, Babuganj) in early September 1971, Pakistani troops and local Razakars abducted civilians from Pangsha, Mehendiganj, Pratappur, and nearby villages—rounding up over a hundred people on Mohanganj market day (5 September)—and executed them by shooting and bayoneting behind the campus pond, where numerous skulls and bones were uncovered after 16 December.",
+      "date": {
+        "iso": "1971-09-05",
+        "displayBn": "সেপ্টেম্বর ১৯৭১ (বিশেষত ৫ সেপ্টেম্বর)",
+        "displayEn": "September 1971 (notably 5 September)"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক",
+        "displayEn": "100+",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "100+ rounded up on 5 September, most killed",
+            "note": "Moniruzzaman Shahin entry"
+          },
+          {
+            "sourceId": "barishal-field-reports",
+            "estimate": "100+",
+            "note": "Journalist Sushanta Ghosh report"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Local Razakars (Ohab Howladar, Najem Karmakar, Hashem Bepari, Nuru)"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501162,
+          "archiveUrl": "https://songramernotebook.com/archives/501162",
+          "evidenceSnippetBn": "৫ই সেপ্টেম্বর মোহনগঞ্জ হাটের দিন পাকিস্তানি বাহিনী দূর-দূরান্তের শতাধিক লোককে ধরে এনে ক্যাডেট কলেজে জড়ো করে, যাদের অধিকাংশকেই হত্যা করে একটি ডোবার মধ্যে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সাংবাদিক সুশান্ত ঘোষ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371703,
+          "archiveUrl": "https://songramernotebook.com/archives/371703",
+          "evidenceSnippetBn": "কলেজে শতাধিক মানুষকে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "barishal-gournadi-killing-field": {
+      "summaryBn": "১৯৭১ সালের মে মাসের প্রথম দিকে গৌরনদী সরকারি কলেজে প্রায় আড়াইশ সেনা ও ৫০ জন রাজাকার-আলবদর নিয়ে পাকিস্তানি বাহিনী স্থায়ী ক্যাম্প স্থাপন করে। কলেজের উত্তর পাশে একটি কূপ ও কলেজসংলগ্ন ঘাট (‘কসাইখানা’), এএসপি অফিসের নদীর পাড়, গয়নাঘাটা সেতু ও বাটাজোর মরার ভিটা—এই চারটি বধ্যভূমিতে প্রায় ১,২০০ মানুষকে হত্যা করা হয়। এছাড়া ১৪ মে দোনারকান্দি প্রতিরোধের প্রতিশোধে চাদশী ও কসবার আশপাশে ৭–৮টি গ্রামের মানুষের ওপর ব্রাশফায়ারে দুই শতাধিক মানুষ শহীদ হন।",
+      "summaryEn": "In early May 1971, roughly 250 Pakistani soldiers and 50 Razakar/Al-Badr collaborators established a permanent garrison at Gaurnadi Government College. Across the college camp pit ('Koshai-khana'), ASP Office riverbank, Goynaghata Bridge, and Batajor Morar Bhita, an estimated 1,200 people were murdered; a separate 14 May reprisal sweep through Kasba and Chadshi killed over 200 villagers.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে – ডিসেম্বর ১৯৭১ (বিশেষত ১৪ মে)",
+        "displayEn": "May – December 1971 (notably 14 May)"
+      },
+      "casualties": {
+        "min": 1200,
+        "max": null,
+        "displayBn": "প্রায় ১,২০০ (গৌরনদীর ৪ বধ্যভূমিতে সম্মিলিত)",
+        "displayEn": "~1,200 (combined across Gaurnadi's 4 killing fields)",
+        "perSource": [
+          {
+            "sourceId": "barishal-field-reports",
+            "estimate": "1,200 across 4 killing fields + 200+ in 14 May Chadshi/Kasba sweep",
+            "note": "Journalist Khokon Ahmed Hira field collection"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakars & Al-Badr"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সাংবাদিক খোকন আহম্মেদ হীরা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371699,
+          "archiveUrl": "https://songramernotebook.com/archives/371699",
+          "evidenceSnippetBn": "পাক সেনারা গৌরনদী কলেজের উত্তর পাশে একটি কূপ তৈরি করে সেখানে লাশ ফেলতো।"
+        }
+      ]
+    },
+    "barishal-hatem-peoner-ghatla": {
+      "summaryBn": "গৌরনদী কলেজ ক্যাম্পের উত্তর পাশে হাতেম ভূঁইয়ার বাড়ির সামনের খালের বাঁধানো ঘাটলা (‘হাতেম পিয়নের ঘাটলা’) ছিল হানাদার বাহিনীর অন্যতম বধ্যভূমি। রাজাকার কমান্ডার আফতাব উদ্দিন মিয়া ও তাঁর পুত্র সাহাবুদ্দিন মিয়ার সহায়তায় বেজগাতি, সিহিপাশা, কসবা, জলিরপাড়, টরকী ও চন্দ্রহারসহ আশপাশের এলাকা থেকে কয়েকশ মানুষকে ধরে এনে নির্যাতনের পর এখানে জবাই ও হত্যা করে খালের পানিতে ভাসিয়ে দেওয়া হয়।",
+      "summaryEn": "A masonry canal ghat in front of Hatem Bhuiyan's house immediately north of the Gaurnadi College army camp—known locally as 'Hatem Peoner Ghatla'—served as a regular execution point. Assisted by Razakar commander Aftab Uddin Mia and his son Sahabuddin Mia, troops brought hundreds of detainees from Bejgati, Sihipasha, Kasba, Jalirpar, Tarki, and Chandrahar to be slaughtered and dumped into the canal.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে – ডিসেম্বর ১৯৭১",
+        "displayEn": "May – December 1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "কয়েকশ জন",
+        "displayEn": "Several hundred",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Several hundred (6 named from Sihipasha)",
+            "note": "Moniruzzaman Shahin entry"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakar Commander Aftab Uddin Mia & Sahabuddin Mia"],
+      "namedMartyrs": ["উপেন সিকদার", "নান্টু চন্দ", "ভোলানাথ", "জিতেন", "সুভাষচন্দ্র দাস", "আদারী কর"],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504332,
+          "archiveUrl": "https://songramernotebook.com/archives/504332",
+          "evidenceSnippetBn": "পাকিস্তানি বাহিনীর গৌরনদী কলেজ ক্যাম্পের উত্তর পাশে হাতেম ভূঁইয়ার বাড়ির সামনের খালে বাঁধানো ঘাটলা, যা সকলের নিকট হাতেম পিয়নের ঘাটলা নামে পরিচিত।"
+        },
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সাংবাদিক খোকন আহম্মেদ হীরা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371699,
+          "archiveUrl": "https://songramernotebook.com/archives/371699",
+          "evidenceSnippetBn": "কলেজের উত্তর পাশে হাতেম পিয়নের বাড়ির খালপাড়ের ঘাটলায় মানুষ জবাই করে খালের পানিতে ভাসিয়ে দেওয়া হতো।"
+        }
+      ]
+    },
+    "barishal-goynaghata-bridge": {
+      "summaryBn": "গৌরনদী কলেজ ক্যাম্পের কাছে গয়নাঘাটা খালের ওপর গয়নাঘাটা ব্রিজে ১৯৭১ সালের ২৫ এপ্রিল থেকে ৮ ডিসেম্বর পর্যন্ত পাকিস্তানি বাহিনী ও রাজাকাররা কয়েকশ নিরস্ত্র মানুষকে লাইনে দাঁড় করিয়ে গুলি ও জবাই করে হত্যা করে খালে ফেলে দেয়। বিশেষত ২১ জুলাই রাজাকার কমান্ডার আফতাবউদ্দিন মিয়ার নির্দেশে মুক্তিযোদ্ধা বিমল চন্দ্র দাসের পিতা ও ভাইসহ ১৩ জনকে এ সেতুর ওপর গুলি করে হত্যা করা হয়। ১৭ জন শহীদের পরিচয় নথিভুক্ত হয়েছে।",
+      "summaryEn": "On Goynaghata Bridge near the Gaurnadi College garrison, Pakistani soldiers and collaborators carried out repeated mass executions from 25 April to 8 December 1971, shooting and slaughtering hundreds and throwing bodies into Goynaghata Khal. On 21 July, 13 captives—including the father and brother of freedom fighter Bimal Chandra Das—were shot dead atop the bridge; 17 victims are identified by name.",
+      "date": {
+        "iso": "1971-04-25",
+        "displayBn": "২৫ এপ্রিল – ৮ ডিসেম্বর ১৯৭১ (বিশেষত ২১ জুলাই)",
+        "displayEn": "25 April – 8 December 1971 (notably 21 July)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "কয়েকশ জন (১৭ জন চিহ্নিত)",
+        "displayEn": "Several hundred (17 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Several hundred (17 named martyrs; 13 executed on 21 July)",
+            "note": "Moniruzzaman Shahin entry"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army", "Razakar Commander Aftab Uddin Mia & Sahabuddin Mia"],
+      "namedMartyrs": [
+        "কালিচরণ দাস",
+        "নির্মল চন্দ্র দাস",
+        "উপেন পিয়ন",
+        "শিবু লাল দত্ত",
+        "খোকা বাবু দত্ত",
+        "সিদ্ধেশ্বর দত্ত",
+        "বিশ্বেশ্বর দত্ত",
+        "সুরেন ঠাকুর",
+        "সুভাষ দাস",
+        "রেনু পদ ডাক্তার",
+        "চিন্তা হরণ দত্ত",
+        "রামচন্দ্র বাড়ৈ",
+        "দ্বিজবর বাড়ৈ",
+        "বিশ্বনাথ দাস",
+        "হাকিম দেওয়ান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498525,
+          "archiveUrl": "https://songramernotebook.com/archives/498525",
+          "evidenceSnippetBn": "২৫শে এপ্রিল থেকে ৮ই ডিসেম্বর পর্যন্ত পাকিস্তানি হানাদার বাহিনী এখানে কয়েকশ মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সাংবাদিক খোকন আহম্মেদ হীরা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371699,
+          "archiveUrl": "https://songramernotebook.com/archives/371699",
+          "evidenceSnippetBn": "গার্লস হাইস্কুলের পার্শ্ববর্তী পুল ও গয়না ঘাটা সেতুর উপর বসে মানুষ খুন করে খালে ফেলতো পাক সেনারা।"
+        }
+      ]
+    },
+    "barishal-batajor-morar-bhita": {
+      "summaryBn": "গৌরনদী উপজেলার বাটাজোর এলাকায় সেতুতে পাকিস্তানি সেনারা বাংকার স্থাপন করেছিল এবং বাটাজোরের ‘মরার ভিটা’ গৌরনদীর চারটি প্রধান বধ্যভূমির একটি ছিল, যেখানে আশপাশের এলাকা থেকে ধরে আনা নিরীহ মানুষকে হত্যা করা হতো।",
+      "summaryEn": "Fortified with Pakistani army bunkers along the highway bridge, Batajor's 'Morar Bhita' in Gaurnadi was one of the upazila's four major 1971 killing fields where detained civilians from surrounding areas were executed.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে – ডিসেম্বর ১৯৭১",
+        "displayEn": "May – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "গৌরনদীর ৪ বধ্যভূমিতে সম্মিলিত ~১,২০০",
+        "displayEn": "Part of ~1,200 across Gaurnadi's 4 killing fields",
+        "perSource": []
+      },
+      "perpetrators": ["Pakistan Army", "Razakars"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সাংবাদিক খোকন আহম্মেদ হীরা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371699,
+          "archiveUrl": "https://songramernotebook.com/archives/371699",
+          "evidenceSnippetBn": "বাটজোর মরার ভিটা, এএসপি অফিসের নদীর পাড়, গয়নাঘাটা সেতু ও সরকারি কলেজের সংলগ্ন ঘাট"
+        }
+      ]
+    },
+    "barishal-rajihar-christianbari-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১৭ জুন আগৈলঝাড়া উপজেলার রাজিহার খ্রিস্টানপাড়া গণহত্যার পর রাজিহার হাইস্কুলের শিক্ষক অতুল চন্দ্র বালার নেতৃত্বে স্থানীয়রা ৭ জন শহীদের (হালদার পরিবারের সদস্য) মরদেহ নৌকায় করে হালদার বাড়িতে এনে একটি গণকবরে সমাহিত করেন। পরবর্তীকালে শহীদদের স্মরণে গণকবরের স্থানে একটি স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "Following the 17 June 1971 massacre at Rajihar Christianpara in Agailjhara, local residents led by Rajihar High School teacher Atul Chandra Bala recovered the bodies of seven slain members of the Halder family by boat and buried them in a mass grave at Halder Bari, where a memorial monument was later erected.",
+      "date": {
+        "iso": "1971-06-17",
+        "displayBn": "১৭ জুন ১৯৭১",
+        "displayEn": "17 June 1971"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন",
+        "displayEn": "7",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "7",
+            "note": "All 7 Halder family martyrs named with ages"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [
+        "নরেন হালদার",
+        "স্যামুয়েল হালদার",
+        "হরলাল হালদার",
+        "টমাস হালদার",
+        "অগাস্টিন হালদার",
+        "দানিয়েল হালদার",
+        "বিমল হালদার"
+      ],
+      "memorialStatus": "Memorial monument constructed at the mass grave site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503080,
+          "archiveUrl": "https://songramernotebook.com/archives/503080",
+          "evidenceSnippetBn": "১৭ই জুন রাজিহার খ্রিস্টানপাড়া গণহত্যার পর রাজিহার হাইস্কুলের শিক্ষক অতুল চন্দ্র বালার নেতৃত্বে স্থানীয় কয়েক ব্যক্তি ৭ জন শহীদের লাশ নৌকায় করে হালদার বাড়ি নিয়ে এসে গণকবরে সমাহিত করেন।"
+        }
+      ]
+    },
+    "barishal-ketnar-bil-ketnarkola": {
+      "summaryBn": "১৯৭১ সালের ১ জ্যৈষ্ঠ (মে মাসের মাঝামাঝি) সকালে আগৈলঝাড়া উপজেলার চেংগুটিয়া ও রাজিহারের কেতনার বিল পাড়ি দিয়ে প্রাণ বাঁচাতে পালানোর সময় পাকিস্তানি সেনাদের ব্রাশফায়ারে সহস্রাধিক নিরস্ত্র নারী-পুরুষ ও শিশু শহীদ হন। প্রত্যক্ষদর্শী বিমল পাত্র ও অন্যান্যদের তথ্যমতে কেতনারকোলার পাঁচটি গণকবরে যথাক্রমে ৮৫, ৬০, ৪৬, ৪০ ও ৩০টি লাশ, অনীল ব্যাপারীর বাড়িতে ৪৬টি, কেষ্ট পাত্রের বাড়ির ১৯ জন এবং বীরেন্দ্রনাথ ঢালীর ভিটায় ৪টি লাশ মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "On 1 Jaishtha (mid-May 1971), thousands of civilians fleeing across Ketnar Bil in Rajihar/Chengutia (Agailjhara) were ambushed by Pakistani machine-gun fire, leaving over a thousand dead—predominantly women and children. Survivors buried victims across multiple mass graves at Ketnarkola (five pits holding 85, 60, 46, 40, and 30 bodies), Anil Bepari's homestead (46), Keshto Patra's homestead (19 family members plus others), and Birendranath Dhali's home (4).",
+      "date": {
+        "iso": "1971-05-15",
+        "displayBn": "১ জ্যৈষ্ঠ ১৩৭৮ (মে ১৯৭১)",
+        "displayEn": "Mid-May 1971 (1 Jaishtha 1378)"
+      },
+      "casualties": {
+        "min": 311,
+        "max": 1000,
+        "displayBn": "৩১১+ (গণকবরে চিহ্নিত) থেকে সহস্রাধিক",
+        "displayEn": "311+ in documented pits to 1,000+",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "311 in documented pits (85+60+46+40+30 + 46 + 4)",
+            "note": "Dr. M. A. Hasan entry citing eyewitness Bimal Patra"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "1,000+ killed across Ketnar Bil",
+            "note": "Archive post #371697 (many bodies remained unburied in the wetland)"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484372,
+          "archiveUrl": "https://songramernotebook.com/archives/484372",
+          "evidenceSnippetBn": "বরিশাল জেলার আগৈলঝাড়া থানার রাজিহার গ্রামের কেতনারকোলায় পাঁচটি গর্তে যথাক্রমে ৮৫, ৬০, ৪৬, ৪০ ও ৩০টি লাশ পুতে রাখা হয়"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371697,
+          "archiveUrl": "https://songramernotebook.com/archives/371697",
+          "evidenceSnippetBn": "পাক সেনাদের ব্রাশ ফায়ারে কেতনার বিলে সহস্রাধিক মানুষ ঘটনাস্থলেই শহীদ হন।"
+        }
+      ]
+    },
+    "barishal-kathira-bazar-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২০ মে সকালে পাকিস্তানি হানাদার বাহিনী আগৈলঝাড়ার কাঠিরা গ্রাম ঘেরাও করে দুজন ভিক্ষুককে হত্যা করে এবং গ্রামে আশ্রয় নেওয়া ৪৫ জন মুক্তিযোদ্ধাকে ধরে গির্জার সামনের ডোবায় ও কাঠিরা বাজারে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে। প্রত্যক্ষদর্শী জগদীশ পাত্রের সাক্ষ্যে পাশের রাজিহার রাংতা বিলে আরও ৫০০ জন, ফান্সিস হালদারের বাড়িতে ৮ জন এবং দক্ষিণ সিহিপাশায় ২০ জন হত্যার কথা উল্লেখ রয়েছে।",
+      "summaryEn": "On the morning of 20 May 1971, Pakistani forces encircled Kathira village in Agailjhara, shot two beggars at Kathira Bazar, and rounded up 45 sheltering freedom fighters, executing them in a line beside a pond in front of the local church where villagers later buried them. Eyewitness Jagadish Patra also documented killings at nearby Rajihar Rangta Bil (500), Francis Halder's house (8), and South Sihipasha (20).",
+      "date": {
+        "iso": "1971-05-20",
+        "displayBn": "২০ মে ১৯৭১",
+        "displayEn": "20 May 1971"
+      },
+      "casualties": {
+        "min": 45,
+        "max": 47,
+        "displayBn": "৪৫–৪৭ জন (কাঠিরা গ্রামে)",
+        "displayEn": "45–47 (at Kathira)",
+        "perSource": [
+          {
+            "sourceId": "barishal-field-reports",
+            "estimate": "45 freedom fighters + 2 beggars at Kathira (plus 500 at Rangta Bil)",
+            "note": "Eyewitness Jagadish Patra testimony collected by Khokon Ahmed Hira"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "45 freedom fighters shot at church pond in Kathira",
+            "note": "Archive post #371697"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সাংবাদিক খোকন আহম্মেদ হীরা (সাক্ষ্য: জগদীশ পাত্র)",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371698,
+          "archiveUrl": "https://songramernotebook.com/archives/371698",
+          "evidenceSnippetBn": "১৯৭১ সালের ২০ মে সকালে কাঠিরা বাজারে দু’জন ভিক্ষুকে হত্যা করে পুরো গ্রামটি ঘেরাও করে রাখে। ওই সময় হানাদাররা কাঠিরা গ্রামে আশ্রয় নেওয়া ৪৫ জন মুক্তিযোদ্ধাকে ধরে এনে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371697,
+          "archiveUrl": "https://songramernotebook.com/archives/371697",
+          "evidenceSnippetBn": "পাক হানাদাররা এই উপজেলার কাঠীরা গ্রামের গীর্জার সামনের একটি ডোবায় গুলি করে ৪৫ জন মুক্তিযোদ্ধাকে হত্যা করেছিল।"
+        }
+      ]
+    },
+    "barishal-kalaskathi-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৮ মে দুটি লঞ্চে করে এসে পাকিস্তানি সেনাবাহিনী বাকেরগঞ্জ উপজেলার হিন্দু-অধ্যুষিত কলসকাঠী গ্রাম ঘিরে ফেলে। বিভিন্ন বাড়ি থেকে কয়েকশ মানুষকে ধরে কলসকাঠী বন্দরে জড়ো করে প্রায় ৪০০ জনকে নৃশংসভাবে হত্যা করে। স্থানীয়ভাবে ব্যক্তিগত উদ্যোগে এখানে একটি স্মৃতিফলক নির্মিত হয়েছে।",
+      "summaryEn": "Arriving in two launches on 28 May 1971, Pakistani soldiers surrounded the predominantly Hindu village of Kalaskathi in Bakerganj, marched hundreds of residents to Kalaskathi Bandar, and massacred approximately 400 people. A private memorial plaque has since been erected at the site.",
+      "date": {
+        "iso": "1971-05-28",
+        "displayBn": "২৮ মে ১৯৭১",
+        "displayEn": "28 May 1971"
+      },
+      "casualties": {
+        "min": 400,
+        "max": 400,
+        "displayBn": "প্রায় ৪০০ জন",
+        "displayEn": "~400",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~400",
+            "note": "Also documented in Sushanta Ghosh report"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": "Private memorial plaque constructed.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুশান্ত ঘোষ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371702,
+          "archiveUrl": "https://songramernotebook.com/archives/371702",
+          "evidenceSnippetBn": "একাত্তরের ২৮ মে হিন্দু প্রধান এলাকা কলসকাঠী এলাকায় পাক সেনা দু’টি লঞ্চে করে এসে কলসকাঠী গ্রাম ঘিরে ফেলে"
+        }
+      ]
+    },
+    "barishal-bebaj-massacre": {
+      "summaryBn": "১৯৭১ সালে বাকেরগঞ্জ উপজেলার বেবাজ এলাকায় সংঘটিত গণহত্যায় পাকিস্তানি বাহিনী দুই শতাধিক নারী, পুরুষ ও শিশুকে হত্যা করে। স্থানটিতে কোনো স্মৃতিচিহ্ন নির্মিত হয়নি।",
+      "summaryEn": "During the 1971 massacre at Bebaj in Bakerganj Upazila, Pakistani forces killed over 200 women, men, and children. No memorial marker has been built at the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "২০০+",
+        "displayEn": "200+",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "200+",
+            "note": "Also documented in Sushanta Ghosh report"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": "Unmarked (no memorial constructed).",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুশান্ত ঘোষ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371702,
+          "archiveUrl": "https://songramernotebook.com/archives/371702",
+          "evidenceSnippetBn": "বেবাজ গণহত্যায় ২ শতাধিক নারী পুরুষ ও শিশু নিহত হয়। এখানে কোন স্মৃতি চিহ্ন নেই।"
+        }
+      ]
+    },
+    "barishal-shyampur-killing-field": {
+      "summaryBn": "১৯৭১ সালে বাকেরগঞ্জ উপজেলার শ্যামপুর বধ্যভূমিতে পাকিস্তানি সেনাবাহিনী ৩০ থেকে ৪০ জন নিরস্ত্র মানুষকে হত্যা করে।",
+      "summaryEn": "At the Shyampur killing field in Bakerganj Upazila, Pakistani forces executed 30 to 40 unarmed civilians during the 1971 war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 30,
+        "max": 40,
+        "displayBn": "৩০–৪০ জন",
+        "displayEn": "30–40",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "30-40",
+            "note": "Also documented in Sushanta Ghosh report"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুশান্ত ঘোষ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371702,
+          "archiveUrl": "https://songramernotebook.com/archives/371702",
+          "evidenceSnippetBn": "শ্যামপুর বধ্যভূমিতে হত্যা করা হয়েছে ৩০/৪০ জনকে"
+        }
+      ]
+    },
+    "barishal-muladi-patarchar-beltala": {
+      "summaryBn": "১৯৭১ সালে মুলাদী পৌর এলাকা ও পার্শ্ববর্তী গ্রামে অভিযান চালিয়ে পাকিস্তানি বাহিনী পাতারচর গ্রামের মহিলগুদিতে একসঙ্গে ৫০ জন এবং বেলতলা এলাকায় আরও ২০ জন নিরীহ মানুষকে গুলি করে হত্যা করে। উপজেলা মুক্তিযোদ্ধা সংসদ কমান্ডার হাবিবুর রহমান হাওলাদারের তথ্যমতে নিহতদের লাশ খোলা জায়গায় পড়ে ছিল।",
+      "summaryEn": "During raids around Muladi municipality in 1971, Pakistani forces shot dead 50 civilians together at Mahilgudi in Patarchar village and another 20 at Beltala, leaving bodies unburied according to Upazila Muktijoddha Sangsad commander Habibur Rahman Howladar.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 70,
+        "max": 70,
+        "displayBn": "৭০ জন (মহিলগুদি ৫০, বেলতলা ২০)",
+        "displayEn": "70 (50 at Mahilgudi, 20 at Beltala)",
+        "perSource": [
+          {
+            "sourceId": "barishal-field-reports",
+            "estimate": "70",
+            "note": "Upazila FF Commander Habibur Rahman Howladar"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "উপজেলা মুক্তিযোদ্ধা সংসদ কমান্ডার হাবিবুর রহমান হাওলাদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371700,
+          "archiveUrl": "https://songramernotebook.com/archives/371700",
+          "evidenceSnippetBn": "পাতার চর গ্রামের মহিলগুদি গ্রামে একই সঙ্গে ৫০ জনকে গুলি করে হত্যা করে ফেলে রাখে।"
+        }
+      ]
+    },
+    "barishal-ujirpur-barakotha-killing-fields": {
+      "summaryBn": "সাংবাদিক সুশান্ত ঘোষের সরেজমিন তথ্যে উজিরপুর উপজেলার বরাকোটা ও খাটিয়ালপাড়া এলাকায় পাঁচটি বধ্যভূমি নথিভুক্ত হয়েছে—বরাকোটা মুক্তিযোদ্ধা মিলন কেন্দ্রে অর্ধশত, খাটিয়ালপাড়ায় ২০ জন, উত্তর বরাকোটা মালিকবাড়িতে ১০ জন, বরাকোটা চন্দ্রকান্ত হালদার বাড়িতে ১০ জন এবং বরাকোটা দরগাবাড়িতে ১ জনসহ মোট প্রায় ৯১ জন শহীদ হন।",
+      "summaryEn": "Field documentation by journalist Sushanta Ghosh identifies five 1971 killing sites centered on Barakotha Union in Ujirpur—Barakotha Muktijoddha Milan Kendra (~50 killed), Khatialpara (20), Uttar Barakotha Malikbari (10), Chandra Kanta Halder Bari (10), and Barakotha Dargabari (1), totaling roughly 91 victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 91,
+        "max": 91,
+        "displayBn": "প্রায় ৯১ জন",
+        "displayEn": "~91",
+        "perSource": [
+          {
+            "sourceId": "barishal-field-reports",
+            "estimate": "~91 across 5 sites in Barakotha/Khatialpara",
+            "note": "Sushanta Ghosh field survey"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সুশান্ত ঘোষ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371705,
+          "archiveUrl": "https://songramernotebook.com/archives/371705",
+          "evidenceSnippetBn": "বরাকোটা মুক্তিযোদ্ধা মিলন কেন্দ্রে অর্ধশত জনকে, খাটিয়ালপাড়ায় ২০ জনকে ও বরাকোটা চন্দ্রকান্ত হালদার বাড়ীতে ১০ জনকে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "barishal-banaripara-gava-killing-fields": {
+      "summaryBn": "সরেজমিন প্রতিবেদনে বানারীপাড়া উপজেলার গাভা ইউনিয়নে পাঁচটি বধ্যভূমি চিহ্নিত হয়েছে—দক্ষিণ গাভা নরেরকাঠিতে ১০০ জন, গাভা রামচন্দ্রপুর বীরমহলে অর্ধশতাধিক, গাভা পূর্ব বীরমহল বাওইনের হাটে ৪০ জন, গাভা বাজারে ৩০ জন এবং গাভা বিলবাড়িতে ৭ জনসহ মোট দুই শতাধিক নারী-পুরুষ ও শিশু শহীদ হন।",
+      "summaryEn": "Field surveys in Banaripara's Gava Union document five 1971 killing sites—Dakshin Gava Narerkathi (100 killed), Gava Ramchandrapur Birmahal (50+), Gava Purba Birmahal Baoiner Hat (40), Gava Bazar (30), and Gava Bilbari (7), totaling over 227 women, men, and children.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 227,
+        "max": null,
+        "displayBn": "২২৭+",
+        "displayEn": "227+",
+        "perSource": [
+          {
+            "sourceId": "barishal-field-reports",
+            "estimate": "227+ across 5 sites in Gava Union",
+            "note": "Sushanta Ghosh field survey"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সুশান্ত ঘোষ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371701,
+          "archiveUrl": "https://songramernotebook.com/archives/371701",
+          "evidenceSnippetBn": "গাভা নরেরকাঠি বধ্যভূমিতে ১শ’ জনকে, গাভা বাজার বধ্যভূমিতে ৩০ জনকে, গাভা বিল্ববাড়ি বধ্যভূমিতে ৭ জনকে"
+        }
+      ]
+    },
+    "barishal-mehendiganj-badirpur-pul": {
+      "summaryBn": "১৯৭১ সালের মে মাসের প্রথম দিক থেকে পাকিস্তানি বাহিনী মেহেন্দিগঞ্জের বদিরপুর পুল, বালিকা বিদ্যালয় সংলগ্ন খালের মুখ ও থানা খালে বিভিন্ন এলাকা থেকে ধরে আনা নিরস্ত্র মানুষকে দাঁড় করিয়ে গুলি করে হত্যা করত। স্বাধীনতার পর ১৯ ডিসেম্বর এসব স্থান থেকে শত শত নরকঙ্কাল ও মাথার খুলি উদ্ধার করা হয়; তিনটি বধ্যভূমি চিহ্নিত হলেও কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি।",
+      "summaryEn": "Beginning in early May 1971, Pakistani raiding parties regularly brought captives to Badirpur Bridge, the canal mouth beside the Girls' School, and Thana Khal in Mehendiganj and shot them dead. Hundreds of skeletons and skulls were recovered on 19 December 1971; though all three sites are identified, no monument has been built.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে – ডিসেম্বর ১৯৭১",
+        "displayEn": "May – December 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক (১৯ ডিসেম্বর শত শত নরকঙ্কাল উদ্ধার)",
+        "displayEn": "Hundreds (hundreds of skeletons recovered 19 Dec 1971)",
+        "perSource": [
+          {
+            "sourceId": "barishal-field-reports",
+            "estimate": "Hundreds of skeletons recovered on 19 Dec 1971",
+            "note": "Sardar Anisur Rahman (Upazila Muktijoddha Sahayak Parishad)"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": "Three killing sites identified but no memorial pillar built.",
+      "citations": [
+        {
+          "sourceId": "barishal-field-reports",
+          "entryAuthorBn": "সরদার আনিচুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371706,
+          "archiveUrl": "https://songramernotebook.com/archives/371706",
+          "evidenceSnippetBn": "দেশ স্বাধীন হওয়ার পর ১৯ ডিসেম্বর এখানে শত শত নরকঙ্কাল ও মাথার খুলি পাওয়া যায়।"
+        }
+      ]
+    }
+  }
+}

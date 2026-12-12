@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.001.006",
+    "district": "Pirojpur",
+    "districtBn": "পিরোজপুর",
+    "note": "Initial entry remapped from historical 1971 Greater Barishal archive during Phase 2A pilot; full Pirojpur extraction scheduled in alphabetical order.",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "pirojpur-atghar-kuriana-peyarabagan": {
+      "summaryBn": "১৯৭১ সালের ৭, ৯ ও ১০ জুন তৎকালীন বরিশাল জেলার পিরোজপুর মহকুমার (বর্তমান পিরোজপুর জেলার নেছারাবাদ/স্বরূপকাঠি উপজেলা) আটঘর কুড়িয়ানা পেয়ারাবাগান এলাকায় আশ্রয় নেওয়া শত শত নিরস্ত্র নারী-পুরুষ ও শিশুর ওপর পাকিস্তানি সেনাবাহিনী ব্যাপক আক্রমণ চালায়। প্রত্যক্ষদর্শী ব্রজেন্দ্রনাথ মল্লিকের ভাষ্যমতে, হামলার পর কেবল আটঘর কুড়িয়ানার অধিবাসীদের মধ্য থেকেই ৪৮৩ জনের মৃতদেহ উদ্ধার করা হয়েছিল।",
+      "summaryEn": "On 7, 9, and 10 June 1971, Pakistani forces surrounded and attacked hundreds of civilians sheltering in the guava orchards of Atghar Kuriana (historically Pirojpur subdivision of Barishal; now Nesarabad/Swarupkathi Upazila, Pirojpur). According to survivor Brajendranath Mallik, 483 bodies were recovered from among the residents of Atghar Kuriana alone.",
+      "date": {
+        "iso": "1971-06-07",
+        "displayBn": "৭, ৯ ও ১০ জুন ১৯৭১",
+        "displayEn": "7, 9 & 10 June 1971"
+      },
+      "casualties": {
+        "min": 483,
+        "max": null,
+        "displayBn": "৪৮৩+",
+        "displayEn": "483+",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "483 bodies recovered",
+            "note": "Dr. M. A. Hasan entry citing eyewitness Brajendranath Mallik"
+          }
+        ]
+      },
+      "perpetrators": ["Pakistan Army"],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485067,
+          "archiveUrl": "https://songramernotebook.com/archives/485067",
+          "evidenceSnippetBn": "সেদিন আটঘর কুড়িয়ানার অধিবাসীদের মধ্য থেকে ৪৮৩ জনের মৃতদেহ খুঁজে পাওয়া যায়।"
+        }
+      ]
+    }
+  }
+}
