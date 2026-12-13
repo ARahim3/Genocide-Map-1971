@@ -97,6 +97,8 @@ GENERIC_EN = {
     "quarter", "quarters", "bahini", "pargana", "parishad", "corporation",
     "nursery", "agro", "bhuiyan", "chowdhury", "sarkar", "sardar", "bepari",
     "mandal", "mondol", "patwari", "majumdar", "howlader", "khan", "mia", "ali",
+    "lines", "cda", "bangladesh", "complex", "bhaban", "foot", "former", "front",
+    "grounds", "nearby", "now", "opposite", "compound", "residential",
 }
 
 GENERIC_BN = {
@@ -121,6 +123,9 @@ GENERIC_BN = {
     "সিটি", "কর্পোরেশন", "মহাশ্মশান", "জুট", "সুগার", "চিনি", "সিমেন্ট",
     "নার্সারি", "খেলার", "ভূঁইয়া", "চৌধুরী", "সরকার", "সর্দার", "ব্যাপারী",
     "মণ্ডল", "মন্ডল", "পাটোয়ারী", "মজুমদার", "হাওলাদার", "খান", "মিয়া", "আলী",
+    "বাড়ী", "মহানগর", "সিডিএ", "কমপ্লেক্স", "ভবন", "পাদদেশ", "নিকটবর্তী",
+    "বর্তমানে", "পাশের", "সামনের", "সংলগ্ন", "প্রাঙ্গণ", "মাঠ", "পুকুরপাড়",
+    "জমিদার", "মাধ্যমিক", "নির্যাতন", "কেন্দ্র", "টর্চার", "সেল",
 }
 
 # Specific facility pairs allowed to match when the site itself names that exact facility
@@ -277,8 +282,21 @@ def admin_tokens(site: dict[str, Any]) -> set[str]:
         "daganbhuiya", "parshuram", "হোমনার", "বেলাবো", "স্বরূপকাঠি",
         "মঠবাড়িয়া", "টেকনাফ", "জুড়ি", "dupchanchia", "দুপচাঁচিয়া",
         "bancharampur", "বাঞ্ছারামপুর", "brahmanbaria",
+        "chapainawabganj", "chittagong", "coxs", "cox", "কক্সবাজার", "চাঁপাইনবাবগঞ্জ",
     })
     return toks
+
+
+def is_generic_bn_inflected(tok: str) -> bool:
+    """Detect Bangla genitive/locative inflections of generic words (e.g. বিদ্যালয়ের, স্টেশনের, বাড়ির)."""
+    if tok in GENERIC_BN:
+        return True
+    for suf in ("গুলোর", "সমূহের", "গুলোর", "সমূহ", "গুলো", "দের", "য়ের", "ের", "র", "য়", "ে", "টি", "টা"):
+        if tok.endswith(suf) and len(tok) - len(suf) >= 3:
+            stem = tok[:-len(suf)]
+            if stem in GENERIC_BN:
+                return True
+    return False
 
 
 def distinctive_tokens(site: dict[str, Any]) -> set[str]:
@@ -287,7 +305,9 @@ def distinctive_tokens(site: dict[str, Any]) -> set[str]:
     all_toks = tokenize(f"{site['name']} {site['nameBn']} {site['location']} {site['locationBn']}")
     return {
         t for t in all_toks
-        if t not in GENERIC_EN and t not in GENERIC_BN and t not in adm
+        if t not in GENERIC_EN
+        and not is_generic_bn_inflected(t)
+        and t not in adm
     }
 
 
@@ -318,14 +338,17 @@ def is_valid_geocode_hit(site: dict[str, Any], hit: dict[str, Any]) -> bool:
         if not d_toks or (r_toks & d_toks) or any(len(dt) >= 4 and dt in r_compact for dt in d_toks):
             return True
 
-    # 2. Match on distinctive proper noun (exact token, or >=5-char stem overlap)
-    if d_toks:
-        if r_toks & d_toks:
+    # 2. Match on distinctive proper noun (exact token, or >=5-char stem overlap on non-generic result tokens)
+    r_distinct = {
+        rt for rt in r_toks
+        if rt not in GENERIC_EN and not is_generic_bn_inflected(rt)
+    }
+    if d_toks and r_distinct:
+        if r_distinct & d_toks:
             return True
         for dt in d_toks:
             if len(dt) >= 5 and (
-                dt in r_compact
-                or any(len(rt) >= 5 and (rt.startswith(dt[:5]) or dt.startswith(rt[:5])) for rt in r_toks)
+                any(len(rt) >= 5 and (rt.startswith(dt[:5]) or dt.startswith(rt[:5])) for rt in r_distinct)
             ):
                 return True
 
@@ -344,13 +367,32 @@ def is_valid_geocode_hit(site: dict[str, Any], hit: dict[str, Any]) -> bool:
     return False
 
 
-def classify_precision(osm_key: str, osm_val: str, result_name: str) -> str:
+def classify_precision(osm_key: str, osm_val: str, result_name: str, site: dict[str, Any] | None = None) -> str:
     low = result_name.lower()
     if any(k in low for k in ["বধ্যভূমি", "গণকবর", "killing field", "mass grave", "memorial", "smriti"]):
         return "exact"
+    site_low = nfc_lower(f"{site['name']} {site['nameBn']}") if site else ""
+    # Only promote POI buildings/facilities to 'exact' when the site itself refers to that landmark type
     if osm_key in {"historic", "railway", "aeroway", "military", "man_made", "bridge"}:
+        if osm_key == "railway" and not re.search(r"rail|station|স্টেশন|ষ্টেশন|রেল", site_low):
+            return "locality"
+        if osm_key == "aeroway" and not re.search(r"airport|aerodrome|বিমানবন্দর", site_low):
+            return "locality"
+        if osm_key == "bridge" and not re.search(r"bridge|সেতু|ব্রিজ|পুল", site_low):
+            return "locality"
         return "exact"
     if osm_val in EXACT_OSM_TYPES:
+        # Hospitals, mosques, schools, colleges, parks only count as exact if the site names that kind of place
+        if osm_val == "hospital" and not re.search(r"hospital|হাসপাতাল|health|স্বাস্থ্য|medical|মেডিকেল", site_low):
+            return "locality"
+        if osm_val in {"school", "college", "university"} and not re.search(r"school|college|university|pti|madrasa|academy|স্কুল|বিদ্যালয়|কলেজ|বিশ্ববিদ্যালয়|মাদ্রাসা|পিটিআই|একাডেমি", site_low):
+            return "locality"
+        if osm_val == "place_of_worship" and not re.search(r"mosque|masjid|temple|mandir|mazar|ashram|church|মসজিদ|মন্দির|মাজার|আশ্রম", site_low):
+            return "locality"
+        if osm_val in {"park", "pitch", "playground", "stadium", "museum", "water", "pond"} and not re.search(r"park|stadium|lake|dighi|pond|পার্ক|স্টেডিয়াম|লেক|দিঘি|পুকুর|মাঠ", site_low):
+            return "locality"
+        if osm_val in {"office", "ngo", "company", "foundation"}:
+            return "locality"
         return "exact"
     return "locality"
 
@@ -569,7 +611,7 @@ def geocode_all(
                     continue
                 if not is_valid_geocode_hit(site, h):
                     continue
-                prec = classify_precision(h["osm_key"], h["osm_value"], h["name"])
+                prec = classify_precision(h["osm_key"], h["osm_value"], h["name"], site)
                 chosen = {
                     "lat": round(lat, 6),
                     "lng": round(lng, 6),
@@ -600,7 +642,7 @@ def geocode_all(
                         continue
                     if not is_valid_geocode_hit(site, h):
                         continue
-                    prec = classify_precision(h["osm_key"], h["osm_value"], h["name"])
+                    prec = classify_precision(h["osm_key"], h["osm_value"], h["name"], site)
                     chosen = {
                         "lat": round(lat, 6),
                         "lng": round(lng, 6),
