@@ -720,6 +720,89 @@
       "titleBn": "দৈনিক সংবাদ (২১ মে ১৯৯৩)",
       "year": 1993,
       "type": "newspaper"
+    },
+    "daily-sangbad-1995-11-25": {
+      "title": "Daily Sangbad (25 November 1995)",
+      "titleBn": "দৈনিক সংবাদ (২৫ নভেম্বর ১৯৯৫)",
+      "year": 1995,
+      "type": "newspaper"
+    },
+    "islam-meherpurer-itihas-vol1": {
+      "title": "Meherpurer Itihas (Vol. 1)",
+      "titleBn": "মেহেরপুরের ইতিহাস (প্রথম খণ্ড)",
+      "author": "Syed Aminul Islam",
+      "authorBn": "সৈয়দ আমিনুল ইসলাম",
+      "type": "regional-history"
+    },
+    "azam-meherpurer-itihas-vol1": {
+      "title": "Meherpurer Itihas (Vol. 1)",
+      "titleBn": "মেহেরপুরের ইতিহাস (প্রথম খণ্ড)",
+      "author": "Tozammel Azam",
+      "authorBn": "তোজাম্মেল আযম",
+      "type": "regional-history"
+    },
+    "tajul-sylhete-muktijuddher-shohid-smarok": {
+      "title": "Sylhete Muktijuddher Shohid Smarok",
+      "titleBn": "সিলেটে মুক্তিযুদ্ধের শহীদ স্মারক",
+      "author": "Tajul Mohammad",
+      "authorBn": "তাজুল মোহাম্মদ",
+      "type": "book"
+    },
+    "tajul-sylhete-muktijuddher-smarok": {
+      "title": "Sylhete Muktijuddher Smarok",
+      "titleBn": "সিলেটে মুক্তিযুদ্ধের স্মারক",
+      "author": "Tajul Mohammad",
+      "authorBn": "তাজুল মোহাম্মদ",
+      "type": "book"
+    },
+    "tajul-sylhete-juddhokotha": {
+      "title": "Sylhete Juddhokotha",
+      "titleBn": "সিলেটে যুদ্ধকথা",
+      "author": "Tajul Mohammad",
+      "authorBn": "তাজুল মোহাম্মদ",
+      "type": "book"
+    },
+    "daily-azad-1972-02-26": {
+      "title": "Daily Azad (26 February 1972)",
+      "titleBn": "দৈনিক আজাদ (২৬ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-02-26": {
+      "title": "Daily Purbodesh (26 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (২৬ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-01-26": {
+      "title": "Daily Purbodesh (26 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (২৬ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1972-02-26": {
+      "title": "Daily Sangbad (26 February 1972)",
+      "titleBn": "দৈনিক সংবাদ (২৬ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-04-08": {
+      "title": "Daily Purbodesh (8 April 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৮ এপ্রিল ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1972-02-11": {
+      "title": "Daily Sangbad (11 February 1972)",
+      "titleBn": "দৈনিক সংবাদ (১১ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-02-03": {
+      "title": "Daily Purbodesh (3 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৩ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
     }
   }
 }

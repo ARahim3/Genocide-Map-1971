@@ -1,0 +1,986 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.008",
+    "district": "Meherpur",
+    "districtBn": "মেহেরপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "meherpur-meherpur-college": {
+      "summaryBn": "পাকিস্তানি বাহিনী ১৯–২০ এপ্রিল ১৯৭১ মেহেরপুর সরকারি কলেজ ক্যাম্পাসে মূল ঘাঁটি গড়ে; বিজ্ঞান ভবনের নিচতলা ইন্টারোগেশন সেল ও কলেজ হোস্টেল নির্যাতনকেন্দ্র হিসেবে ব্যবহৃত হয়। রাজাকারদের সহায়তায় মেহেরপুর ও চুয়াডাঙ্গার নানা এলাকা থেকে স্বাধীনতাকামী নারী-পুরুষকে এনে নির্যাতনের পর হত্যা করে কলেজ মাঠে ফেলা হতো; মাঠের আমবাগানে বন্দিদের পা বেঁধে ঝুলিয়ে নির্যাতনের বিবরণও রয়েছে। এটিকে জেলার সবচেয়ে বড় বধ্যভূমি বলা হয়; স্বাধীনতার পর এখানে মাথার খুলি, হাড়গোড়, চুল ও কাপড় পাওয়া যায়।",
+      "summaryEn": "On 19–20 April 1971 the Pakistan Army set up its main base on the Meherpur Government College campus, using the science building's ground floor as an interrogation cell and the college hostel as a torture house. With Razakar help, pro-independence men and women from across Meherpur and Chuadanga were brought here, tortured and killed, and their bodies dumped on the college field; sources also describe prisoners being hung by their feet from mango trees in the field. It is described as the district's largest killing field; skulls, bones, hair and clothing were found here after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯–২০ এপ্রিল ১৯৭১-এ ঘাঁটি স্থাপনের পর মুক্তিযুদ্ধজুড়ে",
+        "displayEn": "From the base's establishment on 19–20 April 1971 through the war"
+      },
+      "casualties": {
+        "min": 500,
+        "max": null,
+        "displayBn": "৫ শতাধিক নারী-পুরুষ (কলেজের উত্তরের বধ্যভূমিতে কমপক্ষে প্রায় পাঁচশ জনকে হত্যার অনুমান)",
+        "displayEn": "500+ men and women (an estimated at least ~500 killed at the killing field north of the college)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "৫ শতাধিক",
+            "note": "Over 500 men and women from Chuadanga and Meherpur detained at the base and killed."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "কমপক্ষে শ পাঁচেক (অনুমান)",
+            "note": "Estimated at least ~500 Bengalis from Meherpur, Chuadanga and other districts killed at the killing field north of the college (Rafiqur Rashid entry)."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial named 'Projjolito Dipshikha' stands beside the mass grave south of the college, where remains from this field were reburied.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502501,
+          "archiveUrl": "https://songramernotebook.com/archives/502501",
+          "evidenceSnippetBn": "পরবর্তীতে ১৯ ও ২০শে এপ্রিল শহরের পূর্ব প্রান্তে মেহেরপুর-কুষ্টিয়া প্রধান সড়কের পাশে মেহেরপুর সরকারি কলেজ ক্যাম্পাসে তাদের মূল ঘাঁটি স্থাপন করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502501,
+          "archiveUrl": "https://songramernotebook.com/archives/502501",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনী তাদের এদেশীয় দোসর রাজাকারদালালদের সহযোগিতায় চুয়াডাঙ্গা ও মেহেরপুরের বিভিন্ন এলাকা থেকে স্বাধীনতাকামী ৫ শতাধিক নারী-পুরুষকে এ ঘাঁটিতে এনে আটক করে রাখে। তারপর নির্যাতন শেষে হত্যা করে তাদের লাশ এ বধ্যভূমিতে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485686,
+          "archiveUrl": "https://songramernotebook.com/archives/485686",
+          "evidenceSnippetBn": "মেহেরপুর সরকারি কলেজের পেছনের মাঠ সবচেয়ে বড় বধ্যভূমি। এখানে অধিকাংশ স্বাধীনতাকামীকে ধরে এনে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485416,
+          "archiveUrl": "https://songramernotebook.com/archives/485416",
+          "evidenceSnippetBn": "অনুমান করা হয় মেহেরপুর চুয়াডাঙ্গা এবং অন্যান্য জেলার কমপক্ষে শ পাঁচেক হতভাগ্য বাঙালিকে হত্যা করা হয়েছে মেহেরপুর কলেজের উত্তরের বধ্যভূমিতে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১২-৪৮৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371952,
+          "archiveUrl": "https://songramernotebook.com/archives/371952",
+          "evidenceSnippetBn": "স্থানীয় সরকারী কলেজের মাঠ ছিল এখাকার সবচেয়ে বড় বধ্যভূমি। এখানে পাকবাহিনী অধিকাংশ স্বাধীনতাকামীকে ধরে এনে হত্যা করত। কলেজ মাঠের মাঝখানে একটি বিশাল আমবাগানের ডালে মুক্তিযোদ্ধাদের প্রথমে পা বেঁধে টাঙানো হতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371952,
+          "archiveUrl": "https://songramernotebook.com/archives/371952",
+          "evidenceSnippetBn": "স্থানীয় সরকারী কলেজের মাঠ ছিল এখাকার সবচেয়ে বড় বধ্যভূমি। এখানে পাকবাহিনী অধিকাংশ স্বাধীনতাকামীকে ধরে এনে হত্যা করত। কলেজ মাঠের মাঝখানে একটি বিশাল আমবাগানের ডালে মুক্তিযোদ্ধাদের প্রথমে পা বেঁধে টাঙানো হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৬২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371952,
+          "archiveUrl": "https://songramernotebook.com/archives/371952",
+          "evidenceSnippetBn": "স্থানীয় সরকারী কলেজের মাঠ ছিল এখাকার সবচেয়ে বড় বধ্যভূমি। এখানে পাকবাহিনী অধিকাংশ স্বাধীনতাকামীকে ধরে এনে হত্যা করত। কলেজ মাঠের মাঝখানে একটি বিশাল আমবাগানের ডালে মুক্তিযোদ্ধাদের প্রথমে পা বেঁধে টাঙানো হতো।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371952,
+          "archiveUrl": "https://songramernotebook.com/archives/371952",
+          "evidenceSnippetBn": "স্থানীয় সরকারী কলেজের মাঠ ছিল এখাকার সবচেয়ে বড় বধ্যভূমি। এখানে পাকবাহিনী অধিকাংশ স্বাধীনতাকামীকে ধরে এনে হত্যা করত। কলেজ মাঠের মাঝখানে একটি বিশাল আমবাগানের ডালে মুক্তিযোদ্ধাদের প্রথমে পা বেঁধে টাঙানো হতো।"
+        }
+      ]
+    },
+    "meherpur-college-mor-mass-grave": {
+      "summaryBn": "মেহেরপুর মুক্ত হওয়ার পর কলেজের উত্তরের মাঠে অসংখ্য শহীদের ছিন্নভিন্ন দেহাবশেষ, খুলি ও হাড়গোড় পাওয়া যায়, যাদের শনাক্ত করা যায়নি। স্থানীয়দের সহায়তায় এসব দেহাবশেষ একত্র করে কলেজের দক্ষিণে মেহেরপুর-চুয়াডাঙ্গা সড়কের পাশে একটি কবরে সমাহিত করা হয়। কলেজ বধ্যভূমির অধিকাংশ শহীদের দেহাবশেষ এখানে থাকায় এটিকে জেলার বৃহত্তম গণকবর বলা হয়; পাশে ‘প্রজ্জ্বলিত দীপশিখা’ স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "After Meherpur was freed, the scattered, unidentifiable remains of countless victims were found on the field north of the college. With local help they were gathered and buried in a single grave south of the college beside the Meherpur–Chuadanga road. Because it holds the remains of most victims of the college killing field, it is called the district's largest mass grave; a memorial, 'Projjolito Dipshikha', has been built beside it.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তির পর দেহাবশেষ এখানে সমাহিত)",
+        "displayEn": "1971 (remains reburied here after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য অশনাক্ত শহীদের দেহাবশেষ (কলেজ বধ্যভূমির আনুমানিক প্রায় ৫০০ শহীদের অধিকাংশ)",
+        "displayEn": "Remains of countless unidentified victims (most of the estimated ~500 killed at the college killing field)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial 'Projjolito Dipshikha' built beside the mass grave.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485416,
+          "archiveUrl": "https://songramernotebook.com/archives/485416",
+          "evidenceSnippetBn": "অবশেষে এই অশনাক্তযোগ্য শহীদদের দেহাবশেষ গুছিয়ে একত্রিত করে মেহেরপুর কলেজের দক্ষিণে মেহেরপুর-চুয়াডাঙ্গা প্রধান সড়কের পাশে একটি কবর খুঁড়ে সসম্মানে সমাহিত করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485416,
+          "archiveUrl": "https://songramernotebook.com/archives/485416",
+          "evidenceSnippetBn": "কিন্তু অধিকাংশেরই দেহাবশেষ কুড়িয়ে এনে সমাহিত করা হয়েছে কলেজ মোড়ের গণকবরে। সেই অর্থে এটিই মেহেরপুর জেলার বৃহত্তম গণকবর।"
+        },
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502501,
+          "archiveUrl": "https://songramernotebook.com/archives/502501",
+          "evidenceSnippetBn": "অতঃপর স্থানীয় লোকজনের সহযোগিতায় ছড়িয়ে-ছিটিয়ে থাকা শহীদদের গলিত দেহাবশেষ একত্রিত করে কলেজের দক্ষিণে মেহেরপুর- চুয়াডাঙ্গা সড়কের পাশে গর্ত খুঁড়ে গণকবরে সমাহিত করা হয়। শহীদদের স্মরণে গণকবরের পাশে ‘প্রজ্জ্বলিত দীপশিখা’ নামে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।"
+        }
+      ]
+    },
+    "meherpur-wapda-mor": {
+      "summaryBn": "মেহেরপুর শহরের ওয়াপদা মোড় ছিল পাকিস্তানি বাহিনীর অন্যতম বধ্যভূমি। ১৮ এপ্রিল ১৯৭১ চুয়াডাঙ্গা থেকে মেহেরপুরে প্রবেশের পথে পাকিস্তানি বাহিনী এখানে গণহত্যা চালায়। পরে শহর ও আশপাশের এলাকা থেকে মুক্তিযোদ্ধাসহ লোকজনকে ধরে এনে এখানে হত্যা করে মাটিচাপা দেওয়া হতো; শহর মুক্ত হওয়ার পর বধ্যভূমিটির সন্ধান মেলে।",
+      "summaryEn": "WAPDA Mor in Meherpur town was one of the Pakistan Army's main killing fields. On 18 April 1971, while entering Meherpur from Chuadanga, the army carried out a massacre here. Later, people including freedom fighters were rounded up from the town and its surroundings, killed here and buried; the site was found after the town was freed.",
+      "date": {
+        "iso": "1971-04-18",
+        "displayBn": "১৮ এপ্রিল ১৯৭১ (প্রথম গণহত্যা) ও পরবর্তী মাসগুলো",
+        "displayEn": "18 April 1971 (first massacre) and the following months"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; শহর ও আশপাশের বহু মানুষ",
+        "displayEn": "Unknown; many people from the town and its surroundings",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502501,
+          "archiveUrl": "https://songramernotebook.com/archives/502501",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনী ১৮ই এপ্রিল চুয়াডাঙ্গা থেকে মেহেরপুরে প্রবেশ করে। মেহেরপুরে প্রবেশের পথে তারা আমঝুপি গ্রাম ও মেহেরপুর শহরের ওয়াপদা মোড়ে গণহত্যা চালায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485686,
+          "archiveUrl": "https://songramernotebook.com/archives/485686",
+          "evidenceSnippetBn": "এ ছাড়া জেলা প্রশাসন কার্যালয় চত্বর, ভোকেশনাল ট্রেনিং ইনস্টিটিউট, ওয়াপদা মোড়, বাসস্ট্যান্ড এলাকা, গোরস্থানপাড়া প্রভৃতি এলাকাতে ছিল নির্যাতন কেন্দ্র ও বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১২-৪০১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371954,
+          "archiveUrl": "https://songramernotebook.com/archives/371954",
+          "evidenceSnippetBn": "মেহেরপুর ওয়াপদা মোড় ছিল পাকবাহিনীর অন্যতম বধ্যভূমি। শহরের বিভিন্ন এলাকা থেকে লোকজন ধরে এনে এই বধ্যভূমিতে হত্যা করেছে পাকহানাদার বাহিনী। এখানে শহর ও তার আশপাশ এলাকার মুক্তিযোদ্ধাদের জড়ো করে হত্যা করে লাশ পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371954,
+          "archiveUrl": "https://songramernotebook.com/archives/371954",
+          "evidenceSnippetBn": "মেহেরপুর ওয়াপদা মোড় ছিল পাকবাহিনীর অন্যতম বধ্যভূমি। শহরের বিভিন্ন এলাকা থেকে লোকজন ধরে এনে এই বধ্যভূমিতে হত্যা করেছে পাকহানাদার বাহিনী। এখানে শহর ও তার আশপাশ এলাকার মুক্তিযোদ্ধাদের জড়ো করে হত্যা করে লাশ পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৬২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371954,
+          "archiveUrl": "https://songramernotebook.com/archives/371954",
+          "evidenceSnippetBn": "মেহেরপুর ওয়াপদা মোড় ছিল পাকবাহিনীর অন্যতম বধ্যভূমি। শহরের বিভিন্ন এলাকা থেকে লোকজন ধরে এনে এই বধ্যভূমিতে হত্যা করেছে পাকহানাদার বাহিনী। এখানে শহর ও তার আশপাশ এলাকার মুক্তিযোদ্ধাদের জড়ো করে হত্যা করে লাশ পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371954,
+          "archiveUrl": "https://songramernotebook.com/archives/371954",
+          "evidenceSnippetBn": "মেহেরপুর ওয়াপদা মোড় ছিল পাকবাহিনীর অন্যতম বধ্যভূমি। শহরের বিভিন্ন এলাকা থেকে লোকজন ধরে এনে এই বধ্যভূমিতে হত্যা করেছে পাকহানাদার বাহিনী। এখানে শহর ও তার আশপাশ এলাকার মুক্তিযোদ্ধাদের জড়ো করে হত্যা করে লাশ পুঁতে রাখা হয়।"
+        }
+      ]
+    },
+    "meherpur-bhatpara-nilkuthi": {
+      "summaryBn": "গাংনীর ভাটপাড়া গ্রামে কাজলা নদীর তীরের পুরোনো নীলকুঠিতে পাকিস্তানি বাহিনী ক্যাম্প স্থাপন করে, যা নির্যাতনকেন্দ্র ও বধ্যভূমিতে পরিণত হয়। মে মাসের প্রথমার্ধ থেকে ৩ ডিসেম্বর পর্যন্ত স্থানীয় ও জেলার বাইরের বহু বন্দিকে কাজলার পাড়ে দাঁড় করিয়ে হত্যা করে লাশ নদীতে ফেলা হয়। অধিকাংশের পরিচয় অজানা; ১৫ আগস্ট একসঙ্গে নিহত স্থানীয় ৬ জনের নাম জানা গেছে।",
+      "summaryEn": "The Pakistan Army set up a camp in the old indigo kuthi on the bank of the Kazla river at Bhatpara village, Gangni, which became a torture centre and killing field. From the first half of May until 3 December, many prisoners, local and from outside the district, were lined up on the Kazla bank, shot and thrown into the river. Most remain unidentified; six local men killed together on 15 August have been named.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মে-র প্রথমার্ধ – ৩ ডিসেম্বর ১৯৭১ (নামপরিচয় জানা ৬ জন নিহত ১৫ আগস্ট)",
+        "displayEn": "First half of May – 3 December 1971 (six identified victims killed on 15 August)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": null,
+        "displayBn": "বহু; স্থানীয় ৬ জনের নাম-পরিচয় জানা গেছে",
+        "displayEn": "Many; six local victims identified by name",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "হারেজ উদ্দীন বিশ্বাস",
+        "আবুল কাশেম",
+        "উজির মালিথা",
+        "এমলাক হোসেন",
+        "হাফিজ উদ্দীন বিশ্বাস",
+        "আবুল হাশিম সরকার"
+      ],
+      "memorialStatus": "No memorial has been built at the site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501781,
+          "archiveUrl": "https://songramernotebook.com/archives/501781",
+          "evidenceSnippetBn": "গাংনী থানার কাজলা তীরবর্তী বর্ধিষ্ণু গ্রাম ভাটপাড়ায় স্থাপিত নীলকুঠি ভাটপাড়া কুঠি নামে পরিচিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501781,
+          "archiveUrl": "https://songramernotebook.com/archives/501781",
+          "evidenceSnippetBn": "মে মাসের প্রথমার্ধ থেকে ডিসেম্বরের ৩ তারিখ পযন্ত নির্বিচারে এ বধ্যভূমিতে হত্যাকাণ্ড চলে। হানাদার বাহিনী স্থানীয় মানুষ এবং জেলার বাইরে থেকে বহু বাঙালি বন্দিকে ভাটপাড়া কুঠি ক্যাম্পে নিয়ে এসে কাজলাপাড়ে দাঁড় করিয়ে নিমর্মভাবে হত্যা শেষে তাদের মৃতদেহ কাজলা নদীতে নিক্ষেপ করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501781,
+          "archiveUrl": "https://songramernotebook.com/archives/501781",
+          "evidenceSnippetBn": "স্থানীয় ৬ জনের নাম পরিচয় জানা গেছে। ১৫ই আগস্ট একই সঙ্গে তাদের হত্যা করা হয়।"
+        }
+      ]
+    },
+    "meherpur-court-building-mass-grave": {
+      "summaryBn": "২৯ এপ্রিল ১৯৭১ পাকিস্তানি সেনারা ভৈরব নদীর পশ্চিম তীরের গোভীপুর গ্রামে অগ্নিসংযোগ ও লুটপাট চালায় এবং ৮ জন গ্রামবাসীকে মেহেরপুরে ধরে আনে। পুরাতন কোর্ট বিল্ডিংয়ের সামনে তাঁদের গুলি করে হত্যা করে একটি কবরে সমাহিত করা হয়।",
+      "summaryEn": "On 29 April 1971 Pakistani troops burned and looted Gobhipur village on the west bank of the Bhairab river and brought eight villagers to Meherpur. They were shot dead in front of the old court building and buried in a single grave.",
+      "date": {
+        "iso": "1971-04-29",
+        "displayBn": "২৯ এপ্রিল ১৯৭১",
+        "displayEn": "29 April 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": null,
+        "displayBn": "৮ জন গ্রামবাসী (গোভীপুর)",
+        "displayEn": "8 villagers (from Gobhipur)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "৮",
+            "note": "Rafiqur Rashid entry."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485445,
+          "archiveUrl": "https://songramernotebook.com/archives/485445",
+          "evidenceSnippetBn": "এপ্রিলের ২৯ তারিখে ভৈরবের পশ্চিম তীরবর্তী গ্রাম গোভীপুরে অগ্নিসংযোগ, লুটপাট শেষে পাকসেনারা মেহেরপুরে ধরে নিয়ে আসে ৮ জন গ্রামবাসীকে। মেহেরপুর কোর্টবিল্ডিং (পুরাতন)-এর সামনে তাদের গুলি করে হত্যার পর একটি কবরে সমাহিত করা হয়।"
+        }
+      ]
+    },
+    "meherpur-dc-office-killing-field": {
+      "summaryBn": "মেহেরপুর জেলা প্রশাসন কার্যালয় চত্বর ছিল পাকিস্তানি বাহিনীর নির্যাতনকেন্দ্র ও বধ্যভূমি। মেহেরপুর সদরের বুড়িপোতা, ইছাখালী ও গোভীপুর গ্রামের মুক্তিযোদ্ধাদের এখানে হত্যা করে মাটিচাপা দেওয়া হয়। যুদ্ধ শেষে এখান থেকে বহু নরকঙ্কাল উদ্ধার করা হয়।",
+      "summaryEn": "The District Administration Office compound in Meherpur was a Pakistan Army torture centre and killing field. Freedom fighters from Buripota, Ichhakhali and Gobhipur villages of Meherpur Sadar were killed and buried here. Many skeletons were recovered from the site after the war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; যুদ্ধ শেষে বহু নরকঙ্কাল উদ্ধার",
+        "displayEn": "Unknown; many skeletons recovered after the war",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485686,
+          "archiveUrl": "https://songramernotebook.com/archives/485686",
+          "evidenceSnippetBn": "এ ছাড়া জেলা প্রশাসন কার্যালয় চত্বর, ভোকেশনাল ট্রেনিং ইনস্টিটিউট, ওয়াপদা মোড়, বাসস্ট্যান্ড এলাকা, গোরস্থানপাড়া প্রভৃতি এলাকাতে ছিল নির্যাতন কেন্দ্র ও বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371953,
+          "archiveUrl": "https://songramernotebook.com/archives/371953",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে মেহেরপুর সদর উপজেলার বুড়িপোতা, ইছাকালী ও গোভীপুর গ্রামের মুক্তিযোদ্ধাদের হত্যা করে পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371953,
+          "archiveUrl": "https://songramernotebook.com/archives/371953",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে মেহেরপুর সদর উপজেলার বুড়িপোতা, ইছাকালী ও গোভীপুর গ্রামের মুক্তিযোদ্ধাদের হত্যা করে পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৬২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371953,
+          "archiveUrl": "https://songramernotebook.com/archives/371953",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে মেহেরপুর সদর উপজেলার বুড়িপোতা, ইছাকালী ও গোভীপুর গ্রামের মুক্তিযোদ্ধাদের হত্যা করে পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371953,
+          "archiveUrl": "https://songramernotebook.com/archives/371953",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে মেহেরপুর সদর উপজেলার বুড়িপোতা, ইছাকালী ও গোভীপুর গ্রামের মুক্তিযোদ্ধাদের হত্যা করে পুঁতে রাখা হয়।"
+        }
+      ]
+    },
+    "meherpur-vocational-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধকালে মেহেরপুর ভোকেশনাল ট্রেনিং কলেজ (ইনস্টিটিউট) ছিল পাকিস্তানি বাহিনীর নির্যাতনকেন্দ্র। জেলার বিভিন্ন স্থান থেকে চোখ বেঁধে মুক্তিযোদ্ধাদের এনে নির্যাতনের পর হত্যা করা হতো; বহু লাশ ট্রাকে করে নিয়ে ডোবা ও পুকুরে ফেলা হয়, শেষ দিকে কিছু লাশ এখানেই কবর দেওয়া হয়। স্বাধীনতার পর এখান থেকে শতাধিক মানুষের খুলি ও কঙ্কাল উদ্ধার হয়; স্থানটি সংরক্ষিত হয়নি।",
+      "summaryEn": "During the war the Meherpur Vocational Training College (Institute) was a Pakistan Army torture centre. Blindfolded freedom fighters were brought from across the district, tortured and killed; many bodies were trucked away and dumped in ditches and ponds, and towards the end some were buried on site. After independence the skulls and skeletons of over a hundred people were recovered here; the site has not been preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শত শত মুক্তিযোদ্ধা (স্বাধীনতার পর শতাধিক মানুষের মাথা ও কঙ্কাল উদ্ধার)",
+        "displayEn": "Hundreds of freedom fighters (remains of 100+ people recovered after independence)",
+        "perSource": [
+          {
+            "sourceId": "azam-meherpurer-itihas-vol1",
+            "estimate": "শত শত; শতাধিক কঙ্কাল উদ্ধার",
+            "note": "Hundreds killed; skulls/skeletons of over 100 recovered."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not preserved.",
+      "citations": [
+        {
+          "sourceId": "azam-meherpurer-itihas-vol1",
+          "entryAuthorBn": null,
+          "page": "১৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371962,
+          "archiveUrl": "https://songramernotebook.com/archives/371962",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধকালীন মেহেরপুর ভকেশনাল ট্রেনিং কলেজটি পাক বাহিনীর নির্যাতন কেন্দ্র ছিল।"
+        },
+        {
+          "sourceId": "azam-meherpurer-itihas-vol1",
+          "entryAuthorBn": null,
+          "page": "১৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371962,
+          "archiveUrl": "https://songramernotebook.com/archives/371962",
+          "evidenceSnippetBn": "স্বাধীনতার পর এখান থেকে শতাধিক মানুষের মাথা ও কঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485686,
+          "archiveUrl": "https://songramernotebook.com/archives/485686",
+          "evidenceSnippetBn": "এ ছাড়া জেলা প্রশাসন কার্যালয় চত্বর, ভোকেশনাল ট্রেনিং ইনস্টিটিউট, ওয়াপদা মোড়, বাসস্ট্যান্ড এলাকা, গোরস্থানপাড়া প্রভৃতি এলাকাতে ছিল নির্যাতন কেন্দ্র ও বধ্যভূমি।"
+        }
+      ]
+    },
+    "meherpur-bus-stand-killing-field": {
+      "summaryBn": "মেহেরপুরের বাসস্ট্যান্ড এলাকায় পাকিস্তানি বাহিনীর একটি বধ্যভূমি ছিল, যেখানে বিভিন্ন জায়গা থেকে আসা বহু যাত্রীকে ধরে হত্যা করা হয়। স্বাধীনতার পর এখানে মানুষের খুলি ও হাড়গোড় পাওয়া যায়। বধ্যভূমির কোনো চিহ্ন এখন নেই; স্থানটিতে বর্তমান বাসস্ট্যান্ড গড়ে উঠেছে।",
+      "summaryEn": "The bus stand area of Meherpur held a Pakistan Army killing field where many travellers arriving from various places were seized and killed. Skulls and bones were found here after independence. No trace of the site remains; today's bus stand stands on the spot.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; বহু যাত্রী",
+        "displayEn": "Unknown; many travellers",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No trace remains; the present bus stand occupies the site.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485686,
+          "archiveUrl": "https://songramernotebook.com/archives/485686",
+          "evidenceSnippetBn": "এ ছাড়া জেলা প্রশাসন কার্যালয় চত্বর, ভোকেশনাল ট্রেনিং ইনস্টিটিউট, ওয়াপদা মোড়, বাসস্ট্যান্ড এলাকা, গোরস্থানপাড়া প্রভৃতি এলাকাতে ছিল নির্যাতন কেন্দ্র ও বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371955,
+          "archiveUrl": "https://songramernotebook.com/archives/371955",
+          "evidenceSnippetBn": "মেহেরপুরের বাসস্ট্যাণ্ড এলাকায় ছিল পাকবাহিনীর একটি বধ্যভূমি। এখানে পাক হানাদাররা বিভিন্ন জায়গা থেকে আগত বহু যাত্রীদের ধরে নিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371955,
+          "archiveUrl": "https://songramernotebook.com/archives/371955",
+          "evidenceSnippetBn": "মেহেরপুরের বাসস্ট্যাণ্ড এলাকায় ছিল পাকবাহিনীর একটি বধ্যভূমি। এখানে পাক হানাদাররা বিভিন্ন জায়গা থেকে আগত বহু যাত্রীদের ধরে নিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৬২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371955,
+          "archiveUrl": "https://songramernotebook.com/archives/371955",
+          "evidenceSnippetBn": "মেহেরপুরের বাসস্ট্যাণ্ড এলাকায় ছিল পাকবাহিনীর একটি বধ্যভূমি। এখানে পাক হানাদাররা বিভিন্ন জায়গা থেকে আগত বহু যাত্রীদের ধরে নিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371955,
+          "archiveUrl": "https://songramernotebook.com/archives/371955",
+          "evidenceSnippetBn": "মেহেরপুরের বাসস্ট্যাণ্ড এলাকায় ছিল পাকবাহিনীর একটি বধ্যভূমি। এখানে পাক হানাদাররা বিভিন্ন জায়গা থেকে আগত বহু যাত্রীদের ধরে নিয়ে হত্যা করে।"
+        }
+      ]
+    },
+    "meherpur-gorosthan-para-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধকালে মেহেরপুরের গোরস্থান পাড়ায় পাকিস্তানি বাহিনীর নির্যাতনকেন্দ্র ও বধ্যভূমি ছিল। স্বাধীনতার পর এখান থেকে উদ্ধার করা খুলি ও হাড়গোড়, অন্যান্য গণকবর থেকে পাওয়া দেহাবশেষের সঙ্গে, পৌর কবরস্থানের পাশে একটি কেন্দ্রীয় গণকবরে রাখা হয়। সেখানে এখন কেন্দ্রীয় স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "Gorosthan Para in Meherpur held a Pakistan Army torture centre and killing field during the war. After independence the skulls and bones recovered here, together with remains from other mass graves, were placed in a central mass grave beside the municipal graveyard. A central memorial now stands there.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A central memorial (smriti soudho) has been built at the central mass grave beside the municipal graveyard.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485686,
+          "archiveUrl": "https://songramernotebook.com/archives/485686",
+          "evidenceSnippetBn": "এ ছাড়া জেলা প্রশাসন কার্যালয় চত্বর, ভোকেশনাল ট্রেনিং ইনস্টিটিউট, ওয়াপদা মোড়, বাসস্ট্যান্ড এলাকা, গোরস্থানপাড়া প্রভৃতি এলাকাতে ছিল নির্যাতন কেন্দ্র ও বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371956,
+          "archiveUrl": "https://songramernotebook.com/archives/371956",
+          "evidenceSnippetBn": "একাত্তরে যুদ্ধকালীন মেহেরপুরের গোরস্থান পাড়ায় পাক হানাদার বাহিনীর নির্যাতন কেন্দ্র ও বধ্যভূমি ছিল। স্বাধীনতার পর এখান থেকে উদ্ধারকৃত মানুষের মাথার খুলি ও হাড়গোড় অন্যান্য গণকবর থেকে উদ্ধারকৃত হাড়গোড়ের সঙ্গে একটি কেন্দ্রীয় গণকবরে রাখা হয়। পৌর কবরস্থানের পাশেই এই গণকবরটি। এখন এখানে নির্মিত হয়েছে কেন্দ্রীয় স্মৃতি সৌধ।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371956,
+          "archiveUrl": "https://songramernotebook.com/archives/371956",
+          "evidenceSnippetBn": "একাত্তরে যুদ্ধকালীন মেহেরপুরের গোরস্থান পাড়ায় পাক হানাদার বাহিনীর নির্যাতন কেন্দ্র ও বধ্যভূমি ছিল। স্বাধীনতার পর এখান থেকে উদ্ধারকৃত মানুষের মাথার খুলি ও হাড়গোড় অন্যান্য গণকবর থেকে উদ্ধারকৃত হাড়গোড়ের সঙ্গে একটি কেন্দ্রীয় গণকবরে রাখা হয়। পৌর কবরস্থানের পাশেই এই গণকবরটি। এখন এখানে নির্মিত হয়েছে কেন্দ্রীয় স্মৃতি সৌধ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৬২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371956,
+          "archiveUrl": "https://songramernotebook.com/archives/371956",
+          "evidenceSnippetBn": "একাত্তরে যুদ্ধকালীন মেহেরপুরের গোরস্থান পাড়ায় পাক হানাদার বাহিনীর নির্যাতন কেন্দ্র ও বধ্যভূমি ছিল। স্বাধীনতার পর এখান থেকে উদ্ধারকৃত মানুষের মাথার খুলি ও হাড়গোড় অন্যান্য গণকবর থেকে উদ্ধারকৃত হাড়গোড়ের সঙ্গে একটি কেন্দ্রীয় গণকবরে রাখা হয়। পৌর কবরস্থানের পাশেই এই গণকবরটি। এখন এখানে নির্মিত হয়েছে কেন্দ্রীয় স্মৃতি সৌধ।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371956,
+          "archiveUrl": "https://songramernotebook.com/archives/371956",
+          "evidenceSnippetBn": "একাত্তরে যুদ্ধকালীন মেহেরপুরের গোরস্থান পাড়ায় পাক হানাদার বাহিনীর নির্যাতন কেন্দ্র ও বধ্যভূমি ছিল। স্বাধীনতার পর এখান থেকে উদ্ধারকৃত মানুষের মাথার খুলি ও হাড়গোড় অন্যান্য গণকবর থেকে উদ্ধারকৃত হাড়গোড়ের সঙ্গে একটি কেন্দ্রীয় গণকবরে রাখা হয়। পৌর কবরস্থানের পাশেই এই গণকবরটি। এখন এখানে নির্মিত হয়েছে কেন্দ্রীয় স্মৃতি সৌধ।"
+        }
+      ]
+    },
+    "meherpur-kalachandpur-killing-field": {
+      "summaryBn": "রাজাকারদের ইন্ধনে পাকিস্তানি বাহিনী কালাচাঁদপুরে ধ্বংসযজ্ঞ চালায় এবং এলাকার অধিকাংশ বাড়ি পুড়িয়ে দেয়। রাজাকারদের ধরিয়ে দেওয়া প্রায় অর্ধশত মুক্তিযোদ্ধাকে চোখ বেঁধে একটি ঘরে নিয়ে গুলি করে হত্যা করা হয় এবং কালাচাঁদপুর সড়ক সংলগ্ন স্থানে গর্তে পুঁতে ফেলা হয়। যুদ্ধের পর সেখান থেকে বহু হাড়-কঙ্কাল উদ্ধার হয়; স্থানটি সংরক্ষিত না থাকায় এখন সেখানে ঘরবাড়ি।",
+      "summaryEn": "Instigated by Razakars, the Pakistan Army devastated Kalachandpur and burned most of its houses. About fifty freedom fighters betrayed by Razakars were blindfolded, shot dead inside a house and buried in a pit beside the Kalachandpur road. Many bones and skeletons were recovered after the war; the site was not preserved and houses now stand there.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": null,
+        "displayBn": "অর্ধশত মুক্তিযোদ্ধা",
+        "displayEn": "About 50 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "islam-meherpurer-itihas-vol1",
+            "estimate": "অর্ধশত",
+            "note": "Freedom fighters handed over by Razakars and shot."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not preserved; houses now stand on the site.",
+      "citations": [
+        {
+          "sourceId": "islam-meherpurer-itihas-vol1",
+          "entryAuthorBn": null,
+          "page": "৩১৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371958,
+          "archiveUrl": "https://songramernotebook.com/archives/371958",
+          "evidenceSnippetBn": "অর্ধশত মুক্তিযোদ্ধাকে ধরিয়ে দেয় রাজাকাররা। পাকবাহিনী এই সমস্ত মুক্তিযোদ্ধাদের ধরে চোখ বেঁধে একটি ঘরে নিয়ে সেখানে গুলি করে হত্যা করে। পরে কালাচাঁদপুর সড়ক সংলগ্ন একটি স্থানে গর্ত করে মুক্তিযোদ্ধাদের লাশ পুঁতে ফেলা হয়।"
+        }
+      ]
+    },
+    "meherpur-terghoria-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধকালে মেহেরপুর সদরের তেড়ঘড়িয়া সীমান্ত দিয়ে অনেকে ভারতে আশ্রয় নিতে যাচ্ছিলেন। পাকিস্তানি বাহিনীর হাতে ধরা পড়া মুক্তিযোদ্ধা ও সাধারণ নারী-পুরুষদের তেড়ঘড়িয়া গ্রামের বিল কুলবতীতে জড়ো করে প্রকাশ্যে গুলি করে হত্যা করে একটি গর্তে গণকবর দেওয়া হয়। যুদ্ধের পর সেখান থেকে বহু মানুষের হাড় পাওয়া যায়; স্থানটি সংরক্ষিত নয় এবং এখন খুঁজে পাওয়া যায় না।",
+      "summaryEn": "During the war many people crossed to India through the Terghoria border area of Meherpur Sadar. Freedom fighters and ordinary men and women captured by the Pakistan Army were gathered at Bil Kulbati in Terghoria village, shot in the open and buried in a single pit. Many human bones were found there after the war; the site was not preserved and can no longer be located.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; অনেক মুক্তিযোদ্ধা ও সাধারণ নারী-পুরুষ",
+        "displayEn": "Unknown; many freedom fighters and ordinary men and women",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not preserved; the exact spot can no longer be found.",
+      "citations": [
+        {
+          "sourceId": "azam-meherpurer-itihas-vol1",
+          "entryAuthorBn": null,
+          "page": "১৩৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371959,
+          "archiveUrl": "https://songramernotebook.com/archives/371959",
+          "evidenceSnippetBn": "এ সময় পাক বাহিনীর হাতে অনেক মুক্তিযোদ্ধা ও সাধারণ নারী-পুরুষ ধরা পড়ে। তেড়ঘড়িয়া গ্রামের বিল কুলবতী স্থানে জড়ো করে পাক বাহিনী এঁদের প্রকাশ্যে গুলি করে। পরে একটি গর্ত খুঁড়ে তাঁদেরকে গণকবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "meherpur-kola-mass-grave": {
+      "summaryBn": "মেহেরপুরের পাকিস্তানি সেনারা মহাজনপুরের ৪ জন মুজাহিদকে ধরে এনে কোলা গ্রামে কাদের মেম্বারের বাড়ির কাছে বটতলায় গুলি করে হত্যা করে; একই সময়ে কোলা গ্রামের আরও দুজনকে হত্যা করা হয়। ৬ জনের লাশ এক দিন বেওয়ারিশ পড়ে থাকার পর গ্রামবাসীরা একটি গর্ত খুঁড়ে তাঁদের সমাহিত করেন।",
+      "summaryEn": "Pakistani troops from Meherpur seized four Mujahids from Mahajanpur and shot them dead under a banyan tree near Kader Member's house in Kola village; two men of Kola were killed at the same time. The six bodies lay unclaimed for a day before villagers buried them together in a single pit.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": null,
+        "displayBn": "৬ জন (মহাজনপুরের ৪ জন মুজাহিদ ও কোলা গ্রামের ২ জন)",
+        "displayEn": "6 (four Mujahids from Mahajanpur and two men of Kola)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "৬",
+            "note": "Rafiqur Rashid entry."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "হাফিজউদ্দীন",
+        "ইসার উদ্দীন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484411,
+          "archiveUrl": "https://songramernotebook.com/archives/484411",
+          "evidenceSnippetBn": "মেহেরপুর পাকসেনারা মহাজনপুরের ৪ জন মুজাহিদকে ধরে এনে কোলা গ্রামের কাদের মেম্বারের বাড়ির কাছে বটতলায় গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484411,
+          "archiveUrl": "https://songramernotebook.com/archives/484411",
+          "evidenceSnippetBn": "কোলা গ্রামের হাফিজউদ্দীন এবং ইসার উদ্দীন নামের আরো দুজনকে একই সময়ে হত্যা করা হয়। প্রথম দিন ৬ জন শহীদের মৃতদেহই বেওয়ারিশ পড়ে থাকে। পরিন গ্রামের মানুষ উদ্যোগী হয়ে একটি মাত্র গর্ত খুঁড়ে তাঁদের সমাহিত করে।"
+        }
+      ]
+    },
+    "meherpur-bamundi-school-killing-field": {
+      "summaryBn": "মেহেরপুর-কুষ্টিয়া মহাসড়কের মাঝামাঝি বামুন্দিতে পাকিস্তানি বাহিনী মে ১৯৭১-এর শুরুতে শক্তিশালী ক্যাম্প স্থাপন করে এবং নির্জন বামুন্দি প্রাইমারি স্কুলকে টর্চার সেল হিসেবে ব্যবহার করে। স্থানীয় রাজাকারদের সহায়তায় আশপাশের গ্রাম থেকে মুক্তিযুদ্ধের সমর্থক, নারী ও সন্দেহভাজনদের ধরে এনে নির্যাতনের পর হত্যা করে স্কুলের পেছনের জঙ্গলাকীর্ণ গর্তে ফেলা হতো; মে-র প্রথমার্ধ থেকে ৩ ডিসেম্বর পর্যন্ত হত্যাকাণ্ড চলে। বিজয়ের পর স্থানীয় মুক্তিযোদ্ধারা পেছনে পাওয়া অসংখ্য কঙ্কাল ও খুলি সেখানেই কবর দেন; কোনো স্মারক নির্মিত হয়নি।",
+      "summaryEn": "Early in May 1971 the Pakistan Army set up a strong camp at Bamundi, midway along the Meherpur–Kushtia highway, and used the isolated Bamundi Primary School as a torture cell. With local Razakars, they brought in independence supporters, women and suspects from surrounding villages, tortured and killed them, and dumped the bodies in overgrown pits behind the school; the killings continued from the first half of May until 3 December. After victory local freedom fighters buried the countless skeletons and skulls found behind the school on the spot; no memorial has been built.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মে-র প্রথমার্ধ – ৩ ডিসেম্বর ১৯৭১",
+        "displayEn": "First half of May – 3 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; সংখ্যা ও পরিচয় জানা যায়নি",
+        "displayEn": "Countless; numbers and identities unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "শহীদুল",
+        "আব্দুল কাদের",
+        "আহাদ আলী"
+      ],
+      "memorialStatus": "No memorial has been built; remains were buried on site behind the school.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501427,
+          "archiveUrl": "https://songramernotebook.com/archives/501427",
+          "evidenceSnippetBn": "পাকিস্তানি সৈন্যরা বামুন্দি সেনাক্যাম্প থেকে অর্ধ কিলোমিটার দূরে নিরিবিলি স্থানে অবস্থিত এ প্রাইমারি স্কুলটিকেই টর্চার সেল হিসেবে ব্যবহার করে এবং বহু মানুষকে এখানে হত্যা করে পার্শ্ববর্তী গর্তে মৃতদেহ ফেলে রাখে।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501427,
+          "archiveUrl": "https://songramernotebook.com/archives/501427",
+          "evidenceSnippetBn": "মে মাসের প্রথমার্ধ থেকে শুরু করে ৩রা ডিসেম্বর পর্যন্ত এ বধ্যভূমিতে হানাদার বাহিনী হত্যাকাণ্ড চালাতে থাকে।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501428,
+          "archiveUrl": "https://songramernotebook.com/archives/501428",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধে বিজয় অর্জনের পর স্থানীয় মুক্তিযোদ্ধারা বামুন্দি প্রাইমারি স্কুলের পেছন থেকে নাম- পরিচয়হীন অসংখ্য মানুষের কঙ্কাল এবং মাথার খুলি একত্রিত করে সেখানেই কবর খুঁড়ে সমাহিত করেন।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485224,
+          "archiveUrl": "https://songramernotebook.com/archives/485224",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শীদের মতে, ধর্মদহের শহীদুল (পিতা-আব্দুল গফুর), বালিয়াঘাটের আব্দুল কাদের (পিতা-কছের মণ্ডল), বেতবাড়িয়ার আহাদ আলী এবং আরো অনেককে এখানে হত্যা করে মাটি চাপা দেয়া হয়েছে।"
+        }
+      ]
+    },
+    "meherpur-kazipur-mass-grave": {
+      "summaryBn": "১৫ আগস্ট ১৯৭১ ভারতের ফুলবাড়ি একশন ক্যাম্পের একদল মুক্তিযোদ্ধাকে রাজাকার নিজাম উদ্দীন মিথ্যা খবর দিয়ে কাজীপুরের পার্শ্ববর্তী সাহেবনগরে এনে একটি বাড়িতে আশ্রয় দেয়; পরিকল্পনামতো পাকিস্তানি সৈন্যরা এসে জানালা দিয়ে গুলি করে তিন মুক্তিযোদ্ধাকে হত্যা করে ও ঘরে আগুন দেয়। একই হামলায় তিনজন গ্রামবাসীও নিহত হন। পরদিন মুক্তিযোদ্ধারা ৬ জনের দগ্ধ লাশ এনে কাজীপুরের মাঠে গণকবরে সমাহিত করেন। মুক্তিযুদ্ধ কোষ অনুযায়ী, ৩০ মে ও ২ জুনের গণহত্যাসহ কাজীপুর গ্রামের কমপক্ষে ১৬ জন সাধারণ মানুষ পাকিস্তানি বাহিনীর গুলিতে শহীদ হন।",
+      "summaryEn": "On 15 August 1971 Razakar Nizam Uddin lured a group of freedom fighters from the Phulbari action camp in India with a false tip and sheltered them in a house at Sahebnagar, next to Kazipur; as planned, Pakistani troops arrived, shot three fighters through the window and set the house on fire. Three villagers were also killed in the attack. The next day freedom fighters recovered the six burnt bodies and buried them in a mass grave in the Kazipur field. According to Muktijuddho Kosh, at least 16 civilians of Kazipur village were killed by the Pakistan Army in all, including massacres on 30 May and 2 June.",
+      "date": {
+        "iso": "1971-08-15",
+        "displayBn": "১৫ আগস্ট ১৯৭১ (১৬ আগস্ট সমাহিত); গ্রামে ৩০ মে ও ২ জুনেও গণহত্যা",
+        "displayEn": "15 August 1971 (buried 16 August); the village also suffered massacres on 30 May and 2 June"
+      },
+      "casualties": {
+        "min": 6,
+        "max": null,
+        "displayBn": "গণকবরে ৬ জন (৩ মুক্তিযোদ্ধা ও ৩ গ্রামবাসী); কাজীপুর গ্রামের মোট কমপক্ষে ১৬ জন",
+        "displayEn": "6 in the mass grave (3 freedom fighters, 3 villagers); at least 16 villagers of Kazipur killed in all",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "৬",
+            "note": "3 freedom fighters and 3 civilians killed on 15 August, buried at Kazipur field."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "কমপক্ষে ১৬ (গ্রামে মোট)",
+            "note": "At least 16 civilians of Kazipur killed overall, 7–8 of them on 30 May and 2 June; six buried after the 15 August attack."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Nizam Uddin (Razakar)"
+      ],
+      "namedMartyrs": [
+        "নায়েব সুবেদার আবুল কাশেম",
+        "হাবিলদার আব্দুস সালাম",
+        "সিপাহি আসাদুজ্জামান"
+      ],
+      "memorialStatus": "The martyrs' names are inscribed on the mass grave.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497916,
+          "archiveUrl": "https://songramernotebook.com/archives/497916",
+          "evidenceSnippetBn": "পূর্ব পরিকল্পনা মোতাবেক পাকিস্তানি সৈন্যরা এসে ঐ বাড়ির জানালা দিয়ে গুলি করে ৩ জন মুক্তিযোদ্ধা নায়েব সুবেদার আবুল কাশেম, হাবিলদার আব্দুস সালাম এবং সিপাহি আসাদুজ্জামানকে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497916,
+          "archiveUrl": "https://songramernotebook.com/archives/497916",
+          "evidenceSnippetBn": "পরের দিন ১৬ই আগস্ট ফুলবাড়ি ক্যাম্প থেকে মুক্তিযোদ্ধারা এসে অগ্নিদগ্ধ ৩ জন শহীদ মুক্তিযোদ্ধা এবং ৩ জন সাধারণ মানুষের লাশ উদ্ধার করে কাজীপুর মাঠে গণকবরে সমাহিত করেন। গণকবরের গায়ে শহীদদের নাম মুদ্রিত আছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484282,
+          "archiveUrl": "https://songramernotebook.com/archives/484282",
+          "evidenceSnippetBn": "গাংনী থানার কাজীপুর গ্রামের কমপক্ষে ১৬ জন সাধারণ মানুষ পাকিস্তান সেনাবাহিনীর গুলিতে শহীদ হয়েছেন। এর মধ্যে ৩০ মে এবং ২ জুন তারিখের গণহত্যার শিকার হন ৭-৮ জন গ্রামবাসী।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484282,
+          "archiveUrl": "https://songramernotebook.com/archives/484282",
+          "evidenceSnippetBn": "এ দিন আরও ৩ জন গ্রামবাসীও শহীদ হন। দুদিন পর ৬ জন শহীদের মৃতদেহ কাজীপুর গ্রামের শেষপ্রান্তে নিয়ে এসে কবরস্থ করা হয়।"
+        }
+      ]
+    },
+    "meherpur-tepur-math-mass-grave": {
+      "summaryBn": "১৫ অক্টোবর ১৯৭১ ভাটপাড়া কুঠি ক্যাম্পের পাকিস্তানি সেনারা হিন্দা ও নওপাড়া গ্রাম থেকে ৮ জন নিরীহ গ্রামবাসীকে ধরে এনে কুলবাড়িয়া ও হিন্দা গ্রামের মাঝখানে টেপুর মাঠে গুলি করে হত্যা করে। কয়েক দিন লাশ মাঠের কাদায় পড়ে থাকার পর গ্রামবাসীরা পাশাপাশি দুটি গর্ত খুঁড়ে তাঁদের সমাহিত করেন।",
+      "summaryEn": "On 15 October 1971 Pakistani troops from the Bhatpara Kuthi camp seized eight unarmed villagers from Hinda and Naopara and shot them dead at Tepur Math, between Kulbaria and Hinda villages. The bodies lay in the muddy field for several days before villagers buried them in two adjacent pits.",
+      "date": {
+        "iso": "1971-10-15",
+        "displayBn": "১৫ অক্টোবর ১৯৭১",
+        "displayEn": "15 October 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": null,
+        "displayBn": "৮ জন গ্রামবাসী",
+        "displayEn": "8 villagers",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "৮",
+            "note": "Rafiqur Rashid entry; all eight named."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মজিবর রহমান",
+        "আফসার মালিথা",
+        "জবতুল্লাহ",
+        "শাকের আলী",
+        "আজিজুল হক",
+        "বাবর আলী",
+        "মনসুর আলী",
+        "নূরবক্স"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484651,
+          "archiveUrl": "https://songramernotebook.com/archives/484651",
+          "evidenceSnippetBn": "অক্টোবর মাসের ১৫ তারিখে ভাটপাড়া কুঠি ক্যাম্পের পাকবাহিনী হিন্দা এবং নওপাড়া গ্রাম থেকে ৮ জন নিরীহ গ্রামবাসীকে ধরে এনে কুলবাড়িয়া এবং হিন্দা গ্রামের মাঝখানে টেপুর মাঠে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুর রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484651,
+          "archiveUrl": "https://songramernotebook.com/archives/484651",
+          "evidenceSnippetBn": "অবশেষে কয়েকজন গ্রামবাসীর প্রচেষ্টায় সেই মাঠেই পাশাপাশি দুটি গর্ত খুঁড়ে ৮ জন শহীদকে সমাহিত করা হয়।"
+        }
+      ]
+    },
+    "meherpur-jorpukuria-killing-field": {
+      "summaryBn": "২৮ জুলাই ১৯৭১ গাংনী থানার মেহেরপুর-কুষ্টিয়া সড়কে জোড়পুকুরিয়া-ষোলটাকা রাস্তার সংযোগস্থলে পাকিস্তানি বাহিনী তেঁতুলবাড়িয়া সীমান্ত দিয়ে ভারতে যাওয়ার পথে শত শত নারী, পুরুষ ও শিশুকে গুলি করে হত্যা করে। স্বাধীনতার পর এখান থেকে শতাধিক মাথার খুলি ও হাড় উদ্ধার হয়। স্থানটি সংরক্ষণ করা হয়নি; সেখানে এখন ঘরবাড়ি।",
+      "summaryEn": "On 28 July 1971, at the Jorpukuria–Sholotaka road junction on the Meherpur–Kushtia road in Gangni thana, the Pakistan Army shot dead hundreds of men, women and children who were heading to India through the Tentulbaria border. More than a hundred skulls and bones were recovered here after independence. The site was not preserved and houses now stand on it.",
+      "date": {
+        "iso": "1971-07-28",
+        "displayBn": "২৮ জুলাই ১৯৭১",
+        "displayEn": "28 July 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শত শত নারী-পুরুষ-শিশু (স্বাধীনতার পর শতাধিক মাথার খুলি উদ্ধার)",
+        "displayEn": "Hundreds of men, women and children (100+ skulls recovered after independence)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not preserved; houses now stand on the site.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১২, ৪০১-৪০৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371957,
+          "archiveUrl": "https://songramernotebook.com/archives/371957",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৮ জুলাই মেহেরপুরের গাংনী থানাধীন মেহেরপুর-কুষ্টিয়া-সড়কের জোড়পুকুরিয়া ষোলটাকা রাস্তার সংযোগস্থল এলাকা তেতুলবাড়িয়া সীমান্ত দিয়ে ভারতের উদ্দেশ্যে গমনকারী শত শত নারী-পুরুষ-শিশুওকে পাক হানাদার বাহিনীরা নির্মমভাবে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371957,
+          "archiveUrl": "https://songramernotebook.com/archives/371957",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৮ জুলাই মেহেরপুরের গাংনী থানাধীন মেহেরপুর-কুষ্টিয়া-সড়কের জোড়পুকুরিয়া ষোলটাকা রাস্তার সংযোগস্থল এলাকা তেতুলবাড়িয়া সীমান্ত দিয়ে ভারতের উদ্দেশ্যে গমনকারী শত শত নারী-পুরুষ-শিশুওকে পাক হানাদার বাহিনীরা নির্মমভাবে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "২০৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371957,
+          "archiveUrl": "https://songramernotebook.com/archives/371957",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৮ জুলাই মেহেরপুরের গাংনী থানাধীন মেহেরপুর-কুষ্টিয়া-সড়কের জোড়পুকুরিয়া ষোলটাকা রাস্তার সংযোগস্থল এলাকা তেতুলবাড়িয়া সীমান্ত দিয়ে ভারতের উদ্দেশ্যে গমনকারী শত শত নারী-পুরুষ-শিশুওকে পাক হানাদার বাহিনীরা নির্মমভাবে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371957,
+          "archiveUrl": "https://songramernotebook.com/archives/371957",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৮ জুলাই মেহেরপুরের গাংনী থানাধীন মেহেরপুর-কুষ্টিয়া-সড়কের জোড়পুকুরিয়া ষোলটাকা রাস্তার সংযোগস্থল এলাকা তেতুলবাড়িয়া সীমান্ত দিয়ে ভারতের উদ্দেশ্যে গমনকারী শত শত নারী-পুরুষ-শিশুওকে পাক হানাদার বাহিনীরা নির্মমভাবে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1995-11-25",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371957,
+          "archiveUrl": "https://songramernotebook.com/archives/371957",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৮ জুলাই মেহেরপুরের গাংনী থানাধীন মেহেরপুর-কুষ্টিয়া-সড়কের জোড়পুকুরিয়া ষোলটাকা রাস্তার সংযোগস্থল এলাকা তেতুলবাড়িয়া সীমান্ত দিয়ে ভারতের উদ্দেশ্যে গমনকারী শত শত নারী-পুরুষ-শিশুওকে পাক হানাদার বাহিনীরা নির্মমভাবে গুলি করে হত্যা করে।"
+        }
+      ]
+    }
+  }
+}

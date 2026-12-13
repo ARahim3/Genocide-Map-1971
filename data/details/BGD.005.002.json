@@ -1,0 +1,1324 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.005.002",
+    "district": "Mymensingh",
+    "districtBn": "ময়মনসিংহ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "mymensingh-sarchapur-godaraghat-killing-field": {
+      "summaryBn": "ময়মনসিংহ-হালুয়াঘাট সড়কে কংস নদীর তীরে সরচাপুর গোদারাঘাটে পাকিস্তানি বাহিনীর একটি শক্তিশালী ক্যাম্প ছিল, যা ফুলপুর ও হালুয়াঘাট থানার সীমান্তে অবস্থিত। ময়মনসিংহ, নেত্রকোনা, শেরপুর ও জামালপুর থেকে আটক মানুষ এবং সড়কে তল্লাশিতে ধরা যাত্রীদের এখানে এনে নির্যাতনের পর হত্যা করা হতো; বহু নারী পাশবিক নির্যাতনের শিকার হন। ৪ আগস্ট পূর্ব ও পশ্চিম বাখাই গ্রামের ৯ জনকে এখানে হত্যা করা হয়। স্থানটিতে একটি স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "The Pakistan Army kept a strong camp at Sarchapur Godaraghat on the Kangsha River, beside the Mymensingh–Haluaghat road on the Phulpur–Haluaghat thana border. People detained in Mymensingh, Netrakona, Sherpur and Jamalpur, and travellers stopped at the road checkpoint, were brought here, tortured and killed, and many women were sexually abused. On 4 August nine villagers from East and West Bakhai were killed here. A memorial has been built at the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৪ আগস্ট বাখাই গ্রামের ৯ জন নিহত)",
+        "displayEn": "1971 (nine Bakhai villagers killed on 4 August)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; প্রতিদিন প্রায় ৮০–৯০ জনকে হত্যা করা হতো বলে উল্লেখ",
+        "displayEn": "Countless; the source states about 80–90 people were killed daily",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "about 80–90 killed daily",
+            "note": "entry by Ali Ahammad Khan Aiyob"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "এডভোকেট যতীন্দ্র চন্দ্র রায় (বওলা)",
+        "হীরেন্দ্র কুমার চৌধুরী (পয়ারী)",
+        "ডা. জীতেন্দ্র চন্দ্র চৌধুরী ওরফে লঘু চৌধুরী (পয়ারী)",
+        "শান্তিপদ রায় (শ্যামপুর, কুমিল্লা)",
+        "অবনী চন্দ্র ভট্টাচার্য (পোস্ট মাস্টার, পয়ারী)",
+        "উপেন্দ্র চন্দ্র দে (ডাকপিয়ন, পয়ারী)",
+        "রামচরণ দে (পয়ারী)",
+        "প্রিয় সাধন সরকার (পয়ারী)",
+        "কালিশ চন্দ্র বণিক (পয়ারী)",
+        "নিগেন্দ্র চন্দ্র দাস (পশ্চিম বাখাই)",
+        "নরেশ চন্দ্র বিশ্বাস (পশ্চিম বাখাই)",
+        "রমণী মোহন ভদ্র (পূর্ব বাখাই)",
+        "ডা. নরেশ চন্দ্র দাস (পূর্ব বাখাই)",
+        "ওয়াসেফ উদ্দিন মাস্টার (রাজদারীকেল)",
+        "গোলাম মোস্তফা (তারাকান্দা)"
+      ],
+      "memorialStatus": "A memorial (smritisoudho) has been built at the site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503751,
+          "archiveUrl": "https://songramernotebook.com/archives/503751",
+          "evidenceSnippetBn": "কংস নদীর তীরে সরচাপুর গোদারাঘাটে পাকিস্তানি হানাদার বাহিনীর একটি শক্তিশালী ক্যাম্প ছিল।"
+        },
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503751,
+          "archiveUrl": "https://songramernotebook.com/archives/503751",
+          "evidenceSnippetBn": "সরচাপুর গোদারাঘাটে পাকিস্তানি হানাদার বাহিনী প্রতিদিন প্রায় ৮০-৯০ জন মানুষকে হত্যা করত। পূর্ব বাখাই ও পশ্চিম বাখাই গ্রামের ৯ জন নিরীহ মানুষকে ৪ঠা আগস্ট এখানে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "mymensingh-boroikandi-killing-field": {
+      "summaryBn": "ফুলপুর উপজেলার বড়ইকান্দি গ্রামে কংস নদীর খেয়াঘাটে পাকিস্তানি বাহিনী একটি রাজাকার ক্যাম্প স্থাপন করে, যার কমান্ডার ছিল সৈয়দ বদিউর রহমান বনু। ভারতগামী শরণার্থী ও মুক্তিযোদ্ধাদের ঠেকাতে নৌকায় তল্লাশি চালানো হতো; আশপাশের এলাকা ও অন্যান্য ক্যাম্প থেকে আনা বন্দিদের নির্যাতনের পর নদীতীরে গুলি করে হত্যা করে লাশ নদীতে ভাসিয়ে দেয়া হতো। ঘাট দিয়ে চলাচলকারী বহু নারী রাজাকারদের হাতে ধর্ষণ ও হত্যার শিকার হন।",
+      "summaryEn": "Pakistani forces set up a Razakar camp at the Kangsha River ferry ghat in Boroikandi village, Phulpur, commanded by Syed Badiur Rahman Bonu. Boats carrying refugees and freedom fighters towards India were searched; detainees from nearby villages and other camps were tortured and shot on the riverbank, and their bodies set adrift. Many women crossing at the ghat were raped and killed by the Razakars.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars",
+        "Al-Badr",
+        "Pakistan Army",
+        "Syed Badiur Rahman Bonu",
+        "Bachhir Mekar",
+        "Hafez Mahmud (Al-Badr commander)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501054,
+          "archiveUrl": "https://songramernotebook.com/archives/501054",
+          "evidenceSnippetBn": "বড়ইকান্দি রাজাকার ক্যাম্পকে পাকবাহিনী ও স্বাধীনতাবিরোধীরা বধ্যভূমি হিসেবে ব্যবহার করত। এখানে অসংখ্য মানুষকে হত্যা করে তাদের মরদেহ কংস নদীতে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501054,
+          "archiveUrl": "https://songramernotebook.com/archives/501054",
+          "evidenceSnippetBn": "বন্দিদের অমানবিক নির্যাতন শেষে বড়ইকান্দি ক্যাম্পের সামনে কংস নদীর তীরে গুলি করে হত্যা করা হতো।"
+        }
+      ]
+    },
+    "mymensingh-fatepur-mass-grave": {
+      "summaryBn": "৭ ডিসেম্বরের ফতেপুর গণহত্যায় ফুলপুর থানার সদর ইউনিয়নে ৬ জন নিহত হন। তাঁদের মধ্যে ৪ জনকে হাফিজ উদ্দিনের বাড়ির উত্তর পাশের পুকুরপাড়ে একসঙ্গে কবর দেয়া হয়, বাকি দুজনকে নিজ নিজ বাড়িতে সমাহিত করা হয়। গণকবরটি যথাযথভাবে সংরক্ষিত হয়নি।",
+      "summaryEn": "Six people were killed in the Fatepur massacre of 7 December in the Sadar union of Phulpur thana. Four of them were buried together on the pond bank north of Hafiz Uddin's house, and the other two in their own homesteads. The mass grave has not been properly preserved.",
+      "date": {
+        "iso": "1971-12-07",
+        "displayBn": "৭ ডিসেম্বর ১৯৭১",
+        "displayEn": "7 December 1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন নিহত (৪ জন এই গণকবরে সমাহিত)",
+        "displayEn": "6 killed (4 buried in this mass grave)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "6 killed, 4 buried here",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "হাফিজ উদ্দিন বেপারী",
+        "ছাবেদ আলী",
+        "ভুলু শেখ",
+        "মনির শেখ",
+        "আবুল হোসেন",
+        "জহুর উদ্দিন ওরফে জুলু শেখ"
+      ],
+      "memorialStatus": "Not properly preserved.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500836,
+          "archiveUrl": "https://songramernotebook.com/archives/500836",
+          "evidenceSnippetBn": "৭ই ডিসেম্বর সংঘটিত ফতেপুর গণহত্যায় নিহত ৬ জনের মধ্যে ৪ জনকে এখানে গণকবর দেয়া হয়। তারা হলেন- হাফিজ উদ্দিন বেপারী, ছাবেদ আলী, ভুলু শেখ ও মনির শেখ।"
+        }
+      ]
+    },
+    "mymensingh-bakhai-mass-grave": {
+      "summaryBn": "৮ ডিসেম্বর ভোরে তারাকান্দার মধ্যনগর গ্রামে অবস্থান নেয়া মুক্তিযোদ্ধাদের সঙ্গে পাকিস্তানি সেনাদলের সংঘর্ষ হয়। সেনারা গেদু মিয়া ও আটক এক ভারতীয় শিখ সৈন্যকে গুলি করে হত্যা করে এবং সম্মুখযুদ্ধে মুক্তিযোদ্ধা আবুল কাশেমসহ আরও কয়েকজন শহীদ হন। ১০ ডিসেম্বর পাঁচজনের মরদেহ বাখাই গ্রামের রফিকুল ইসলামের বাড়ির পাশে গণকবরে সমাহিত করা হয়। মুক্তিযুদ্ধ কোষে গ্রামবাসী আতিকুল ইসলামের সাক্ষ্যেও পূর্ব বাখাইয়ে এক শিখ সৈন্যসহ পাঁচজনের লাশ একত্রে কবর দেয়ার বর্ণনা রয়েছে; গণকবরটি এখন অযত্নে বিলীনপ্রায়।",
+      "summaryEn": "At dawn on 8 December a Pakistani unit clashed with freedom fighters positioned in Madhyanagar village, Tarakanda. The soldiers shot Gedu Mia and a captured Indian Sikh soldier, and freedom fighter Abul Kashem and others fell in the fighting. On 10 December five bodies were buried together beside Rafiqul Islam's house in Bakhai village. A villager's testimony in Muktijuddho Kosh (Atikul Islam of East Bakhai) likewise describes burying five bodies, including a Sikh soldier, in one grave; the grave is now neglected and fading.",
+      "date": {
+        "iso": "1971-12-08",
+        "displayBn": "৮ ডিসেম্বর ১৯৭১ (১০ ডিসেম্বর গণকবর দেয়া হয়)",
+        "displayEn": "8 December 1971 (buried 10 December)"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 5,
+        "displayBn": "৫ জন (মুক্তিযোদ্ধা, গ্রামবাসী ও একজন ভারতীয় সৈন্য)",
+        "displayEn": "5 (freedom fighters, a villager and an Indian soldier)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "5 bodies buried",
+            "note": ""
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "5 bodies buried",
+            "note": "testimony of Atikul Islam"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আবুল কাশেম (পিতা ইয়াদ আলী, রামপুর, তারাকান্দা)",
+        "গেদু মিয়া (পূর্ব বাখাই)",
+        "বেকু শেখ"
+      ],
+      "memorialStatus": "Unmarked; the grave is neglected and its traces are disappearing.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501267,
+          "archiveUrl": "https://songramernotebook.com/archives/501267",
+          "evidenceSnippetBn": "দুদিন পর ১০ই ডিসেম্বর তাঁদের মরদেহ বাখাই গ্রামের রফিকুল ইসলামের বাড়ি সংলগ্ন স্থানে গণকবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501267,
+          "archiveUrl": "https://songramernotebook.com/archives/501267",
+          "evidenceSnippetBn": "গেদু মিয়া আটক অবস্থায় পাকিস্তানি সৈন্যদের সঙ্গে হাতাহাতি শুরু করলে গেদু মিয়া ও ভারতীয় সৈন্যটিকে তারা গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485085,
+          "archiveUrl": "https://songramernotebook.com/archives/485085",
+          "evidenceSnippetBn": "সেখান থেকে কিছুটা দূরে আরেকজন মুক্তিযোদ্ধা ও এক শিখ সৈন্যের লাশ দেখতে পাই। আমরা সবাই মিলে এই পাঁচজনের লাশ রাস্তার ধারে জমির পাশে গর্ত করে গণকবর দিই।"
+        }
+      ]
+    },
+    "mymensingh-shubhkhila-kaliganj-rail-bridge-killing-field": {
+      "summaryBn": "নান্দাইলের মুশুল্লী ইউনিয়নে নরসুন্দা নদীর ওপর ভৈরব-ময়মনসিংহ রেলপথের সেতুটি স্থানীয়ভাবে শুভখিলা রেলব্রিজ বা কালীগঞ্জ সেতু নামে পরিচিত। যুদ্ধের শুরুতে মুক্তিযোদ্ধা ও এলাকাবাসী সেতুটি ভেঙে দিলে পাকিস্তানি বাহিনী আশপাশের ঘরবাড়িতে আগুন দেয়; এরপর সেতুর পাশে বাংকার ও তাঁবু গেড়ে ২২ এপ্রিলের পর থেকে ট্রেনে ও বিভিন্ন এলাকা থেকে ধরে আনা মানুষকে নির্যাতন শেষে সেতুর ওপর গুলি বা জবাই করে লাশ নদীতে ফেলে দিত। খামারগাঁও গ্রামের মজুমদার পরিবারের তিন ভাইও এখানে নিহত হন। স্থানীয়দের মতে এটি অঞ্চলের সবচেয়ে বড় বধ্যভূমি, তবে এখনও কোনো স্মৃতিফলক নির্মিত হয়নি।",
+      "summaryEn": "The railway bridge over the Narsunda River on the Bhairab–Mymensingh line in Mushulli union, Nandail, is known locally as the Shubhkhila rail bridge or Kaliganj bridge. After freedom fighters and villagers broke the bridge early in the war, the Pakistan Army burned nearby homes, then set up bunkers and tents beside it; from late April onward people seized from trains and from many surrounding areas were tortured, shot or slaughtered on the bridge and thrown into the river. Three Majumdar brothers of Khamargaon were among those killed. Locals describe it as the largest killing field in the area, yet no memorial has been built.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২২ এপ্রিল ১৯৭১-এর পর থেকে ডিসেম্বর পর্যন্ত",
+        "displayEn": "From late April to December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (হাজার হাজার থেকে শত শত — সূত্রভেদে); স্থানীয় ভাষ্যে প্রতিদিন কমপক্ষে ৫০–৬০ জন",
+        "displayEn": "Countless (thousands to hundreds, by source); local accounts say at least 50–60 a day",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "thousands",
+            "note": "entry by Shafiqul Islam Kadir"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "hundreds; no exact figure",
+            "note": "entry by Hasina Ahmed"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "at least 50–60 per day",
+            "note": "local eyewitness accounts"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "হীরেন্দ্র চন্দ্র মজুমদার",
+        "খগেন্দ্র চন্দ্র মজুমদার",
+        "ভূপেন্দ্র চন্দ্র মজুমদার"
+      ],
+      "memorialStatus": "Not marked; no memorial plaque has been built (per local report).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "শফিকুল ইসলাম কাদির",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503602,
+          "archiveUrl": "https://songramernotebook.com/archives/503602",
+          "evidenceSnippetBn": "সেতুটি এলাকাবাসীর কাছে কালিগঞ্জ সেতু বা শুভখিলা রেলব্রিজ নামে পরিচিত। এ সেতুর ওপর মুক্তিযুদ্ধের সময় অনেক হত্যাকাণ্ড সংঘটিত হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "শফিকুল ইসলাম কাদির",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503602,
+          "archiveUrl": "https://songramernotebook.com/archives/503602",
+          "evidenceSnippetBn": "নান্দাইল উপজেলার চণ্ডীপাশা ইউনিয়নের খামারগাঁও গ্রামের স্কুল শিক্ষক হীরেন্দ্র চন্দ্র মজুমদার, পল্লি চিকিৎসক খগেন্দ্র চন্দ্ৰ মজুমদার ও ভূপেন্দ্র চন্দ্র মজুমদার এ তিন ভাইকে এলাকার রাজাকারদের সহযোগিতায় পাকিস্তানি হানাদাররা এখানে নৃশংসভাবে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485820,
+          "archiveUrl": "https://songramernotebook.com/archives/485820",
+          "evidenceSnippetBn": "যুদ্ধাকালীন সময়ে পাকিস্তানি সেনা বাহিনী স্বাধীনতাকামী নিরীহ লোকজনকে ধরে এনে এ ব্রিজের কাছে হত্যা করতো। শতশত লোককে যে এখানে হত্যা করা হয়েছে তার সঠিক কোন পরিসংখ্যান নেই।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371774,
+          "archiveUrl": "https://songramernotebook.com/archives/371774",
+          "evidenceSnippetBn": "উকালীগঞ্জ সেতুটি নান্দাইল উপজেলার মুশুলী ইউনিয়ন এলাকায় ময়মনসিংহ-ভৈরব রেলপথে নরসুন্দা নদীর উপর।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371774,
+          "archiveUrl": "https://songramernotebook.com/archives/371774",
+          "evidenceSnippetBn": "সেতুটি ভাঙ্গা থাকায় ট্রেন এসে দু’পাশে থামতো। ট্রেন থেকে আটক করে আনা প্রতিদিন কমপক্ষে ৫০/৬০ জনকে হত্যা করতো হানাদার বাহিনী।"
+        }
+      ]
+    },
+    "mymensingh-nandail": {
+      "summaryBn": "নান্দাইল উপজেলা সদর থেকে ৪ কিলোমিটার পূর্বে ময়মনসিংহ-কিশোরগঞ্জ মহাসড়কের পাশে চণ্ডীপাশা ইউনিয়নের বারুইগ্রামে অবস্থিত মাদ্রাসায় ১৯৭১ সালে পাকিস্তানি বাহিনীর ক্যাম্প ছিল। এ ক্যাম্পের সেনারা রাজাকারদের সহায়তায় পাশের ডাংরীবন্দ ইটখোলায় বহু মানুষকে হত্যা করে, যাদের অনেককে বারুইগ্রাম গণকবরে সমাহিত করা হয়। গণকবরটি যথাযথভাবে সংরক্ষিত হয়নি।",
+      "summaryEn": "In 1971 the Pakistan Army had a camp in the madrasa at Baruigram, Chandipasha union, beside the Mymensingh–Kishoreganj highway 4 km east of Nandail upazila headquarters. Soldiers from this camp, aided by Razakars, killed many people at the nearby Dangribandh brickfield, and many of them were buried in the Baruigram mass grave. The grave has not been properly preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক",
+        "displayEn": "Many",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not properly preserved.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "শফিকুল ইসলাম কাদির",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501423,
+          "archiveUrl": "https://songramernotebook.com/archives/501423",
+          "evidenceSnippetBn": "৭১ সালে এ মাদ্রাসায় পাকবাহিনীর ক্যাম্প ছিল। এ ক্যাম্প থেকে এসে পাকসেনারা রাজাকারদের সহায়তায় ২ডাংরীবন্দ ইটখোলা বধ্যভূমি-তে অনেক মানুষকে হত্যা করে। এখানে নিহতদের অনেককে বারুইগ্রাম গণকবরে সমাহিত করা হয়।"
+        }
+      ]
+    },
+    "mymensingh-dangribandh-brickfield-killing-field": {
+      "summaryBn": "বারুইগ্রাম মাদ্রাসার পাকিস্তানি সেনা ক্যাম্পের পাশে ছিল ডাংরীবন্দের বিশাল পরিত্যক্ত ইটখোলা, যা বধ্যভূমিতে পরিণত হয়। এখানে প্রথমে মুশুল্লী ইউনিয়নের সতীশ চন্দ্র দে ও ভোলাকে হত্যা করা হয়; নভেম্বরে পাকিস্তানি বাহিনী ও রাজাকাররা আরও ২৫–৩০ জনকে হত্যা করে। রাজাকার-আলবদররা বিভিন্ন স্থান থেকে মুক্তিযুদ্ধের পক্ষের লোকজনকে ধরে এনে নির্যাতন করত। বধ্যভূমিতে এখনো কোনো স্মৃতিফলক নেই।",
+      "summaryEn": "The large abandoned Dangribandh brickfield beside the Pakistan Army camp at Baruigram madrasa became a killing ground. Satish Chandra Dey of Mushulli union and Bhola were the first killed here; in November the army and Razakars killed another 25–30 people. Razakars and Al-Badr brought pro-liberation people from various places here for torture. No memorial plaque has yet been built.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (নভেম্বরে আরও ২৫–৩০ জন নিহত)",
+        "displayEn": "1971 (25–30 more killed in November)"
+      },
+      "casualties": {
+        "min": 27,
+        "max": 32,
+        "displayBn": "২ জন, পরে নভেম্বরে আরও ২৫–৩০ জন",
+        "displayEn": "2, then another 25–30 in November",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "2 + 25–30 in November",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "সতীশ চন্দ্র দে (পিতা শরৎচন্দ্র দে)",
+        "ভোলা"
+      ],
+      "memorialStatus": "No memorial plaque yet.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "শফিকুল ইসলাম কাদির",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499471,
+          "archiveUrl": "https://songramernotebook.com/archives/499471",
+          "evidenceSnippetBn": "মাদ্রাসার পাশে ছিল বিশাল ডাংরীবন্দ পরিত্যক্ত ইটখোলা। এ ইটখোলায় প্রথমে মুশুল্লী ইউনিয়নের সতীশ চন্দ্র দে (পিতা শরৎচন্দ্র দে) এবং ভোলা-কে পাকিস্তানি হানাদাররা নৃশংসভাবে হত্যা করে। নভেম্বর মাসে পাকবাহিনী ও রাজাকারদের সহযোগিতায় এখানে আরো ২৫-৩০ জনকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "mymensingh-dakbangla-killing-field": {
+      "summaryBn": "এপ্রিলে ময়মনসিংহ শহর দখলের পর স্বাধীনতাবিরোধীরা জেলা পরিষদ ডাকবাংলোকে জেলা শান্তি কমিটির কার্যালয় ও রাজাকার-আলবদরদের আস্তানায় পরিণত করে; সূত্রভেদে এটি পাকিস্তানি বাহিনী বা আলবদরের ক্যাম্প হিসেবে উল্লিখিত। ডাকবাংলোর নিচতলার একটি কক্ষে মুক্তিযুদ্ধের পক্ষের লোকদের জিজ্ঞাসাবাদ ও নির্যাতন করা হতো এবং অনেককে গুলি করে বা পাশের ব্রহ্মপুত্র নদের পাড়ে নিয়ে বেয়নেটে হত্যা করা হতো। স্বাধীনতার পর ডাকবাংলোর পাশে নদীর ধারে অসংখ্য নরকঙ্কাল ও মাথার খুলি পাওয়া যায়। ডাকবাংলোর পেছনে একটি গণহত্যা স্মারকস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "After Mymensingh town fell in April, collaborators turned the District Council Dak Bungalow into the district Peace Committee office and a base for Razakars and Al-Badr; sources also describe it as a Pakistan Army or Al-Badr camp. Pro-liberation people were interrogated and tortured in a ground-floor room, and many were shot or bayoneted on the adjoining Brahmaputra riverbank. After liberation numerous skeletons and skulls were found on the riverbank beside the bungalow. A genocide memorial pillar now stands behind it.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল–ডিসেম্বর ১৯৭১",
+        "displayEn": "April–December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee",
+        "Razakars",
+        "Al-Badr",
+        "Local non-Bengali (Bihari) collaborators",
+        "Maulana Faizur Rahman (district Peace Committee president)",
+        "Tayebur Rahman",
+        "Md. Ashraf Hossain",
+        "Md. Kamaruzzaman"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A genocide memorial pillar stands behind the Dak Bungalow; tributes are paid each 25 March and 9 December.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502065,
+          "archiveUrl": "https://songramernotebook.com/archives/502065",
+          "evidenceSnippetBn": "তারা ডাকবাংলোর নিচতলায় একটি ঘরে বিভিন্ন স্থান থেকে মুক্তিযুদ্ধের পক্ষের লোকদের ধরে এনে জিজ্ঞাসাবাদ ও নির্যাতন করত।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502065,
+          "archiveUrl": "https://songramernotebook.com/archives/502065",
+          "evidenceSnippetBn": "স্বাধীনতার পর ডাকবাংলোর পেছনে গণহত্যা স্মারকস্তম্ভ নির্মিত হয়েছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371797,
+          "archiveUrl": "https://songramernotebook.com/archives/371797",
+          "evidenceSnippetBn": "এই ডাকবাংলোয় ছিল পাকবাহিনীর ক্যাম্প। এই ক্যাম্প থেকে পরিচালিত হতো তাঁদের হত্যাকাণ্ড। তাই স্বাধীনতার পর এ ডাকবাংলোর পাশে নদীর ধারে পাওয়া গেছে অসংখ্য নরকঙ্কাল ও মাথার খুলি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371797,
+          "archiveUrl": "https://songramernotebook.com/archives/371797",
+          "evidenceSnippetBn": "এই ডাকবাংলোয় ছিল পাকবাহিনীর ক্যাম্প। এই ক্যাম্প থেকে পরিচালিত হতো তাঁদের হত্যাকাণ্ড। তাই স্বাধীনতার পর এ ডাকবাংলোর পাশে নদীর ধারে পাওয়া গেছে অসংখ্য নরকঙ্কাল ও মাথার খুলি।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371797,
+          "archiveUrl": "https://songramernotebook.com/archives/371797",
+          "evidenceSnippetBn": "এই ডাকবাংলোয় ছিল পাকবাহিনীর ক্যাম্প। এই ক্যাম্প থেকে পরিচালিত হতো তাঁদের হত্যাকাণ্ড। তাই স্বাধীনতার পর এ ডাকবাংলোর পাশে নদীর ধারে পাওয়া গেছে অসংখ্য নরকঙ্কাল ও মাথার খুলি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371797,
+          "archiveUrl": "https://songramernotebook.com/archives/371797",
+          "evidenceSnippetBn": "এই ডাকবাংলোয় ছিল পাকবাহিনীর ক্যাম্প। এই ক্যাম্প থেকে পরিচালিত হতো তাঁদের হত্যাকাণ্ড। তাই স্বাধীনতার পর এ ডাকবাংলোর পাশে নদীর ধারে পাওয়া গেছে অসংখ্য নরকঙ্কাল ও মাথার খুলি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485159,
+          "archiveUrl": "https://songramernotebook.com/archives/485159",
+          "evidenceSnippetBn": "ডাকবাংলোর পাশে নদীর ধারেও পাওয়া গেছে বহু নরকঙ্কাল ও মাথার খুলি। এই ডাকবাংলোয় ছিল আলবদর বাহিনীর ক্যাম্প।"
+        }
+      ]
+    },
+    "mymensingh-barabazar-kalibari-killing-field": {
+      "summaryBn": "ময়মনসিংহ শহরের বড়বাজার কালীবাড়ীতে ঢুকে পাকিস্তানি সেনারা পুরোহিত কালীপদ চক্রবর্তী (চিক্কি ঠাকুর)-কে গুলি করে হত্যা করে; পরে স্থানীয় রাজাকারদের প্ররোচনায় একটি বিহারি পরিবার মন্দিরটি দখল করে। সামনের ব্রহ্মপুত্র ফেরিঘাটের চেকপোস্টে আটক গ্রামবাসীদের এখানে পাঠিয়ে টাকা আদায় করা হতো, আর যারা দিতে পারত না তাদের নির্যাতনের পর হত্যা করে মন্দিরের কূপে ফেলা হতো। স্বাধীনতার পর একটি কক্ষে রক্তমাখা দুটি কাঠের টুকরো, পাশের পুকুরে বহু কঙ্কাল এবং দুটি কুয়ো লাশে ভরা পাওয়া যায়। কালীবাড়ীর ভেতরের গণকবরটি সংরক্ষিত, এবং ১২ জন শহীদের নাম মন্দিরের দেয়ালে লেখা আছে।",
+      "summaryEn": "Pakistani soldiers entered the Barabazar Kalibari in Mymensingh town and shot its priest, Kalipada Chakraborty (Chikki Thakur); later, at the urging of local Razakars, a Bihari family occupied the temple. Villagers detained at the army checkpoint on the Brahmaputra ferry ghat in front were sent here and extorted, and those who could not pay were tortured, killed and thrown into the temple's large well. After liberation two blood-soaked wooden blocks were found in one room, many skeletons in the adjacent pond and two wells filled with bodies. The mass grave inside the Kalibari is preserved and twelve victims' names are inscribed on the temple wall.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; পাঁচ শতাধিক বলে অনুমান",
+        "displayEn": "Countless; estimated at over 500",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "over 500 (estimate)",
+            "note": "entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "over 500 (inferred)",
+            "note": "Liberation War Museum compilation also citing Hasan, Purbodesh (3 Feb 1972) and Muktijuddho Kosh vol. 3"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators",
+        "Sultan Mia",
+        "Bhola Mia",
+        "Chunnu Mia",
+        "Khurshed",
+        "Bhola Koshai"
+      ],
+      "namedMartyrs": [
+        "কালীপদ চক্রবর্তী ওরফে চিক্কি ঠাকুর",
+        "ক্ষিতীশ চন্দ্র পাল",
+        "প্রদ্যুন্ন চক্রবর্তী",
+        "অন্নদা শংকর রায়",
+        "কার্তিক ঘোষ",
+        "ঘেতু সরকার",
+        "মরণ সরকার",
+        "সুধাংশু মোহন দত্ত",
+        "অজিত দত্ত",
+        "মহেন্দ তেলী",
+        "শংকর তেলী",
+        "বসন্ত চক্রবর্তী",
+        "নগেন্দ্র চন্দ্র নাগ"
+      ],
+      "memorialStatus": "The mass grave inside the Kalibari is preserved; victims' names are inscribed on the temple wall and an evening lamp is lit in their memory.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501075,
+          "archiveUrl": "https://songramernotebook.com/archives/501075",
+          "evidenceSnippetBn": "গ্রাম থেকে আসা মানুষদের চেকপোস্টে আটক করে পাকসেনারা তাদের কালীবাড়ীতে পাঠাত। সেখানে তাদের ভয়ভীতি দেখিয়ে সঙ্গে থাকা টাকা-পয়সা লুট করে নিত। অনেককে জিম্মি করে বাড়ি থেকে টাকা আনতে বাধ্য করা হতো। যারা টাকা দিতে পারত না তাদের নির্যাতন শেষে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501075,
+          "archiveUrl": "https://songramernotebook.com/archives/501075",
+          "evidenceSnippetBn": "কালীবাড়ীর অভ্যন্তরের গণকবরটি সংরক্ষিত হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485159,
+          "archiveUrl": "https://songramernotebook.com/archives/485159",
+          "evidenceSnippetBn": "কালীবাড়ির পাশের পুকুরে পাওয়া গেছে অসংখ্য নরকঙ্কাল। কালীবাড়ির পাশের দুটি কুয়ো ছিল মানুষের লাশে ভরা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485159,
+          "archiveUrl": "https://songramernotebook.com/archives/485159",
+          "evidenceSnippetBn": "তবে পাঁচশর অধিক লোককে এখানে হত্যা করা হয়েছে বলে অনুমান করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371796,
+          "archiveUrl": "https://songramernotebook.com/archives/371796",
+          "evidenceSnippetBn": "ময়মনসিংহ শহরের বড় বাজারে একটি বধ্যভূমি রয়েছে। একটি কক্ষে পাওয়া যায় চওড়া দুটি কাঠের টুকরো যাতে চাপ চাপ রক্তের চিহ্ন ছিল। ধারণা করা হয়, এই কাঠের টুকরোর উপর রেখেই হতভাগ্য বাঙালিদের জবাই করে হত্যা করা হতো। এছাড়া যুদ্ধের পর বড় বাজার সংলগ্ন একটি পুকুরে পাওয়া গেছে অসংখ্য নরকঙ্কাল। পাশে দুটি কুয়ো মানুষের লাশে ভরা ছিল। এ থেকে অনুমান করা হয় যে, এই কালীবাড়িতে পাঁচ শতাধিক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371796,
+          "archiveUrl": "https://songramernotebook.com/archives/371796",
+          "evidenceSnippetBn": "ময়মনসিংহ শহরের বড় বাজারে একটি বধ্যভূমি রয়েছে। একটি কক্ষে পাওয়া যায় চওড়া দুটি কাঠের টুকরো যাতে চাপ চাপ রক্তের চিহ্ন ছিল। ধারণা করা হয়, এই কাঠের টুকরোর উপর রেখেই হতভাগ্য বাঙালিদের জবাই করে হত্যা করা হতো। এছাড়া যুদ্ধের পর বড় বাজার সংলগ্ন একটি পুকুরে পাওয়া গেছে অসংখ্য নরকঙ্কাল। পাশে দুটি কুয়ো মানুষের লাশে ভরা ছিল। এ থেকে অনুমান করা হয় যে, এই কালীবাড়িতে পাঁচ শতাধিক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371796,
+          "archiveUrl": "https://songramernotebook.com/archives/371796",
+          "evidenceSnippetBn": "ময়মনসিংহ শহরের বড় বাজারে একটি বধ্যভূমি রয়েছে। একটি কক্ষে পাওয়া যায় চওড়া দুটি কাঠের টুকরো যাতে চাপ চাপ রক্তের চিহ্ন ছিল। ধারণা করা হয়, এই কাঠের টুকরোর উপর রেখেই হতভাগ্য বাঙালিদের জবাই করে হত্যা করা হতো। এছাড়া যুদ্ধের পর বড় বাজার সংলগ্ন একটি পুকুরে পাওয়া গেছে অসংখ্য নরকঙ্কাল। পাশে দুটি কুয়ো মানুষের লাশে ভরা ছিল। এ থেকে অনুমান করা হয় যে, এই কালীবাড়িতে পাঁচ শতাধিক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371796,
+          "archiveUrl": "https://songramernotebook.com/archives/371796",
+          "evidenceSnippetBn": "ময়মনসিংহ শহরের বড় বাজারে একটি বধ্যভূমি রয়েছে। একটি কক্ষে পাওয়া যায় চওড়া দুটি কাঠের টুকরো যাতে চাপ চাপ রক্তের চিহ্ন ছিল। ধারণা করা হয়, এই কাঠের টুকরোর উপর রেখেই হতভাগ্য বাঙালিদের জবাই করে হত্যা করা হতো। এছাড়া যুদ্ধের পর বড় বাজার সংলগ্ন একটি পুকুরে পাওয়া গেছে অসংখ্য নরকঙ্কাল। পাশে দুটি কুয়ো মানুষের লাশে ভরা ছিল। এ থেকে অনুমান করা হয় যে, এই কালীবাড়িতে পাঁচ শতাধিক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মঞ্জুমা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485342,
+          "archiveUrl": "https://songramernotebook.com/archives/485342",
+          "evidenceSnippetBn": "ময়মনসিংহ শহর ও শহরতলি এলাকার ৫টি বধ্যভূমির মধ্যে ডাকবাংলো, কেওয়াটখালী, বড়বাজার, নিউ মার্কেট ও কালীবাড়ির বধ্যভূমিতে সহস্রাধিক নরকঙ্কাল পাওয়া গেছে।"
+        }
+      ]
+    },
+    "mymensingh-keowatkhali-railway-colony-killing-field": {
+      "summaryBn": "ময়মনসিংহ রেলওয়ে স্টেশনের পূর্বদিকে ব্রহ্মপুত্রের পাড়ে বিহারি-অধ্যুষিত কেওয়াটখালী রেলওয়ে কলোনিকে রাজাকার, আলবদর ও আলশামসরা বিহারিদের সহায়তায় বধ্যভূমিতে পরিণত করে। বিভিন্ন স্থান থেকে মুক্তিযোদ্ধা ও নিরীহ মানুষদের ধরে এনে এখানে নির্মম নির্যাতনের পর হত্যা করা হতো। ৩০ নভেম্বর গৌরীপুরের পলাশকান্দায় যুদ্ধের পর আটক মুক্তিযোদ্ধা সিরাজ, মঞ্জুসহ অনেক গ্রামবাসীকে এখানে বিহারি আলশামসদের হাতে তুলে দিয়ে হত্যা করা হয়। স্বাধীনতার পর এখান থেকে অসংখ্য মানুষের কঙ্কাল উদ্ধার করা হয়।",
+      "summaryEn": "Razakars, Al-Badr and Al-Shams, aided by Bihari residents, turned the Bihari-dominated Keowatkhali railway colony on the Brahmaputra east of Mymensingh station into a killing ground. Freedom fighters and civilians seized from many places were brought here, brutally tortured and killed. After a battle at Palashkanda, Gouripur, on 30 November, captured freedom fighters Siraj and Manju and many villagers were handed to Bihari Al-Shams men here and killed. Numerous skeletons were recovered from the site after the war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৩০ নভেম্বরের পর পলাশকান্দা থেকে আটককৃতদের হত্যা)",
+        "displayEn": "1971 (including detainees from Palashkanda after 30 November)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Al-Shams",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "সিরাজ (মুক্তিযোদ্ধা)",
+        "মঞ্জু (মুক্তিযোদ্ধা)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498278,
+          "archiveUrl": "https://songramernotebook.com/archives/498278",
+          "evidenceSnippetBn": "এ কলোনিকে রাজাকার,আলশামস ও আলবদররা বিহারিদের সহায়তায় একটি বধ্যভূমিতে পরিণত করে। এখানে অসংখ্য মানুষকে নির্যাতন ও হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498278,
+          "archiveUrl": "https://songramernotebook.com/archives/498278",
+          "evidenceSnippetBn": "যুদ্ধের পর মুক্তিযোদ্ধা সিরাজ, মঞ্জুসহ অনেক গ্রামবাসীকে পাকসেনারা ধরে কেওয়াটখালী রেলওয়ে কলোনিতে নিয়ে আসে। তাদের হত্যার জন্য পাকসেনারা বিহারি আলশামস বাহিনীর হাতে তুলে দেয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371798,
+          "archiveUrl": "https://songramernotebook.com/archives/371798",
+          "evidenceSnippetBn": "ময়মনসিংহ কেওয়াটখালি রেলওয়ে কলোনিতে রয়েছে একটি বধ্যভূমি। স্বাধীনতা যুদ্ধ শেষ হলে এই বধ্যভূমি থেকে অসংখ্য মানুষের কঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371798,
+          "archiveUrl": "https://songramernotebook.com/archives/371798",
+          "evidenceSnippetBn": "ময়মনসিংহ কেওয়াটখালি রেলওয়ে কলোনিতে রয়েছে একটি বধ্যভূমি। স্বাধীনতা যুদ্ধ শেষ হলে এই বধ্যভূমি থেকে অসংখ্য মানুষের কঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371798,
+          "archiveUrl": "https://songramernotebook.com/archives/371798",
+          "evidenceSnippetBn": "ময়মনসিংহ কেওয়াটখালি রেলওয়ে কলোনিতে রয়েছে একটি বধ্যভূমি। স্বাধীনতা যুদ্ধ শেষ হলে এই বধ্যভূমি থেকে অসংখ্য মানুষের কঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371798,
+          "archiveUrl": "https://songramernotebook.com/archives/371798",
+          "evidenceSnippetBn": "ময়মনসিংহ কেওয়াটখালি রেলওয়ে কলোনিতে রয়েছে একটি বধ্যভূমি। স্বাধীনতা যুদ্ধ শেষ হলে এই বধ্যভূমি থেকে অসংখ্য মানুষের কঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485159,
+          "archiveUrl": "https://songramernotebook.com/archives/485159",
+          "evidenceSnippetBn": "ময়মনসিংহ ডাকবাংলো, নিউমার্কেট ও কেওয়াটখালী রেলওয়ে কলোনির কাছে ও নদীর ধারেও রয়েছে বধ্যভূমি। এসব বধ্যভূমি থেকে সহস্রাধিক মানুষের কঙ্কাল উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "mymensingh-brahmaputra-riverbank-killing-field": {
+      "summaryBn": "ময়মনসিংহ শহর সংলগ্ন ব্রহ্মপুত্র নদের পাড়ের কয়েকটি বধ্যভূমিকে একত্রে ব্রহ্মপুত্র নদের পাড় বধ্যভূমি বলা হয়; একটি জরিপে সার্কিট হাউজ মাঠ সংলগ্ন, ডাকবাংলো ও কৃষি বিশ্ববিদ্যালয় রেস্ট হাউজ সংলগ্ন তিনটি স্থান চিহ্নিত হয়। সার্কিট হাউজে সামরিক আইন প্রশাসক লে. কর্নেল আমীর মোহাম্মদ খান বিচারের নামে মৃত্যুদণ্ডের হুকুম দিত, এবং নিহতদের লাশ নদের পাড়ে পড়ে থাকত। বিভিন্ন এলাকা থেকে ধরে আনা মানুষকে নদীতীরে গুলি করে হত্যার পর কিছু লাশ দুই পাড়ে মাটিচাপা দেয়া হতো, বাকিগুলো নদে ভাসিয়ে দেয়া হতো; আট মাস ধরে নদে হাত-পা বাঁধা অসংখ্য লাশ ভেসে যেতে দেখা গেছে।",
+      "summaryEn": "Several killing sites along the Brahmaputra beside Mymensingh town are known collectively as the Brahmaputra riverbank killing fields; a survey identified three: by the Circuit House field, at the Dak Bungalow, and by the Agricultural University rest house. At the Circuit House the martial law administrator Lt. Col. Amir Mohammad Khan ordered executions under the guise of trials, and the bodies were left on the riverbank. People seized from many areas were shot on the bank; some bodies were buried in pits on both banks and the rest were thrown into the river, where bound bodies were seen floating for eight months.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল–ডিসেম্বর ১৯৭১",
+        "displayEn": "April–December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Lt. Col. Amir Mohammad Khan",
+        "Brig. Abdul Qadir Khan"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501713,
+          "archiveUrl": "https://songramernotebook.com/archives/501713",
+          "evidenceSnippetBn": "ময়মনসিংহ শহর সংলগ্ন ব্রহ্মপুত্র নদের পাড়ে বেশ কয়েকটি বধ্যভূমি রয়েছে। এগুলোকে একত্রে ব্রহ্মপুত্র নদের পাড় বধ্যভূমি বলা হয়। ওয়ার ক্রাইম ফ্যাক্টস ফাউন্ডিং কমিটি ও সেক্টর কমান্ডার ফোরামস-৭১ সেনাবাহিনীর সহায়তায় একটি জরিপের মধ্য দিয়ে ব্রহ্মপুত্র নদের পাড়ে ৩টি স্থানকে বধ্যভূমি হিসেবে চিহ্নিত করে। সেগুলো হলো- সার্কিট হাউজ মাঠ সংলগ্ন বধ্যভূমি, ময়মনসিংহ ডাকবাংলো বধ্যভূমি – এবং কৃষি বিশ্ববিদ্যালয় রেস্ট হাউজ সংলগ্ন বধ্যভূমি।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501713,
+          "archiveUrl": "https://songramernotebook.com/archives/501713",
+          "evidenceSnippetBn": "মার্শাল-ল- এডমিনিস্ট্রেটর সেক্টর ৭-এর প্রধান লে. কর্নেল আমীর মোহাম্মদ খান সার্কিট হাউজের একটি অংশে মানুষ হত্যার জন্য বিচারের নামে মৃত্যুদণ্ডের হুকুম দিত। মৃত্যুদণ্ড দিয়ে হত্যা করা অনেকের লাশ নদের পাড়ে পড়ে থাকত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485278,
+          "archiveUrl": "https://songramernotebook.com/archives/485278",
+          "evidenceSnippetBn": "১৯৭১ সালে ব্রহ্মপুত্র নদের দুপাড়ে অসংখ্য গর্ত ও নরকঙ্কাল পড়ে থাকতে দেখা যায়। বিভিন্ন এলাকা থেকে পাকিস্তানি সেনারা এই হতভাগ্য লোকদের নদীর তীরে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485278,
+          "archiveUrl": "https://songramernotebook.com/archives/485278",
+          "evidenceSnippetBn": "আট মাস ধরে ব্রহ্মপুত্র নদে গলাকাটা ও হাত-পা বাঁধা অসংখ্য লাশ ভেসে যেতে দেখা গেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মঞ্জুমা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485342,
+          "archiveUrl": "https://songramernotebook.com/archives/485342",
+          "evidenceSnippetBn": "জানা যায় বিভিন্ন এলাকা থেকে লোকজন ধরে এনে ব্রহ্মপুত্র নদীর তীরে নৃশংসভাবে গুলি করে হত্যা করা হতো। পরে ঐ সব লাশের কিছু নদীর দুই ধারে গর্ত করে মাটিচাপা দিত আর বাকি লাশ নদীতে ভাসিয়ে দেয়া হতো।"
+        }
+      ]
+    },
+    "mymensingh-agricultural-university": {
+      "summaryBn": "ব্রহ্মপুত্র নদের পাড়ের তিনটি চিহ্নিত বধ্যভূমির একটি কৃষি বিশ্ববিদ্যালয় রেস্ট হাউজ সংলগ্ন বধ্যভূমি। ১৯৭১ সালে কৃষি বিশ্ববিদ্যালয়ে অবস্থানরত পাকিস্তানি বাহিনীর ৯৩ ব্রিগেডের কমান্ডার ব্রিগেডিয়ার আব্দুল কাদির খান মুক্তিযুদ্ধের পক্ষের লোকদের জিজ্ঞাসাবাদের পর হত্যা করে লাশ নদে ভাসিয়ে দিত। সার্কিট হাউজ থেকে কৃষি বিশ্ববিদ্যালয় পর্যন্ত নদের পাড়ে তখন অসংখ্য লাশ দেখা যেত।",
+      "summaryEn": "The site by the Agricultural University rest house is one of three identified killing fields on the Brahmaputra bank. In 1971 Brigadier Abdul Qadir Khan, commander of the Pakistan Army's 93 Brigade based at the Agricultural University, had pro-liberation people interrogated, killed and set adrift in the river. Countless bodies were then visible along the bank from the Circuit House to the university.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Brig. Abdul Qadir Khan (93 Brigade)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501713,
+          "archiveUrl": "https://songramernotebook.com/archives/501713",
+          "evidenceSnippetBn": "কৃষি বিশ্ববিদ্যালয়ে পাকহানাদার বাহিনীর ৯৩ ব্রিগেড কমান্ডার ব্রিগেডিয়ার আব্দুল কাদির খান জিজ্ঞাসাবাদের পর মুক্তিযুদ্ধের পক্ষের লোকদের হত্যা করে নদের জলে ভাসিয়ে দিত।"
+        }
+      ]
+    },
+    "mymensingh-kachari-ghat-killing-field": {
+      "summaryBn": "ময়মনসিংহ শহরের অদূরে ব্রহ্মপুত্র নদীর তীরে কাচারি ঘাটে একটি বধ্যভূমি রয়েছে। মুক্তিযুদ্ধের সময় পাকিস্তানি সেনা ও রাজাকাররা এখানে বহু বাঙালিকে হত্যা করে এবং তাঁদের অধিকাংশের লাশ ব্রহ্মপুত্রে ফেলে দেয়।",
+      "summaryEn": "Kachari Ghat, on the Brahmaputra near Mymensingh town, is a killing field. During the war Pakistani soldiers and Razakars killed Bengalis here and threw most of the bodies into the Brahmaputra.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; অধিকাংশ লাশ নদীতে ফেলে দেয়া হয়",
+        "displayEn": "Unknown; most bodies were thrown into the river",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371801,
+          "archiveUrl": "https://songramernotebook.com/archives/371801",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় পাকসেনা ও রাজাকাররা এখানে যেসব বাঙালিকে হত্যা করেছে তাঁদের অধিকাংশেরই লাশ ব্রহ্মপুত্র নদীতে ফেলে দিয়েছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371801,
+          "archiveUrl": "https://songramernotebook.com/archives/371801",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় পাকসেনা ও রাজাকাররা এখানে যেসব বাঙালিকে হত্যা করেছে তাঁদের অধিকাংশেরই লাশ ব্রহ্মপুত্র নদীতে ফেলে দিয়েছিল।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371801,
+          "archiveUrl": "https://songramernotebook.com/archives/371801",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় পাকসেনা ও রাজাকাররা এখানে যেসব বাঙালিকে হত্যা করেছে তাঁদের অধিকাংশেরই লাশ ব্রহ্মপুত্র নদীতে ফেলে দিয়েছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371801,
+          "archiveUrl": "https://songramernotebook.com/archives/371801",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় পাকসেনা ও রাজাকাররা এখানে যেসব বাঙালিকে হত্যা করেছে তাঁদের অধিকাংশেরই লাশ ব্রহ্মপুত্র নদীতে ফেলে দিয়েছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485159,
+          "archiveUrl": "https://songramernotebook.com/archives/485159",
+          "evidenceSnippetBn": "শহরের অদূরে কাচারি ঘাটেও রয়েছে বধ্যভূমি। এখানে যেসব বাঙালিকে হত্যা করা হয় তার অধিকাংশই নদীতে ফেলে দেয়া হয়।"
+        }
+      ]
+    },
+    "mymensingh-new-market-killing-field": {
+      "summaryBn": "ময়মনসিংহ শহর ও শহরতলির পাঁচটি বধ্যভূমির একটি নিউ মার্কেট; এসব বধ্যভূমি থেকে সহস্রাধিক নরকঙ্কাল পাওয়া যায়। শহর শত্রুমুক্ত হওয়ার পর বাসিন্দারা কালীবাড়ি নিউ মার্কেটের গলিতে নরমুণ্ডু ও কঙ্কালে ভরা দুটি কুয়ো খুঁজে পান, যা পরে মাটিচাপা দেয়া হয়। মুক্তিযুদ্ধ কোষে নিউমার্কেটে গণকবর থাকার কথাও উল্লেখ আছে।",
+      "summaryEn": "New Market is listed among the five killing fields of Mymensingh town and its outskirts, from which more than a thousand skeletons were recovered. After the town was freed, residents found two wells full of skulls and skeletons in a lane of Kalibari New Market, which were later covered with earth. Muktijuddho Kosh also records a mass grave at New Market.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তির পর আবিষ্কৃত)",
+        "displayEn": "1971 (found after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; দুটি কুয়োভর্তি নরমুণ্ডু ও কঙ্কাল",
+        "displayEn": "Unknown; two wells full of skulls and skeletons",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মঞ্জুমা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485342,
+          "archiveUrl": "https://songramernotebook.com/archives/485342",
+          "evidenceSnippetBn": "ময়মনসিংহ শত্রুমুক্ত হবার পর ওখানকার বাসিন্দারা কালীবাড়ি নিউ মার্কেটের গলিতে দু’টি কুয়োভর্তি নরমুণ্ডু, নরকঙ্কাল উদ্ধার করে, পরে তা মাটিচাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484491,
+          "archiveUrl": "https://songramernotebook.com/archives/484491",
+          "evidenceSnippetBn": "এছাড়া ময়মনসিংহ সদরের ডাকবাংলো, কেওয়াটখালী ও নিউমার্কেটে এবং ভালুকা থানার মল্লিক বাড়িতে গণকবর রয়েছে।"
+        }
+      ]
+    },
+    "mymensingh-saheb-ali-road-pond-mass-grave": {
+      "summaryBn": "ময়মনসিংহ শহরের সাহেব আলী রোডের (অন্য সূত্রে সাহেব কোয়ার্টার) একটি পুকুরে বাক্সভর্তি নরকঙ্কাল পাওয়া যায়। ধারণা করা হয়, শহর ছেড়ে পালানোর আগে পাকিস্তানি সেনারা লাশ টুকরো করে বাক্সে ভরে পুকুরে ডুবিয়ে রেখেছিল।",
+      "summaryEn": "Boxes filled with human skeletons were found in a pond on Saheb Ali Road (given as Saheb Quarter in another entry) in Mymensingh town. It is believed Pakistani soldiers dismembered the bodies, packed them in boxes and sank them in the pond before fleeing the town.",
+      "date": {
+        "iso": "1971-12",
+        "displayBn": "ডিসেম্বর ১৯৭১ (মুক্তির পর আবিষ্কৃত)",
+        "displayEn": "December 1971 (found after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; বাক্সভর্তি নরকঙ্কাল",
+        "displayEn": "Unknown; boxes of skeletons",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মঞ্জুমা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485342,
+          "archiveUrl": "https://songramernotebook.com/archives/485342",
+          "evidenceSnippetBn": "সাহেব আলী রোডের একটি পুকুরে বাক্সভর্তি নরকঙ্কাল পাওয়া গেছে। অনুমান করা হচ্ছে, বর্বর পাকসেনারা ময়মনসিংহ শহর থেকে পালিয়ে যাবার আগে লাশগুলোকে টুকরো টুকরো করে বাক্সভর্তি করে ঐ পুকুরে ডুবিয়ে রাখে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485159,
+          "archiveUrl": "https://songramernotebook.com/archives/485159",
+          "evidenceSnippetBn": "শহরে সাহেব কোয়ার্টারের একটি পুকুর থেকে বাক্সভর্তি নরকঙ্কাল পাওয়া যায়।"
+        }
+      ]
+    },
+    "mymensingh-notun-bazar-hannan-house-killing-site": {
+      "summaryBn": "ময়মনসিংহ শহরের ৫৯/এ নতুন বাজারে (রামবাবু রোড) স্বাধীনতাবিরোধী পরিবহন ব্যবসায়ী আব্দুল হান্নানের বাড়িটি মুক্তিযুদ্ধের সময় বধ্যভূমি ও পরিকল্পনার কেন্দ্র হিসেবে পরিচিত ছিল। পাকিস্তানি সেনারা অভিযানের আগে এখানে তার পরামর্শ নিত এবং ধরে আনা মুক্তিযোদ্ধা, আওয়ামী লীগ কর্মী ও হিন্দু সম্প্রদায়ের লোকদের তার নির্দেশে হত্যা করা হতো। মাইজবাড়ী গ্রামের মুক্তিযোদ্ধা আতাকে এ বাড়িতে আনার পর আর খুঁজে পাওয়া যায়নি। হান্নান মানবতাবিরোধী অপরাধ মামলার আসামি হিসেবে কারাগারে আছে বলে এন্ট্রিতে উল্লেখ রয়েছে।",
+      "summaryEn": "The house of pro-Pakistan transport operator Abdul Hannan at 59/A Notun Bazar (Rambabu Road), Mymensingh town, served as a killing and planning centre in 1971. Pakistani troops consulted him here before operations, and freedom fighters, Awami League workers and Hindus brought in were killed on his orders. Freedom fighter Ata of Maijbari was taken to the house and never seen again. The entry notes Hannan was jailed as an accused in a crimes-against-humanity case.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত মানুষের হত্যার নির্দেশ এখান থেকে জারি হতো বলে উল্লেখ",
+        "displayEn": "Source says orders to kill hundreds were issued from here",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Abdul Hannan"
+      ],
+      "namedMartyrs": [
+        "আতা (মুক্তিযোদ্ধা, মাইজবাড়ী)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500120,
+          "archiveUrl": "https://songramernotebook.com/archives/500120",
+          "evidenceSnippetBn": "ময়মনসিংহ শহরের ৫৯/এ নতুন বাজার (রামবাবু রোড) ঠিকানার বাড়িটি মুক্তিযুদ্ধের সময় বধ্যভূমি ও পরিকল্পনার স্থান হিসেবে পরিচিত ছিল। এ বাড়ি থেকে শত- শত মানুষকে নির্যাতন ও হত্যার নির্দেশ জারি হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "বিমল পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500120,
+          "archiveUrl": "https://songramernotebook.com/archives/500120",
+          "evidenceSnippetBn": "পাকসেনারা মাইজবাড়ী গ্রামের মুক্তিযোদ্ধা আতাকে ধরে নিয়ে আসে এ বাড়িতে। তাকে আর ফিরে পাওয়া যায়নি।"
+        }
+      ]
+    },
+    "mymensingh-bhalukjan-bridge-killing-field": {
+      "summaryBn": "ফুলবাড়িয়া উপজেলা সদরের ভালুকজান এলাকার কে আই সিনিয়র মাদ্রাসায় পাকিস্তানি বাহিনীর ক্যাম্প ছিল। রাজাকার-আলবদরদের সহায়তায় আশপাশের এলাকা থেকে ট্রাকভর্তি মানুষ ধরে এনে আখিলা নদীর ওপর ভালুকজান ব্রিজে হত্যা করে লাশ নদীতে ফেলে দেয়া হতো; মে–জুনে নির্যাতন তীব্র হয় এবং একদিনেই ১৩ জনকে হত্যা করা হয়। স্থানীয়দের ভাষ্যে কয়েক শত মানুষ এখানে নিহত হন, যাঁদের ৩১ জনের পরিচয় জানা গেছে। ভালুকজানে শহীদদের স্মরণে একটি স্মৃতিস্তম্ভ রয়েছে।",
+      "summaryEn": "The Pakistan Army had a camp at the K. I. Senior Madrasa in the Bhalukjan area of Fulbaria upazila headquarters. With Razakar and Al-Badr help, truckloads of people from the surrounding area were brought to the Bhalukjan bridge over the Akhila River, killed and thrown into the river; the violence intensified in May–June, and 13 people were killed in a single day. Local accounts put the toll at several hundred, of whom 31 have been identified. A memorial stands at Bhalukjan.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মে–জুনে হত্যাকাণ্ড তীব্র হয়)",
+        "displayEn": "1971 (intensified in May–June)"
+      },
+      "casualties": {
+        "min": 31,
+        "max": null,
+        "displayBn": "কয়েক শত (৩১ জনের পরিচয় জানা গেছে)",
+        "displayEn": "Several hundred (31 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "several hundred; 31 identified",
+            "note": "entry by Shafiqul Islam Kadir; 121 killed in Fulbaria upazila overall"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "মো. ইসমাইল হোসেন মাস্টার",
+        "মো. অছিম উদ্দিন মোল্লাহ",
+        "মো. আব্দুল করিম",
+        "মো. আব্দুর রশিদ নসু",
+        "মো. আব্দুল খালেক পাঞ্জু",
+        "মো. নওসের আলী",
+        "মো. দুলাল মিয়া (দেওপাড়া, ঘাটাইল, টাঙ্গাইল)",
+        "মো. মমতাজ আলী",
+        "মো. সাহেদ আলী",
+        "মো. বানু মিয়া",
+        "সুরেন্দ্র চন্দ্র বর্মণ",
+        "মো. আলতাফ আলী",
+        "মো. তালেব আলী",
+        "মো. সেকান্দর আলী",
+        "রেপতি ঋষি"
+      ],
+      "memorialStatus": "A memorial pillar stands at Bhalukjan; a plaque in Fulbaria lists 96 of the upazila's 121 known victims.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "শফিকুল ইসলাম কাদির",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501795,
+          "archiveUrl": "https://songramernotebook.com/archives/501795",
+          "evidenceSnippetBn": "পার্শ্ববর্তী এলাকার নানা জায়গা থেকে পাকবাহিনী নির্বিচারে মানুষজন ট্রাকভর্তি করে ভালুকজান ব্রিজে নিয়ে এসে হত্যা করে আখিলা নদীতে ফেলে দিত। একদিনেই ১৩ জনকে হত্যা করে ভালুকজান ব্রিজ থেকে ফেলে দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "শফিকুল ইসলাম কাদির",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501795,
+          "archiveUrl": "https://songramernotebook.com/archives/501795",
+          "evidenceSnippetBn": "এলাকার মানুষ ও মুক্তিযুদ্ধাদের ভাষ্যমতে, ভালুকজান বধ্যভূমিতে কয়েক শত লোককে হত্যা করা হয়। ভালুকজান বধ্যভূমিতে হত্যার শিকার ৩১ জনের পরিচয় পাওয়া গেছে।"
+        }
+      ]
+    },
+    "mymensingh-fulbaria-cnb-dakbangla-mass-grave": {
+      "summaryBn": "ফুলবাড়িয়া সদরের সিএন্ডবি ডাকবাংলোয় (বর্তমান জেলা পরিষদ ডাকবাংলো) পাকিস্তানি বাহিনী ক্যাম্প ও টর্চার সেল গড়ে তোলে; ৩৩ পাঞ্জাব ও ৭০ উইং রেঞ্জার্সের এ এলাকার সব কার্যক্রম এখান থেকে পরিচালিত হতো। রাজাকার-আলবদরদের সহায়তায় মুক্তিযোদ্ধা ও সাধারণ মানুষদের ধরে এনে নির্যাতনের পর হত্যা করে ডাকবাংলোর ভেতরের গভীর কুয়ায় লাশ ফেলে দেয়া হতো। কতজনকে এভাবে হত্যা করা হয়েছে তা নিরূপণ করা যায়নি; নিহতদের অনেকে অন্য এলাকার ছিলেন।",
+      "summaryEn": "The Pakistan Army turned the C&B Dak Bungalow (now the District Council Dak Bungalow) in Fulbaria sadar into a camp and torture cell, from which operations of the 33 Punjab and 70 Wing Rangers in the area were directed. Freedom fighters and civilians seized with Razakar and Al-Badr help were tortured, killed, and thrown into a deep well inside the compound. The number of victims, many from other areas, could never be determined.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু (সংখ্যা নিরূপণ সম্ভব হয়নি)",
+        "displayEn": "Many (number could not be determined)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "33 Punjab Regiment",
+        "70 Wing Rangers",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "শফিকুল ইসলাম কাদির",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500945,
+          "archiveUrl": "https://songramernotebook.com/archives/500945",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে সিএন্ডবি ডাকবাংলো ক্যাম্পে মুক্তিযোদ্ধা ও সাধারণ মানুষদের ধরে এনে চরম নির্যাতন শেষে হত্যা করে ডাকবাংলো সংলগ্ন গভীর কুয়ায় মৃতদেহ ফেলে দেয়া হতো।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "শফিকুল ইসলাম কাদির",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500945,
+          "archiveUrl": "https://songramernotebook.com/archives/500945",
+          "evidenceSnippetBn": "ফুলবাড়িয়া থানা ছিল মূলত ৩৩ পাঞ্জাব ও ৭০ উইং রেঞ্জার্স অপারেশনাল এলাকার নিয়ন্ত্রণাধীন।"
+        }
+      ]
+    },
+    "mymensingh-aymon-riverbank-killing-field": {
+      "summaryBn": "মুক্তাগাছা-বেগুনবাড়ী রাস্তার পাশে আয়মন নদীর তীরের এই বধ্যভূমি ময়লাখানা বধ্যভূমি নামেও পরিচিত। পাকিস্তানি বাহিনী স্থানীয় রাজাকারদের সহায়তায় বিভিন্ন এলাকা থেকে সাধারণ মানুষকে মুক্তাগাছা ক্যাম্পে ধরে এনে নির্যাতন করত, তারপর নদীতীরে গুলি করে হত্যা করে লাশ পানিতে ফেলে দিত। নদীতীরের ডওয়াখোলায় শহীদদের স্মরণে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে (আর্কাইভের আরেকটি পোস্টে স্মৃতিসৌধটি নির্মাণাধীন বলা হয়েছে)।",
+      "summaryEn": "This killing field on the bank of the Aymon River beside the Muktagachha–Begunbari road is also known as the Moylakhana killing field. The Pakistan Army, aided by local Razakars, brought civilians from various areas to its Muktagachha camp, tortured them, then shot them on the riverbank and threw the bodies into the water. A memorial has been built at Dauwakhola on the riverbank (another archive post describes it as under construction).",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Aru Bihari",
+        "Kutub Uddin Maulana",
+        "Danesh Ali",
+        "Moslim Uddin"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial pillar at Dauwakhola on the Aymon riverbank.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497213,
+          "archiveUrl": "https://songramernotebook.com/archives/497213",
+          "evidenceSnippetBn": "অতঃপর তাদের আয়মন নদীর তীরে নিয়ে গুলি করে হত্যা করে লাশ পানিতে ফেলে দেয়। আয়মন নদীর তীরের ডওয়াখােলায় শহীদদের স্মরণে একটি স্মৃতিস্তম্ভ নির্মাণ করা হয়েছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371772,
+          "archiveUrl": "https://songramernotebook.com/archives/371772",
+          "evidenceSnippetBn": "শহরের আয়মান নদীর তীরে ডৌওয়া খোলা বধ্যভূমি। এখানে একটি স্মৃতিসৌধ নির্মাণাধীন রয়েছে।"
+        }
+      ]
+    },
+    "mymensingh-borogram-katalsar-massacre": {
+      "summaryBn": "১৯৭১ সালে মুক্তাগাছায় সহস্রাধিক মানুষ হত্যার শিকার হন। ২ আগস্ট বড়গ্রাম ইউনিয়নের মানকোন, কাতলসার, কেজাইকান্দা, বুনবাড়িসহ ১০টি গ্রামে একদিনে পাঁচ শতাধিক নিরীহ গ্রামবাসীকে হত্যা করা হয়। কাতলসার গ্রামে কয়াবিলের পাড়ে মানুষকে লাইনে দাঁড় করিয়ে গুলি করা হয়; সেখানে একটি বধ্যভূমি স্মৃতিস্থান নির্মিত হয়েছে এবং একটি স্থানীয় সংগঠন এলাকার কয়েকটি গণকবর চিহ্নিত করেছে।",
+      "summaryEn": "More than a thousand people were killed in Muktagachha in 1971. On 2 August over 500 unarmed villagers were killed in a single day across ten villages of Borogram union, including Mankon, Katalsar, Kejaikanda and Bunbari. At Katalsar, people were lined up on the bank of the Koyabil and shot; a memorial has been built at the site, and a local organisation has identified several mass graves in the area.",
+      "date": {
+        "iso": "1971-08-02",
+        "displayBn": "২ আগস্ট ১৯৭১",
+        "displayEn": "2 August 1971"
+      },
+      "casualties": {
+        "min": 500,
+        "max": null,
+        "displayBn": "পাঁচ শতাধিক (একদিনে ১০টি গ্রামে)",
+        "displayEn": "Over 500 (in one day across 10 villages)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "over 500 in one day",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "A killing-field memorial has been built at Katalsar; several mass graves identified by a local organisation.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371775,
+          "archiveUrl": "https://songramernotebook.com/archives/371775",
+          "evidenceSnippetBn": "তার মধ্যে ২ অগাস্ট বড়্গ্রাম ইউনিয়নের মানকোন, বাজেমানকোন, দরিকৃষ্ণপুর, কাতলসার, কেজাইকান্দা, বুনবাড়িসহ ১০টি গ্রামে একদিনে ৫ শতাধিক নিরীহ গ্রামবাসী গণহত্যার শিকার হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371775,
+          "archiveUrl": "https://songramernotebook.com/archives/371775",
+          "evidenceSnippetBn": "বড়গ্রাম ইউনিয়নের কাতলসার গ্রামে কয়াবিলের পাড়ে লাইনে দাঁড় করিয়ে গণহত্যা চালানো হয়। সেখানে একটি বধ্যভূমি নির্মাণ করা হয়েছে।"
+        }
+      ]
+    },
+    "mymensingh-gouripur-kalipur-killing-site": {
+      "summaryBn": "২৩ মে ১৯৭১ পাকিস্তানি বাহিনী গৌরীপুরে প্রবেশ করার সময় প্রাথমিক বিদ্যালয়ের বৃদ্ধ শিক্ষক ব্রজেন্দ্র বিশ্বাস তাদের সামনে পড়ে যান। কালীপুর মোড়ে সেনারা তাঁকে গুলি করে হত্যা করে; তিনি গৌরীপুরে মুক্তিযুদ্ধের প্রথম শহীদ হিসেবে উল্লিখিত।",
+      "summaryEn": "On 23 May 1971, as the Pakistan Army entered Gouripur, elderly primary school teacher Brajendra Biswas came face to face with the troops. They shot him dead at the Kalipur crossroads; he is recorded as Gouripur's first martyr of the war.",
+      "date": {
+        "iso": "1971-05-23",
+        "displayBn": "২৩ মে ১৯৭১",
+        "displayEn": "23 May 1971"
+      },
+      "casualties": {
+        "min": 1,
+        "max": 1,
+        "displayBn": "১ জন",
+        "displayEn": "1",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "1",
+            "note": "entry by Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ব্রজেন্দ্র বিশ্বাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484491,
+          "archiveUrl": "https://songramernotebook.com/archives/484491",
+          "evidenceSnippetBn": "২৩ মে হানাদার বাহিনী যখন গৌরীপুরে প্রবেশ করে তখন ব্রজেন্দ্র বিশ্বাস তাদের সামনে পড়ে যান। কালীপুর মোড়ে হানাদারবাহিনী তাঁকে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "mymensingh-bhaluka-mallik-bari-mass-grave": {
+      "summaryBn": "মুক্তিযুদ্ধ কোষে ময়মনসিংহের গণকবরগুলোর তালিকায় ভালুকা থানার মল্লিক বাড়ির একটি গণকবরের উল্লেখ রয়েছে। সূত্রে নিহতদের সংখ্যা, পরিচয় বা হত্যার তারিখ সম্পর্কে কোনো তথ্য দেয়া হয়নি।",
+      "summaryEn": "Muktijuddho Kosh lists a mass grave at Mallik Bari in Bhaluka thana among the mass graves of Mymensingh. The source gives no details of the number of victims, their identities or the date of the killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484491,
+          "archiveUrl": "https://songramernotebook.com/archives/484491",
+          "evidenceSnippetBn": "এছাড়া ময়মনসিংহ সদরের ডাকবাংলো, কেওয়াটখালী ও নিউমার্কেটে এবং ভালুকা থানার মল্লিক বাড়িতে গণকবর রয়েছে।"
+        }
+      ]
+    },
+    "mymensingh-shasha-killing-field": {
+      "summaryBn": "শশা বধ্যভূমি নামে পরিচিত শ্রীপুর মাইজহাটির এই বধ্যভূমিতে বাংলাদেশ কৃষি বিশ্ববিদ্যালয় থেকে চারজন যুবককে ধরে এনে পুড়িয়ে হত্যা করা হয়। আর্কাইভের সংক্ষিপ্ত পোস্টে স্থানটির উপজেলা বা ঘটনার তারিখ উল্লেখ নেই।",
+      "summaryEn": "At this killing field in Sreepur Maijhati, known as the Shasha killing field, four young men seized from Bangladesh Agricultural University were burned to death. The short archive post does not state the upazila or the date.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 4,
+        "max": 4,
+        "displayBn": "৪ জন যুবক",
+        "displayEn": "4 young men",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "4",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371770,
+          "archiveUrl": "https://songramernotebook.com/archives/371770",
+          "evidenceSnippetBn": "শ্রীপুর মাইজহাটি বধ্যভূমি যেখানে বাংলাদেশ কৃষি বিশ্ববিদ্যালয় থেকে ৪ যুবককে ধরে এনে পুড়িয়ে হত্যা করা হয়।"
+        }
+      ]
+    }
+  }
+}

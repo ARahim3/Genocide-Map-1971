@@ -1,0 +1,2381 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.008.002",
+    "district": "Moulvibazar",
+    "districtBn": "মৌলভীবাজার",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "moulvibazar-shamshernagar-killing-field": {
+      "summaryBn": "ব্রিটিশ আমলে নির্মিত শমশেরনগর বিমানঘাঁটি ১৯৭১ সালে অব্যবহৃত ও ঝোপঝাড়ে ঢাকা ছিল; পাকিস্তানি বাহিনী এই নির্জন স্থানটিকে বধ্যভূমি হিসেবে বেছে নেয় এবং প্রায় প্রতিদিন এলাকাবাসীকে ধরে এনে হত্যা করত। একটি তালিকা অনুযায়ী ১৭ মে বাড়ি থেকে ধরে আনা কয়েকজনকে শমশেরনগর ডাকবাংলোয় নির্যাতনের পর বিমানঘাঁটিতে গুলি করে হত্যা করে গণকবর দেওয়া হয়। শ্রীসূর্য, পতনঊষার, মনসুরপুর ও কৃষ্ণপুরের কয়েকজন শহীদের নাম জানা যায়।",
+      "summaryEn": "The British-era Shamshernagar airbase in Kamalganj lay disused and overgrown in 1971; the Pakistan Army chose this secluded place as a killing field, bringing in local people and killing them almost daily. A district list records that on 17 May people seized from their homes were tortured at the Shamshernagar dak bungalow, then shot at the airbase and buried in a mass grave. Several victims from Srisurja, Patanushar, Mansurpur and Krishnapur are named.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (একটি তালিকায় ১৭ মে-র হত্যাকাণ্ডের উল্লেখ)",
+        "displayEn": "1971 (one list records killings on 17 May)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; প্রায় প্রতিদিন হত্যা করা হতো",
+        "displayEn": "Unknown; killings almost daily",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "রমেশ দত্ত",
+        "কৃপেশ দত্ত",
+        "আপ্তার মিয়া",
+        "আব্দুল করিম",
+        "সঈদ উদ্দিন",
+        "আব্দুল গনি মিয়া"
+      ],
+      "memorialStatus": "A plaque board stands at the site; the rest is overgrown (per the district killing-field list).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489033,
+          "archiveUrl": "https://songramernotebook.com/archives/489033",
+          "evidenceSnippetBn": "শমসেরনগর বিমানবন্দর,\nইউনিয়ন: শমসেরনগর, থানা: কমলগঞ্জ\nবধ্যভূমির বর্তমান অবস্থা: একটি ফলক বোর্ড আছে আর বাকি অংশ ঝোপঝাড়ে পূৰ্ণ ।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "১৭ মে পাকিস্তানি সেনারা বাড়ি থেকে কিছু লোককে ধরে এনে শমসেরনগর ডাকবাংলোয় নির্যাতন করে। পরে তাঁদের শমসেরনগর বিমানঘাঁটিতে এনে গুলি করে হত্যা করে গণকবর দেয় ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তাজুল মোহাম্মদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485582,
+          "archiveUrl": "https://songramernotebook.com/archives/485582",
+          "evidenceSnippetBn": "নিভৃত এ স্থানটিকেই পাক হানাদার বাহিনী একাত্তরের বধ্যভূমি হিসেবে বেছে নিয়েছিল। প্রায় প্রতিদিন এলাকাবাসীকে ধরে এনে এখানে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485437,
+          "archiveUrl": "https://songramernotebook.com/archives/485437",
+          "evidenceSnippetBn": "কমলগঞ্জ থানার শমসের নগর বিমান ঘাঁটিসংলগ্ন গণকবর।"
+        },
+        {
+          "sourceId": "tajul-sylhete-muktijuddher-smarok",
+          "entryAuthorBn": null,
+          "page": "৬৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371998,
+          "archiveUrl": "https://songramernotebook.com/archives/371998",
+          "evidenceSnippetBn": "মৌলভীবাজার জেলার শমসের নগর বিমান ঘাঁটি বৃটিশ আমলে নির্মিত হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৯২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371998,
+          "archiveUrl": "https://songramernotebook.com/archives/371998",
+          "evidenceSnippetBn": "কমলগঞ্জের নিভৃত এই স্থানটিকে পাকহানাদাররা একাত্তরে বধ্যভূমি হিসেবে বেছে নেয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371998,
+          "archiveUrl": "https://songramernotebook.com/archives/371998",
+          "evidenceSnippetBn": "প্রায় প্রতিদিন এলাকাবাসীদের ধরে এনে এখানে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "৮০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371998,
+          "archiveUrl": "https://songramernotebook.com/archives/371998",
+          "evidenceSnippetBn": "এখানে শহীদ কয়েকজনের নাম-রমেশ দত্ত (শ্রীসূর্য), কৃপেশ দত্ত (শ্রীসূর্য), আপ্তার মিয়া (পতনঊষার), আব্দুল করিম (মনসুরপুর),সঈদ উদ্দিন (পতনঊষার) ও আব্দুল গনি মিয়া (কৃষ্ণপুর)।"
+        }
+      ]
+    },
+    "moulvibazar-deorachhara-tea-garden-massacre": {
+      "summaryBn": "কমলগঞ্জের রহিমপুর ইউনিয়নের দেওড়াছড়া চা বাগানে পাকিস্তানি সেনারা রেশন দেওয়ার কথা বলে শ্রমিকদের ডেকে আনে; শ্রমিকরা সাড়া না দিলে বস্তি থেকে তাঁদের ধরে আনা হয়। এক মেজরের নির্দেশে প্রায় ৭০ জন শ্রমিককে হাত বেঁধে একটি নালার পাশে সারিতে দাঁড় করিয়ে গুলি করা হয়; ১২ জন বেঁচে যান। নিহতদের বাগানেই গণকবর দেওয়া হয় এবং শ্রমিকরা প্রতি বছর দিনটি স্মরণ করেন।",
+      "summaryEn": "At Deorachhara tea garden (Rahimpur union, Kamalganj), Pakistani troops summoned the workers on the pretext of distributing rations and, when they did not come, seized them from their quarters. On a major's order about 70 workers were tied and lined up beside a drain and shot; 12 survived. The dead were buried in the garden, and the workers commemorate the day every year.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৩ এপ্রিল ১৯৭১ (জাদুঘর সংকলন); জেলা তালিকায় ৩ মে (সোমবার)",
+        "displayEn": "3 April 1971 (museum compilation); the district list gives 3 May (Monday)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ৭০ জন শ্রমিককে গুলি করা হয়; ১২ জন বেঁচে যান",
+        "displayEn": "About 70 workers shot; 12 survived",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "About 70 workers shot, 12 survived",
+            "note": "Liberation War Museum compilation also citing Hasan p. 348 and Tajul Mohammad pp. 156-158"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Workers of the garden observe the anniversary every year (3 April per the compilation).",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372008,
+          "archiveUrl": "https://songramernotebook.com/archives/372008",
+          "evidenceSnippetBn": "একাত্তরের ৩ এপ্রিল পাকবাহিনী মৌলভীবাজার থেকে দেওয়াছড়া চা বাগানে আসে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৪৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372008,
+          "archiveUrl": "https://songramernotebook.com/archives/372008",
+          "evidenceSnippetBn": "পাকবাহিনীর এক মেজরের নির্দেশে পাকসেনারা প্রায় ৭০ জন শ্রমিককে বিবস্ত্র করে হাত বেঁধে একটি নালার পাশে সারিবদ্ধভাবে দাঁড় করায় এবং গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১৫৬-১৫৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372008,
+          "archiveUrl": "https://songramernotebook.com/archives/372008",
+          "evidenceSnippetBn": "এই বর্বরতম হত্যাকাণ্ড থেকে বেঁচে যাওয়া ১২ জন এই ঘটনার কথা প্রকাশ করেন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "দেওড়াছড়া চা-বাগান,\nইউনিয়ন: রহিমপুর,\nথানা: কমলগঞ্জ ।\n৯৮৯১৪৯, ৭৮ পি/১৫\n৩ মে সোমবার বিকাল ৪টায় পাকিস্তানি বাহিনী রেশন দেওয়ার কথা বলে দেওড়াছড়া চা-বাগানে নিয়ে আসে । এ\nবাগানের ২৫ নম্বর সেকশনে তাঁদের গুলি করে হত্যা করে গণকবর দেয়।"
+        }
+      ]
+    },
+    "moulvibazar-patrakola-tea-garden-killing-field": {
+      "summaryBn": "কমলগঞ্জ সীমান্তের পাত্রকলা চা বাগানের ব্যবস্থাপকের বাংলোয় ৭-৮টি বাংকারসহ পাকিস্তানি বাহিনীর একটি শক্তিশালী ক্যাম্প ছিল। মুক্তিকামী বহু মানুষকে এখানে বন্দি রেখে নির্যাতন করা হতো এবং ক্যাম্পের উত্তর-পূর্ব দিকের মাঠে চোখ বেঁধে সারিতে দাঁড় করিয়ে গুলি করে হত্যা করা হতো।",
+      "summaryEn": "The manager's bungalow of Patrakola tea garden on the Kamalganj border held a strong Pakistan Army camp with 7-8 bunkers. Many people were detained and tortured there, and captives were blindfolded, lined up and shot in the field north-east of the camp.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকাল)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; অসংখ্য মানুষকে বন্দি ও নির্যাতন",
+        "displayEn": "Unknown; numerous people detained and tortured",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371978,
+          "archiveUrl": "https://songramernotebook.com/archives/371978",
+          "evidenceSnippetBn": "কমলগঞ্জ উপজেলা সীমান্তে পাত্রকলা চা বাগানের ব্যবস্থাপকের বাংলো পাকবাহিনীর শক্তিশালী ক্যাম্প ছিল। এখানে ছিল ৭-৮টি বাংকার। মুক্তিযুদ্ধ চলাকালে এখানে মুক্তিকামী  অসংখ্য মানুষকে ধরে এনে পাকসেনারা ক্যাম্পে বন্দী করে নির্যাতন চালাতো তারা। ক্যাম্পের উত্তর-পূর্বদিকে মাঠে চোখ বেঁধে লাইনে দাঁড় করিয়ে নিরীহ লোকজনকে গুলি করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "moulvibazar-chaitraghat-killing-field": {
+      "summaryBn": "কমলগঞ্জ উপজেলায় ধলাই নদীর তীরঘেঁষা চৈত্রাঘাট গ্রামে এই বধ্যভূমি। বীরাঙ্গনা আরিনা বেগমের স্বামী আব্দুল মোতালেবের ভাষ্য অনুযায়ী, যুদ্ধের সময় পাকিস্তানি সেনারা চৈত্রাঘাট ও আশপাশের গ্রামের ১৩ জনকে এখানে এনে গুলি করে হত্যা করে।",
+      "summaryEn": "This killing field lies in Chaitraghat village on the bank of the Dhalai river in Kamalganj. According to Abdul Motaleb, husband of Birangana Arina Begum, Pakistani troops brought 13 people from Chaitraghat and nearby villages here during the war and shot them.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকাল)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১৩ জন (স্থানীয় ব্যক্তির ভাষ্য অনুযায়ী)",
+        "displayEn": "13 (according to a local informant)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371977,
+          "archiveUrl": "https://songramernotebook.com/archives/371977",
+          "evidenceSnippetBn": "কমলগঞ্জ উপজেলার ধলাই নদীর তীর ঘেঁষা চৈত্রাঘাট গ্রামে এ বধ্যভূমি। বীরাঙ্গনা আরিনা বেগমের স্বামী আব্দুল মোতালেব জানান, স্বাধীনতা যুদ্ধ চলাকালে পাক হানাদাররা চৈত্রাঘাট ও আশপাশ গ্রামের ১৩ জনকে এখানে এনে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "moulvibazar-panchgaon-massacre": {
+      "summaryBn": "৭ মে ভোররাতে প্রায় ৫০ জন পাকিস্তানি সেনা দুটি ট্রাকে করে রাজনগরের হিন্দুপ্রধান পাঁচগাঁও গ্রামে ঢোকে; স্থানীয় দালালরা ঘুমন্ত গ্রামবাসীকে ঘর থেকে বের করে আনে। আটক মানুষদের হাত-পা বেঁধে হিরন্ময় দাসের দিঘির পাড়ে জড়ো করা হয়, গ্রামে আগুন দেওয়া হয় এবং তাঁদের দিঘির জলে ফেলে ব্রাশফায়ার করা হয়। এতে ৫৯ জন নিহত হন; গ্রামবাসী লাশ তুলে দিঘির পশ্চিম পাড়ে গণকবর দেন।",
+      "summaryEn": "Before dawn on 7 May about 50 Pakistani soldiers entered the Hindu-majority village of Panchgaon in Rajnagar in two trucks, while local collaborators roused sleeping villagers from their homes. The captives were bound and gathered at Hiranmoy Das's pond, the village was set on fire, and the victims were thrown into the water and raked with gunfire. Fifty-nine people were killed; villagers later buried them in a mass grave on the pond's west bank.",
+      "date": {
+        "iso": "1971-05-07",
+        "displayBn": "৭ মে ১৯৭১ (জেলা তালিকায় ১২ বৈশাখ ১৩৭৮, শুক্রবার)",
+        "displayEn": "7 May 1971 (the district list gives 12 Baishakh 1378 BS, a Friday)"
+      },
+      "casualties": {
+        "min": 58,
+        "max": 59,
+        "displayBn": "৫৯ জন (মুক্তিযুদ্ধ কোষ); জেলা তালিকায় ৭০-৮০ জনকে ধরে আনার পর ৫৮ জনকে গণকবর",
+        "displayEn": "59 (Muktijuddho Kosh); the district list: 70-80 rounded up, 58 buried in the mass grave",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "59 killed",
+            "note": "Entry by Dilruba Begum"
+          },
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "59 killed",
+            "note": "Via Liberation War Museum compilation"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "70-80 rounded up; 58 buried in the mass grave",
+            "note": "District mass-grave list"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "বসন্ত নমঃশূদ্র",
+        "উমেশ নমঃশূদ্র",
+        "সুনাতন নমঃশূদ্র",
+        "নগরী শব্দকর",
+        "গোপাল শব্দকর",
+        "অভি শব্দকর",
+        "রমণ শব্দকর",
+        "মিরদ শব্দকর",
+        "মশাই শব্দকর",
+        "ইরেশ শব্দকর",
+        "ব্রজেন্দ্র শব্দকর",
+        "সার শব্দকর",
+        "নিত্যবালা শব্দকর",
+        "নরেশ শব্দকর",
+        "পুতুল অধিকারী"
+      ],
+      "memorialStatus": "The mass grave on the west bank of the pond was enclosed with a wall after independence.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484991,
+          "archiveUrl": "https://songramernotebook.com/archives/484991",
+          "evidenceSnippetBn": "পাক সেনাবাহিনীর প্রায় ৫০ জনের একটি দল ৭ মে, দুটি ট্রাকে করে পাঁচগাঁওয়ে প্রবেশ করে, তখন গ্রামবাসী ঘুমে অচেতন।"
+        },
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১২৩-১২৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372006,
+          "archiveUrl": "https://songramernotebook.com/archives/372006",
+          "evidenceSnippetBn": "হাত-পা বাঁধা ৫৯ জন গ্রামবাসী সেদিন এখানে শহীদ হন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372006,
+          "archiveUrl": "https://songramernotebook.com/archives/372006",
+          "evidenceSnippetBn": "মৌলভীবাজারের রাজনগর উপজেলা সদর থেকে প্রায় চার কিলোমিটার উত্তরে পাঁচগাঁও গ্রামে এ বধ্যভূমি অবস্থিত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "১৩৭৮ বাংলা সনের ১২ বৈশাখ শুক্রবার পাকিস্তানি বাহিনী রাজাকারদের সহায়তায় পাঁচগাঁও গ্রামের প্রায় ৭০-৮০জন লোককে ধরে এনে হিরন্ময় দাসের দিঘির পাড়ে একত্র করে। পরে তাঁদের দিঘিতে ফেলে গুলি করে হত্যা করে । শহিদ ব্যক্তিদের মধ্যে ৫৮ জনকে দিঘির পাড়ে গণকবর দেওয়া হয় ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485437,
+          "archiveUrl": "https://songramernotebook.com/archives/485437",
+          "evidenceSnippetBn": "বাড়নগর থানার পাঁচগাও ইউনিয়নের পাঁচগাও গ্রামের হিরনায় দাসের দিঘির পাড়ের গণকবর।"
+        }
+      ]
+    },
+    "moulvibazar-pancheshwar-langu-chhara-killing-site": {
+      "summaryBn": "১ মে পাকিস্তানি বাহিনী রাজনগরের মনসুরনগর ইউনিয়নের পঞ্চেশ্বর গ্রামে নগেন্দ্র নারায়ণ বিশ্বাস ও তাঁর ভাতিজা মণি বিশ্বাসকে লঙ্গু ছড়ার পাড়ে গুলি করে হত্যা করে। একই দিনে পার্শ্ববর্তী মুন্সিবাজারে লুটপাট চালিয়ে তারা আরও পাঁচজনকে হত্যা করে। এই দিন থেকেই রাজনগরের বিভিন্ন গ্রামে হত্যাযজ্ঞ শুরু হয়।",
+      "summaryEn": "On 1 May the Pakistan Army shot Nagendra Narayan Biswas and his nephew Moni Biswas on the bank of Langu Chhara in Pancheshwar village (Mansurnagar union, Rajnagar). The same day the troops looted neighbouring Munshibazar and killed five more people, marking the start of killings across Rajnagar's villages.",
+      "date": {
+        "iso": "1971-05-01",
+        "displayBn": "১ মে ১৯৭১",
+        "displayEn": "1 May 1971"
+      },
+      "casualties": {
+        "min": 2,
+        "max": 7,
+        "displayBn": "পঞ্চেশ্বরে ২ জন; একই দিনে মুন্সিবাজার এলাকায় আরও ৫ জন",
+        "displayEn": "2 at Pancheshwar; 5 more in the Munshibazar area the same day",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "নগেন্দ্র নারায়ণ বিশ্বাস",
+        "মণি বিশ্বাস",
+        "সনৎ ঠাকুর",
+        "ছায়া শীল",
+        "খোকা দেব",
+        "মুকুল দাস",
+        "ডা. বনমালী দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372050,
+          "archiveUrl": "https://songramernotebook.com/archives/372050",
+          "evidenceSnippetBn": "রাজনগর উপজেলার মনসুরনগর ইউনিয়নের পঞ্চেশ্বর গ্রামে ১ মে পাক হানাদার বাহিনী নগেন্দ্র নারায়ণ বিশ্বাস ও তার ভাতিজা মণি বিশ্বাসকে লঙ্গু ছড়ার পাড়ে গুলি করে হত্যা করে। একই দিনে পার্শ্ববর্তী মুন্সিবাজারে লুটপাট চালায় এবং গ্রামে ঢুকে সনৎ ঠাকুর। ছায়া শীল, খোকা দেব, মুকুল দাস ও দা. বনমালী দাসকে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484991,
+          "archiveUrl": "https://songramernotebook.com/archives/484991",
+          "evidenceSnippetBn": "এ উপজেলার পঞ্চেশ্বর গ্রামে পাকবাহিনীর সদস্যরা\nনগেন্দ্র নারায়ণ বিশ্বাস ও তাঁর ভাতিজা মণি বিশ্বাসকে হত্যা করে।"
+        }
+      ]
+    },
+    "moulvibazar-khalagaon-dharbari-mass-grave": {
+      "summaryBn": "৩ ডিসেম্বর ভোরে পাকিস্তানি বাহিনী রাজাকারদের সহায়তায় রাজনগরের মুন্সিবাজার ইউনিয়নের খালগাঁও গ্রামের বিভিন্ন বাড়ি থেকে ১৪ জনকে ধরে সুরতি ধরের বাড়িতে জড়ো করে। সেখানে তাঁদের গুলি করে হত্যা করা হয় এবং ওই স্থানেই গণকবর দেওয়া হয়।",
+      "summaryEn": "At dawn on 3 December the Pakistan Army, aided by Razakars, seized 14 people from homes in Khalagaon village (Munshibazar union, Rajnagar) and gathered them at the house of Surati Dhar, where they were shot and buried in a mass grave.",
+      "date": {
+        "iso": "1971-12-03",
+        "displayBn": "৩ ডিসেম্বর ১৯৭১ (ভোর)",
+        "displayEn": "3 December 1971 (dawn)"
+      },
+      "casualties": {
+        "min": 14,
+        "max": 14,
+        "displayBn": "১৪ জন",
+        "displayEn": "14",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "14 killed",
+            "note": "District mass-grave list"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unmarked (kacha) grave per the district list.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "৩ ডিসেম্বর ভোরবেলা পাকিস্তানি বাহিনী রাজাকারদের সহায়তায় খালগাঁও গ্রামের বিভিন্ন বাড়ি থেকে ১৪জন লোককে ধরে এনে সুরতি ধর বাবুর বাড়িতে একত্র করে গুলি করে হত্যা করে এবং এ ১৪জনকে গণকবর দিয়ে তারা চলে যায়।"
+        }
+      ]
+    },
+    "moulvibazar-loyauni-tea-garden-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় কুলাউড়া উপজেলার লোয়াইউনি চা বাগানের হাটুভাঙ্গা পাহাড়ের কাছে পাকিস্তানি সেনারা পার্শ্ববর্তী রাজনগর উপজেলার মুন্সীবাজার, খলাগ্রাম ও করিমপুর চা বাগানের চারজনকে গুলি করে হত্যা করে।",
+      "summaryEn": "During the war, Pakistani soldiers shot dead four people from Munshibazar, Khalagram and Karimpur tea garden in neighbouring Rajnagar upazila near Hatubhanga hill in Loyauni tea garden, Kulaura.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকাল)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 4,
+        "max": 4,
+        "displayBn": "৪ জন",
+        "displayEn": "4",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372048,
+          "archiveUrl": "https://songramernotebook.com/archives/372048",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে কুলাউড়া উপজেলার লোয়াইউনি চা বাগানের হাটুভাঙ্গা পাহাড়ের কাছে পার্শ্ববর্তী রাজনগর উপজেলার মুন্সীবাজার, খলাগ্রাম ও করিমপুর চা বাগানের ৪ জনকে পাকসেনারা গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "moulvibazar-bharaura-killing-field": {
+      "summaryBn": "১ মে শ্রীমঙ্গল সরকারি কলেজ সংলগ্ন ভাড়াউড়া চা বাগানের রাহামারায় পাকিস্তানি সেনারা ৫০ জন চা শ্রমিককে সারিতে দাঁড় করিয়ে গুলি করে হত্যা করে। বেশি মজুরিতে বাংকার খোঁড়া ও প্রশিক্ষণের কথা বলে শ্রমিকদের জড়ো করে সড়কের পাশে ছড়ার পাড়ে দাঁড় করানো হয়েছিল; মরার ভান করে কয়েকজন বেঁচে যান, যাঁদের একজন কেদারা লাল হাজরা ঘটনার বর্ণনা দেন। জেলা তালিকায় এ স্থানে শহর ও অন্যান্য এলাকা থেকে ধরে আনা মানুষের গণকবরের উল্লেখ রয়েছে।",
+      "summaryEn": "On 1 May Pakistani troops lined up and shot 50 tea workers at Rahamara in Bharaura tea garden, beside Sreemangal Government College. The workers had been gathered with promises of well-paid bunker digging and training, then made to stand by a stream beside the road; a few survived by feigning death, among them Kedara Lal Hazra, who later described the killing. The district list also records a mass grave here of people brought from the town and elsewhere.",
+      "date": {
+        "iso": "1971-05-01",
+        "displayBn": "১ মে ১৯৭১",
+        "displayEn": "1 May 1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": 50,
+        "displayBn": "৫০ জন চা শ্রমিক",
+        "displayEn": "50 tea workers",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "50 tea workers shot",
+            "note": "Liberation War Museum compilation citing Tajul Mohammad pp. 165-166, Biswas p. 391, Hasan p. 430, Kosh Vol. 4 p. 52, Dalilpatra Vol. 8 p. 496 and 1972 newspapers"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "চিনিলাল হাজরা",
+        "গুরা হাজরা",
+        "টিমা হাজরা",
+        "হোছনী হাজরা",
+        "কৃষ্ণচরন হাজরা",
+        "মহারাজ হাজরা",
+        "কুমার চান্দ তুরিয়া",
+        "নুনুলাল হাজরা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371982,
+          "archiveUrl": "https://songramernotebook.com/archives/371982",
+          "evidenceSnippetBn": "১৯৭১ সালের ১ মে শ্রীমঙ্গল সরকারী কলেহ সংলগ্ন ভাড়াউড়া চা বাগানের রাহামারায় ৫০ জন নিরীহ চা শ্রমিককে পাক সেনারা লাইন করে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১৬৫-১৬৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371982,
+          "archiveUrl": "https://songramernotebook.com/archives/371982",
+          "evidenceSnippetBn": "এসবস শ্রমিককে উচ্চ মজুরিতে বাংকার খনন ও সামরিক প্রশিক্ষণের কথা বলে জড়ো করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371982,
+          "archiveUrl": "https://songramernotebook.com/archives/371982",
+          "evidenceSnippetBn": "সড়কের পাশে ছড়ার পাড়ে দাঁড় করিয়ে মুহূর্তের মধ্যে এঁদের ওপর গুলি চালায় হায়েনার দল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371982,
+          "archiveUrl": "https://songramernotebook.com/archives/371982",
+          "evidenceSnippetBn": "মরার ভান করে পাশের খাদে পড়ে যান কয়েকজন শ্রমিক।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "৫২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371982,
+          "archiveUrl": "https://songramernotebook.com/archives/371982",
+          "evidenceSnippetBn": "নিহতদের মধ্যে কয়েকজন হলেন-চিনিলাল হাজরা, গুরা হাজরা টিমা হাজরা, হোছনী হাজরা, কৃষ্ণচরন হাজরা, মহারাজ হাজরা, কুমার চান্দ তুরিয়া, নুনুলাল হাজরা প্রমুখ।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371982,
+          "archiveUrl": "https://songramernotebook.com/archives/371982",
+          "evidenceSnippetBn": "এ ঘটনায় গুলিবিদ্ধ হয়ে বেঁচে যাওয়া কেদারা লাল হাজরা এই হত্যাকাণ্ডের বর্ণনা দেন।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371982,
+          "archiveUrl": "https://songramernotebook.com/archives/371982",
+          "evidenceSnippetBn": "১৯৭১ সালের ১ মে শ্রীমঙ্গল সরকারী কলেহ সংলগ্ন ভাড়াউড়া চা বাগানের রাহামারায় ৫০ জন নিরীহ চা শ্রমিককে পাক সেনারা লাইন করে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371982,
+          "archiveUrl": "https://songramernotebook.com/archives/371982",
+          "evidenceSnippetBn": "১৯৭১ সালের ১ মে শ্রীমঙ্গল সরকারী কলেহ সংলগ্ন ভাড়াউড়া চা বাগানের রাহামারায় ৫০ জন নিরীহ চা শ্রমিককে পাক সেনারা লাইন করে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "শ্রীমঙ্গল সরকারি কলেজের পার্শ্বস্থ ভাড়াউড়ার গণকবর,\nইউনিয়ন: শ্রীমঙ্গল পৌরসভা,\nথানা: শ্রীমঙ্গল ।\n৯৪০৯৭৫, ৭৬ পি/১১\nপাকিস্তানি বাহিনী শহর ও অন্যান্য স্থান থেকে বিভিন্ন লোককে ধরে এনে এখানে হত্যা করে গণকবর দেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485437,
+          "archiveUrl": "https://songramernotebook.com/archives/485437",
+          "evidenceSnippetBn": "শ্রীমঙ্গল থানার ভাড়ডিড়া চা বাগান গণকবর।"
+        }
+      ]
+    },
+    "moulvibazar-sadhubabar-bottola-killing-field": {
+      "summaryBn": "শ্রীমঙ্গল শহরের পূর্বপাশে ভুরভুরিয়া ছড়ার কাছে একটি বটগাছের তলায় ছিল হিন্দু সম্প্রদায়ের পূজার স্থান; ১৯৭১ সালে জায়গাটি ছিল জঙ্গলাকীর্ণ, আর পাশের পাকিস্তানি ক্যাম্পটি এখন বিজিবি ক্যাম্প। রাজাকার, আলবদর, আলশামস ও শান্তি কমিটির সহায়তায় আওয়ামী লীগ কর্মী, হিন্দু সম্প্রদায়ের মানুষ ও চা শ্রমিকদের বন্দিশিবিরে নির্যাতনের পর এখানে ছড়ার পাশে গুলি করে হত্যা করা হতো এবং লাশ ছড়ায় ভাসিয়ে দেওয়া বা বালুচরে পুঁতে রাখা হতো। শত শত মানুষ এখানে নিহত হন; স্বাধীনতার পর গাছতলায় বহু নরকঙ্কাল পাওয়া যায় এবং 'বধ্যভূমি ৭১' স্মৃতিস্তম্ভ নির্মিত হয়।",
+      "summaryEn": "A banyan tree near Bhurbhuria Chhara, east of Sreemangal town, marked a Hindu place of worship; in 1971 the spot was overgrown, and the adjoining Pakistani camp is now a BGB camp. With help from Razakars, Al-Badr, Al-Shams and the Peace Committee, Awami League workers, Hindus and tea workers were tortured in detention camps and then shot beside the stream here, their bodies thrown into the water or buried in its sandbanks. Hundreds were killed; many skeletons were found under the tree after liberation, and the 'Badhyabhumi 71' memorial was built.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকাল)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত মানুষ; জ্ঞানকোষে ৪০ জনের বেশি শহীদের নাম",
+        "displayEn": "Hundreds; the encyclopedia names more than 40 victims",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Hundreds killed (with a long list of named victims)",
+            "note": "Entry by Chandankrishna Pal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Al-Shams",
+        "Peace Committee"
+      ],
+      "namedMartyrs": [
+        "জৈন উল্লাহ",
+        "রহিম উল্লাহ",
+        "কদর আলী",
+        "আব্দুর রহমান",
+        "আলী আকবর",
+        "আলী আজগর",
+        "চেরাগ আলী",
+        "মঈনুদ্দিন",
+        "আলতাফুর রহমান",
+        "আলম মিয়া",
+        "সমীর সোম",
+        "আব্দুল মজিদ",
+        "রহমত আলী",
+        "আছকর মিয়া",
+        "রাধারমণ চৌধুরী"
+      ],
+      "memorialStatus": "A tall memorial named 'Badhyabhumi 71' has been built in Sreemangal for the martyrs of Sadhubabar Bottola.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "চন্দনকৃষ্ণ পাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503850,
+          "archiveUrl": "https://songramernotebook.com/archives/503850",
+          "evidenceSnippetBn": "তথ্য সংগ্রহ হয়ে গেলে তাদের সাধুবাবার বট গাছতলায় ছড়ার পাশে দাঁড় করিয়ে গুলি করে ছড়ার পানিতে ভাসিয়ে দিত অথবা ছড়ার বালুচরে গর্ত করে পুতে রাখত। এভাবে শতশত মানুষকে এখানে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371983,
+          "archiveUrl": "https://songramernotebook.com/archives/371983",
+          "evidenceSnippetBn": "ক্যাম্প সংলগ্ন এলাকায় সাধুবাবার বটগাছতলাকে পাকসেনারা বধ্যভূমি হিসেবে ব্যবহার করে। এখানে হানাদাররা বিভিন্ন স্থান থেকে লোকজন ধরে এনে হত্যা করত। স্বাধীনতার পর এই গাছতলা বহু নরকঙ্কাল ভরে ছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371983,
+          "archiveUrl": "https://songramernotebook.com/archives/371983",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে মৌলভীবাজারের শ্রীমঙ্গল উপজেলার বর্তমান বিজিবি ক্যাম্প ছিল পাক সেনাদের ক্যাম্প।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৮০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371983,
+          "archiveUrl": "https://songramernotebook.com/archives/371983",
+          "evidenceSnippetBn": "ক্যাম্প সংলগ্ন এলাকায় সাধুবাবার বটগাছতলাকে পাকসেনারা বধ্যভূমি হিসেবে ব্যবহার করে।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371983,
+          "archiveUrl": "https://songramernotebook.com/archives/371983",
+          "evidenceSnippetBn": "এখানে হানাদাররা বিভিন্ন স্থান থেকে লোকজন ধরে এনে হত্যা করত।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371983,
+          "archiveUrl": "https://songramernotebook.com/archives/371983",
+          "evidenceSnippetBn": "স্বাধীনতার পর এই গাছতলা বহু নরকঙ্কাল ভরে ছিল।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "শ্রীমঙ্গল পিবি ক্যাম্পসংলগ্ন বটতলার\nগণকবর,\nইউনিয়ন: শ্রীমঙ্গল পৌরসভা,\nথানা: শ্রীমঙ্গল ।\n৯১৪৯৬৭, ৭৮ পি/ ১১\nপাকিস্তানি সেনারা বিভিন্ন স্থান থেকে জনসাধারণ ও মুক্তিযোদ্ধাদের ধরে এনে এখানে গুলি করে হত্যা করে এবং বধ্যভূমিতে গণকবর দেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485324,
+          "archiveUrl": "https://songramernotebook.com/archives/485324",
+          "evidenceSnippetBn": "শ্রীমঙ্গল ওয়াপদা রেস্ট হাউসকে হানাদাররা তাদের সদর দফতর হিসেবে ব্যবহার করত। তাদের দালাল ও সহযোগীদের রিপোর্ট অনুযায়ী বিভিন্ন এলাকা থেকে বুদ্ধিজীবী, রাজনৈতিক কর্মীদের ধরে এনে নির্যাতন করে তথ্য সংগ্রহের চেষ্টা করত। সবশেষে তাঁদের ভুরভুরিয়া ছড়ার পাড়ে বধ্যভূমিতে হত্যা করা হতো।"
+        }
+      ]
+    },
+    "moulvibazar-purbasha-killing-site": {
+      "summaryBn": "শ্রীমঙ্গল উপজেলা সদরের ভুরভুরিয়া চা বাগানের পাশে পূর্বাশা আবাসিক এলাকায় চা শ্রমিকরা বাস করতেন। শ্রীমঙ্গল প্রেসক্লাবের সভাপতি গোপাল দেব চৌধুরীর ভাষ্যমতে, রাজাকারদের সহায়তায় আটজন যুবককে দেওয়ান সামসুল ইসলাম প্রাথমিক বিদ্যালয়ের মাঠে ধরে আনা হয় এবং পাশের ছোট পাহাড়ি ছড়ার পাড়ে গুলি করে হত্যা করে লাশ ছড়ায় ফেলে দেওয়া হয়।",
+      "summaryEn": "Tea workers lived in the Purbasha residential area beside Bhurbhuria tea garden in Sreemangal. According to Gopal Deb Chowdhury, president of the Sreemangal Press Club, eight young men were brought with Razakar help to the field of Dewan Shamsul Islam Primary School, shot on the bank of a small hill stream, and their bodies thrown into it.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকাল)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৮ জন যুবক (স্থানীয় সাংবাদিকের ভাষ্য; ৬ জনের নাম উল্লেখিত)",
+        "displayEn": "8 young men (per a local journalist; 6 named)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "ছয়বল রিকিয়াছেন",
+        "ছটুয়া রিকিয়াছেন",
+        "রঘুনন্দর রুহি দাস",
+        "ছিকনন্দন রুহি দাস",
+        "মুরলি বারই",
+        "কানাইয়া ভর"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371980,
+          "archiveUrl": "https://songramernotebook.com/archives/371980",
+          "evidenceSnippetBn": "শ্রীমঙ্গল প্রেসক্লাবের সভাপতি গোপাল দেব চৌধুরী জানান, মুক্তিযুদ্ধের সময় পূর্ববাশার দেওয়ান সামসুল ইসলাম প্রাথমিক বিদ্যালয়ের মাঠে রাজাকারদের সহযোগিতায় ৮ যুবককে ধরে আনা হয়। ছোট পাহাড়ী ছড়ার পাড়ে তাঁদের গুলি করে হত্যা করে পাক সেনারা তাঁদের লাশ ছড়ায় ফেলে দেয়।"
+        }
+      ]
+    },
+    "moulvibazar-sindurkhan-joy-bangla-killing-field": {
+      "summaryBn": "ভারত সীমান্তবর্তী সিন্দুরখান বাজারে পাকিস্তানি বাহিনীর একটি শক্তিশালী ক্যাম্প ছিল; বাজারসংলগ্ন চা বাগানের ৫নং সেকশনের বাঁশবাগানে 'জয়বাংলা বধ্যভূমি'। ১৫ এপ্রিলের পর থেকে মধ্য অক্টোবর পর্যন্ত শ্রীমঙ্গল ও কমলগঞ্জের বিভিন্ন এলাকা থেকে শত শত নারী-পুরুষকে ধরে এনে নির্যাতনের পর এখানে গুলি করে হত্যা করা হয়; লাশ কখনো মাটিচাপা দেওয়া হতো, কখনো ফেলে রাখা হতো। প্রত্যক্ষদর্শীদের ভাষ্যমতে ৮ ডিসেম্বর মুক্তিযোদ্ধারা এখান থেকে ১৩৫টি মাথার খুলি উদ্ধার করেন, আর এক প্রতিবেশী নিজ হাতে ১৮টি লাশ মাটিচাপা দিয়েছিলেন।",
+      "summaryEn": "A strong Pakistan Army camp stood at Sindurkhan bazar near the Indian border; the 'Joy Bangla' killing field lies in a bamboo grove in section 5 of the adjoining tea garden. From mid-April to mid-October hundreds of men and women from across Sreemangal and Kamalganj were brought here, tortured and shot; bodies were sometimes buried and sometimes left in the open. According to witnesses, freedom fighters recovered 135 skulls here on 8 December, and a neighbour had buried 18 bodies with his own hands.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৫ এপ্রিল-মধ্য অক্টোবর ১৯৭১ (৮ ডিসেম্বর ১৩৫টি খুলি উদ্ধার)",
+        "displayEn": "Mid-April to mid-October 1971 (135 skulls recovered on 8 December)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত নারী-পুরুষ; প্রত্যক্ষদর্শীর ভাষ্যমতে ১৩৫টি খুলি উদ্ধার",
+        "displayEn": "Hundreds of men and women; witnesses report 135 skulls recovered",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds killed; 135 skulls recovered (witness account)",
+            "note": "Entries by Biswajyoti Chowdhury"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Hundreds killed; numerous skulls and bones recovered",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Peace Committee"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A witness quoted in the Kosh entry says the site had lain neglected for 36 years.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "বিশ্বজ্যোতি চৌধুরী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485725,
+          "archiveUrl": "https://songramernotebook.com/archives/485725",
+          "evidenceSnippetBn": "শ্রীমঙ্গল থানার সীমান্তবর্তী এক জনপদের নাম সিন্দুরখান। চা বাগান আর গ্রামের সমন্বয়ে গড়ে ওঠা এই জনপদে রয়েছে একাত্তরের বধ্যভূমি, যেখানে শ্রীমঙ্গল ও কমলগঞ্জ থানার বিভিন্ন এলাকা থেকে অগণিত নারী-পুরুষকে ধরে এনে অমানবিক নির্যাতন শেষে গুলি করে হত্যা করেছে পাকহানাদার বাহিনীর লোকরা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "বিশ্বজ্যোতি চৌধুরী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484625,
+          "archiveUrl": "https://songramernotebook.com/archives/484625",
+          "evidenceSnippetBn": "মৌলভীবাজারের শ্রীমঙ্গলে ভারত সীমান্তঘেঁষা সিন্দুরখান বাজারসংলগ্ন একাত্তরের বধ্যভূমি ‘জয়বাংলা বধ্যভূমি’ দেখিয়ে এ কথা বলেন ডা. মইন উদ্দিন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371961,
+          "archiveUrl": "https://songramernotebook.com/archives/371961",
+          "evidenceSnippetBn": "শ্রীমঙ্গল উপজেলা সদর থেকে ৯ কিলোমিটার দক্ষিণ-পশ্চিম কোণে সিন্দুরখান বাজারের প্রবেশ পথে চা বাগানের সাড়ে তিন একর জমি নিয়ে এ বধ্যভূমি।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "সিন্দুরখান বিডিআর ক্যাম্পসংলগ্ন গণকবর,\nইউনিয়নঃ সিন্দুরখান,\nথানাঃ শ্রীমঙ্গল।\n৮৮২৮৬৩, ৭৮ পি/১২\nপাকিস্তানি বাহিনী সিন্দুরখানের বিভিন্ন স্থান থেকে  জনগণ ও মুক্তিযোদ্ধাকে ধরে এনে গুলি করে হত্যা করে এবং এখানে গণকবর দেয়।"
+        }
+      ]
+    },
+    "moulvibazar-pti-parjatan-college-quarters-killing-field": {
+      "summaryBn": "মৌলভীবাজার শহরের পিটিআই, পার্শ্ববর্তী পর্যটন রেস্ট হাউস ও মৌলভীবাজার কলেজের স্টাফ কোয়ার্টার্স মিলিয়ে প্রায় ৫০ একর টিলাভূমিতে পাকিস্তানি বাহিনীর ব্রিগেড হেডকোয়ার্টার্স ছিল। জেলার নানা এলাকা থেকে স্বাধীনতার পক্ষের মানুষকে ধরে এনে এখানে বন্দি রেখে নির্যাতন করা হতো, নারীদের ওপর নির্যাতন চালানো হতো, এবং অনেককে গুলি করে লাশ কুয়ায় বা জঙ্গলে ফেলা হতো। পালানোর আগের দিন কলেজ স্টাফ কোয়ার্টার্সের পূর্বপাশে ১২১ জন বন্দিকে হত্যা করা হয়; অন্য সূত্রে পিটিআই-তে ৩৫ জনকে হত্যা করে একটি গর্তে কবর দেওয়ার উল্লেখ আছে।",
+      "summaryEn": "The Pakistan Army's brigade headquarters occupied some 50 acres of hillocks covering the PTI, the neighbouring Parjatan rest house and the Moulvibazar College staff quarters. Pro-independence people from across the district were detained and tortured here, women were abused, and many captives were shot and thrown into a well or the surrounding jungle. On the day before the army fled, 121 prisoners were killed east of the college staff quarters; other sources record 35 people killed at the PTI and buried in a single pit.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (পাকিস্তানি বাহিনীর মৌলভীবাজার ত্যাগের আগের দিন ১২১ জন হত্যা)",
+        "displayEn": "1971 (121 killed on the day before the Pakistan Army left Moulvibazar)"
+      },
+      "casualties": {
+        "min": 121,
+        "max": null,
+        "displayBn": "অসংখ্য; পালানোর আগের দিন ১২১ জন বন্দি (জ্ঞানকোষ); অন্য সূত্রে ৩৫ জন",
+        "displayEn": "Numerous; 121 prisoners on the eve of retreat (encyclopedia); other sources: 35",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Numerous; 121 prisoners killed the day before the retreat",
+            "note": "Entry by Abdul Hamid Mahbub"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "35 killed and buried in a pit",
+            "note": "Liberation War Museum compilation also citing Hasan p. 433, Dalilpatra Vol. 8 p. 496 and 1972 newspapers"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আবদুল হামিদ মাহবুব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500702,
+          "archiveUrl": "https://songramernotebook.com/archives/500702",
+          "evidenceSnippetBn": "মৌলভীবাজার থেকে পাকহানাদার বাহিনী পালাবার আগের দিন কলেজ স্টাফ কোয়ার্টার্সের পূর্বপাশে বন্দি ১২১ জনকে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371984,
+          "archiveUrl": "https://songramernotebook.com/archives/371984",
+          "evidenceSnippetBn": "পিটিআইতে পাক আর্মির টর্চার সেলে অনেকের উপর নির্যাতন চালিয়ে হত্যা করে কবর দেওয়া হয়েছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৯১-৩৯২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371984,
+          "archiveUrl": "https://songramernotebook.com/archives/371984",
+          "evidenceSnippetBn": "এখানে পাকসেনারা পঁয়ত্রিশ জনকে হত্যা করে। তারপর লাশগুলোকে একটি গর্তে কবর দেওয়া হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371984,
+          "archiveUrl": "https://songramernotebook.com/archives/371984",
+          "evidenceSnippetBn": "মৌলভীবাজার প্রাইমারি টিচার ট্রেনিং ইনস্টিটিউট (পিটিআই) ছিল পাক হানাদার বাহিনীর ব্রিগেড হেড কোয়ার্টার।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371984,
+          "archiveUrl": "https://songramernotebook.com/archives/371984",
+          "evidenceSnippetBn": "পাক জল্লাদদের একটি বধ্যভূমি ছিল মৌলভীবাজার কোর্ট এলাকার প্রাইমারী টিচার্স ট্রেনিং ইনস্টিটিউট (পিটিআই)।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371984,
+          "archiveUrl": "https://songramernotebook.com/archives/371984",
+          "evidenceSnippetBn": "এখানে পাকসেনারা পঁয়ত্রিশ জনকে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371984,
+          "archiveUrl": "https://songramernotebook.com/archives/371984",
+          "evidenceSnippetBn": "এখানে পাকসেনারা পঁয়ত্রিশ জনকে হত্যা করে।"
+        }
+      ]
+    },
+    "moulvibazar-manu-bridge-killing-field": {
+      "summaryBn": "মৌলভীবাজার শহরের প্রবেশপথে মনু নদীর সেতুর কাছে সড়ক ও জনপথ বিভাগের ডাকবাংলোয় পাকিস্তানি বাহিনীর ক্যাম্প ও নির্যাতনকেন্দ্র ছিল। বিভিন্ন স্থান থেকে ধরে আনা মানুষকে এখানে নির্যাতন করা হতো, সেতুর ওপর গুলি করে লাশ মনু নদীতে ভাসিয়ে দেওয়া হতো এবং ইটখোলার শ্রমিকদেরও হত্যা করা হয়। ১৪ মে এলাকাবাসীকে সেতুর কাছে জড়ো হতে বাধ্য করে প্রায় হাজারখানেক মানুষের সামনে প্রকাশ্যে বাঙালিদের গুলি করে হত্যা করা হয়।",
+      "summaryEn": "The Roads and Highways dak bungalow near the Manu river bridge, at the entrance to Moulvibazar town, served as a Pakistan Army camp and torture cell. People seized from various places were tortured here, shot on the bridge and their bodies cast into the Manu river; brickfield workers were also killed. On 14 May the army forced local residents to assemble at the bridge and publicly shot Bengali captives in front of about a thousand people.",
+      "date": {
+        "iso": "1971-05-14",
+        "displayBn": "১৪ মে ১৯৭১ (প্রকাশ্য হত্যাকাণ্ড); যুদ্ধকালজুড়ে নির্যাতন",
+        "displayEn": "14 May 1971 (public execution); torture throughout the war"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-muktijuddher-shohid-smarok",
+          "entryAuthorBn": null,
+          "page": "৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372001,
+          "archiveUrl": "https://songramernotebook.com/archives/372001",
+          "evidenceSnippetBn": "মৌলভীবাজার শহরের মনু নদীর সেতুর কাছে সড়ক ও জনপথ বিভাগের ডাকবাংলো ছিল পাক হানাদার বাহিনীর ক্যাম্প।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৫৫-৪৫৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372001,
+          "archiveUrl": "https://songramernotebook.com/archives/372001",
+          "evidenceSnippetBn": "মনু সেতুর উপর দাঁড়ানো লোকজনকেও গুলি করে হত্যা করে মনু নদীর পানিতে ভাসিয়ে দেওয়া হয়।"
+        },
+        {
+          "sourceId": "tajul-sylhete-juddhokotha",
+          "entryAuthorBn": null,
+          "page": "১১১-১১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372001,
+          "archiveUrl": "https://songramernotebook.com/archives/372001",
+          "evidenceSnippetBn": "একাত্তরের ১৪ মে পাকহানাদার বাহিনী বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে মৌলভীবাজারের মনু সেতুর উপর প্রকাশ্যে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372001,
+          "archiveUrl": "https://songramernotebook.com/archives/372001",
+          "evidenceSnippetBn": "ঐদিন হানাদার জল্লাদ বাহিনী সমস্ত এলাকাবাসীকে এই সেতুর কাছে সমবেত হবার নির্দেশ দেয়।"
+        },
+        {
+          "sourceId": "daily-azad-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372001,
+          "archiveUrl": "https://songramernotebook.com/archives/372001",
+          "evidenceSnippetBn": "আতঙ্কিত প্রায় হাজারখানেক মানুষ উপস্থিত হয়ে এ সেতুর উপর উঠলে হানাদাররা এই হত্যাকাণ্ড ঘটায়।"
+        }
+      ]
+    },
+    "moulvibazar-berry-lake-mass-grave": {
+      "summaryBn": "২৭ মার্চ মৌলভীবাজারে কারফিউ ভেঙে প্রতিরোধে এগোনো জনতাকে মনু সেতুর কাছে গুলি করে ছত্রভঙ্গ করার পর পাকিস্তানি সেনারা শহরের সৈয়ারপুরে একটি ইটখোলার শ্রমিকদের ডেরায় ব্রাশফায়ার করে; ঘটনাস্থলেই সাতজন নিহত হন। অনুমতি নিয়ে লাশগুলো এনে শহরের বেরি লেকের দক্ষিণ পাড়ে অগভীর গণকবরে সমাহিত করা হয়। স্থানটি দীর্ঘদিন অবহেলায় পড়ে আছে এবং সেখানে দোকানপাট গড়ে উঠেছে।",
+      "summaryEn": "On 27 March, after troops fired to disperse crowds defying the curfew to resist them at the Manu bridge, Pakistani soldiers sprayed gunfire into a brickfield workers' shed at Saiyarpur in Moulvibazar town, killing seven on the spot. With permission obtained from the army, the bodies were brought and buried in a shallow mass grave on the south bank of Berry Lake. The site has long been neglected and shops now stand on it.",
+      "date": {
+        "iso": "1971-03-27",
+        "displayBn": "২৭ মার্চ ১৯৭১",
+        "displayEn": "27 March 1971"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন (৬ জন মুসলমান ও ১ জন হিন্দু)",
+        "displayEn": "7 (six Muslims and one Hindu)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Neglected; shops have been built on the site (per a local initiator of its preservation).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371960,
+          "archiveUrl": "https://songramernotebook.com/archives/371960",
+          "evidenceSnippetBn": "পরে পাক সেনারা শহরের সৈয়ারপুর এলাকার একটি ইটখোলা শ্রমিকদের ডেরায় ঢুকে নির্বিচারে ব্রাশ ফায়ার করলে ঘটনাস্থলেই সাতজন শহীদ হন। পরে এঁদের মৌলভীবাজার শহরের বেরি লেকের দক্ষিণ পাড়ে গণকবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "moulvibazar-barabari-killing-field": {
+      "summaryBn": "মৌলভীবাজার শহর থেকে প্রায় আধা কিলোমিটার দূরে বড়বাড়িতে একটি বধ্যভূমি ছিল। ১৯৭২ সালে দৈনিক পূর্বদেশ ও দৈনিক সংবাদের প্রতিবেদনে বলা হয়, এখানে কত মানুষকে হত্যা করা হয়েছে তার সঠিক সংখ্যা জানা যায়নি।",
+      "summaryEn": "A killing field lay at Barabari, about half a kilometre from Moulvibazar town. Reports in the Daily Purbodesh and Daily Sangbad in 1972 stated that the exact number of people killed here was still unknown.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (সঠিক সংখ্যা জানা যায়নি)",
+        "displayEn": "Unknown (exact number never established)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৯২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371985,
+          "archiveUrl": "https://songramernotebook.com/archives/371985",
+          "evidenceSnippetBn": "মৌলভীবাজার শহর থেকে প্রায় আধা কিলোমিটার দূরে বড়বাড়িতে এ বধ্যভূমি।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371985,
+          "archiveUrl": "https://songramernotebook.com/archives/371985",
+          "evidenceSnippetBn": "মৌলভীবাজার শহর থেকে প্রায় আধা কিলোমিটার দূরে বড়বাড়িতে এ বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371985,
+          "archiveUrl": "https://songramernotebook.com/archives/371985",
+          "evidenceSnippetBn": "এ বধ্যভূমি সম্পর্কে ‘দৈনিক পূর্বদেশ’ ও ‘দৈনিক সংবাদ’- এর একটি প্রতিবেদনে উল্লেখ করা হয়, ‘এখানে যে কত মানুষকে হত্যা করা হয়েছে তার সঠিক সংখ্যা আজও জানা যায়নি’।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371985,
+          "archiveUrl": "https://songramernotebook.com/archives/371985",
+          "evidenceSnippetBn": "এ বধ্যভূমি সম্পর্কে ‘দৈনিক পূর্বদেশ’ ও ‘দৈনিক সংবাদ’- এর একটি প্রতিবেদনে উল্লেখ করা হয়, ‘এখানে যে কত মানুষকে হত্যা করা হয়েছে তার সঠিক সংখ্যা আজও জানা যায়নি’।"
+        }
+      ]
+    },
+    "moulvibazar-shahbandar-killing-site": {
+      "summaryBn": "২৭ মার্চ মৌলভীবাজার শহরতলীর শাহবন্দর এলাকায় পাকিস্তানি বাহিনীর গুলিতে তারা মিয়া নামে এক গ্রামবাসী নিহত হন। স্থানীয় তরুণদের শাপলা ডি-এক্স ক্লাব স্থানটিতে একটি স্মৃতিসৌধ নির্মাণ করেছিল, যা পরে মনু নদীর প্রতিরক্ষা বাঁধের নিচে হারিয়ে যায়।",
+      "summaryEn": "On 27 March a villager named Tara Mia was shot dead by Pakistani troops at Shahbandar on the outskirts of Moulvibazar town. Local youths of the Shapla DX Club later built a memorial at the spot, which has since been lost beneath the Manu river flood embankment.",
+      "date": {
+        "iso": "1971-03-27",
+        "displayBn": "২৭ মার্চ ১৯৭১",
+        "displayEn": "27 March 1971"
+      },
+      "casualties": {
+        "min": 1,
+        "max": 1,
+        "displayBn": "১ জন",
+        "displayEn": "1",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "তারা মিয়া"
+      ],
+      "memorialStatus": "A memorial built by the local Shapla DX Club was later lost beneath the Manu river embankment.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371979,
+          "archiveUrl": "https://songramernotebook.com/archives/371979",
+          "evidenceSnippetBn": "মৌলভীবাজার শহরতলীর শাহবন্দর এলাকায় ১৯৭১ সালের ২৭ মার্চ পাক বাহিনীর গুলিতে তারা মিয়া নামে এক গ্রামবাসী শহীদ হন। পরবর্তীকালে শাহবন্দর এলাকার তরুনদের উদ্যোগে গঠিত শাপলা ডি-এক্স ক্লাবের উদ্যোগে তার শহীদ হাওয়ার স্থানটিতে একটি স্মৃতিসৌধ নির্মাণ করা হয়েছিল। পরে এটি মনু নদীর প্রতিরক্ষা বাধের গর্ভে হারিয়ে গেছে।"
+        }
+      ]
+    },
+    "moulvibazar-govt-high-school-mass-grave": {
+      "summaryBn": "২০ ডিসেম্বর ১৯৭১, বিজয়ের মাত্র কয়েক দিন পর, ঘরে ফেরার আগে মৌলভীবাজার সরকারি উচ্চ বিদ্যালয় ভবনে সমবেত মুক্তিযোদ্ধারা পাকিস্তানি বাহিনী ও তাদের দোসরদের পুঁতে রাখা মাইনের বিস্ফোরণে নিহত হন। বিস্ফোরণে ভবনটি ধসে পড়ে এবং মোট ৩১ জন মুক্তিযোদ্ধা প্রাণ হারান; এলাকাবাসী তাঁদের দেহাবশেষ স্কুলমাঠেই সমাহিত করেন।",
+      "summaryEn": "On 20 December 1971, days after victory, freedom fighters gathering at Moulvibazar Government High School before returning home were killed when a mine planted by the Pakistan Army and its Razakar and Al-Badr collaborators exploded. The blast brought down the building and killed 31 freedom fighters in all; local people buried their remains in the school grounds.",
+      "date": {
+        "iso": "1971-12-20",
+        "displayBn": "২০ ডিসেম্বর ১৯৭১",
+        "displayEn": "20 December 1971"
+      },
+      "casualties": {
+        "min": 31,
+        "max": 31,
+        "displayBn": "৩১ জন মুক্তিযোদ্ধা",
+        "displayEn": "31 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "31 freedom fighters",
+            "note": "Entry by Riaz Ahmed"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "রহিম বক্স",
+        "খোকা",
+        "সুলেমান",
+        "কাজল পাল",
+        "কানু",
+        "ইব্রাহিম আলী",
+        "প্রদীপ দাস",
+        "ইউনুস আলী",
+        "আব্দুল আজিজ",
+        "আছকর আলী",
+        "জহির মিয়া",
+        "আসলাম আলী শাহ",
+        "রবীন্দ্র ভট্টাচার্য",
+        "সত্যেন্দ্র দাস",
+        "মো. আব্দুল"
+      ],
+      "memorialStatus": "The dead were buried in the school field.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485465,
+          "archiveUrl": "https://songramernotebook.com/archives/485465",
+          "evidenceSnippetBn": "ঠিক সেই সময় হানাদার পাকবাহিনী এবং তাদের দেশীয় দোসর রাজাকার আলবদরদের পুঁতে রাখা মাইনের আঘাতে মাত্র তিন দিনের স্বাধীন বাংলা থেকে এঁরা হারিয়ে যান চিরদিনের জন্য।"
+        }
+      ]
+    },
+    "moulvibazar-noria-massacre": {
+      "summaryBn": "৫ মে পাকিস্তানি বাহিনী মৌলভীবাজার সদরের আপার কাগাবালা ইউনিয়নের নড়িয়া গ্রামে যায়। পালিয়ে যাওয়া গ্রামবাসীদের দালালরা নিরাপত্তার আশ্বাস দিয়ে ফিরিয়ে আনে; এরপর কামিনী দেবের বাড়ির দক্ষিণ পাশে ২৬ জনকে জড়ো করে সারিতে দাঁড় করিয়ে গুলি করে হত্যা করা হয়। পরে সেখানে গণকবর চিহ্নিত হয়।",
+      "summaryEn": "On 5 May the Pakistan Army entered Noria village in Upper Kagabala union, Moulvibazar Sadar. Collaborators lured fleeing villagers back with promises of safety; 26 of them were then gathered south of Kamini Deb's house, lined up and shot. A mass grave there was later identified.",
+      "date": {
+        "iso": "1971-05-05",
+        "displayBn": "৫ মে ১৯৭১",
+        "displayEn": "5 May 1971"
+      },
+      "casualties": {
+        "min": 26,
+        "max": 26,
+        "displayBn": "২৬ জন",
+        "displayEn": "26",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "26 villagers shot",
+            "note": "Liberation War Museum compilation also citing Hasan p. 431 and Tajul Mohammad pp. 120-122"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "কামিনী কুমার দেব",
+        "প্রসন্নকুমার দেব",
+        "শ্রীধরকুমার দেব",
+        "উমেশচন্দ্র দেব",
+        "গৌরচরন দেব"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372011,
+          "archiveUrl": "https://songramernotebook.com/archives/372011",
+          "evidenceSnippetBn": "মৌলভীবাজার সদর উপজেলার পশ্চিম দিকে আপার কাগাবালা ইউনিয়নের সীমানায় নড়িয়া গ্রামে একাত্তরের ৫ মে পাকবাহিনী যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372011,
+          "archiveUrl": "https://songramernotebook.com/archives/372011",
+          "evidenceSnippetBn": "পাকসেনা ও তাঁদের দোসর দালালরা গ্রামের কামিনী দেবের বাড়ির দক্ষিণ পাশে ২৬ জন নিরাপরাধ গ্রামবাসীকে জড়ো করে এবং লাইনে করে দাঁড় করিয়ে তাঁদের ওপর গুলিবর্ষণ করে।"
+        },
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১২০-১২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372011,
+          "archiveUrl": "https://songramernotebook.com/archives/372011",
+          "evidenceSnippetBn": "পাকবাহিনীর হাতে সেদিন যারা প্রান বিসর্জন দেন, তাঁদের কয়েকজনের নাম হল- কামিনী কুমার দেব, প্রসন্নকুমার দেব, শ্রীধরকুমার দেব, উমেশচন্দ্র দেব, গৌরচরন দেব প্রমুখ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485437,
+          "archiveUrl": "https://songramernotebook.com/archives/485437",
+          "evidenceSnippetBn": "কাগাবলা ইউনিয়নের নড়িয়া গ্রামে কামিনী দেবের বাড়ির দক্ষিণ পাশে গণকবর।"
+        }
+      ]
+    },
+    "moulvibazar-baranti-naliuri-road-mass-grave": {
+      "summaryBn": "স্বাধীনতার পর কুমিল্লা সেনানিবাসের এরিয়া কমান্ডারের প্রতিনিধি মেজর নজরুল ইসলাম ও মেজর আপিল চৌধুরী বিভিন্ন সূত্রের তথ্য যাচাই করে মৌলভীবাজারে যে বধ্যভূমিগুলো চিহ্নিত করেন, তার একটি সদর থানার কামালপুর ইউনিয়নে বাড়ন্তি-নালিউড়ি সড়কের উত্তর পাশের গণকবর। উৎসে নিহতদের সংখ্যা বা তারিখের উল্লেখ নেই।",
+      "summaryEn": "After liberation, Majors Nazrul Islam and Apil Chowdhury, representing the Cumilla cantonment area commander, verified and identified the killing sites of Moulvibazar; one is a mass grave on the north side of the Baranti-Naliuri road in Kamalpur union, Sadar thana. The source gives no casualty figure or date.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর চিহ্নিত)",
+        "displayEn": "1971 (identified after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485437,
+          "archiveUrl": "https://songramernotebook.com/archives/485437",
+          "evidenceSnippetBn": "সদর থানার কামালপুর ইউনিয়নের বাড়ন্তি নালিউড়ি সড়কের উত্তর পাশের\nগণকবর।"
+        }
+      ]
+    },
+    "moulvibazar-sherpur-jetty-killing-field": {
+      "summaryBn": "ঢাকা-সিলেট মহাসড়কের পাশে কুশিয়ারা নদীর শেরপুর জেটিতে পাকিস্তানি বাহিনী একটি বধ্যভূমি গড়ে তোলে; লাশগুলো কুশিয়ারা নদীতে ফেলে দেওয়া হতো। শেরপুরকে সুরক্ষিত ঘাঁটি বানাতে জেটিতে নৌসেনা মোতায়েন করা হয় এবং এখান থেকে আশপাশের গ্রামে ধ্বংসযজ্ঞ ও গণহত্যা চালানো হয়। সংকলিত সূত্রে এখানে প্রায় দুই হাজার মানুষকে হত্যার কথা বলা হয়েছে।",
+      "summaryEn": "The Pakistan Army set up a killing field at Sherpur jetty on the Kushiyara river beside the Dhaka-Sylhet highway, throwing the bodies into the river. Naval personnel were posted at the jetty to fortify Sherpur, and raids and massacres were launched from here against surrounding villages. The compiled sources state that about two thousand people were killed here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় দুই হাজার (সংকলিত সূত্র অনুযায়ী)",
+        "displayEn": "About two thousand (according to the compiled sources)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "About 2,000 killed",
+            "note": "Liberation War Museum compilation also citing Hasan p. 465, Kosh Vol. 4 p. 147, Dalilpatra Vol. 8 p. 495 and 1972 newspapers"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371981,
+          "archiveUrl": "https://songramernotebook.com/archives/371981",
+          "evidenceSnippetBn": "ঢাকা-সিলেট মহাসড়কের পাশে শেরপুর জেটিতে পাক হানাদার বাহিনীর বর্বতার সাক্ষী একটি বধ্যভূমি রয়েছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৬৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371981,
+          "archiveUrl": "https://songramernotebook.com/archives/371981",
+          "evidenceSnippetBn": "লাশগুলো কুশিয়ারা নদীতে নিক্ষেপ করা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৪৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371981,
+          "archiveUrl": "https://songramernotebook.com/archives/371981",
+          "evidenceSnippetBn": "হানাদার বাহিনী শেরপুরকে সুরক্ষিত দুর্গ গড়ে তোলার জন্য এই জেটিতে নৌবাহিনি মোতায়েন করে।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371981,
+          "archiveUrl": "https://songramernotebook.com/archives/371981",
+          "evidenceSnippetBn": "এখান থেকে পার্শ্ববর্তী গ্রামগুলোতে চালানো হয় ধ্বংস অভিযান এবং গণহত্যা।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371981,
+          "archiveUrl": "https://songramernotebook.com/archives/371981",
+          "evidenceSnippetBn": "ঢাকা-সিলেট মহাসড়কের পাশে শেরপুর জেটিতে পাক হানাদার বাহিনীর বর্বতার সাক্ষী একটি বধ্যভূমি রয়েছে।"
+        },
+        {
+          "sourceId": "daily-azad-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371981,
+          "archiveUrl": "https://songramernotebook.com/archives/371981",
+          "evidenceSnippetBn": "ঢাকা-সিলেট মহাসড়কের পাশে শেরপুর জেটিতে পাক হানাদার বাহিনীর বর্বতার সাক্ষী একটি বধ্যভূমি রয়েছে।"
+        }
+      ]
+    },
+    "moulvibazar-juri-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের শক্ত ঘাঁটি জুড়ী দখল করে পাকিস্তানি বাহিনী ও রাজাকাররা হত্যা, নির্যাতন ও ধর্ষণ চালায়; বর্তমান জনতা ব্যাংক ভবনের পেছনের পুকুরপাড় ছিল বধ্যভূমি। স্বাধীনতার পর সেখান থেকে বহু নরকঙ্কাল উদ্ধার হয়, যার মধ্যে মুক্তিযোদ্ধা জুয়াদ আলী ও দক্ষিণভাগ ইউনিয়ন আওয়ামী লীগের সাধারণ সম্পাদক সফিকুর রবের কঙ্কাল শনাক্ত করা যায়; বিকৃত লাশের মাঝে নারীদের পোশাকের টুকরোও পাওয়া যায়। শিলুয়া অপারেশনে আহত মুক্তিযোদ্ধা ও ন্যাপ নেতা হরিদাসকেও এখানে হত্যা করা হয়; তাঁর ভাই শ্রীনিবাস দাস বেয়নেটের আঘাত নিয়ে বেঁচে যান।",
+      "summaryEn": "Juri, a stronghold of the liberation struggle, was occupied by the Pakistan Army, which with Razakars carried out killings, torture and rape; the pond behind today's Janata Bank building was a killing field. After liberation many skeletons were recovered there, including the identified remains of freedom fighter Juad Ali and Safikur Rob, general secretary of the Dakshinbhag union Awami League; pieces of women's clothing were found among the mutilated bodies. Freedom fighters wounded in the Shilua operation and NAP leader Haridas were also killed here, while his brother Srinibas Das survived bayonet wounds.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "অনেক; বহু নরকঙ্কাল উদ্ধার, অন্তত ৫ জনের নাম জানা",
+        "displayEn": "Many; numerous skeletons recovered, at least 5 named victims",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "জুয়াদ আলী",
+        "সফিকুর রব",
+        "আবদুল নূর",
+        "কুটি মিয়া",
+        "হরিদাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484617,
+          "archiveUrl": "https://songramernotebook.com/archives/484617",
+          "evidenceSnippetBn": "বর্তমানে জুড়ী জনতা ব্যাংকের পেছনে ছিল বধ্যভূমি। জনতা ব্যাংকের পেছনে রয়েছে একটি পুকুর। স্বাধীনতা লাভের পর শফিকুল হক পাঠান ওসিসহ তৈমুছ আলী জুড়ীর মুক্তিযোদ্ধাদের সাথে নিয়ে অনেক নরকঙ্কাল খুঁজে বের করেন।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৩৮-১৩৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372051,
+          "archiveUrl": "https://songramernotebook.com/archives/372051",
+          "evidenceSnippetBn": "মৌলভীবাজারে জুড়ি উপজেলা সদরের জনতা ব্যাংক ভবনের পেছনে রয়েছে একটি পুকুর স্বাধীনতার পর এখানে অনেক নরকঙ্কাল পাওয়া যায়।"
+        }
+      ]
+    },
+    "moulvibazar-sunai-river-bank-killing-field": {
+      "summaryBn": "বড়লেখার দাসের বাজার ইউনিয়নের গুলুয়া গ্রামের চিকিৎসক, ইউপি সদস্য ও আওয়ামী লীগ কর্মী ডা. নৃপেন্দ্র দাসকে শান্তি কমিটির সদস্য বশিরউদ্দিন ও ওয়াহাব আলীর নেতৃত্বে পাকিস্তানি সেনারা বাড়ি থেকে ধরে এনে দিনদুপুরে সুনাই নদীর তীরে বেয়নেট দিয়ে হত্যা করে। গুলুয়া গ্রামের পশ্চিমে নদীতীরের এই বধ্যভূমিতে আরও অনেককে হত্যা করা হয়; পরে তাঁর ভাই দিগেন্দ্র দাসকেও ক্যাম্পে আটকে সাত দিন নির্যাতন করা হয়।",
+      "summaryEn": "Dr Nripendra Das of Guluwa village (Daser Bazar union, Barlekha), a physician, union council member and Awami League worker, was seized from his home by Pakistani soldiers led by Peace Committee members Bashiruddin and Wahab Ali and bayoneted to death in broad daylight on the bank of the Sunai river. Many others were killed at this riverside killing field west of Guluwa; his brother Digendra Das was later held and tortured for seven days.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 1,
+        "max": null,
+        "displayBn": "ডা. নৃপেন্দ্র দাসসহ আরও অনেকে",
+        "displayEn": "Dr Nripendra Das and many others",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee (Bashiruddin, Wahab Ali)"
+      ],
+      "namedMartyrs": [
+        "নৃপেন্দ্র দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485718,
+          "archiveUrl": "https://songramernotebook.com/archives/485718",
+          "evidenceSnippetBn": "দিনদুপুরে সুনাই নদীর তীরে বেয়নেট দিয়ে গলা কেটে হত্যা করে ডা. নৃপেন্দ্র দাসকে। গুলুয়া গ্রামের পশ্চিমে সুনাই নদীর বধ্যভূমিতে আরো অনেককে হত্যা করে।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৩৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372003,
+          "archiveUrl": "https://songramernotebook.com/archives/372003",
+          "evidenceSnippetBn": "মৌলভীবাজারের বড়লেখা উপজেলার দাসের বাজার ইউনিয়নের গুলুয়া গ্রামের নৃপেন্দ্র দাস একাধারে ছিলেন ডাক্তার, ইউপি সদস্য, সমাজসেবী ও আওয়ামী লীগের সক্রিয় কর্মী।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372003,
+          "archiveUrl": "https://songramernotebook.com/archives/372003",
+          "evidenceSnippetBn": "পাকসেনা ও তাঁদের দোসর বশিরউদ্দিন নৃপেন্দ্র দাসকে দিন দুপুরে সুনাই নদীর তীরে ধরে নিয়ে বেয়োনেট দিয়ে গলা কেটে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372003,
+          "archiveUrl": "https://songramernotebook.com/archives/372003",
+          "evidenceSnippetBn": "তারা এই বধ্যভূমিতে আরও অনেক বাঙালিকে নির্মমভাবে হত্যা করে।"
+        }
+      ]
+    },
+    "moulvibazar-barlekha-co-office-killing-field": {
+      "summaryBn": "বড়লেখা থানার সিও অফিসে পাকিস্তানি বাহিনীর ক্যাম্প ছিল এবং ক্যাম্পের পূর্ব পাশে টিলার নিচে বধ্যভূমি। এখানে অনেককে হত্যা করা হয় এবং বড়লেখা থেকে বহু লাশ গাড়িতে করে অন্যত্র সরিয়ে নেওয়া হয়। এ বধ্যভূমি থেকে বেঁচে যাওয়া মুক্তিযুদ্ধের সংগঠক মন্তজির আলীর বর্ণনা অনুযায়ী দক্ষিণভাগের নরসুন্দর সম্প্রদায়ের ছয়জনকে সারিতে দাঁড় করিয়ে হত্যা করা হয়; তাঁকেও এক মাসের বেশি নির্যাতন করা হয়েছিল।",
+      "summaryEn": "The CO office in Barlekha housed a Pakistan Army camp, with a killing field below the hillock to its east. Many were killed here and many bodies from Barlekha were removed by vehicle. According to organiser Montajir Ali, who survived this killing field, six men of the barber (Narasundar) community from Dakshinbhag were lined up and killed; he himself was tortured for over a month.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক; বেঁচে যাওয়া মন্তজির আলীর বর্ণনায় নরসুন্দর সম্প্রদায়ের ৬ জন",
+        "displayEn": "Many; survivor Montajir Ali describes 6 men of the Narasundar community killed",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485699,
+          "archiveUrl": "https://songramernotebook.com/archives/485699",
+          "evidenceSnippetBn": "মৌলভীবাজার জেলার বড়লেখা থানার সিও অফিসে ছিল হানাদার বাহিনীর ক্যাম্প। ক্যাম্পের পূর্ব পাশে টিলার নিচে একটি বধ্যভূমি রয়েছে।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৩৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372005,
+          "archiveUrl": "https://songramernotebook.com/archives/372005",
+          "evidenceSnippetBn": "তার বর্ণনামতে, এ বধ্যভূমিতে দক্ষিণভাগের নরসুন্দর সম্প্রদায়ের ৬ জনকে বর্বররা সারিবদ্ধভাবে দাঁড় করিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372005,
+          "archiveUrl": "https://songramernotebook.com/archives/372005",
+          "evidenceSnippetBn": "বিভিন্ন প্রত্যক্ষদর্শী জানায়, বড়লেখা থেকে অনেক লাশ পাকবাহিনী গাড়ি করে অন্যত্র নিয়ে গেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372005,
+          "archiveUrl": "https://songramernotebook.com/archives/372005",
+          "evidenceSnippetBn": "অনেককেই এই বধ্যভূমিতে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "moulvibazar-shahbajpur-high-school-killing-field": {
+      "summaryBn": "লাতু ক্যাম্পের কাছে হওয়ায় বড়লেখার শাহবাজপুর উচ্চ বিদ্যালয় যুদ্ধের শুরুতেই পাকিস্তানি বাহিনীর দখলে যায় এবং বিদ্যালয়ের উত্তর-পশ্চিম প্রান্ত বধ্যভূমিতে পরিণত হয়। জুলাই মাসে করমপুরে মুক্তিযোদ্ধাদের হাতে রাজাকারদের পরাজয়ের প্রতিশোধ নিতে রাজাকাররা পাবিজুরি, নয়াগাঁও ও আলাপুরের সাতজনকে ধরে ক্যাম্পে নির্যাতনের পর এখানে সারিবদ্ধ করে ব্রাশফায়ারে হত্যা করে। জুলাইয়ের শেষে মুক্তিযোদ্ধাদের সহায়তাকারী আওয়ামী লীগ নেতা ডা. আবদুন নূরকেও এখানে গুলি করে মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "Being close to Latu camp, Shahbajpur High School in Barlekha was seized by the Pakistan Army early in the war and its north-western corner became a killing field. In July, avenging a defeat by freedom fighters at Karampur, Razakars seized seven men from Pabijuri, Nayagaon and Alapur, who were tortured at the camp and then lined up and machine-gunned here. In late July Awami League leader Dr Abdun Nur, who aided the freedom fighters, was also shot here and buried where he fell.",
+      "date": {
+        "iso": "1971-07",
+        "displayBn": "জুলাই ১৯৭১",
+        "displayEn": "July 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": null,
+        "displayBn": "অনেক; জুলাইয়ে ৭ জন ও ডা. আবদুন নূর",
+        "displayEn": "Many; 7 men in July plus Dr Abdun Nur",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "মো. লালচান্দ",
+        "জমির মিয়া",
+        "ইসাদ আলী",
+        "হারি মিয়া",
+        "তোতা মিয়া",
+        "মতিউর রহমান",
+        "মাখন মিয়া",
+        "ডা. আবদুন নূর"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485575,
+          "archiveUrl": "https://songramernotebook.com/archives/485575",
+          "evidenceSnippetBn": "এ সাতজনকে শাহবাজপুর পাক ক্যাম্পে জড়ো করা হয়। শুরু হয় তাদের ওপর বর্বরোচিত অত্যাচার, আঘাতে আঘাতে বিদ্ধ করা হয় তাদের সারা দেহ। অবশেষে বিকেলে শাহবাজপুর উচ্চ বিদ্যালয় সংলগ্ন বধ্যভূমিতে তাদের নিয়ে আসা হয়। সারিবদ্ধভাবে সাতজনকে দাঁড় করানো হয়। তারপরই ব্রাশফায়ার।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৩৪-১৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372040,
+          "archiveUrl": "https://songramernotebook.com/archives/372040",
+          "evidenceSnippetBn": "মৌলভীবাজারের বড়লেখা উপজেলার শাহবাজপুর ইউনিয়নের শাহবাজপুর উচ্চ বিদ্যালয় প্রাঙ্গণে এ বধ্যভূমিতে অনেক লোককে হত্যা করে পাক হানাদাররা।"
+        }
+      ]
+    },
+    "moulvibazar-latu-shahbajpur-camp-killing-field": {
+      "summaryBn": "বড়লেখার শাহবাজপুর ইউনিয়নে উঁচু টিলার ওপর লাতু ক্যাম্প (বর্তমান বিডিআর ক্যাম্প) ছিল পাকিস্তানি বাহিনীর অন্যতম ঘাঁটি ও নির্যাতনকেন্দ্র। স্বাধীনতার পর প্রত্যক্ষদর্শীরা এখানে মানুষের হাড়, খুলি ও দেহের খণ্ডিত অংশ দেখতে পান। শহীদ মুক্তিযোদ্ধা আবদুর রহমানের বৃদ্ধ পিতা আবদুল গফুরকে ছেলের মুক্তিযুদ্ধে যোগদানের প্রতিশোধ হিসেবে এখানে দুই সপ্তাহ আটকে রাখা হয়।",
+      "summaryEn": "Latu camp on a high hillock in Shahbajpur union, Barlekha (the present BDR camp), was a major Pakistan Army base and torture centre. After liberation witnesses found human bones, skulls and body parts there. The elderly father of martyred freedom fighter Abdur Rahman, Abdul Gafur, was held here for two weeks in reprisal for his son joining the liberation struggle.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; স্বাধীনতার পর হাড়গোড় ও খুলি পাওয়া যায়",
+        "displayEn": "Unknown; bones and skulls found after liberation",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485645,
+          "archiveUrl": "https://songramernotebook.com/archives/485645",
+          "evidenceSnippetBn": "উঁচু টিলাতে অবস্থিত এ ক্যাম্পে হানাদারদের নির্যাতন কেন্দ্র ছিল। স্বাধীনতার পর প্রত্যক্ষদর্শীরা মানুষের হাড়, খুলি এবং দেহের খণ্ডিত অংশ দেখে স্তব্ধ হয়ে যায়।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372002,
+          "archiveUrl": "https://songramernotebook.com/archives/372002",
+          "evidenceSnippetBn": "মৌলভীবাজারের বড়লেখা উপজেলার শাহবাজপুর ইউনিয়নের লাতু বিডিআর ক্যাম্প ছিল পাকবাহিনী অন্যতম ঘাঁটি ও নির্যাতন কেন্দ্র।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372002,
+          "archiveUrl": "https://songramernotebook.com/archives/372002",
+          "evidenceSnippetBn": "স্বাধীনতার পর এই বধ্যভূমিতে মানুষের হাড়, খুলি এবং দেহের খণ্ডিত অংশ দেখেছে প্রত্যক্ষদর্শীরা।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372002,
+          "archiveUrl": "https://songramernotebook.com/archives/372002",
+          "evidenceSnippetBn": "শহীদ মুক্তিযোদ্ধা আব্দুর রহমানের বৃদ্ধ বাবাকে এই ক্যাম্পে আটকে রেখে তার ছেলের মুক্তিযুদ্ধে যোগদানের প্রতিশোধ নেওয়া হয়।"
+        }
+      ]
+    },
+    "moulvibazar-hajiganj-bazar-mosque-killing-field": {
+      "summaryBn": "এক শুক্রবার বাজারের দিনে পাকিস্তানি সেনারা মুক্তিযোদ্ধাদের তথ্য ও নকশা দিয়ে সহায়তার অভিযোগে বোবারথলের ইব্রাহিম আলী (ওঝা) ও পানিধারের জছির আলীকে বড়লেখা থানা সদরের হাজীগঞ্জ বাজার জামে মসজিদের সামনে এনে খুঁটিতে বাঁধে। রাজাকারদের দিয়ে বাজারের লোকজনকে জড়ো করিয়ে সবার সামনে তাঁদের গুলি করে হত্যা করা হয়; পরে লাশ বড়লেখা রেলস্টেশনের দক্ষিণে রেললাইনের পাশে মাটিচাপা দেওয়া হয়। আটক সংগঠক মন্তজির আলীকে ঘটনাটি দেখতে বাধ্য করা হয়।",
+      "summaryEn": "On a Friday market day, Pakistani soldiers brought Ibrahim Ali (Ojha) of Boborthal and Jasir Ali of Panidhar, accused of passing information and camp sketches to freedom fighters, to the front of Hajiganj Bazar Jame Masjid in Barlekha thana sadar and tied them to its posts. Razakars rounded up the market crowd and the two were shot in front of everyone; their bodies were later buried beside the railway line south of Barlekha station. Captured organiser Montajir Ali was made to watch.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১১ জ্যৈষ্ঠ (শুক্রবার), ১৯৭১ (উৎসে বাংলা সন ১৩৮৭ লেখা)",
+        "displayEn": "11 Jyoishtha (a Friday), 1971 (the source prints the Bengali year as 1387)"
+      },
+      "casualties": {
+        "min": 2,
+        "max": null,
+        "displayBn": "ইব্রাহিম আলী ও জছির আলী; একটি সূত্রে 'অনেকেই'",
+        "displayEn": "Ibrahim Ali and Jasir Ali; one source says 'many'",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "ইব্রাহিম আলী (ওঝা)",
+        "জছির আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485158,
+          "archiveUrl": "https://songramernotebook.com/archives/485158",
+          "evidenceSnippetBn": "মৌলভীবাজার জেলার বড়লেখা থানার এখানে হত্যার শিকার হয় বোবারথল এলাকার ইব্রাহিম আলী (ওঝা) এবং পানিধার গ্রামের জছির আলী।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৩৭-১৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372007,
+          "archiveUrl": "https://songramernotebook.com/archives/372007",
+          "evidenceSnippetBn": "১৩৮৭ সনের ১১ জ্যৈষ্ঠ শুক্রুবার ছিল বাজার দিন।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372007,
+          "archiveUrl": "https://songramernotebook.com/archives/372007",
+          "evidenceSnippetBn": "তারপর পাক কমাণ্ডারের নির্দেশে গর্জে ওঠে পাকসেনাদের রাইফেল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372007,
+          "archiveUrl": "https://songramernotebook.com/archives/372007",
+          "evidenceSnippetBn": "এই হত্যাকাণ্ডে ইব্রাহিম আলী, জছির আলীসহ অনেকেই সেদিন শহীদ হন।"
+        }
+      ]
+    },
+    "moulvibazar-barlekha-thana-premises-killing-field": {
+      "summaryBn": "বড়লেখা থানা পশু হাসপাতালের দক্ষিণে শিক্ষক প্রাণকৃষ্ণ আচার্যের বাড়ির পশ্চিম পাশে একটি বধ্যভূমি রয়েছে। মে মাসের শুরুতে ঘোলষা গ্রামের বলাই দাসকে বড়লেখা ক্যাম্পে নির্যাতনের পর এখানে বেয়নেট দিয়ে খুঁচিয়ে হত্যা করা হয়; আরও অনেককে এখানে হত্যা করা হয়েছে। স্বাধীনতার পর এখানে মানুষের হাড়গোড় ও কঙ্কাল পাওয়া যায়।",
+      "summaryEn": "A killing field lies west of teacher Prankrishna Acharya's house, south of the Barlekha thana veterinary hospital. In early May Balai Das of Gholsha village was tortured at the Barlekha camp and then bayoneted to death here; many others were also killed at the spot. Human bones and skeletons were found here after liberation.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১ (প্রথমদিকে)",
+        "displayEn": "Early May 1971"
+      },
+      "casualties": {
+        "min": 1,
+        "max": null,
+        "displayBn": "বলাই দাসসহ আরও অনেকে",
+        "displayEn": "Balai Das and many others",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "বলাই দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485164,
+          "archiveUrl": "https://songramernotebook.com/archives/485164",
+          "evidenceSnippetBn": "ঘোলষা গ্রামের বলাই দাসকে মে মাসের প্রথমদিকে পাকবাহিনী ধরে বড়লেখা ক্যাম্পে নিয়ে যায়। তার ওপর অত্যাচার চালানো হয়। পরে তাকে শিক্ষক প্রাণকৃষ্ণ আচার্যের বাড়ির পশ্চিম পাশের বধ্যভূমিতে অমানুষিকভাবে বেয়নেট খুঁচিয়ে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৩৬-১৩৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372004,
+          "archiveUrl": "https://songramernotebook.com/archives/372004",
+          "evidenceSnippetBn": "মৌলভীবাজারের বড়লেখা থানা পশু হাসপাতালের দক্ষিণ পাশে প্রাণকৃষ্ণ আচার্যের বাড়ির পশ্চিম পাশে একটি বধ্যভূমি বধ্যভূমি রয়েছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372004,
+          "archiveUrl": "https://songramernotebook.com/archives/372004",
+          "evidenceSnippetBn": "স্বাধীনতার পর এই বধ্যভূমিতে মানুষের হাড়গোড়, কঙ্কাল পাওয়া গেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372004,
+          "archiveUrl": "https://songramernotebook.com/archives/372004",
+          "evidenceSnippetBn": "এ বধ্যভূমিতে ঘোলষা গ্রামের বলাই দাস, তার বাবা মদন লাল দাসসহ আরও অনেককে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "moulvibazar-daser-bazar-killing-field": {
+      "summaryBn": "মে মাসের মাঝামাঝি পাকিস্তানি সেনারা স্থানীয় দালালদের সঙ্গে নিয়ে বড়লেখার দাসের বাজারে আসে এবং বেছে বেছে হিন্দু গ্রামগুলোতে হত্যা, লুটপাট ও নারী নির্যাতন চালায়। বাজারসংলগ্ন মসজিদের পাশের বধ্যভূমিতে ন্যাপকর্মী কুনু মিয়া, তালুকদার পাড়ার গোপেন্দ্রনাথ ও প্রজেস নাথ, ছাত্রলীগ কর্মী জহরলাল দাস এবং নগেন্দ্র কুমার দাসসহ কয়েকজনকে গুলি করে হত্যা করা হয়।",
+      "summaryEn": "In mid-May Pakistani troops, accompanied by local collaborators, arrived at Daser Bazar in Barlekha and singled out Hindu villages for killing, looting and assaults on women. At the killing field beside the market mosque they shot NAP worker Kunu Mia, Gopendranath and Prajesh Nath of Talukdar Para, Chhatra League activist Joharlal Das, Nagendra Kumar Das and others.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১ (মধ্যভাগ)",
+        "displayEn": "Mid-May 1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "অন্তত ৫ জন; আরও অনেকে নিহত হয়েছেন বলে ধারণা",
+        "displayEn": "At least 5; more are believed to have been killed",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "কুনু মিয়া",
+        "গোপেন্দ্রনাথ",
+        "প্রজেস নাথ",
+        "জহরলাল দাস",
+        "নগেন্দ্র কুমার দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোস্তফা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484853,
+          "archiveUrl": "https://songramernotebook.com/archives/484853",
+          "evidenceSnippetBn": "দাসের বাজার পাকিস্তানি হানাদারদের বাঙালি হত্যার এক বেদনামাখা স্মৃতিচিহ্ন বাজারসংলগ্ন মসজিদের পাশেই এ বধ্যভূমিটির অবস্থান।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৩৯-১৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372009,
+          "archiveUrl": "https://songramernotebook.com/archives/372009",
+          "evidenceSnippetBn": "তারা দাসের বাজারের ন্যাপ কর্মী কুনু মিয়া, দক্ষিণ লঘাটি গ্রামের জহরলাল দাস, তালুকদার পাড়ার গোঁপেন্দ্রনাথ, প্রজেশনাথ, হাকালুকির দ্বিতীয়ারদেহী গ্রামের নগেন্দ্র কুমার দাস ও তার বাবা বৃন্দাবন দাসকে ধরে নিয়ে এই বধ্যভূমিতে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372009,
+          "archiveUrl": "https://songramernotebook.com/archives/372009",
+          "evidenceSnippetBn": "মৌলভীবাজারের বড়লেখায় দাসের বাজার বধ্যভূমিটি মুক্তিযুদ্ধের গণহত্যার নিদর্শন বহন করছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372009,
+          "archiveUrl": "https://songramernotebook.com/archives/372009",
+          "evidenceSnippetBn": "পাকহানাদাররা এই বধ্যভূমিতে বহু বাঙালিকে হত্যা করেছে।"
+        }
+      ]
+    },
+    "moulvibazar-khagowala-killing-field": {
+      "summaryBn": "বড়লেখা থানা সদর থেকে প্রায় ৯-১০ কিলোমিটার দূরে ছোটলেখা চা বাগানে প্রবেশের পথে খাগয়ালা নামক স্থানে মে মাসের প্রথমভাগে পাকিস্তানি সেনারা গণহত্যা চালায়। রাজাকার গৌছ সর্দার ও মিছির আলীর নেতৃত্বে ভারতে যাওয়ার পথে ধরা পড়া ঘোলষা গ্রামের চারজন ও অজ্ঞাতপরিচয় একজনকে এখানে একসঙ্গে হত্যা করা হয়। স্থানটি এখনো অনাবিষ্কৃত অবস্থায় পড়ে আছে।",
+      "summaryEn": "In early May Pakistani troops carried out a killing at Khagowala, on the way into Chhotolekha tea garden about 9-10 km from Barlekha thana sadar. Led by Razakars Gouchh Sardar and Misir Ali, they seized four men of Gholsha village and one unidentified man on their way to India and killed them together here. The site remains unmarked.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১ (প্রথমভাগ)",
+        "displayEn": "Early May 1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "৫ জন; আরও অনেকে নিহত হয়েছেন বলে অনেকের ধারণা",
+        "displayEn": "5; many believe more were killed",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Gouchh Sardar, Misir Ali)"
+      ],
+      "namedMartyrs": [
+        "হিরেন্দ্র চন্দ্র দাস",
+        "কুটিন্দ্র মোহন দাস",
+        "বারীন্দ্র মোহন দাস",
+        "মণীন্দ্র কুমার দাস"
+      ],
+      "memorialStatus": "Unmarked; the site has not been preserved.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484405,
+          "archiveUrl": "https://songramernotebook.com/archives/484405",
+          "evidenceSnippetBn": "এ বাগানে প্রবেশের আগেই খাগয়ালা নামক স্থানে গণহত্যা চালায় পাক হানাদাররা।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372010,
+          "archiveUrl": "https://songramernotebook.com/archives/372010",
+          "evidenceSnippetBn": "একাত্তরে মে মাসের প্রথমদিকে খানসেনা ও তাঁদের দোসর রাজাকার গৌছ সর্দার ও মিছির আলীর নেতৃত্বে ৫ জনকে গ্রেপ্তার করে এই খাগাওয়ালা বধ্যভূমিতে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372010,
+          "archiveUrl": "https://songramernotebook.com/archives/372010",
+          "evidenceSnippetBn": "মৌলভীবাজার বড়লেখা থানা সদর থেকে প্রায় ৯/১০ কিলোমিটার দূরে ছোটলেখা চা বাগানে প্রবেশের পথে খাগাওয়ালা নামক বধ্যভূমিটি অবস্থিত।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372010,
+          "archiveUrl": "https://songramernotebook.com/archives/372010",
+          "evidenceSnippetBn": "এই ৫ জন হচ্ছেন –  হীরেন্দ্র চন্দ্র দাস, কুটিন্দ্র মোহন দাস, বারীন্দ্র মোহন দাস, মনীন্দ্র কুমার দাস।"
+        }
+      ]
+    },
+    "moulvibazar-khagteka-akhra-killing-field": {
+      "summaryBn": "এপ্রিলের শেষদিকে দালাল আব্দুল লতিফসহ কয়েকজন বড়লেখার সুজানগর ইউনিয়নের সালদিঘা গ্রামের রাজেন্দ্র কুমার দাস, তাঁর ছেলে গীতারঞ্জন দাস ও খাগটেকার রাজকিশোর দাসকে পাকিস্তানি সেনাদের হাতে তুলে দেয়। খাগটেকা আখড়ার পূর্বপাশে তাঁদের সারিতে দাঁড় করিয়ে গুলি করে ডোবায় ফেলা হয়; রাজেন্দ্র ও রাজকিশোর মারা যান, গুলিবিদ্ধ গীতারঞ্জনকে গ্রামবাসী উদ্ধার করে। একই সময়ে নিখোঁজ হন সালদিঘার আব্দুল আউয়াল।",
+      "summaryEn": "In late April collaborator Abdul Latif and others handed Rajendra Kumar Das of Saldigha village (Sujanagar union, Barlekha), his son Gitaranjan Das and Rajkishore Das of Khagteka to Pakistani troops. They were lined up east of Khagteka Akhra, shot and thrown into a pond; Rajendra and Rajkishore died, while the wounded Gitaranjan was rescued by villagers. Abdul Awal of Saldigha disappeared at the same time.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ (শেষদিকে)",
+        "displayEn": "Late April 1971"
+      },
+      "casualties": {
+        "min": 2,
+        "max": null,
+        "displayBn": "২ জন নিহত, ১ জন বেঁচে যান; আরেকজন নিখোঁজ",
+        "displayEn": "2 killed, 1 survived; one more disappeared",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "রাজেন্দ্র কুমার দাস",
+        "রাজকিশোর দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484406,
+          "archiveUrl": "https://songramernotebook.com/archives/484406",
+          "evidenceSnippetBn": "দালাল আব্দুল লতিফসহ আরো কজন এপ্রিলের শেষদিকে পাক হানাদারদের হাতে তুলে দেয় সালদিঘা গ্রামের রাজেন্দ্র কুমার দাস (৫৫), পিতা প্রকাশ চন্দ্র দাস, গীতা রঞ্জন দাস (২০), পিতা রাজেন্দ্র কুমার দাস এবং খাগটেকা গ্রামের রাজকিশোর দাস (৫০), পিতা দীননাথ এ তিনজনকে।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372039,
+          "archiveUrl": "https://songramernotebook.com/archives/372039",
+          "evidenceSnippetBn": "মৌলভীবাজারের বড়লেখা উপজেলার সুজানগর ইউনিয়নের খাগটেকা গ্রামের ‘খাগটেকা আখড়ার’ পুবদিকে এ বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372039,
+          "archiveUrl": "https://songramernotebook.com/archives/372039",
+          "evidenceSnippetBn": "এপ্রিলের শেষ দিকে পাকহানাদাররা এই বধ্যভূমিতে অনেককে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372039,
+          "archiveUrl": "https://songramernotebook.com/archives/372039",
+          "evidenceSnippetBn": "এই হত্যাকাণ্ডের অন্যতম সাক্ষী হলেন গীতারঞ্জন দাস।"
+        }
+      ]
+    },
+    "moulvibazar-saypur-mass-grave": {
+      "summaryBn": "বড়লেখার উত্তর শাহবাজপুর ইউনিয়নের সায়পুরে পাকিস্তানি বাহিনী শাহবাজপুর এলাকার বিভিন্ন স্থান থেকে মানুষ ধরে এনে হত্যা করে গণকবর দেয়। স্বাধীনতার পর সেনাবাহিনীর প্রতিনিধিরা যাচাই করে যে বধ্যভূমিগুলো চিহ্নিত করেন, এটি তার একটি।",
+      "summaryEn": "At Saypur in Uttar Shahbajpur union, Barlekha, the Pakistan Army brought people seized from around the Shahbajpur area, killed them and buried them in a mass grave. It is among the sites verified and identified by army representatives after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "সায়পুর,\nইউনিয়ন: উত্তর শাহবাজপুর,\nথানা: বড়লেখা ।\n৪৮২৫৫৩, ৮৩ ডি/১\nপাকিস্তানি বাহিনী শাহবাজপুর এলাকার বিভিন্ন সংস্থা থেকে লোকজন ধরে এনে এখানে তাঁদের হত্যা করে। পরে তাঁদের গণকবর দেওয়া হয় ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485437,
+          "archiveUrl": "https://songramernotebook.com/archives/485437",
+          "evidenceSnippetBn": "বড়লেখা থানার সায়পুর গণকবর।"
+        }
+      ]
+    },
+    "moulvibazar-kechhri-gul-mass-grave": {
+      "summaryBn": "বড়লেখা ইউনিয়নের কেছরী গুলে পাকিস্তানি বাহিনী সাধারণ মানুষকে ধরে এনে হত্যা করে গণকবর দেয়। জেলার গণকবর তালিকায় এটিকে একটি কাঁচা কবর হিসেবে উল্লেখ করা হয়েছে।",
+      "summaryEn": "At Kechhri Gul in Barlekha union the Pakistan Army brought in ordinary people, killed them and buried them in a mass grave. The district mass-grave list records it as an unmarked earthen grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unmarked (kacha) grave per the district list.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "কেছরী গুল,\nইউনিয়ন: বড়লেখা,\nথানা: বড়লেখা ।\n৪৬৬৪২৫, ৮৩ ডি/২\nপাকিস্তানি বাহিনী এখানে জনসাধারণকে ধরে এনে হত্যা করে গণকবর দেয়। (কাঁচা কবর)"
+        }
+      ]
+    },
+    "moulvibazar-uttar-bhabanipur-mass-grave": {
+      "summaryBn": "তৎকালীন বড়লেখা থানার পশ্চিম জুরী ইউনিয়নের উত্তর ভবানীপুরে পাকিস্তানি বাহিনী জুরী এলাকা থেকে সাধারণ মানুষকে ধরে এনে গুলি করে হত্যা করে এবং পরে গণকবর দেওয়া হয়।",
+      "summaryEn": "At Uttar Bhabanipur in Paschim Juri union of the then Barlekha thana, the Pakistan Army shot ordinary people brought from the Juri area; they were afterwards buried in a mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "উত্তর ভবানীপুর,\nইউনিয়ন: পশ্চিম জুরী,\nথানা: বড়লেখা ।\n৩৪৮৩১৭, ৮২ ডি/২\nপাকিস্তানি বাহিনী জুরী এলাকা থেকে সাধারণ লোকজনকে এখানে এনে গুলি করে হত্যা করে । পরে তাঁদের গণকবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "moulvibazar-kulaura-town-killing-sites": {
+      "summaryBn": "৭ মে পাকিস্তানি বাহিনী কুলাউড়া শহরে ঢুকে আওয়ামী লীগ নেতাদের আড্ডাস্থল আজম বোর্ডিংয়ের ম্যানেজার আব্দুর রহমানকে হাসপাতালের সামনে গুলি করে হত্যা করে। মেজর আব্দুল ওয়াহিদ মোগল ও ক্যাপ্টেন দাউদের অধীনে থানা স্বাস্থ্যকেন্দ্র, বালিকা উচ্চ বিদ্যালয় ও নবীন চন্দ্র উচ্চ বিদ্যালয়ে নির্যাতনকেন্দ্র গড়ে তোলা হয়; দালালদের ধরে আনা বন্দিদের প্রতিদিন দলে দলে বধ্যভূমিতে নিয়ে হত্যা করা হতো, আর হাসপাতালে জমা লাশ চাতলগাঁওয়ের গোরস্থানে বড় গর্তে মাটিচাপা দেওয়া হয়। রেলস্টেশনের দক্ষিণে ও নবীন চন্দ্র বিদ্যালয়ের আশপাশে আরও কয়েকটি বধ্যভূমি ছিল; আওয়ামী লীগ নেতা আসদ আলী, ডা. সিকান্দার আলীসহ অসংখ্য মানুষ নিহত হন।",
+      "summaryEn": "On 7 May the Pakistan Army entered Kulaura town and shot Abdur Rahman, manager of the Azam Boarding (a meeting place of Awami League leaders), in front of the hospital. Under Major Abdul Wahid Mughal and Captain Daud, torture centres were set up at the thana health centre, the girls' high school and Nabin Chandra High School; captives brought in by collaborators were taken in groups to killing grounds daily, and bodies piled up at the hospital were buried in a large pit at the Chatalgaon graveyard. Further killing sites lay south of the railway station and around Nabin Chandra school; Awami League leader Asad Ali, Dr Sikandar Ali and countless others were killed.",
+      "date": {
+        "iso": "1971-05-07",
+        "displayBn": "৭ মে ১৯৭১ থেকে (পাকিস্তানি বাহিনীর কুলাউড়ায় প্রবেশ)",
+        "displayEn": "From 7 May 1971 (Pakistan Army entry into Kulaura)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; হাসপাতালের ৭৭ জন বন্দির মধ্য থেকে প্রতিদিন ১০-১৫ জনকে বধ্যভূমিতে নেওয়া হতো",
+        "displayEn": "Countless; 10-15 of the 77 prisoners held at the hospital were taken to the killing grounds each day",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless; 10-15 prisoners taken daily from 77 held at the hospital",
+            "note": "Entry by Tajul Mohammad"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Abdul Wahid Mughal, Captain Daud)",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "আব্দুর রহমান",
+        "হালিম উল্লা",
+        "শামসুল আলম",
+        "আসদ আলী",
+        "ডা. সিকান্দার আলী",
+        "আতাউল্লাহ",
+        "হাজির আলী",
+        "সীতেশ চন্দ্র দেব",
+        "নূর মোহাম্মদ",
+        "সিরাজুল ইসলাম",
+        "নূর হোসেন",
+        "নেছার আহমেদ",
+        "আব্দুল লতিফ",
+        "নগেন্দ্র দাশ",
+        "সুরেন্দ্র বৈদ্য"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তাজুল মোহাম্মদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484382,
+          "archiveUrl": "https://songramernotebook.com/archives/484382",
+          "evidenceSnippetBn": "হাসপাতালে প্রথমে বহু লাশ জমা হয়। তারপর দুর্গন্ধ ছড়িয়ে পড়লে চাতলগাওয়ের গোরস্থানে একটি বড় গর্ত করে সেখানে লাশ মাটিচাপা দিয়ে রাখে পাকবাহিনী।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "পাকিস্তানি বাহিনী এখানে বহু অজ্ঞাত পরিচয় লোক ধরে এনে গুলি করে হত্যা করে গণকবর দেয়।"
+        }
+      ]
+    },
+    "moulvibazar-kulaura-railway-crossing-mass-grave": {
+      "summaryBn": "কুলাউড়া রেলস্টেশনের দক্ষিণে রেললাইনের পূর্ব পাশে পাকিস্তানি বাহিনীর একটি বধ্যভূমি ছিল, যেখানে নির্যাতনকেন্দ্রে নিহতদের লাশ পুঁতে রাখা হতো এবং বন্দিদের এনে হত্যাও করা হতো। স্বাধীনতার পর আবিষ্কৃত এই স্থানের একটি কবর থেকে ৪০টি নরকঙ্কাল পাওয়া যায়।",
+      "summaryEn": "South of Kulaura railway station, on the east side of the line, lay a Pakistan Army killing ground where bodies of those killed in the torture centres were buried and captives were also brought to be shot. Discovered after liberation, a single grave here yielded 40 skeletons.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর আবিষ্কৃত)",
+        "displayEn": "1971 (discovered after liberation)"
+      },
+      "casualties": {
+        "min": 40,
+        "max": null,
+        "displayBn": "একটি কবর থেকে ৪০টি নরকঙ্কাল",
+        "displayEn": "40 skeletons recovered from one grave",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "40 skeletons from one grave",
+            "note": "Liberation War Museum compilation also citing Hasan p. 433, Dalilpatra Vol. 8 p. 496 and 1972 newspapers"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৯১-৩৯২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371987,
+          "archiveUrl": "https://songramernotebook.com/archives/371987",
+          "evidenceSnippetBn": "স্বাধীনতার পর কুলাউড়া রেল স্টেশনের দক্ষিণে রেল লাইনের পুব পাশে আবিষ্কৃত হয় এ বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371987,
+          "archiveUrl": "https://songramernotebook.com/archives/371987",
+          "evidenceSnippetBn": "এখানে একটি কবর থেকে চল্লিশটি নরকঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371987,
+          "archiveUrl": "https://songramernotebook.com/archives/371987",
+          "evidenceSnippetBn": "এখানে একটি কবর থেকে চল্লিশটি নরকঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-01-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371987,
+          "archiveUrl": "https://songramernotebook.com/archives/371987",
+          "evidenceSnippetBn": "স্বাধীনতার পর কুলাউড়া রেল স্টেশনের দক্ষিণে রেল লাইনের পুব পাশে আবিষ্কৃত হয় এ বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371987,
+          "archiveUrl": "https://songramernotebook.com/archives/371987",
+          "evidenceSnippetBn": "এখানে একটি কবর থেকে চল্লিশটি নরকঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485437,
+          "archiveUrl": "https://songramernotebook.com/archives/485437",
+          "evidenceSnippetBn": "কুলাউড়া রেলস্টেশনের দক্ষিণে রেল লাইনের পূর্ব পাশে গণকবর।"
+        }
+      ]
+    },
+    "moulvibazar-kulaura-choumuhani-rail-gate-mass-grave": {
+      "summaryBn": "কুলাউড়া পৌরসভায় চৌমুহনীর দক্ষিণে রেলগেটের লাইনের পূর্ব পাশে পাকিস্তানি বাহিনী ৫-৭ জনকে গুলি করে হত্যা করে এবং একই স্থানে তাঁদের কবর দেওয়া হয়। জেলা তালিকায় এটি কাঁচা কবর হিসেবে উল্লেখিত।",
+      "summaryEn": "On the east side of the line at the rail gate south of Choumuhani, in Kulaura municipality, the Pakistan Army shot 5-7 people, who were buried on the same spot. The district list records it as an unmarked earthen grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 7,
+        "displayBn": "৫-৭ জন",
+        "displayEn": "5-7",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5-7 killed",
+            "note": "District mass-grave list"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unmarked (kacha) grave per the district list.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "চৌমুহনীর দক্ষিণে রেলগেটের লাইনের পূর্বপার্শ্ব,\nইউনিয়ন: কুলাউড়া পৌরসভা,\nথানা: কুলাউড়া ।\n২৪৭২১৩, ৮৩ ডি/২\nপাকিস্তানি বাহিনী এ স্থানে ৫-৭জন লোককে গুলি করে হত্যা করে এবং একই জায়গায় তাঁদের কবর দেওয়া হয়। (কাঁচা কবর)"
+        }
+      ]
+    },
+    "moulvibazar-kulaura-kachhimbari-mass-grave": {
+      "summaryBn": "কুলাউড়া পৌরসভার কাছিমবাড়িতে রাম বিরিজ গোয়ালার বসতভিটা ছিল কুলাউড়া এলাকার প্রধান বধ্যভূমি। পাকিস্তানি বাহিনী বিভিন্ন এলাকা থেকে মানুষ ধরে এনে এখানে হত্যা করে গণকবর দেয়।",
+      "summaryEn": "Ram Biriz Goala's homestead at Kachhimbari, in Kulaura municipality, was the main killing field of the Kulaura area. The Pakistan Army brought people from various places here, killed them and buried them in a mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unmarked (kacha) grave per the district list.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "রাম বিরিজ গোয়ালার বসত কাছিমবাড়ি,\nইউনিয়ন: কুলাউড়া পৌরসভা,\nথানা: কুলাউড়া ।\n২৫১২১৬, ৮৩ ডি/২\nএটাই ছিল কুলাউড়া এলাকার মূল বধ্যভূমি । পাকিস্তানি বাহিনী বিভিন্ন এলাকার লোকজনকে এখানে ধরে এনে হত্যা করে গণকবর দেয়। (কাঁচা কবর)"
+        }
+      ]
+    },
+    "moulvibazar-kulaura-girls-high-school-mass-grave": {
+      "summaryBn": "কুলাউড়া বালিকা উচ্চ বিদ্যালয়ে অবস্থান নেওয়া পাকিস্তানি বাহিনী দুইজনকে ধরে এনে নির্যাতনের পর হত্যা করে বিদ্যালয়ের দক্ষিণ-পূর্ব কোণে পুঁতে রাখে। বিদ্যালয়টি তখন একটি নির্যাতনকেন্দ্র হিসেবেও ব্যবহৃত হতো।",
+      "summaryEn": "Pakistani troops stationed at Kulaura Girls' High School brought in two people, tortured and killed them, and buried them at the school's south-east corner. The school was also used as a torture centre at the time.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 2,
+        "max": 2,
+        "displayBn": "২ জন",
+        "displayEn": "2",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "2 killed",
+            "note": "District mass-grave list"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unmarked (kacha) grave per the district list.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "কুলাউড়া বালিকা উচ্চ বিদ্যালয়ের দক্ষিণ-পূর্ব কোণায় গণকবর,\nইউনিয়ন: কুলাউড়া পৌরসভা,\nথানা: কুলাউড়া ।\n২৫৫২২৬, ৮৩ ডি/২\nপাকিস্তানি বাহিনী এ স্কুলে অবস্থান করে ২জন লোককে ধরে এনে নির্যাতন করে । পরে তাঁদের হত্যা করে পার্শ্ববর্তী স্থানে পুঁতে রাখে। (কাঁচা কবর)"
+        }
+      ]
+    },
+    "moulvibazar-kulaura-bicharkandi-mass-grave": {
+      "summaryBn": "কুলাউড়া পৌরসভার বিচারকান্দি গ্রামে পাকিস্তানি বাহিনী বেশ কিছু মানুষকে হত্যা করে গণকবর দেয়। জেলা তালিকায় এটি কাঁচা কবর হিসেবে উল্লেখিত; নিহতদের সংখ্যা বা পরিচয় জানা যায় না।",
+      "summaryEn": "In Bicharkandi village, Kulaura municipality, the Pakistan Army killed a number of people and buried them in a mass grave. The district list records it as an unmarked earthen grave; the number and identity of the victims are not given.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বেশ কিছু মানুষ (সংখ্যা অজ্ঞাত)",
+        "displayEn": "A number of people (count unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unmarked (kacha) grave per the district list.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489032,
+          "archiveUrl": "https://songramernotebook.com/archives/489032",
+          "evidenceSnippetBn": "বিচারকান্দি গ্রামের গণকবর,\nইউনিয়ন: কুলাউড়া পৌরসভা,\n থানা: কুলাউড়া ।\n২৬১২৪৩, ৮৩ ডি/২\nএ স্থানে পাকিস্তানি বাহিনী বেশ কিছু\nলোককে হত্যা করে গণকবর দেয় । (কাঁচা কবর)"
+        }
+      ]
+    },
+    "moulvibazar-kulaura-hakatir-dighi-mass-grave": {
+      "summaryBn": "স্বাধীনতার পর কুমিল্লা সেনানিবাসের এরিয়া কমান্ডারের প্রতিনিধি মেজর নজরুল ইসলাম ও মেজর আপিল চৌধুরী যাচাই করে মৌলভীবাজারের যে বধ্যভূমিগুলো চিহ্নিত করেন, তার একটি কুলাউড়া থানার হাকাতির দিঘির পাড়ের গণকবর। উৎসে নিহতদের সংখ্যা বা তারিখের উল্লেখ নেই।",
+      "summaryEn": "After liberation, Majors Nazrul Islam and Apil Chowdhury, representing the Cumilla cantonment area commander, verified and identified Moulvibazar's killing sites; one is the mass grave on the bank of Hakatir Dighi in Kulaura thana. The source gives no casualty figure or date.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর চিহ্নিত)",
+        "displayEn": "1971 (identified after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485437,
+          "archiveUrl": "https://songramernotebook.com/archives/485437",
+          "evidenceSnippetBn": "কুলাউড়া থানার হাকাতির দিঘির পাড়ের গণকবর।"
+        }
+      ]
+    }
+  }
+}

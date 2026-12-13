@@ -1,0 +1,408 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.008",
+    "district": "Munshiganj",
+    "districtBn": "মুন্সিগঞ্জ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "munshiganj-gazaria-gosairchar-massacre": {
+      "summaryBn": "১৯৭১ সালের ৯ মে ভোরে পাকিস্তানি সেনাবাহিনী লঞ্চযোগে ফুলদী নদীপথে এসে মেঘনা ও ফুলদী নদীর তীর থেকে গজারিয়া থানার গোসাইরচর, নয়ানগর, বালুচর, বাঁশগাঁও ও গজারিয়াসহ কয়েকটি গ্রামে নির্বিচারে গুলি চালায়; দিনব্যাপী হত্যা, ধর্ষণ, অগ্নিসংযোগ ও লুটপাটে ৩৬০ জন নারী-পুরুষ ও শিশু নিহত এবং দুই শতাধিক আহত হন। মুক্তিযুদ্ধ কোষ অনুযায়ী নিহতদের ১৫৯ জন গোসাইচর গ্রামের; স্থানীয় মুক্তিযোদ্ধাদের ভাষ্যে এ সংখ্যা ১৩৫। স্থানীয় মুসলিম লীগ ও শান্তি কমিটির সদস্যরা ফুলদী তীরের গ্রামগুলোতে মুক্তিবাহিনীর আস্তানার খবর দিলে এই হামলা চালানো হয়। পরদিন গ্রামবাসীরা কাপড়ের অভাবে কলাপাতায় মুড়িয়ে লাশ গণকবরে দাফন করেন; গজারিয়া টিএন্ডটি অফিসের কাছের গোসইরচর গণকবরে প্রায় ৮০ জন শহীদ শায়িত এবং সেখানে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "At dawn on 9 May 1971 the Pakistan Army arrived by launch along the Fuldi river and opened fire from the banks of the Meghna and Fuldi on Gosairchar, Nayanagar, Baluchar, Bashgaon, Gazaria and other villages of Gazaria thana; a day of killing, rape, arson and looting left 360 men, women and children dead and more than 200 wounded. Muktijuddho Kosh puts 159 of the dead in Gosaichar village, while local freedom fighters give 135. The attack followed information passed to the army by local Muslim League and Peace Committee members that freedom fighters were sheltering in the Fuldi-side villages. Villagers buried the dead the next day, wrapped in banana leaves for lack of cloth; the Gosairchar mass grave near the Gazaria T&T office, the area's largest, holds about 80 martyrs and now has a memorial pillar.",
+      "date": {
+        "iso": "1971-05-09",
+        "displayBn": "৯ মে ১৯৭১",
+        "displayEn": "9 May 1971"
+      },
+      "casualties": {
+        "min": 360,
+        "max": 360,
+        "displayBn": "৩৬০ জন নিহত (দুই শতাধিক আহত); গোসইরচর গণকবরে প্রায় ৮০ জন শায়িত",
+        "displayEn": "360 killed (200+ wounded); about 80 buried in the Gosairchar mass grave",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "360 killed, 159 of them from Gosaichar village; 200+ wounded",
+            "note": "Entry by Hasina Ahmed"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "360 killed in 10 villages, 135 in Gosairchar; about 80 buried in the Gosairchar mass grave",
+            "note": "Account of freedom fighters Md. Iqbal Hossain and Abdul Khaleque Alo"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "সবুজ কবি মোয়াজ্জেম হোসেন"
+      ],
+      "memorialStatus": "Memorial pillar built at the killing field near Gazaria T&T office.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484436,
+          "archiveUrl": "https://songramernotebook.com/archives/484436",
+          "evidenceSnippetBn": "একাত্তুরের ৯ মে গজারিয়া থানার গোসাই চর, নয়ানগর, বালুচর বাশগাও ও গজারিয়া গ্রামের নিরীহ ও নিরপরাধ গ্রামবাসীর ওপর পাক সেনাবাহিনী নির্মম ও জঘন্যতম বর্বরতার মধ্যদিয়ে হত্যাকান্ড চালিয়ে ৩৬০ জন নর-নারী ও শিশুকে পশুপাখির মত গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371897,
+          "archiveUrl": "https://songramernotebook.com/archives/371897",
+          "evidenceSnippetBn": "গজারিয়া টিএন্ডটি অফিসের কাছের পাকা সেতুর কাছের গোসইরচর বধ্যভূমি রয়েছে। এই অঞ্চলের সবচেয়ে বড় গণকবর এটি। এখানে সবুজ কবি মোয়াজ্জেম হোসেনসহ প্রায় ৮০ শহীদের গণকবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "munshiganj-mathabhanga-khal-killing-field": {
+      "summaryBn": "গজারিয়ার সোনালী মার্কেটের পূর্ব পাশে সাবেক মাথাভাঙ্গা খালে একটি বধ্যভূমি রয়েছে। ঢাকা থেকে আসা একটি হিন্দু পরিবারের ৩০ জনকে হত্যা করে এই খালে ফেলে রাখা হয়। খাল সংলগ্ন ফলুদীতেও বহু মানুষকে হত্যা করে পানিতে ভাসিয়ে দেওয়া হয়।",
+      "summaryEn": "A killing field lies in the former Mathabhanga canal on the east side of Sonali Market in Gazaria. Thirty members of a Hindu family who had come from Dhaka were killed and their bodies left in the canal. At adjoining Faludi, many more people were killed and their bodies set adrift.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 30,
+        "max": null,
+        "displayBn": "একটি হিন্দু পরিবারের ৩০ জন; সংলগ্ন ফলুদীতে আরও অসংখ্য",
+        "displayEn": "30 members of a Hindu family; countless more at adjoining Faludi",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371926,
+          "archiveUrl": "https://songramernotebook.com/archives/371926",
+          "evidenceSnippetBn": "গজারিয়ার সোনালী মার্কেটের পুব পাশে সাবেক মাথা ভাঙ্গা খালে বধ্যভূমি রয়েছে। ঢাকা থেকে আগত হিন্দু পরিবারের ৩০ জনকে হত্যার পর এই খালে তাঁদের লাশ ফেলে রাখা হয়।"
+        }
+      ]
+    },
+    "munshiganj-baluakandi-meghna-ferry-ghat-killing-field": {
+      "summaryBn": "গজারিয়ার বালুয়াকান্দিতে সাবেক মেঘনা ফেরিঘাটের (বর্তমানে মেঘনা সেতু) পূর্ব পাশে মুক্তিযুদ্ধকালে অনেক মানুষকে হত্যা করে ফেলে রাখা হয়েছিল। নিহতদের সংখ্যা ও পরিচয় সূত্রে উল্লেখ নেই।",
+      "summaryEn": "On the east side of the former Meghna ferry ghat at Baluakandi in Gazaria (now the site of the Meghna Bridge), many people were killed and their bodies left during the 1971 war. The source does not give the number or identities of the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ (সংখ্যা অজ্ঞাত)",
+        "displayEn": "Many people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371927,
+          "archiveUrl": "https://songramernotebook.com/archives/371927",
+          "evidenceSnippetBn": "বালুয়াকান্দি সাবেক মেঘনা ফেরি ঘাটের (বর্তমানে মেঘনা সেতু) পুব পাশে অনেক মানুষকে হত্যা করে ফেলে রাখা হয়।"
+        }
+      ]
+    },
+    "munshiganj-bhoberchar-killing-field": {
+      "summaryBn": "গজারিয়ার ভবেরচর কলেজ রোড বধ্যভূমিতে ১৯৭১ সালে নিহত ১১ জনের একটি গণকবর রয়েছে। সূত্রে নিহতদের পরিচয় বা হত্যার তারিখ উল্লেখ নেই।",
+      "summaryEn": "The Bhoberchar College Road killing field in Gazaria contains a mass grave of 11 people killed in 1971. The source does not give the victims' identities or the date of the killing.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 11,
+        "max": 11,
+        "displayBn": "১১ জনের গণকবর",
+        "displayEn": "Mass grave of 11 people",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371927,
+          "archiveUrl": "https://songramernotebook.com/archives/371927",
+          "evidenceSnippetBn": "ভবেরচর কলেজ রোড বধ্যভূমিতে ১১ জনের গণকবর রয়েছে।"
+        }
+      ]
+    },
+    "munshiganj-c-b-ghat": {
+      "summaryBn": "ঢাকা-চট্টগ্রাম মহাসড়কে বর্তমান মেঘনা-গোমতী সেতুর পাশে বাউশিয়া ফেরিঘাট (পুরনো সিএন্ডবি ফেরিঘাট) এলাকায় পাকিস্তানি সেনাবাহিনীর দুটি ঘাঁটি ছিল। এই সড়কে যাতায়াতকারী অসংখ্য মানুষকে ধরে এনে হত্যা করে দুটি বড় গর্তে মাটিচাপা দেওয়া হতো; স্বাধীনতার পর গজারিয়ায় এই দুটি বৃহৎ গণকবরের সন্ধান মেলে। স্থানীয় মুক্তিযোদ্ধাদের ভাষ্যমতে এ.কে.এম. নজরুল ইসলাম কিরন এখানে শায়িত।",
+      "summaryEn": "The Pakistan Army kept two camps at the Baushia ferry ghat (the old C&B ferry ghat) on the Dhaka–Chattogram highway, beside the present Meghna–Gomti Bridge. Countless travellers seized on the road were killed there and buried in two large mass graves, which were found in Gazaria after independence. According to local freedom fighters, A.K.M. Nazrul Islam Kiron lies buried here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর গণকবর আবিষ্কৃত)",
+        "displayEn": "1971 (mass graves found after independence)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (দুটি বৃহৎ গণকবর)",
+        "displayEn": "Countless people (two large mass graves)",
+        "perSource": [
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "Countless people buried in two large mass graves",
+            "note": "Cited with Daily Purbodesh (8 April 1972) in a Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "এ.কে. এম নজরুল ইসলাম কিরন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371925,
+          "archiveUrl": "https://songramernotebook.com/archives/371925",
+          "evidenceSnippetBn": "বাউশিয়া ফেরিঘাট বধ্যভূমিটি (পুরনো সিএন্ডবি ফেরিঘাট) ঢাকা চট্টগ্রাম মহাসড়কের বর্তমান মেঘনা-গোমতী সেতুর পাশে। এখানে চিরনিদ্রায় শায়িত আছেন এ.কে. এম নজরুল ইসলাম কিরন বলে জানান মুক্তিযোদ্ধা মো. ইকবাল হোসেন ও মুক্তিযোদ্ধা আবদুল খালেক আলো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371925,
+          "archiveUrl": "https://songramernotebook.com/archives/371925",
+          "evidenceSnippetBn": "স্বাধীনতার পর মুন্সীগঞ্জের গজারিয়ায় দুটি বৃহৎ গণকবরের সন্ধান পাওয়া যায়। এই গণকবর দুটি সিএন্ডবি ফেরিঘাটের ঢাকা-চট্টগ্রাম সড়কের ধারে নৃশংসতার নীরব সাক্ষী হয়ে আছে। এখানে ছিল পাকসেনাদের দুটি ঘাঁটি। তারা এই সড়ক দিয়ে যাতায়াতকারী অসংখ্য মানুষকে ধরে এনে হত্যার পর লাশগুলোকে উপরোক্ত গণকবর দুটিতে মাটিচাপা দিতো।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-04-08",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371925,
+          "archiveUrl": "https://songramernotebook.com/archives/371925",
+          "evidenceSnippetBn": "এই গণকবর দুটি সিএন্ডবি ফেরিঘাটের ঢাকা-চট্টগ্রাম সড়কের ধারে নৃশংসতার নীরব সাক্ষী হয়ে আছে।"
+        }
+      ]
+    },
+    "munshiganj-keoar-killing-field": {
+      "summaryBn": "মুন্সীগঞ্জ সদর উপজেলার কেওয়ার গ্রামের পাশের সাতানিখিল খাল (কেওয়ার খাল) বধ্যভূমিতে স্থানীয় মুক্তিযোদ্ধাদের ভাষ্যমতে ১৪ জন বুদ্ধিজীবীকে হত্যা করে ফেলে রাখা হয় এবং ভয়ে কেউ লাশ সৎকার করতে পারেনি। ১৯৭২ সালের সংবাদপত্রের প্রতিবেদন অনুযায়ী স্বাধীনতার পর খালটির আশেপাশে অসংখ্য নরকঙ্কাল ছড়িয়ে ছিল, যার মধ্যে হরিপদ মজুমদারের কঙ্কাল শনাক্ত করা যায়।",
+      "summaryEn": "At the Satanikhil canal (Keoar canal) killing field beside Keoar village in Munshiganj Sadar, 14 intellectuals were killed and left there according to local freedom fighters, and no one dared to perform their last rites. A 1972 newspaper report states that countless skeletons lay scattered around the canal after the war, among which the remains of Haripada Majumdar were identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১৯৭২-এ নরকঙ্কাল দেখা যায়)",
+        "displayEn": "1971 (skeletons reported in 1972)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১৪ জন বুদ্ধিজীবী (মুক্তিযোদ্ধাদের ভাষ্য); অসংখ্য নরকঙ্কাল (১৯৭২)",
+        "displayEn": "14 intellectuals (per freedom fighters' account); countless skeletons (1972 report)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "14 intellectuals killed",
+            "note": "Account of freedom fighters Md. Iqbal Hossain and Abdul Khaleque Alo"
+          },
+          {
+            "sourceId": "daily-sangbad-1972-02-11",
+            "estimate": "Countless skeletons around the canal",
+            "note": "Also reproduced in Dalilpatra Vol. 8, p. 427"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "হরিপদ মজুমদার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371928,
+          "archiveUrl": "https://songramernotebook.com/archives/371928",
+          "evidenceSnippetBn": "মুন্সীগঞ্জ সদর উপজেলার সাতানিখিল খাল বধ্যভূমি (কেওয়ার খাল বধ্যভূমি) এখানে ১৪ জন বুদ্ধিজীবীকে হত্যা করে ফেলে রাখা হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-11",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371928,
+          "archiveUrl": "https://songramernotebook.com/archives/371928",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধের পর এই খালের আশেপাশে অসংখ্য নরকঙ্কাল ছড়িয়ে থাকতে দেখা যায়। তার মধ্যে হরিপদ মজুমদার নামের একজনের কঙ্কালকে চিহ্নিত করা যায়।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪২৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371928,
+          "archiveUrl": "https://songramernotebook.com/archives/371928",
+          "evidenceSnippetBn": "মুন্সীগঞ্জের কেওয়াড় গ্রামের পাশে খাল রয়েছে। স্বাধীনতা যুদ্ধের পর এই খালের আশেপাশে অসংখ্য নরকঙ্কাল ছড়িয়ে থাকতে দেখা যায়। তার মধ্যে হরিপদ মজুমদার নামের একজনের কঙ্কালকে চিহ্নিত করা যায়।"
+        }
+      ]
+    },
+    "munshiganj-abdullapur-palbari-killing-field": {
+      "summaryBn": "টঙ্গীবাড়ি উপজেলার আব্দুল্লাপুর পালবাড়ি বধ্যভূমিতে অন্তত ১৭ জনকে হত্যা করে পালবাড়ির পুকুরপাড়ে ফেলে রাখা হয়। স্থানীয় উদ্যোগে এখানে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "At the Abdullapur Palbari killing field in Tongibari upazila, at least 17 people were killed and their bodies left on the bank of the Palbari pond. A memorial pillar has been built here through local initiative.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 17,
+        "max": null,
+        "displayBn": "অন্তত ১৭ জন",
+        "displayEn": "At least 17",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial pillar built locally.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371930,
+          "archiveUrl": "https://songramernotebook.com/archives/371930",
+          "evidenceSnippetBn": "মুন্সীগঞ্জের টঙ্গীবাড়ি উপজেলার আব্দুল্লাপুর পালবাড়ি বধ্যভূমিতে অন্তত ১৭ জনকে হত্যা করে পালবাড়ি পুকুরপাড়ে ফেলে রাখা হয়।"
+        }
+      ]
+    },
+    "munshiganj-harganga-college-killing-field": {
+      "summaryBn": "সরকারি হরগঙ্গা কলেজ বধ্যভূমিতে মুক্তিযুদ্ধকালে অগণিত মুক্তিকামী মানুষকে হত্যা করে লাশ একটি গর্তে ফেলে রাখা হতো। এখানে সরকারিভাবে একটি স্মৃতিস্তম্ভ নির্মাণ শুরু হলেও তা অসম্পূর্ণ রয়ে গেছে।",
+      "summaryEn": "At the Government Harganga College killing field, countless pro-liberation people were killed in 1971 and their bodies dumped in a pit. A government memorial pillar was begun here but remains unfinished.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অগণিত মুক্তিকামী মানুষ",
+        "displayEn": "Countless pro-liberation people",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Government memorial pillar built but left incomplete.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371929,
+          "archiveUrl": "https://songramernotebook.com/archives/371929",
+          "evidenceSnippetBn": "সরকারি হরগঙ্গা কলেজ বধ্যভূমিতে অগণিত মুক্তিকামী মানুষকে হত্যা করা হয়। একটি গর্তের ভেতরে ফেলে রাখা হত তাঁদের লাশগুলো।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371930,
+          "archiveUrl": "https://songramernotebook.com/archives/371930",
+          "evidenceSnippetBn": "সরকারি হরগঙ্গা কলেজ বধ্যভূমিটিতে সরকারিভাবে একটি অসম্পূর্ণ স্তম্ভ নির্মাণ করা হয়েছে।"
+        }
+      ]
+    },
+    "munshiganj-panchghariyakandi-khal-killing-field": {
+      "summaryBn": "হরগঙ্গা কলেজের পাশেই পাঁচঘরিয়াকান্দি খাল বধ্যভূমি অবস্থিত। মুক্তিযুদ্ধকালে বহু বাঙালিকে হত্যা করে এই খালে ফেলে রাখা হয়েছিল; নিহতদের সংখ্যা বা পরিচয় সূত্রে উল্লেখ নেই।",
+      "summaryEn": "The Panchghariyakandi canal killing field lies right beside Harganga College. Many Bengalis were killed and left in this canal in 1971; the source gives neither their number nor their names.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু বাঙালি",
+        "displayEn": "Many Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371935,
+          "archiveUrl": "https://songramernotebook.com/archives/371935",
+          "evidenceSnippetBn": "হরগঙ্গা কলেজের পাশেই পাঁচঘরিয়াকান্দি খাল বধ্যভূমি। এই খালেই হত্যা করে ফেলে রাখা হয় বহু বাঙালিকে।"
+        }
+      ]
+    },
+    "munshiganj-high-school-hostel-mass-grave": {
+      "summaryBn": "পাকিস্তানি সেনাবাহিনী ও তাদের দোসররা মুন্সিগঞ্জ উচ্চ বিদ্যালয়ে ক্যাম্প স্থাপন করে এবং বিদ্যালয়ের ছাত্রাবাসে বহু মানুষকে নির্যাতনের পর হত্যা করে। যুদ্ধের শেষ দিকে মুন্সিগঞ্জের বিভিন্ন এলাকা থেকে নিরপরাধ মানুষ ধরে এনে হত্যা করে ছাত্রাবাসের কক্ষের বড় গর্তগুলোতে মাটিচাপা দেওয়া হতো; স্বাধীনতার পরপরই এসব কবরে বহু লাশ দেখা যায়।",
+      "summaryEn": "The Pakistan Army and its collaborators set up a camp at Munshiganj High School and tortured and killed many people in the school hostel. Towards the end of the war, innocent people seized from across Munshiganj were brought here, killed and buried in large pits inside the hostel rooms; many bodies were seen in these graves soon after independence.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পরপর গণকবর দেখা যায়)",
+        "displayEn": "1971 (graves seen soon after independence)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ",
+        "displayEn": "Many people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485422,
+          "archiveUrl": "https://songramernotebook.com/archives/485422",
+          "evidenceSnippetBn": "মুন্সিগঞ্জ উচ্চ বিদ্যালয়ে পাকবাহিনী ও তার দোসররা ক্যাম্প স্থাপন করে। এই বিদ্যালয়ের ছাত্রাবাসে বহু মানুষকে নির্যাতন করে হত্যা করা হয়। এর কক্ষগুলোতে বড় বড় কবর ছিল। স্বাধীনতার পরপরই এই কবরগুলোতে বহু মানুষের লাশ দেখা যায়।"
+        }
+      ]
+    }
+  }
+}
