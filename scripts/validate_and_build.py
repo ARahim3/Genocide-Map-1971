@@ -78,7 +78,8 @@ def sync_detail_metadata(sites_doc: dict[str, Any], details_by_id: dict[str, dic
                 s["casualtiesDisplayBn"] = cas["displayBn"]
             if cas.get("displayEn"):
                 s["casualtiesDisplayEn"] = cas["displayEn"]
-            if cas.get("min") is not None and s.get("casualties") is None:
+            if cas.get("min") is not None:
+                # A cited minimum always wins over an unsourced legacy figure.
                 s["casualties"] = cas["min"]
         else:
             s["hasDetails"] = False
