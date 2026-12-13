@@ -701,6 +701,25 @@
       "titleBn": "দৈনিক সংবাদ (১৫ ফেব্রুয়ারি ১৯৭২)",
       "year": 1972,
       "type": "newspaper"
+    },
+    "regional-history-bd-vol2": {
+      "title": "Regional History of Bangladesh Liberation War (Vol. 2)",
+      "titleBn": "মুক্তিযুদ্ধের আঞ্চলিক ইতিহাস (দ্বিতীয় খণ্ড)",
+      "editor": "Abu Mohammad Delwar Hossain",
+      "editorBn": "আবু মোহাম্মদ দেলোয়ার হোসেন",
+      "volume": "2",
+      "type": "book"
+    },
+    "daily-sangbad-1999-11-13": {
+      "title": "Daily Sangbad (13 November 1999)",
+      "titleBn": "দৈনিক সংবাদ (১৩ নভেম্বর ১৯৯৯)",
+      "type": "newspaper"
+    },
+    "daily-sangbad-1993-05-21": {
+      "title": "Daily Sangbad (21 May 1993)",
+      "titleBn": "দৈনিক সংবাদ (২১ মে ১৯৯৩)",
+      "year": 1993,
+      "type": "newspaper"
     }
   }
 }

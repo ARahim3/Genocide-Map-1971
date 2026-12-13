@@ -1,0 +1,2001 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.007.003",
+    "district": "Kurigram",
+    "districtBn": "কুড়িগ্রাম",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "kurigram-co-office-killing-field": {
+      "summaryBn": "১৯৭১ সালে ভুরুঙ্গামারী সিও অফিস প্রাঙ্গণে পাকিস্তানি বাহিনীর প্রধান ক্যাম্প ছিল। পাকসেনা ও রাজাকাররা মুক্তিযোদ্ধা ও সাধারণ যুবকদের ধরে এনে ক্যাম্পের বাংকারে নির্যাতনের পর গুলি করে হত্যা করত এবং শতাধিক নারী-পুরুষকে এখানে কবর দেওয়া হয়; মূল ভবনের দোতলায় ও সার্কেল অফিসারের বাসভবনে নারীদের আটকে রেখে নির্যাতন করা হতো। স্বাধীনতার পর গণকবরে প্রায় ১০০ জনের হাড় ও খুলি এবং অফিসের ড্রেনে ১৫টি কংকাল পাওয়া যায়; দোতলা থেকে ২০-৩০ জন বন্দি নারীকে উদ্ধার করা হয়।",
+      "summaryEn": "In 1971 the Circle Officer's office compound at Bhurungamari was the main Pakistani army camp. Troops and Razakars brought in freedom fighters and young men, tortured them in bunkers and shot them; more than a hundred men and women were buried here, while women were held and abused on the upper floor of the main building and in the CO's residence. After liberation the bones and skulls of about 100 people were found in the grave and 15 skeletons in the office drain, and 20–30 detained women were rescued from the upper floor.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক (প্রায় ১০০ জনের হাড় ও খুলি; ড্রেনে আরও ১৫টি কংকাল)",
+        "displayEn": "100+ (remains of about 100 found; 15 more skeletons in the drain)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "100+ buried; ~100 sets of remains plus 15 skeletons in the drain",
+            "note": "Entry by S. M. Harun-ar-Rashid Lal"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "20–30 women rescued",
+            "note": "Hundreds of women abused; 20/30 detained women rescued from the upper floor (via Liberation War Museum compilation)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators (Jamaat leader Haji Komoruddin, Maulana Abdul Latif, Khoka Dalal and others); Razakar commander Abdur Bari"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "এস এম হারুন অর রশীদ লাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501839,
+          "archiveUrl": "https://songramernotebook.com/archives/501839",
+          "evidenceSnippetBn": "ভুরুঙ্গামারী সিও অফিস গণকবর (ভুরুঙ্গামারী, কুড়িগ্রাম) উপজেলা সদরের পশ্চিমে বাঘভাণ্ডারমুখী রাস্তার দক্ষিণ দিকে প্রায় ৩ একর জমির ওপর অবস্থিত। ভুরুঙ্গামারী সার্কেল অফিসার (ডেভেলপমেন্ট)-এর কার্যালয় প্রাঙ্গণে এর স্থান। এখানে পাকবাহিনী ও রাজাকাররা মুক্তিযোদ্ধা ও সাধারণ যুবকদের ধরে এনে বাংকারে অমানবিক নির্যাতন শেষে গুলি করে হত্যা করত। এ গণকবরে শতাধিক নারী-পুরুষকে কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370331,
+          "archiveUrl": "https://songramernotebook.com/archives/370331",
+          "evidenceSnippetBn": "ভুরুঙ্গামারী সিও অফিসের (বর্তমান থানা পরিষদ কার্যালয়) দোতলা থেকে ধর্ষিত ও বন্দি ২০/৩০ জন নারীকে উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370331,
+          "archiveUrl": "https://songramernotebook.com/archives/370331",
+          "evidenceSnippetBn": "শত শত নারী পাক হানাদার বাহিনীর হাতে নির্যাতিত ও ধর্ষিত হয়েছেন।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "১৯৬–১৯৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370331,
+          "archiveUrl": "https://songramernotebook.com/archives/370331",
+          "evidenceSnippetBn": "ভুরুঙ্গামারী সিও অফিসের (বর্তমান থানা পরিষদ কার্যালয়) দোতলা থেকে ধর্ষিত ও বন্দি ২০/৩০ জন নারীকে উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "সিও অফিস গণহত্যা\nভূরুঙ্গামারী সদর\nভূরুঙ্গামারী, ‍কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-bhurungamari-bimal-member-bari-mass-grave": {
+      "summaryBn": "ভুরুঙ্গামারীর দেবপাড়ায় বিমল চন্দ্র দেব মেম্বারের বাড়ির সামনের চৌমোহনীতে বটগাছের নিচে পাকিস্তানি সৈন্যরা ব্রাশফায়ারে ৭ জন সাধারণ মানুষকে হত্যা করে। স্বাধীনতার ৭ মাস পর তাঁদের খুলি ও হাড়গোড় একত্র করে গণকবরে দাফন করা হয়। পাকবাহিনী ও স্থানীয় রাজাকাররা এলাকায় লুটপাট চালায় এবং ৯টি ঘর পুড়িয়ে দেয়।",
+      "summaryEn": "At the crossroads in front of Bimal Chandra Deb Member's house in Debpara, Bhurungamari, Pakistani soldiers killed seven civilians with automatic fire under a banyan tree. Seven months after liberation their skulls and bones were gathered and buried in a mass grave. The army and local Razakars also looted homes in the area and burned nine houses.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার ৭ মাস পর দেহাবশেষ গণকবরে দাফন)",
+        "displayEn": "1971 (remains buried in a mass grave seven months after liberation)"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন",
+        "displayEn": "7",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "7 named civilians",
+            "note": "Entry by S. M. Harun-ar-Rashid Lal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "EPCAF / Militia",
+        "Local collaborators (Bhurungamari College principal Haji Komoruddin, Haji Efaz Uddin, Maulana Abdul Latif, Haji Basir Uddin; Razakar Mojibar Rahman)"
+      ],
+      "namedMartyrs": [
+        "মোহাম্মদ নওশের আলী দেওয়ানী",
+        "মোহাম্মদ ধনী পোদ্দার ওরফে আব্দুস সামাদ",
+        "মোহাম্মদ আব্দুল হক চাষী",
+        "মোহাম্মদ নছর উদ্দিন দেওয়ানী",
+        "মোহাম্মদ আব্দুর রহিম",
+        "মোহাম্মদ রহিমুদ্দিন পোদ্দার",
+        "মোহাম্মদ ময়েজ উদ্দিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "এস এম হারুন অর রশীদ লাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501841,
+          "archiveUrl": "https://songramernotebook.com/archives/501841",
+          "evidenceSnippetBn": "বিমল চন্দ্র দেব মেম্বারের বাড়ির সম্মুখস্থ চৌমোহনীর কাছে বটগাছের নিচে ৭ জন সাধারণ মানুষকে পাকিস্তানি হানাদার সৈন্যরা ব্রাশ ফায়ারে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "বিমল মেম্বারের বাড়ির নিকটের গণকবর\nদেওয়ানের খামার\nভূরুঙ্গামারী, ‍কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-bhurungamari-bus-stand-mass-grave": {
+      "summaryBn": "ভুরুঙ্গামারী বাস স্ট্যান্ড এলাকায় জুন থেকে নভেম্বরের মধ্যে পাকসেনারা বিভিন্ন স্থান থেকে মানুষ ধরে এনে হত্যা করে লাশ ফেলে রাখত, যার অনেকগুলো পশুপাখি খেয়ে ফেলে। স্বাধীনতার পর এই গণকবরে ২৫-৩০ জনের দেহাবশেষ, খুলি ও হাড় পাওয়া যায়।",
+      "summaryEn": "Between June and November, Pakistani troops killed people seized from various places and dumped the bodies at the Bhurungamari bus stand, where many were left to scavengers. After liberation the remains of 25–30 people, including skulls and bones, were found in this mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "জুন–নভেম্বর ১৯৭১",
+        "displayEn": "June–November 1971"
+      },
+      "casualties": {
+        "min": 25,
+        "max": 30,
+        "displayBn": "২৫-৩০ জনের দেহাবশেষ",
+        "displayEn": "Remains of 25–30 people",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "25–30 sets of remains",
+            "note": "Entry by S. M. Harun-ar-Rashid Lal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators (Jamaat leader Haji Komoruddin, Maulana Abdul Latif, Sona Khalifa, Khoka Dalal)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "এস এম হারুন অর রশীদ লাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501842,
+          "archiveUrl": "https://songramernotebook.com/archives/501842",
+          "evidenceSnippetBn": "জুন থেকে নভেম্বরের মধ্যে নিহত অনেককে এ গণকবরে মাটিচাপা দেয়া হয়। স্বাধীনতার পর এ গণকবরে ২৫-৩০ জন মানুষের দেহবাশেষ পাওয়া যায়।"
+        }
+      ]
+    },
+    "kurigram-bhurungamari-pilot-school-mass-grave": {
+      "summaryBn": "২৮ মে থেকে ১৪ নভেম্বর ১৯৭১ পর্যন্ত ভুরুঙ্গামারী দখলে রেখে পাকবাহিনী ও তাদের সহযোগীরা আশপাশ থেকে নারী-পুরুষ ধরে এনে নির্যাতনের পর হত্যা করে পাইলট স্কুলের গণকবরে পুঁতে রাখত; এখানে কয়েকশ মানুষকে কবর দেওয়া হয়। বীর মুক্তিযোদ্ধা মো. আব্দুল আজিজকে ট্রাকের পেছনে বেঁধে প্রায় ৩০ কিলোমিটার টেনে এনে কয়েকদিন নির্যাতনের পর এখানে হত্যা করা হয়; আব্দুস সামাদসহ আরও ৭ জনকেও এখানে হত্যা করা হয়। স্বাধীনতার পর এখানে কয়েকশ মানুষের খুলি ও হাড় পাওয়া যায়।",
+      "summaryEn": "While occupying Bhurungamari from 28 May to 14 November 1971, the Pakistani army and its collaborators brought men and women from near and far, tortured and killed them and buried them in the Pilot School mass grave, where several hundred people were interred. Freedom fighter Md. Abdul Aziz was dragged about 30 km behind a truck, tortured for days and shot here; Abdus Samad and six others were also killed here. The skulls and bones of several hundred people were found after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৮ মে – ১৪ নভেম্বর ১৯৭১",
+        "displayEn": "28 May – 14 November 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকশ",
+        "displayEn": "Several hundred",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "several hundred buried; skulls and bones of several hundred found",
+            "note": "Entry by S. M. Harun-ar-Rashid Lal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Al-Shams",
+        "EPCAF / Militia",
+        "Local collaborators (Jamaat leader Haji Komoruddin, Haji Basir Uddin)"
+      ],
+      "namedMartyrs": [
+        "মো. আব্দুল আজিজ",
+        "আব্দুস সামাদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "এস এম হারুন অর রশীদ লাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501843,
+          "archiveUrl": "https://songramernotebook.com/archives/501843",
+          "evidenceSnippetBn": "সিও অফিস থেকে অর্ধকিলোমিটার দূরে ভুরুঙ্গামারী হাটের উত্তর-পূর্ব দিকে প্রায় ২ একর জমিতে এ গণকবর অবস্থিত। মুক্তিযুদ্ধের সময় এখানে কয়েকশ মানুষকে কবর দেয়া হয়।"
+        }
+      ]
+    },
+    "kurigram-bhurungamari-college-mor-mass-grave": {
+      "summaryBn": "ভুরুঙ্গামারী কলেজের পুকুর ও অফিস ভবনের পেছনে পাকবাহিনী ও স্থানীয় দালাল-রাজাকারদের জল্লাদখানা ও গণকবর ছিল, যেখানে বিভিন্ন স্থান থেকে আনা নারী-পুরুষকে নির্যাতনের পর হত্যা করা হতো। সেপ্টেম্বর-অক্টোবরে ছিট পাইকেরছড়া থেকে আটক ১৫-১৬ জনকে কলেজে আটকে রেখে সন্ধ্যার আগে গুলি করে হত্যা করে লাশ পুকুরে ফেলা হয়; তমিজ উদ্দিন গুলিবিদ্ধ অবস্থায় পালিয়ে বাঁচেন। স্বাধীনতার পর এখানে ৩০টির বেশি খুলি পাওয়া যায় এবং ১৪ নভেম্বর মুক্তিযোদ্ধারা এখান থেকে ২০ জন নারীকে উদ্ধার করেন।",
+      "summaryEn": "Behind the pond and office building of Bhurungamari College the Pakistani army and local collaborators ran an execution ground and mass grave where men and women brought from many places were tortured and killed. In September–October, 15–16 people seized at Chhit Paikerchhara were held at the college all day and shot before dusk, their bodies thrown into the pond; Tomiz Uddin escaped badly wounded. More than 30 skulls were found after liberation, and freedom fighters rescued 20 women here on 14 November.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (ছিট পাইকেরছড়ার হত্যাকাণ্ড সেপ্টেম্বর-অক্টোবর)",
+        "displayEn": "1971 (Chhit Paikerchhara killing in September–October)"
+      },
+      "casualties": {
+        "min": 30,
+        "max": null,
+        "displayBn": "৩০টির বেশি খুলি পাওয়া যায়",
+        "displayEn": "30+ skulls found",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "30+ skulls; 15–16 shot in one incident",
+            "note": "Entry by S. M. Harun-ar-Rashid Lal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Peace Committee (thana Peace Committee president and college principal Haji Komoruddin)",
+        "Local collaborators (Chairman Jalal Uddin, Haji Bashir Uddin and others)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "এস এম হারুন অর রশীদ লাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501844,
+          "archiveUrl": "https://songramernotebook.com/archives/501844",
+          "evidenceSnippetBn": "কলেজের পুকুর ও অফিস বিল্ডিংয়ের পেছনে (বর্তমানে বাসভবন) গণকবর ও জল্লাদখানা ছিল। এখানে প্রায়ই মানুষ জবাই করা হতো। স্বাধীনতার পর এ গণকবরে ৩০টির বেশি মাথার খুলি পাওয়া যায়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "ভূরুঙ্গামারী কলেজ গণহত্যা\nভূরুঙ্গামারী সদর\nভূরুঙ্গামারী, ‍কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-bhurungamari-aftab-mollar-bari-mass-grave": {
+      "summaryBn": "ভুরুঙ্গামারী দখলের পর পাকসেনারা থানার বিভিন্ন এলাকা থেকে মুক্তিযুদ্ধের পক্ষের নারী-পুরুষদের ধরে এনে নির্যাতনের পর হত্যা করে আফতাব মোল্লার বাড়ির গণকবরে ফেলে রাখত। স্বাধীনতার পর এখানে অন্তত ৩০ জনের হাড়গোড় পাওয়া যায়; নিহতদের পরিচয় জানা যায়নি।",
+      "summaryEn": "After occupying Bhurungamari, Pakistani troops seized pro-liberation men and women across the thana, tortured and killed them and dumped many bodies at the Aftab Mollar Bari mass grave. The remains of at least 30 people were found here after liberation; the victims could not be identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 30,
+        "max": null,
+        "displayBn": "অন্তত ৩০ জনের হাড়গোড়",
+        "displayEn": "Remains of at least 30 people",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "at least 30",
+            "note": "Entry by S. M. Harun-ar-Rashid Lal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators (local Jamaat leaders)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "এস এম হারুন অর রশীদ লাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501815,
+          "archiveUrl": "https://songramernotebook.com/archives/501815",
+          "evidenceSnippetBn": "স্বাধীনতার পর এ গণকবরে অন্তত ৩০ জন মানুষের হাড়গোড় পাওয়া যায়।"
+        }
+      ]
+    },
+    "kurigram-dewaner-khamar-mass-grave": {
+      "summaryBn": "২৮ মে থেকে ১৪ নভেম্বর ১৯৭১-এর মধ্যে পাকবাহিনী ও তাদের দোসররা ভুরুঙ্গামারীতে যাদের হত্যা করে, তাদের অনেককে দেওয়ানের খামার গণকবরে সমাহিত করা হয়। ধরলা নদীর প্রতিরোধ ভেঙে পড়ার পর পাকবাহিনী এখানে নির্বিচারে গুলি চালিয়ে বহু মানুষকে হত্যা করে, আর প্রতি মাসে অন্তত ১০-১২ জনকে হত্যা করে এখানে ফেলা হতো। স্বাধীনতার পর এখানে অন্তত ১৫০ জনের হাড়গোড় পাওয়া যায়।",
+      "summaryEn": "Many of those killed in Bhurungamari by the Pakistani army and its collaborators between 28 May and 14 November 1971 were buried at the Dewaner Khamar mass grave. After the freedom fighters' Dharla river blockade collapsed, troops fired indiscriminately here, and at least 10–12 people a month were killed and dumped at the site. The remains of at least 150 people were found after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৮ মে – ১৪ নভেম্বর ১৯৭১",
+        "displayEn": "28 May – 14 November 1971"
+      },
+      "casualties": {
+        "min": 150,
+        "max": null,
+        "displayBn": "অন্তত ১৫০ জনের হাড়গোড়",
+        "displayEn": "Remains of at least 150 people",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "at least 150",
+            "note": "Entry by S. M. Harun-ar-Rashid Lal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators (Jamaat leader Haji Komoruddin, Muslim League leader Ahammad Hossain Mia, Joynuddin Master, Haji Jabbar Ali, Maulana Abdul Aziz, Dr. Abdul Jabbar, Khoka Dalal)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "এস এম হারুন অর রশীদ লাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499886,
+          "archiveUrl": "https://songramernotebook.com/archives/499886",
+          "evidenceSnippetBn": "স্বাধীনতার পর এ গণকবরে অন্তত ১৫০ জন মানুষের হাড়গোড় পাওয়া যায়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "দেওয়ানের খামার গণহত্যা\nভূরুঙ্গামারী সদর\nভূরুঙ্গামারী, ‍কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-kurigram-jail": {
+      "summaryBn": "৭ এপ্রিল ১৯৭১ পাকবাহিনী প্রথমবার কুড়িগ্রাম শহরে ঢুকে জেলখানার ইনচার্জ ও সিপাহিদের সার্কিট হাউজের পেছনের সিএন্ডবি রেস্ট হাউজের পাশের সড়কে লাইনে দাঁড় করিয়ে গুলি করে; জেল ইনচার্জ শেখ হেদায়েতুল্লাহসহ কয়েকজন কারারক্ষী নিহত হন এবং আব্দুল জলিল আহত হয়ে বেঁচে যান। সেই রাতে স্থানীয়রা লাশগুলো জেলখানার পূর্ব দিকের ফাঁকা জমিতে দাফন করেন; এটিকে কুড়িগ্রামে পাকবাহিনীর প্রথম হামলা বলা হয়। পরে পাকবাহিনী স্থায়ী ঘাঁটি গাড়লে জেলখানা তাদের কসাইখানায় পরিণত হয়—বহু বাঙালিকে আটক ও নির্যাতনের পর হত্যা করে জেলখানা ও এর উত্তর দিকের সরকারি জমিতে মাটিচাপা দেওয়া হতো, এর মধ্যে মুক্তিযোদ্ধা ডোমাস চন্দ্রও ছিলেন। উত্তর দিকের গণকবরটি বেষ্টনী দিয়ে ঘিরে পাশে একটি স্মৃতিস্তম্ভ নির্মাণ করা হয়েছে।",
+      "summaryEn": "On 7 April 1971, entering Kurigram town for the first time, Pakistani troops lined up the jail's officer-in-charge and guards on the road by the C&B rest house behind the circuit house and opened fire; jail in-charge Sheikh Hedayetullah and several guards were killed, while guard Abdul Jalil survived wounded. That night local people buried the bodies on open ground east of the jail; the killing is described as the army's first attack on Kurigram. Once the army settled in the town the jail became a slaughterhouse: many Bengalis were detained, tortured, killed and buried in and north of the jail grounds, among them freedom fighter Domas Chandra. The northern mass grave has since been fenced and a memorial built beside it.",
+      "date": {
+        "iso": "1971-04-07",
+        "displayBn": "৭ এপ্রিল ১৯৭১ (জেলকর্মী হত্যা); পরবর্তী মাসগুলোতে আরও হত্যাকাণ্ড",
+        "displayEn": "7 April 1971 (killing of jail staff); further killings in later months"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "৭ এপ্রিল জেল ইনচার্জসহ ৫-৬ জন জেলকর্মী; পরে আরও বহু বাঙালি",
+        "displayEn": "5–6 jail staff on 7 April, including the jail in-charge; many more Bengalis later",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "jail in-charge + 4 guards named on 7 April; 'many' killed later",
+            "note": "Entry by S. M. Abraham Lincoln"
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "jail in-charge + 5 guards named on 7 April",
+            "note": "Adds guard Fakhruddin to the list; a handcuffed skeleton was later found in a cell"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5 killed, 1 survived",
+            "note": "Post #370323 (no source given): jail in-charge died that night, four guards on the spot; local accounts"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators (butcher Niamat)"
+      ],
+      "namedMartyrs": [
+        "শেখ হেদায়েত উল্যাহ",
+        "লাল মোহাম্মদ",
+        "আনছার আলী",
+        "সাজ্জাদ হোসেন",
+        "জহির উদ্দিন",
+        "ফখরুদ্দিন",
+        "ডোমাস চন্দ্র",
+        "আব্দুল করিম"
+      ],
+      "memorialStatus": "Mass grave fenced; memorial built beside it (per Gyankosh vol. 2)",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "এস এম আব্রাহাম লিংকন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498172,
+          "archiveUrl": "https://songramernotebook.com/archives/498172",
+          "evidenceSnippetBn": "৭ই এপ্রিল কুড়িগ্রাম শহরে অনুপ্রবেশ করে তারা জেলখানার সিপাহিদের সার্কিট হাউজের পেছনের সিএন্ডবি রেস্ট হাউজে ধরে নিয়ে আসে এবং পাশের সড়কে তাদের লাইনে দাঁড় করিয়ে ব্রাশ ফায়ারে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488441,
+          "archiveUrl": "https://songramernotebook.com/archives/488441",
+          "evidenceSnippetBn": "এতে শহিদ হন জেল ইনচার্জ হেদায়েতুল্লাহ, সিপাহি জহির উদ্দিন, সিপাহি লাল মোহাম্মদ, সিপাহি আনসার আলী, সিপাহি সাজ্জাদ হোসেন ও সিপাহি ফখরুদ্দিন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370323,
+          "archiveUrl": "https://songramernotebook.com/archives/370323",
+          "evidenceSnippetBn": "গুলিতে গুরুত্বর আহত কারাগার ইনচার্জ শেখ হেদায়েত উল্যাহ রাত ১১টার দিকে মারা যান। গুলিবিদ্ধ কারারক্ষী আব্দুল জলিল ভাগ্যক্রমে বেঁচে যান। পাকবাহিনী রংপুর ফিরে যাওয়ার পর রাতে স্থানীয় অধিবাসী হারুন অর রশীদ লাল, মতিউল ইসলাম চৌধুরী নয়া ও রজব আলীসহ কয়েকজন ৫টি লাশ উদ্ধার করে কারাগারের পাশে একটি বড় গর্ত খুড়ে কাফন ছাড়াই দাফন করেন।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "জেলখানা গণহত্যা ও গণকবর\nনতুন শহর কুড়িগ্রাম\nকুড়িগ্রাম সদর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-circuit-house-killing-field": {
+      "summaryBn": "৭ এপ্রিল ১৯৭১ কুড়িগ্রাম শহরে ঢুকে পাকসেনারা বর্তমান সার্কিট হাউজের সামনে গুলি চালিয়ে পাঁচজন কারারক্ষীকে হত্যা করে। ১৪ এপ্রিল শহরে স্থায়ী ঘাঁটি গাড়ার পর তারা সার্কিট হাউজকে হত্যা ও নির্যাতন কেন্দ্র হিসেবে ব্যবহার করে; মজিবর মুহুরি ও লালু মণ্ডলসহ অনেককে এখানে নির্যাতন করা হয় এবং পলাশবাড়ি থেকে ধরে আনা ১৪-১৫ জনকে নির্যাতনের পর হত্যা করা হয়।",
+      "summaryEn": "Entering Kurigram on 7 April 1971, Pakistani troops opened fire in front of the present circuit house and killed five jail guards. After establishing a permanent base in the town on 14 April they used the circuit house as a killing and torture centre: Mojibar Muhuri, Lalu Mondal and many others were tortured here, and 14–15 people seized from Palashbari were tortured and killed.",
+      "date": {
+        "iso": "1971-04-07",
+        "displayBn": "৭ এপ্রিল ১৯৭১ (কারারক্ষী হত্যা); ১৪ এপ্রিল থেকে নির্যাতন কেন্দ্র",
+        "displayEn": "7 April 1971 (jail guards shot); torture centre from 14 April"
+      },
+      "casualties": {
+        "min": 14,
+        "max": 15,
+        "displayBn": "পলাশবাড়ি থেকে আনা ১৪-১৫ জন (এছাড়া ৭ এপ্রিল সামনে ৫ কারারক্ষী নিহত)",
+        "displayEn": "14–15 brought from Palashbari (plus 5 jail guards shot in front on 7 April)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "14–15 from Palashbari; 5 jail guards on 7 April",
+            "note": "Entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "14–15 from Palashbari",
+            "note": "Via Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মজিবর মহুরি",
+        "লালু মণ্ডল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484386,
+          "archiveUrl": "https://songramernotebook.com/archives/484386",
+          "evidenceSnippetBn": "হত্যাযজ্ঞ চালিয়ে তারা সেদিনের মতো চলে গেল পুনরায় ১৪ এপ্রিল কুড়িগ্রাম শহরে প্রবেশ করে স্থায়ীভাবে ঘাঁটি গেড়ে বসে। তারা সার্কটি হাউসকে হত্যা ও নির্যাতন কেন্দ্র হিসেবে ব্যবহার করে। মহিবর মুহুরি ও লালু মন্ডলসহ আরও অনেককে এখানে ধরে এন নির্যাতন করা হয়। এ ছাড়া পলাশবাড়ি থেকে ১৪-১৫ জনকে ধরে এনে নির্যাতন শেষে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১০–৪১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370324,
+          "archiveUrl": "https://songramernotebook.com/archives/370324",
+          "evidenceSnippetBn": "তারা সার্কটি হাউজকে হত্যা ও নির্যাতন কেন্দ্র হিসাবে ব্যবহার করত। মজিবর মহুরি ও লালু মণ্ডলসহ আরও অনেককে ধরে এনে নির্যাতন করা হয়। এছাড়া পলাশবাড়ি থেকে ১৪/১৫জনকে ধরে এনে নির্যাতন শেষে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370324,
+          "archiveUrl": "https://songramernotebook.com/archives/370324",
+          "evidenceSnippetBn": "তারা সার্কটি হাউজকে হত্যা ও নির্যাতন কেন্দ্র হিসাবে ব্যবহার করত। মজিবর মহুরি ও লালু মণ্ডলসহ আরও অনেককে ধরে এনে নির্যাতন করা হয়। এছাড়া পলাশবাড়ি থেকে ১৪/১৫জনকে ধরে এনে নির্যাতন শেষে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "kurigram-palashbari-massacre": {
+      "summaryBn": "কুড়িগ্রাম শহর দখলের পর পাকসেনারা পলাশবাড়ি গ্রামের এক প্রান্তে অবস্থান গড়ে তোলে এবং গ্রামবাসীদের জোর করে ধরে নিয়ে সারাদিন বিনা পারিশ্রমিকে বাংকার খোঁড়ায়। সন্ধ্যায় তাদের দিয়েই একটি বড় গর্ত খুঁড়িয়ে সবাইকে সেই গর্তে নামিয়ে গুলি করে হত্যা করা হয়; নিহত ১১ জনের ১০ জনই পলাশবাড়ির। গ্রামের আরও কয়েকজনকে পথে, ধরলার তীরে ও শহরের হরিকেশের সেতুতে গুলি করে হত্যা করা হয় এবং বহু নারী নির্যাতনের শিকার হন।",
+      "summaryEn": "After taking Kurigram town, Pakistani troops set up a position at one end of Palashbari village and forced villagers to dig bunkers all day without pay. At dusk they made them dig a large pit, ordered them into it and shot them; ten of the eleven killed were from Palashbari. Other villagers were shot on the road, on the Dharla bank and at the Harikesh bridge in town, and many women were raped.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (কুড়িগ্রাম শহর দখলের পর)",
+        "displayEn": "1971 (after the fall of Kurigram town)"
+      },
+      "casualties": {
+        "min": 11,
+        "max": null,
+        "displayBn": "গর্তে ১১ জন (১০ জন পলাশবাড়ির); আরও কয়েকজন অন্যত্র",
+        "displayEn": "11 in the pit (10 from Palashbari); others killed elsewhere",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "11 shot in the pit",
+            "note": "Entry by Tajul Mohammad"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "14–15 Palashbari residents killed at the circuit house",
+            "note": "Separate figure via Liberation War Museum compilation #370324"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "নজমউদ্দিন",
+        "সামাদ আলী",
+        "আকবর আলী",
+        "আবুল কাশেম",
+        "সাইফুদ্দিন",
+        "আবদুল হাকিম",
+        "নিজামউদ্দিন",
+        "ছিপত",
+        "আবু মিয়া"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তাজুল মোহাম্মদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484945,
+          "archiveUrl": "https://songramernotebook.com/archives/484945",
+          "evidenceSnippetBn": "নীরব-নিথর হয়ে গেল পলাশবাড়ি এলাকার এই অসহায় মানুষগুলোর দেহ। ১১ জন শহীদের ১০ জনই ছিলেন পলাশবাড়ির।"
+        }
+      ]
+    },
+    "kurigram-byaparipara-killing-field": {
+      "summaryBn": "কুড়িগ্রাম জেলখানার পশ্চিমে ব্যাপারীপাড়ায় রেললাইনের পূর্ব পাশের একটি বড় বাঁশঝাড় ও তার ভেতরের ড্রেনে পাকসেনারা জেলখানা, সিএন্ডবি রেস্ট হাউজ ও নতুন রেলস্টেশনের ক্যাম্পে ধরে আনা রেলযাত্রী ও নিরীহ বাঙালিদের হত্যার পর লাশ ফেলে দিত বা মাটিচাপা দিত। কুড়িগ্রাম কোর্টের মোহরার মজিবর রহমানসহ বহু নারী-পুরুষকে এখানে মাটিচাপা দেওয়া হয়। স্বাধীনতার পর এখানে অনেক মানুষের হাড়গোড়, শাড়ির টুকরো ও চুড়ি পাওয়া যায়।",
+      "summaryEn": "In a large bamboo grove and its drain east of the railway at Byaparipara, west of Kurigram Jail, Pakistani troops dumped or buried train passengers and other civilians killed at their camps in the jail, the C&B rest house and the new railway station. Court clerk Mojibar Rahman and many other men and women were buried here. After liberation many human bones, pieces of saris and bangles were found.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু (অসংখ্য হাড়গোড় পাওয়া যায়)",
+        "displayEn": "Many (numerous remains found)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "many",
+            "note": "Entry by S. M. Abraham Lincoln"
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "many men and women",
+            "note": "Remains with sari fragments and bangles found"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "মজিবর রহমান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "এস এম আব্রাহাম লিংকন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501718,
+          "archiveUrl": "https://songramernotebook.com/archives/501718",
+          "evidenceSnippetBn": "পাকসেনারা রেলযাত্রী কিংবা বিভিন্ন ক্যাম্পে ধরে নিয়ে আসা অনেক নিরীহ বাঙালিকে হত্যার পর এই বাঁশঝাড়ের ড্রেনে ফেলে দিত। কাউকে-কাউকে বাঁশঝাড়ে মাটিচাপা দিত। কুড়িগ্রাম কোর্টের মজিবর মহুরীসহ অনেককেই এখানে মাটিচাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488462,
+          "archiveUrl": "https://songramernotebook.com/archives/488462",
+          "evidenceSnippetBn": "কুড়িগ্রাম কোর্টের বিশিষ্ট মোহরার শহিদ মজিবর রহমানসহ অনেক নারী ও পুরুষের লাশ এখানে মাটি চাপা দেয়া হয়েছিল। দেশ স্বাধীনের পর এখানে পঁচে যাওয়া শাড়ির টুকরো, চুড়ি অনেক মানব হাড়গোড় পাওয়া যায়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "ব্যাপারী পাড়া বধ্যভূমি\nনতুন শহর কুড়িগ্রাম\nকুড়িগ্রাম সদর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-chandmari-killing-field": {
+      "summaryBn": "ধরলা নদীর পশ্চিম তীরে সতীশ পার্কের পুরোনো চানমারী (গুলি অনুশীলনের স্থান) শহর থেকে কিছুটা দূরে ও ফাঁকা হওয়ায় পাকসেনারা একে লাশ ফেলার স্থান হিসেবে ব্যবহার করত। রিভারভিউ হাইস্কুল, সঞ্জীব করঞ্জাইয়ের গোডাউন, থানাপাড়া প্রভৃতি ক্যাম্পে নির্যাতনের পর হত্যা করা এবং নৌকা থামিয়ে ধরা যাত্রীদের লাশ এখানকার খাল-নালায় ফেলা হতো বা এখানেই গুলি করে হত্যা করা হতো; শত শত বাঙালিকে এখানে পুঁতে রাখা হয়। ৬ ডিসেম্বর কুড়িগ্রাম মুক্ত হলে পাওয়া কঙ্কালগুলো কবর দেওয়া হয় এবং পরে সেখানে চানমারী গোরস্তান গড়ে ওঠে।",
+      "summaryEn": "The old firing range (chandmari) at Satish Park on the west bank of the Dharla, isolated and riverside, served the Pakistani army as a dumping ground. Victims tortured at camps such as Riverview High School, Sanjib Koronjai's godown and Thanapara, and passengers seized from boats, were shot here or thrown into its canals; hundreds of Bengalis were buried nearby. When Kurigram was freed on 6 December the skeletons found were buried, and the Chandmari graveyard later grew on the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৬ ডিসেম্বর কুড়িগ্রাম মুক্ত হওয়ার পর কঙ্কাল দাফন)",
+        "displayEn": "1971 (skeletons buried after Kurigram's liberation on 6 December)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত",
+        "displayEn": "Hundreds",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "hundreds",
+            "note": "Entry by S. M. Abraham Lincoln"
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "hundreds",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A graveyard (Chandmari graveyard) grew on the site",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "এস এম আব্রাহাম লিংকন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499005,
+          "archiveUrl": "https://songramernotebook.com/archives/499005",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে এই চানমারীর পাশে শতশত বাঙালিকে হত্যার পর পাকিস্তানি সৈন্যরা তাদের লাশ পুঁতে রাখত।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488464,
+          "archiveUrl": "https://songramernotebook.com/archives/488464",
+          "evidenceSnippetBn": "৬ ডিসেম্বর কুড়িগ্রাম হানাদার মুক্ত হলে এখানে পাওয়া বেশ কিছু নরকঙ্কাল কবর দেয়া হয়। পরে এই বধ্যভূমিতেই একটি গোরস্তান গড়ে ওঠে যা চাঁদমারীর গোরস্তান নামে পরিচিত।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "চানমারী গণহত্যা ও বধ্যভূমি\nসওদাগড় পাড়া\nকুড়িগ্রাম সদর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-thanapara-killing-field": {
+      "summaryBn": "কুড়িগ্রামের থানাপাড়ায় ব্যবসায়ী সঞ্জীব করঞ্জাইয়ের গোডাউনে পাকবাহিনীর ক্যাম্প ছিল। সেখানে বহু নিরীহ বাঙালিকে ধরে এনে নির্যাতনের পর হত্যা করে পাশের পুরোনো থানার কুয়ায় লাশ ফেলা হতো; কাউকে কাউকে হাত-পা বেঁধে জীবন্ত কুয়ায় ফেলে হত্যা করা হয়। এই হত্যাকাণ্ডে স্থানীয় স্বাধীনতাবিরোধীদেরও ভূমিকা ছিল।",
+      "summaryEn": "The Pakistani army had a camp in businessman Sanjib Koronjai's godown at Thanapara, Kurigram. Many civilians brought there were tortured and killed and their bodies thrown into the well of the adjoining old thana building; some were bound hand and foot and thrown in alive. Local opponents of independence were also involved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক",
+        "displayEn": "Many",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "many",
+            "note": "Entry by S. M. Abraham Lincoln"
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "many",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "এস এম আব্রাহাম লিংকন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498171,
+          "archiveUrl": "https://songramernotebook.com/archives/498171",
+          "evidenceSnippetBn": "থানার জন্য ব্যবহৃত ভবনটির পাশেই ছিল সঞ্জীব করঞ্জাই-এর ব্যবসায়িক বড় গোডাউন ঘর, যেখানে পাকবাহিনীর ক্যাম্প ছিল। ঐ ক্যাম্পে অনেক নিরীহ বাঙালিকে ধরে এনে নির্যাতনের পর হত্যা করা হয়। নিহতদের অনেকের লাশ ঐ কুয়ায় ফেলে দেয়া হয়। কাউকে-কাউকে আবার অত্যাচারের পর হাত-পা বেঁধে জীবন্ত অবস্থায় ঐ কুয়ায় ফেলে দিয়ে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488463,
+          "archiveUrl": "https://songramernotebook.com/archives/488463",
+          "evidenceSnippetBn": "ঐ থানা ভবনটির পাশেই ছিল সঞ্জিব করঞ্জাইর এর গোডাউন যেখানে পাকিস্তানিদের ক্যাম্প ছিল। ওই ক্যাম্পে অনেক নিরীহ বাঙালিকে ধরে এনে নির্যাতনের পর হত্যা করত। তাদের লাশগুলো ওই কুয়ায় ফেলে দিত এবং কাউকে কাউকে আবার অত্যাচারের পর হাত-পা বেঁধে জীবন্ত অবস্থায় ফেলে দিয়ে মেরে ফেলত।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "থানা পাড়া গণহত্যা ও কুপ গণকবর\nনতুন শহর কুড়িগ্রাম\nকুড়িগ্রাম সদর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-food-office-killing-field": {
+      "summaryBn": "৭ এপ্রিল ১৯৭১ পাকসেনারা কুড়িগ্রাম শহরে গণহত্যা চালায়। স্থানীয়দের ভাষ্য অনুযায়ী কুড়িগ্রাম ফুড অফিসের বধ্যভূমি খনন করলে এখনো শহীদদের কঙ্কাল পাওয়া যেতে পারে। নিহতের সংখ্যা বা পরিচয় সূত্রে উল্লেখ নেই।",
+      "summaryEn": "Pakistani troops carried out killings in Kurigram town on 7 April 1971. According to local residents, skeletons of victims may still be found if the killing ground at the Kurigram Food Office is excavated. The sources give no number or names of victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (স্থানীয়দের মতে খনন করলে কঙ্কাল পাওয়া যেতে পারে)",
+        "displayEn": "Unknown (locals say skeletons may still be found)",
+        "perSource": [
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "unknown",
+            "note": "Via Liberation War Museum compilation"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "unknown",
+            "note": "Dr. M. A. Hasan entry: Food Office and Judge Court pond may still hold skeletons"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১০–৪১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370325,
+          "archiveUrl": "https://songramernotebook.com/archives/370325",
+          "evidenceSnippetBn": "স্থানীয়রা জানায় কুড়িগ্রামের ফুড অফিসে বধ্যভূমি খনন করলে শহীদদের কঙ্কালের সন্ধান পাওয়া যেতে পারে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370325,
+          "archiveUrl": "https://songramernotebook.com/archives/370325",
+          "evidenceSnippetBn": "স্থানীয়রা জানায় কুড়িগ্রামের ফুড অফিসে বধ্যভূমি খনন করলে শহীদদের কঙ্কালের সন্ধান পাওয়া যেতে পারে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484386,
+          "archiveUrl": "https://songramernotebook.com/archives/484386",
+          "evidenceSnippetBn": "কুড়িগ্রাম ফুড অফিস ও জজকোর্টের সামনের পুকুর পাড় খনন করলে এখনো শহীদদের কঙ্কালের সন্ধান পাওয়া যেতে পারে বলে স্থানীয়রা জানান।"
+        }
+      ]
+    },
+    "kurigram-judge-court-pond": {
+      "summaryBn": "কুড়িগ্রাম জজকোর্টের সামনের পুকুর পাড়ে মুক্তিযুদ্ধের সময় পাকবাহিনীর একটি বধ্যভূমি ছিল। স্থানীয়দের মতে পুকুর পাড় খনন করলে এখনো শহীদদের কঙ্কাল পাওয়া যেতে পারে। নিহতের সংখ্যা সূত্রে উল্লেখ নেই।",
+      "summaryEn": "The bank of the pond in front of the Kurigram Judge Court was a Pakistani army killing ground during the war. Local residents say skeletons of victims may still be found if the pond bank is excavated. The sources do not give the number of victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১০–৪১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370327,
+          "archiveUrl": "https://songramernotebook.com/archives/370327",
+          "evidenceSnippetBn": "কুরিগ্রাম জজকোর্টের সামনের পুকুর পাড়ে পাক বাহিনীর বধ্যভূমি ছিল।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370327,
+          "archiveUrl": "https://songramernotebook.com/archives/370327",
+          "evidenceSnippetBn": "কুরিগ্রাম জজকোর্টের সামনের পুকুর পাড়ে পাক বাহিনীর বধ্যভূমি ছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484386,
+          "archiveUrl": "https://songramernotebook.com/archives/484386",
+          "evidenceSnippetBn": "কুড়িগ্রাম ফুড অফিস ও জজকোর্টের সামনের পুকুর পাড় খনন করলে এখনো শহীদদের কঙ্কালের সন্ধান পাওয়া যেতে পারে বলে স্থানীয়রা জানান।"
+        }
+      ]
+    },
+    "kurigram-riverview-high-school": {
+      "summaryBn": "পাকবাহিনী কুড়িগ্রাম রিভারভিউ হাইস্কুলসহ শহরের বিভিন্ন স্থানে ক্যাম্প স্থাপন করে এবং বিভিন্ন জায়গা থেকে লোকজন ধরে এনে এখানে নির্যাতনের পর হত্যা করে। ধরলা তীরের নিকটবর্তী চানমারী এলাকা এই ক্যাম্পের নিয়ন্ত্রণে ছিল এবং এখানে হত্যা করা অনেকের লাশ চানমারীর খাল-নালায় ফেলা হতো।",
+      "summaryEn": "The Pakistani army set up camps across Kurigram town, including at Riverview High School, where people seized from various places were tortured and killed. The nearby Chandmari area on the Dharla was controlled from this camp, and the bodies of many killed here were dumped in the Chandmari canals.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370329,
+          "archiveUrl": "https://songramernotebook.com/archives/370329",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী কুড়িগ্রাম রিভারভিউ হাইস্কুলসহ শহরের বিভিন্ন স্থানে ক্যাম্প স্থাপন করে। তারা বিভিন্ন স্থান থেকে এখানে লোকজন ধরে এনে পাশবিক নির্যাতন চালিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370329,
+          "archiveUrl": "https://songramernotebook.com/archives/370329",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী কুড়িগ্রাম রিভারভিউ হাইস্কুলসহ শহরের বিভিন্ন স্থানে ক্যাম্প স্থাপন করে। তারা বিভিন্ন স্থান থেকে এখানে লোকজন ধরে এনে পাশবিক নির্যাতন চালিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৪৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370329,
+          "archiveUrl": "https://songramernotebook.com/archives/370329",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী কুড়িগ্রাম রিভারভিউ হাইস্কুলসহ শহরের বিভিন্ন স্থানে ক্যাম্প স্থাপন করে। তারা বিভিন্ন স্থান থেকে এখানে লোকজন ধরে এনে পাশবিক নির্যাতন চালিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "এস এম আব্রাহাম লিংকন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499005,
+          "archiveUrl": "https://songramernotebook.com/archives/499005",
+          "evidenceSnippetBn": "বিশেষ করে এলাকাটি ছিল চানমারীর নিকটস্থ রিভারভিউ হাইস্কুলে অবস্থিত পাকসেনা ক্যাম্পের নিয়ন্ত্রণে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "রিভারভিউ স্কুল গণহত্যা ও ধরলা বধ্যভূমি\nপুরাতন শহর\nকুড়িগ্রাম সদর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-kathalbari-killing-field": {
+      "summaryBn": "মুক্তিযোদ্ধাদের সক্রিয় ঘাঁটি কাঁঠালবাড়ী ইউনিয়নে ৯ জুন ১৯৭১ পাকবাহিনী স্থানীয় শান্তি কমিটির নেতাদের সহায়তায় বাজারে তিন দিক থেকে আক্রমণ চালায় এবং বাজার ও আশেপাশের ছয়টি গ্রামে অগ্নিসংযোগ করে প্রায় পাঁচশ দোকান ও বাড়িঘর পুড়িয়ে দেয়। এই হামলায় ৩৫ জন সাধারণ মানুষ নিহত হন; অনেকের লাশ সন্ন্যাসীর খালসহ বিভিন্ন খাল-বিলে পড়ে থাকে। এর আগে ও পরেও পাকসেনারা বহুবার এখানে হত্যাকাণ্ড চালায়, যেমন জুলাইয়ের মাঝামাঝি আনছার আলী ও আনছার চৌকিদারকে বাড়ির সামনে হত্যা করা হয়।",
+      "summaryEn": "On 9 June 1971, aided by local Peace Committee leaders, the Pakistani army attacked Kathalbari Bazar—a centre of freedom-fighter activity—from three sides and set fire to the bazar and six surrounding villages, burning some five hundred shops and homes. Thirty-five civilians were killed; many bodies were left in the Sannyasi canal and other waterways. Troops returned repeatedly before and after, killing each time; in mid-July, for example, Ansar Ali and Ansar Chowkidar were shot in front of their homes.",
+      "date": {
+        "iso": "1971-06-09",
+        "displayBn": "৯ জুন ১৯৭১ (এর আগে-পরে আরও হত্যাকাণ্ড)",
+        "displayEn": "9 June 1971 (further killings before and after)"
+      },
+      "casualties": {
+        "min": 35,
+        "max": null,
+        "displayBn": "৩৫ জন (৯ জুন)",
+        "displayEn": "35 (on 9 June)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "35 on 9 June",
+            "note": "Entry by S. M. Abraham Lincoln"
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "'large-scale killing'; 2 minority victims named",
+            "note": "Partial list"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "35",
+            "note": "Post #370349 (no source given) naming 19 victims"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee (Peace Committee chairman Panir Uddin and son Tajul Islam Chowdhury; Kathalbari chairman Syed Azad Bakht Ali and son Syed Bakht Ali)",
+        "Local collaborators (Motiar Rahman)"
+      ],
+      "namedMartyrs": [
+        "নুহ খন্দকার",
+        "ফজল ব্যাপারী",
+        "আবুল কাসেম",
+        "ছোরাবউদ্দিন",
+        "নুরবক্ত",
+        "মন্তা",
+        "মন্তাজ আলী",
+        "আবদুল জলিল",
+        "জহুর আলী",
+        "আলিয়ার",
+        "মনদ্দি",
+        "আজিম",
+        "বসন্ত কুমার",
+        "টেংরি বেওয়া",
+        "মোহাম্মদ আনছার আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "এস এম আব্রাহাম লিংকন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497876,
+          "archiveUrl": "https://songramernotebook.com/archives/497876",
+          "evidenceSnippetBn": "মুক্তিযোদ্ধাদের তৎপরতা দমনের নামে ৯ই জুন পাকসেনারা কাঁঠালবাড়ির চেয়ারম্যান সৈয়দ আজাদ বক্ত আলী, তার পুত্র সৈয়দ বক্ত আলী, শান্তি কমিটির চেয়ারম্যান পনিরউদ্দিন ও তার পুত্র তাজুল ইসলাম চৌধুরী প্রমুখ দালালের সহযোগিতায় কাঁঠালবাড়িতে এক নৃশংস হত্যাকাণ্ড চালায়। এতে ৩৫ জন এলাকাবাসী নিহত হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488465,
+          "archiveUrl": "https://songramernotebook.com/archives/488465",
+          "evidenceSnippetBn": "তারা কাঁঠালবাড়ী বাজার, শিবরাম, সর্দারপাড়া, সন্ন্যাসী, ফকিরপাড়া, প্রামানিকটারী, খামার গ্রামসহ কয়েকটি গ্রামের প্রায় পাঁচশত দোকান ও বাড়িঘরে অগ্নিসংযোগ করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370349,
+          "archiveUrl": "https://songramernotebook.com/archives/370349",
+          "evidenceSnippetBn": "১৯৭১ সালের ৯ জুন কুড়িগ্রাম শহর থেকে ৮ কিলোমিটার দূরে কাঁঠালবাড়ী বাজার ও আশেপাশের ৬টি গ্রামে পাকবাহিনী তাঁদের এ দেশীয় দালালদের সহযোগীতায় হামলা চালিয়ে হত্যা করে ৩৫ জন সাধারণ বাঙালিকে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "কাঁঠালবাড়ী গণহত্যা\nকাঁঠালবাড়ী\nকুড়িগ্রাম সদর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-belgacha-killing-field": {
+      "summaryBn": "১৪ এপ্রিল ১৯৭১ পাকিস্তানি সেনাবাহিনী কুড়িগ্রাম সদরের বেলগাছা ইউনিয়নের ডাক্তারপাড়ায় হামলা চালিয়ে পুরো গ্রাম আগুনে পুড়িয়ে দেয় এবং ৭ জনকে হত্যা করে। নিহতদের মধ্যে ছিলেন ডা. সফর উদ্দিন আহমদ ও আলহাজ্ব সজর উদ্দিন আহমদ।",
+      "summaryEn": "On 14 April 1971 the Pakistani army attacked Dactorpara in Belgacha union, Kurigram Sadar, burned the whole village and killed seven people, among them Dr. Safar Uddin Ahmad and Alhaj Sajar Uddin Ahmad.",
+      "date": {
+        "iso": "1971-04-14",
+        "displayBn": "১৪ এপ্রিল ১৯৭১",
+        "displayEn": "14 April 1971"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন",
+        "displayEn": "7",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7 named",
+            "note": "Post #370351 (no source given)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ডা. সফর উদ্দিন আহমদ",
+        "আলহাজ্ব সজর উদ্দিন আহমদ",
+        "আবদুল লতিফ",
+        "পোয়াতু মাহমুদ",
+        "বরিজ উদ্দিন",
+        "শাহাবউদ্দিন",
+        "ভোলানাথ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370351,
+          "archiveUrl": "https://songramernotebook.com/archives/370351",
+          "evidenceSnippetBn": "কুড়িগ্রাম সদরের বেলগাছা ইউনিয়নের ডাক্তারপাড়ায় ১৪ এপ্রিল পাকিস্তানি সেনাবাহিনী আক্রমন চালায়। আগুন দিয়ে পুড়িয়ে দেয় গোটা গ্রাম এবং হত্যা করে ৭ জনকে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "বেলগাছা গণহত্যা\nকালে\nকুড়িগ্রাম সদর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-chilmari-balabari": {
+      "summaryBn": "চিলমারী নদীবন্দরের আগের স্টপেজ বালাবাড়ি রেলস্টেশন ও কাছের রেলওয়ে ব্রিজে পাকিস্তানি সৈন্যদের ক্যাম্প ও রসদ মজুদ ছিল, সঙ্গে ছিল রাজাকার ও ইপিক্যাফ সদস্যরা। রাজাকারদের এনে দেওয়া বহু নারীকে নির্যাতনের পর হত্যা করে স্টেশনের পাশে পুঁতে রাখা হতো; মুক্তিযোদ্ধাদের আক্রমণের প্রতিশোধে আশপাশের গ্রামের যুবক ও পথচারীদের ধরে এনে হত্যা করা হতো, আর কুড়িগ্রাম-রংপুর থেকে ট্রেনে আনা বন্দিদেরও এখানে হত্যা করে গণকবরে পোঁতা হতো। হাটিথানাসহ নিকটবর্তী গ্রামের বহু নারী-পুরুষ এখানে নিহত হন; কয়েকজন নারীকে ঘরের ভেতর পুড়িয়ে মারা হয়। ১৩ আগস্ট বালাবাড়িতে সংঘর্ষে পাকসেনাদের ক্ষতির প্রতিশোধ নিতে ১৪ আগস্ট ১৩ জন গ্রামবাসীকে ধরে নিয়ে হত্যা করা হয়।",
+      "summaryEn": "Pakistani troops, backed by Razakars and EPCAF men, kept camps and supply depots at Balabari railway station—the last stop before Chilmari river port—and the nearby railway bridge. Women supplied by Razakars were abused, killed and buried beside the station; young men from surrounding villages and passers-by were brought in and killed in reprisal for guerrilla attacks, and captives brought by train from Kurigram and Rangpur were killed and buried in the mass grave. Many men and women of Hatithana and neighbouring villages were killed, some women burned alive inside their homes. After a clash at Balabari on 13 August in which Pakistani soldiers were killed, troops seized and killed 13 villagers on 14 August in reprisal.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১৪ আগস্ট ১৩ গ্রামবাসী হত্যা)",
+        "displayEn": "1971 (13 villagers killed on 14 August)"
+      },
+      "casualties": {
+        "min": 13,
+        "max": null,
+        "displayBn": "বহু (১৪ আগস্ট ১৩ জন; হাটিথানা ও আশপাশের ২০ জনের বেশি নাম উল্লেখিত)",
+        "displayEn": "Many (13 on 14 August; 20+ named from Hatithana and nearby villages)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "many; ~20 victims named",
+            "note": "Entry by S. M. Abraham Lincoln"
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "many; same victim list, 3 women in partial list",
+            "note": ""
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "13 villagers on 14 August",
+            "note": "Post #370350 (no source given)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "EPCAF / Militia",
+        "Local collaborators (Razakars Kachua and Kuddus)"
+      ],
+      "namedMartyrs": [
+        "হাজী কেফাজ উদ্দিন",
+        "নেজাবুদ্দিন",
+        "বেলাল",
+        "ছাত্তার মুন্সী",
+        "রহিমুদ্দিন",
+        "ইসমাইল",
+        "আব্বাস বাছারী খলিফা",
+        "দুখী সেখ",
+        "শুকারু সেখ",
+        "হেফাজ উদ্দিন",
+        "কলিমুদ্দিন মণ্ডল",
+        "শামসুন্নাহার",
+        "বছিরন বেওয়া",
+        "দানেশ আলী সরকার",
+        "আব্দুর রহমান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "এস এম আব্রাহাম লিংকন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501443,
+          "archiveUrl": "https://songramernotebook.com/archives/501443",
+          "evidenceSnippetBn": "বালাবাড়ি রেলস্টেশন ও বালাবাড়ি রেলওয়ে ব্রিজ বেশ কাছাকাছি। এ দুই জায়গায় পাকিস্তানি সৈন্যদের ক্যাম্প ছিল।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488460,
+          "archiveUrl": "https://songramernotebook.com/archives/488460",
+          "evidenceSnippetBn": "সে সব হতভাগ্য নারীদের অনেককেই ধর্ষণের পর হত্যা করে রেলস্টেশনের পাশেই পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370350,
+          "archiveUrl": "https://songramernotebook.com/archives/370350",
+          "evidenceSnippetBn": "এই পরাজয়ের প্রতিশোধ নিতে ১৪ অগাস্ট পাকবাহিনী অসহায় ১৩ জন গ্রামবাসীকে ধরে নিয়ে গিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "বালাবাড়ী স্টেশন গণহত্যা ও গণকবর\nথানাহাট\nচিলমারী, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-chilmari-thana-mass-grave": {
+      "summaryBn": "মুক্তিযোদ্ধাদের চিলমারী থানা অপারেশনের পর পাকিস্তানি সৈন্য ও রাজাকাররা সাধারণ মানুষের ওপর নির্যাতন ও হত্যাযজ্ঞ চালায়; মুক্তিযোদ্ধা সন্দেহে ছাত্র-যুবকদের ধরে নির্যাতনের পর হত্যা করে থানার পাশে মাটিচাপা দেওয়া হতো। ১৭ অক্টোবর চিলমারী যুদ্ধের পর বহু মানুষকে থানায় এনে হত্যা করে এই গণকবরে পুঁতে রাখা হয়।",
+      "summaryEn": "After the freedom fighters' operation against Chilmari police station, Pakistani troops and Razakars turned on civilians; students and young men suspected of being freedom fighters were tortured, killed and buried beside the thana. After the battle of Chilmari on 17 October many more people were brought to the thana, killed and buried in this mass grave.",
+      "date": {
+        "iso": "1971-10",
+        "displayBn": "১৯৭১ (বিশেষত ১৭ অক্টোবর চিলমারী যুদ্ধের পর)",
+        "displayEn": "1971 (especially after the battle of Chilmari on 17 October)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "countless",
+            "note": "Entry by S. M. Abraham Lincoln"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "এস এম আব্রাহাম লিংকন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499039,
+          "archiveUrl": "https://songramernotebook.com/archives/499039",
+          "evidenceSnippetBn": "নির্যাতনের পর হত্যা করে অনেককে চিলমারী থানার পাশে মাটিচাপা দেয়। এভাবে থানা সংলগ্ন স্থানে গণকবর গড়ে ওঠে। এ গণবকরে বিভিন্ন সময় অসংখ্য মানুষকে তারা মাটিচাপা দেয়। ১৭ই অক্টোবর চিলমারী যুদ্ধ-এর পর পাকসেনারা বহু মানুষকে ধরে থানায় এনে হত্যা করে তাদের লাশ থানার পার্শ্ববর্তী গণকবরে পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "চিলমারী থানা গণহত্যা ও গণকবর\nথানাহাট\nচিলমারী, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-chilmari-ghat-railway-station-killing-field": {
+      "summaryBn": "কুড়িগ্রামের বৃহত্তম নদীবন্দর চিলমারীর পাট গুদামগুলোতে পাকিস্তানি সৈন্য ও রাজাকারদের ক্যাম্প ছিল। তারা ব্রহ্মপুত্রে যাত্রীবাহী নৌকা আটক করে লুটপাট চালাত, যুবকদের ঘাটে এনে হত্যা করে বালুতে পুঁতে রাখত বা নদীতে ভাসিয়ে দিত এবং নারীদের আটকে রেখে নির্যাতন করত; রংপুর-কুড়িগ্রাম থেকে ট্রেনে আনা বন্দিদের রেলস্টেশনে হত্যা করে পাশের ক্যানেল ও ডোবায় ফেলা হতো। ১৭ অক্টোবর চিলমারী যুদ্ধের পর রাজাকার আজিজুল হক ভাটুর নেতৃত্বে রমনা, চাকলিরপাড়, বৈলবৈন্দিয়া, খরখড়িয়া প্রভৃতি গ্রামের বহু মানুষকে হত্যা করা হয়, যাদের অনেকের লাশ ঘাটের বধ্যভূমিতে পড়ে ছিল।",
+      "summaryEn": "Pakistani troops and Razakars camped in the jute godowns of Chilmari, Kurigram's largest river port. They seized passenger boats on the Brahmaputra, looted them, brought young people to the ghat, killed them and buried them in the sand or set the bodies adrift, and held women for abuse; captives brought by train from Rangpur and Kurigram were killed at the railway station and thrown into the adjoining canal and ponds. After the battle of Chilmari on 17 October, Razakar Azizul Haque Bhatu led killings of many villagers from Ramna, Chaklirpar, Boilboindia, Kharkharia and elsewhere, many of whose bodies lay at the ghat killing field.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিশেষত ১৭ অক্টোবর চিলমারী যুদ্ধের পর)",
+        "displayEn": "1971 (especially after the battle of Chilmari on 17 October)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত (৩০ জনের বেশি নাম উল্লেখিত)",
+        "displayEn": "Hundreds (30+ victims named)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "many; 30+ named",
+            "note": "Entry by S. M. Abraham Lincoln"
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "hundreds of young men and women",
+            "note": "Partial list of four women victims"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Razakar Azizul Haque Bhatu)"
+      ],
+      "namedMartyrs": [
+        "মনভোলা",
+        "খৈমুদ্দিন",
+        "মফিজ উদ্দিন",
+        "ফুল মিয়া",
+        "আবু জেয়াদ",
+        "আব্দুস ছাত্তার",
+        "টেপু শেখ",
+        "রফিয়াল",
+        "মেহের আলী",
+        "আবুল হোসেন",
+        "আফিয়া খাতুন",
+        "আজিজুর রহমান",
+        "লতিফন নেছা",
+        "মশিউর রহমান সদা ব্যাপারী",
+        "সাহের বানু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "এস এম আব্রাহাম লিংকন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499041,
+          "archiveUrl": "https://songramernotebook.com/archives/499041",
+          "evidenceSnippetBn": "রংপুর ও কুড়িগ্রাম থেকে ট্রেনে বন্দি করে আনা মানুষদের হত্যা করে রেলস্টেশনের পাশ দিয়ে প্রবাহিত ক্যানেল ও রেললাইনের পাশের ডোবায় ফেলে দেয়া হতো।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488457,
+          "archiveUrl": "https://songramernotebook.com/archives/488457",
+          "evidenceSnippetBn": "এখানে শত শত যুবক যুবতীকে হত্যা করে পাশেই বালুতে পুঁতে রাখত।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "চিলমারী স্টেশন বধ্যভূমি\nরমনা\nচিলমারী, কুড়িগ্রাম\n২৫\nচিলমারী নদী বন্দর বধ্যভূমি\nরমনা\nচিলমারী, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-rajarhat-thatmari": {
+      "summaryBn": "তিস্তা প্রতিরোধযুদ্ধের পর পাকবাহিনী তিস্তা-কুড়িগ্রাম রেললাইনের ব্রিজগুলোতে ক্যাম্প বসায়; এর মধ্যে রাজারহাটের ঠাটমারী ব্রিজ ক্যাম্প ছিল এলাকার সবচেয়ে ভয়ংকর নির্যাতনকেন্দ্র। পানি উন্নয়ন বোর্ডের রক্ষীদের ছোট কোয়ার্টারটি নির্যাতন সেল হিসেবে ব্যবহৃত হতো; রাজাকারদের সহায়তায় আশপাশের গ্রামের মানুষকে ধরে এনে নির্যাতনের পর হত্যা করে লাশ সল্লা বিলের ড্রেনে ভাসিয়ে দেওয়া বা রেললাইনের পাশে পুঁতে রাখা হতো। দুধখাওয়া, বাজেমুজরাইসহ নিকটবর্তী গ্রামের শতাধিক নারীকে ধর্ষণের পর হত্যা করা হয় বলে জ্ঞানকোষে উল্লেখ আছে; ১৬ ডিসেম্বরের পর ক্যাম্পের পাশের বিলে আরও ৭টি মাথার খুলি পাওয়া যায়। রেলব্রিজ ও রোড ব্রিজের মাঝখানে সরকার একটি স্মৃতিসৌধ নির্মাণ করেছে।",
+      "summaryEn": "After the Tista resistance the Pakistani army posted camps on the bridges of the Tista–Kurigram railway; the one at Thatmari bridge near Rajarhat became the most feared torture centre in the area. A small Water Development Board guards' quarter served as a torture cell, and villagers seized with Razakar help were tortured, killed and thrown into the Solla bil drain or buried beside the railway. The Encyclopedia records that more than a hundred women from nearby villages such as Dudhkhaoa and Bajemujrai were raped and killed; seven more skulls were found in the bil beside the camp after 16 December. The government has built a memorial between the rail and road bridges.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল–ডিসেম্বর ১৯৭১",
+        "displayEn": "April–December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু (শতাধিক নারীসহ; ১৬ ডিসেম্বরের পর ৭টি খুলি উদ্ধার)",
+        "displayEn": "Many (including 100+ women; 7 skulls found after 16 December)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "many; 100+ women raped and killed; ~15 victims named",
+            "note": "Entry by Jyoti Ahmad"
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "several, incl. 4 from Bajemujrai",
+            "note": "Partial list of three Hindu victims"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "6 freedom fighters killed in a battle; detainees later buried beside the railway",
+            "note": "Post #370352 (no source given)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "রাজকুমার",
+        "গোপাল",
+        "আজির উদ্দিন",
+        "আয়নাল",
+        "জয়নাল",
+        "দেলওয়ার হোসেন",
+        "মতিয়ার রহমান",
+        "কয়রুদ্দি",
+        "মহির উদ্দিন",
+        "পনের উদ্দিন",
+        "অছি মামুদ",
+        "আব্দুল জব্বার আনসারী",
+        "গোপাল চন্দ্র রায়",
+        "রাম কুমার রায়",
+        "জীতেন্দ্রনাথ রায় জিতু"
+      ],
+      "memorialStatus": "Memorial between the rail and road bridges (Abraham); memorial plaque (post #370352)",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "জ্যোতি আহমদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499446,
+          "archiveUrl": "https://songramernotebook.com/archives/499446",
+          "evidenceSnippetBn": "রাজাকারদের সহায়তায় তারা গ্রামের সাধারণ মানুষদের এ ক্যাম্পে ধরে এনে নানাভাবে নির্যাতন শেষে হত্যা করে লাশ সল্লার ড্রেনের তীব্র স্রোতে ভাসিয়ে দিত। দুধখাওয়া, বিশ্বকর্মার মাল্লী ও বাজেমুজরাইসহ নিকটবর্তী গ্রামগুলো থেকে শতাধিক নারীকে ধরে এনে ধর্ষণ শেষে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488467,
+          "archiveUrl": "https://songramernotebook.com/archives/488467",
+          "evidenceSnippetBn": "সে কোয়ার্টারটিকে পাকিস্তান আর্মি নারী ও পুরুষ নির্যাতনের সেল হিসেবে ব্যবহার করেছে। ওখানে নির্যাতনের পর নির্যাতিতদের জীবিত এবং মৃতদের ব্রিজের নিচে ফেলে দেয়া হতো। এখানেই দূর্গাপুরের আব্দুল জব্বার আনসারী এবং তার জামাতাকে ধরে এনে হত্যা করেছিল পাকবাহিনী। এখানে রেলব্রিজ ও রোড ব্রিজের মাঝখানে সরকার স্মৃতি সৌধ নির্মাণ করেছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370352,
+          "archiveUrl": "https://songramernotebook.com/archives/370352",
+          "evidenceSnippetBn": "এরপর ঠাঠমারী এলাকায় পাকসেনারা ক্যাম্পে এনে নির্যাতন চালিয়ে হত্যার পর তাঁদের রেল লাইনের পাশে গর্ত করে পুঁতে রাখে। এ স্থানে তৈরি করা হয়েছে স্মৃতি ফলক।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "ঠাটমারী গণহত্যা ও বধ্যভূমি\nঠাটমারী\nরাজারহাট, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-nilur-khamar-killing-field": {
+      "summaryBn": "১৮ নভেম্বর ১৯৭১ (২৬ রমজান) নাগেশ্বরীর নীলুর খামার গ্রামে কয়েকজন মুক্তিযোদ্ধা একটি বাড়িতে খাওয়ার সময় কাছের রায়গঞ্জ সেতুর পাশে অবস্থান নেওয়া পাকসেনারা গ্রামে হামলা চালায় ও ঘরবাড়িতে আগুন দেয়। মুক্তিযোদ্ধারা পিছু হটলে সেনারা গ্রামবাসীর ওপর গুলি চালায় এবং অনেককে ধরে ঢড়কা বিলের তীরে একটি বাঁশঝাড়ে নিয়ে হত্যা করে; প্রত্যক্ষদর্শীদের বিবরণ অনুযায়ী সেদিন প্রায় ৭৯ জন শহীদ হন। গ্রামবাসীরা পরে কয়েকটি কবরে তাঁদের মাটিচাপা দেন।",
+      "summaryEn": "On 18 November 1971 (26 Ramadan), while a few freedom fighters were eating at a house in Nilur Khamar, Nageshwari, Pakistani troops posted by the nearby Raiganj bridge attacked the village and set homes on fire. When the fighters withdrew, the soldiers fired on villagers and took many to a bamboo grove on the bank of Dhorka bil and killed them; according to eyewitness accounts about 79 people died that day. Villagers later buried them in several graves.",
+      "date": {
+        "iso": "1971-11-18",
+        "displayBn": "১৮ নভেম্বর ১৯৭১ (২৬ রমজান)",
+        "displayEn": "18 November 1971 (26 Ramadan)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ৭৯ জন (প্রত্যক্ষদর্শীদের বিবরণ অনুযায়ী)",
+        "displayEn": "About 79 (per eyewitness accounts)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "about 79",
+            "note": "Post #370353 by Ahsan Habib Nilu, compiled from eyewitnesses and Liton Chowdhury of the Nageshwari 'Shekor' organisation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370353,
+          "archiveUrl": "https://songramernotebook.com/archives/370353",
+          "evidenceSnippetBn": "মুক্তিযোদ্ধাদের ধরতে না পেরে খানসেনারা গ্রামের লোকজনের ওপর এলোপাথারি গুলি করতে থাকে এবং এক পর্যায়ে তারা অনেককে ধরে এই গ্রামের পাশে ঢড়কা বিলের তীরে এক বাঁশঝাড় নিয়ে হত্যা করে। এদিন গ্রামের প্রায় ৭৯ জন শহীদ হন।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "নীলুরখামার গণহত্যা ও বধ্যভূমি\nউত্তর ব্যাপারীহাট\nনাগেশ্বরী কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-nageshwari-thana-school": {
+      "summaryBn": "নাগেশ্বরী, ফুলবাড়ী ও ভুরুঙ্গামারী থানার বিভিন্ন স্থান থেকে লোকজন ধরে এনে নাগেশ্বরী স্কুলের পাশে সারিবদ্ধভাবে দাঁড় করিয়ে ব্রাশফায়ারে হত্যা করা হতো। ডা. এম. এ. হাসানের বিবরণে নভেম্বরের একদিন এখানে অন্তত ৩৬ জনকে হত্যা করে মাটিচাপা দেওয়া হয়; স্থানীয় সংগঠন শেকড়ের তথ্যে নাগেশ্বরী বাজারের পাশে ৬ জুন ৩৬ জনকে হত্যার কথা বলা হয়েছে। থানা সদরের অদূরে শহীদ মিনারের কাছে গণকবরটি এখনো রয়েছে।",
+      "summaryEn": "People seized across Nageshwari, Phulbari and Bhurungamari thanas were lined up beside Nageshwari school and killed with automatic fire. Dr. M. A. Hasan records that at least 36 people were killed and buried here on a day in November, while the local organisation Shekor dates the killing of 36 beside Nageshwari bazar to 6 June. The mass grave still lies near the Shaheed Minar close to the thana headquarters.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (এক বিবরণে ৬ জুন, অন্য বিবরণে নভেম্বর)",
+        "displayEn": "1971 (6 June in one account, November in another)"
+      },
+      "casualties": {
+        "min": 36,
+        "max": null,
+        "displayBn": "অন্তত ৩৬ জন",
+        "displayEn": "At least 36",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "at least 36 (one day in November)",
+            "note": "Entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "at least 36",
+            "note": "Via Liberation War Museum compilation"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "36 on 6 June",
+            "note": "Post #370346 citing the Shekor Nageshwari and Rangpur Gobeshona Parishad organisations"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Mass grave still present near the Shaheed Minar (Muktijuddho Kosh)",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484924,
+          "archiveUrl": "https://songramernotebook.com/archives/484924",
+          "evidenceSnippetBn": "নভেম্বরের কোনো একদিন এখানে অন্তত ৩৬ জনকে হত্যা করে মাটিচাপা দেয়া হয়। নাগেশ্বরী থানা সদরের অদূরে শহীদ মিনারের কাছে এই গণকবরটি আজও রয়েছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370346,
+          "archiveUrl": "https://songramernotebook.com/archives/370346",
+          "evidenceSnippetBn": "কুড়িগ্রামের নাগেশ্বরী, ফুলবাড়ি ও ভুরুঙ্গামারী থানার বিভিন্ন স্থান থেকে লোকজন ধরে এনে নাগেশ্বরী স্কুলের পাশে সারিবদ্ধভাবে দাঁড় করিয়ে ব্রাশ ফায়ার করে হত্যা করা হতো। নভেম্বরের কোনো একদিন এখানে অন্তত ৩৬ জনকে হত্যা করে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮১–৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370346,
+          "archiveUrl": "https://songramernotebook.com/archives/370346",
+          "evidenceSnippetBn": "কুড়িগ্রামের নাগেশ্বরী, ফুলবাড়ি ও ভুরুঙ্গামারী থানার বিভিন্ন স্থান থেকে লোকজন ধরে এনে নাগেশ্বরী স্কুলের পাশে সারিবদ্ধভাবে দাঁড় করিয়ে ব্রাশ ফায়ার করে হত্যা করা হতো। নভেম্বরের কোনো একদিন এখানে অন্তত ৩৬ জনকে হত্যা করে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370346,
+          "archiveUrl": "https://songramernotebook.com/archives/370346",
+          "evidenceSnippetBn": "নাগেশ্বরী বাজারের পাশে পাকবাহিনী বিভিন্ন স্থান থেকে ধরে এনে ৩৬ জনকে ৬ জুন হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "নাগেশ্বরী বাজার গণহত্যা\nনাগেশ্বরী\nনাগেশ্বরী কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-hasnabad-mass-grave": {
+      "summaryBn": "১৬ নভেম্বর ১৯৭১ পাকবাহিনী নাগেশ্বরী উপজেলার হাসনাবাদে ২৯ জনকে হত্যা করে একই স্থানে মাটিচাপা দেয়। এর আগে ২৭ মে ধরলা প্রতিরোধ ভেঙে পড়ার পর পাকবাহিনী নছির ব্যাপারীর হাটের দক্ষিণে হাসনাবাদের চণ্ডিপুরে অ্যামবুশ করে ২৮ জন মুক্তিযোদ্ধাকে গুলি করে হত্যা করেছিল।",
+      "summaryEn": "On 16 November 1971 the Pakistani army killed 29 people at Hasnabad in Nageshwari upazila and buried them on the spot. Earlier, on 27 May, after the Dharla river blockade collapsed, troops ambushed and shot 28 freedom fighters at Chandipur in Hasnabad, south of Nasir Byaparir Hat.",
+      "date": {
+        "iso": "1971-11-16",
+        "displayBn": "১৬ নভেম্বর ১৯৭১ (এর আগে ২৭ মে চণ্ডিপুরে অ্যামবুশ)",
+        "displayEn": "16 November 1971 (earlier ambush at Chandipur on 27 May)"
+      },
+      "casualties": {
+        "min": 29,
+        "max": null,
+        "displayBn": "২৯ জন (১৬ নভেম্বর); ২৭ মে আরও ২৮ জন মুক্তিযোদ্ধা",
+        "displayEn": "29 (16 November); 28 freedom fighters on 27 May",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "29 on 16 November",
+            "note": "Post #370346 citing the Shekor Nageshwari and Rangpur Gobeshona Parishad organisations"
+          },
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "28 freedom fighters on 27 May",
+            "note": "Entry by S. M. Harun-ar-Rashid Lal (Bhurungamari Pilot School entry)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370346,
+          "archiveUrl": "https://songramernotebook.com/archives/370346",
+          "evidenceSnippetBn": "নাগেশ্বরী উপজেলার হাসনাবাদে ১৬ নভেম্বর পাকবাহিনী ২৯ জনকে হত্যা করে একই স্থানে মাটি চাপা দিয়ে রাখে।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "এস এম হারুন অর রশীদ লাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501843,
+          "archiveUrl": "https://songramernotebook.com/archives/501843",
+          "evidenceSnippetBn": "২৭শে মে মুক্তিবাহিনীর ধরলানদী অবরোধ ভেঙ্গে পড়লে পাকবাহিনী নছির ব্যাপারীর হাটের দক্ষিণে হাসনাবাদের চণ্ডিপুরে এম্বুশ করে ২৮ জন মুক্তিযোদ্ধাকে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "হাসনাবাদ গণহত্যা ও গণকবর\nদক্ষিণ ব্যাপারীহাট\nনাগেশ্বরী কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-char-berubari-killing-field": {
+      "summaryBn": "১৯ নভেম্বর ১৯৭১ চর বেরুবাড়ীতে মুক্তিযোদ্ধাদের সঙ্গে কয়েক ঘণ্টার যুদ্ধের পর মুক্তিযোদ্ধারা দুধকুমার নদী পার হয়ে পিছু হটলে পাকসেনারা গোটা গ্রাম জ্বালিয়ে দেয় এবং স্কুল মাঠে ব্রাশফায়ারে ২০-২৫ জন গ্রামবাসীকে হত্যা করে; মুক্তিযোদ্ধা বশির ও আব্দুস সামাদসহ কয়েকজন শহীদ হন। আরেক বিবরণ অনুযায়ী অক্টোবরের শেষে (রমজান মাসে) রাজাকার ও পাকসেনারা বেরুবাড়ির দেড় শতাধিক বাড়ি পুড়িয়ে দেয়, নারীদের নির্যাতন করে এবং বাজারে ধরে নেওয়া প্রায় আড়াইশ মানুষের মধ্যে ১৮ জনকে সরকারি প্রাথমিক বিদ্যালয়ের পেছনে গুলি করে হত্যা করে।",
+      "summaryEn": "On 19 November 1971, after a battle of several hours at Char Berubari, the freedom fighters withdrew across the Dudhkumar river; Pakistani troops then burned the whole village and killed 20–25 villagers with automatic fire on the school ground, and freedom fighters including Bashir and Abdus Samad were killed. Another account says that in late October (during Ramadan) Razakars and Pakistani troops burned more than 150 homes in Berubari, abused women and, of some 250 people rounded up at the bazar, shot 18 behind the government primary school.",
+      "date": {
+        "iso": "1971-11-19",
+        "displayBn": "১৯ নভেম্বর ১৯৭১ (অন্য বিবরণে অক্টোবরের শেষে)",
+        "displayEn": "19 November 1971 (another account: late October)"
+      },
+      "casualties": {
+        "min": 18,
+        "max": 25,
+        "displayBn": "২০-২৫ জন গ্রামবাসী (১৯ নভেম্বর); অন্য বিবরণে ১৮ জন",
+        "displayEn": "20–25 villagers (19 November); another account: 18",
+        "perSource": [
+          {
+            "sourceId": "regional-history-bd-vol2",
+            "estimate": "20–25 villagers on 19 Nov; separately 18 shot in late October",
+            "note": "Edited by Abu Mohammad Delwar Hossain; second account attributed to 'another source'"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "EPCAF / Militia"
+      ],
+      "namedMartyrs": [
+        "বশির",
+        "আব্দুস সামাদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "regional-history-bd-vol2",
+          "entryAuthorBn": null,
+          "page": "১৮৮–১৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370333,
+          "archiveUrl": "https://songramernotebook.com/archives/370333",
+          "evidenceSnippetBn": "মুক্তিযোদ্ধারা পিছু হটলে পাক সেনারা গোটা গ্রাম জ্বালিয়ে দেয় এবং চর বেরুবাড়ী স্কুলের ক্যাম্পটি পাক আর্মি দখলে নেয়। স্কুল মাঠে ব্রাশ ফায়ার করে ২০/২৫ জন সাধারণ গ্রামবাসীকে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "বেরুবাড়ী গণহত্যা ও গণকবর\nবেরুবাড়ী\nনাগেশ্বরী কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-joymonirhat-mosque-mass-grave": {
+      "summaryBn": "২০ নভেম্বর ১৯৭১, ঈদের দিন, নাগেশ্বরী থানার রায়গঞ্জে পাকসেনাদের সঙ্গে সম্মুখযুদ্ধে লেফটেন্যান্ট সামাদসহ ৬ জন মুক্তিযোদ্ধা শহীদ হন। তাঁদের জয়মনিরহাট মসজিদের সামনে সমাহিত করা হয়; শহীদদের মধ্যে দুই সহোদর আবুল হোসেন ও আলী হোসেনও ছিলেন।",
+      "summaryEn": "On 20 November 1971, the day of Eid, six freedom fighters including Lieutenant Samad were killed in a frontal battle with Pakistani troops at Raiganj in Nageshwari thana. They were buried in front of Joymonirhat mosque; among them were the brothers Abul Hossain and Ali Hossain.",
+      "date": {
+        "iso": "1971-11-20",
+        "displayBn": "২০ নভেম্বর ১৯৭১ (ঈদের দিন)",
+        "displayEn": "20 November 1971 (Eid day)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন মুক্তিযোদ্ধা",
+        "displayEn": "6 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "6 freedom fighters",
+            "note": "Entry by Sukumar Biswas"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "লে. সামাদ",
+        "আবুল হোসেন",
+        "আলী হোসেন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485495,
+          "archiveUrl": "https://songramernotebook.com/archives/485495",
+          "evidenceSnippetBn": "নাগেশ্বরী থানার রায়গঞ্জে পাকসেনাদের সঙ্গে সম্মুখ সংঘর্ষে তরুণ অফিসার লে. সামাদসহ ৬ জন মুক্তিযোদ্ধা শহীদ হন। এই ছয়জন মুক্তিযোদ্ধাকে জয়মনিরহাট মসজিদের সামনে সমাহিত করা হয়।"
+        }
+      ]
+    },
+    "kurigram-kodalkathi-killing-field": {
+      "summaryBn": "ব্রহ্মপুত্রের দ্বীপগ্রাম শংকর মাধবপুর (কোদালকাঠি ইউনিয়ন, তারামন বিবির জন্মস্থান) দখল নিয়ে মুক্তিযোদ্ধাদের সঙ্গে অন্তত দুবার সম্মুখযুদ্ধে পরাজয়ের প্রতিশোধ নিতে ২৫ অক্টোবর ১৯৭১ পাকবাহিনী অর্ধশতাধিক নিরস্ত্র গ্রামবাসীকে গুলি করে হত্যা করে; ৪৩ জন নিহতের নাম পাওয়া যায়। কোদালকাঠিতে এক ভয়াবহ যুদ্ধে শহীদ ২০০-৩০০ মুক্তিযোদ্ধার একটি গণকবরও রয়েছে বলে মুক্তিযুদ্ধ কোষে উল্লেখ আছে।",
+      "summaryEn": "In reprisal for defeats in at least two battles over Shankar Madhabpur—an island village in the Brahmaputra in Kodalkathi union and the birthplace of Taramon Bibi—the Pakistani army shot more than fifty unarmed villagers on 25 October 1971; 43 victims are named. Muktijuddho Kosh also records a mass grave at Kodalkathi of 200–300 freedom fighters killed in a fierce battle there.",
+      "date": {
+        "iso": "1971-10-25",
+        "displayBn": "২৫ অক্টোবর ১৯৭১",
+        "displayEn": "25 October 1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": null,
+        "displayBn": "অর্ধশতাধিক গ্রামবাসী (৪৩ জনের নাম); এছাড়া ২০০-৩০০ মুক্তিযোদ্ধার গণকবর",
+        "displayEn": "50+ villagers (43 named); plus a mass grave of 200–300 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "50+ villagers on 25 October",
+            "note": "Via Liberation War Museum compilation; 43 names listed"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "200–300 freedom fighters (mass grave)",
+            "note": "Entry by Dr. M. A. Hasan; battle deaths"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আব্দুর রহমান",
+        "মোকছেদ আলী",
+        "মোহাম্মদ আলী",
+        "খোরশেদ আলী মুন্সী",
+        "আব্দুল বারী",
+        "কুতুব আলী",
+        "মন্তাজ আলী দেওয়ান",
+        "বাদশা দেওয়ান",
+        "আব্দুল গনি",
+        "আয়নাল হক",
+        "ফজল হক",
+        "পাছালী শেখ",
+        "মোহাম্মদ রুস্তম",
+        "জুরান শিকদার",
+        "নূরুল ইসলাম"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370347,
+          "archiveUrl": "https://songramernotebook.com/archives/370347",
+          "evidenceSnippetBn": "২৫ অক্টোবর অর্ধ শতাধিক নিরীহ–নিরস্ত্র বাঙালিকে গুলি করে হত্যা করে পাকবাহিনী। ব্রহ্মপুত্র নদের এক দ্বীপে শংকর মাধবপুর গ্রাম। রাজিবপুর থানার কোদালকাঠি ইউনিয়নের অন্তর্ভুক্ত।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370347,
+          "archiveUrl": "https://songramernotebook.com/archives/370347",
+          "evidenceSnippetBn": "২৫ অক্টোবর অর্ধ শতাধিক নিরীহ–নিরস্ত্র বাঙালিকে গুলি করে হত্যা করে পাকবাহিনী। ব্রহ্মপুত্র নদের এক দ্বীপে শংকর মাধবপুর গ্রাম। রাজিবপুর থানার কোদালকাঠি ইউনিয়নের অন্তর্ভুক্ত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484417,
+          "archiveUrl": "https://songramernotebook.com/archives/484417",
+          "evidenceSnippetBn": "রৌমারী থানা কুড়িগ্রাম সদর থেকে ৭-৮ মাইল দূরে কোদালকাঠিতে রয়েছে ২শ’ থেকে ৩শ’ মুক্তিযোদ্ধার একটি গণকবর। কোদালকাঠিতে সংঘঠিত এক ভয়াবহ যুদ্ধে এঁরা শহীদ হন।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "শংকর মাধবপুর গণহত্যা ও গণকবর\nকোদালকাটি\nরাজিবপুর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-hatiar-dagarkuti": {
+      "summaryBn": "মুক্তিযোদ্ধাদের আশ্রয়দাতা হিসেবে পরিচিত উলিপুরের হাতিয়া ইউনিয়নে ১৩ নভেম্বর ১৯৭১ (২৩ রমজান) ভোরে সেহরির পর পাকিস্তানি সেনাবাহিনী চারদিক থেকে গুলি ও মর্টার হামলা চালিয়ে অনন্তপুর, রামখানা, নয়াডারা, বাগুয়া, নীলকণ্ঠ, দাগারকুটিসহ ৭টি গ্রাম ঘিরে ফেলে। নারী, পুরুষ ও শিশুদের দাগারকুটি গ্রামের খালের পাড়ে জড়ো করে গুলি করে এবং কাউকে জীবন্ত পুড়িয়ে হত্যা করা হয়, ঘরবাড়ি জ্বালিয়ে দেওয়া হয়। নিহতের সংখ্যা সূত্রভেদে ৬৬২, ৬৯৭ বা প্রায় ৭৬৪। দাগারকুটির বধ্যভূমি ও স্মৃতিসৌধ ব্রহ্মপুত্রের ভাঙনে বিলীন হয়েছে; এখন হাতিয়া ইউনিয়ন পরিষদ চত্বরে একটি স্মৃতিসৌধ রয়েছে।",
+      "summaryEn": "Hatia union in Ulipur was known for sheltering freedom fighters. Before dawn on 13 November 1971 (23 Ramadan), after the pre-fast meal, the Pakistani army surrounded seven villages—Anantapur, Ramkhana, Nayadara, Bagua, Nilkantha, Dagarkuti and others—with gunfire and mortar shelling. Men, women and children were gathered on the canal bank at Dagarkuti and shot, some burned alive, and homes were set ablaze. Sources put the dead at 662, 697 or about 764. The Dagarkuti killing field and its memorial were later lost to Brahmaputra erosion; a memorial now stands at the Hatia Union Parishad compound.",
+      "date": {
+        "iso": "1971-11-13",
+        "displayBn": "১৩ নভেম্বর ১৯৭১ (২৩ রমজান)",
+        "displayEn": "13 November 1971 (23 Ramadan)"
+      },
+      "casualties": {
+        "min": 662,
+        "max": 764,
+        "displayBn": "৬৬২–৭৬৪ জন (সূত্রভেদে ৬৬২, ৬৯৭ বা প্রায় ৭৬৪)",
+        "displayEn": "662–764 (662, 697 or about 764 depending on source)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "662",
+            "note": "Compilation entry"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "697",
+            "note": "Post #370326 cites Hasan, Biswas, Muktijuddho Kosh vol. 4 and Daily Sangbad (13 Nov 1999) for this figure"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "about 764; an eyewitness saw at least 400 shot",
+            "note": "Liberation War Museum collected information quoted in post #370326"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Original memorial lost to river erosion; new memorial at Hatia Union Parishad compound",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485806,
+          "archiveUrl": "https://songramernotebook.com/archives/485806",
+          "evidenceSnippetBn": "অনন্তপুর, রামখানা, নয়াডারা, বাবুয়া, নীলকণ্ঠ, দাগারকুটিসহ ৭ গ্রামে চিরুনি অপারেশন করে ৬৬২ জন নারী, পুরুষ ও শিশুকে দাগারকুটি গ্রামে খালের পাড়ে জড়ো করে পাখির মতো গুলি করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370326,
+          "archiveUrl": "https://songramernotebook.com/archives/370326",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৩ নভেম্বর পাকিস্তানি সেনাবাহিনি কুড়িগ্রামের উলিপুর উপজেলার হাতিয়া ইউনিয়নের দাগারকুটি এলাকায় তাণ্ডব চালিয়ে ৬৯৭ জন মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370326,
+          "archiveUrl": "https://songramernotebook.com/archives/370326",
+          "evidenceSnippetBn": "তবে, মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, সেদিন এখানে পাকবাহিনী প্রায় ৭৬৪ জনকে হত্যা করে, ঘন্টাখানেকের মধ্যে গুলি করে সবাইকে হত্যা করে সেখানেই পুঁতে রাখে। এসব ঘটনার প্রত্যক্ষদর্শী অনন্তপুরের তাহফেল মিয়া। তার অন্তত ৪০০ লোককে গুলি করে হত্যা করতে দেখেছেন।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮১–৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370326,
+          "archiveUrl": "https://songramernotebook.com/archives/370326",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৩ নভেম্বর পাকিস্তানি সেনাবাহিনি কুড়িগ্রামের উলিপুর উপজেলার হাতিয়া ইউনিয়নের দাগারকুটি এলাকায় তাণ্ডব চালিয়ে ৬৯৭ জন মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২৭৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370326,
+          "archiveUrl": "https://songramernotebook.com/archives/370326",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৩ নভেম্বর পাকিস্তানি সেনাবাহিনি কুড়িগ্রামের উলিপুর উপজেলার হাতিয়া ইউনিয়নের দাগারকুটি এলাকায় তাণ্ডব চালিয়ে ৬৯৭ জন মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1999-11-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370326,
+          "archiveUrl": "https://songramernotebook.com/archives/370326",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৩ নভেম্বর পাকিস্তানি সেনাবাহিনি কুড়িগ্রামের উলিপুর উপজেলার হাতিয়া ইউনিয়নের দাগারকুটি এলাকায় তাণ্ডব চালিয়ে ৬৯৭ জন মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "দাগারকুটি গণহত্যা ও বধ্যভূমি\nহাতিয়া\nউলিপুর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-dakbangla-mass-grave": {
+      "summaryBn": "২৪ এপ্রিল ১৯৭১ উলিপুরে স্থায়ী ঘাঁটি গেড়ে পাকিস্তানি সৈন্যরা রেললাইনের ধারের ডাকবাংলোকে গণহত্যা ও নারী নির্যাতনের প্রধান কেন্দ্রে পরিণত করে। রাজাকার শাহাবুদ্দিন ও তার সঙ্গীরা গ্রাম থেকে মেয়েদের ধরে এনে এই ক্যাম্পে তুলে দিত; নির্যাতনের পর তাঁদের বেয়নেট দিয়ে হত্যা করে ডাকবাংলোর আশপাশে গর্তে পুঁতে রাখা হতো। স্বাধীনতার পর ডাকবাংলো ও রেলস্টেশনের আশপাশে ৮-১০টি গণকবর পাওয়া যায়, যার দুটিতে নারীদের চুল ও চুড়ি পাওয়া যায়; মোট নিহতের সংখ্যা জানা যায়নি।",
+      "summaryEn": "After establishing a permanent base at Ulipur on 24 April 1971, Pakistani troops made the Dak Bungalow beside the railway line their main centre for killings and for the abuse of women. Razakar Shahabuddin and his men seized women from the villages and handed them over to the camp, where they were abused, bayoneted to death and buried in pits around the bungalow. After liberation 8–10 mass graves were found around the Dak Bungalow and the railway station, two of them containing women's hair and bangles; the total number of victims is unknown.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "২৪ এপ্রিল ১৯৭১ থেকে",
+        "displayEn": "From 24 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (৮-১০টি গণকবর আবিষ্কৃত)",
+        "displayEn": "Unknown (8–10 mass graves found)",
+        "perSource": [
+          {
+            "sourceId": "regional-history-bd-vol2",
+            "estimate": "uncounted men and women; 8–10 mass graves",
+            "note": "Edited by Abu Mohammad Delwar Hossain"
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "8–10 mass graves",
+            "note": "One of the largest killing fields in Kurigram"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Razakar Shahabuddin)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "regional-history-bd-vol2",
+          "entryAuthorBn": null,
+          "page": "১৯৮–১৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370334,
+          "archiveUrl": "https://songramernotebook.com/archives/370334",
+          "evidenceSnippetBn": "তারপর রাজাকাররা ডাকবাংলোর আশেপাশে তাঁদের লাশ গর্ত খুঁড়ে পুঁতে রাখতো। এভাবে এই ডাকবাংলোয় ঘাতক নরপশুরা যে কত নারী ও পুরুষকে নির্যাতন ও হত্যা করেছে তার হিসাবনিকেশ আজ পর্যন্ত মেলানো সম্ভব হয়নি। স্বাধীনতার পর ডাকবাংলোর চারদিকে ৮/১০টি গণকবরের সন্ধান পাওয়া যায়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488466,
+          "archiveUrl": "https://songramernotebook.com/archives/488466",
+          "evidenceSnippetBn": "স্বাধীনতার পর ডাকবাংলো ও রেলস্টেশনের আশপাশে আবিস্কৃত হয় আট/দশটি গণকবর যার দু’টিতে মেয়েদের চুল, চুড়ি ও অন্যান্য দ্রব্যাদি পাওয়া যায়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "রেলস্টেশন গণহত্যা ও বধ্যভূমি\nপৌরসভা\nউলিপুর, কুড়িগ্রাম\n৫০\nডাকবাংলো গণহত্যা\nউলিপুর\nউলিপুর, কুড়িগ্রাম"
+        }
+      ]
+    },
+    "kurigram-mondoler-hat-killing-field": {
+      "summaryBn": "পাকিস্তানি হানাদার বাহিনী কুড়িগ্রামের উলিপুরের মণ্ডলের হাটে অভিযান চালিয়ে ২১ জন বাঙালিকে হত্যা করে। ঘটনার তারিখ ও নিহতদের নাম সূত্রে উল্লেখ নেই।",
+      "summaryEn": "During an 'operation' at Mondoler Hat in Ulipur, Kurigram, the Pakistani army killed 21 Bengalis. The sources do not give the date or the victims' names.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 21,
+        "max": 21,
+        "displayBn": "২১ জন",
+        "displayEn": "21",
+        "perSource": [
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "21",
+            "note": "Via Liberation War Museum compilation"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "21",
+            "note": "Via Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370332,
+          "archiveUrl": "https://songramernotebook.com/archives/370332",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী কুড়িগ্রামের উলিপুরের মণ্ডলের হাটে ‘অপারেশন’ চালিয়ে ২১ জন বাঙালিকে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370332,
+          "archiveUrl": "https://songramernotebook.com/archives/370332",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী কুড়িগ্রামের উলিপুরের মণ্ডলের হাটে ‘অপারেশন’ চালিয়ে ২১ জন বাঙালিকে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488376,
+          "archiveUrl": "https://songramernotebook.com/archives/488376",
+          "evidenceSnippetBn": "মণ্ডলেরহাট গণহত্যা\nবুড়াবুড়ি\nউলিপুর, কুড়িগ্রাম"
+        }
+      ]
+    }
+  }
+}

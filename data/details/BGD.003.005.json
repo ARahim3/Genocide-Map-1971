@@ -1,0 +1,678 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.005",
+    "district": "Kishoreganj",
+    "districtBn": "কিশোরগঞ্জ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "kishoreganj-siddheshwari-kalibari-ghat-killing-field": {
+      "summaryBn": "কিশোরগঞ্জ রেলস্টেশনের কাছে নরসুন্দা নদীর সিদ্ধেশ্বরী কালীবাড়িঘাট ছিল কিশোরগঞ্জের অন্যতম বধ্যভূমি। পাকিস্তানি সেনারা কাছের জেলা পরিষদ ডাকবাংলোকে এবং আলবদর বাহিনী স্টেশন মাস্টারের বাসভবনকে নির্যাতনকেন্দ্র হিসেবে ব্যবহার করত; সেখানে হিন্দু সম্প্রদায়ের মানুষ, আওয়ামী লীগ কর্মী ও স্বাধীনতাপন্থী তরুণদের আটক রেখে নির্যাতনের পর বধ্যভূমিতে নিয়ে হত্যা করা হতো। জুন থেকে নভেম্বরের মধ্যে এ ঘাটে শতাধিক নিরীহ মানুষকে হত্যা করা হয়, যাদের মধ্যে চল্লিশজনের বেশি মানুষের পরিচয় জানা গেছে।",
+      "summaryEn": "The Siddheshwari Kalibari Ghat on the Narsunda River near Kishoreganj railway station was one of the main killing fields of Kishoreganj. The Pakistan Army used the nearby District Council dak bungalow, and Al-Badr the station master's residence, as torture centres where Hindus, Awami League workers and pro-liberation youths were held and tortured before being taken to killing sites. Between June and November more than a hundred unarmed people were killed at this ghat; over forty of them have been identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "জুন – নভেম্বর ১৯৭১",
+        "displayEn": "June – November 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক নিরীহ মানুষ (চল্লিশজনের বেশি শনাক্ত)",
+        "displayEn": "More than 100 unarmed people (over 40 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "শতাধিক",
+            "note": "June–November 1971"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "মহিউদ্দিন আহমেদ",
+        "ছফির উদ্দিন আহম্মদ",
+        "হীরেন্দ্র দাস",
+        "শৈলেন্দ্র চক্রবর্তী",
+        "প্রফুল্ল কুমার সরকার",
+        "পরিতোষ চন্দ্র সরকার শংকর",
+        "বিকাশ চন্দ্র সরকার কানু",
+        "যোগেন্দ্র চন্দ্র মজুমদার",
+        "নবীন চন্দ্র সাহা রায়",
+        "প্রফুল্ল চন্দ্র সাহা",
+        "সুধাংশু চন্দ্র সাহা",
+        "হরিচরণ পণ্ডিত",
+        "নীরদ চন্দ্র পণ্ডিত",
+        "ক্ষিতীশ চন্দ্র পণ্ডিত",
+        "দেবেন্দ্র বিজয় ধর ওরফে বোঁচা বাবু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "জাহাঙ্গীর আলম জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503953,
+          "archiveUrl": "https://songramernotebook.com/archives/503953",
+          "evidenceSnippetBn": "জুন থেকে নভেম্বরের মধ্যে দখলদার পাকিস্তানি সেনাবাহিনী সিদ্ধেশ্বরী কালীবাড়িঘাট বধ্যভূমিতে শতাধিক নিরীহ মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "kishoreganj-jashodal-killing-field": {
+      "summaryBn": "কিশোরগঞ্জ শহরের দক্ষিণ-পূর্ব প্রান্তে যশোদল গ্রামে ন্যাশনাল সুগার মিলস ও টেক্সটাইল মিলসের পাশে নরসুন্দা নদীর ব্রিজটি ছিল একটি বধ্যভূমি। আগস্ট থেকে অক্টোবরের মধ্যে পাকিস্তানি সেনারা তিন দফায় এখানে ৮ জন নিরীহ মানুষকে হত্যা করে। নিহতদের পরিচয় জানা যায়নি এবং স্থানটি সংরক্ষিত হয়নি।",
+      "summaryEn": "A bridge over the Narsunda River in Jashodal village, beside the National Sugar Mills and Kishoreganj Textile Mills on the south-eastern edge of Kishoreganj town, was used as a killing site. Between August and October the Pakistan Army killed 8 unarmed people here in three rounds. The victims remain unidentified and the site has not been preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "আগস্ট – অক্টোবর ১৯৭১",
+        "displayEn": "August – October 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": 8,
+        "displayBn": "৮ জন (তিন দফায়)",
+        "displayEn": "8 people (in three rounds)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "৮ জন",
+            "note": "three rounds, August–October"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not preserved; victims unidentified (per source).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "জাহাঙ্গীর আলম জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502844,
+          "archiveUrl": "https://songramernotebook.com/archives/502844",
+          "evidenceSnippetBn": "ন্যাশনাল সুগার মিলস ও কিশোরগঞ্জ টেক্সটাইল মিলস সংলগ্ন যশোদল গ্রামের জুবেদ বেপারীর বাড়ির কাছে নরসুন্দা নদীর ওপর নির্মিত ব্রিজে পাকিস্তানি হানাদার বাহিনী ৩ দফায় ৮ জন নিরীহ মানুষকে হত্যা করে। আগস্ট থেকে অক্টোবর মাসের মধ্যে এ হত্যাকাণ্ড ঘটে। এখানে নিহতদের পরিচয় জানা যায়নি এবং বধ্যভূমিটি সংরক্ষণও করা হয়নি।"
+        }
+      ]
+    },
+    "kishoreganj-manikkhali-mondolbhog-mass-grave": {
+      "summaryBn": "কটিয়াদীর চাঁদপুর ইউনিয়নে মানিকখালি রেলস্টেশন, পার্শ্ববর্তী সিগন্যাল পয়েন্ট ও মণ্ডলভোগ রেলসেতুর আশেপাশে পাকবাহিনী ও রাজাকাররা এলাকার বহু মানুষকে হত্যা করে লাশ ফেলে যায়। জুলাইয়ের শুরুতে রেলসেতুর পাশে ২০-২৫ জন, পরে স্টেশনের উত্তরে ৫ জন এবং আগস্টে সিগন্যাল পয়েন্টের কাছে আরও ৭-৮ জনের লাশ পাওয়া যায়; স্থানীয়রা লাশগুলো একটি গর্তে মাটিচাপা দেয়। স্বাধীনতার পর মুক্তিযোদ্ধা আবদুল হান্নান খান গণকবরটি শনাক্ত করেন; নব্বইয়ের দশকে স্থাপিত স্মৃতিফলকটি আর নেই।",
+      "summaryEn": "Around Manikkhali railway station, the nearby signal point and the Mondolbhog rail bridge in Chandpur Union, Katiadi, the Pakistan Army and Razakars killed many local people and left their bodies. In early July 20–25 bodies were left by the bridge, later 5 north of the station, and in August another 7–8 near the signal point; local people buried them in a pit. After independence freedom fighter Abdul Hannan Khan identified the mass grave; a plaque put up in the 1990s no longer exists.",
+      "date": {
+        "iso": "1971-07",
+        "displayBn": "জুলাই – আগস্ট ১৯৭১",
+        "displayEn": "July – August 1971"
+      },
+      "casualties": {
+        "min": 32,
+        "max": 38,
+        "displayBn": "আনুমানিক ৩২–৩৮ জন (তিন দফায় ২০-২৫, ৫ ও ৭-৮ জনের লাশ)",
+        "displayEn": "About 32–38 people (bodies left in three batches of 20–25, 5 and 7–8)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "২০-২৫ + ৫ + ৭-৮ জন",
+            "note": "sum of the three batches reported"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial plaque installed in the 1990s no longer exists (per source).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "মো. রফিকুল হক আখন্দ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502219,
+          "archiveUrl": "https://songramernotebook.com/archives/502219",
+          "evidenceSnippetBn": "জুলাই মাসের প্রথমদিকে পাকবাহিনী মণ্ডলভোগ রেলসেতুর দক্ষিণ পাশে ২০-২৫ জনের লাশ ফেলে যায়। এর কিছুদিন পর মানিকখালি রেলস্টেশনের দুশ গজ উত্তরে ৫ জনের লাশ এবং আগস্ট মাসে রেলস্টেশনের দক্ষিণে সিগন্যাল পয়েন্টের কাছে আরো ৭-৮ জনের লাশ ফেলে রেখে যায়।"
+        }
+      ]
+    },
+    "kishoreganj-manipurghat-killing-field": {
+      "summaryBn": "কিশোরগঞ্জ শহরের বড়বাজার থেকে প্রায় এক কিলোমিটার দক্ষিণে নরসুন্দা নদীর ঐতিহাসিক মণিপুরঘাট মুক্তিযুদ্ধকালে বধ্যভূমিতে পরিণত হয়। জুন থেকে নভেম্বরের মধ্যে পাকিস্তানি সেনারা রেলস্টেশন সংলগ্ন ডাকবাংলোর নির্যাতনকেন্দ্র থেকে বন্দিদের এনে এখানে অন্তত ১২ জনকে হত্যা করে। নিহতদের মধ্যে ৪ জনের পরিচয় পাওয়া গেছে।",
+      "summaryEn": "The historic Manipurghat on the Narsunda River, about 1 km south of Barabazar in Kishoreganj town, was turned into a killing field. Between June and November the Pakistan Army brought prisoners from its torture centre at the dak bungalow near the railway station and killed at least 12 people here. Four of the victims have been identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "জুন – নভেম্বর ১৯৭১",
+        "displayEn": "June – November 1971"
+      },
+      "casualties": {
+        "min": 12,
+        "max": null,
+        "displayBn": "অন্তত ১২ জন (৪ জন শনাক্ত)",
+        "displayEn": "At least 12 people (4 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "অন্তত ১২ জন",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "কার্তিক নাথ",
+        "আব্দুস ছাত্তার গন্ধী",
+        "আ. রাশিদ ভূঁইয়া",
+        "মোজাফ্ফর আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "জাহাঙ্গীর আলম জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501941,
+          "archiveUrl": "https://songramernotebook.com/archives/501941",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে জুন থেকে নভেম্বরের মধ্যে দখলদার পাকিস্তানি সেনারা এ ঘাটটিকে বধ্যভূমিতে পরিণত করে। ডাকবাংলোর নির্যাতনকেন্দ্র থেকে এখানে এনে অনেককে তারা নির্মমভাবে হত্যা করে। বিভিন্ন পর্যায়ে এ বধ্যভূমিতে অন্তত ১২ জন নিরীহ মানুষকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "kishoreganj-boropul-killing-field": {
+      "summaryBn": "কিশোরগঞ্জ শহরের উত্তরে লতিবাবাদ ইউনিয়নে কিশোরগঞ্জ-ময়মনসিংহ মহাসড়কের বড়পুল ব্রিজে জুলাই থেকে অক্টোবরের মধ্যে পাকিস্তানি সেনারা চার দফায় ৩৫ জন নিরীহ মানুষকে হত্যা করে। মহকুমার বিভিন্ন এলাকা থেকে লোকজন ধরে এনে হত্যার পর লাশ খালে ফেলে দেওয়া হতো; অনেক লাশ ভাস্করখিলা বিলে ভেসে যায় এবং কিছু লাশ কাটাবাড়িয়া বড়দিঘিরপাড়ে গণকবর দেওয়া হয়। নিহতদের মধ্যে ৪ জনের পরিচয় জানা গেছে।",
+      "summaryEn": "At the Boropul bridge on the Kishoreganj–Mymensingh highway in Latibabad Union, north of Kishoreganj town, the Pakistan Army killed 35 unarmed people in four rounds between July and October. Victims seized across the subdivision were shot and thrown into the canal under the bridge; many bodies drifted into Bhaskarkhila beel and some were buried in the Katabaria Boro Dighirpar mass grave. Four victims have been identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "জুলাই – অক্টোবর ১৯৭১",
+        "displayEn": "July – October 1971"
+      },
+      "casualties": {
+        "min": 35,
+        "max": 35,
+        "displayBn": "৩৫ জন (চার দফায়)",
+        "displayEn": "35 people (in four rounds)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "৩৫ জন",
+            "note": "four rounds, July–October"
+          },
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "অনেক",
+            "note": "7 killed in early October and 6 in late November among them (Katabaria entry)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "খগেন্দ্র রায় হেলু",
+        "মো. জোয়াদ মোল্লা",
+        "খোকন চন্দ্র সরকার",
+        "ধীরেন্দ্র চন্দ্র সরকার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "জাহাঙ্গীর আলম জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501037,
+          "archiveUrl": "https://songramernotebook.com/archives/501037",
+          "evidenceSnippetBn": "৭১- এর জুলাই থেকে অক্টোবর মাসের মধ্যে হানাদার পাকিস্তানি সেনারা চার দফায় এ বড়পুলে ৩৫ জন নিরীহ মানুষকে হত্যা করে। কিশোরগঞ্জ মহকুমার বিভিন্ন এলাকা থেকে ধরে এনে তাদের এখানে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "জাহাঙ্গীর আলম জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497961,
+          "archiveUrl": "https://songramernotebook.com/archives/497961",
+          "evidenceSnippetBn": "কিশোরগঞ্জ-ময়মনসিংহ মহাসড়কে পুলিশ লাইন্স সংলগ্ন স্থানে বড়পুল বধ্যভূমির অবস্থান। জুলাই থেকে অক্টোবর মাসের মধ্যে এ বধ্যভূমিতে হানাদার বাহিনী বিভিন্ন দফায় অনেক নিরীহ মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "kishoreganj-katabaria-boro-dighirpar-mass-grave": {
+      "summaryBn": "কিশোরগঞ্জ সদরের লতিবাবাদ ইউনিয়নের কাটাবাড়িয়া গ্রামে বড়দিঘি নামের পুকুরের পূর্বপাশে শ্মশানঘাটের কাছে বড়পুল বধ্যভূমিতে নিহত ১৩ জনকে গণকবর দেওয়া হয়। অক্টোবরের শুরুতে একসঙ্গে বেঁধে হত্যা করা ৭ জন এবং নভেম্বরের শেষে হত্যা করা আরও ৬ জনের লাশ খাল দিয়ে ভেসে বিশ্বনাথ (বিছনার) ব্রিজের কাছে আটকে গেলে গ্রামবাসীরা উদ্ধার করে এখানে কবর দেয়।",
+      "summaryEn": "Thirteen victims of the Boropul killing field are buried in a mass grave on the eastern side of the Boro Dighi pond, near the cremation ghat, in Katabaria village, Latibabad Union, Kishoreganj Sadar. Seven people tied together and killed in early October, and six more killed in late November, were thrown into the canal; their bodies snagged at the Bishwanath (Bichhnar) bridge, from where villagers recovered and buried them here.",
+      "date": {
+        "iso": "1971-10",
+        "displayBn": "অক্টোবর – নভেম্বর ১৯৭১",
+        "displayEn": "October – November 1971"
+      },
+      "casualties": {
+        "min": 13,
+        "max": 13,
+        "displayBn": "১৩ জন (অক্টোবরে ৭ ও নভেম্বরে ৬ জন)",
+        "displayEn": "13 people (7 in October, 6 in November)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "১৩ জন",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "জাহাঙ্গীর আলম জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497961,
+          "archiveUrl": "https://songramernotebook.com/archives/497961",
+          "evidenceSnippetBn": "কাটাবাড়িয়া বড়দিঘিরপাড় গণকবর (কিশোরগঞ্জ সদর) কিশোরগঞ্জ সদর উপজেলার লতিবাবাদ ইউনিয়নের কাটাবাড়িয়া গ্রামে অবস্থিত। পাকিস্তানি হানাদার বাহিনীর গণহত্যার শিকার ১৩ জন মানুষকে এখানে গণকবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "জাহাঙ্গীর আলম জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501037,
+          "archiveUrl": "https://songramernotebook.com/archives/501037",
+          "evidenceSnippetBn": "কিছু লাশ কাটাবাড়িয়া বড়দিঘিরপাড় গণকবর-এ দাফন করা হয়।"
+        }
+      ]
+    },
+    "kishoreganj-nilganj-bridge-killing-field": {
+      "summaryBn": "কিশোরগঞ্জ শহর থেকে প্রায় ৮ কিলোমিটার পূর্বে মাইজথাপন ইউনিয়নে নীলগঞ্জ বাজারের প্রান্তে নরসুন্দা নদীর ওপর নীলগঞ্জ ব্রিজে পাকিস্তানি সেনারা মুক্তিযুদ্ধকালে বিভিন্ন সময়ে প্রায় ৩০ জন নিরীহ মানুষকে হত্যা করে। শনাক্ত নিহতদের অধিকাংশই নীলগঞ্জের বেপারীপাড়ার বর্মণ পরিবারের সদস্য।",
+      "summaryEn": "At the Nilganj Bridge over the Narsunda River, at the end of Nilganj Bazar in Maijhthapan Union about 8 km east of Kishoreganj town, the Pakistan Army killed about 30 unarmed people at different times during the war. Most of the identified victims were members of Barman families of Beparipara, Nilganj.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিভিন্ন সময়ে)",
+        "displayEn": "1971 (at various times)"
+      },
+      "casualties": {
+        "min": 30,
+        "max": 30,
+        "displayBn": "প্রায় ৩০ জন",
+        "displayEn": "About 30 people",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "প্রায় ৩০ জন",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আহম্মদ আলী",
+        "গোপাল চন্দ্র বর্মণ",
+        "সুভাষ চন্দ্র বর্মণ",
+        "যুধিষ্ঠির বর্মণ",
+        "হলধর বর্মণ",
+        "মুকুন্দ বর্মণ",
+        "কেবল চন্দ্র গোস্বামী",
+        "সজনী বর্মণ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "জাহাঙ্গীর আলম জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500348,
+          "archiveUrl": "https://songramernotebook.com/archives/500348",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় হানাদার পাকিস্তানি সেনারা এ ব্রিজে প্রায় ৩০ জন নিরীহ মানুষকে বিভিন্ন সময়ে নির্মমভাবে হত্যা করে।"
+        }
+      ]
+    },
+    "kishoreganj-gochihata-dhuldia-rail-bridge-killing-field": {
+      "summaryBn": "কটিয়াদীর গচিহাটা রেলস্টেশনে পাকবাহিনীর একটি গুরুত্বপূর্ণ ক্যাম্প ও রাজাকার প্রশিক্ষণকেন্দ্র ছিল; এর উত্তর পাশের ধূলদিয়া রেলসেতু ছিল কিশোরগঞ্জ মহকুমার অন্যতম প্রধান বধ্যভূমি। জুন থেকে সেপ্টেম্বর পর্যন্ত পাকসেনা, রাজাকার ও আলবদররা মহকুমার বিভিন্ন গ্রাম থেকে হিন্দু-মুসলমান নির্বিশেষে মানুষ ধরে এনে এখানে গুলি করে হত্যা করে লাশ পানিতে ফেলে দিত; জ্ঞানকোষ অনুযায়ী আড়াই শতাধিক মানুষ এখানে নিহত হন। নিহতদের মধ্যে পাকুন্দিয়া থানা হাসপাতালের চিকিৎসক ডা. অমূল্য চক্রবর্তী ও তাঁর দুই পুত্র এবং ভাস্করখিলা, কাঁঠালতলী ও বাটাইল টুটিয়ারচরের বহু গ্রামবাসী ছিলেন। মুক্তিযুদ্ধ কোষে এ হত্যাকাণ্ডের জন্য পাকবাহিনীর মেজর ইফতেখারকে দায়ী করা হয়েছে।",
+      "summaryEn": "Gochihata railway station in Katiadi held an important Pakistan Army camp and Razakar training centre; the Dhuldia rail bridge just north of it was one of the main killing sites of Kishoreganj subdivision. From June to September Pakistani troops, Razakars and Al-Badr brought Hindu and Muslim villagers from across the subdivision, shot them on the bridge and threw the bodies into the water; the Encyclopedia puts the toll at over 250. Victims included Dr. Amulya Chakraborty of the Pakundia thana hospital and two of his sons, and many villagers of Bhaskarkhila, Kanthaltali and Batail Tutiarchar. Muktijuddho Kosh holds Major Iftekhar of the Pakistan Army responsible for the killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "জুন – সেপ্টেম্বর ১৯৭১",
+        "displayEn": "June – September 1971"
+      },
+      "casualties": {
+        "min": 250,
+        "max": null,
+        "displayBn": "আড়াই শতাধিক (জ্ঞানকোষ); মুক্তিযুদ্ধ কোষ মতে অসংখ্য",
+        "displayEn": "More than 250 (Encyclopedia); countless per Muktijuddho Kosh",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "আড়াই শতাধিক",
+            "note": "not all victims identified"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "অসংখ্য",
+            "note": "30–50 or more brought daily after Major Iftekhar's arrival in late July"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Major Iftekhar (Pakistan Army)",
+        "Razakar commander Shamsu (Jhikorjora)",
+        "Razakar Jamir Uddin (Mohishbari)"
+      ],
+      "namedMartyrs": [
+        "অমূল্য চক্রবর্তী",
+        "শ্যামল চক্রবর্তী",
+        "মৃদুল চক্রবর্তী",
+        "আবদুল মমিন",
+        "হারান বাবু",
+        "বৈকুণ্ঠ সূত্রধর",
+        "ধরণী সূত্রধর",
+        "যতীন্দ্র ঠাকুর",
+        "আবদুল মালেক",
+        "মীর হোসেন",
+        "রইছ আলী",
+        "হরেন্দ্রচন্দ্র ধর",
+        "যতীন্দ্র চন্দ্র বণিক",
+        "রাধাবিনোদ অধিকারী",
+        "নীরদ চন্দ্র সরকার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "মো. রফিকুল হক আখন্দ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498505,
+          "archiveUrl": "https://songramernotebook.com/archives/498505",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ চলাকালে হানাদাররা কটিয়াদী থানাসহ কিশোরগঞ্জ মহকুমার বিভিন্ন এলাকা থেকে নিরীহ লোকদের ধরে এনে এ বধ্যভূমিতে হত্যা করত। এখানে বিভিন্ন সময়ে ধরে আনা আড়াই শতাধিক বাঙালিকে হত্যার কথা জানা যায়, যদিও নিহতদের সকলের পরিচয় উদ্ধার করা সম্ভব হয়নি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484893,
+          "archiveUrl": "https://songramernotebook.com/archives/484893",
+          "evidenceSnippetBn": "কিশোরগঞ্জ জেলার গচিহাটা রেল স্টেশনের কাছে ধুলদিয়া রেলওয়ে সেতু হচ্ছে একটি বধ্যভূমি। বিভিন্ন স্থান থেকে অসংখ্য মানুষকে এ স্থানে ধরে এনে গুলি করে হত্যা করে পানিতে ফেলে দেয়া হতো।"
+        }
+      ]
+    },
+    "kishoreganj-katiadi-girls-school-killing-field": {
+      "summaryBn": "কটিয়াদী থানা সদরের বালিকা বিদ্যালয়ের সামনে ব্রহ্মপুত্র নদের তীরে পাকবাহিনী ও রাজাকাররা বহু মানুষকে গুলি করে হত্যা করে। ২৭ জুলাই পাঁচজন স্থানীয় দোকানি ও কারিগরসহ আরও ১৪-১৫ জনকে এখানে হত্যা করা হয়। ২৫ আগস্ট শান্তি কমিটির নেতা ও রাজাকার কমান্ডার মেন্দি মিয়ার নেতৃত্বে বাগরাইট ও চারিপাড়া গ্রাম থেকে নয়জনকে ধরে এনে নদীর ঢালে গুলি করা হয়; দুজন বেঁচে গেলেও সাতজন নিহত হন। নিহতদের স্মরণে এখানে একটি স্মৃতিফলক স্থাপিত হয়েছে।",
+      "summaryEn": "On the Brahmaputra bank in front of the girls' school at Katiadi thana headquarters, the Pakistan Army and Razakars shot many people. On 27 July five local shopkeepers and artisans and 14–15 others were killed here. On 25 August, led by Peace Committee leader and Razakar commander Mendi Mia, troops seized nine men from Bagraight and Charipara villages and shot them on the riverbank; two survived and seven were killed. A memorial plaque has since been installed.",
+      "date": {
+        "iso": "1971-07-27",
+        "displayBn": "২৭ জুলাই ও ২৫ আগস্ট ১৯৭১",
+        "displayEn": "27 July and 25 August 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ (২৭ জুলাই ৫ জন নামধারীসহ আরো ১৪-১৫ জন; ২৫ আগস্ট ৭ জন)",
+        "displayEn": "Many people (27 July: 5 named victims and 14–15 others; 25 August: 7)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "অনেক",
+            "note": "27 July: 5 named + 14–15 unnamed; 25 August: 7 killed, 2 survived"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Peace Committee",
+        "Mendi Mia (Peace Committee leader & Razakar commander)"
+      ],
+      "namedMartyrs": [
+        "অশ্বিনী মিস্ত্রী",
+        "ক্ষেত্রমোহন ঘোষ",
+        "সুরেশচন্দ্র নাথ",
+        "বিদ্যাসুন্দর দাস",
+        "রক্ষিতচন্দ্র দাস",
+        "বিনোদ রায়",
+        "আবদুর রশিদ ভূঁইয়া",
+        "আছির উদ্দিন খলিফা",
+        "লাল মিয়া",
+        "আবদুল মোতালিব মতু",
+        "আবদুল খালেক",
+        "আফাজ উদ্দিন",
+        "লালু মিয়া",
+        "মেঘলাল সাহা মেঘু"
+      ],
+      "memorialStatus": "Memorial plaque installed (per source).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মো. রফিকুল হক আখন্দ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497713,
+          "archiveUrl": "https://songramernotebook.com/archives/497713",
+          "evidenceSnippetBn": "যুদ্ধের সময় পাকবাহিনী ও রাজাকাররা এখানে অনেক লোককে নির্দয়ভাবে হত্যা করে।"
+        }
+      ]
+    },
+    "kishoreganj-panaullahchar-algar": {
+      "summaryBn": "১৯৭১ সালের ১৪ এপ্রিল (পহেলা বৈশাখ) পাকিস্তানি বাহিনী জল, স্থল ও আকাশপথে ভৈরব দখলে অভিযান চালালে আতঙ্কিত মানুষ ব্রহ্মপুত্র পার হতে শিবপুর ইউনিয়নের পানাউল্লাহরচর–আলগড়া খেয়াঘাটে জড়ো হয়। হেলিকপ্টার থেকে নামানো ছত্রীসেনারা শহরের দিকে এগোনোর পথে ঘাটে অপেক্ষমাণ নিরস্ত্র নারী-পুরুষ ও শিশুদের ওপর নির্বিচারে গুলি চালিয়ে পাঁচ শতাধিক মানুষকে হত্যা করে। অধিকাংশ নিহতকে নদীতীরে গণকবর দেওয়া হয়; ২০০৭ সালে এখানে একটি স্মৃতিস্তম্ভ নির্মিত হয়।",
+      "summaryEn": "On 14 April 1971 (Pohela Boishakh), as the Pakistan Army attacked Bhairab by river, land and air, terrified residents gathered at the Panaullahchar–Algar ferry ghat in Shibpur Union to cross the Brahmaputra. Paratroopers landed by helicopter, advancing on the town, opened indiscriminate fire on the unarmed crowd of men, women and children, killing more than 500. Most of the dead were buried in a mass grave on the riverbank; a memorial was built here in 2007.",
+      "date": {
+        "iso": "1971-04-14",
+        "displayBn": "১৪ এপ্রিল ১৯৭১ (পহেলা বৈশাখ)",
+        "displayEn": "14 April 1971 (Pohela Boishakh)"
+      },
+      "casualties": {
+        "min": 500,
+        "max": 700,
+        "displayBn": "পাঁচ শতাধিক (মতান্তরে ৬/৭শ)",
+        "displayEn": "More than 500 (other accounts 600–700)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "পাঁচ শতাধিক",
+            "note": ""
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "৫ শতাধিক (মতান্তরে ৬/৭শ)",
+            "note": "archive feature without a cited source"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial built in 2007; survivors describe the site as neglected (per source).",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ফজলুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485865,
+          "archiveUrl": "https://songramernotebook.com/archives/485865",
+          "evidenceSnippetBn": "রেললাইন থেকে পানাউল্লারচর খেয়াঘাটে শত শত মানুষকে একত্রে জমায়েত দেখে তারা নিরস্ত্র জনতার ওপর ঝাঁপিয়ে পড়ে নির্বিচারে গুলি বর্ষণ করে। এ নৃশংস হত্যাযজ্ঞ পাঁচ শতাধিক নিরস্ত্র নারী-পুরুষ, শিশু ও আবাল বৃদ্ধবনিতা শহীদ হন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370290,
+          "archiveUrl": "https://songramernotebook.com/archives/370290",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের শুরুতে ১৪ এপ্রিল ভৈররের শিবপুর ইউনিয়নের ব্রহ্মপুত্রের তীর পানাউল্লাহরচর–আলগড়ায় এক গণহত্যা সংঘটিত হয়। হানাদার বাহিনীর নির্বিচার ব্রাশফায়ারে নিরস্ত্র শিশুসহ অসহায় পাচশতাধিক নারী–পুরুষ নিহত হয়। হানাদার বাহিনীর ভয়ে নিহতদের স্বজনরা লাশ দাফন করতে পারেনি। পরবর্তীতে ৫ শতাধিক (মতান্তরে ৬/৭শ) লাশ ব্রহ্মপুত্র নদের তীরে গণকবর দেওয়া হয়। ২০০৭ সালে এখানে একটি স্মৃতিস্তম্ভ নির্মিত হয়।"
+        }
+      ]
+    },
+    "kishoreganj-sholmara-killing-field": {
+      "summaryBn": "কিশোরগঞ্জ সদর উপজেলার মহিনন্দ ইউনিয়নে অন্নার খালের ওপর শোলমারা সেতু ছিল পাকবাহিনীর অন্যতম বধ্যভূমি, যেখানে বুদ্ধিজীবী, শিক্ষক, মুক্তিযোদ্ধা পরিবারের সদস্য ও সাধারণ মানুষকে হাত-পা বেঁধে গুলি করে হত্যা করা হতো। ১৯৭১ সালের আগস্টের এক দিনে মুক্তিযোদ্ধা কামরুজ্জামান কামরুর বাবা নবী হোসেন ভূইয়াসহ ১০ জনকে একসঙ্গে হত্যা করা হয়। অনেক লাশ খাল দিয়ে ভাস্করখিলা বিলের দিকে ভেসে যায়; উদ্ধার হওয়া অজ্ঞাত ৯ শহীদকে সেতুর পাশে গণকবর দেওয়া হয়, যেখানে জেলা পরিষদ একটি স্মৃতিস্তম্ভ নির্মাণ করেছে।",
+      "summaryEn": "The Sholmara bridge over the Annar canal in Mohinanda Union, Kishoreganj Sadar, was one of the Pakistan Army's killing sites, where intellectuals, teachers, freedom fighters' relatives and ordinary people were tied and shot. On one day in August 1971 ten people, including Nabi Hossain Bhuiyan, father of freedom fighter Kamruzzaman Kamru, were killed together. Many bodies drifted down the canal towards Bhaskarkhila beel; nine unidentified martyrs recovered were buried beside the bridge, where the District Council has built a memorial.",
+      "date": {
+        "iso": "1971-08",
+        "displayBn": "আগস্ট ১৯৭১ (৯ মাস জুড়ে বিভিন্ন সময়ে)",
+        "displayEn": "August 1971 (and at other times during the war)"
+      },
+      "casualties": {
+        "min": 10,
+        "max": null,
+        "displayBn": "অনেক মানুষ (আগস্টের এক দিনে ১০ জন; ৯ অজ্ঞাত শহীদের গণকবর)",
+        "displayEn": "Many people (10 on one day in August; mass grave of 9 unidentified martyrs)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "১০ জন (এক দিনে) ও আরও অনেক",
+            "note": "information assisted by journalist Aminul Haque Sadi"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "নবী হোসেন ভূইয়া"
+      ],
+      "memorialStatus": "Memorial built by the District Council beside the mass grave next to Sholmara bridge (per source).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370289,
+          "archiveUrl": "https://songramernotebook.com/archives/370289",
+          "evidenceSnippetBn": "৭১’র অগাস্টে কোন এক দিন একই সঙ্গে গুলি করে হত্যা করেছিল কিশোরগঞ্জে শহরের আখড়া বাজার এলাকার মুক্তিযোদ্ধা কামরুজ্জামান কামরুর বাবা অবসরপ্রাপ্ত খাদ্য কর্মকর্তা নবী হোসেন ভূইয়াসহ ১০ জন বাঙালিকে।"
+        }
+      ]
+    },
+    "kishoreganj-itna-boyra-killing-field": {
+      "summaryBn": "হাওর অধ্যুষিত ইটনার জয়সিদ্ধ এলাকার বয়রায় পাকবাহিনী স্থানীয় দোসর, রাজাকার ও আলবদরদের সহায়তায় বিভিন্ন এলাকা থেকে বহু বাঙালিকে ধরে এনে গুলি ও বেয়নেটে হত্যা করে মাটিচাপা দেয় বা নদীতে ভাসিয়ে দেয়। নৌকায় ভারতের শরণার্থী শিবিরে যাওয়ার পথে আটক হওয়া হিন্দু পরিবারগুলো, বিশেষ করে মিঠামইনের ছত্রিশ ও ঢালারগাঁও গ্রামের মানুষ, সবচেয়ে বেশি হত্যার শিকার হয় বলে জানা যায়। এখনো এখানে কোনো স্মৃতিসৌধ নির্মিত হয়নি।",
+      "summaryEn": "At Boyra in the Joysiddhi area of haor-dominated Itna, the Pakistan Army, aided by local collaborators, Razakars and Al-Badr, killed many Bengalis brought from various places, shooting or bayoneting them and burying them or casting the bodies into the river. Hindu families intercepted while travelling by boat towards refugee camps in India, especially from Chhatrish and Dhalargaon villages of Mithamain, are said to have suffered most. No memorial has yet been built.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা অজ্ঞাত)",
+        "displayEn": "Many people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial built yet (per source).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370288,
+          "archiveUrl": "https://songramernotebook.com/archives/370288",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালীন ইটনার জয়সিদ্ধ এলাকায় বয়রা বধ্যভূমিতে বহু মানুষকে গুলিতে বা বেয়নেট দিয়ে খুঁচিয়ে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "kishoreganj-hosenpur-kurighat-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৬ আগস্ট রাতে পাকবাহিনী রাজাকারদের সহায়তায় হোসেনপুর উপজেলা সদর বাজার থেকে প্রায় ১৫০ জন নারী-পুরুষকে ধরে ব্রহ্মপুত্র তীরের কুড়িঘাটে নিয়ে হত্যা করে, যাদের অধিকাংশ ছিলেন হিন্দু ধর্মাবলম্বী। নিহতদের মধ্যে বাজারের ব্যবসায়ী, একজন স্কুলছাত্র ও সাহেবেরচরের হেলাল উদ্দিন ছিলেন। গলায় গুলিবিদ্ধ অন্তঃসত্ত্বা বকুল রানী সরকার নদীতে ভেসে গিয়ে বেঁচে যান। স্থানটি হোসেনপুর ডিগ্রী কলেজের পশ্চিম পাশে।",
+      "summaryEn": "On the night of 16 August 1971 the Pakistan Army, aided by Razakars, seized about 150 men and women from Hossainpur bazar and killed them at Kurighat on the bank of the Brahmaputra; most were Hindus. The dead included bazar traders, a schoolboy and Helal Uddin of Sahebarchar. Bakul Rani Sarkar, eight months pregnant and shot in the neck, survived after drifting downstream. The site lies west of Hossainpur Degree College.",
+      "date": {
+        "iso": "1971-08-16",
+        "displayBn": "১৬ আগস্ট ১৯৭১ (রাত)",
+        "displayEn": "16 August 1971 (night)"
+      },
+      "casualties": {
+        "min": 150,
+        "max": 150,
+        "displayBn": "প্রায় ১৫০ জন নারী-পুরুষ",
+        "displayEn": "About 150 men and women",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "প্রায় ১৫০ জন",
+            "note": "survivor speaks of 'more than a hundred'"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "মধুসূদন চন্দ্র সরকার",
+        "সত্যেন্দ্র চন্দ্র মোদক",
+        "মনিন্দ্র চন্দ্র সাহা",
+        "স্বদেশ চন্দ্র সাহা",
+        "হেলাল উদ্দিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370287,
+          "archiveUrl": "https://songramernotebook.com/archives/370287",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৬ অগাস্ট রাতে কিশোরগঞ্জের হোসেনপুর উপজেলা সদর বাজারে পাক হানাদার বাহিনী এদেশীয় রাজাকারদের সহযোগীতায় প্রায় ১৫০ জন নারী–পুরুষদের ধরে নিয়ে কুড়িঘাট স্থানে পালাক্রমে হত্যা করে। যাদের অধিকাংশই ছিল হিন্দু ধর্মালম্বী।"
+        }
+      ]
+    },
+    "kishoreganj-baroitola-massacre": {
+      "summaryBn": "১৯৭১ সালের ১৩ অক্টোবর সকালে একদল পাকসেনা ট্রেনে কর্শাকড়িয়াইল ইউনিয়নের বড়ইতলা গ্রামে আসে। একজন সেনা দলছুট হলে স্থানীয় রাজাকাররা গুজব ছড়ায় যে গ্রামবাসী তাকে গুম করেছে; এরপর পাকসেনা ও তাদের দোসররা আশপাশের আটটি গ্রামের পাঁচ শতাধিক মানুষকে রেললাইনের পাশে জড়ো করে লাইনে দাঁড় করিয়ে গুলি, বেয়নেট ও রাইফেলের বাট দিয়ে হত্যা করে। এ হত্যাযজ্ঞে ৩৬৫ জন নিহত ও দেড় শতাধিক আহত হন। ২০০০ সালে জেলা পরিষদের উদ্যোগে এখানে স্মৃতিসৌধ নির্মাণ শুরু হয়।",
+      "summaryEn": "On the morning of 13 October 1971 a group of Pakistani soldiers came by train to Baroitola village in Karshakarial Union. When one soldier went missing, local Razakars spread a rumour that villagers had made him disappear; the army and its collaborators then rounded up more than 500 people from eight nearby villages beside the railway line, lined them up and killed them with gunfire, bayonets and rifle butts. 365 people were killed and over 150 wounded. Construction of a memorial began in 2000 at the initiative of the District Council.",
+      "date": {
+        "iso": "1971-10-13",
+        "displayBn": "১৩ অক্টোবর ১৯৭১",
+        "displayEn": "13 October 1971"
+      },
+      "casualties": {
+        "min": 365,
+        "max": 365,
+        "displayBn": "৩৬৫ জন নিহত, দেড় শতাধিক আহত (এক প্রত্যক্ষদর্শীর মতে সাড়ে ৩শ’)",
+        "displayEn": "365 killed, over 150 wounded (one eyewitness recalls about 350)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "৩৬৫ জন",
+            "note": "eyewitness Firoz Uddin of Chikonirchar recalls about 350"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial (smritisoudho) construction begun in 2000 by the District Council (per source).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370286,
+          "archiveUrl": "https://songramernotebook.com/archives/370286",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৩ অক্টোবর কিশোরগঞ্জের বড়ইতলা গ্রামে পাকবাহিনী নৃশংস গণহত্যা করে। একই সঙ্গে ৩৬৫ জন নিরীহ মানুষকে হত্যা করে এবং তাদের হাতে আরও দেড় শতাধিক মানুষ আহত হয়।"
+        }
+      ]
+    }
+  }
+}

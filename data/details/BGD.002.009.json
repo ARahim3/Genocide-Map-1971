@@ -1,0 +1,409 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.002.009",
+    "district": "Lakshmipur",
+    "districtBn": "লক্ষ্মীপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "lakshmipur-madam-bridge-killing-field": {
+      "summaryBn": "লক্ষ্মীপুর শহরের পূর্বদিকে রহমতখালী খালের ওপর মাদাম ব্রিজ ছিল পাকিস্তানি বাহিনী ও রাজাকারদের অন্যতম হত্যাস্থল; মাত্র ১ কিলোমিটার দূরের বাগবাড়ি নির্যাতনকেন্দ্র থেকে বন্দিদের এনে হত্যা করে লাশ খরস্রোতা খালে ফেলা হতো বা ব্রিজের পাশে মাটিচাপা দেওয়া হতো। মে মাসে মুক্তিযোদ্ধারা মূল সেতুটি উড়িয়ে দিলে পাকবাহিনী পাশে একটি বেইলি ব্রিজ তৈরি করে এবং সেখানেও বহু নারী-পুরুষকে হত্যা করে নদীতে ভাসিয়ে দেয়। ২০১১ সালের ডিসেম্বরে বধ্যভূমিটি চিহ্নিত ও সংরক্ষণ করে নামফলক লাগানো হয়।",
+      "summaryEn": "Madam Bridge over the Rahmatkhali canal, east of Lakshmipur town, was a major killing site of the Pakistan Army and Razakars: prisoners from the Bagbari torture centre, about 1 km away, were killed here and thrown into the fast-flowing canal or buried beside the bridge. After freedom fighters blew up the original bridge in May, the army built a Bailey bridge nearby, where many more men and women were killed and their bodies set adrift. The site was identified, preserved and marked with a plaque in December 2011.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মে – ডিসেম্বর ১৯৭১",
+        "displayEn": "May – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ; একটি বিবরণ অনুযায়ী আশপাশের গর্তে ২ শতাধিক শহীদের লাশ পুঁতে রাখা হয়",
+        "displayEn": "Countless people; one account states over 200 bodies were buried in pits nearby",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "অসংখ্য (countless)",
+            "note": "Killed and buried at the bridge; bodies also thrown into the canal."
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "২ শতাধিক (200+)",
+            "note": "Unattributed archive post (Rahmatkhali river killing field): bodies of over 200 martyrs buried in pits near the bridge."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Identified and preserved in December 2011 on the initiative of Lakshmipur Municipality mayor and freedom fighter Abu Taher; a name plaque stands west of the bridge, south of the main road, and the site was walled in 2011. (Sources give 16 and 14 December 2011 respectively for the marking.)",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502173,
+          "archiveUrl": "https://songramernotebook.com/archives/502173",
+          "evidenceSnippetBn": "হানাদার বাহিনী বাগবাড়িতে মুক্তিযুদ্ধের পক্ষের লোকজনকে ধরে নির্যাতন শেষে মাটিচাপা দিত, অনেককে হত্যা করে ব্রিজের নিচে খরস্রোত খালে ফেলে দিত। তারা আবার অনেক লাশ ব্রিজের পাশে মাটিচাপা দিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502173,
+          "archiveUrl": "https://songramernotebook.com/archives/502173",
+          "evidenceSnippetBn": "২০১১ সালের ১৬ই ডিসেম্বর বিশিষ্ট মুক্তিযোদ্ধা ও লক্ষ্মীপুর পৌরসভার মেয়র আবু তাহেরের উদ্যোগে মাদাম ব্রিজ বধ্যভূমি ও গণকবর চিহ্নিত করে এটি যথাযথভাবে সংরক্ষণের উদ্যোগ গ্রহণ করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372301,
+          "archiveUrl": "https://songramernotebook.com/archives/372301",
+          "evidenceSnippetBn": "লক্ষ্মীপুরের মাদাম ব্রিজে গণহত্যা চালানো হয়। এখানকার বধ্যভূমিটি সংরক্ষণ করা হয়েছে। ২০১১ সালের ১৪ ডিসেম্বর সেটি চিহ্নিত করে ফলক লাগানো হয়েছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372300,
+          "archiveUrl": "https://songramernotebook.com/archives/372300",
+          "evidenceSnippetBn": "রাজাকার আলবদরদের সহায়তায় পাক বাহিনী অসংখ্য নারী পুরুষকে ধরে এনে এই সেতুর পাশে হত্যা করে রহমতখালী নদীতে লাশ ভাসিয়ে দিতো। এছাড়া ওই এলাকার মাটির গর্তে ২ শতাধিক শহীদের লাশ পুঁতে রাখে।"
+        }
+      ]
+    },
+    "lakshmipur-mandari-bazar-bridge-killing-field": {
+      "summaryBn": "মে মাসের শেষদিকে মান্দারী বাজারে লক্ষ্মীপুরের সবচেয়ে বড় রাজাকার ক্যাম্প স্থাপিত হয়, যার প্রধান ছিল বটতলী ইউনিয়নের চেয়ারম্যান আবদুল জলিল ওরফে ননী চেয়ারম্যান। মে থেকে নভেম্বর পর্যন্ত জেলার বিভিন্ন স্থান থেকে রাজনৈতিক কর্মী, মুক্তিযোদ্ধা ও সমর্থকদের ধরে এনে নির্যাতনের পর গুলি করে হত্যা করে লাশ মান্দারী ব্রিজের নিচের খালে ফেলা হতো। স্বাধীনতার পর শুকনো মৌসুমে এখানে বহু মানুষের হাড়গোড় পাওয়া যায়।",
+      "summaryEn": "In late May the largest Razakar camp in Lakshmipur was set up at Mandari Bazar, headed by Abdul Jalil alias Noni Chairman, chairman of Batoli Union. From May to November, political workers, freedom fighters and their supporters brought from across the district were tortured, shot and thrown into the canal beneath Mandari Bridge. After independence, the remains of many people were found here in the dry season.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মে – নভেম্বর ১৯৭১",
+        "displayEn": "May – November 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক নিরীহ মানুষ; স্বাধীনতার পর বহু মানুষের হাড়গোড় পাওয়া যায়",
+        "displayEn": "Many civilians; remains of numerous people found after independence",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars",
+        "Pakistan Army",
+        "EPCAF / Militia",
+        "Abdul Jalil alias Noni Chairman"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502213,
+          "archiveUrl": "https://songramernotebook.com/archives/502213",
+          "evidenceSnippetBn": "রাজাকাররা রাজনৈতিক কর্মী, মুক্তিযুদ্ধের সমর্থক ও মুক্তিযোদ্ধাদের ধরে এনে এ ক্যাম্পে নির্মম নির্যাতন শেষে গুলি করে হত্যা করে মান্দারী ব্রিজের নিচ দিয়ে প্রবাহিত খরস্রোতা খালে ফেলে দিত। মে থেকে নভেম্বরের মধ্যে অনেক নিরীহ মানুষকে হত্যা করে এ ব্রিজের নিচে ফেলে দেয়া হয়। লক্ষ্মীপুর জেলার বিভিন্ন স্থান থেকে ধরে আনা মানুষকে এখানে হত্যা করা হয়। স্বাধীনতার পর শুকনো মৌসুমে এখানে বহু মানুষের হাড়গোড় পাওয়া গেছে।"
+        }
+      ]
+    },
+    "lakshmipur-bagbari-mass-grave": {
+      "summaryBn": "লক্ষ্মীপুর শহরের বাগবাড়ির সারের গুদামে পাকিস্তানি বাহিনী তাদের প্রধান ঘাঁটি ও জেলার কেন্দ্রীয় নির্যাতনকেন্দ্র স্থাপন করে; জেলার অন্যান্য ক্যাম্প এখান থেকেই নিয়ন্ত্রিত হতো। নয় মাস ধরে মুক্তিযোদ্ধা, নারী ও সাধারণ মানুষকে এখানে এনে নির্যাতনের পর হত্যা করে কাছেই গণকবরে মাটিচাপা দেওয়া হতো; অক্টোবরের শেষদিকে ধর্মপুর থেকে আনা ৬০ জনকে সারিবদ্ধ করে গুলি করা হয়, যাদের অধিকাংশ নিহত হন। স্বাধীনতার পর গণকবরটি সংরক্ষণ করে শহীদ-সমাধি নির্মাণ করা হয়।",
+      "summaryEn": "The Pakistan Army set up its main base and the district's central torture centre in the fertilizer godown at Bagbari, Lakshmipur town, from where its other camps in the district were controlled. Throughout the nine months, freedom fighters, women and civilians were brought here, tortured, killed and buried in a mass grave nearby; in late October some 60 people seized from Dharmapur were lined up and shot, most of them dying. After independence the mass grave was preserved and a martyrs' tomb built.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (নয় মাস; অক্টোবরের শেষদিকে ধর্মপুরের ৬০ জনকে গুলি)",
+        "displayEn": "1971 (throughout the war; 60 people from Dharmapur shot in late October)"
+      },
+      "casualties": {
+        "min": 400,
+        "max": 500,
+        "displayBn": "৪০০–৫০০ জনের গণকবর (একটি তালিকা অনুযায়ী); অক্টোবরের শেষদিকে একদিনেই ৬০ জনের অধিকাংশ নিহত",
+        "displayEn": "Mass grave of 400–500 people (per one list); most of 60 people shot on a single day in late October",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "৪০০-৫০০ (400–500)",
+            "note": "District mass-grave list: grave of 400–500 Muslims and Hindus."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "৬০ জনের অধিকাংশ (most of 60)",
+            "note": "Single late-October shooting of 60 people from Dharmapur; overall toll not given."
+          },
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "অসংখ্য (countless)",
+            "note": "Countless people of the district buried here."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "EPCAF / Militia",
+        "Major Imtiaz (camp commander)"
+      ],
+      "namedMartyrs": [
+        "ডা. ললিত মোহন মজুমদার",
+        "ডা. হরেকৃষ্ণ মজুমদার",
+        "আলী হায়দার (শাহাপুর)",
+        "শাহাদত উল্লা (বিজয় নগর)",
+        "আ. আউয়াল (বিজয় নগর)",
+        "গণেশ চন্দ্র মজুমদার (বিজয় নগর)"
+      ],
+      "memorialStatus": "Mass grave preserved after independence; a martyrs' tomb (shahid-samadhi) was later built.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501261,
+          "archiveUrl": "https://songramernotebook.com/archives/501261",
+          "evidenceSnippetBn": "হানাদার বাহিনী বাগবাড়ির সারের গুদামে জেলার কেন্দ্রীয় নির্যাতন কেন্দ্ৰ স্থাপন করে। জেলার বিভিন্ন স্থানে পাকসেনা, রাজাকার ও মিলিশিয়ারা হামলা চালিয়ে যে-সকল সাধারণ মানুষ, মুক্তিযোদ্ধা ও নারীকে আটক করত তাদের বাগবাড়ির নির্যাতন সেলে এনে রাখত। তাদের অনেককে হত্যা করে রাতের অন্ধকারে এখানে মাটিচাপা দিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501261,
+          "archiveUrl": "https://songramernotebook.com/archives/501261",
+          "evidenceSnippetBn": "স্বাধীনতার পর বাগবাড়ি গণকবর সংরক্ষণ করা হয়। পরে এখানে শহীদ-সমাধি নির্মিত হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485200,
+          "archiveUrl": "https://songramernotebook.com/archives/485200",
+          "evidenceSnippetBn": "কেবল অক্টোবর মাসের শেষ দিকেই ধর্মপুর থেকে ৬০ জন স্বাধীনতাকামী বাঙালিকে ধরে এনে লাইনে দাঁড় করিয়ে গুলি চালানো হয়। এঁদের অধিকাংশই সেদিন প্রাণ হারাল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485200,
+          "archiveUrl": "https://songramernotebook.com/archives/485200",
+          "evidenceSnippetBn": "দীপক মজুমদারের কাছ থেকে জানা যায়, সেদিন পাকিস্তানিদের গুলিতে তাঁর বাবা ডা. ললিত মোহন মজুমদার এবং কাকা ডা. হরেকৃষ্ণ মজুমদার আরো অনেকের সঙ্গে নিহত হন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489016,
+          "archiveUrl": "https://songramernotebook.com/archives/489016",
+          "evidenceSnippetBn": "লক্ষ্মীপুর বাগবাড়িতে ৪০০- ৫০০জন মুসলমান ও হিন্দুর\nগণকবর রয়েছে । এখানে পাকিস্তান বাহিনীর ২৫০-৩০০জনের একটি ক্যাম্প ছিল, যার অধিনায়ক ছিল মেজর ইমতিয়াজ । এ ক্যাম্পে একটি নির্যাতনকেন্দ্র ছিল, এতে লক্ষ্মীপুরের মুক্তিযোদ্ধা ও এলাকাবাসীকে ধরে এনে নানা নির্যাতনের মাধ্যমে হত্যা করা হতো এবং গণকবর দেওয়া হতো।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372298,
+          "archiveUrl": "https://songramernotebook.com/archives/372298",
+          "evidenceSnippetBn": "লক্ষ্মীপুরের তৎকালীন বাগানবাড়িস্থ বর্তমান সদর উপজেলা বিএডিসির গুদামঘরটি রাজাকার, আলবদর, পাকসেনা ও মিলিশিয়া পুলিশের নির্যাতন কেন্দ্র ছিল। এখানে অসংখ্য নারী-পুরুষকে ধরে এনে নির্যাতন চালিয়ে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "lakshmipur-kuruarchar-mass-grave": {
+      "summaryBn": "স্বাধীনতার পর লক্ষ্মীপুর সদরের তৎকালীন বাগানবাড়ীর উত্তরে কুরুয়ারচরের একটি গভীর গর্ত থেকে ৭০ জনের হাড়গোড় উদ্ধার করা হয় বলে স্থানীয় মুক্তিযোদ্ধা নেতারা জানান। পাশের শহীদ স্মৃতি প্রাথমিক বিদ্যালয় ভবন নির্মাণের সময় আরো ১০টি মাথার খুলি পাওয়া যায়। সমাধিস্থলটি সংরক্ষিত আছে।",
+      "summaryEn": "After independence, the remains of 70 people were recovered from a deep pit at Kuruarchar, north of the then Baganbari in Lakshmipur Sadar, according to local freedom-fighter leaders. Ten more skulls were found while building the neighbouring Shaheed Smriti primary school. The burial site has been preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর গণকবর উদ্ধার)",
+        "displayEn": "1971 (grave uncovered after independence)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "স্থানীয় মুক্তিযোদ্ধাদের ভাষ্যমতে গর্ত থেকে ৭০ জনের হাড়গোড় এবং পাশে আরো ১০টি মাথার খুলি",
+        "displayEn": "Per local freedom fighters: remains of 70 people from the pit and 10 more skulls nearby",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "৭০ + ১০টি খুলি (70 + 10 skulls)",
+            "note": "Reported by district freedom-fighter unit commander Anwarul Haque Master and headmaster Hossain Haider Bhuiyan."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "The burial site has been preserved.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372299,
+          "archiveUrl": "https://songramernotebook.com/archives/372299",
+          "evidenceSnippetBn": "স্বাধীনতার পর লক্ষ্মীপুর সদর উপজেলার তৎকালীন বাগানবাড়ীর উত্তর দিকে কুরুয়ারচর নামক স্থানে একটি গভীর গর্ত থেকে ৭০টি লাশের হাড়গোড় উদ্ধার করা হয়। এখানেই তাঁদের সমাধিস্থল সংরক্ষণ করা হয়েছে। একই সময়ে পার্শ্ববর্তী শহীদ স্মৃতি প্রাথমিক বিদ্যালয় ভবন নির্মাণ করতে গিয়েও আরো ১০টি মাথার খুলি পাওয়া যায়।"
+        }
+      ]
+    },
+    "lakshmipur-basubazar-mass-grave": {
+      "summaryBn": "উত্তর হামছাদি ইউনিয়নের বাসুবাজারে রামগঞ্জ সড়কের পাশের এই গণকবরে লক্ষ্মীপুরের বিভিন্ন যুদ্ধে শহীদ মুক্তিযোদ্ধাদের স্থানীয় জনসাধারণ সমাহিত করে। প্রথমে ছাত্র মুক্তিযোদ্ধা আবুল বাসারকে এবং পরে আরো কয়েকজনকে এখানে কবর দেওয়া হয়। এলাকাবাসী কবরটি সংরক্ষণ করেছে ও প্রতিবছর শ্রদ্ধা নিবেদন করে, তবে কোনো স্মৃতিসৌধ নির্মিত হয়নি।",
+      "summaryEn": "At Basubazar in Uttar Hamchhadi Union, beside the Ramganj road, local people buried freedom fighters killed in various battles in Lakshmipur. Student freedom fighter Abul Basar was buried here first, followed by several others. Residents maintain the grave and pay tribute every year, but no memorial has been built.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 4,
+        "max": null,
+        "displayBn": "৪ জন শহীদের নাম উল্লেখিত",
+        "displayEn": "4 named martyrs",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "৪ (named)",
+            "note": "Abul Basar buried first, then 'several others'; four named."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "আবুল বাসার",
+        "আতিক উল্যা",
+        "জয়নাল আবেদিন",
+        "রফিকুল হায়দার চৌধুরী"
+      ],
+      "memorialStatus": "Preserved by local residents, with annual floral tributes; no memorial structure built.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501494,
+          "archiveUrl": "https://songramernotebook.com/archives/501494",
+          "evidenceSnippetBn": "লক্ষ্মীপুর জেলার বিভিন্ন যুদ্ধে শহীদ মুক্তিযোদ্ধাদের স্থানীয় জনসাধারণ এ গণকবরে সমাহিত করে। এখানে প্রথম সমাহিত করা হয় বীর মুক্তিযোদ্ধা শহীদ আবুল বাসারকে। পরে আরো কয়েকজনকে কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501494,
+          "archiveUrl": "https://songramernotebook.com/archives/501494",
+          "evidenceSnippetBn": "বাসুবাজার গণকবরে সমাহিত শহীদরা হলেন- আবুল বাসার (পিতা ওয়াজি উল্যা চেয়ারম্যান, ভাঙ্গা খা, লক্ষ্মীপুর; ছাত্র), আতিক উল্যা (পিতা মৌলভী মনতাজ উদ্দিন, মধ্য কেরোয়া, রায়পুর; শ্রমিক), জয়নাল আবেদিন (বরিশাল; পুলিশ) এবং মুক্তিযোদ্ধা রফিকুল হায়দার চৌধুরী (পিতা মোখলেসুর রহমান মাস্টার, উত্তর হামছাদি, লক্ষ্মীপুর)।"
+        }
+      ]
+    },
+    "lakshmipur-happy-road-shaheed-minar-killing-field": {
+      "summaryBn": "লক্ষ্মীপুরে বর্তমান হ্যাপি রোডের পাশে শহীদ মিনারের দক্ষিণের স্থানটি ছিল একটি বধ্যভূমি। এখানে বহু মানুষকে ধরে এনে হত্যা করে মাটিচাপা দেওয়া হতো অথবা রহমত আলী খালে ফেলে দেওয়া হতো। প্রত্যক্ষদর্শী ডা. আবুল বাসারের ভাষ্যে, পুরো নয় মাস এই খাল দিয়ে অসংখ্য লাশ ভেসে গেছে।",
+      "summaryEn": "The ground south of the Shaheed Minar beside today's Happy Road in Lakshmipur was a killing field. Many people were brought here, killed and buried, or thrown into the Rahmat Ali canal. Eyewitness Dr. Abul Basar recalled that countless bodies floated down the canal throughout the nine months.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (নয় মাস)",
+        "displayEn": "1971 (throughout the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless people",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485824,
+          "archiveUrl": "https://songramernotebook.com/archives/485824",
+          "evidenceSnippetBn": "বর্তমানে হ্যাপি রোডের পাশে শহীদ মিনারের দক্ষিণের স্থানটিতেও ছিল বধ্যভূমি। অসংখ্য মানুষকে ধরে এনে এখানে হত্যা করে মাটিচাপা দিয়ে রাখা হতো অথবা রহমত আলী খালে ফেলে দেয়া হতো। প্রত্যক্ষদর্শী ডা. আবুল বাসার বলেছেন, ‘একাত্তরের গোটা নয় মাসেই এই খাল দিয়ে অসংখ্য মানুষের লাশ ভেসে গেছে।’"
+        }
+      ]
+    },
+    "lakshmipur-raipur-lm-high-school-bridge-mass-grave": {
+      "summaryBn": "রায়পুর পৌর শহরের এল এম হাইস্কুলের পূর্ব-দক্ষিণে ব্রিজের পাশে একটি গণকবর রয়েছে। রাজাকাররা মুক্তিযুদ্ধের পক্ষের লোকজনকে রায়পুর মাদ্রাসা ক্যাম্পে এনে নির্যাতনের পর হত্যা করে এখানে কবর দিত। এখানে ৬-৭ জন মুক্তিযোদ্ধা ও আওয়ামী লীগ নেতা-কর্মীর কবর রয়েছে।",
+      "summaryEn": "A mass grave lies beside the bridge south-east of L M High School in Raipur town. Razakars brought pro-liberation people to their Raipur madrasa camp, tortured and killed them, and buried them here. It holds the graves of 6–7 freedom fighters and Awami League leaders and workers.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 7,
+        "displayBn": "৬-৭ জন মুক্তিযোদ্ধা ও আওয়ামী লীগ নেতা-কর্মী",
+        "displayEn": "6–7 freedom fighters and Awami League activists",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "৬-৭",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "গাজী গিয়াস উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497614,
+          "archiveUrl": "https://songramernotebook.com/archives/497614",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় -রাজাকার-রা রায়পুর মাদ্রাসা ক্যাম্পে মুক্তিযুদ্ধের পক্ষের লোকজনকে ধরে এনে নির্যাতন করে হত্যা করত এবং উক্ত গণকবরে কবর দিত। এখানে ৬-৭ জন মুক্তিযোদ্ধা ও ← আওয়ামী লীগ নেতা-কর্মীর গণকবর রয়েছে।"
+        }
+      ]
+    },
+    "lakshmipur-raipur-ana-mia-hajir-mor-mass-grave": {
+      "summaryBn": "রায়পুর-হায়দরগঞ্জ রোডের আনা মিয়া হাজীর মোড়ের পশ্চিম পাশে মুক্তিযোদ্ধাদের গণকবর রয়েছে। রায়পুরের বিভিন্ন ক্যাম্পে নির্যাতনের পর হত্যা করা মুক্তিযোদ্ধা ও স্বাধীনতার পক্ষের লোকজনকে এখানে কবর দেওয়া হয়। পাকিস্তানি সেনারা রাজাকারদের সহায়তায় রায়পুরে ব্যাপক অগ্নিসংযোগ, লুটপাট, ধর্ষণ ও গণহত্যা চালায়।",
+      "summaryEn": "Graves of freedom fighters lie on the west side of Ana Mia Hajir Mor on the Raipur–Haiderganj road. Freedom fighters and pro-liberation people tortured and killed at various camps in Raipur were buried here. With Razakar help, the Pakistan Army carried out widespread arson, looting, rape and killing of villagers in Raipur.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা উল্লেখ নেই",
+        "displayEn": "Number not stated",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "গাজী গিয়াস উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496863,
+          "archiveUrl": "https://songramernotebook.com/archives/496863",
+          "evidenceSnippetBn": "রায়পুরের বিভিন্ন ক্যাম্প থেকে নির্যাতনপূর্বক হত্যা করে মুক্তিযােদ্ধা ও স্বাধীনতার পক্ষের লােকদের এসব গণকবরে কবর দেয়া হয়।"
+        }
+      ]
+    }
+  }
+}

@@ -507,6 +507,34 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Barakpur village, Dighalia (the Razakar camp village; Nikeripara mosque not in OSM)"
+    },
+    "kushtia-housing-estate-killing-field": {
+      "lat": 23.89255,
+      "lng": 89.1385,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Kushtia Housing Estate area (OSM: Housing Graveyard)"
+    },
+    "kishoreganj-siddheshwari-kalibari-ghat-killing-field": {
+      "lat": 24.42642,
+      "lng": 90.78863,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "200 m south-west of Kishoreganj railway station (Kalibari Ghat on the Narsunda; automated match was the river line)"
+    },
+    "kishoreganj-manipurghat-killing-field": {
+      "lat": 24.42642,
+      "lng": 90.78863,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Kishoreganj town (Manipurghat, 1 km south of Barabazar, is not in OSM; automated match was the river line)"
+    },
+    "lakshmipur-basubazar-mass-grave": {
+      "lat": 22.92673,
+      "lng": 90.87217,
+      "precision": "upazila",
+      "source": "hdx-adm3-centroid",
+      "label": "Basubazar / Uttar Hamchhadi: not in OSM, kept at the upazila HQ (automated match was a road)"
     }
   }
 }

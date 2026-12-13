@@ -1,0 +1,880 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.006",
+    "district": "Kushtia",
+    "districtBn": "কুষ্টিয়া",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "kushtia-police-line-killing-field": {
+      "summaryBn": "একাত্তরে কুষ্টিয়া পুলিশ লাইন ছিল পাকিস্তানি সেনাদের ঘাঁটি। বিহারি ও রাজাকারদের সহায়তায় সন্দেহভাজন বাঙালিদের এখানে ধরে এনে নির্মম নির্যাতন করা হতো। যাদের হত্যার জন্য বাছাই করা হতো, তাদের রাজাকার ও বিহারিদের হাতে তুলে দেওয়া হতো এবং কাছের রেললাইনের নির্জন স্থানে নিয়ে গুলি বা জবাই করে মারা হতো। এখানকার বন্দিদশা থেকে নিয়ে গিয়ে অধ্যাপক দুর্গাদাস সাহাকে হত্যা করা হয়।",
+      "summaryEn": "In 1971 the Kushtia Police Line was a Pakistan Army base. With help from Bihari collaborators and Razakars, suspected Bengalis were brought here and brutally tortured. Those marked for death were handed to Razakars and Biharis, taken to a secluded spot on the nearby railway line and shot or slaughtered. Professor Durgadas Saha was taken from captivity here and killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; বহু সন্দেহভাজন বাঙালি",
+        "displayEn": "Unknown; many suspected Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "অধ্যাপক দুর্গাদাস সাহা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবুল আহসান চৌধুরী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485063,
+          "archiveUrl": "https://songramernotebook.com/archives/485063",
+          "evidenceSnippetBn": "কুষ্টিয়ার পুলিশ লাইন ছিল পাকসেনাদের ঘাঁটি। বিহারি ও রাজাকারদের সহায়তায় সন্দেহভাজন বাঙালিদের এখানে ধরে আনা হতো।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370354,
+          "archiveUrl": "https://songramernotebook.com/archives/370354",
+          "evidenceSnippetBn": "হতভাগ্য এই মানুষগুলোকে পার্শবর্তী রেললাইনের নির্জন স্থানে নিয়ে যাওয়া হতো। সেখানে গুলি চালিয়ে কিংবা জবাই করে মারা হতো তাঁদের।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370354,
+          "archiveUrl": "https://songramernotebook.com/archives/370354",
+          "evidenceSnippetBn": "কুষ্টিয়া পুলিশলাইন ছিল পাকসেনাদের ঘাঁটি। বিহারি ও রাজাকারের সহয়তায় সন্দেহভাজন বাঙালিদের এখানে ধরে আনা হতো। চলতো অকথ্য নির্যাতন।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৬০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370354,
+          "archiveUrl": "https://songramernotebook.com/archives/370354",
+          "evidenceSnippetBn": "পুলিশ লাইনের বন্দীদশা থেকে ধরে নিয়ে গিয়ে হত্যা করা হয় অধ্যাপক দুর্গাদাস সাহাকে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370354,
+          "archiveUrl": "https://songramernotebook.com/archives/370354",
+          "evidenceSnippetBn": "যাঁদেরকে হত্যা করত তাঁদের হস্তান্তর করা হতো রাজাকার ও বিহারিদের কাছে।"
+        }
+      ]
+    },
+    "kushtia-roxy-cinema-alley": {
+      "summaryBn": "কুষ্টিয়ার রক্সি সিনেমা হল ছিল শান্তি কমিটি ও বিহারি রাজাকারদের প্রধান আস্তানা। শহরের হত্যা-তালিকা এখানেই তৈরি ও কার্যকর করার সিদ্ধান্ত হতো বলে জানা যায়। তালিকাভুক্তদের পাশের গড়াই নদীর চরে নিয়ে হত্যা করা হতো।",
+      "summaryEn": "Kushtia's Roxy Cinema Hall was the main base of the Peace Committee and Bihari Razakars. Accounts say the town's kill lists were drawn up and ordered here. Those listed were taken to the adjacent Gorai River sandbar and killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Peace Committee",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবুল আহসান চৌধুরী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485460,
+          "archiveUrl": "https://songramernotebook.com/archives/485460",
+          "evidenceSnippetBn": "রক্সি সিনেমা হল ছিল শান্তি কমিটি ও বিহারি রাজাকারদের প্রধান আস্তানা। শোনা যায়, শহরের হত্যা-তালিকা এখানেই প্রণীত এবং কার্যকর হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370355,
+          "archiveUrl": "https://songramernotebook.com/archives/370355",
+          "evidenceSnippetBn": "কুষ্টিয়ায় রক্সি সিনেমা হল ছিল শান্তি কমিটি ও বিহারি রাজাকারদের প্রধান আস্তানা।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370355,
+          "archiveUrl": "https://songramernotebook.com/archives/370355",
+          "evidenceSnippetBn": "এখানেই তারা শহরের হয়া–তালিকা প্রণয়ন এবং কার্যকর করার সিদ্ধান্ত গ্রহণ করতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370355,
+          "archiveUrl": "https://songramernotebook.com/archives/370355",
+          "evidenceSnippetBn": "কুষ্টিয়ায় রক্সি সিনেমা হল ছিল শান্তি কমিটি ও বিহারি রাজাকারদের প্রধান আস্তানা।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370355,
+          "archiveUrl": "https://songramernotebook.com/archives/370355",
+          "evidenceSnippetBn": "এখানেই তারা শহরের হয়া–তালিকা প্রণয়ন এবং কার্যকর করার সিদ্ধান্ত গ্রহণ করতো।"
+        }
+      ]
+    },
+    "kushtia-gorai-river-char": {
+      "summaryBn": "বিহারি রাজাকাররা কুষ্টিয়ার বিভিন্ন ঘাঁটি ও রক্সি সিনেমা হলের আস্তানা থেকে বন্দিদের গড়াই নদীর চরে নিয়ে হত্যা করত। লাশ চরেই পুঁতে ফেলা হতো, কখনো নদীতে ভাসিয়ে দেওয়া হতো। কুষ্টিয়া পৌরসভার ভাইস চেয়ারম্যান আবুল কাশেমকে (অন্য সূত্রে 'আবুল কাছেম') এখানে হত্যা করা হয়।",
+      "summaryEn": "Bihari Razakars brought captives from various bases in Kushtia, including their Roxy Cinema headquarters, to the Gorai River sandbar and killed them. Bodies were buried in the sand or sometimes set adrift in the river. Abul Kashem (spelled 'Abul Kachhem' in another source), vice-chairman of Kushtia Municipality, was killed here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; বহু বন্দি",
+        "displayEn": "Unknown; many captives",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "আবুল কাশেম (আবুল কাছেম), কুষ্টিয়া পৌরসভার ভাইস চেয়ারম্যান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবুল আহসান চৌধুরী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485460,
+          "archiveUrl": "https://songramernotebook.com/archives/485460",
+          "evidenceSnippetBn": "বিহারিরা পাশেই গড়াই নদীর চরে নিয়ে গিয়ে হত্যা করে লাশ চরে পুঁতে ফেলত। আবার কখনো কখনো নদীর জলে ভাসিয়ে দিত রক্তাক্ত লাশ। এভাবেই হত্যা করা হয় কুষ্টিয়া পৌরসভার ভাইস চেয়ারম্যান আবুল কাশেমকে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370356,
+          "archiveUrl": "https://songramernotebook.com/archives/370356",
+          "evidenceSnippetBn": "বিহারি রাজাকাররা কুষ্টিয়ার বিভিন্ন ঘাঁটি থেকে হতভাগ্য বন্দিদের ধরে নিয়ে গড়াই নদীর চলে হত্যা করে লাশ সেখানেই পুঁতে ফেলতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370356,
+          "archiveUrl": "https://songramernotebook.com/archives/370356",
+          "evidenceSnippetBn": "এখানেই কুষ্টিয়া পৌরসভার ভাইস–চেয়ারম্যান আবুল কাছেমকে হত্যা করে হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370356,
+          "archiveUrl": "https://songramernotebook.com/archives/370356",
+          "evidenceSnippetBn": "বিহারি রাজাকাররা কুষ্টিয়ার বিভিন্ন ঘাঁটি থেকে হতভাগ্য বন্দিদের ধরে নিয়ে গড়াই নদীর চলে হত্যা করে লাশ সেখানেই পুঁতে ফেলতো।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370356,
+          "archiveUrl": "https://songramernotebook.com/archives/370356",
+          "evidenceSnippetBn": "আবার কখনো কখনো নদীর জলে ভাসিয়ে দিতো কোন কোন লাশ।"
+        }
+      ]
+    },
+    "kushtia-housing-estate-killing-field": {
+      "summaryBn": "কুষ্টিয়া শহরতলির বিহারি-অধ্যুষিত হাউজিং এস্টেট ছিল একটি বড় বধ্যভূমি; শহর থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হতো এবং লাশ পায়খানার ট্যাঙ্ক বা পাশের খালে ফেলা হতো। এস্টেটেরই অংশ হাউজিং কলোনিতে পাকিস্তানি বাহিনী সব বয়সী নারীদের আটকে রেখে যৌন নির্যাতন চালাত, এবং বহু নারী-পুরুষকে হত্যা করা হয়। হত্যাকাজে ব্যবহৃত একটি জীর্ণ ঘর এস্টেটের দক্ষিণ-পূর্ব পাশে এখনো দাঁড়িয়ে আছে বলে উল্লেখ আছে।",
+      "summaryEn": "The Bihari-dominated Housing Estate on the outskirts of Kushtia town was a major killing site: Bengalis seized in town were brought here and killed, their bodies thrown into septic tanks or the adjoining canal. In the Housing Colony, part of the estate, Pakistani forces held women and girls of all ages and subjected them to sexual violence, and many men and women were killed. A dilapidated building used as a killing room is reported to still stand on the estate's south-east side.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; বহু নারী-পুরুষ",
+        "displayEn": "Unknown; many men and women",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485782,
+          "archiveUrl": "https://songramernotebook.com/archives/485782",
+          "evidenceSnippetBn": "কুষ্টিয়া শহরতলির বিহারি অধ্যুষিত হাউজিং এস্টেট হলো আর এক বধ্যভূমি। নির্মম গণহত্যার নীরব সাক্ষী এই হাউজিং এলাকা। শহর থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হতো। লাশগুলো কখনো পায়খানার ট্যাঙ্ক, কখনো পাশের ক্যানেলে ফেলে দেয়া হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484378,
+          "archiveUrl": "https://songramernotebook.com/archives/484378",
+          "evidenceSnippetBn": "শহরের আরেকটি বধ্যভূমি হলো হাউজিং কলোনি। এখানে পাকবাহিনী কিশোরী, তরুণীসহ সব বয়সী মেয়েদের ধরে এনে আটকে রেখে পাশবিক নির্যাতন চালাত।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370367,
+          "archiveUrl": "https://songramernotebook.com/archives/370367",
+          "evidenceSnippetBn": "কুষ্টিয়া শহরতলীর বিহারি অধ্যুষিত হাউজিং এস্টেট হলো একটি বধ্যভূমি। নির্মম গণহত্যার নীরব সাক্ষী এই হাউজিং এলাকা। শহর থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৯–৪০০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370367,
+          "archiveUrl": "https://songramernotebook.com/archives/370367",
+          "evidenceSnippetBn": "হত্যাকুঠি হিসেবে ব্যবহারিত একটু ভগ্নজীর্ন ঘর এখনো হাউজিং – এত দক্ষিন পুর্ব –পাশে দাঁড়িয়ে আছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২৭৩–২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370367,
+          "archiveUrl": "https://songramernotebook.com/archives/370367",
+          "evidenceSnippetBn": "কুষ্টিয়া শহরতলীর বিহারি অধ্যুষিত হাউজিং এস্টেট হলো একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370367,
+          "archiveUrl": "https://songramernotebook.com/archives/370367",
+          "evidenceSnippetBn": "শহর থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370368,
+          "archiveUrl": "https://songramernotebook.com/archives/370368",
+          "evidenceSnippetBn": "কুষ্টিয়া শহরের আরেকটি বধ্যভূমি হল হাউজিং কলোনি। এটি হাউজিং এস্টেটেরই একটি অংশ।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370368,
+          "archiveUrl": "https://songramernotebook.com/archives/370368",
+          "evidenceSnippetBn": "এখানে অনেক পুরুষ–মহিলাকে পাকবাহিনী ও তার দোসররা হত্যা করেছে।"
+        }
+      ]
+    },
+    "kushtia-station-road-warehouse": {
+      "summaryBn": "কুষ্টিয়ার স্টেশন রোডের ১ নং মালগুদাম একাত্তরে বধ্যভূমি হিসেবে ব্যবহৃত হয়। পাকিস্তানি বাহিনী ও তাদের সহযোগী বিহারি রাজাকাররা এখানে বহু বাঙালিকে হত্যা করে।",
+      "summaryEn": "Goods warehouse (godown) No. 1 on Station Road, Kushtia, was used as a killing site in 1971. The Pakistan Army and allied Bihari Razakars killed many Bengalis here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; বহু বাঙালি",
+        "displayEn": "Unknown; many Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370444,
+          "archiveUrl": "https://songramernotebook.com/archives/370444",
+          "evidenceSnippetBn": "কুষ্টিয়ার স্টেশন রোডের এক নং মালগুদাম ছিল একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370444,
+          "archiveUrl": "https://songramernotebook.com/archives/370444",
+          "evidenceSnippetBn": "এখানে পাকবাহিনী ও তাঁদের দোসর বিহারি রাজাকাররা অনেক বাঙালিকে নির্মনভাবে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370444,
+          "archiveUrl": "https://songramernotebook.com/archives/370444",
+          "evidenceSnippetBn": "কুষ্টিয়ার স্টেশন রোডের এক নং মালগুদাম ছিল একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370444,
+          "archiveUrl": "https://songramernotebook.com/archives/370444",
+          "evidenceSnippetBn": "এখানে পাকবাহিনী ও তাঁদের দোসর বিহারি রাজাকাররা অনেক বাঙালিকে নির্মনভাবে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485782,
+          "archiveUrl": "https://songramernotebook.com/archives/485782",
+          "evidenceSnippetBn": "কুষ্টিয়ার মহাশ্মশান, স্টেশন রোডের ১নং গুদাম ও রাজার পুকুরের পার্শ্ববর্তী এলাকাও বধ্যভূমি হিসেবে ব্যবহৃত হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবুল আহসান চৌধুরী ও সুকুমার দাশ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484377,
+          "archiveUrl": "https://songramernotebook.com/archives/484377",
+          "evidenceSnippetBn": "কুষ্টিয়া মহাশ্মশান, স্টেশন রোডের ১নং মাল্গুদাম, বাজার পুকুরের পার্শ্ববর্তী এলাকা"
+        }
+      ]
+    },
+    "kushtia-mahashashan-killing-field": {
+      "summaryBn": "একাত্তরে পাকিস্তানি হানাদার বাহিনী কুষ্টিয়ার মহাশ্মশান এলাকাকে বধ্যভূমি হিসেবে ব্যবহার করে। এখানে বহু বাঙালিকে হত্যা করা হয়।",
+      "summaryEn": "In 1971 the Pakistan Army used the area of Kushtia's main cremation ground (Mahashashan) as a killing site, where many Bengalis were killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; বহু বাঙালি",
+        "displayEn": "Unknown; many Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370369,
+          "archiveUrl": "https://songramernotebook.com/archives/370369",
+          "evidenceSnippetBn": "একাত্তরে পাক হানাদার বাহিনী কুষ্টিয়ার মহাশ্মশান এলাকাকে বধ্যভূমি হিসেবে ব্যবহার করেছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370369,
+          "archiveUrl": "https://songramernotebook.com/archives/370369",
+          "evidenceSnippetBn": "এখানে তারা বহু বাঙালিকে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370369,
+          "archiveUrl": "https://songramernotebook.com/archives/370369",
+          "evidenceSnippetBn": "একাত্তরে পাক হানাদার বাহিনী কুষ্টিয়ার মহাশ্মশান এলাকাকে বধ্যভূমি হিসেবে ব্যবহার করেছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485782,
+          "archiveUrl": "https://songramernotebook.com/archives/485782",
+          "evidenceSnippetBn": "কুষ্টিয়ার মহাশ্মশান, স্টেশন রোডের ১নং গুদাম ও রাজার পুকুরের পার্শ্ববর্তী এলাকাও বধ্যভূমি হিসেবে ব্যবহৃত হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবুল আহসান চৌধুরী ও সুকুমার দাশ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484377,
+          "archiveUrl": "https://songramernotebook.com/archives/484377",
+          "evidenceSnippetBn": "কুষ্টিয়া মহাশ্মশান, স্টেশন রোডের ১নং মাল্গুদাম, বাজার পুকুরের পার্শ্ববর্তী এলাকা"
+        }
+      ]
+    },
+    "kushtia-jewel-aluminum-factory": {
+      "summaryBn": "গড়াই নদীর ধারে জুয়েল অ্যালুমিনিয়াম ফ্যাক্টরির ভেতরের একটি তেঁতুলগাছ এই বধ্যভূমির নীরব সাক্ষী। গাছটির দুই শাখার মাঝে মাথা আটকে ধারালো অস্ত্রে বাঙালিদের হত্যা করা হতো। মিলপাড়ার কোহিনূর বেকারির মালিককে পরিবারসহ এখানে হত্যা করা হয় বলে জানা যায়।",
+      "summaryEn": "A tamarind tree inside the Jewel Aluminium Factory, on the bank of the Gorai River, stands as a silent witness to this killing site. Bengalis were killed here with sharp weapons, their heads pinned between the tree's two forked branches. The owner of Kohinoor Bakery in Millpara is reported to have been killed here together with his family.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত; কোহিনূর বেকারির মালিক ও তাঁর পরিবারসহ বহু বাঙালি",
+        "displayEn": "Unknown; many Bengalis, including the Kohinoor Bakery owner and his family",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "The tamarind tree used for the killings reportedly still stands inside the factory grounds.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370447,
+          "archiveUrl": "https://songramernotebook.com/archives/370447",
+          "evidenceSnippetBn": "কুষ্টিয়ার জুয়েল এলুমিনিয়াম ফ্যাক্টরি  বধ্যভূমিতে এখনও কালের নীরব সাক্ষী হয়ে রয়েছে একটি তেঁতুল গাছ।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370447,
+          "archiveUrl": "https://songramernotebook.com/archives/370447",
+          "evidenceSnippetBn": "ইংরেজি ণ বর্নের মত এর দুটো বিস্তারিত শাখার মাঝখানে মাথা চেপে রেখে ধারালো অস্ত্র দিয়ে হত্যা করা হত বাঙালিদের।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370447,
+          "archiveUrl": "https://songramernotebook.com/archives/370447",
+          "evidenceSnippetBn": "মিল পাড়ার কোহিনূর বেকারির মালিককে সপরিবার এভাবে নৃশংসভাবে এখানে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485782,
+          "archiveUrl": "https://songramernotebook.com/archives/485782",
+          "evidenceSnippetBn": "গড়াই নদীর ধারে, জুয়েল অ্যালুমিনিয়াম ফ্যাক্টরির অভ্যন্তরে এখনো কালের সাক্ষী হয়ে রয়েছে একটি তেঁতুলগাছ। ইংরেজি ণ বর্ণের মতো এর দুটো বিস্তারিত শাখার মাঝখানে মাথা চেপে রেখে ধারালো অস্ত্র দিয়ে হত্যা করা হতো বাঙালিদের। মিল পাড়ার কোহিনূর বেকারির মালিককে সপরিবারে এ রকম নৃশংসভাবে হত্যা করা হয় বলে জানা যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবুল আহসান চৌধুরী ও সুকুমার দাশ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484377,
+          "archiveUrl": "https://songramernotebook.com/archives/484377",
+          "evidenceSnippetBn": "গড়াই নদীর ধারে জুয়েল অ্যালুমিনিয়াম ফ্যাক্টরির অভ্যন্তরে এখনো কালের সাক্ষী হয়ে রয়েছে একটি ভেটুল গাছ। ইংরেজি ওয়াই অক্ষরের মতো এর দুটি বিস্তারিত শাখার মাঝখানে জোর করে মাথা চেপে রেখে ধারাল অস্ত্র দিয়ে হত্যা করা হতো। মিলপাড়ায় কোহিনুর বেকারির মালিককে সপরিবারে নৃশংসভাবে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "kushtia-rajar-pukur-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ কোষের কুষ্টিয়া-বিষয়ক ভুক্তিগুলোতে মহাশ্মশান ও স্টেশন রোডের মালগুদামের সঙ্গে একটি পুকুরের পার্শ্ববর্তী এলাকাকেও বধ্যভূমি হিসেবে উল্লেখ করা হয়েছে। একটি ভুক্তিতে পুকুরটির নাম 'রাজার পুকুর', অন্যটিতে 'বাজার পুকুর' লেখা আছে। এখানে হত্যাকাণ্ডের বিস্তারিত বিবরণ সূত্রে নেই।",
+      "summaryEn": "Muktijuddho Kosh entries on Kushtia list the area beside a pond as a killing site, alongside the cremation ground and the Station Road warehouse. One entry names the pond 'Rajar Pukur', another 'Bazar Pukur'. The sources give no further details of the killings here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485782,
+          "archiveUrl": "https://songramernotebook.com/archives/485782",
+          "evidenceSnippetBn": "কুষ্টিয়ার মহাশ্মশান, স্টেশন রোডের ১নং গুদাম ও রাজার পুকুরের পার্শ্ববর্তী এলাকাও বধ্যভূমি হিসেবে ব্যবহৃত হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবুল আহসান চৌধুরী ও সুকুমার দাশ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484377,
+          "archiveUrl": "https://songramernotebook.com/archives/484377",
+          "evidenceSnippetBn": "কুষ্টিয়া মহাশ্মশান, স্টেশন রোডের ১নং মাল্গুদাম, বাজার পুকুরের পার্শ্ববর্তী এলাকা"
+        }
+      ]
+    },
+    "kushtia-akkas-mca-house-killing-field": {
+      "summaryBn": "কুষ্টিয়া শহরের কোর্টপাড়ায় আজিজুর রহমান আক্কাস এমসিএর বাড়ি একাত্তরে বধ্যভূমিতে পরিণত হয়। বাড়ির ভেতরের একটি ঘর লাশঘর হিসেবে ব্যবহৃত হতো, যেখানে মানুষদের জবাই করে হত্যার পর লাশ পাশের কুয়োয় ফেলে দেওয়া হতো।",
+      "summaryEn": "The house of Azizur Rahman Akkas MCA in Courtpara, Kushtia town, became a killing site in 1971. A room inside was used as a slaughter room; victims were killed there and their bodies thrown into the well beside it.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484151,
+          "archiveUrl": "https://songramernotebook.com/archives/484151",
+          "evidenceSnippetBn": "কুষ্টিয়া শহরের আরেকটি বধ্যভূমি হলো কোর্টপাড়ায় আজিজুর রহমান আক্কাস এমসিএর বাড়ি। এই বাড়ির মধ্যে একটি কুয়ো ছিল এবং তাঁর পাশেই ছিল একটি লাশঘর। এই ঘরে হতভাগ্য মানুষের গরু-ছাগলের মতো জবাই করে লাশগুলো ঐ কুয়োয় ফেলে দেয়া হতো।"
+        }
+      ]
+    },
+    "kushtia-bittipara-killing-field": {
+      "summaryBn": "যুদ্ধের মাঝামাঝি সময়ে পাকিস্তানি বাহিনী স্থানীয় দোসরদের সহায়তায় কুষ্টিয়া–ঝিনাইদহ মহাসড়কের পাশে বিত্তিপাড়া বাজারের ইউনিয়ন পরিষদ অফিসে ক্যাম্প স্থাপন করে। বিভিন্ন এলাকা থেকে মুক্তিযোদ্ধা ও সাধারণ মানুষকে প্রতিদিন এখানে ধরে এনে হত্যা করে ক্যাম্পের চারপাশে মাটিচাপা দেওয়া হতো। কথিত আছে, এখানে হাজারেরও বেশি মানুষকে হত্যা করা হয়।",
+      "summaryEn": "Around the middle of the war, the Pakistan Army, aided by local collaborators, set up a camp in the Union Parishad office at Bittipara Bazar beside the Kushtia–Jhenaidah highway. Freedom fighters and civilians from different areas were brought here daily, killed and buried around the camp. By local account, more than a thousand people were killed here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "যুদ্ধের মাঝামাঝি সময় থেকে (১৯৭১)",
+        "displayEn": "From mid-war (1971)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কথিত আছে, হাজারেরও অধিক মানুষ",
+        "displayEn": "Reportedly more than 1,000 people (oral account)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Reportedly more than 1,000 (কথিত আছে)",
+            "note": "Entry by Hasina Ahmed; figure given as hearsay"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485890,
+          "archiveUrl": "https://songramernotebook.com/archives/485890",
+          "evidenceSnippetBn": "যুদ্ধের মাঝামাঝি সময় পাকিস্তানি বাহিনী এ দেশের দোসরদের সহযোগিতায় কুষ্টিয়ার বিত্তিপাড়া বাজারের ইউনিয়ন পরিষদ অফিসে সেনা ক্যাম্প তৈরী করেছিল। কুষ্টিয়া শহর থেকে ১৫ কিলোমিটার দূরে, ঝিনাইদহ যেতে মহাসড়কের পাশেই এ স্থানটি।"
+        }
+      ]
+    },
+    "kushtia-hosnabad-tahsil-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৬ জুলাই পাকিস্তানি সেনারা দৌলতপুরের হোসনাবাদ তহসিল অফিসে ক্যাম্প স্থাপন করে। একই দিন পাশের বাজুমারা গ্রামে মুক্তিযোদ্ধাদের সঙ্গে লড়াইয়ে পরাজিত হয়ে ফেরার পথে তারা ফিলিপনগর, সাদিপুর, বাহিরমাদি ও বৈরাগীর চর গ্রামের ২০–২৫ জন মুক্তিযোদ্ধা, গ্রামবাসী ও পথচারীকে ধরে ক্যাম্পে এনে গুলি করে হত্যা করে।",
+      "summaryEn": "On 26 July 1971 Pakistani troops set up a camp at the Hosnabad Tahsil Office in Daulatpur. After losing a guerrilla fight with freedom fighters in nearby Bajumara the same day, the retreating soldiers seized 20–25 freedom fighters, villagers and passers-by from Philipnagar, Sadipur, Bahirmadi and Bairagir Char, brought them to the camp and shot them.",
+      "date": {
+        "iso": "1971-07-26",
+        "displayBn": "২৬ জুলাই ১৯৭১",
+        "displayEn": "26 July 1971"
+      },
+      "casualties": {
+        "min": 20,
+        "max": 25,
+        "displayBn": "২০ থেকে ২৫ জন",
+        "displayEn": "20–25",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "20–25",
+            "note": "Entry by Tariqul Haque Tarique"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মুক্তিযোদ্ধা শওকত আলী",
+        "মুক্তিযোদ্ধা মহিউদ্দিন",
+        "মুক্তিযোদ্ধা আজিজুল হক",
+        "ইমান আলী",
+        "ইদ্রিস আলী",
+        "নুর মোহাম্মদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তারিকুল হক তারিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485825,
+          "archiveUrl": "https://songramernotebook.com/archives/485825",
+          "evidenceSnippetBn": "পরাজিত সেনারা ক্যাম্পে ফেরার পথে ফিলিপনগর, সাদিপুর, বাহিরমাদি ও বৈরাগীর চর গ্রামের ২০ থেকে ২৫ জন মুক্তিযোদ্ধা, গ্রামবাসী ও পথচারীকে ধরে ক্যাম্পে নিয়ে আসে এবং গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "kushtia-byangari-math-killing-field": {
+      "summaryBn": "১১ নভেম্বর ১৯৭১ গভীর রাতে দৌলতপুরের ধর্মদহ গ্রামের ব্যাংগাড়ি মাঠে পাকিস্তানি বাহিনী মুক্তিযোদ্ধাদের ঘিরে ফেললে সারা রাত যুদ্ধ চলে; এতে চারজন মুক্তিযোদ্ধা ও মিত্রবাহিনীর চারজন সদস্য শহীদ হন। পরদিন ভোরে রাজাকাররা বাড়ি বাড়ি তল্লাশি চালিয়ে মুক্তিযোদ্ধা ও তাঁদের স্বজনদের ধরে আনে এবং নির্যাতনের পর ছয়জনকে এই মাঠেই হত্যা করে।",
+      "summaryEn": "Late on the night of 11 November 1971, Pakistani troops surrounded freedom fighters at Byangari field in Dharmadah village, Daulatpur, sparking an all-night battle in which four freedom fighters and four Indian allied soldiers were killed. At dawn Razakars searched homes, seized freedom fighters and their relatives, and after torturing them killed six people on the same field.",
+      "date": {
+        "iso": "1971-11",
+        "displayBn": "নভেম্বর ১৯৭১ (১১ নভেম্বর রাতের যুদ্ধের পর ভোরে)",
+        "displayEn": "November 1971 (dawn after the battle on the night of 11 November)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন (যুদ্ধের পর রাজাকারদের হাতে নিহত)",
+        "displayEn": "6 (killed by Razakars after the battle)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "6 killed after the battle",
+            "note": "Entry by Tariqul Haque Tarique; 4 freedom fighters and 4 allied soldiers also died in the battle itself"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "রফাতুল্লা",
+        "শহীদুল ইসলাম",
+        "ফকর উদ্দিন",
+        "জসিমুদ্দিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তারিকুল হক তারিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485279,
+          "archiveUrl": "https://songramernotebook.com/archives/485279",
+          "evidenceSnippetBn": "এরপর ভোরে রাজাকাররা মুক্তিযোদ্ধাদের বাড়ি বাড়ি তল্লাশি করে মুক্তিযোদ্ধা ও তাঁদের স্বজনদের ধরে এনে এই ব্যাংগাড়িতেই হত্যা করে। ওই দিন তারা রফাতুল্লা, শহীদুল ইসলাম, ফকর উদ্দিন, জসিমুদ্দিনসহ ছয়জনকে ধরে নিয়ে নির্যাতন চালিয়ে হত্যা করে।"
+        }
+      ]
+    },
+    "kushtia-pragpur-high-school-mass-grave": {
+      "summaryBn": "ব্যাংগাড়ি যুদ্ধের পরদিন পাকিস্তানি সেনারা নিহত সহযোদ্ধাদের লাশ ট্রাকে তোলার জন্য পাশের গরুড়া, প্রাগপুর ও মহিষকুণ্ডি গ্রাম থেকে সাধারণ মানুষদের ধরে আনে। লাশ তোলা শেষ হলে তাদের সারিবদ্ধ করে ব্রাশফায়ারে হত্যা করে প্রাগপুর হাইস্কুল মাঠের পাশে গণকবর দেওয়া হয়।",
+      "summaryEn": "The day after the Byangari battle, Pakistani troops rounded up villagers from nearby Garura, Pragpur and Mohishkundi to load their dead soldiers onto trucks. Once the bodies were loaded, the villagers were lined up and machine-gunned, and buried in a mass grave beside the Pragpur High School field.",
+      "date": {
+        "iso": "1971-11",
+        "displayBn": "নভেম্বর ১৯৭১ (ব্যাংগাড়ি যুদ্ধের পরদিন)",
+        "displayEn": "November 1971 (the day after the Byangari battle)"
+      },
+      "casualties": {
+        "min": 7,
+        "max": null,
+        "displayBn": "অন্তত ৭ জন (নামসহ উল্লেখিত); মোট সংখ্যা অজ্ঞাত",
+        "displayEn": "At least 7 named victims; total unknown",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "At least 7 (named)",
+            "note": "Entry by Tariqul Haque Tarique; lists those buried 'among them'"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "লস্কর মণ্ডল",
+        "হযরত মণ্ডল",
+        "ইছারুদ্দিন",
+        "আক্কাস ব্যাপারি",
+        "আজিজুল",
+        "ইছার মণ্ডল",
+        "ইউনুস সর্দার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তারিকুল হক তারিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485101,
+          "archiveUrl": "https://songramernotebook.com/archives/485101",
+          "evidenceSnippetBn": "এরপর লাশ ট্রাকে তোলা হলে হানাদারেরা ওই গ্রামবাসীকে লাইনে দাঁড় করিয়ে ব্রাশফায়ারে হত্যা করে। হত্যার পর তারা লাশগুলো প্রাগপুর হাইস্কুল মাঠের পাশে গণকবর দেয়।"
+        }
+      ]
+    },
+    "kushtia-daulatpur-upazila-parishad-mass-grave": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলের মাঝামাঝি পাকিস্তানি সেনারা মুক্তিযোদ্ধা সন্দেহে বহু গ্রামবাসীকে ধরে এনে হত্যা করে এবং দৌলতপুর উপজেলা পরিষদ চত্বরের পেছনের পুকুরপাড়ে গণকবর দেয়। এই গণকবরে সমাহিত ১০ জনের পরিচয় জানা গেছে।",
+      "summaryEn": "In mid-April 1971 Pakistani troops seized many villagers on suspicion of being freedom fighters, killed them and buried them in a mass grave on the pond bank behind the present Daulatpur Upazila Parishad compound. Ten of those buried have been identified by name.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিলের মাঝামাঝি, ১৯৭১",
+        "displayEn": "Mid-April 1971"
+      },
+      "casualties": {
+        "min": 10,
+        "max": null,
+        "displayBn": "অনেক গ্রামবাসী (১০ জনের নাম জানা গেছে)",
+        "displayEn": "Many villagers (10 identified by name)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many; 10 named",
+            "note": "Entry by Tariqul Haque Tarique (two archive posts of the same entry)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ফরমান আলী",
+        "হানিফ",
+        "আইতাল হক",
+        "আরশেদ আলী",
+        "জামাল উদ্দিন",
+        "পাঞ্জাব আলী",
+        "ফজলুর রহমান",
+        "সিরাজুল ইসলাম",
+        "আহাদ আলী",
+        "চয়েন মণ্ডল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তারিকুল হক তারিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484841,
+          "archiveUrl": "https://songramernotebook.com/archives/484841",
+          "evidenceSnippetBn": "এপ্রিলের মাঝামাঝি পাকিস্তানি সেনারা মুক্তিযোদ্ধা সন্দেহে গ্রামবাসী অনেককে ধরে এনে হত্যার পর গণকবর দেয় বর্তমান কুষ্টিয়া জেলার দৌলতপুর উপজেলার উপজেলা পরিষদ চত্বরের পেছনের পুকুরপাড়ে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তারিকুল হক তারিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484231,
+          "archiveUrl": "https://songramernotebook.com/archives/484231",
+          "evidenceSnippetBn": "গণকবরে সমাহিত ১০ জনের নাম পাওয়া গেছে। তারা হলেন ফরমান আলী, হানিফ, আইতাল হক, আরশেদ আলী, জামাল উদ্দিন, পাঞ্জাব আলী, ফজলুর রহমান, সিরাজুল ইসলাম, আহাদ আলী ও চয়েন মন্ডল।"
+        }
+      ]
+    },
+    "kushtia-goalgram-massacre": {
+      "summaryBn": "১৯৭১ সালের ৬ সেপ্টেম্বর ভোরে পাশের রামনগরে (মেহেরপুরের গাংনী) এক দফা লড়াইয়ের পর মুক্তিযোদ্ধারা দৌলতপুরের গোয়ালগ্রামে আজাহার আলী ফরাজীর বাড়িতে আশ্রয় নেন। স্থানীয় রাজাকারদের কাছ থেকে খবর পেয়ে পাকিস্তানি বাহিনী বাড়িটিতে হামলা চালায় এবং মুক্তিযোদ্ধারা পিছু হটলে মুক্তিযোদ্ধা তোফায়েল ফরাজী, তাঁর স্ত্রী, দুই শিশুকন্যা ও শাশুড়িসহ ১৭ জনকে গুলি করে হত্যা করে।",
+      "summaryEn": "At dawn on 6 September 1971, after a clash in neighbouring Ramnagar (Gangni, Meherpur), freedom fighters sheltered at the house of Azahar Ali Faraji in Goalgram, Daulatpur. Tipped off by local Razakars, Pakistani troops attacked the house; when the fighters withdrew, the soldiers shot dead 17 people, including freedom fighter Tofayel Faraji, his wife, their two young daughters and his mother-in-law.",
+      "date": {
+        "iso": "1971-09-06",
+        "displayBn": "৬ সেপ্টেম্বর ১৯৭১",
+        "displayEn": "6 September 1971"
+      },
+      "casualties": {
+        "min": 17,
+        "max": 17,
+        "displayBn": "১৭ জন",
+        "displayEn": "17",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "17",
+            "note": "Compiled entry (সংকলন)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "মুক্তিযোদ্ধা তোফায়েল ফরাজী",
+        "নিয়াজ বেগম",
+        "মালতি",
+        "সহিদা",
+        "মোমেজান",
+        "মুক্তিযোদ্ধা ইয়াকুব আলী",
+        "ওয়াজেদ আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484497,
+          "archiveUrl": "https://songramernotebook.com/archives/484497",
+          "evidenceSnippetBn": "এই সুযোগে হানাদারেরা ওই বাড়িতে ঢুকে গৃহকর্তার ছেলে মুক্তিযোদ্ধা তোফায়েল ফরাজী, তাঁর স্ত্রী নিয়াজ বেগম ও তাঁদের দুই শিশুকন্যা- মালতি ও সহিদা, তোফায়েল ফরাজীর শাশুড়ি মোমেজান, মুক্তিযোদ্ধা ইয়াকুব আলী, ওয়াজেদ আলীসহ ১৭ জনকে নির্মমভাবে গুলি করে হত্যা করে।"
+        }
+      ]
+    }
+  }
+}
