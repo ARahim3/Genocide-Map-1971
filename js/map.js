@@ -1,12 +1,12 @@
 // V2 Interactive Map — Leaflet + MarkerCluster + HDX ADM2/ADM3 + Lazy Details
 
 (() => {
-  const BD_BOUNDS = [[20.55, 87.95], [26.68, 92.75]];
+  const BD_BOUNDS = [[20.68, 88.00], [26.64, 92.68]];
 
   const state = {
     map: null,
     basemaps: {},
-    activeBasemap: 'positron',
+    activeBasemap: 'archival',
     districtsGeo: null,
     upazilasGeo: null,
     districtLayer: null,
@@ -220,18 +220,21 @@
 
   function initBasemaps() {
     state.basemaps = {
-      positron: L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
-        subdomains: 'abcd',
-        maxZoom: 18,
-      }),
-      osm: L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      archival: L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+        {
+          attribution: 'Tiles &copy; Esri',
+          maxNativeZoom: 16,
+          maxZoom: 18,
+        }
+      ),
+      osm: L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; OpenStreetMap contributors',
         maxZoom: 18,
       }),
       clean: null,
     };
-    state.basemaps.positron.addTo(state.map);
+    state.basemaps.archival.addTo(state.map);
   }
 
   function setBasemap(key) {
@@ -495,7 +498,7 @@
     setHighlightedSite(null);
     if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
     renderUpazilaLayer();
-    state.map.fitBounds(BD_BOUNDS, { padding: [16, 16] });
+    state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
     renderPanel();
   }
 
@@ -976,7 +979,7 @@
         if (state.divisionFilter) {
           zoomToDivision(state.divisionFilter);
         } else {
-          state.map.fitBounds(BD_BOUNDS, { padding: [16, 16] });
+          state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
         }
         applyFilters();
       });
@@ -1012,7 +1015,7 @@
         if (citedBtn) citedBtn.setAttribute('aria-pressed', 'false');
         if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
         if (!state.selectedDistrictPcode) {
-          state.map.fitBounds(BD_BOUNDS, { padding: [16, 16] });
+          state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
         }
         applyFilters();
       });
@@ -1077,14 +1080,16 @@
 
     state.map = L.map('map', {
       zoomControl: true,
-      minZoom: 6,
+      zoomSnap: 0.25,
+      zoomDelta: 0.5,
+      minZoom: 6.25,
       maxZoom: 17,
       maxBounds: [[19.5, 86.5], [27.8, 94.2]],
       maxBoundsViscosity: 0.7,
     });
 
     initBasemaps();
-    state.map.fitBounds(BD_BOUNDS, { padding: [16, 16] });
+    state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
 
     try {
       const res = await fetch('data/districts.geojson');

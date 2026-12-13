@@ -89,7 +89,7 @@ function updateStaticChrome() {
   setTxt('resetViewBtn', 'পুরো বাংলাদেশ', 'Full Bangladesh');
 
   const basemapLabels = {
-    positron: ['আর্কাইভ ম্যাপ', 'Archival Light'],
+    archival: ['আর্কাইভ ম্যাপ', 'Archival Light'],
     osm: ['সড়ক ও নদী', 'Streets & Rivers'],
     clean: ['শুধু মানচিত্র', 'Clean Vector']
   };
