@@ -2055,12 +2055,12 @@
       "upazilaBn": "খুলনা সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 22.85009,
-        "lng": 89.546262
+        "lat": 22.850819,
+        "lng": 89.554472
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Charerhat, Khulna, Bangladesh -> Charerhat Main Road",
+      "geocodeQuery": "Charerhat, Khulna, Bangladesh -> Charerhat WASA Office",
       "category": "massacre",
       "casualties": 500,
       "date": "1971-04",
@@ -2101,7 +2101,7 @@
         "lat": 22.861325,
         "lng": 89.548023
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Platinum Jute Mill Killing Field, Khulna, Bangladesh -> Platinum Jubilee Jute Mill ltd.",
       "category": "killing_field",
@@ -2421,12 +2421,12 @@
       "upazilaBn": "গাজীপুর সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 23.885414,
-        "lng": 90.404283
+        "lat": 23.890238,
+        "lng": 90.403206
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Arichpur Massacre, Gazipur, Bangladesh -> Arichpur Masjid Road",
+      "geocodeQuery": "Arichpur Massacre, Gazipur, Bangladesh -> Paschim Arichpur Jame Mosjid",
       "category": "massacre",
       "casualties": null,
       "date": "1971-04-17",
@@ -2824,12 +2824,12 @@
       "upazilaBn": "গোপালগঞ্জ সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.965546,
-        "lng": 89.8165
+        "lat": 23.00499,
+        "lng": 89.83032
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Joy Bangla Pond, Gopalganj, Bangladesh -> Joy Bangla Chottor",
+      "geocodeQuery": "Gopalganj town; the pond beside the Upazila Parishad is not mapped (automated match was the Joy Bangla Chattar memorial at the science & technology university, 4 km south)",
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -3200,7 +3200,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Lalkhan Bazar &, Chattogram, Bangladesh -> Hotel Sea Palace Ltd., High Level Road, 3rd Floor, WASA Circle, East Lalkhan Bazar, Chattogram",
+      "geocodeQuery": "Lalkhan Bazar at WASA Circle on High Level Road",
       "category": "killing_field",
       "casualties": 2000,
       "date": "1971-03-30",
@@ -3237,12 +3237,12 @@
       "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 22.33531,
-        "lng": 91.78916
+        "lat": 22.36248,
+        "lng": 91.82552
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Halishahar &, Chattogram, Bangladesh -> Bangladesh Power Development Board, Rampura Circle, Halishahar, Chattogram",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "torture_and_killing_site",
       "casualties": 79,
       "date": "1971-03-30",
@@ -3321,12 +3321,12 @@
       "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 22.347257,
-        "lng": 91.825689
+        "lat": 22.348617,
+        "lng": 91.824632
       },
-      "precision": "locality",
+      "precision": "exact",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Kazir Dewri, Chattogram, Bangladesh -> Kazir Dewri Bus Stop, Kazir Dewri Cir, Chattogram",
+      "geocodeQuery": "Chattogram Circuit House Torture Center &, Chattogram, Bangladesh -> Circuit House",
       "category": "torture_and_killing_site",
       "casualties": null,
       "date": "1971-05",
@@ -3364,12 +3364,12 @@
       "upazilaBn": "মীরসরাই",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.918985,
-        "lng": 91.548131
+        "lat": 22.920768,
+        "lng": 91.546283
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Hinguli Bridge, Mirsarai, Chattogram, Bangladesh -> Purba Hinguli Man Bi Bi Government Primary School",
+      "geocodeQuery": "Hinguli Bridge, Mirsarai, Chattogram, Bangladesh -> East Hinguli Bazar",
       "category": "killing_field",
       "casualties": 200,
       "date": "1971-04",
@@ -3449,12 +3449,12 @@
       "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 22.364837,
-        "lng": 91.808155
+        "lat": 22.35833,
+        "lng": 91.804142
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "ঝাউতলা বধ্যভূমি, চট্টগ্রাম -> ঝাউতলা-পলিটেকনিক রোড",
+      "geocodeQuery": "Jhautola, Khulshi (pin at the Wireless–Jhautola Colony High School)",
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -3574,12 +3574,12 @@
       "upazilaBn": "মীরসরাই",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.792152,
-        "lng": 91.564332
+        "lat": 22.89367,
+        "lng": 91.53447
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Jorarganj & Wireless, Mirsarai, Chattogram, Bangladesh -> Baitus Subhan Jame Mosque, Wireless, North Talbaria, Mirsharai, Chittagong",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -3658,12 +3658,12 @@
       "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 22.356289,
-        "lng": 91.821407
+        "lat": 22.36248,
+        "lng": 91.82552
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Dampara (Garibullah Shah Mazar) &, Chattogram, Bangladesh -> Unique Paribahan (Dampara Counter), Zakir Hossain Rd, Chattogram",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": 40000,
       "date": "1971-03-30",
@@ -3701,12 +3701,12 @@
       "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 22.36316,
-        "lng": 91.835239
+        "lat": 22.36248,
+        "lng": 91.82552
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Panchlaish, Chattogram, Bangladesh -> Monir Hotel & Jhal Bitan, Katalganj, Hathazari Road, Panchlaish, Chattogram",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": 500,
       "date": "1971",
@@ -3744,12 +3744,12 @@
       "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 22.272682,
-        "lng": 91.784021
+        "lat": 22.36248,
+        "lng": 91.82552
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Patenga, Chattogram, Bangladesh -> Success Foundation, Wasi Gali, Joutho Abashik Colony Road, North Patenga, Chattogram",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": 38,
       "date": "1971",
@@ -3784,12 +3784,12 @@
       "upazilaBn": "বাঁশখালী",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.124625,
-        "lng": 91.920198
+        "lat": 22.127278,
+        "lng": 91.917302
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Banigram, Banshkhali, Chattogram, Bangladesh -> Banigram Sadhanpur High School",
+      "geocodeQuery": "Banigram, Banshkhali, Chattogram, Bangladesh -> Banigram bazar",
       "category": "mass_grave",
       "casualties": 18,
       "date": "1971-05-19",
@@ -3981,12 +3981,12 @@
       "upazilaBn": "হাইমচর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.107907,
-        "lng": 90.649786
+        "lat": 23.09585,
+        "lng": 90.66271
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Katakhali Bazar, Chandpur, Bangladesh -> katakhali Bazar-Algi Bazar",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": 1,
       "date": "1971-08-14",
@@ -4061,7 +4061,7 @@
         "lat": 23.316001,
         "lng": 90.785961
       },
-      "precision": "locality",
+      "precision": "exact",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Nasirkot High School Killing Field, Chandpur, Bangladesh -> Nasirkot high school",
       "category": "killing_field",
@@ -4173,12 +4173,12 @@
       "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.6017,
-        "lng": 88.253697
+        "lat": 24.51496,
+        "lng": 88.24639
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Mahananda River, Chapainawabganj, Chapainababganj, Bangladesh -> Baroghoria Field,Mahananda Bridge, Mohananda Bridge, Moharajpur",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": 200,
       "date": "1971-04-19",
@@ -4294,12 +4294,12 @@
       "upazilaBn": "গোমস্তাপুর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.844729,
-        "lng": 88.399338
+        "lat": 24.820807,
+        "lng": 88.321525
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Rohanpur A.B. High School &, Gomastapur, Chapainababganj, Bangladesh -> Enayetpur High School, Rohanpur",
+      "geocodeQuery": "A.B. School Road, Rohanpur (the school itself is not mapped; automated match was Enayetpur High School)",
       "category": "torture_and_killing_site",
       "casualties": 250,
       "date": null,
@@ -4485,12 +4485,12 @@
       "upazilaBn": "গোমস্তাপুর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.826304,
-        "lng": 88.287981
+        "lat": 24.826127,
+        "lng": 88.287798
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Boalia, Gomastapur, Chapainababganj, Bangladesh -> Chowdala-Boalia RD",
+      "geocodeQuery": "Boalia, Gomastapur, Chapainababganj, Bangladesh -> Boalia B.L High School",
       "category": "mass_grave",
       "casualties": 152,
       "date": "1971-09-19",
@@ -4724,7 +4724,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "south of Chuadanga Sadar Hospital, Chuadanga, Bangladesh -> Chuadanga Sadar Hospital",
+      "geocodeQuery": "Chuadanga Sadar Hospital; South Hospital Para lies immediately to its south",
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -4837,12 +4837,12 @@
       "upazilaBn": "চুয়াডাঙ্গা সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.641583,
-        "lng": 88.858191
+        "lat": 23.57441,
+        "lng": 88.88462
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Dashmile, Chuadanga, Bangladesh -> ঝিনাইদাহ-চুয়াডাঙ্গা সড়ক",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": "1971-04-15",
@@ -5368,12 +5368,12 @@
       "upazilaBn": "ঝালকাঠি সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.70641,
-        "lng": 90.21923
+        "lat": 22.702149,
+        "lng": 90.163306
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-centroid",
-      "geocodeQuery": null,
+      "precision": "locality",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "Dumuria village, Jhalokathi, Jhalokati, Bangladesh -> Dumaria Bazar",
       "category": "killing_field",
       "casualties": 19,
       "date": "1971-06-10",
@@ -5407,12 +5407,12 @@
       "upazilaBn": "ঝালকাঠি সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.70089,
-        "lng": 90.163631
+        "lat": 22.71372,
+        "lng": 90.162597
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Bhimruli School Canal-Bank, Jhalokathi, Jhalokati, Bangladesh -> Kirtipasha-Bhimruli Rd",
+      "geocodeQuery": "Bhimruli School Canal-Bank, Jhalokathi, Jhalokati, Bangladesh -> Bhimruli Bazar",
       "category": "killing_field",
       "casualties": 7,
       "date": "1971-06-07",
@@ -5560,12 +5560,12 @@
       "upazilaBn": "শৈলকুপা",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.627947,
-        "lng": 89.303509
+        "lat": 23.618942,
+        "lng": 89.305674
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "কামান্না গণকবর, ঝিনাইদহ -> নৌপাড়া-কামান্না সড়ক",
+      "geocodeQuery": "কামান্না গণকবর, ঝিনাইদহ -> কামান্না মাধ্যমিক বিদ্যালয় সড়ক",
       "category": "mass_grave",
       "casualties": 27,
       "date": "1971-11-26",
@@ -6116,12 +6116,12 @@
       "upazilaBn": "ঢাকা উত্তর সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 23.808073,
-        "lng": 90.354078
+        "lat": 23.809932,
+        "lng": 90.357906
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Shialbari &, Dhaka North, Dhaka, Bangladesh -> Shialbari Housing Estate Road",
+      "geocodeQuery": "Shialbari &, Dhaka North, Dhaka, Bangladesh -> শিয়ালবাড়ী",
       "category": "killing_field",
       "casualties": 200,
       "date": "1971",
@@ -6205,12 +6205,12 @@
       "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 23.728314,
-        "lng": 90.394502
+        "lat": 23.729256,
+        "lng": 90.39404
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Jagannath Hall &, Dhaka South, Dhaka, Bangladesh -> Jagannath Hall inside road",
+      "geocodeQuery": "Jagannath Hall &, Dhaka South, Dhaka, Bangladesh -> Jagannath Hall Mandir",
       "category": "mass_grave",
       "casualties": 41,
       "date": "1971-03-25",
@@ -6429,12 +6429,12 @@
       "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 23.721646,
-        "lng": 90.416369
+        "lat": 23.720753,
+        "lng": 90.413155
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Thatari Bazar Matsyapatti, Dhaka South, Dhaka, Bangladesh -> Akash Moni Market ~ Thatari Bazar, Gulistan Rd, Dhaka",
+      "geocodeQuery": "Thatari Bazar Matsyapatti, Dhaka South, Dhaka, Bangladesh -> ঠাটারী বাজার",
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -7155,12 +7155,12 @@
       "upazilaBn": "বদলগাছী",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 25.037672,
-        "lng": 88.9712
+        "lat": 25.034086,
+        "lng": 88.971402
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Paharpur, Badalgachhi, Naogaon, Bangladesh -> Historical Paharpur DR KG & High School, Chakkama, Joypurhat",
+      "geocodeQuery": "Paharpur, Badalgachhi, Naogaon, Bangladesh -> Paharpur Union Parishad",
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -7386,12 +7386,12 @@
       "upazilaBn": "নরসিংদী সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.893549,
-        "lng": 90.664826
+        "lat": 23.892695,
+        "lng": 90.663771
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Panchdona Bridge, Narsingdi, Bangladesh -> Panchdona Bus Stop",
+      "geocodeQuery": "Panchdona Bridge, Narsingdi, Bangladesh -> পাচঁদোনা",
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -7518,12 +7518,12 @@
       "upazilaBn": "বেলাবো",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.104846,
-        "lng": 90.852046
+        "lat": 24.10485,
+        "lng": 90.85205
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "বেলাব বধ্যভূমি, নরসিংদী -> বেলাবো",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -7617,12 +7617,12 @@
       "upazilaBn": "লালপুর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.178105,
-        "lng": 88.965403
+        "lat": 24.18246,
+        "lng": 88.9565
       },
-      "precision": "exact",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Gopalpur Sugar Mill, Natore, Bangladesh -> Abdus sattar rice mill, Lalpur - Gopalpur - Banpara Rd, Natore",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -7719,7 +7719,7 @@
         "lat": 24.40167,
         "lng": 89.031009
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "দত্তপাড়া বধ্যভূমি, নাটোর -> Dattapara Jame Masjid দত্তপাড়া জামে মসজিদ",
       "category": "killing_field",
@@ -7815,12 +7815,12 @@
       "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 23.659295,
-        "lng": 90.51215
+        "lat": 23.678205,
+        "lng": 90.517236
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "আদমজী বধ্যভূমি, নারায়ণগঞ্জ -> সিদ্ধিরগঞ্জ - আদমজী সড়ক",
+      "geocodeQuery": "আদমজী বধ্যভূমি, নারায়ণগঞ্জ -> Adamjee EPZ Bus Stand আদমজী ইপিজেড বাস স্ট্যান্ড",
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -8090,7 +8090,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "জারিয়া বধ্যভূমি, নেত্রকোণা -> জারিয়া-ঝাঞ্জাইল",
+      "geocodeQuery": "Jaria–Jhanjail on the Kangsha, Purbadhala",
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -8154,7 +8154,7 @@
         "lat": 25.108679,
         "lng": 90.674389
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Birishiri, Durgapur, Netrakona, Bangladesh -> Birisiri Model Government Primary School",
       "category": "killing_field",
@@ -8319,7 +8319,7 @@
         "lat": 22.944287,
         "lng": 91.105306
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Begumganj Technical, Noakhali, Bangladesh -> Technical School",
       "category": "killing_field",
@@ -8382,12 +8382,12 @@
       "upazilaBn": "পঞ্চগড় সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 26.326964,
-        "lng": 88.549379
+        "lat": 26.334697,
+        "lng": 88.536753
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "ধাক্কামারা বধ্যভূমি, পঞ্চগড় -> ধাক্কামারা গোলচত্বর",
+      "geocodeQuery": "ধাক্কামারা বধ্যভূমি, পঞ্চগড় -> ধাক্কামারা",
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -8844,12 +8844,12 @@
       "upazilaBn": "মঠবাড়ীয়া",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.345538,
-        "lng": 90.017928
+        "lat": 22.28759,
+        "lng": 89.95927
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Mirukhali, Mathbaria, Pirojpur, Bangladesh -> Mirukhali - Safa Road",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -9253,12 +9253,12 @@
       "upazilaBn": "বগুড়া সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.877291,
-        "lng": 89.356249
+        "lat": 24.889205,
+        "lng": 89.360263
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "মাটিডালি বধ্যভূমি, বগুড়া -> মাটিডালি-ধরমপুর সড়ক",
+      "geocodeQuery": "Matidali (Biman Mor), Bogura town",
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -9499,12 +9499,12 @@
       "upazilaBn": "গৌরনদী",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.97338,
-        "lng": 90.221435
+        "lat": 22.973895,
+        "lng": 90.21996
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Gournadi College, Gaurnadi, Barishal, Bangladesh -> Gournadi Government College Mosque",
+      "geocodeQuery": "Gournadi Government College campus (killings at the college and its surroundings)",
       "category": "killing_field",
       "casualties": 1200,
       "date": "1971-05",
@@ -9650,12 +9650,12 @@
       "upazilaBn": "মোড়েলগঞ্জ",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.443539,
-        "lng": 89.827163
+        "lat": 22.45165,
+        "lng": 89.85512
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Ferry Ghat, Morelganj, Bagerhat, Bangladesh -> West Sharliya Borokhal Kheya Ghat Theke Fazlu Chaprashir Barir road",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -9723,12 +9723,12 @@
       "upazilaBn": "রুমা",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.075493,
-        "lng": 92.33824
+        "lat": 22.04927,
+        "lng": 92.40925
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Sangu River, Ruma, Bandarban, Bangladesh -> সাঙ্গু নদী",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -9800,12 +9800,12 @@
       "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.90878,
-        "lng": 91.1272
+        "lat": 23.968961,
+        "lng": 91.101202
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-centroid",
-      "geocodeQuery": null,
+      "precision": "locality",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "Dakshin Poirtola, Brahmanbaria, Bangladesh -> Poirotola Bus Station",
       "category": "killing_field",
       "casualties": 300,
       "date": "1971-11-20",
@@ -9968,12 +9968,12 @@
       "upazilaBn": "ভোলা সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.7805,
-        "lng": 90.646567
+        "lat": 22.75345,
+        "lng": 90.63497
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Ferry Ghat, Bhola, Bangladesh -> 27 dag kheya ghat road",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": 200,
       "date": "1971-06",
@@ -10345,12 +10345,12 @@
       "upazilaBn": "মাদারীপুর সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.19778,
-        "lng": 90.19646
+        "lat": 23.165935,
+        "lng": 90.208071
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-centroid",
-      "geocodeQuery": null,
+      "precision": "exact",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "Shakuni Lake, Madaripur, Bangladesh -> Madaripur Shokuni Lake মাদারীপুর শকুনি লেক",
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -11678,7 +11678,7 @@
         "lat": 24.366797,
         "lng": 88.619256
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Raninagar, Rajshahi, Bangladesh -> Raninagar Government Primary School, Rajshahi",
       "category": "killing_field",
@@ -12435,7 +12435,7 @@
         "lat": 24.133638,
         "lng": 89.588199
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Baghabari, Shahjadpur, Sirajganj, Bangladesh -> Baghabari Oil Plant",
       "category": "killing_field",
@@ -12470,7 +12470,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "China Bandh, Sirajganj, Bangladesh -> China Badh_2",
+      "geocodeQuery": "China Bandh embankment recreation ground, Sirajganj town",
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -12971,7 +12971,7 @@
         "lat": 22.690896,
         "lng": 89.649261
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "চুলকাঠি বাজার বধ্যভূমি, বাগেরহাট -> চুলকাটি বাজার",
       "category": "killing_field",
@@ -13050,7 +13050,7 @@
         "lat": 22.794257,
         "lng": 89.673533
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Mansa-Bahirdia &, Fakirhat, Bagerhat, Bangladesh -> Bahirdia Secondary School",
       "category": "massacre",
@@ -13165,12 +13165,12 @@
       "upazilaBn": "বাগেরহাট সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.684062,
-        "lng": 89.779616
+        "lat": 22.68234,
+        "lng": 89.77681
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Gotapara Union, Bagerhat, Bangladesh -> Gotapara-Moniganj Road",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -13254,7 +13254,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Bogi Massacre, Bagerhat, Bangladesh -> Bogi Saatghar Khal",
+      "geocodeQuery": "Bogi village, Sharankhola (OSM: Bogi Saatghar Khal); Bogi port and Gabtala sluice gate are not mapped",
       "category": "massacre",
       "casualties": 5,
       "date": "1971-10-21",
@@ -13411,9 +13411,9 @@
         "lat": 22.692675,
         "lng": 90.354682
       },
-      "precision": "locality",
+      "precision": "exact",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "C&B Bridge No. 1, Barishal, Bangladesh -> ১ নং সি এন্ড বি পুল",
+      "geocodeQuery": "C&B Bridge No. 1 over Sagardi Khal, Barishal city (OSM: ১ নং সি এন্ড বি পুল)",
       "category": "killing_field",
       "casualties": 1,
       "date": "1971-10-15",
@@ -13806,7 +13806,7 @@
         "lat": 22.533843,
         "lng": 90.351526
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Kalaskathi &, Bakerganj, Barishal, Bangladesh -> Kalaskathi Khea Ghat",
       "category": "massacre",
@@ -14115,12 +14115,12 @@
       "upazilaBn": "বগুড়া সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.84737,
-        "lng": 89.366794
+        "lat": 24.845835,
+        "lng": 89.364772
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Seujgari, Bogura, Bangladesh -> Seujgari Eidgah Ground, Mosque",
+      "geocodeQuery": "Seujgari, Bogura, Bangladesh -> সেউজগাড়ী",
       "category": "killing_field",
       "casualties": 3,
       "date": null,
@@ -14155,12 +14155,12 @@
       "upazilaBn": "বগুড়া সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.823716,
-        "lng": 89.380376
+        "lat": 24.822436,
+        "lng": 89.380088
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Bogura Police Lines Killing Field, Bogura, Bangladesh -> Police Lines School & College, Bogura",
+      "geocodeQuery": "Bogura Police Lines Killing Field, Bogura, Bangladesh -> Police Line's School and College",
       "category": "killing_field",
       "casualties": null,
       "date": null,
@@ -14307,12 +14307,12 @@
       "upazilaBn": "বগুড়া সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.867183,
-        "lng": 89.372165
+        "lat": 24.89693,
+        "lng": 89.35921
       },
-      "precision": "exact",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Behind Azizul Haque College, Bogura, Bangladesh -> Govt. Azizul Haque College, Intermediate Campus",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "mass_grave",
       "casualties": 29,
       "date": null,
@@ -14344,12 +14344,12 @@
       "upazilaBn": "ধুনট",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.68359,
-        "lng": 89.53973
+        "lat": 24.683489,
+        "lng": 89.537522
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-hq",
-      "geocodeQuery": null,
+      "precision": "locality",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "Paschim Bharanshahi (Dhunat), Bogura, Bangladesh -> Bhoronshahi Model Government Primary School",
       "category": "mass_grave",
       "casualties": 21,
       "date": "1971-11-04",
@@ -15060,7 +15060,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Senarbadi, Akhaura, Brahmanbaria, Bangladesh -> Akhaura Check Post",
+      "geocodeQuery": "Akhaura–Agartala checkpost; Senarbadi lies just to its south by border pillar 2021",
       "category": "mass_grave",
       "casualties": null,
       "date": "1971",
@@ -15372,12 +15372,12 @@
       "upazilaBn": "কসবা",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.74672,
-        "lng": 91.14589
+        "lat": 23.790404,
+        "lng": 91.158098
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-hq",
-      "geocodeQuery": null,
+      "precision": "locality",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "Binaouti Union, Kasba, Brahmanbaria, Bangladesh -> Binauti",
       "category": "mass_grave",
       "casualties": 5,
       "date": "1971-09",
@@ -15452,12 +15452,12 @@
       "upazilaBn": "কসবা",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.74672,
-        "lng": 91.14589
+        "lat": 23.790404,
+        "lng": 91.158098
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-hq",
-      "geocodeQuery": null,
+      "precision": "locality",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "Binaouti &, Kasba, Brahmanbaria, Bangladesh -> Binauti",
       "category": "massacre",
       "casualties": 14,
       "date": "1971-05",
@@ -15919,12 +15919,12 @@
       "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.6017,
-        "lng": 88.253697
+        "lat": 24.51496,
+        "lng": 88.24639
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Mahananda River, Chapainawabganj, Chapainababganj, Bangladesh -> Baroghoria Field,Mahananda Bridge, Mohananda Bridge, Moharajpur",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "torture_and_killing_site",
       "casualties": null,
       "date": "1971-04-21",
@@ -16156,12 +16156,12 @@
       "upazilaBn": "শিবগঞ্জ",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.780784,
-        "lng": 88.115319
+        "lat": 24.68139,
+        "lng": 88.1583
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Pagla River, Shibganj, Chapainababganj, Bangladesh -> পাগলা নদী",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "mass_grave",
       "casualties": null,
       "date": "1971-07",
@@ -16273,12 +16273,12 @@
       "upazilaBn": "চন্দনাইশ",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.163917,
-        "lng": 92.062125
+        "lat": 22.160928,
+        "lng": 92.066035
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Dohazari, Chandanaish, Chattogram, Bangladesh -> Dohazari 31 Beded Hospital",
+      "geocodeQuery": "Dohazari, Chandanaish, Chattogram, Bangladesh -> দোহাজারি",
       "category": "killing_field",
       "casualties": 500,
       "date": "1971-04-22",
@@ -16312,12 +16312,12 @@
       "upazilaBn": "চন্দনাইশ",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.163917,
-        "lng": 92.062125
+        "lat": 22.160928,
+        "lng": 92.066035
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Dohazari, Chandanaish, Chattogram, Bangladesh -> Dohazari 31 Beded Hospital",
+      "geocodeQuery": "Dohazari, Chandanaish, Chattogram, Bangladesh -> দোহাজারি",
       "category": "killing_field",
       "casualties": 100,
       "date": "1971-04-22",
@@ -16509,12 +16509,12 @@
       "upazilaBn": "পটিয়া",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.293388,
-        "lng": 91.981668
+        "lat": 22.292114,
+        "lng": 91.981595
       },
-      "precision": "locality",
+      "precision": "exact",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "পটিয়া কলেজ বধ্যভূমি, চট্টগ্রাম -> Patiya Government College Jame Mosque পটিয়া সরকারি কলেজ জামে মসজিদ",
+      "geocodeQuery": "পটিয়া কলেজ বধ্যভূমি, চট্টগ্রাম -> Patiya Government College পটিয়া সরকারি. কলেজ",
       "category": "torture_and_killing_site",
       "casualties": 4,
       "date": "1971-09",
@@ -16548,12 +16548,12 @@
       "upazilaBn": "চন্দনাইশ",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.163917,
-        "lng": 92.062125
+        "lat": 22.160928,
+        "lng": 92.066035
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Dohazari C&B Office compound, Chandanaish, Chattogram, Bangladesh -> Dohazari 31 Beded Hospital",
+      "geocodeQuery": "Dohazari C&B Office compound, Chandanaish, Chattogram, Bangladesh -> দোহাজারি",
       "category": "torture_and_killing_site",
       "casualties": 300,
       "date": "1971-04-22",
@@ -16587,12 +16587,12 @@
       "upazilaBn": "চন্দনাইশ",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.163917,
-        "lng": 92.062125
+        "lat": 22.160545,
+        "lng": 92.066771
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Dohazari Union, Chandanaish, Chattogram, Bangladesh -> Dohazari 31 Beded Hospital",
+      "geocodeQuery": "Dohazari Union, Chandanaish, Chattogram, Bangladesh -> Dohazari Bus Stop",
       "category": "mass_grave",
       "casualties": 100,
       "date": "1971-04",
@@ -16670,7 +16670,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "opposite Chittagong Medical College, Chattogram, Bangladesh -> Chittagong Medical College",
+      "geocodeQuery": "Opposite Chittagong Medical College, Panchlaish (the pharmacy is not mapped)",
       "category": "mass_grave",
       "casualties": 35,
       "date": "1971-04",
@@ -16782,12 +16782,12 @@
       "upazilaBn": "বাঁশখালী",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.124625,
-        "lng": 91.920198
+        "lat": 22.127278,
+        "lng": 91.917302
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Banigram Hill &, Banshkhali, Chattogram, Bangladesh -> Banigram Sadhanpur High School",
+      "geocodeQuery": "Banigram Hill &, Banshkhali, Chattogram, Bangladesh -> Banigram bazar",
       "category": "killing_field",
       "casualties": 18,
       "date": "1971-12",
@@ -16899,12 +16899,12 @@
       "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 22.386137,
-        "lng": 91.807416
+        "lat": 22.410078,
+        "lng": 91.81424
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Bayezid, Chattogram, Bangladesh -> Maa-Marium Foundation Office, Bayezid Link Rd, Chattogram",
+      "geocodeQuery": "Inside Chattogram Cantonment (pin at the Cantonment High School; EBRC is not mapped)",
       "category": "killing_field",
       "casualties": null,
       "date": "1971-03-25",
@@ -17023,12 +17023,12 @@
       "upazilaBn": "আলমডাঙ্গা",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.767986,
-        "lng": 88.943043
+        "lat": 23.823716,
+        "lng": 88.862097
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Hatboalia Bridge, Alamdanga, Chuadanga, Bangladesh -> বামুন্দি-হাটবোয়ালিয়া-আলমডাঙ্গা সড়ক",
+      "geocodeQuery": "Hatboalia Bazar, Alamdanga (the bridge itself is not named in OSM)",
       "category": "massacre",
       "casualties": null,
       "date": "1971",
@@ -17220,12 +17220,12 @@
       "upazilaBn": "চুয়াডাঙ্গা সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.641583,
-        "lng": 88.858191
+        "lat": 23.57441,
+        "lng": 88.88462
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Chuadanga–Jhenaidah Highway, Chuadanga, Bangladesh -> ঝিনাইদাহ-চুয়াডাঙ্গা সড়ক",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "massacre",
       "casualties": 60,
       "date": "1971-04-15",
@@ -17613,12 +17613,12 @@
       "upazilaBn": "মহেশখালী",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 21.549519,
-        "lng": 91.930641
+        "lat": 21.53985,
+        "lng": 91.95537
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Gorokghata Bazar Killing Field, Cox's Bazar, Bangladesh -> গোরকঘাটা-জনতাবাজার সড়ক",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": 8,
       "date": "1971",
@@ -18045,12 +18045,12 @@
       "upazilaBn": "নাঙ্গলকোট",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.135731,
-        "lng": 91.255886
+        "lat": 23.135506,
+        "lng": 91.237261
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Hasanpur Pukurpar, Nangalkot, Cumilla, Bangladesh -> Hasanpur Road",
+      "geocodeQuery": "Hasanpur Pukurpar, Nangalkot, Cumilla, Bangladesh -> হাসানপুর",
       "category": "mass_grave",
       "casualties": null,
       "date": "1971",
@@ -18412,12 +18412,12 @@
       "upazilaBn": "ঢাকা উত্তর সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 23.753295,
-        "lng": 90.364196
+        "lat": 23.753981,
+        "lng": 90.364625
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Physical Education College, Dhaka North, Dhaka, Bangladesh -> Physical College-Ityadi Mor Goli",
+      "geocodeQuery": "Physical Education College, Dhaka North, Dhaka, Bangladesh -> Hostel of Govt. Physical College",
       "category": "torture_and_killing_site",
       "casualties": null,
       "date": "1971-03-25",
@@ -18581,7 +18581,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "কালাপানি বধ্যভূমি, ঢাকা -> কালাপানি",
+      "geocodeQuery": "Kalapani canal, Mirpur 12 (present-day Shaheedbag area)",
       "category": "killing_field",
       "casualties": 200,
       "date": "1971-03",
@@ -22616,12 +22616,12 @@
       "upazilaBn": "রাজাপুর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.57043,
-        "lng": 90.14356
+        "lat": 22.570311,
+        "lng": 90.1422
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-hq",
-      "geocodeQuery": null,
+      "precision": "exact",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "Baghri ghat Rajapur, Jhalokati, Bangladesh -> Rajapur Police Station",
       "category": "killing_field",
       "casualties": null,
       "date": "1971-04",
@@ -23594,12 +23594,12 @@
       "upazilaBn": "লালমনিরহাট সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 25.89126,
-        "lng": 89.47181
+        "lat": 25.911516,
+        "lng": 89.444672
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-centroid",
-      "geocodeQuery": null,
+      "precision": "locality",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "লালমনিরহাট রেলওয়ে (ওয়ারলেস কলোনি), লালমনিরহাট সদর, লালমনিরহাট -> লালমনিরহাট রেলওয়ে স্টেশন",
       "category": "mass_grave",
       "casualties": 1000,
       "date": "1971-04",
@@ -24470,12 +24470,12 @@
       "upazilaBn": "মাদারীপুর সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.231015,
-        "lng": 90.168436
+        "lat": 23.19778,
+        "lng": 90.19646
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Bahadurpur, Madaripur, Bangladesh -> Dudkhali Boro kandi primary School, Boro kandi primary School, Bahadurpur",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "mass_grave",
       "casualties": 29,
       "date": "1971",
@@ -25100,12 +25100,12 @@
       "upazilaBn": "ঝিনাইদহ সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.566967,
-        "lng": 89.177582
+        "lat": 23.50748,
+        "lng": 89.19484
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Jhenaidah–Kushtia Road Bridge, Jhenaidah, Bangladesh -> Jhenaidah Cadet College",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": "1971-04-18",
@@ -25220,7 +25220,7 @@
         "lat": 25.104062,
         "lng": 88.999241
       },
-      "precision": "locality",
+      "precision": "exact",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Khanjanpur Girls' High School Well, Joypurhat, Bangladesh -> Khanjanpur Mission Girls High School",
       "category": "mass_grave",
@@ -25492,12 +25492,12 @@
       "upazilaBn": "খুলনা সিটি কর্পোরেশন",
       "adm3Type": "city_corporation",
       "coordinates": {
-        "lat": 22.84905,
-        "lng": 89.53413
+        "lat": 22.801754,
+        "lng": 89.581474
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-centroid",
-      "geocodeQuery": null,
+      "precision": "exact",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "Ferry Ghat (Ferighat), Khulna, Bangladesh -> Rupsha Ferry Ghat",
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -27821,12 +27821,12 @@
       "upazilaBn": "মেহেরপুর সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.7795,
-        "lng": 88.64137
+        "lat": 23.769361,
+        "lng": 88.636023
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-centroid",
-      "geocodeQuery": null,
+      "precision": "exact",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "Meherpur Bus Stand Killing Field, Meherpur, Bangladesh -> Meherpur Bus Stand",
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -27907,12 +27907,12 @@
       "upazilaBn": "মেহেরপুর সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.802792,
-        "lng": 88.619145
+        "lat": 23.7795,
+        "lng": 88.64137
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Kalachandpur, Meherpur, Bangladesh -> Ujalpur - Kalachandpur Road",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": 50,
       "date": "1971",
@@ -28837,12 +28837,12 @@
       "upazilaBn": "মৌলভীবাজার সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.544118,
-        "lng": 91.713551
+        "lat": 24.48976,
+        "lng": 91.71245
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Baranti-Naliuri Road, Moulvibazar, Bangladesh -> Kamalpur - Baronti Road",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-centroid",
+      "geocodeQuery": null,
       "category": "mass_grave",
       "casualties": null,
       "date": "1971",
@@ -28962,12 +28962,12 @@
       "upazilaBn": "বড়লেখা",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 24.693879,
-        "lng": 92.184857
+        "lat": 24.7049,
+        "lng": 92.19305
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Barlekha CO Office, Baralekha, Moulvibazar, Bangladesh -> Barlekha Upazila Health Complex",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": null,
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -30207,7 +30207,7 @@
         "lat": 24.757387,
         "lng": 90.412915
       },
-      "precision": "locality",
+      "precision": "exact",
       "geocodeSource": "osm-photon",
       "geocodeQuery": "Mymensingh Dak Bungalow Torture Centre &, Mymensingh, Bangladesh -> Zila Parishad Dak Bungalow, Government office",
       "category": "torture_and_killing_site",
@@ -30253,7 +30253,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Barabazar Kalibari &, Mymensingh, Bangladesh -> Boro Kalibari Mandir, Hindu temple",
+      "geocodeQuery": "Boro Kalibari Mandir by the Brahmaputra, Barabazar area, Mymensingh town",
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -30463,7 +30463,7 @@
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Saheb Ali Road (Saheb Quarter) Pond, Mymensingh, Bangladesh -> Kanchijhuli Saheb Quarter Jame Mosjid, Mosque",
+      "geocodeQuery": "Saheb Quarter, Kanchijhuli (pin at the Saheb Quarter mosque; the pond itself is not mapped)",
       "category": "mass_grave",
       "casualties": null,
       "date": "1971-12",

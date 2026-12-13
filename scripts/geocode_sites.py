@@ -4,12 +4,13 @@ Reusable, spatially-verified geocoder for `data/sites.json`.
 
 Resolution order for each site:
   1. Human/archival verified coordinates in `data/curated-overrides.json` (never overwritten).
-  2. OpenStreetMap Overpass API direct 1971 memorial matches (when reachable).
-  3. OpenStreetMap Photon / Nominatim lookups constrained to the site's official
-     District bounding box, filtered with strict proper-noun & facility-type
-     matching to prevent false-positive hits (e.g., generic roads, shops, or
-     unrelated hospitals/mosques).
-  4. Clean fallback to the official HDX ADM3 headquarters or interior centroid
+  2. OpenStreetMap Photon lookups (optional Nominatim fallback) constrained to the site's
+     official District bounding box. A hit is kept only if it lies inside the site's own
+     Upazila polygon and passes `evaluate_hit`: every distinctive word must belong to the
+     site (in any Bangla/Latin spelling), the facility type must agree, and landmarks named
+     only as references, connector roads and river lines never count as the site.
+     Regression cases: scripts/test_geocode_rules.py.
+  3. Clean fallback to the official HDX ADM3 headquarters or interior centroid
      with honest `precision: "upazila"`.
 
 Every output coordinate is mathematically verified via pure-Python ray-casting
@@ -52,18 +53,6 @@ NOISE_NAME_RE = re.compile(
     r"মিষ্টি|ফল ভান্ডার|চক্ষু হাসপাতাল|ব্যাপটিস্ট চার্চ|ইন্টারনেট ক্যাফে|ওয়েলফেয়ার)\b",
     re.IGNORECASE,
 )
-
-# High-confidence OSM types for "exact" precision
-EXACT_OSM_TYPES = {
-    "memorial", "monument", "tomb", "grave_yard", "cemetery", "battlefield",
-    "station", "halt", "junction", "bridge", "viaduct",
-    "university", "college", "school", "hospital", "prison", "courthouse",
-    "police", "townhall", "stadium", "cinema", "place_of_worship", "temple",
-    "shrine", "fort", "palace", "ruins", "castle", "aerodrome", "airport",
-    "ferry_terminal", "pier", "industrial", "works", "mill", "factory",
-    "barracks", "military", "lake", "pond", "reservoir", "park", "museum",
-    "attraction", "peak", "hill", "dam", "tower", "water_tower",
-}
 
 # Generic words that MUST NOT alone validate a geocoder hit
 GENERIC_EN = {
@@ -149,7 +138,12 @@ FACILITY_RULES: list[tuple[re.Pattern[str], re.Pattern[str]]] = [
     (re.compile(r"\bwater tank\b|পানির ট্যাঙ্ক", re.I), re.compile(r"\bwater tank\b|পানির ট্যাঙ্ক", re.I)),
     (re.compile(r"\bdairy farm\b|ডেইরি ফার্ম", re.I), re.compile(r"\bdairy farm\b|ডেইরি ফার্ম", re.I)),
     (re.compile(r"\btechnical\b|টেকনিক্যাল", re.I), re.compile(r"\btechnical\b|টেকনিক্যাল", re.I)),
-    (re.compile(r"\bmedical|college\b", re.I), re.compile(r"\b(government college|mc college|ashek mahmud|feni.*college|meherpur.*college)\b", re.I)),
+    (re.compile(r"\bghat\b|ঘাট", re.I), re.compile(r"\briver ?port\b|\bferry terminal\b|\blaunch ghat\b|লঞ্চঘাট|নৌবন্দর", re.I)),
+    # one-per-town facilities: "<town> Government College", bus stand, thana, dak bungalow
+    (re.compile(r"\bcollege\b|কলেজ", re.I), re.compile(r"\b(government|govt\.?) college\b|সরকারি কলেজ", re.I)),
+    (re.compile(r"\bbus (stand|terminal)\b|বাস\s*স্ট্যান্ড|বাসস্ট্যান্ড", re.I), re.compile(r"\bbus (stand|terminal|station)\b|বাস\s*স্ট্যান্ড|বাসস্ট্যান্ড|বাস টার্মিনাল", re.I)),
+    (re.compile(r"\bthana\b|\bpolice station\b|থানা", re.I), re.compile(r"\bpolice station\b|\bthana\b|থানা", re.I)),
+    (re.compile(r"\bdak ?bungalow\b|dakbangla|ডাকবাংলো", re.I), re.compile(r"\bdak ?(bungalow|banglo)\b|ডাকবাংলো", re.I)),
 ]
 
 
@@ -256,6 +250,9 @@ class SpatialIndex:
 
 # ---------------------------------------------------------------------------
 # Strict token & facility validation
+#
+# Every rule below exists because the earlier matcher produced a wrong pin that a
+# human had to correct (see curated-overrides.json labels "automated match was ...").
 # ---------------------------------------------------------------------------
 
 def nfc_lower(text: str) -> str:
@@ -266,135 +263,438 @@ def tokenize(text: str) -> set[str]:
     return set(re.findall(r"[a-z0-9\u0980-\u09ff]{3,}", nfc_lower(text)))
 
 
-def admin_tokens(site: dict[str, Any]) -> set[str]:
-    raw = " ".join([
-        site["division"], site["divisionBn"],
-        site["district"], site["districtBn"],
-        site["upazila"], site["upazilaBn"],
-    ])
-    toks = tokenize(raw)
-    # Include historical spelling variants too
-    toks.update({
-        "chittagong", "comilla", "barisal", "bogra", "jessore", "nawabganj",
-        "jhalakathi", "netrokona", "gournadi", "sripur", "morrelganj",
-        "pathorghata", "chougachha", "jhikargacha", "rauzan", "rupsha",
-        "mahalchari", "muktagacha", "swarupkathi", "belabo", "paikgacha",
-        "daganbhuiya", "parshuram", "হোমনার", "বেলাবো", "স্বরূপকাঠি",
-        "মঠবাড়িয়া", "টেকনাফ", "জুড়ি", "dupchanchia", "দুপচাঁচিয়া",
-        "bancharampur", "বাঞ্ছারামপুর", "brahmanbaria",
-        "chapainawabganj", "chittagong", "coxs", "cox", "কক্সবাজার", "চাঁপাইনবাবগঞ্জ",
-    })
-    return toks
+# The national slogan names monuments everywhere (a "Joy Bangla Chattar" stands on many campuses),
+# so it never identifies a place: "Joy Bangla Pond" must not match a university's Joy Bangla memorial.
+SLOGAN_RE = re.compile(unicodedata.normalize("NFC", r"\bj(?:oy|ai|ay)\s*bangla\b|জয়\s*বাংলা"), re.I)
+
+
+def name_tokens(text: str) -> set[str]:
+    """tokenize() for names: slogans removed."""
+    return tokenize(SLOGAN_RE.sub(" ", unicodedata.normalize("NFC", text)))
+
+
+EXTRA_GENERIC_EN = {
+    "land", "club", "northern", "southern", "eastern", "western", "uttar", "uttor", "dakshin", "dokkhin",
+    "dakkhin", "purba", "purbo", "paschim", "poschim", "international", "limited", "ltd", "health", "branch",
+    "organization", "organisation", "governmental", "non", "service", "services", "fire", "port", "main",
+    "teachers", "teacher", "training", "side", "moor", "mission", "jame", "jama", "jamia", "block", "section",
+    "sector", "lane", "goli", "gali", "over", "bridge", "dr", "muhammad", "mohammad", "mohammed", "md",
+    "sheikh", "shaikh", "hazrat", "hajrat", "sri", "sree", "shri", "shree", "babu", "bir", "shaheed", "shahid",
+    "memorial", "smriti", "soudho", "sodhou", "academic", "administrative", "cum", "dept", "department",
+    "upazila", "zila", "zilla", "union", "pourashava", "municipality", "ward", "village", "para", "tola",
+    "bazaar", "shop", "office", "council", "road", "rd", "street", "highway", "way",
+    "academy", "adarsha", "adarsho", "authority", "badminton", "bill", "check", "chottor", "chottar", "chattar",
+    "chowmohani", "chowmohoni", "chourasta", "eidgah", "idgah", "graveyeard", "graveyards", "intermediate",
+    "khea", "kheya", "koborsthan", "kabarsthan", "gorsthan", "gorosthan", "gorasthan", "kabristan", "morh",
+    "mosjid", "moshjid", "museum", "public", "secondary", "sports", "sport", "tinshed", "toll", "plaza", "oil",
+    "plant", "minar", "link", "foundation", "boro", "choto", "chhoto", "hindu", "muslim", "jubilee", "remodeling",
+    "shaheen", "torture", "cell", "battle", "martyr", "martyrs", "freedom", "fighter", "fighters", "guerrilla",
+    "guerrillas", "ambush", "genocide", "site", "sites", "victim", "victims", "burial", "skull", "skulls",
+    "skeleton", "skeletons", "family", "families", "workers", "labourers", "staff", "army", "razakar",
+    "razakars", "albadr", "badr", "bihari", "biharis", "pakistani", "pakistan", "pak", "dak", "bungalow",
+    "banglo", "airbase", "base", "ahle", "hadis", "hadith",
+}
+EXTRA_GENERIC_BN = {
+    "জামে", "স্বাস্থ্য", "ফায়ার", "সার্ভিস", "শাখা", "ব্লক", "সেকশন", "লেন", "গলি", "মিশন", "শিল্প",
+    "বাসস্ট্যান্ড", "স্ট্যান্ড", "টার্মিনাল", "ইউনিয়ন", "পরিষদ", "স্মৃতিস্তম্ভ", "স্মারক", "ভাস্কর্য",
+    "শহীদ", "হযরত", "হজরত", "শাহ", "শ্রী", "বীর", "মুক্তিযোদ্ধা", "স্মৃতি", "সৌধ",
+    "গোলচত্বর", "স্টাণ্ড", "স্ট্যান্ড", "মিনার", "দৃষ্টিনন্দন", "টোল", "প্লাজা", "মধ্যপাড়া", "বড়", "ছোট", "হিন্দু",
+    "ট্যাংকি", "ট্যাংক", "খেয়া", "ঈদগাহ", "গোরস্তান", "গোরস্থান", "নং", "নম্বর",
+    "রেলস্টেশন", "রেলসেতু", "রেলব্রিজ", "রেলপথ", "রেললাইন", "স্টিমারঘাট", "নদীতীর", "বিমানঘাঁটি", "ঘাঁটি",
+    "আহলে", "হাদিস",
+}
+
+# Bangla letters that vary between sources; Latin aspirates/vowels that vary between transliterations.
+BN_DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+_BN_FOLD = str.maketrans({"ী": "ি", "ূ": "ু", "ঈ": "ই", "ঊ": "উ", "ণ": "ন", "ষ": "স", "শ": "স", "ৎ": "ত",
+                          "ঙ": "ং", "ৰ": "র", "ৱ": "ব", "ঁ": None, "ঃ": None, "্": None, "়": None,
+                          "খ": "ক", "ঘ": "গ", "ছ": "চ", "ঝ": "জ", "ঠ": "ট", "ঢ": "ড", "থ": "ত", "ধ": "দ",
+                          "ফ": "প", "ভ": "ব"})
+_BN_VOWEL_SIGNS = re.compile(r"[\u09be-\u09cc\u09d7]")
+_LATIN_DIGRAPHS = (("ph", "f"), ("bh", "b"), ("dh", "d"), ("th", "t"), ("kh", "k"), ("gh", "g"),
+                   ("ch", "c"), ("sh", "s"), ("jh", "j"), ("zh", "j"), ("ee", "i"), ("oo", "u"), ("x", "ks"))
+
+
+def is_latin(tok: str) -> bool:
+    return bool(re.match(r"[a-z0-9]", tok))
+
+
+def norm_token(tok: str) -> str:
+    """Spelling-variant-insensitive form (Latin consonant skeleton / folded Bangla)."""
+    if is_latin(tok):
+        t = tok
+        for a, b in _LATIN_DIGRAPHS:
+            t = t.replace(a, b)
+        t = t.replace("h", "").translate(str.maketrans("zqvwy", "jkboi"))
+        t = t[:1] + re.sub(r"[aeiou]", "", t[1:])
+        return re.sub(r"(.)\1+", r"\1", t)
+    return tok.replace("ঙ্গ", "ঙ").translate(_BN_FOLD)
+
+
+def bn_skeleton(tok: str) -> str:
+    return _BN_VOWEL_SIGNS.sub("", norm_token(tok))
+
+
+def strong_norm(tok: str) -> bool:
+    """Is the normalized form specific enough to equate two different spellings?"""
+    n = norm_token(tok)
+    return (len(n) >= 4 or (len(n) >= 3 and len(tok) >= 7)) if is_latin(tok) else len(n) >= 3
+
+
+_BN_SUFFIXES = ("গুলোর", "সমূহের", "সমূহ", "গুলো", "দের", "য়ের", "ের", "এর", "র", "য়", "ে", "টি", "টা")
+
+
+def bn_stem_variants(tok: str) -> list[str]:
+    out = [tok]
+    for suf in _BN_SUFFIXES:
+        if tok.endswith(suf) and len(tok) - len(suf) >= 3:
+            out.append(tok[: -len(suf)])
+    return out
 
 
 def is_generic_bn_inflected(tok: str) -> bool:
     """Detect Bangla genitive/locative inflections of generic words (e.g. বিদ্যালয়ের, স্টেশনের, বাড়ির)."""
-    if tok in GENERIC_BN:
-        return True
-    for suf in ("গুলোর", "সমূহের", "গুলোর", "সমূহ", "গুলো", "দের", "য়ের", "ের", "র", "য়", "ে", "টি", "টা"):
-        if tok.endswith(suf) and len(tok) - len(suf) >= 3:
-            stem = tok[:-len(suf)]
-            if stem in GENERIC_BN:
+    return any(v in GENERIC_BN or v in EXTRA_GENERIC_BN for v in bn_stem_variants(tok))
+
+
+def is_generic(tok: str) -> bool:
+    if is_latin(tok):
+        return tok in GENERIC_EN or tok in EXTRA_GENERIC_EN or tok.isdigit()
+    return is_generic_bn_inflected(tok)
+
+
+# Admin names: every district & division nationwide, plus the site's own upazila (in any spelling).
+_ADMIN_RAW: set[str] = set()
+_ADMIN_NORM: set[str] = set()
+_UPAZILA_TOKENS: dict[str, set[str]] = {}
+HISTORICAL_ADMIN_VARIANTS = {
+    "chittagong", "comilla", "barisal", "bogra", "jessore", "nawabganj", "jhalakathi", "netrokona", "coxs",
+    "chapainawabganj", "chapai", "চাঁপাই", "brahmanbaria", "কক্সবাজার", "চাঁপাইনবাবগঞ্জ", "bangladesh", "বাংলাদেশ",
+    # HDX spells some upazilas differently from common usage (e.g. "Dupchachia")
+    "gournadi", "sripur", "morrelganj", "pathorghata", "chougachha", "jhikargacha", "rauzan", "rupsha",
+    "mahalchari", "muktagacha", "swarupkathi", "belabo", "paikgacha", "daganbhuiya", "parshuram", "dupchanchia",
+    "bancharampur", "হোমনার", "বেলাবো", "স্বরূপকাঠি", "মঠবাড়িয়া", "টেকনাফ", "জুড়ি", "দুপচাঁচিয়া", "বাঞ্ছারামপুর",
+}
+
+# Place names learned from cached OSM place/boundary results (village, suburb, union ...).
+_PLACE_NORM: set[str] = set()
+
+
+def init_name_tables(lookup: dict[str, Any], cache: dict[str, Any] | None = None) -> None:
+    for table in (_ADMIN_RAW, _ADMIN_NORM, _UPAZILA_TOKENS, _PLACE_NORM):
+        table.clear()
+    names = [x[k] for grp in ("divisions", "districts") for x in lookup[grp] for k in ("name", "nameBn")]
+    for n in names + list(HISTORICAL_ADMIN_VARIANTS):
+        for t in tokenize(n):
+            if not is_generic(t):
+                _ADMIN_RAW.add(t)
+                if strong_norm(t):
+                    _ADMIN_NORM.add(norm_token(t))
+    for u in lookup["upazilas"]:
+        _UPAZILA_TOKENS[u["adm3Pcode"]] = {t for t in tokenize(f"{u['name']} {u['nameBn']}") if not is_generic(t)}
+    for hits in (cache or {}).values():
+        for h in hits or []:
+            learn_place(h)
+
+
+def learn_place(hit: dict[str, Any]) -> None:
+    if hit_kind(hit) == "place":
+        for t in tokenize(hit.get("name") or ""):
+            if not is_generic(t):
+                _PLACE_NORM.add(norm_token(t))
+
+
+def is_admin_token(tok: str, site: dict[str, Any] | None = None) -> bool:
+    cands = bn_stem_variants(tok) if not is_latin(tok) else [tok]
+    for c in cands:
+        if c in _ADMIN_RAW or (strong_norm(c) and norm_token(c) in _ADMIN_NORM):
+            return True
+        if site is not None:
+            own = _UPAZILA_TOKENS.get(site["adm3Pcode"], set())
+            if c in own or (strong_norm(c) and norm_token(c) in {norm_token(o) for o in own if strong_norm(o)}):
                 return True
     return False
 
 
-def distinctive_tokens(site: dict[str, Any]) -> set[str]:
-    """Return ONLY specific proper-noun tokens (never admin names or generic words)."""
-    adm = admin_tokens(site)
-    all_toks = tokenize(f"{site['name']} {site['nameBn']} {site['location']} {site['locationBn']}")
+# Reference phrases: a landmark named only to say where the site is RELATIVE to it must never
+# validate a match ("north of the memorial", "beside the highway", "X-এর পাশে", "X থেকে ৫ কিমি").
+REF_EN = re.compile(
+    r"\b(?:(?:north|south|east|west)(?:[- ]?(?:east|west))?(?:ern)?(?:\s+side)?\s+of|behind|besides?|near(?:by)?|"
+    r"next\s+to|opposite(?:\s+to)?|adjacent\s+to|in\s+front\s+of|across(?:\s+from)?|beyond|from|towards?|facing|"
+    r"close\s+to|on\s+the\s+way\s+(?:to|into)|bordering|alongside|along|linked\s+in|"
+    r"\d+(?:[.,]\d+)?\s*(?:km|kilomet(?:er|re)s?|m|met(?:er|re)s?|yards?))\b",
+    re.I,
+)
+REF_BN = re.compile(
+    r"(?:উত্তর-পূর্বে|উত্তর-পশ্চিমে|দক্ষিণ-পূর্বে|দক্ষিণ-পশ্চিমে|উত্তরে|দক্ষিণে|পূর্বে|পশ্চিমে|পেছনে|পিছনে|পাশে|"
+    r"কাছে|নিকটে|নিকট|অদূরে|বিপরীতে|সামনে|থেকে|দূরে|অভিমুখে|ধারে|সংলগ্ন|কোল ঘেঁষে)"
+)
+
+
+def primary_location_text(loc_en: str, loc_bn: str) -> str:
+    keep = []
+    for clause in re.split(r"[,;()\[\]]", loc_en or ""):
+        m = REF_EN.search(clause)
+        keep.append(clause[: m.start()] if m else clause)
+    for clause in re.split(r"[,;।()\[\]]", loc_bn or ""):
+        parts = REF_BN.split(clause)          # Bangla: the landmark PRECEDES the postposition
+        keep.append(parts[-1] if len(parts) > 1 else clause)
+    return " ".join(keep)
+
+
+DIRECTIONS = {
+    "e": r"\b(?:east|purba|purbo)\b|পূর্ব", "w": r"\b(?:west|paschim|poschim)\b|পশ্চিম",
+    "n": r"\b(?:north|uttar|uttor)\b|উত্তর", "s": r"\b(?:south|dakshin|dokkhin|dakkhin)\b|দক্ষিণ",
+}
+
+
+def directions_in(text: str) -> set[str]:
+    return {d for d, pat in DIRECTIONS.items() if re.search(pat, text, re.I)}
+
+
+FEMALE_RE = re.compile(r"\b(?:girls?|girl's|women|women's|womens|mohila|mahila|balika)\b|বালিকা|মহিলা", re.I)
+MALE_RE = re.compile(r"\b(?:boys?|boy's|balok|balak)\b|বালক(?!া)", re.I)
+KILLING_WORDS = ("বধ্যভূমি", "গণকবর", "killing field", "mass grave", "badhyabhumi", "boddhobhumi", "memorial",
+                 "smriti", "স্মৃতিসৌধ", "স্মৃতিস্তম্ভ", "স্মারক")
+LARGE_FEATURES = {"aerodrome", "airport", "military"}
+
+SITE_CLASS_PATTERNS = {
+    "education": r"school|college|university|madrasa|academy|institute|\bpti\b|স্কুল|বিদ্যালয়|কলেজ|বিশ্ববিদ্যালয়|মাদ্রাসা|পিটিআই|ইনস্টিটিউট|ইন্সটিটিউট|একাডেমি",
+    "worship": r"mosque|masjid|temple|mandir|church|mazar|akhra|ashram|kalibari|shrine|মসজিদ|মন্দির|গির্জা|মাজার|আখড়া|আশ্রম|কালীবাড়ি|কালিবাড়ি",
+    "health": r"hospital|clinic|health|medical|হাসপাতাল|স্বাস্থ্য|মেডিকেল|ক্লিনিক",
+    "cemetery": r"graveyard|cemetery|crematorium|kabarsthan|gorosthan|কবরস্থান|গোরস্থান|গোরস্তান|শ্মশান",
+    "rail": r"rail(?:way)?\s*station|\bstation\b(?<!police station)|\bhalt\b|junction|রেলস্টেশন|রেলওয়ে স্টেশন|স্টেশন|ষ্টেশন|জংশন",
+    "road-transport": r"bus stand|bus terminal|bus stop|বাসস্ট্যান্ড|বাস স্ট্যান্ড|বাস টার্মিনাল",
+    "waterway": r"\bghat\b|ferry|launch|steamer|\bport\b|ঘাট|নৌবন্দর|লঞ্চ|স্টিমার",
+    "air": r"airport|aerodrome|airbase|airfield|air base|বিমানবন্দর|বিমানঘাঁটি",
+    "security": r"cantonment|barrack|police|thana|jail|prison|\bcamp\b|\bbdr\b|\bepr\b|\bbgb\b|সেনানিবাস|ক্যান্টনমেন্ট|পুলিশ|থানা|জেল|কারাগার|ক্যাম্প",
+    "government": r"circuit house|dak ?bungalow|dakbangla|office|parishad|court|townhall|town hall|সার্কিট হাউজ|ডাকবাংলো|অফিস|পরিষদ|আদালত|কোর্ট",
+    "industrial": r"\bmills?\b|factory|works|industr|power ?house|power station|depot|godown|warehouse|silo|জুট|মিল|কারখানা|ফ্যাক্টরি|ডিপো|গুদাম|সাইলো",
+    "recreation": r"stadium|park|club|cinema|playground|maidan|moydan|ময়দান|স্টেডিয়াম|পার্ক|ক্লাব|সিনেমা",
+    "bridge": r"bridge|culvert|সেতু|ব্রিজ|কালভার্ট",
+    "water": r"pond|dighi|lake|\bbeel\b|\bbil\b|পুকুর|দিঘি|লেক",
+    "market": r"bazar|bazaar|market|\bhaa?t\b|বাজার|মার্কেট",
+}
+HIT_CLASS = {
+    "school": "education", "college": "education", "university": "education", "kindergarten": "education",
+    "educational_institution": "education", "place_of_worship": "worship", "shrine": "worship", "religious": "worship",
+    "hospital": "health", "clinic": "health", "doctors": "health", "health_post": "health",
+    "grave_yard": "cemetery", "cemetery": "cemetery", "crematorium": "cemetery",
+    "station": "rail", "halt": "rail", "bus_station": "road-transport", "bus_stop": "road-transport",
+    "ferry_terminal": "waterway", "pier": "waterway", "aerodrome": "air", "airport": "air",
+    "terminal": "air", "boatyard": "waterway", "military": "security", "barracks": "security",
+    "police": "security", "prison": "security", "government": "government", "townhall": "government",
+    "courthouse": "government", "industrial": "industrial", "works": "industrial", "factory": "industrial",
+    "mill": "industrial", "stadium": "recreation", "park": "recreation", "pitch": "recreation",
+    "playground": "recreation", "sports_centre": "recreation", "cinema": "recreation", "bridge": "bridge",
+    "pond": "water", "lake": "water", "water": "water", "reservoir": "water", "marketplace": "market",
+    "memorial": "memorial", "monument": "memorial",
+}
+_ROAD_VALUES = {"primary", "secondary", "tertiary", "trunk", "motorway", "residential", "unclassified", "service",
+                "footway", "pedestrian", "path", "track", "living_street", "road", "steps", "cycleway", "bridleway",
+                "primary_link", "secondary_link", "tertiary_link", "trunk_link", "construction"}
+_AREA_LANDUSE = {"industrial", "residential", "commercial", "retail", "farmland", "military", "meadow", "forest",
+                 "orchard", "plantation", "construction", "brownfield", "greenfield", "farmyard", "grass"}
+
+
+def hit_kind(hit: dict[str, Any]) -> str:
+    k, v = hit.get("osm_key", ""), hit.get("osm_value", "")
+    if k == "waterway":
+        return "river" if v in {"river", "stream", "canal", "drain", "ditch", "riverbank"} else "facility"
+    if k == "highway":
+        return "road" if v in _ROAD_VALUES else "facility"
+    if k == "railway" and v in {"rail", "construction", "abandoned", "disused", "narrow_gauge", "light_rail"}:
+        return "road"
+    if k == "place":
+        return "admin" if v in {"state", "country", "region", "province", "county", "district"} else "place"
+    if k == "junction" or v in {"junction", "roundabout", "crossing", "traffic_signals"}:
+        return "place"                                # a named junction marks a neighbourhood, not a facility
+    if k == "boundary":
+        return "place"
+    if k == "landuse" and v in _AREA_LANDUSE:
+        return "area"
+    return "facility"
+
+
+NAMED_NUMBER_RE = re.compile(r"\d+\s*(?:no\.?|নং|নম্বর|dag)|(?:no\.?|নং)\s*\d+|\broad\s*(?:no\.?)?\s*\d+")
+
+
+def numbers_in(text: str) -> set[int]:
+    nums = {int(n) for n in re.findall(r"\d+", text.translate(BN_DIGITS))}
+    return {n for n in nums if not 1900 <= n <= 2099}
+
+
+def site_profile(site: dict[str, Any]) -> dict[str, Any]:
+    name_text = f"{site['name']} {site['nameBn']}"
+    prim = primary_location_text(site.get("location") or "", site.get("locationBn") or "")
+    full = nfc_lower(f"{name_text} {site.get('location') or ''} {site.get('locationBn') or ''}")
+
+    def distinct(text: str) -> set[str]:
+        return {t for t in name_tokens(text) if not is_generic(t) and not is_admin_token(t, site)}
+
+    name_t, loc_t = distinct(name_text), distinct(prim)
+    core_name = re.sub(r"\([^)]*\)", " ", name_text)
+    acronyms = {w.lower() for w in re.findall(r"\b[A-Z]{2,6}\b", name_text)}
+    specific_t = distinct(core_name) - acronyms
     return {
-        t for t in all_toks
-        if t not in GENERIC_EN
-        and not is_generic_bn_inflected(t)
-        and t not in adm
+        "name": name_t,
+        "all": name_t | loc_t,
+        "name_compact": compact(name_text),
+        "all_compact": compact(f"{name_text} {prim}"),
+        "classes": {c for c, pat in SITE_CLASS_PATTERNS.items() if re.search(pat, nfc_lower(name_text))},
+        "female": bool(FEMALE_RE.search(full)),
+        "male": bool(MALE_RE.search(full)),
+        "numbers": numbers_in(full),
+        "directions": directions_in(nfc_lower(name_text)),
+        "core_name_en": distinct(re.sub(r"\([^)]*\)", " ", site["name"])) - acronyms,
+        "acronyms": {a for a in acronyms if a not in GENERIC_EN and a not in EXTRA_GENERIC_EN},
+        "specific": specific_t,
+        "name_text": nfc_lower(name_text),
+        "prim_text": nfc_lower(f"{name_text} {prim}"),
+        "text": full,
     }
 
 
-def is_valid_geocode_hit(site: dict[str, Any], hit: dict[str, Any]) -> bool:
+def compact(text: str) -> tuple[str, str]:
+    """(latin, folded-bangla) run-together forms of a text, for substring matching across word breaks."""
+    low = nfc_lower(text)
+    bn = re.sub(r"[^\u0980-\u09ff]", "", low).replace("ঙ্গ", "ঙ").translate(_BN_FOLD)
+    return re.sub(r"[^a-z]", "", low), bn
+
+
+def explained(tok: str, pool: set[str], pool_compact: tuple[str, str]) -> bool:
+    """Is a hit token accounted for by the site's own words (any spelling)?"""
+    if tok in pool:
+        return True
+    if strong_norm(tok):
+        nt = norm_token(tok)
+        if any(strong_norm(p) and norm_token(p) == nt for p in pool):
+            return True
+    if is_latin(tok):
+        if len(tok) >= 4 and tok in pool_compact[0]:
+            return True
+    else:
+        nt = norm_token(tok)
+        if len(nt) >= 4 and nt in pool_compact[1]:
+            return True
+        sk = bn_skeleton(tok)
+        if len(sk) >= 4 and any(not is_latin(p) and bn_skeleton(p) == sk for p in pool):
+            return True
+    for p in pool:  # compound = site word + generic tail (মল্লিকবাড়ি = মল্লিক + বাড়ি)
+        if len(p) >= 3 and tok.startswith(p) and (len(tok) == len(p) or is_generic(tok[len(p):])):
+            return True
+    return False
+
+
+def covers(site_tok: str, hit_toks: set[str], hit_compact: tuple[str, str]) -> bool:
+    """Does the hit name contain this site word (any spelling)?"""
+    return explained(site_tok, hit_toks, hit_compact)
+
+
+def evaluate_hit(
+    site: dict[str, Any], sp: dict[str, Any], hit: dict[str, Any], why: list[str] | None = None
+) -> tuple[str, int, str] | None:
+    """Return (precision, rank, reason) when the hit is a trustworthy pin for the site, else None.
+
+    Pass a list as `why` to collect the reason a hit was rejected (for debugging / audits).
+    """
+    def no(reason: str) -> None:
+        if why is not None:
+            why.append(reason)
+        return None
+
     name = unicodedata.normalize("NFC", hit.get("name") or "").strip()
     if not name:
-        return False
+        return no("empty name")
+    if hit.get("osm_key") in NOISE_OSM_KEYS or hit.get("osm_value") in NOISE_OSM_VALUES or NOISE_NAME_RE.search(name):
+        return no("commercial / noise feature")
+    low = name.lower()
+    if any(x in low for x in ("উপজেলা", "জেলা পরিষদ", "পৌরসভা", "মহাসড়ক", "highway", "বিশ্বরোড")):
+        return no("administrative unit or highway")
+    kind = hit_kind(hit)
+    if kind == "admin":
+        return no("region-level place")
+    hnums = numbers_in(low)
+    if hnums and not hnums <= sp["numbers"]:
+        named = numbers_in(" ".join(NAMED_NUMBER_RE.findall(low.translate(BN_DIGITS))))
+        if sp["numbers"] or not hnums <= named:      # only "No. 3" / "৩ নং" style labels may be unmatched
+            return no("conflicting numbers ('Mirpur 2' is not 'Mirpur Section 12')")
+    hcls = HIT_CLASS.get(hit.get("osm_value", ""))
+    female, male = bool(FEMALE_RE.search(low)), bool(MALE_RE.search(low))
+    if (female != sp["female"] and (female or hcls == "education")) or (male and sp["female"]):
+        return no("conflicting gender qualifier (boys' vs girls')")
 
-    # Reject pure commercial noise & unrelated institutions
-    if hit.get("osm_key") in NOISE_OSM_KEYS or hit.get("osm_value") in NOISE_OSM_VALUES:
-        return False
-    if NOISE_NAME_RE.search(name):
-        return False
+    hdirs = directions_in(low)
+    if hdirs and sp["directions"] and not hdirs & sp["directions"]:
+        return no("conflicting direction (East vs West Hinguli)")
 
-    name_l = name.lower()
-    # Reject results that are literally just the Upazila/District or a major inter-district highway
-    if any(x in name_l for x in ["উপজেলা", "জেলা পরিষদ", "পৌরসভা", "মহাসড়ক", "highway", "বিশ্বরোড"]):
-        # Allow highway ONLY if the site itself explicitly references a highway landmark? No—highways are long lines!
-        return False
+    name = re.sub(r"([a-z])([A-Z])", r"\1 \2", name)   # "FaridpurUpazila" -> "Faridpur Upazila"
+    low = name.lower()
+    acr = {w.lower() for w in re.findall(r"\b[A-Z]{2,6}\b", name)}   # BIWTA, BRTC, BURO ... (organisation acronyms)
+    H = {t for t in name_tokens(name) if not is_generic(t) and t not in acr and not is_admin_token(t, site)}
+    shared_acr = acr & sp["acronyms"]
+    H |= shared_acr                                   # "MC College", "BDR camp": the acronym IS the name
+    pool_all, pool_name = sp["all"] | shared_acr, sp["name"] | shared_acr
+    hit_compact = compact(low)
+    memorial = any(k in low for k in KILLING_WORDS) or hcls == "memorial"
 
-    # 1. Accept direct 1971 killing-field / memorial names only when site & result share a specific token
-    #    (prevents two different sites in the same city from matching the same memorial)
-    r_toks = tokenize(name)
-    d_toks = distinctive_tokens(site)
-    r_compact = re.sub(r"\s+", "", name_l)
+    if not H:
+        # '<district/upazila> <facility>' sites, e.g. "Kurigram Jail", "Gaibandha Stadium", "PTI Manikganj"
+        if kind == "facility" and not sp["core_name_en"]:
+            for site_pat, res_pat in FACILITY_RULES:
+                if res_pat.search(low) and site_pat.search(sp["name_text"]):
+                    if (hcls is None or hcls in sp["classes"]) and hit.get("osm_value") not in LARGE_FEATURES:
+                        return ("exact", 3, "facility-rule")
+                    return ("locality", 2, "facility-rule-landmark")
+        return no("no distinctive words left after removing generic and admin words")
 
-    if any(k in name_l for k in ["বধ্যভূমি", "গণকবর", "killing field", "mass grave", "badhyabhumi", "boddhobhumi", "shaheed memorial"]):
-        if not d_toks or (r_toks & d_toks) or any(len(dt) >= 4 and dt in r_compact for dt in d_toks):
-            return True
+    groups = [g for g in ({t for t in H if is_latin(t)}, {t for t in H if not is_latin(t)}) if g]
+    ok_groups = [g for g in groups if all(explained(t, pool_all, sp["all_compact"]) for t in g)]
+    if not ok_groups:
+        return no("the hit names something the site does not")
+    H = ok_groups[0] if len(ok_groups) == 1 else H    # bilingual names: one fully-explained script suffices
+    name_hit = any(explained(t, pool_name, sp["name_compact"]) for t in H)
 
-    # 2. Match on distinctive proper noun (exact token, or >=5-char stem overlap on non-generic result tokens)
-    r_distinct = {
-        rt for rt in r_toks
-        if rt not in GENERIC_EN and not is_generic_bn_inflected(rt)
-    }
-    if d_toks and r_distinct:
-        if r_distinct & d_toks:
-            return True
-        for dt in d_toks:
-            if len(dt) >= 5 and (
-                any(len(rt) >= 5 and (rt.startswith(dt[:5]) or dt.startswith(rt[:5])) for rt in r_distinct)
-            ):
-                return True
+    if kind == "river":                               # a river is a line: usable only for that riverbank site
+        if re.search(r"river|riverbank|\bkhal\b|canal|নদী|নদ|খাল", sp["name_text"]) and \
+                all(explained(t, pool_name, sp["name_compact"]) for t in H):
+            return ("locality", 1, "riverbank site")
+        return no("river is not the site's own riverbank")
 
-    # 3. Facility-specific match (for sites like "Kurigram Jail", "Gaibandha Stadium", "Bogura Railway Station")
-    site_text = nfc_lower(f"{site['name']} {site['nameBn']} {site['location']} {site['locationBn']}")
-    for site_pat, res_pat in FACILITY_RULES:
-        if site_pat.search(site_text) and res_pat.search(name_l):
-            # Also ensure if a distinctive modifier exists (like "Ashek Mahmud"), it isn't a totally different college
-            if d_toks and not (r_toks & d_toks):
-                # Allow if site is a generic district/upazila facility (e.g. "Stadium", "Jail", "Railway Station")
-                core_name_toks = tokenize(site["name"]) - GENERIC_EN - admin_tokens(site)
-                if core_name_toks:
-                    continue
-            return True
+    if kind == "road":
+        if re.search(r"[-–—]|\bto\b", low) and len({t for t in tokenize(name) if not is_generic(t)}) > 1:
+            return no("connector road between two places")
+        if all(explained(t, pool_name, sp["name_compact"]) for t in H):
+            return ("locality", 1, "road named after the site")
+        return no("road is not named after the site")
+    if kind == "place":
+        return ("locality", 2, kind)
 
-    return False
+    hit_toks = name_tokens(name)
+    specific = {t for t in sp["specific"] if not (strong_norm(t) and norm_token(t) in _PLACE_NORM)}
+    covers_specific = any(                           # either script of the hit names the site's specific words
+        all(covers(t, hit_toks, hit_compact) for t in specific if is_latin(t) == script)
+        for script in {is_latin(t) for t in hit_toks}
+    )
+    if kind == "area":
+        if hcls and hcls in sp["classes"] and not covers_specific:
+            return no("same kind of place, different facility")
+        return ("locality", 2, kind)
 
-
-def classify_precision(osm_key: str, osm_val: str, result_name: str, site: dict[str, Any] | None = None) -> str:
-    low = result_name.lower()
-    if any(k in low for k in ["বধ্যভূমি", "গণকবর", "killing field", "mass grave", "memorial", "smriti"]):
-        return "exact"
-    site_low = nfc_lower(f"{site['name']} {site['nameBn']}") if site else ""
-    # Only promote POI buildings/facilities to 'exact' when the site itself refers to that landmark type
-    if osm_key in {"historic", "railway", "aeroway", "military", "man_made", "bridge"}:
-        if osm_key == "railway" and not re.search(r"rail|station|স্টেশন|ষ্টেশন|রেল", site_low):
-            return "locality"
-        if osm_key == "aeroway" and not re.search(r"airport|aerodrome|বিমানবন্দর", site_low):
-            return "locality"
-        if osm_key == "bridge" and not re.search(r"bridge|সেতু|ব্রিজ|পুল", site_low):
-            return "locality"
-        return "exact"
-    if osm_val in EXACT_OSM_TYPES:
-        # Hospitals, mosques, schools, colleges, parks only count as exact if the site names that kind of place
-        if osm_val == "hospital" and not re.search(r"hospital|হাসপাতাল|health|স্বাস্থ্য|medical|মেডিকেল", site_low):
-            return "locality"
-        if osm_val in {"school", "college", "university"} and not re.search(r"school|college|university|pti|madrasa|academy|স্কুল|বিদ্যালয়|কলেজ|বিশ্ববিদ্যালয়|মাদ্রাসা|পিটিআই|একাডেমি", site_low):
-            return "locality"
-        if osm_val == "place_of_worship" and not re.search(r"mosque|masjid|temple|mandir|mazar|ashram|church|মসজিদ|মন্দির|মাজার|আশ্রম", site_low):
-            return "locality"
-        if osm_val in {"park", "pitch", "playground", "stadium", "museum", "water", "pond"} and not re.search(r"park|stadium|lake|dighi|pond|পার্ক|স্টেডিয়াম|লেক|দিঘি|পুকুর|মাঠ", site_low):
-            return "locality"
-        if osm_val in {"office", "ngo", "company", "foundation"}:
-            return "locality"
-        return "exact"
-    return "locality"
+    # facility / water body / memorial
+    if memorial:
+        if name_hit and covers_specific:
+            return ("exact", 3, "memorial")
+        return no("memorial of a different site")
+    if hcls and hcls in sp["classes"]:
+        if name_hit and covers_specific:
+            if hit.get("osm_value") in LARGE_FEATURES:
+                return ("locality", 2, f"large facility:{hcls}")
+            return ("exact", 3, f"facility:{hcls}")
+        return no("same kind of place, different facility")
+    if hcls in {"industrial", "security", "air"} or hit.get("osm_value") == "university":
+        return no("large site (industrial/military/campus/airport) is not a neighbourhood anchor")
+    return ("locality", 2, f"landmark:{hcls or hit.get('osm_value')}")
 
 
 # ---------------------------------------------------------------------------
@@ -547,6 +847,7 @@ def geocode_all(
 
     spatial = SpatialIndex(districts_gj, upazilas_gj)
     cache: dict[str, Any] = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    init_name_tables(lookup, cache)
 
     stats = {"override": 0, "exact": 0, "locality": 0, "upazila": 0}
     adm3_updates = []
@@ -587,8 +888,35 @@ def geocode_all(
             stats[site["precision"]] += 1
             continue
 
-        chosen = None
+        sp = site_profile(site)
         queries = build_queries(site)
+        prev = site.get("geocodeQuery") or ""
+        if " -> " in prev and str(site.get("geocodeSource", "")).startswith("osm"):
+            pq = prev.split(" -> ")[0].strip()      # keep a previously accepted pin stable across renames/re-runs
+            if pq and pq.lower() not in {q.lower() for q in queries}:
+                queries.insert(0, pq)
+
+        best = None  # (rank, order, chosen)
+        order = 0
+
+        def consider(q: str, hits: list[dict[str, Any]]) -> None:
+            nonlocal best, order
+            for h in hits:
+                learn_place(h)
+            for h in hits:
+                order += 1
+                # Strictly require point inside expected ADM3 (no silent wrong-upazila jumps!)
+                if not spatial.in_upazila(h["lng"], h["lat"], upa_code):
+                    continue
+                ev = evaluate_hit(site, sp, h)
+                if not ev:
+                    continue
+                prec, rank, _reason = ev
+                if best is None or rank > best[0]:
+                    best = (rank, order, {
+                        "lat": round(h["lat"], 6), "lng": round(h["lng"], 6), "precision": prec,
+                        "source": h["source"], "query": f"{q} -> {h['name']}",
+                    })
 
         for q in queries:
             cache_key = f"photon|{dist_code}|{q}"
@@ -603,27 +931,11 @@ def geocode_all(
                 except Exception:
                     hits = []
                 time.sleep(0.22)
+            consider(q, hits)
+            if best and best[0] >= 3:
+                break                                  # an exact match for the site itself: stop searching
 
-            # Strictly require point inside expected ADM3 (no silent wrong-upazila jumps!)
-            for h in hits:
-                lng, lat = h["lng"], h["lat"]
-                if not spatial.in_upazila(lng, lat, upa_code):
-                    continue
-                if not is_valid_geocode_hit(site, h):
-                    continue
-                prec = classify_precision(h["osm_key"], h["osm_value"], h["name"], site)
-                chosen = {
-                    "lat": round(lat, 6),
-                    "lng": round(lng, 6),
-                    "precision": prec,
-                    "source": h["source"],
-                    "query": f"{q} -> {h['name']}",
-                }
-                break
-            if chosen:
-                break
-
-        if not chosen and use_nominatim_fallback and not cache_only:
+        if not best and use_nominatim_fallback and not cache_only:
             for q in queries[:2]:
                 cache_key = f"nom|{dist_code}|{q}"
                 if cache_key in cache:
@@ -635,24 +947,11 @@ def geocode_all(
                     except Exception:
                         hits = []
                     time.sleep(1.05)
+                consider(q, hits)
+                if best:
+                    break
 
-                for h in hits:
-                    lng, lat = h["lng"], h["lat"]
-                    if not spatial.in_upazila(lng, lat, upa_code):
-                        continue
-                    if not is_valid_geocode_hit(site, h):
-                        continue
-                    prec = classify_precision(h["osm_key"], h["osm_value"], h["name"], site)
-                    chosen = {
-                        "lat": round(lat, 6),
-                        "lng": round(lng, 6),
-                        "precision": prec,
-                        "source": h["source"],
-                        "query": f"{q} -> {h['name']}",
-                    }
-                    break
-                if chosen:
-                    break
+        chosen = best[2] if best else None
 
         if chosen:
             site["coordinates"] = {"lat": chosen["lat"], "lng": chosen["lng"]}

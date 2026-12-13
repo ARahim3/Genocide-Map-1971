@@ -682,6 +682,132 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Bangladesh Agricultural University (killing ground by the rest house on the Brahmaputra)"
+    },
+    "barishal-c-and-b-bridge-1": {
+      "lat": 22.692675,
+      "lng": 90.354682,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "C&B Bridge No. 1 over Sagardi Khal, Barishal city (OSM: ১ নং সি এন্ড বি পুল)"
+    },
+    "dhaka-kalapani-killing-field": {
+      "lat": 23.836946,
+      "lng": 90.377151,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Kalapani canal, Mirpur 12 (present-day Shaheedbag area)"
+    },
+    "sirajganj-china-bandh-killing-field": {
+      "lat": 24.486149,
+      "lng": 89.70003,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "China Bandh embankment recreation ground, Sirajganj town"
+    },
+    "barishal-gournadi-killing-field": {
+      "lat": 22.973895,
+      "lng": 90.21996,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Gournadi Government College campus (killings at the college and its surroundings)"
+    },
+    "mymensingh-barabazar-kalibari-killing-field": {
+      "lat": 24.755402,
+      "lng": 90.414124,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Boro Kalibari Mandir by the Brahmaputra, Barabazar area, Mymensingh town"
+    },
+    "mymensingh-saheb-ali-road-pond-mass-grave": {
+      "lat": 24.766054,
+      "lng": 90.393635,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Saheb Quarter, Kanchijhuli (pin at the Saheb Quarter mosque; the pond itself is not mapped)"
+    },
+    "chuadanga-south-hospital-para": {
+      "lat": 23.635151,
+      "lng": 88.847362,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Chuadanga Sadar Hospital; South Hospital Para lies immediately to its south"
+    },
+    "chattogram-apollo-pharmacy-mass-grave": {
+      "lat": 22.359352,
+      "lng": 91.831285,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Opposite Chittagong Medical College, Panchlaish (the pharmacy is not mapped)"
+    },
+    "brahmanbaria-senarbadi-mass-grave": {
+      "lat": 23.840394,
+      "lng": 91.252444,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Akhaura–Agartala checkpost; Senarbadi lies just to its south by border pillar 2021"
+    },
+    "chattogram-lalkhan-bazar": {
+      "lat": 22.351258,
+      "lng": 91.821404,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Lalkhan Bazar at WASA Circle on High Level Road"
+    },
+    "chattogram-jhautola-killing-field": {
+      "lat": 22.35833,
+      "lng": 91.804142,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Jhautola, Khulshi (pin at the Wireless–Jhautola Colony High School)"
+    },
+    "chattogram-cantonment-killing-field": {
+      "lat": 22.410078,
+      "lng": 91.81424,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Inside Chattogram Cantonment (pin at the Cantonment High School; EBRC is not mapped)"
+    },
+    "netrakona-jaria-killing-field": {
+      "lat": 25.010165,
+      "lng": 90.64667,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Jaria–Jhanjail on the Kangsha, Purbadhala"
+    },
+    "bogura-matidali-killing-field": {
+      "lat": 24.889205,
+      "lng": 89.360263,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Matidali (Biman Mor), Bogura town"
+    },
+    "bagerhat-bogi-massacre": {
+      "lat": 22.223306,
+      "lng": 89.830017,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Bogi village, Sharankhola (OSM: Bogi Saatghar Khal); Bogi port and Gabtala sluice gate are not mapped"
+    },
+    "chuadanga-hatboalia-bridge-killing-field": {
+      "lat": 23.823716,
+      "lng": 88.862097,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Hatboalia Bazar, Alamdanga (the bridge itself is not named in OSM)"
+    },
+    "chapainababganj-rohanpur-ab-school": {
+      "lat": 24.820807,
+      "lng": 88.321525,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "A.B. School Road, Rohanpur (the school itself is not mapped; automated match was Enayetpur High School)"
+    },
+    "gopalganj-joy-bangla-pond": {
+      "lat": 23.00499,
+      "lng": 89.83032,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Gopalganj town; the pond beside the Upazila Parishad is not mapped (automated match was the Joy Bangla Chattar memorial at the science & technology university, 4 km south)"
     }
   }
 }
