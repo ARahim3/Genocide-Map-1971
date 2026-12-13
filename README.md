@@ -2,6 +2,8 @@
 
 An interactive web map documenting 1971 Liberation War mass killing sites (বধ্যভূমি) across all 64 districts of Bangladesh.
 
+**Live site:** [genocide71.org](https://genocide71.org/)
+
 ## Project Structure
 
 ```

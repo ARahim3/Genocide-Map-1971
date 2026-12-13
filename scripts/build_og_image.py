@@ -297,7 +297,7 @@ def build_html(stats: dict) -> str:
   </div>
 </div>
 <div class="cap bn">বিন্দুগুলো নথিভুক্ত বধ্যভূমির অবস্থান<span class="en">Dots mark locations of documented sites</span></div>
-<div class="url">arahim.dev/Genocide-Map-1971</div>
+<div class="url">genocide71.org</div>
 <script>
   document.fonts.ready.then(() => {{
     const seen = new Set();
