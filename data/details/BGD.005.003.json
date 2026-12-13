@@ -1,0 +1,884 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.005.003",
+    "district": "Netrakona",
+    "districtBn": "নেত্রকোণা",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "netrakona-rajpara-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১ মে সকালে এক স্থানীয় দালালের পথনির্দেশে পাকিস্তানি সেনারা পূর্বধলার রাজপাড়া গ্রামে আসে এবং হিন্দু পরিচয়ের কারণে প্রবীণ চিকিৎসক হেম বাগচী, তাঁর আত্মীয় হরিদাস সিংহ ও ভৃত্য মেঘুকে বাড়ির আঙিনাতেই গুলি করে হত্যা করে; এরপর দালালরা বাড়িতে লুটপাট চালায়। একদিন পর প্রতিবেশী মুসলমানরা তিনজনকে দুটি গর্তে মাটিচাপা দেন। ২০১৩ সালে খননের সময় এই গণকবর থেকে হাড়গোড় উদ্ধার হয় এবং হেম বাগচীর চোয়ালের অংশ মুক্তিযুদ্ধ জাদুঘরে হস্তান্তর করা হয়।",
+      "summaryEn": "On the morning of 1 May 1971, Pakistani soldiers guided by a local collaborator's servant came to Rajpara village in Purbadhala and, because they were Hindus, shot dead the elderly physician Hem Bagchi, his relative Haridas Singha and his servant Meghu in the courtyard; collaborators then looted the house. A day later Muslim neighbours buried the three in two pits. Remains were recovered from this grave during digging in 2013, and part of Hem Bagchi's jaw was handed to the Liberation War Museum.",
+      "date": {
+        "iso": "1971-05-01",
+        "displayBn": "১ মে ১৯৭১ (২০১৩ সালে গণকবর আবিষ্কৃত)",
+        "displayEn": "1 May 1971 (grave found in 2013)"
+      },
+      "casualties": {
+        "min": 3,
+        "max": 3,
+        "displayBn": "৩ জন",
+        "displayEn": "3",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "3",
+            "note": "Hem Bagchi, Haridas Singha and Meghu"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators (Kabir Khan, servant of collaborator Bachhir Uddin)"
+      ],
+      "namedMartyrs": [
+        "হেম বাগচী",
+        "হরিদাস সিংহ",
+        "মেঘু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503010,
+          "archiveUrl": "https://songramernotebook.com/archives/503010",
+          "evidenceSnippetBn": "নেত্রকোনা জেলার পূর্বধলা থানার রাজপাড়া গ্রামে ২০১৩ সালে একটি গণকবরের সন্ধান পাওয়া গেছে। ১৯৭১ সালের ১লা মে সকাল ১০টায় পাকিস্তানি হানাদার বাহিনী পূর্বধলা থানার রাজপাড়ায় যায়।"
+        }
+      ]
+    },
+    "netrakona-mohanganj-shmashanghat-killing-field": {
+      "summaryBn": "মোহনগঞ্জ শহরের দৌলতপুরের শ্মশানঘাট এলাকাকে পাকিস্তানি বাহিনী বধ্যভূমি হিসেবে ব্যবহার করে এবং বিভিন্ন সময়ে এখানে নিরীহ মানুষকে গুলি করে হত্যা করে। জুলাই মাসে বাহাম গ্রামে বেড়াতে আসা ধর্মপাশার বাখরপুর গ্রামের পাঁচজনকে মুক্তিযোদ্ধা সন্দেহে গুলি করা হয়; তাঁদের মধ্যে আব্দুন নূর চৌধুরী (আবু মিয়া) ও শওকত আলী শ্মশানঘাটে নিহত হন, বাকি তিনজন গুরুতর আহত হন। কিশোরগঞ্জের জঙ্গলবাড়ির ডা. আব্দুস ছোবহান এবং ধর্মপাশার মধিপুরের রহমত আলী ও সামছু মিয়াকেও ধরে এনে এখানে হত্যা করা হয়।",
+      "summaryEn": "The Pakistan Army used the cremation-ground (shmashanghat) area at Daulatpur in Mohanganj town as a killing field, shooting unarmed people there at various times. In July five visitors from Bakharpur village (Dharmapasha) staying in Baham village were shot as suspected freedom fighters; two of them, Abdun Nur Chowdhury (Abu Mia) and Shawkat Ali, died at the shmashanghat and three were badly wounded. Dr. Abdus Sobhan of Jangalbari, Kishoreganj, and Rahmat Ali and Samchhu Mia of Madhipur, Dharmapasha, were also seized and shot here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (জুলাইসহ বিভিন্ন সময়ে)",
+        "displayEn": "1971 (various times, including July)"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "অন্তত ৫ জন নিহত (নাম জানা) ও ৩ জন আহত; মোট সংখ্যা অজানা",
+        "displayEn": "At least 5 killed (named) and 3 wounded; total unknown",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "at least 5 named dead; 'বেশকিছু' (a number of) people overall",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আব্দুন নূর চৌধুরী ওরফে আবু মিয়া",
+        "শওকত আলী",
+        "ডা. আব্দুস ছোবহান",
+        "রহমত আলী",
+        "সামছু মিয়া"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "সঞ্জয় সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502792,
+          "archiveUrl": "https://songramernotebook.com/archives/502792",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনী নেত্রকোনা জেলার মোহনগঞ্জ শহরের দৌলতপুরে অবস্থিত শ্মশানঘাট এলাকাকে বধ্যভূমি হিসেবে ব্যবহার করে। এখানে তারা বিভিন্ন সময়ে বেশকিছু নিরীহ মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "netrakona-moktarpara-bridge": {
+      "summaryBn": "নেত্রকোনা শহরের মোক্তারপাড়ায় মগড়া নদীর ওপরের সেতুতে পাকিস্তানি বাহিনী স্থানীয় দালালদের সহায়তায় প্রায় প্রতি রাতে মানুষকে দাঁড় করিয়ে গুলি করে লাশ নদীতে ফেলে দিত। ৬ আগস্ট রাতে রাজাকার সোনা মিয়ার হাতে আটক ও নির্যাতিত হেমচন্দ্র সেন ও আইনজীবী অখিল সেনকে এবং ১৩ নভেম্বর বিরামপুর বাজার থেকে ধরে আনা বদিউজ্জামান মুক্তা, আবদুল মালেক শান্ত, আবু সিদ্দিক ও ইসমাইলকে এখানে হত্যা করা হয়; শেষোক্ত হত্যাকাণ্ডের দায়ে আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল ওবায়দুল হক তাহের ও আতাউর রহমান ননীকে মৃত্যুদণ্ড দিয়েছে। ডা. এম.এ. হাসানের বিবরণ অনুযায়ী স্বাধীনতার পর নেত্রকোনার মগড়া নদীর সেতুর আশপাশ থেকে বহু নরকঙ্কাল উদ্ধার হয়। বধ্যভূমির স্মরণে ‘স্মৃতিতে একাত্তর’ নামে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "At the bridge over the Mogra River at Moktarpara in Netrakona town, the Pakistan Army, aided by local collaborators, lined people up almost every night, shot them and threw the bodies into the river. Hem Chandra Sen and lawyer Akhil Sen, seized and tortured by Razakar Sona Mia, were shot here on the night of 6 August, and on 13 November Badiuzzaman Mukta, Abdul Malek Shanta, Abu Siddique and Ismail, abducted from Birampur Bazar, were killed here; the International Crimes Tribunal sentenced Obaidul Haque Taher and Ataur Rahman Noni to death for the latter killings. According to Dr. M. A. Hasan, many skeletons were recovered around Netrakona's Mogra River bridge after independence. A memorial named 'Smritite Ekattor' has been built in memory of the killing field.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৬ আগস্ট ও ১৩ নভেম্বরসহ বিভিন্ন রাতে)",
+        "displayEn": "1971 (various nights, including 6 August and 13 November)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; নাম জানা অন্তত ৬ জন",
+        "displayEn": "Countless; at least 6 known by name",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "many (অনেক মানুষ)",
+            "note": ""
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "countless (অসংখ্য); many skeletons recovered",
+            "note": "entry by Dr. M. A. Hasan; bridge described as the Mogra River bridge"
+          },
+          {
+            "sourceId": "ayub-netrakona-muktijuddher-itihas",
+            "estimate": "countless (অসংখ্য)",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Sona Mia, Ataur Rahman Noni)",
+        "Local collaborators (Obaidul Haque Taher)"
+      ],
+      "namedMartyrs": [
+        "হেমচন্দ্র সেন",
+        "অখিল সেন",
+        "বদিউজ্জামান মুক্তা",
+        "আবদুল মালেক শান্ত",
+        "আবু সিদ্দিক",
+        "ইসমাইল হোসেন"
+      ],
+      "memorialStatus": "A memorial named ‘Smritite Ekattor’ (স্মৃতিতে একাত্তর) has been built.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502727,
+          "archiveUrl": "https://songramernotebook.com/archives/502727",
+          "evidenceSnippetBn": "নেত্রকোনা জেলা শহরের দক্ষিণে নেত্রকোনা-ময়মনসিংহ সড়কের ওপর মোক্তারপাড়ার কাছে একটি ব্রিজ রয়েছে। এ ব্রিজে ১৯৭১ সালে পাকবাহিনী অনেক মানুষকে হত্যা করে। ফলে এ স্থানটি মোক্তারপাড়া বধ্যভূমি হিসেবে পরিচিতি লাভ করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484947,
+          "archiveUrl": "https://songramernotebook.com/archives/484947",
+          "evidenceSnippetBn": "এখানকার বধ্যভূমির মধ্যে মগড়া নদীর সেতু হচ্ছে অন্যতম। এই সেতুর ওপর দাঁড় করিয়ে অসংখ্য মানুষকে হত্যা করে নদীতে ফেলে দেয়া হতো। স্বাধীনতার পর এই সেতুর আশপাশ থেকে বহু নরকঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "ayub-netrakona-muktijuddher-itihas",
+          "entryAuthorBn": null,
+          "page": "১০৪ ও ১০৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371423,
+          "archiveUrl": "https://songramernotebook.com/archives/371423",
+          "evidenceSnippetBn": "নেত্রকোনা পৌর শহরের মোক্তারপাড়ায় মগড়া নদীর উপর মোক্তারপাড়া সেতু। স্থানীয় দালালদের সহায়তায় পাক হানাদাররা লোকজনদের ধরে এনে প্রায় প্রতি রাতেই এ সেতুর উপর দাঁড় করিয়ে গুলি করে লাশ নদীতে ফেলে দিত।"
+        }
+      ]
+    },
+    "netrakona-birishiri-killing-field": {
+      "summaryBn": "৩০ এপ্রিল দুর্গাপুরের বিরিশিরিতে ক্যাম্প স্থাপনের পর থেকে পাকিস্তানি বাহিনী বিভিন্ন এলাকা থেকে আওয়ামী লীগ কর্মী ও মুক্তিযুদ্ধের সমর্থকদের ধরে এনে সোমেশ্বরী নদীর পাড়ে হত্যা করত; ক্যাম্পের মেজর সুলতানের নেতৃত্বে স্থানীয় কয়েকজন দালালের সহায়তায় এ হত্যাযজ্ঞ চলত। ২৬ জুলাই নাজিরপুর যুদ্ধের পর ধরে আনা অনেককে, নেত্রকোনা কলেজের দর্শনের অধ্যাপক আরজ আলী, এম কে সি এম হাইস্কুলের প্রধান শিক্ষক এম এ আওয়াল, কুলগড়া ইউনিয়নের চেয়ারম্যান আলী হোসেন এবং ট্রেন থেকে নামিয়ে আনা ঘাগড়া হাইস্কুলের দুই শিক্ষকসহ বৃহত্তর ময়মনসিংহের বহু মানুষকে এখানে হত্যা করা হয়। নিহতদের স্মরণে এখানে নামসহ একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "After setting up a camp at Birishiri in Durgapur on 30 April, the Pakistan Army brought Awami League activists and supporters of the liberation struggle from many areas and killed them on the bank of the Someshwari River; the killings were led by Major Sultan of the Birishiri camp with the help of several local collaborators. Many people seized after the 26 July battle of Nazirpur, philosophy professor Arz Ali of Netrakona College, M K C M High School headmaster M. A. Awal, Kulgara union chairman Ali Hossain and two Ghagra High School teachers taken off a train were among the many from greater Mymensingh killed here. A memorial bearing the victims' names has been built at the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৩০ এপ্রিল ১৯৭১-এর পর থেকে (অধ্যাপক আরজ আলী: ১২ আগস্ট আটক; অন্য সূত্রে ১৬ আগস্ট নিহত)",
+        "displayEn": "From 30 April 1971 (Prof. Arz Ali seized 12 August; killed 16 August per another source)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু (জ্ঞানকোষ) / অসংখ্য (আইয়োব); বহু শহীদের নাম জানা গেছে",
+        "displayEn": "Many (Gyankosh) / countless (Ayub); many victims are known by name",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "many (বহু মানুষ)",
+            "note": ""
+          },
+          {
+            "sourceId": "ayub-netrakona-muktijuddher-itihas",
+            "estimate": "countless (অসংখ্য)",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Sultan, Birishiri camp)",
+        "Local collaborators (Ketab Ali Talukdar, Amchhar Member, Hamid Member, Jalil Chairman)"
+      ],
+      "namedMartyrs": [
+        "আরজ আলী",
+        "এম এ আওয়াল",
+        "গৌরাঙ্গ সাহা",
+        "আলী হোসেন",
+        "সরুজ আলী",
+        "রফিকুল ইসলাম",
+        "মোকশেদ আলী তালুকদার",
+        "জ্যা বক্স",
+        "মেরাজ আলী",
+        "শহিদ মিয়া",
+        "আবু মণ্ডল",
+        "মাখন মাস্টার",
+        "জালাল মাস্টার",
+        "অতুলেশ্বর সান্যাল",
+        "আশুতোষ সান্যাল"
+      ],
+      "memorialStatus": "A memorial bearing the names of those killed has been built at the site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "জুলফিকার আলী শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501578,
+          "archiveUrl": "https://songramernotebook.com/archives/501578",
+          "evidenceSnippetBn": "পাকহানাদার বাহিনী ৩০শে এপ্রিল দুর্গাপুরের বিরিশিরিতে ক্যাম্প স্থাপন করে। এরপর থেকে তারা বিভিন্ন স্থান থেকে আওয়ামী লীগ ও মুক্তিযুদ্ধের পক্ষের লোকজনকে ধরে এনে বিরিশিরির সোমেশ্বরী নদীর পাড়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "ayub-netrakona-muktijuddher-itihas",
+          "entryAuthorBn": null,
+          "page": "১০৭ ও ১০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371476,
+          "archiveUrl": "https://songramernotebook.com/archives/371476",
+          "evidenceSnippetBn": "দূর্গাপুরে উপজেলার বিরিশিরি এলাকায় সুমেশ্বরী নদীর তীরে বিরিশিরি বধ্যভূমিটি। এই বধ্যভূমিতে বৃহত্তর ময়মনসিংহের অসংখ্য মানুষকে পাক হানাদাররা হত্যা করে। কেতাব আলি তালুকদার, আমছর মেম্বার ও হামিদ মেম্বারসহ স্থানীয় কয়েকজন দালালের সহায়তায় বিরিশিরি হানাদার বাহিনীর ক্যাম্পের মেজর সুলতানের নেতৃত্বে এখানে হত্যাযজ্ঞ চলতো।"
+        },
+        {
+          "sourceId": "daily-bangladesh-somoy-2011-12-27",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371476,
+          "archiveUrl": "https://songramernotebook.com/archives/371476",
+          "evidenceSnippetBn": "দূর্গাপুরে উপজেলার বিরিশিরি এলাকায় সুমেশ্বরী নদীর তীরে বিরিশিরি বধ্যভূমিটি। এই বধ্যভূমিতে বৃহত্তর ময়মনসিংহের অসংখ্য মানুষকে পাক হানাদাররা হত্যা করে।"
+        }
+      ]
+    },
+    "netrakona-nazirpur-bazar-bakta-river-killing-field": {
+      "summaryBn": "২৬ জুলাই কলমাকান্দার নাজিরপুর যুদ্ধের পর পাকিস্তানি সেনারা নাজিরপুর বাজারে অস্থায়ী ক্যাম্প স্থাপন করে এবং স্থানীয় রাজাকার ও দালালদের সহায়তায় নাজিরপুর ইউনিয়ন ও আশপাশে লুণ্ঠন, ধর্ষণ ও অগ্নিসংযোগ চালায়। বিভিন্ন গ্রাম থেকে ধরে আনা মানুষকে বাজারের পাশে বাকতা নদীর তীরে হত্যা করা হতো; স্থানীয় ভাষ্যে বাজারের দই মহালেও লোকজনকে এনে গুলি করে হত্যার কথা বলা হয়েছে। নয়াগাঁওয়ের ফাজিল উদ্দিন, আলমপুরের ডাক্তার শামসুদ্দিনসহ কয়েকজন শহীদের নাম জানা গেছে।",
+      "summaryEn": "After the 26 July battle of Nazirpur in Kalmakanda, the Pakistan Army set up a temporary camp at Nazirpur Bazar and, with local Razakars and collaborators, looted, raped and burned across Nazirpur union and nearby areas. People seized from various villages were killed on the bank of the Bakta River beside the bazar; local accounts also describe people being shot at the bazar's dairy section (doi mahal). Several victims are known by name, including Fazil Uddin of Nayagaon and Dr. Shamsuddin of Alampur.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৬ জুলাই ১৯৭১-এর নাজিরপুর যুদ্ধের পর",
+        "displayEn": "After the battle of Nazirpur, 26 July 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ; নাম জানা ১০ জন",
+        "displayEn": "Many people; 10 known by name",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "many (অনেক মানুষ)",
+            "note": ""
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5 identified at the dairy section",
+            "note": "local testimony"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "ফাজিল উদ্দিন",
+        "মমরুজ আলী",
+        "সমর মড়ল",
+        "আকবর আলী",
+        "ডাক্তার শামসুদ্দিন",
+        "বেরাজ আলী",
+        "ইজ্জত আলী",
+        "তোতা মিয়া",
+        "সুরুজ আলী",
+        "রজব আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "জুলফিকার আলী শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501241,
+          "archiveUrl": "https://songramernotebook.com/archives/501241",
+          "evidenceSnippetBn": "নেত্রকোনা জেলার কলমাকান্দা থানায় ২৬শে জুলাই সংঘটিত নাজিরপুর যুদ্ধ-এর পর পাকিস্তানি সেনারা নাজিরপুর বাজারে অস্থায়ী ক্যাম্প স্থাপন করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "জুলফিকার আলী শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501241,
+          "archiveUrl": "https://songramernotebook.com/archives/501241",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদাররা অনেক মানুষকে ধরে এনে নাজিরপুর বাজারের পাশে বাকতা নদীর তীরে হত্যা করে। এ স্থানটি একটি বধ্যভূমিতে পরিণত হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371479,
+          "archiveUrl": "https://songramernotebook.com/archives/371479",
+          "evidenceSnippetBn": "কলমাকান্দা উপজেলা নাজিরপুর ইউনিয়নের রহিমপুর গ্রামসহ বিভিন্ন গ্রাম থেকে পাকসেনা ও দালালরা লোকজনদের ধরে এনে নাজিরপুর বাজারের দই মহালে এনে গুলি করে হত্যা করত।"
+        }
+      ]
+    },
+    "netrakona-pukuriakanda-killing-field": {
+      "summaryBn": "পূর্বধলায় প্রবেশের পর থেকেই পাকিস্তানি বাহিনী বিভিন্ন স্থান থেকে নিরীহ মানুষ ধরে এনে ধলাই নদীর তীরে পুকুরিয়াকান্দা গ্রামের এই বধ্যভূমিতে হত্যা করত; কখনো ৮–১০ জনকে একই রশিতে বেঁধে গুলি চালানো হতো। জ্ঞানকোষ অনুযায়ী এখানে বিভিন্ন সময়ে শতাধিক মানুষ নিহত হন, যাঁদের মধ্যে কেবল স্থানীয় ছয়জনের পরিচয় জানা গেছে। হানাদার বাহিনীর সদস্য মোহাম্মদ আলী এখানে সবচেয়ে বেশি মানুষকে হত্যা করে বলে উল্লেখ আছে।",
+      "summaryEn": "From the time it entered Purbadhala, the Pakistan Army brought unarmed people from various places to this killing field on the bank of the Dhalai River at Pukuriakanda village and killed them, sometimes tying 8–10 people to one rope before shooting. According to the Gyankosh, more than a hundred people were killed here at different times, of whom only six local victims have been identified. A member of the Pakistani force named Mohammad Ali is said to have carried out the largest number of killings here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (পাকবাহিনীর পূর্বধলায় প্রবেশের পর থেকে)",
+        "displayEn": "1971 (from the Pakistan Army's arrival in Purbadhala)"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক (জ্ঞানকোষ); অসংখ্য (আইয়োব)",
+        "displayEn": "More than 100 (Gyankosh); countless (Ayub)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "more than 100 (শতাধিক)",
+            "note": ""
+          },
+          {
+            "sourceId": "ayub-netrakona-muktijuddher-itihas",
+            "estimate": "countless (অসংখ্য)",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Mohammad Ali)",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "কছিম উদ্দিন",
+        "চন্দু হাজী",
+        "যতীন্দ্র চন্দ্র সরকার",
+        "সুবোধ চন্দ্র সরকার",
+        "ফজর আলী",
+        "আবদুল আজিজ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500720,
+          "archiveUrl": "https://songramernotebook.com/archives/500720",
+          "evidenceSnippetBn": "নেত্রকোনা জেলার পূর্বধলা থানার ধলাই নদীর তীরে পুকুরিয়াকান্দা গ্রামে অবস্থিত। মুক্তিযুদ্ধের সময় এ বধ্যভূমিতে বিভিন্ন সময়ে শতাধিক লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "ayub-netrakona-muktijuddher-itihas",
+          "entryAuthorBn": null,
+          "page": "১০৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371483,
+          "archiveUrl": "https://songramernotebook.com/archives/371483",
+          "evidenceSnippetBn": "এখানে ৮/১০ জনকে একই রশিতে বেঁধে হানাদাররা গুলি চালাতো।"
+        }
+      ]
+    },
+    "netrakona-trimohoni-bridge-killing-field": {
+      "summaryBn": "নেত্রকোনা-পূর্বধলা সড়কে মগড়া নদীর ওপর ব্রিটিশ আমলের ত্রিমোহনী সেতু মুক্তিযুদ্ধের নয় মাস পাকিস্তানি বাহিনীর হত্যাস্থল ছিল; মানুষকে সেতুর ওপর দাঁড় করিয়ে গুলি করে লাশ নদীতে ফেলে দেওয়া হতো। ২৯ এপ্রিল নেত্রকোনায় প্রবেশের দিনই পাকসেনারা সেন পরিবারের ডা. মিহির সেন, সিদ্ধার্থ সেন ও তাঁদের কাজের লোক করুণা দে-কে এখানে হত্যা করে। ২২ সেপ্টেম্বর রাতে আদালত থেকে বেকসুর খালাস পাওয়া একদল বন্দিকে ট্রাকে করে এনে একসঙ্গে গুলি করে হত্যা করা হয়—মুক্তিযুদ্ধ কোষ মতে ২৫ জন, আইয়োবের গ্রন্থ মতে ২৬ জন; প্রফুল্ল সরকার নামে একজন বেঁচে যান (জ্ঞানকোষে এই নামগুলো ২৯ এপ্রিলের নিহতদের সঙ্গে তালিকাভুক্ত)। চন্দ্রনাথ স্কুলের প্রধান শিক্ষক কামিনী চক্রবর্তী ও তাঁর ভাই দুর্গাচরণ চক্রবর্তীকেও এখানে হত্যা করা হয়।",
+      "summaryEn": "The British-era Trimohoni bridge over the Mogra River on the Netrakona–Purbadhala road was a Pakistan Army execution site throughout the nine months of war; people were lined up on the bridge, shot and thrown into the river. On 29 April, the day the army entered Netrakona, Dr. Mihir Sen, Siddhartha Sen and their domestic worker Karuna De were shot here. On the night of 22 September a group of prisoners just acquitted by a court was trucked to the bridge and shot together — 25 according to the Muktijuddho Kosh, 26 according to Ayub's history — with one man, Prafulla Sarkar, surviving (the Gyankosh lists these names among those killed on 29 April). Chandranath School headmaster Kamini Chakraborty and his cousin Durgacharan Chakraborty were also killed here.",
+      "date": {
+        "iso": "1971-09-22",
+        "displayBn": "২২ সেপ্টেম্বর ১৯৭১ (গণহত্যা); ২৯ এপ্রিল থেকে বিভিন্ন সময়ে হত্যা",
+        "displayEn": "22 September 1971 (mass execution); killings from 29 April onward"
+      },
+      "casualties": {
+        "min": 25,
+        "max": null,
+        "displayBn": "অসংখ্য; ২২ সেপ্টেম্বর এক রাতেই ২৫ জন (মুক্তিযুদ্ধ কোষ) বা ২৬ জন (আইয়োব)",
+        "displayEn": "Countless; 25 (Muktijuddho Kosh) or 26 (Ayub) shot on the night of 22 September alone",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "countless (অসংখ্য); 3 named killed on 29 April plus 20 named and one unnamed 'the same day'",
+            "note": ""
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "25 shot on 22 September; one survivor",
+            "note": "entry by Sanjay Sarkar"
+          },
+          {
+            "sourceId": "ayub-netrakona-muktijuddher-itihas",
+            "estimate": "26 shot on 22 September, besides 3 on the first day and later victims",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "ডা. মিহির সেন",
+        "সিদ্ধার্থ সেন",
+        "করুণা দে",
+        "কামিনী চক্রবর্তী",
+        "দুর্গাচরণ চক্রবর্তী",
+        "সুরেশ চন্দ্র সাহা রায়",
+        "সতীশচন্দ্র সরকার",
+        "দুর্গানাথ চক্রবর্তী",
+        "ব্রজেন্দ্র চন্দ্র সরকার",
+        "পীযূষ কান্তি সাহা",
+        "দীপক কুমার সাহা",
+        "দিলীপ কুমার পাল",
+        "রমেন্দ্র নারায়ণ চক্রবর্তী",
+        "অজিত কুমার সাহা",
+        "স্বদেশ দত্ত"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499706,
+          "archiveUrl": "https://songramernotebook.com/archives/499706",
+          "evidenceSnippetBn": "নেত্রকোনা জেলা শহর থেকে প্রায় ৬ কিলোমিটার পশ্চিমে নেত্রকোনা-পূর্বধলা সড়কে মগড়া নদীর ওপর ত্রিমোহনী ব্রিজের অবস্থান। এ ব্রিজের একদিকে নেত্রকোনা সদর উপজেলা এবং অন্যদিকে পূর্বধলা উপজেলা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সঞ্জয় সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484818,
+          "archiveUrl": "https://songramernotebook.com/archives/484818",
+          "evidenceSnippetBn": "ত্রিমোহনীতে সবচেয়ে মর্মবিদারী ঘটনা ঘটে ‘৭১-এর ২২ সেপ্টেম্বর। বর্বর পাকবাহিনী সেদিন ২৫ জন নিরীহ বাঙালিকে একযোগে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "ayub-netrakona-muktijuddher-itihas",
+          "entryAuthorBn": null,
+          "page": "১০৩, ১০৪ ও ১০৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371424,
+          "archiveUrl": "https://songramernotebook.com/archives/371424",
+          "evidenceSnippetBn": "২২ সেপ্টেম্বর রাত ৮টার দিকে আর ২৬ জনকে একসঙ্গে দাঁড় করিয়ে গুলি করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "netrakona-jaria-killing-field": {
+      "summaryBn": "পূর্বধলার জারিয়া রেল স্টেশনের বিশ্রামাগারে পাকিস্তানি সেনাদের একটি অস্থায়ী ক্যাম্প ছিল, যার দায়িত্বে ছিল সুবেদার সাজি। ট্রেনযাত্রীদের কাউকে সন্দেহ হলে ধরে এনে নির্যাতনের পর স্টেশনের পুব দিকে কংস নদীর তীরের এই বধ্যভূমিতে গুলি করে লাশ নদীতে ভাসিয়ে দেওয়া হতো; পাশের সাদামাটি শোধনাগারেও প্রতিদিন মানুষকে নির্যাতনের পর হত্যা করা হতো। নিহতদের মধ্যে আশপাশের গ্রামের ১২ জনের পরিচয় জানা গেছে, যাঁদের একজন জালশুকা রেল স্টেশনে পাকসেনাদের ওপর গ্রেনেড হামলা করতে গিয়ে ধরা পড়া আবু সিদ্দিক আহমেদ।",
+      "summaryEn": "The Pakistan Army kept a temporary camp in the waiting room of Jaria railway station in Purbadhala, commanded by a Subedar named Saji. Train passengers who fell under suspicion were seized and tortured, then shot at this killing field on the bank of the Kangsha River east of the station and their bodies set adrift; people were also tortured and killed daily at the adjoining white-clay refinery. Twelve victims from nearby villages have been identified, among them Abu Siddique Ahmed, captured while attempting a grenade attack on Pakistani troops at Jalshuka railway station.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক সাধারণ মানুষ; নাম জানা ১২ জন",
+        "displayEn": "Many civilians; 12 known by name",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "many (অনেক সাধারণ মানুষ)",
+            "note": ""
+          },
+          {
+            "sourceId": "ayub-netrakona-muktijuddher-itihas",
+            "estimate": "12 named plus many unidentified",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Subedar Saji)",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "উপেন্দ্র চন্দ্র দাস",
+        "সুবোধ চন্দ্র দাস",
+        "নিশিকান্ত দাস",
+        "অশ্বিনী কান্ত দাস",
+        "আবদুল কাদির",
+        "আছর আলী",
+        "জলধর সূত্রধর",
+        "ব্রজেন্দ্র বর্মণ",
+        "আবদুল খালেক",
+        "সদরজমা খাঁ",
+        "সবদুল বিশ্বাস",
+        "আবু সিদ্দিক আহমেদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "আলী আহাম্মদ খান আইয়োব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499311,
+          "archiveUrl": "https://songramernotebook.com/archives/499311",
+          "evidenceSnippetBn": "জারিয়া রেল স্টেশনের বিশ্রামাগারে পাকিস্তানি সেনাদের অস্থায়ী ক্যাম্প ছিল। এর দায়িত্বে ছিল পাকিস্তানি সুবেদার সাজি। ট্রেনের কোনো যাত্রীকে সন্দেহ হলে সুবেদার সাজি তাকে ধরে এনে শারীরিক নির্যাতন করত। পরে জারিয়া বধ্যভূমিতে গুলি করে নৃশংসভাবে হত্যা করে লাশ নদীতে ভাসিয়ে দিত।"
+        },
+        {
+          "sourceId": "ayub-netrakona-muktijuddher-itihas",
+          "entryAuthorBn": null,
+          "page": "১০৬ ও ১০৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371475,
+          "archiveUrl": "https://songramernotebook.com/archives/371475",
+          "evidenceSnippetBn": "পূর্বধলা উপজেলার জারিয়া রেল স্টেশনের পুব দিকে সাদা মাটির পরিশোধনাগারের পাশে কংস নদীর তীরে জারিয়া বধ্যভূমির অবস্থান।"
+        }
+      ]
+    },
+    "netrakona-kalmakanda-killing-field": {
+      "summaryBn": "৩০ এপ্রিল কলমাকান্দায় প্রবেশের পর পাকিস্তানি বাহিনী স্থানীয় রাজাকার, আলবদর ও দালালদের সহায়তায় বিভিন্ন গ্রাম থেকে মুক্তিযুদ্ধের সমর্থক ও সাধারণ মানুষকে ধরে এনে থানার পাশে উল্কাখালী নদীঘাটে হত্যা করে। ১৬ আগস্ট দুর্লভপুরের কৃষক কালাচান তালুকদারকে মুক্তিযোদ্ধাদের সাহায্য করার অভিযোগে ধরে মুক্তিপণ আদায়ের পরও এখানে হত্যা করা হয়; ১৭ আগস্ট বাহাদুরকান্দার তালে হোসেন মড়ল ও রগুরামপুরের আমিনুল ইসলাম (লালু মাস্টার) এবং ২৪ আগস্ট উমরগাঁওয়ের আবদুল হামিদ ও দারগ আলীকেও এখানে হত্যা করা হয়। নাম না জানা আরও অনেক মানুষ এই বধ্যভূমিতে নিহত হন।",
+      "summaryEn": "After entering Kalmakanda on 30 April, the Pakistan Army, aided by local Razakars, Al-Badr and collaborators, brought supporters of the liberation struggle and ordinary villagers from many villages to the Ulkakhali river ghat beside the thana and killed them. On 16 August farmer Kalachan Talukdar of Durlabhpur, accused of helping freedom fighters, was killed here even after a ransom was paid; Tale Hossain Moral of Bahadurkanda and Aminul Islam (Lalu Master) of Raghurampur were killed here on 17 August, and Abdul Hamid and Darag Ali of Umargaon on 24 August. Many others whose names are unknown were also killed at this site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৩০ এপ্রিল ১৯৭১-এর পর থেকে (১৬, ১৭ ও ২৪ আগস্টসহ)",
+        "displayEn": "From 30 April 1971 (including 16, 17 and 24 August)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ; নাম জানা ৬ জন",
+        "displayEn": "Many people; 6 known by name",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "many (অনেক মানুষ); 6 named",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Local collaborators (Mofazzal Hossain, Maulana Abdul Khaleq)"
+      ],
+      "namedMartyrs": [
+        "কালাচান তালুকদার",
+        "তালে হােসেন মড়ল",
+        "আমিনুল ইসলাম (লালু মাস্টার)",
+        "আবদুল হামিদ",
+        "দারগ আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "জুলফিকার আলী শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497484,
+          "archiveUrl": "https://songramernotebook.com/archives/497484",
+          "evidenceSnippetBn": "উল্কাখালী নদীঘাট বধ্যভূমি (কলমাকান্দা, নেত্রকোনা) নেত্রকোনা জেলার কলমাকান্দা থানার পাশে উল্কাখালী নদীর পাড়ে অবস্থিত। ৩০শে এপ্রিল কলমাকান্দা থানায় অনুপ্রবেশের পর পাকবাহিনী থানার বিভিন্ন স্থানে অনেক মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "netrakona-asma-village-mortar-attack": {
+      "summaryBn": "বারহাট্টা থানার পূর্ব পাশের আসমা গ্রামে আলী খানের বাড়ি থেকে মুক্তিযোদ্ধারা পাকিস্তানি সেনাদের চলাচলের খবর পেতেন, ফলে পরিবারটি স্থানীয় রাজাকার ও আলবদরদের আক্রোশের শিকার হয়। রাজাকারদের কাছে তথ্য পেয়ে নভেম্বরের এক ভোরে থানায় অবস্থান নেওয়া পাকসেনারা বাড়িটি লক্ষ্য করে মর্টার শেল ছোড়ে; এতে একই পরিবারের একজন নারীসহ ৫ জন নিহত হন। হামলার পর পাওয়া শেলের একটি প্রপেলার এখনো সংরক্ষিত আছে।",
+      "summaryEn": "Ali Khan's house in Asma village, just east of Barhatta thana, served freedom fighters as a source of information on Pakistani troop movements, which drew the anger of local Razakars and Al-Badr. Acting on a tip-off from Razakars, Pakistani soldiers positioned at the thana fired mortar shells at the house one dawn in November, killing five members of one family, including a woman. A shell propeller found after the attack is still preserved.",
+      "date": {
+        "iso": "1971-11",
+        "displayBn": "নভেম্বর ১৯৭১",
+        "displayEn": "November 1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 5,
+        "displayBn": "৫ জন (একজন নারীসহ)",
+        "displayEn": "5 (including one woman)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "5",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "আলী খান",
+        "আ. ওয়াহেদ খান",
+        "আ. কাদির খান",
+        "রুস্তম খান"
+      ],
+      "memorialStatus": "A propeller from the mortar shell, found after the attack, is preserved.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "মােহাম্মদ আলী জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497315,
+          "archiveUrl": "https://songramernotebook.com/archives/497315",
+          "evidenceSnippetBn": "আসমা গ্রাম মর্টার হামলা (বারহাট্টা, নেত্রকোনা) নেত্রকোনা জেলার বারহাট্টা থানার আসমা ইউনিয়নের আসমা গ্রামে নভেম্বর মাসে পাকসেনারা মর্টার হামলা করে। এ হামলায় একই পরিবারের একজন নারীসহ ৫ জন প্রাণ হারান। স্থানীয় রাজাকারদের কাছ থেকে তথ্য পেয়ে পাকবাহিনী এ হামলা চালায়।"
+        }
+      ]
+    },
+    "netrakona-chollisha-rail-bridge-killing-field": {
+      "summaryBn": "নেত্রকোনা সদর উপজেলার চল্লিশা বাজারের পাশের রেল সেতু এলাকায় পাকিস্তানি সেনারা প্রায় প্রতি রাতে মানুষকে গুলি করে হত্যা করত এবং লাশ মগড়া নদীতে ফেলে দিত। এখানে নিহতদের কারও পরিচয় জানা যায়নি।",
+      "summaryEn": "At the railway bridge beside Chollisha Bazar in Netrakona Sadar, Pakistani soldiers shot people almost every night and threw the bodies into the Mogra River. None of the victims killed here has been identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত সংখ্যক (প্রায় প্রতি রাতে হত্যা)",
+        "displayEn": "Unknown number (killings almost every night)",
+        "perSource": [
+          {
+            "sourceId": "ayub-netrakona-muktijuddher-itihas",
+            "estimate": "unknown; killings almost nightly",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "ayub-netrakona-muktijuddher-itihas",
+          "entryAuthorBn": null,
+          "page": "১০৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371482,
+          "archiveUrl": "https://songramernotebook.com/archives/371482",
+          "evidenceSnippetBn": "নেত্রকোনা সদর উপজেলার চল্লিশা বাজারের পাশেই রেল সেতু এলাকায় চল্লিশা রেল সেতু বধ্যভূমিটি। এখানে প্রায় প্রতি রাতেই পাক সেনারা লোকজনদের গুলি করে হত্যা করত। হত্যার পর মগড়া নদীতে লাশ ফেলে দিতো।"
+        }
+      ]
+    },
+    "netrakona-ghorail-killing-field": {
+      "summaryBn": "কেন্দুয়া-নেত্রকোনা সড়কে সেনের বাজারের কাছে ঘোড়াইল গ্রামে ১৯৭১ সালের ৫ সেপ্টেম্বর (রোববার) পাকিস্তানি সেনারা স্থানীয় দালালের সহায়তায় ধরে আনা ছয়জনকে একসঙ্গে গুলি করে হত্যা করে। মুক্তিযোদ্ধা হাফিজুর রহমান ও আবদুল খালেকের ভাষ্যে ছয় শহীদের নাম জানা যায়।",
+      "summaryEn": "At Ghorail village near Sener Bazar on the Kendua–Netrakona road, Pakistani soldiers shot dead six people together on Sunday, 5 September 1971, after they had been seized with the help of a local collaborator. The six victims are named in the account of freedom fighters Hafizur Rahman and Abdul Khalek.",
+      "date": {
+        "iso": "1971-09-05",
+        "displayBn": "৫ সেপ্টেম্বর ১৯৭১ (রোববার)",
+        "displayEn": "5 September 1971 (Sunday)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন",
+        "displayEn": "6",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "6",
+            "note": "testimony of freedom fighters Hafizur Rahman and Abdul Khalek"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "ধীরেন্দ্র নাথ চক্রবর্ত্তী",
+        "রমেশ চন্দ্র বনিক",
+        "অনিল চন্দ্র বনিক",
+        "হরেন্দ্র চন্দ্র বনিক",
+        "নন্দ কিশোর দে",
+        "উপেন্দ্র পোদ্দার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371481,
+          "archiveUrl": "https://songramernotebook.com/archives/371481",
+          "evidenceSnippetBn": "কেন্দুয়া-নেত্রকোনা সড়কের সেনের বাজারের কাছে ঘোড়াইল গ্রামে ঘোড়াইল বধ্যভূমিটি। ১৯৭১ সালে ৫ সেপ্টেম্বর রোববার স্থানীয় দালালের সহায়তায় ধরে এনে এখানে একসঙ্গে ৬জনকে গুলি করে হত্যা করে পাক সেনারা।"
+        }
+      ]
+    },
+    "netrakona-dhopagati-killing-field": {
+      "summaryBn": "কেন্দুয়া উপজেলার কেন্দুয়া-সাজিউড়া সড়কে ধোপাগাতি গ্রামের সামনে ৩১ আগস্ট (শুক্রবার) পাকিস্তানি সেনারা স্থানীয় দালালের সহায়তায় ধরে আনা পাঁচজনকে একসঙ্গে গুলি করে। চারজন নিহত হন; হরিপদ সরকার ভাগ্যক্রমে বেঁচে যান এবং তাঁর ভাষ্যই এই বধ্যভূমির বিবরণের উৎস।",
+      "summaryEn": "In front of Dhopagati village on the Kendua–Sajiura road in Kendua, Pakistani soldiers shot five people together on 31 August (a Friday, as given), after they had been seized with a local collaborator's help. Four were killed; Haripada Sarkar survived by chance, and his testimony is the source of this account.",
+      "date": {
+        "iso": "1971-08-31",
+        "displayBn": "৩১ আগস্ট ১৯৭১ (সূত্রে 'শুক্রবার')",
+        "displayEn": "31 August 1971 (given as a Friday in the source)"
+      },
+      "casualties": {
+        "min": 4,
+        "max": 4,
+        "displayBn": "৪ জন নিহত, ১ জন বেঁচে যান",
+        "displayEn": "4 killed, 1 survived",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "4 killed, 1 survivor",
+            "note": "testimony of survivor Haripada Sarkar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "সতীশ ঘোষ",
+        "ডা. খগেন্দ্র চন্দ্র",
+        "ধনেশ চন্দ্র",
+        "যতীন্দ্র চন্দ্র"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371480,
+          "archiveUrl": "https://songramernotebook.com/archives/371480",
+          "evidenceSnippetBn": "নেত্রকোনার কেন্দুয়া উপজেলার কেন্দুয়া-সাজিউড়া সড়কের ধোপাগাতি গ্রামের সামনে ধোপাগাতি বধ্যভূমি। ৩১ অগাস্ট শুক্রুবার স্থানীয় দালালের সহায়তায় ধরে এনে এই বধ্যভূমিতে একসঙ্গে ৫জনকে গুলি করে পাক সেনারা। তবে ১জন ভাগ্যক্রমে বেঁচে যান।"
+        }
+      ]
+    },
+    "netrakona-azgora-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে দুর্গাপুর থেকে আসা পাকিস্তানি সেনারা কলমাকান্দার কৈলাটি ইউনিয়নের আজগরা গ্রামে এলোপাতাড়ি গুলি চালিয়ে নারী, পুরুষ ও শিশুসহ বহু মানুষকে হত্যা করে। স্থানীয় সাক্ষীদের ভাষ্য ও এ কে এম মঞ্জুরুল হক তারার গ্রন্থ অনুযায়ী এ ঘটনায় ৮১ জন নিহত হন।",
+      "summaryEn": "During the war, Pakistani soldiers coming from Durgapur opened indiscriminate fire in Azgora village, Kailati union, Kalmakanda, killing many men, women and children. According to local witnesses and A. K. M. Manjurul Haque Tara's history of Kalmakanda, 81 people were killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 81,
+        "max": 81,
+        "displayBn": "৮১ জন",
+        "displayEn": "81",
+        "perSource": [
+          {
+            "sourceId": "tara-itihas-oitijhya-muktijuddho-o-kalmakanda",
+            "estimate": "81",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মহর আলী",
+        "শৈলেশ চন্দ্র পাল",
+        "ইব্রাহিম খলিল",
+        "সর উদ্দিন",
+        "সিরাজ উদ্দিন",
+        "আবদুল হাই",
+        "আবদুল হামিদ",
+        "সিরাজুল ইসলাম",
+        "ইন্নছ আলী",
+        "আবদুল মজিদ",
+        "আবদুল আজিজ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tara-itihas-oitijhya-muktijuddho-o-kalmakanda",
+          "entryAuthorBn": null,
+          "page": "৪২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371485,
+          "archiveUrl": "https://songramernotebook.com/archives/371485",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ চলাকালীন দূর্গাপুর থেকে পাকসেনারা কলমাকান্দা উপজেলার কৈলাটি ইউনিয়নের আজগরা গ্রামে এসে এলোপাথারি গুলি চালিয়ে অনেক নর নারী ও শিশুকে হত্যা করে।"
+        }
+      ]
+    },
+    "netrakona-rampur-bazar-killing-site": {
+      "summaryBn": "গ্রামের বাসিন্দা মজিবুর রহমানের ভাষ্য অনুযায়ী, কলমাকান্দার নাজিরপুর ইউনিয়নের রামপুরা গ্রামে ফজলুল হক ও শাহনেওয়াজকে চোখ বেঁধে রামপুর বাজারে গুলি করে হত্যা করা হয়। সংগ্রামের নোটবুক আর্কাইভে বিবরণটি ‘কলমাকান্দা উব্ধাখালি নদীর পাড় বধ্যভূমি’ শিরোনামে রাখা হয়েছে; বিবরণে তারিখ বা হত্যাকারীদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to Mojibur Rahman, a resident of the village, Fazlul Haque and Shahnewaz of Rampura village in Nazirpur union, Kalmakanda, were blindfolded and shot dead at Rampur Bazar. The archive files this account under the heading 'Kalmakanda Ubdhakhali riverbank killing field'; it gives neither a date nor the identity of the killers.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 2,
+        "max": 2,
+        "displayBn": "২ জন",
+        "displayEn": "2",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "2",
+            "note": "testimony of villager Mojibur Rahman"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "ফজলুল হক",
+        "শাহনেওয়াজ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371478,
+          "archiveUrl": "https://songramernotebook.com/archives/371478",
+          "evidenceSnippetBn": "কলমাকান্দা উপজেলার নাজিরপুর ইউনিয়নের রামপুরা গ্রামে ফজলুল হক ও শাহনেওয়াজকে চোখ বেঁধে রামপুর বাজারে ঈ গুলি করে হত্যা করে বলে জানিয়েছেন গ্রামেরই বাসিন্দা মজিবুর রহমান।"
+        }
+      ]
+    },
+    "netrakona-bijoypur-killing-field": {
+      "summaryBn": "দুর্গাপুর উপজেলার ভারতীয় সীমান্তবর্তী গ্রাম বিজয়পুরে পাকিস্তানি সেনারা অসংখ্য মানুষকে গুলি করে হত্যা করে লাশ সেখানেই ফেলে রাখে। এই বধ্যভূমিতে নিহতদের কারও নাম-পরিচয় জানা যায়নি।",
+      "summaryEn": "At Bijoypur, a village on the Indian border in Durgapur upazila, Pakistani soldiers shot dead countless people and left the bodies where they fell. None of those killed at this site has been identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "countless (অসংখ্য)",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371477,
+          "archiveUrl": "https://songramernotebook.com/archives/371477",
+          "evidenceSnippetBn": "দূর্গাপুর উপজেলায় ভারতীয় সীমান্তবর্তী গ্রাম বিজয়পুর। এখানে অসংখ্য মানুষকে পাক সেনারা গুলি করে হত্যা করে লাশ  ফেলে রাখে। এই বধ্যভূমিতে শহিদ হওয়া কারো নাম পরিচয় জানা যায়নি।"
+        }
+      ]
+    }
+  }
+}

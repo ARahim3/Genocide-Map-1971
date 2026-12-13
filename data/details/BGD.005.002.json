@@ -1319,6 +1319,46 @@
           "evidenceSnippetBn": "শ্রীপুর মাইজহাটি বধ্যভূমি যেখানে বাংলাদেশ কৃষি বিশ্ববিদ্যালয় থেকে ৪ যুবককে ধরে এনে পুড়িয়ে হত্যা করা হয়।"
         }
       ]
+    },
+    "mymensingh-taraikandi-ghaghatia-riverbank-mass-grave": {
+      "summaryBn": "১৯৭১ সালের আগস্টে সীমান্তবর্তী ধোবাউড়া থানার তারাইকান্দি গ্রামে এক রাত থেকে পরদিন দুপুর পর্যন্ত মুক্তিযোদ্ধাদের সঙ্গে পাকিস্তানি বাহিনীর সম্মুখযুদ্ধ হয়; গোলাবারুদের অভাবে মুক্তিযোদ্ধারা সরে গেলে হানাদাররা গ্রামটি পুড়িয়ে দেয় এবং গ্রামবাসী, পথচারী, তাবলীগ জামাতের কয়েকজন মুসল্লি ও অজ্ঞাতপরিচয় মুক্তিযোদ্ধাদের ঘাঘটিয়া নদীর উত্তর তীরে এনে হত্যা করে। দুদিন পর ফিরে আসা স্বজনরা রাতের অন্ধকারে নদীর পাড়েই কয়েকটি গর্তে লাশ মাটিচাপা দেন; গ্রামের ১৪ জন নারী-পুরুষসহ ৫০ থেকে ৫৫ জনকে এখানে সমাহিত করা হয়। সূত্র অনুযায়ী গণকবরটি স্থানীয়ভাবে পরিচিত হলেও সরকারি পর্যায়ে অজ্ঞাত রয়ে গেছে।",
+      "summaryEn": "In August 1971, freedom fighters fought Pakistani forces at Taraikandi village in border Dhobaura thana from one night until noon the next day; when the fighters withdrew for lack of ammunition, the troops burned the village and brought villagers, passers-by, several Tablighi Jamaat worshippers and unidentified freedom fighters to the north bank of the Ghaghatia River and killed them. Relatives who returned two days later buried the bodies in several pits on the riverbank under cover of darkness; 50 to 55 people, including 14 men and women of the village, lie here. According to the source, the grave is known locally but remains unknown to official bodies.",
+      "date": {
+        "iso": "1971-08",
+        "displayBn": "আগস্ট ১৯৭১",
+        "displayEn": "August 1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": 55,
+        "displayBn": "৫০ থেকে ৫৫ জন (গ্রামের ১৪ জন নারী-পুরুষসহ)",
+        "displayEn": "50 to 55 (including 14 men and women of the village)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "50–55 buried, incl. 14 villagers",
+            "note": "entry by Ali Ahmad Khan Ayub"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "রহিমা"
+      ],
+      "memorialStatus": "Not officially recognised; known only locally (per source).",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আলী আহমদ খান আইউব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485060,
+          "archiveUrl": "https://songramernotebook.com/archives/485060",
+          "evidenceSnippetBn": "স্থানীয়ভাবে জানা থাকলেও সরকার সংশ্লিষ্ট সংগঠন ও দেশবাসীর কাছে আজো অজ্ঞাত এমনি এক গণকবর ও বধ্যভূমি রয়েছে সীমান্তবর্তী ধোবাউড়া থানার তারাইকান্দি গ্রামের ঘাঘটিয়া নদীর পারে। যেখানে মাটিচাপা দেয়া হয়েছিল ঐ গ্রামের ১৪ জন নারী ও পুরুষসহ নাম-ঠিকানাবিহীন ৫০ থেকে ৫৫ জন মানুষকে।"
+        }
+      ]
     }
   }
 }

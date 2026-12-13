@@ -834,6 +834,57 @@
       "titleBn": "দৈনিক সংবাদ (৯ জুলাই ১৯৯৩)",
       "year": 1993,
       "type": "newspaper"
+    },
+    "daily-purbodesh-1972-03-03": {
+      "title": "Daily Purbodesh (3 March 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৩ মার্চ ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-03-10": {
+      "title": "Daily Purbodesh (10 March 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (১০ মার্চ ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1995-06-06": {
+      "title": "Daily Sangbad (6 June 1995)",
+      "titleBn": "দৈনিক সংবাদ (৬ জুন ১৯৯৫)",
+      "year": 1995,
+      "type": "newspaper"
+    },
+    "ayub-netrakona-muktijuddher-itihas": {
+      "title": "Netrakona Jelar Muktijuddher Itihas",
+      "titleBn": "নেত্রকোনা জেলার মুক্তিযুদ্ধের ইতিহাস",
+      "author": "Ali Ahammad Ayub",
+      "authorBn": "আলি আহাম্মদ আইয়োব",
+      "type": "book"
+    },
+    "daily-bangladesh-somoy-2011-12-27": {
+      "title": "Dainik Bangladesh Somoy (27 December 2011)",
+      "titleBn": "দৈনিক বাংলাদেশ সময় (২৭ ডিসেম্বর ২০১১)",
+      "year": 2011,
+      "type": "newspaper"
+    },
+    "tara-itihas-oitijhya-muktijuddho-o-kalmakanda": {
+      "title": "Itihas, Oitijhya, Muktijuddho o Kalmakanda",
+      "titleBn": "ইতিহাস, ঐতিহ্য, মুক্তিযুদ্ধ ও কলমাকান্দা",
+      "author": "A K M Manjurul Haque Tara",
+      "authorBn": "এ কে এম মঞ্জুরুল হক তারা",
+      "type": "book"
+    },
+    "daily-sangbad-1998-12-18": {
+      "title": "Dainik Sangbad (18 December 1998)",
+      "titleBn": "দৈনিক সংবাদ (১৮ ডিসেম্বর ১৯৯৮)",
+      "year": 1998,
+      "type": "newspaper"
+    },
+    "nasreen-muktijuddhe-noakhali": {
+      "title": "Muktijuddhe Noakhali",
+      "titleBn": "মুক্তিযুদ্ধে নোয়াখালী",
+      "author": "Zobaida Nasreen",
+      "authorBn": "জোবাইদা নাসরীন",
+      "type": "regional-history"
     }
   }
 }

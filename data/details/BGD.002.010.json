@@ -1,0 +1,1092 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.002.010",
+    "district": "Noakhali",
+    "districtBn": "নোয়াখালী",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "noakhali-sonapur-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৫ জুন পাকিস্তানি হানাদার বাহিনী ও রাজাকার-আলবদররা নোয়াখালী সদরের সোনাপুর, শ্রীপুর ও মহব্বতপুরে হামলা চালিয়ে নির্বিচার হত্যা, ধর্ষণ, লুটপাট ও অগ্নিসংযোগ করে। একটি বিবরণ অনুযায়ী প্রায় ২৫ মিনিটের এই তাণ্ডবে ১১৮ জন শহীদ হন, যাঁদের ৭৮ জনের নাম শ্রীপুরের একটি স্মৃতিফলকে লেখা আছে; শ্রীপুরেই ৬৮ জন নিহত হন বলে আরেক সূত্রে উল্লেখ আছে। পরিচিত শহীদদের নিজ নিজ বাড়িতে এবং অপরিচিতদের সোনাপুর কবরস্থানে দাফন করা হয়।",
+      "summaryEn": "On 15 June 1971 the Pakistan Army, with Razakar and Al-Badr collaborators, swept through Sonapur, Sripur and Mohabbatpur in Noakhali Sadar, killing, raping, looting and burning homes. One account puts the toll of the roughly 25-minute assault at 118, with 78 names on a memorial plaque at Sripur; another source records 68 deaths in Sripur alone. Known victims were buried at their homes and unidentified dead in the Sonapur graveyard.",
+      "date": {
+        "iso": "1971-06-15",
+        "displayBn": "১৫ জুন ১৯৭১",
+        "displayEn": "15 June 1971"
+      },
+      "casualties": {
+        "min": 118,
+        "max": 118,
+        "displayBn": "১১৮ জন (একটি বিবরণ অনুযায়ী; ৭৮ জনের নাম স্মৃতিফলকে); শ্রীপুরে ৬৮ জন (বিশ্বাস ও নাসরীন); তালিকায় 'প্রায় শতাধিক'",
+        "displayEn": "118 (one account; 78 named on a plaque); 68 in Sripur (Biswas, Nasreen); the district list says 'about a hundred or more'",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "118",
+            "note": "Post #371508 narrative (no source named): 118 killed, 78 named on the Sripur memorial plaque"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "68 (Sripur)",
+            "note": "68 killed in Sripur village on 15 June; Sonapur toll described as countless"
+          },
+          {
+            "sourceId": "nasreen-muktijuddhe-noakhali",
+            "estimate": "68 (Sripur)",
+            "note": "Cited jointly with Biswas in post #371508"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "about 100+",
+            "note": "Noakhali district killing-site list (post #489051): 'প্রায় শতাধিক লোক শহীদ হন'; 42 names listed"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "আলী হোসেন",
+        "আলী করিম",
+        "আলী হায়দার",
+        "জোশেফ সোয়ারিশ",
+        "দেবেন্দ্র দাস",
+        "মো. আবুল কাশেম",
+        "নূর মোহাম্মদ",
+        "আবদুল কাদের",
+        "মো. জহুরুল হক",
+        "মো. জয়নাল আবেদীন",
+        "মিজানুর হায়দার",
+        "আমিনুল হক",
+        "গোলাম রসুল",
+        "আক্কাছ মিয়া",
+        "আবদুল কাইয়ুম"
+      ],
+      "memorialStatus": "A memorial plaque at Sripur lists the names of 78 martyrs.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371508,
+          "archiveUrl": "https://songramernotebook.com/archives/371508",
+          "evidenceSnippetBn": "২৫ মিনিট স্থায়ী হানাদারদের এ তাণ্ডবে ১১৮ জন মুক্তিকামী মানুষ শহিদ হন ও অসংখ্য বাড়িঘর পুড়ে ছাই হয়ে যায়। এরমধ্যে ৭৮ জন শহীদদের নাম পরিচয় উল্লেখ করা হয় শ্রীপুরে নির্মিত একটি স্মৃতিফলকে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371508,
+          "archiveUrl": "https://songramernotebook.com/archives/371508",
+          "evidenceSnippetBn": "শ্রীপুর গ্রামে ১৫ জুনের গণহত্যায় ৬৮ জন প্রাণ হারান।"
+        },
+        {
+          "sourceId": "nasreen-muktijuddhe-noakhali",
+          "entryAuthorBn": null,
+          "page": "১২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371508,
+          "archiveUrl": "https://songramernotebook.com/archives/371508",
+          "evidenceSnippetBn": "অন্যসূত্রে জানা যায়, ১৫ জুন সোনাপুর গ্রামে হামলা চালিয়ে অসংখ্য স্বাধীনতাকামী বাঙালিকে হত্যা করে। তারা বাড়িঘর লুট করে পরে আগুন ধরিয়ে হত্যাযজ্ঞ চালায়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489051,
+          "archiveUrl": "https://songramernotebook.com/archives/489051",
+          "evidenceSnippetBn": "(বি.দ্র. প্রায় শতাধিক লোক শহীদ হন। পাকিস্তানি বাহিনীর হাতে শহীদ প্রতিটি পরিচিত ব্যক্তিকে যাঁর যাঁর বাড়িতে কবর দেওয়া হয়। অপরিচিতদের সোনাপুর কবরস্থানে দাফন করা হয়।"
+        }
+      ]
+    },
+    "noakhali-pti-killing-field": {
+      "summaryBn": "২৪ এপ্রিল ১৯৭১ মাইজদীতে প্রবেশ করে পাকিস্তানি বাহিনী পিটিআই-তে প্রধান ক্যাম্প স্থাপন করে, যা ৬ ডিসেম্বর পর্যন্ত বহাল ছিল। প্রথমেই তারা ছাত্র, যুবক ও বৃদ্ধসহ প্রায় ৫০ জনকে ধরে এনে ক্যাম্পের পশ্চিম দেয়াল সংলগ্ন মধুপুর গ্রামের পুকুরপাড়ে মেশিনগানে হত্যা করে সেখানেই পুঁতে রাখে। পরবর্তী মাসগুলোতে পাকবাহিনী ও রাজাকাররা অগণিত মানুষকে এই পুকুরপাড়ে হত্যা করে লাশ পুকুরে ফেলে দেয়; কয়েকজন হত্যাযজ্ঞ থেকে বেঁচে যান।",
+      "summaryEn": "After entering Maijdee on 24 April 1971, the Pakistan Army set up its main camp at the PTI, holding it until 6 December. It first rounded up about 50 people—students, young men and elderly—and machine-gunned them at a pond in Madhupur village beside the camp's west wall, burying them on the spot. Through the following months the army and Razakars killed countless more at the pond and threw the bodies into it; a few people survived.",
+      "date": {
+        "iso": "1971-04-24",
+        "displayBn": "২৪ এপ্রিল – ৬ ডিসেম্বর ১৯৭১",
+        "displayEn": "24 April – 6 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রথম দফায় প্রায় ৫০ জন; পরে অগণিত",
+        "displayEn": "About 50 in the first killing; countless afterwards",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "about 50, then countless",
+            "note": "Entry by Md. Fakhrul Islam"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501981,
+          "archiveUrl": "https://songramernotebook.com/archives/501981",
+          "evidenceSnippetBn": "এরপর তারা ছাত্র, যুবক ও বৃদ্ধসহ ৫০ জনের মতো মানুষকে পিটিআই ক্যাম্পে ধরে আনে। ক্যাম্পের পশ্চিম দেয়াল সংলগ্ন মধুপুর গ্রামে তমির আহম্মদ, ফজল ও মজলদের বাড়ির কাছে পুকুরপাড়ে মেশিনগান দিয়ে ব্রাশ ফায়ার করে তাদের হত্যা করে সেখানেই মৃতদেহগুলো পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501981,
+          "archiveUrl": "https://songramernotebook.com/archives/501981",
+          "evidenceSnippetBn": "মাইজদী পিটিআই ক্যাম্পে পাকিস্তানি হানাদার বাহিনী ও তাদের এদেশীয় দোসর রাজাকার বাহিনী ২৪শে এপ্রিল থেকে ৬ই ডিসেম্বর পর্যন্ত অবস্থান করে। এ সময়ের মধ্যে তারা অগণিত মানুষকে মধুপুর গ্রামের পুকুরপাড়ে এনে হত্যা করে লাশ পুকুরে ফেলে দেয়।"
+        }
+      ]
+    },
+    "noakhali-begumganj-technical": {
+      "summaryBn": "১৯৭১ সালের ২৩ এপ্রিল পাকিস্তানি বাহিনী বেগমগঞ্জ চৌরাস্তার টেকনিক্যাল হাইস্কুলে ঘাঁটি স্থাপন করে, যা নোয়াখালীর সবচেয়ে বড় নির্যাতনকেন্দ্রে পরিণত হয়। মুক্তিযোদ্ধা ও সংগ্রাম কমিটির লোকজনকে এখানে আটকে নির্যাতন করা হতো, এতে অনেকে মারা যান; বহু নারীকে ধর্ষণের পর হত্যা করে মাঠের উত্তর পাশে মাটিচাপা দেওয়া হয়। প্রত্যক্ষদর্শীরা স্কুল মাঠের উল্টো পাশে চার নারীর লাশ মাটিচাপা দেন। অধিকাংশ বন্দিকে পরে কাছের কালাপোল সেতুতে নিয়ে হত্যা করা হতো।",
+      "summaryEn": "On 23 April 1971 the Pakistan Army made the Technical High School at Begumganj Chowrasta its base, and it became Noakhali's largest torture centre. Freedom fighters and members of the resistance committee were held and tortured there, many dying in custody; numerous women were raped, killed and buried north of the school field. Eyewitnesses buried the bodies of four women opposite the field. Most prisoners were later taken to the nearby Kalapol bridge to be shot.",
+      "date": {
+        "iso": "1971-04-23",
+        "displayBn": "২৩ এপ্রিল – ৭ ডিসেম্বর ১৯৭১",
+        "displayEn": "23 April – 7 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক বন্দি ও অসংখ্য নারী; তালিকায় ৯ জনের নাম",
+        "displayEn": "Many prisoners and numerous women; 9 named in the district list",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Major Bokhari (camp commanding officer)"
+      ],
+      "namedMartyrs": [
+        "আবু তাহের",
+        "পেয়ার আহম্মেদ",
+        "গোলজার হোসেন",
+        "ওবায়েদুর রহমান",
+        "আবুল কাশেম",
+        "মফিজ উল্লাহ",
+        "কানুলাল দাস",
+        "মো. তাজুল ইসলাম",
+        "মো. মোস্তফা"
+      ],
+      "memorialStatus": "None — the source states all the killing sites lie abandoned.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489051,
+          "archiveUrl": "https://songramernotebook.com/archives/489051",
+          "evidenceSnippetBn": "টেকনিক্যাল স্কুলের বর্তমান স্কুল অফিস কক্ষের দক্ষিণ পাশে পরিত্যক্ত কক্ষটিতে মুক্তিযোদ্ধা ও সংগ্রাম কমিটির লোকজনকে ধরে নির্যতন করার ফলে ঐ কক্ষে অনেকের মৃত্য হয়েছিল।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489051,
+          "archiveUrl": "https://songramernotebook.com/archives/489051",
+          "evidenceSnippetBn": "সেখানে অসংখ্য নারীকে ধর্ষণের পর হত্যা করা হয় এবং মাঠের উত্তর পাশেই মাটি চাপা দেওয়া হয়। গণহত্যার সব স্থানই পরিত্যক্ত অবস্থায় পড়ে আছে।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498050,
+          "archiveUrl": "https://songramernotebook.com/archives/498050",
+          "evidenceSnippetBn": "বেগমগঞ্জ টেকনিক্যাল হাইস্কুল ক্যাম্পে পাকিস্তানি হানাদার বাহিনীর কমান্ডিং অফিসার ছিল মেজর বোখারী।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "জোবাইদা নাসরীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484346,
+          "archiveUrl": "https://songramernotebook.com/archives/484346",
+          "evidenceSnippetBn": "পলিটেকনিক্যাল হাই স্কুল মাঠের উল্টোপাশে একটি ছোট কবর পাওয়া যায়।"
+        }
+      ]
+    },
+    "noakhali-kalapol-killing-field": {
+      "summaryBn": "বেগমগঞ্জ চৌরাস্তার সামান্য উত্তরে নোয়াখালী-লাকসাম রোডের কাঠের কালাপোল সেতু ছিল নোয়াখালীর বৃহত্তম বধ্যভূমি। ১৯৭১ সালের ২৩ এপ্রিল থেকে ৭ ডিসেম্বর পর্যন্ত পাকিস্তানি বাহিনী ও রাজাকার-আলবদররা টেকনিক্যাল হাইস্কুলে নির্যাতনের পর বন্দিদের সেতুর ওপর দাঁড় করিয়ে গুলি বা বেয়নেটে হত্যা করে খালে ফেলে দিত বা পাশের মাঠে মাটিচাপা দিত। প্রথম দিনই মিরওয়ারিশপুরের গুলজার হোসেনকে এখানে হত্যা করা হয়; খালের দুই পাশে অসংখ্য গণকবর রয়েছে এবং নিহতের সংখ্যা কয়েক হাজার বলে জানা যায়।",
+      "summaryEn": "The wooden Kalapol bridge on the Noakhali–Laksham road, just north of Begumganj Chowrasta, was Noakhali's largest killing site. From 23 April to 7 December 1971 the Pakistan Army and Razakar/Al-Badr collaborators brought prisoners from the Technical High School torture camp, shot or bayoneted them on the bridge and threw them into the canal or buried them in the adjoining field. Gulzar Hossain of Mirwarishpur was killed here on the first day; numerous mass graves line both banks of the canal and the dead are said to number several thousand.",
+      "date": {
+        "iso": "1971-04-23",
+        "displayBn": "২৩ এপ্রিল – ৭ ডিসেম্বর ১৯৭১",
+        "displayEn": "23 April – 7 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েক হাজার বলে জানা যায়; সঠিক হিসাব অজানা",
+        "displayEn": "Said to be several thousand; exact toll unknown",
+        "perSource": [
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "several thousand (reported)",
+            "note": "'মৃতের সংখ্যা কয়েক হাজার হবে বলে জানা যায়'"
+          },
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "unknown",
+            "note": "Exact number of victims cannot be known"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "দরবেশ (কালিকাপুর ইউনিয়ন)",
+        "আব্দুর রব (গণিপুর ইউনিয়ন)"
+      ],
+      "namedMartyrs": [
+        "গুলজার হোসেন",
+        "তাজুল ইসলাম",
+        "মোস্তফা মিয়া"
+      ],
+      "memorialStatus": "No memorial or marker has been built; a small grave of several martyrs just north of the bridge has almost vanished.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498050,
+          "archiveUrl": "https://songramernotebook.com/archives/498050",
+          "evidenceSnippetBn": "পরবর্তীতে তাদের কালাপুলের ওপর দাঁড় করিয়ে গুলি করে হত্যা করত এবং হত্যার পর খরস্রোতা নোয়াখালী খালে ফেলে দিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498050,
+          "archiveUrl": "https://songramernotebook.com/archives/498050",
+          "evidenceSnippetBn": "গ্রামের অধিবাসী চৌমুহনী কলেজের কারণিক গুলজার হোসেনকে কালাপুলের ওপর দাঁড় করিয়ে হত্যা করে পুলের নীচে খালে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498050,
+          "archiveUrl": "https://songramernotebook.com/archives/498050",
+          "evidenceSnippetBn": "স্বাধীনতার পর দীর্ঘ সময় পেরিয়ে গেলেও আজ পর্যন্ত কালাপুল বধ্যভূমিতে শহীদদের স্মরণে কোনো স্মৃতিস্তম্ভ বা কোনো স্মারক চিহ্ন নির্মিত হয়নি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "জোবাইদা নাসরীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484346,
+          "archiveUrl": "https://songramernotebook.com/archives/484346",
+          "evidenceSnippetBn": "কালোপুলের নিচ দিয়ে বয়ে চলেছে যে খাল সে খালের দুই পাশে রয়েছে অসংখ্য গণকবর।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484352,
+          "archiveUrl": "https://songramernotebook.com/archives/484352",
+          "evidenceSnippetBn": "তারপর হাইস্কুলের মাত্র পঞ্চাশ গজ উত্তরে কালাপোল সেতুর ওপরে দাঁড় করিয়ে গুলি করে আবার কখনো বেয়োনেট দিয়ে খুঁচিয়ে হত্যা করে নিচের খালে ফেলে দিত। এখানে মৃতের সংখ্যা কয়েক হাজার হবে বলে জানা যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371509,
+          "archiveUrl": "https://songramernotebook.com/archives/371509",
+          "evidenceSnippetBn": "এখানে মৃতের সংখ্যা কয়েক হাজার হবে বলে জানা যায়। কালাপোলের নিচ দিয়ে বয়ে চলা খালের দু’পাশে রয়েছে অসংখ্য গণকবর।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৮-৩৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371509,
+          "archiveUrl": "https://songramernotebook.com/archives/371509",
+          "evidenceSnippetBn": "এখানে মৃতের সংখ্যা কয়েক হাজার হবে বলে জানা যায়। কালাপোলের নিচ দিয়ে বয়ে চলা খালের দু’পাশে রয়েছে অসংখ্য গণকবর।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪২, ১৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371509,
+          "archiveUrl": "https://songramernotebook.com/archives/371509",
+          "evidenceSnippetBn": "এখানে মৃতের সংখ্যা কয়েক হাজার হবে বলে জানা যায়। কালাপোলের নিচ দিয়ে বয়ে চলা খালের দু’পাশে রয়েছে অসংখ্য গণকবর।"
+        },
+        {
+          "sourceId": "nasreen-muktijuddhe-noakhali",
+          "entryAuthorBn": null,
+          "page": "১২০-১২১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371509,
+          "archiveUrl": "https://songramernotebook.com/archives/371509",
+          "evidenceSnippetBn": "এখানে মৃতের সংখ্যা কয়েক হাজার হবে বলে জানা যায়। কালাপোলের নিচ দিয়ে বয়ে চলা খালের দু’পাশে রয়েছে অসংখ্য গণকবর।"
+        }
+      ]
+    },
+    "noakhali-chowmuhani-dighi-killing-field": {
+      "summaryBn": "চৌমুহনী দীঘির দক্ষিণ পাড়ে, বর্তমান রোডস অ্যান্ড হাইওয়ে স্টোরের দক্ষিণে, পাকিস্তানি বাহিনী অসংখ্য স্বাধীনতাকামী বাঙালিকে হত্যা করে বালির নিচে চাপা দেয়। স্থানটি টেকনিক্যাল স্কুলের নির্যাতন ক্যাম্প থেকে মাত্র একশ গজ দূরে। স্বাধীনতার পর এখান থেকে বহু মানুষের হাড়গোড় ও মাথার খুলি উদ্ধার করা হয়।",
+      "summaryEn": "On the south bank of Chowmuhani Dighi, just south of today's Roads & Highways store, the bodies of countless pro-independence Bengalis were buried under sand. The spot lay only about a hundred yards from the Technical School torture camp. After liberation many bones and skulls were recovered here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর দেহাবশেষ উদ্ধার)",
+        "displayEn": "1971 (remains recovered after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "জোবাইদা নাসরীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484595,
+          "archiveUrl": "https://songramernotebook.com/archives/484595",
+          "evidenceSnippetBn": "নোয়াখালীর চৌমুহনী দীঘির দক্ষিণ পাড়ে পাওয়া গিয়েছে অসংখ্য মানুষের লাশ। আজকে যেখানে রোডস অ্যান্ড হাইওয়ের স্টোর তার ঠিক দক্ষিণ দিকে জমা করা বালির নিচে চাপা দেয়া হয়েছিল নাম না জানা স্বাধীনতাকামী বাঙালিদের। স্বাধীনতার পর এখান থেকে উদ্ধার করা হয় বহু মানুষের হাড়গোড়, মাথার খুলি। এই স্থান থেকে টেকনিক্যাল স্কুলের দূরত্ব ছিল মাত্র একশ গজ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "১২৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371510,
+          "archiveUrl": "https://songramernotebook.com/archives/371510",
+          "evidenceSnippetBn": "নোয়াখালিতে চৌমুহনী দীঘির দক্ষিণপাড়েও পাওয়া গেছে অসংখ্য মানুষের লাশ। এখন যেখানে রোডস এন্ড হাইওয়ে স্টোর তার ঠিক দক্ষিণ দিকে অগুনতি স্বাধীনতাকামী মানুষের লাশ বালির নিচে চাপা দেওয়া হয়েছিল। এখান থেকে বহু মানুষের হাড়গোড় ও মাথার খুলি উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371510,
+          "archiveUrl": "https://songramernotebook.com/archives/371510",
+          "evidenceSnippetBn": "নোয়াখালিতে চৌমুহনী দীঘির দক্ষিণপাড়েও পাওয়া গেছে অসংখ্য মানুষের লাশ। এখন যেখানে রোডস এন্ড হাইওয়ে স্টোর তার ঠিক দক্ষিণ দিকে অগুনতি স্বাধীনতাকামী মানুষের লাশ বালির নিচে চাপা দেওয়া হয়েছিল। এখান থেকে বহু মানুষের হাড়গোড় ও মাথার খুলি উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪২-১৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371510,
+          "archiveUrl": "https://songramernotebook.com/archives/371510",
+          "evidenceSnippetBn": "নোয়াখালিতে চৌমুহনী দীঘির দক্ষিণপাড়েও পাওয়া গেছে অসংখ্য মানুষের লাশ। এখন যেখানে রোডস এন্ড হাইওয়ে স্টোর তার ঠিক দক্ষিণ দিকে অগুনতি স্বাধীনতাকামী মানুষের লাশ বালির নিচে চাপা দেওয়া হয়েছিল। এখান থেকে বহু মানুষের হাড়গোড় ও মাথার খুলি উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "nasreen-muktijuddhe-noakhali",
+          "entryAuthorBn": null,
+          "page": "১২১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371510,
+          "archiveUrl": "https://songramernotebook.com/archives/371510",
+          "evidenceSnippetBn": "নোয়াখালিতে চৌমুহনী দীঘির দক্ষিণপাড়েও পাওয়া গেছে অসংখ্য মানুষের লাশ। এখন যেখানে রোডস এন্ড হাইওয়ে স্টোর তার ঠিক দক্ষিণ দিকে অগুনতি স্বাধীনতাকামী মানুষের লাশ বালির নিচে চাপা দেওয়া হয়েছিল। এখান থেকে বহু মানুষের হাড়গোড় ও মাথার খুলি উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "noakhali-kalibabu-garage-killing-field": {
+      "summaryBn": "বেগমগঞ্জে কালীবাবুর গ্যারেজের দোতলায় ছিল রাজাকার ক্যাম্প, আর গ্যারেজের সামনের ডোবা ছিল একটি বধ্যভূমি। স্থানীয়দের ভাষ্যমতে প্রায় প্রতি রাতেই মানুষ ধরে এনে এখানে হত্যা করা হতো; রাজাকার মুনীর, জামায়াত নেতা অধ্যাপক মহিউদ্দিন ও ফজলে আজিম এতে জড়িত ছিল বলে প্রত্যক্ষদর্শীরা জানান। কয়েক বছর আগে ডোবাটি থেকে একটি মাথার খুলি উদ্ধার হয়; জায়গাটিতে এখন সমবায় অফিস।",
+      "summaryEn": "A Razakar camp occupied the upper floor of Kalibabu's garage in Begumganj, and the pond in front of it was a killing site. Locals say people were brought there almost every night and killed; eyewitnesses name Razakar Munir, Jamaat leader Professor Mohiuddin and Fazle Azim as involved. A skull was recovered from the pond some years ago; a cooperative office now stands on the spot.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; প্রায় প্রতি রাতে হত্যা",
+        "displayEn": "Unknown; killings almost every night",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars",
+        "Local collaborators",
+        "রাজাকার মুনীর",
+        "অধ্যাপক মহিউদ্দিন (জামায়াতে ইসলামী)",
+        "ফজলে আজিম"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484347,
+          "archiveUrl": "https://songramernotebook.com/archives/484347",
+          "evidenceSnippetBn": "বেগমগঞ্জের কালীবাবুর গ্যারেজের সামনের ডোবা আরেকটি বধ্যভূমি।বর্তমানে এখানে সমবায় অফিস খোলা হয়েছে।এই গ্যারেজের দোতালায় ছিলো রাজা্কার ক্যাম্প।স্থানীয় লোকজন জানান, প্রতিরাতেই মানুষ ধরে এনে এখানে হত্যা করা হত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "জোবাইদা নাসরীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484595,
+          "archiveUrl": "https://songramernotebook.com/archives/484595",
+          "evidenceSnippetBn": "বেগমগঞ্জ কালীবাবুর গ্যারেজের সামনের ডোবাটি ছিল আরও একটি বধ্যভূমি। কালীবাবুর এই গ্যারেজের দোতলাতেই ছিল রাজাকার ক্যাম্প। গ্রামবাসী জানিয়েছেন, প্রতিরাতেই মানুষ ধরে নিয়ে এসে এই স্থানটিতে হত্যা করা হতো। প্রত্যক্ষদর্শীরা বলেছেন, এই নৃশংস কাজের সঙ্গে সম্পৃক্ত ছিল রাজাকার মুনীর, জামায়াতে ইসলমীর নেতা অধ্যাপক মহিউদ্দিন এবং ফজলে আজিম। কয়েক বছর পূর্বে এই ডোবা থেকে একটি মাথার খুলি উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371517,
+          "archiveUrl": "https://songramernotebook.com/archives/371517",
+          "evidenceSnippetBn": "এই হত্যাকাণ্ডের সঙ্গে জড়িত ছিল রাজাকার মুনীর, জামায়াতে ইসলামী নেতা অধ্যাপক মহিউদ্দিন এবং ফজলে আজিম।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371517,
+          "archiveUrl": "https://songramernotebook.com/archives/371517",
+          "evidenceSnippetBn": "এই হত্যাকাণ্ডের সঙ্গে জড়িত ছিল রাজাকার মুনীর, জামায়াতে ইসলামী নেতা অধ্যাপক মহিউদ্দিন এবং ফজলে আজিম।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371517,
+          "archiveUrl": "https://songramernotebook.com/archives/371517",
+          "evidenceSnippetBn": "এই হত্যাকাণ্ডের সঙ্গে জড়িত ছিল রাজাকার মুনীর, জামায়াতে ইসলামী নেতা অধ্যাপক মহিউদ্দিন এবং ফজলে আজিম।"
+        },
+        {
+          "sourceId": "nasreen-muktijuddhe-noakhali",
+          "entryAuthorBn": null,
+          "page": "১২১-১২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371517,
+          "archiveUrl": "https://songramernotebook.com/archives/371517",
+          "evidenceSnippetBn": "এই হত্যাকাণ্ডের সঙ্গে জড়িত ছিল রাজাকার মুনীর, জামায়াতে ইসলামী নেতা অধ্যাপক মহিউদ্দিন এবং ফজলে আজিম।"
+        }
+      ]
+    },
+    "noakhali-gopalpur-bazar-massacre": {
+      "summaryBn": "১৯৭১ সালের ১৯ আগস্ট সকালে স্থানীয় রাজাকারদের সহায়তায় পাকিস্তানি সেনারা বেগমগঞ্জের গোপালপুর বাজার ঘিরে ফেলে। বাজার তল্লাশি করে প্রায় আড়াইশ জনকে জড়ো করা হয় এবং তাদের মধ্য থেকে বাছাই করা লোকজনকে খালপাড়ে সারিতে দাঁড় করিয়ে ব্রাশফায়ারে হত্যা করা হয়; একটি দোকানে বাংলাদেশের পতাকা পাওয়ায় সেনা কমান্ডার আরও ক্ষিপ্ত হয়। একটি বিবরণে নিহতের সংখ্যা ৫৪, জেলার বধ্যভূমি তালিকায় ২৪। ১৯৮৮ সালে স্থানীয় জনতা ক্লাব শহীদদের স্মরণে স্মৃতিস্তম্ভ নির্মাণ করে।",
+      "summaryEn": "On the morning of 19 August 1971 Pakistani troops, guided by local Razakars, closed in on Gopalpur Bazar in Begumganj. Some 250 people were rounded up; men selected from them were lined up on the canal bank and machine-gunned, the commander having been enraged by a Bangladesh flag found in a shop. One account gives 54 dead, while the district killing-site list records 24. A memorial was built in 1988 by the local Janata Club.",
+      "date": {
+        "iso": "1971-08-19",
+        "displayBn": "১৯ আগস্ট ১৯৭১",
+        "displayEn": "19 August 1971"
+      },
+      "casualties": {
+        "min": 24,
+        "max": 54,
+        "displayBn": "৫৪ জন (প্রত্যক্ষদর্শীর বিবরণ); জেলা তালিকায় ২৪ জন",
+        "displayEn": "54 (eyewitness account); 24 in the district list",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "54",
+            "note": "Post #371507 (survivor Hafez Azizur Rahman's account): 54 shot in a line at the canal bank"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "24",
+            "note": "District killing-site list (post #489051) for Gopalpur/Nayabazar; 23 names given"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "রাজাকার নাজিম (পদিপাড়া)",
+        "রাজাকার ইসমাইল"
+      ],
+      "namedMartyrs": [
+        "মাহবুবুল হক চৌধুরী (নসা মিয়া)",
+        "মোহাম্মদ উল্লাহ (দর্জি)",
+        "মাহাবুবুল হায়দার চৌধুরী",
+        "দীন ইসলাম",
+        "হাবীব উল্লাহ",
+        "মো. ইসমাইল মিয়া",
+        "অহিদ উল্লাহ",
+        "দুলাল মিয়া",
+        "সামছুল হক মাস্টার",
+        "মজিব উল্লাহ",
+        "আবুল কাশেম",
+        "আবু বকর সিদ্দিক",
+        "ছিদ্দিক উল্লাহ",
+        "মন্তাজ মিয়া",
+        "মমিন উল্লাহ"
+      ],
+      "memorialStatus": "Memorial built in 1988 by the local Janata Club.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371507,
+          "archiveUrl": "https://songramernotebook.com/archives/371507",
+          "evidenceSnippetBn": "নোয়াখালিতে বেগমগঞ্জ উপজেলার গোপালপুর বাজারে ৫৪ জন নিরীহ মানুষকে হত্যা করে পাক সেনারা। একাত্তরের ১৯ অগাস্ট সকালে স্থানীয় রাজাকারদের সহযোগিতায় সেনারা বাজারে প্রবেশ করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371507,
+          "archiveUrl": "https://songramernotebook.com/archives/371507",
+          "evidenceSnippetBn": "নসা মিয়ার অনুরোধে দুজনের প্রাণ বাঁচলেও মুক্তিযোদ্ধাদের সহযোগিতার অপরাধে রাজাকারদের ইন্ধনে তাকে সহ ৫৪ জনকে খালের দিকে মুখ ফিরিয়ে দাঁড় করিয়ে ব্রাশফায়ার করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371507,
+          "archiveUrl": "https://songramernotebook.com/archives/371507",
+          "evidenceSnippetBn": "স্থানীয় জনতা ক্লাবের উদ্যোগে ১৯৮৮ সালে এ গণহত্যায় শহীদদের স্মরণে স্মৃতিস্তম্ভ নির্মিত হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489051,
+          "archiveUrl": "https://songramernotebook.com/archives/489051",
+          "evidenceSnippetBn": "গোপালপুর নয়াবাজারে পাকিস্তানি বাহিনী ২৪জন মানুষকে ধরে এনে এক সারিতে দাঁড় করিয়ে ব্রাশফায়ারের মাধ্যমে নর্মমভারে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484347,
+          "archiveUrl": "https://songramernotebook.com/archives/484347",
+          "evidenceSnippetBn": "এ ছাড়া সদর হাসপাতালের উত্তর পূর্ব পাশ ও বেগমগঞ্জের গোপাল্পুরে রয়েছে বধ্যভূমি।"
+        }
+      ]
+    },
+    "noakhali-ramhari-taluk-killing-field": {
+      "summaryBn": "সুধারাম থানার ৮ নম্বর কালাতরাপ ইউনিয়নের রামহরি তালুকে রাজাকার বাহিনী এলাকার কয়েকজনকে ধরে এনে নির্যাতনের পর হত্যা করে। নিহতদের মধ্যে চারজন একই বাড়ির—শহীদ মমিন উল্লাহর বাড়ি, যা মুক্তিযোদ্ধাদের একটি ছোট আশ্রয়স্থল ছিল; এলাকার আরও দুজন নিহত হন।",
+      "summaryEn": "At Ramhari Taluk in No. 8 Kalatarap union of Sudharam thana, Razakars seized several local people, tortured and then killed them. Four of the victims belonged to the household of Momin Ullah, which had served as a small shelter for freedom fighters; two other local men were also killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন (নামসহ তালিকাভুক্ত)",
+        "displayEn": "6 (named in the district list)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "মমিন উল্লাহ",
+        "নূরুদ্দিন",
+        "সাহাব উদ্দিন",
+        "সফি উল্লাহ",
+        "হেনজু মিয়া",
+        "জুল হক"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489051,
+          "archiveUrl": "https://songramernotebook.com/archives/489051",
+          "evidenceSnippetBn": "এখানে রাজাকার বাহিনীঃ এলাকার কিছু লোককে ধরে এনে নির্যাতন করে এবং পরবর্তী সময় হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489051,
+          "archiveUrl": "https://songramernotebook.com/archives/489051",
+          "evidenceSnippetBn": "এবং সবাই শহীদ মমিন উল্লাহ সাহেবের বাড়ির। ঐ বাড়িটি মুক্তিযোদ্ধাদের ছোটোখাটো  আশ্রয়স্থল ছিল।"
+        }
+      ]
+    },
+    "noakhali-sonaimuri-railway-killing-field": {
+      "summaryBn": "১৯৭১ সালের মে মাসের শেষ দিকে পাকিস্তানি বাহিনী সোনাইমুড়ি আক্রমণ করে বহু মানুষকে হত্যা করে। সোনাইমুড়ি বাজারের অগ্রণী ব্যাংক ও সোনাইমুড়ি হাইস্কুলে তাদের ক্যাম্প ছিল, আর রেল স্টেশনের উত্তর মাথায় পানির ট্যাংকের কলঘরের পশ্চিম পাশ ছিল তাদের জল্লাদখানা, যেখানে সব হত্যাকাণ্ড চলত। জেলার তালিকায় সোনাইমুড়ি, অলোকপাড়া, নওতোলা ও কাড়াপাড় গ্রামের ২৫ জনেরও বেশি শহীদের নাম রয়েছে।",
+      "summaryEn": "In late May 1971 the Pakistan Army attacked Sonaimuri and killed many people. The army camped in the Agrani Bank inside Sonaimuri bazar and at Sonaimuri High School, and used the ground west of the water-tank pump house at the north end of the railway station as its execution site. The district list names more than 25 martyrs from Sonaimuri, Alokpara, Naotola and Karapar villages.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১ (শেষ দিক) থেকে",
+        "displayEn": "From late May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেকে; জেলা তালিকায় ২৫ জনের বেশি নাম",
+        "displayEn": "Many; over 25 named in the district list",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "নির্মলা সুন্দরী চ্যাটার্জি",
+        "তপন কুমার চ্যাটার্জি",
+        "হরি বল্লভ চ্যাটার্জি",
+        "সুগেন্দ্র কুমার চক্রবর্তী",
+        "মরণ চন্দ্র সাহা",
+        "অমিয় চক্রবর্তী",
+        "সুজন চন্দ্র সাহা",
+        "লনি মিয়া",
+        "নূরুল ইসলাম",
+        "বোবা (মোহন খান)",
+        "ছেলু মিয়া",
+        "মুজিবুল হক (মজু মিয়া)",
+        "সুধাংশু রঞ্জন সাহা",
+        "রাইমোহন সাহা",
+        "আবদুল গোফরান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489051,
+          "archiveUrl": "https://songramernotebook.com/archives/489051",
+          "evidenceSnippetBn": "সোনাইমুড়ি বাজারের ভেতর অগ্রণী ব্যাংকে ছিল। পাকিস্তানি সেনাদের ক্যাম্প । ২য় ক্যাম্প ছিল সোনাইমুড়ি হাইস্কুলে। সোনাইমুড়ি রেল স্টেশনের উত্তর মাথার পানির ট্যাংকের কলঘরের পশ্চিম পাশে ছিল পাকিস্তানি সেনাদের জল্লাদ খানা। সেখানেই সব হত্যাকান্ড চলতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371518,
+          "archiveUrl": "https://songramernotebook.com/archives/371518",
+          "evidenceSnippetBn": "একাত্তরে মে মাসের শেষের দিকে পাক হানাদার বাহিনী সোনাইমুড়ি আক্রমণ করে এবং অনেককে হত্যা করে। তার মধ্যে একজনের নাম ছিল মজ্জু মিয়া।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371518,
+          "archiveUrl": "https://songramernotebook.com/archives/371518",
+          "evidenceSnippetBn": "একাত্তরে মে মাসের শেষের দিকে পাক হানাদার বাহিনী সোনাইমুড়ি আক্রমণ করে এবং অনেককে হত্যা করে। তার মধ্যে একজনের নাম ছিল মজ্জু মিয়া।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371518,
+          "archiveUrl": "https://songramernotebook.com/archives/371518",
+          "evidenceSnippetBn": "একাত্তরে মে মাসের শেষের দিকে পাক হানাদার বাহিনী সোনাইমুড়ি আক্রমণ করে এবং অনেককে হত্যা করে। তার মধ্যে একজনের নাম ছিল মজ্জু মিয়া।"
+        },
+        {
+          "sourceId": "nasreen-muktijuddhe-noakhali",
+          "entryAuthorBn": null,
+          "page": "১১৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371518,
+          "archiveUrl": "https://songramernotebook.com/archives/371518",
+          "evidenceSnippetBn": "একাত্তরে মে মাসের শেষের দিকে পাক হানাদার বাহিনী সোনাইমুড়ি আক্রমণ করে এবং অনেককে হত্যা করে। তার মধ্যে একজনের নাম ছিল মজ্জু মিয়া।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484347,
+          "archiveUrl": "https://songramernotebook.com/archives/484347",
+          "evidenceSnippetBn": "তাছাড়া পাকবাহিনী আবিরপাড়া, রশিদপুর,কাড়ারপার,নাওতোলা, সোনাইমুড়ী, বাট্টা প্রভৃতি গ্রামে হামলা চালিয়ে ১২৬ জনকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "noakhali-battagram-killing-field": {
+      "summaryBn": "বেগমগঞ্জ থানার (১৯৭১) বাট্টাগ্রামতে একটি বধ্যভূমি রয়েছে বলে মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে উল্লেখ আছে। মুক্তিযুদ্ধ কোষের একটি ভুক্তি অনুযায়ী পাকবাহিনী আবিরপাড়া, রশিদপুর, কাড়ারপার, নাওতোলা, সোনাইমুড়ী ও বাট্টা প্রভৃতি গ্রামে হামলা চালিয়ে মোট ১২৬ জনকে হত্যা করে।",
+      "summaryEn": "Liberation War Museum records list a killing site at Battagram in Begumganj (1971 thana). A Muktijuddho Kosh entry states that Pakistani troops raided Abirpara, Rashidpur, Karapar, Naotola, Sonaimuri, Batta and other villages, killing 126 people in all.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (কয়েকটি গ্রাম মিলিয়ে ১২৬ জন)",
+        "displayEn": "Unknown (126 across several villages combined)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "126 (combined)",
+            "note": "Total for raids on Abirpara, Rashidpur, Karapar, Naotola, Sonaimuri, Batta and other villages"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371519,
+          "archiveUrl": "https://songramernotebook.com/archives/371519",
+          "evidenceSnippetBn": "বেগমগঞ্জের বাট্টাগ্রামে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371519,
+          "archiveUrl": "https://songramernotebook.com/archives/371519",
+          "evidenceSnippetBn": "বেগমগঞ্জের বাট্টাগ্রামে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371519,
+          "archiveUrl": "https://songramernotebook.com/archives/371519",
+          "evidenceSnippetBn": "বেগমগঞ্জের বাট্টাগ্রামে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484347,
+          "archiveUrl": "https://songramernotebook.com/archives/484347",
+          "evidenceSnippetBn": "তাছাড়া পাকবাহিনী আবিরপাড়া, রশিদপুর,কাড়ারপার,নাওতোলা, সোনাইমুড়ী, বাট্টা প্রভৃতি গ্রামে হামলা চালিয়ে ১২৬ জনকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "noakhali-naotola-killing-field": {
+      "summaryBn": "বেগমগঞ্জ থানার (১৯৭১) নাওতোলাতে একটি বধ্যভূমি রয়েছে বলে মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে উল্লেখ আছে। জেলার তালিকায় নওতোলা গ্রামের কয়েকজন বাসিন্দাকে সোনাইমুড়ির শহীদদের মধ্যে দেখানো হয়েছে। মুক্তিযুদ্ধ কোষের একটি ভুক্তি অনুযায়ী পাকবাহিনী আবিরপাড়া, রশিদপুর, কাড়ারপার, নাওতোলা, সোনাইমুড়ী ও বাট্টা প্রভৃতি গ্রামে হামলা চালিয়ে মোট ১২৬ জনকে হত্যা করে।",
+      "summaryEn": "Liberation War Museum records list a killing site at Naotola in Begumganj (1971 thana). The district list also names Naotola villagers among those killed at Sonaimuri. A Muktijuddho Kosh entry states that Pakistani troops raided Abirpara, Rashidpur, Karapar, Naotola, Sonaimuri, Batta and other villages, killing 126 people in all.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (কয়েকটি গ্রাম মিলিয়ে ১২৬ জন)",
+        "displayEn": "Unknown (126 across several villages combined)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "126 (combined)",
+            "note": "Total for raids on Abirpara, Rashidpur, Karapar, Naotola, Sonaimuri, Batta and other villages"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371516,
+          "archiveUrl": "https://songramernotebook.com/archives/371516",
+          "evidenceSnippetBn": "বেগমগঞ্জের নাওতোলাতে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371516,
+          "archiveUrl": "https://songramernotebook.com/archives/371516",
+          "evidenceSnippetBn": "বেগমগঞ্জের নাওতোলাতে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371516,
+          "archiveUrl": "https://songramernotebook.com/archives/371516",
+          "evidenceSnippetBn": "বেগমগঞ্জের নাওতোলাতে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484347,
+          "archiveUrl": "https://songramernotebook.com/archives/484347",
+          "evidenceSnippetBn": "তাছাড়া পাকবাহিনী আবিরপাড়া, রশিদপুর,কাড়ারপার,নাওতোলা, সোনাইমুড়ী, বাট্টা প্রভৃতি গ্রামে হামলা চালিয়ে ১২৬ জনকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "noakhali-rashidpur-killing-field": {
+      "summaryBn": "বেগমগঞ্জ থানার (১৯৭১) রশীদপুর গ্রামতে একটি বধ্যভূমি রয়েছে বলে মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে উল্লেখ আছে। মুক্তিযুদ্ধ কোষের একটি ভুক্তি অনুযায়ী পাকবাহিনী আবিরপাড়া, রশিদপুর, কাড়ারপার, নাওতোলা, সোনাইমুড়ী ও বাট্টা প্রভৃতি গ্রামে হামলা চালিয়ে মোট ১২৬ জনকে হত্যা করে।",
+      "summaryEn": "Liberation War Museum records list a killing site at Rashidpur village in Begumganj (1971 thana). A Muktijuddho Kosh entry states that Pakistani troops raided Abirpara, Rashidpur, Karapar, Naotola, Sonaimuri, Batta and other villages, killing 126 people in all.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (কয়েকটি গ্রাম মিলিয়ে ১২৬ জন)",
+        "displayEn": "Unknown (126 across several villages combined)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "126 (combined)",
+            "note": "Total for raids on Abirpara, Rashidpur, Karapar, Naotola, Sonaimuri, Batta and other villages"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371514,
+          "archiveUrl": "https://songramernotebook.com/archives/371514",
+          "evidenceSnippetBn": "বেগমগঞ্জের রশীদপুর গ্রামে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371514,
+          "archiveUrl": "https://songramernotebook.com/archives/371514",
+          "evidenceSnippetBn": "বেগমগঞ্জের রশীদপুর গ্রামে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371514,
+          "archiveUrl": "https://songramernotebook.com/archives/371514",
+          "evidenceSnippetBn": "বেগমগঞ্জের রশীদপুর গ্রামে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484347,
+          "archiveUrl": "https://songramernotebook.com/archives/484347",
+          "evidenceSnippetBn": "তাছাড়া পাকবাহিনী আবিরপাড়া, রশিদপুর,কাড়ারপার,নাওতোলা, সোনাইমুড়ী, বাট্টা প্রভৃতি গ্রামে হামলা চালিয়ে ১২৬ জনকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "noakhali-abirpara-killing-field": {
+      "summaryBn": "বেগমগঞ্জ থানার (১৯৭১) আবীর পাড়াতে একটি বধ্যভূমি রয়েছে বলে মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে উল্লেখ আছে। সেখানে পাকবাহিনী বহু লোককে হত্যা করে। মুক্তিযুদ্ধ কোষের একটি ভুক্তি অনুযায়ী পাকবাহিনী আবিরপাড়া, রশিদপুর, কাড়ারপার, নাওতোলা, সোনাইমুড়ী ও বাট্টা প্রভৃতি গ্রামে হামলা চালিয়ে মোট ১২৬ জনকে হত্যা করে।",
+      "summaryEn": "Liberation War Museum records list a killing site at Abirpara in Begumganj (1971 thana). Pakistani troops killed many people there. A Muktijuddho Kosh entry states that Pakistani troops raided Abirpara, Rashidpur, Karapar, Naotola, Sonaimuri, Batta and other villages, killing 126 people in all.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু লোক (কয়েকটি গ্রাম মিলিয়ে ১২৬ জন)",
+        "displayEn": "Many (126 across several villages combined)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "126 (combined)",
+            "note": "Total for raids on Abirpara, Rashidpur, Karapar, Naotola, Sonaimuri, Batta and other villages"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371512,
+          "archiveUrl": "https://songramernotebook.com/archives/371512",
+          "evidenceSnippetBn": "বেগমগঞ্জের আবীর পাড়ায় পাকবাহিনী বহু লোককে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371512,
+          "archiveUrl": "https://songramernotebook.com/archives/371512",
+          "evidenceSnippetBn": "বেগমগঞ্জের আবীর পাড়ায় পাকবাহিনী বহু লোককে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371512,
+          "archiveUrl": "https://songramernotebook.com/archives/371512",
+          "evidenceSnippetBn": "বেগমগঞ্জের আবীর পাড়ায় পাকবাহিনী বহু লোককে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484347,
+          "archiveUrl": "https://songramernotebook.com/archives/484347",
+          "evidenceSnippetBn": "তাছাড়া পাকবাহিনী আবিরপাড়া, রশিদপুর,কাড়ারপার,নাওতোলা, সোনাইমুড়ী, বাট্টা প্রভৃতি গ্রামে হামলা চালিয়ে ১২৬ জনকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "noakhali-sadar-hospital-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ কোষে সদর হাসপাতালের উত্তর-পূর্ব পাশে একটি বধ্যভূমির উল্লেখ আছে, বেগমগঞ্জের গোপালপুর থেকে আলাদাভাবে; মুক্তিযুদ্ধ জাদুঘরের একটি সংকলনে একই তথ্য আছে, তবে সেখানে হাসপাতালটিকে বেগমগঞ্জের বলা হয়েছে। সূত্রগুলোতে তারিখ, নিহতের সংখ্যা বা আর কোনো বিবরণ নেই।",
+      "summaryEn": "The Muktijuddho Kosh lists a killing site on the north-east side of the Sadar Hospital, separately from Gopalpur in Begumganj; a Liberation War Museum record repeats it but describes the hospital as being in Begumganj. The sources give no date, death toll or further detail.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371511,
+          "archiveUrl": "https://songramernotebook.com/archives/371511",
+          "evidenceSnippetBn": "বেগমগঞ্জের সদর হাসপাতালের উত্তর-পূর্ব পার্শ্বে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371511,
+          "archiveUrl": "https://songramernotebook.com/archives/371511",
+          "evidenceSnippetBn": "বেগমগঞ্জের সদর হাসপাতালের উত্তর-পূর্ব পার্শ্বে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371511,
+          "archiveUrl": "https://songramernotebook.com/archives/371511",
+          "evidenceSnippetBn": "বেগমগঞ্জের সদর হাসপাতালের উত্তর-পূর্ব পার্শ্বে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484347,
+          "archiveUrl": "https://songramernotebook.com/archives/484347",
+          "evidenceSnippetBn": "এ ছাড়া সদর হাসপাতালের উত্তর পূর্ব পাশ ও বেগমগঞ্জের গোপাল্পুরে রয়েছে বধ্যভূমি।"
+        }
+      ]
+    },
+    "noakhali-najerpur-chowrasta-mass-grave": {
+      "summaryBn": "চৌমুহনীর কালোপুল হত্যাযজ্ঞের বিবরণে মুক্তিযুদ্ধ কোষ উল্লেখ করে যে নাজেরপুর চৌরাস্তার গণকবরেও অসংখ্য মুক্তিকামী বাঙালিকে সমাহিত করা হয়েছে। সূত্রে স্থানটির আর কোনো বিবরণ নেই।",
+      "summaryEn": "In its account of the Kalopul killings at Chowmuhani, the Muktijuddho Kosh notes that countless freedom-seeking Bengalis also lie in a mass grave at Najerpur Chowrasta. The source gives no further detail about the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "জোবাইদা নাসরীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484346,
+          "archiveUrl": "https://songramernotebook.com/archives/484346",
+          "evidenceSnippetBn": "নাজেরপুর চৌরাস্তার গণকবরেও ঠাঁই পেয়েছে অসংখ্য মুক্তিকামী বাংগালি।"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,955 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.007.005",
+    "district": "Nilphamari",
+    "districtBn": "নীলফামারী",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "nilphamari-saidpur-cantonment": {
+      "summaryBn": "১৯৭১ সালে নীলফামারী মহকুমার থানা শহর সৈয়দপুরের সেনানিবাস থেকে পাকিস্তানি সেনারা রংপুর ও দিনাজপুরের বিস্তীর্ণ এলাকা নিয়ন্ত্রণ করত। পাকসেনা ও তাদের সহযোগী স্থানীয় অবাঙালি বিহারিরা যুদ্ধের নয় মাসে পুরো সৈয়দপুরকে বধ্যভূমিতে পরিণত করে। যুদ্ধ শুরুর আগেই ২৪ মার্চ বহু রাজনৈতিক নেতা-কর্মী ও বিশিষ্টজনকে সেনানিবাসে ধরে এনে হত্যা করা হয়; ২৫ মার্চ রাতে তৎকালীন এমপিএ ডা. জিকরুল হকসহ কয়েকজনকেও এখানে আটক করা হয়, যাঁদের পরে রংপুরের বালাখানায় হত্যা করা হয়।",
+      "summaryEn": "In 1971 the cantonment at Saidpur, then a thana town of Nilphamari subdivision, was the base from which Pakistani troops controlled large parts of Rangpur and Dinajpur. With local non-Bengali (Bihari) collaborators they turned the whole of Saidpur into a killing ground over the nine months. Even before the war began, on 24 March, many political leaders, activists and prominent citizens were taken to the cantonment and killed; on the night of 25 March MPA Dr. Zikrul Haque and others were also detained here and later killed at Balakhana in Rangpur.",
+      "date": {
+        "iso": "1971-03-24",
+        "displayBn": "২৪ মার্চ ১৯৭১ থেকে মুক্তিযুদ্ধের নয় মাস",
+        "displayEn": "From 24 March 1971 through the nine months of the war"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু রাজনৈতিক নেতা-কর্মী ও বিশিষ্ট ব্যক্তি (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Many political leaders, activists and prominent citizens (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many political leaders, activists and prominent people killed from 24 March",
+            "note": "Entry by Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485766,
+          "archiveUrl": "https://songramernotebook.com/archives/485766",
+          "evidenceSnippetBn": "১৯৭১ সালে সৈয়দপুর ছিল নীলফামারী মহকুমার একটি থানা শহর। এখানকার সেনানিবাস থেকে মুক্তিযুদ্ধের সময় পাকিসেনারা রংপুর ও দিনাজপুরের বিস্তীর্ণ এলাকা নিয়ন্ত্রণ করত। পাক আর্মি ও তাদের সহযোগী স্থানীয় অবাঙালি বিহারিরা যুদ্ধের নয় মাসে এই সেনানিবাসসহ সমগ্র সৈয়দপুরকেই বধ্যভূমিতে পরিণত করে। এমনকি যুদ্ধ শুরু হবার আগেই, ২৪ মার্চ বহু রাজনৈতিক নেতা-কর্মী ও বিশিষ্ট ব্যক্তিকে সেনানিবাসে ধরে নিয়ে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371420,
+          "archiveUrl": "https://songramernotebook.com/archives/371420",
+          "evidenceSnippetBn": "২৫ মার্চ রাতে তৎকালীন এমপিএ ডা. জিকরুল হক, ডা. সামশুল হক, ডা. বদিউজ্জামান, ডা. স্বাধীনতাকামী মানুষকে ধরে নিয়ে যাওয়া হয় সৈয়দপুর ক্যান্টনমেন্টে।"
+        }
+      ]
+    },
+    "nilphamari-golahat-killing-field": {
+      "summaryBn": "সৈয়দপুর রেল স্টেশনের অদূরে গোলাহাট একাত্তরের অন্যতম প্রধান বধ্যভূমি। ৭ এপ্রিল সৈয়দপুরের মাড়োয়ারি ব্যবসায়ীসহ বহু মানুষকে বাড়ি থেকে সেনানিবাসে নিয়ে দুই মাসেরও বেশি আটকে রেখে নির্যাতন করা হয়। ১৩ জুন ভারতে পাঠানোর কথা বলে তাঁদের ট্রেনে তুলে স্টেশনের প্রায় দুই মাইল উত্তরে গোলাহাটের কালভার্টের কাছে থামিয়ে পাকসেনা ও স্থানীয় বিহারিরা গুলি ও তলোয়ার দিয়ে হত্যা করে। ২০১১ সালের ১৬ ডিসেম্বর স্থানীয়রা কলাগাছ দিয়ে অস্থায়ী শহীদ মিনার বানিয়ে শ্রদ্ধা জানান।",
+      "summaryEn": "Golahat, near Saidpur railway station, is one of the principal killing fields of 1971. On 7 April many people, including Saidpur's Marwari traders, were taken from their homes to the cantonment and held and tortured for over two months. On 13 June they were put on a train on the pretext of being sent to India; the train was stopped at a culvert near Golahat about two miles north of the station, where Pakistani troops and local Biharis killed them with machine guns and swords. On 16 December 2011 local residents raised a makeshift Shaheed Minar of banana stems there.",
+      "date": {
+        "iso": "1971-06-13",
+        "displayBn": "১৩ জুন ১৯৭১ (৭ এপ্রিল থেকে সেনানিবাসে আটক)",
+        "displayEn": "13 June 1971 (victims held in the cantonment from 7 April)"
+      },
+      "casualties": {
+        "min": 337,
+        "max": 450,
+        "displayBn": "৩৩৭ জন (এক বিবরণ) থেকে প্রায় ৪৫০ জন মাড়োয়ারি নারী-পুরুষ-শিশু",
+        "displayEn": "337 (one account) to about 450 Marwari men, women and children",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "About 450 Marwari men, women and children",
+            "note": "Entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "337 people (incl. named Agarwala traders) taken to the cantonment on 7 April and killed on 13 June",
+            "note": "Liberation War Museum compilation; figure not attributed to a specific cited work"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "রামেশ্বর লাল আগরওয়ালা",
+        "মুরলিধর আগরওয়ালা",
+        "দুর্গাপ্রসাদ আগরওয়ালা",
+        "বিমল আগরওয়ালা",
+        "তিলক কেডিয়া"
+      ],
+      "memorialStatus": "No permanent memorial reported; on 16 December 2011 local residents built a makeshift Shaheed Minar of banana stems at Golahat.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484494,
+          "archiveUrl": "https://songramernotebook.com/archives/484494",
+          "evidenceSnippetBn": "সৈয়দপুর রেল স্টেশনের অদূরে অবস্থিত গোলাহাট নামক স্থানটি ‘৭১-এর অন্যতম প্রধান একটি বধ্যভূমি। ১৩ জুন এখানে সংঘটিত হয় বীভৎসতম গণহত্যা। ঐ দিন সৈয়দপুর বসবাসরত মাড়োয়ারী সম্প্রদায়ের প্রায় ৪৫০ জন নরনারী ও শিশুকে ভারতে পৌঁছে দেয়ার নাম করে পাকিস্তানি আর্মি ও তাদের সহযোগী স্থানীয় বিহারিরা সৈয়দপুর স্টেশনে জড়ো করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1998-12-18",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371436,
+          "archiveUrl": "https://songramernotebook.com/archives/371436",
+          "evidenceSnippetBn": "অপরদিকে সৈয়দপুর শহরের বিশিষ্ট ব্যবসায়ী রামেশ্বর লাল আগরওয়ালা, মুরলিধর আগরওয়ালা, দুর্গাপ্রসাদ আগরওয়ালা, বিমল আগরওয়ালা, তিলক কেডিয়াসহ ৩৩৭ জনকে ৭ এপ্রিল তাঁদের বাড়ি থেকে সৈয়দপুর ক্যান্টনমেন্টে ধরে নিয়ে যাওয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371436,
+          "archiveUrl": "https://songramernotebook.com/archives/371436",
+          "evidenceSnippetBn": "অবশেষে ১৩ জুন বিকেলে সেনানিবাস থেকে বের করে নিয়ে আসা হয় সৈয়দপুর রেলওয়ে স্টেশনে। ভারতে পাঠিয়ে দেওয়ার কথা বলে ট্রেনে তুলে মাত্র দুই কিলোমিটার দূরে গোলারহাটে ট্রেন থামিয়ে তাঁদেরকে নামানো হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371436,
+          "archiveUrl": "https://songramernotebook.com/archives/371436",
+          "evidenceSnippetBn": "এ সব নিরীহ মানুষকে গুলি করে ও তরবারি দিয়ে কুপিয়ে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৭৯, ৮০, ৫১০-৫১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371436,
+          "archiveUrl": "https://songramernotebook.com/archives/371436",
+          "evidenceSnippetBn": "অন্যসূত্রে বলা হয়েছে, সৈয়দপুর রেল স্টেশনের অদূরে গোলাহাটে ১৩ জুন সৈয়দপুর বসবাসরত মাড়োয়াড়ী সম্প্রদায়ের প্রায় সাড়ে চারশত মানুষকে ভারতে পৌছে দেয়ার নাম করে পাকবাহিনী ও তাঁদের সহযোগী স্থানীয় বিহারিরা সৈয়দপুর রেল স্টেশনে জড়ো করে এবং ট্রেনে করে তাঁদের দুই মাইল উত্তরে গোলাহাটের কাছে নিয়ে যায়। এরপর সেখানকার কালভার্টের ওপর ট্রেনটি থামিয়ে তাঁদের নির্মমভাবে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "গোলাহাট গণহত্যা ও বধ্যভূমি\nসৈয়দপুর\nসৈয়দপুর, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-saidpur-technical-school-killing-field": {
+      "summaryBn": "পাকিস্তানি সেনা ও তাদের বিহারি সহযোগীরা সৈয়দপুর টেকনিক্যাল স্কুলকে হত্যা ও নারী নির্যাতন কেন্দ্রে পরিণত করে। ১ এপ্রিল মেজর গুল, মেজর জাভেদ বখতিয়ার ও কর্নেল শফিসহ কয়েকজন সেনা কর্মকর্তা প্রকৌশলী ফজলুর রহমান, তাঁর ভাই রফিকুল ইসলাম, ভাগনে আনোয়ার হোসেন ও রুহুল আমিনকে বাড়ি থেকে ধরে এনে এখানে হত্যা করে। ফজলুর রহমানের স্ত্রীসহ অন্তত ৬০০-৭০০ নারীকে এই স্কুলে আটকে রেখে দিনের পর দিন নির্যাতন করা হয়।",
+      "summaryEn": "Pakistani troops and their Bihari collaborators turned Saidpur Technical School into a centre of killing and of violence against women. On 1 April a group of officers including Major Gul, Major Javed Bakhtiar and Colonel Shafi had engineer Fazlur Rahman, his brother Rafiqul Islam, his nephew Anwar Hossain and Ruhul Amin seized from their homes and killed here. At least 600–700 women, among them Fazlur Rahman's wife, were confined in the school and abused for days on end.",
+      "date": {
+        "iso": "1971-04-01",
+        "displayBn": "১ এপ্রিল ১৯৭১",
+        "displayEn": "1 April 1971"
+      },
+      "casualties": {
+        "min": 4,
+        "max": null,
+        "displayBn": "অন্তত ৪ জন নিহত (নাম জানা); অন্তত ৬০০-৭০০ নারী আটক ও নির্যাতিত",
+        "displayEn": "At least 4 killed (named); at least 600–700 women detained and abused",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "4 named men killed; at least 600–700 women detained",
+            "note": "Entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol4",
+            "estimate": "4 named men killed; at least 600–700 women detained",
+            "note": "Via Liberation War Museum compilation, p. 222"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators",
+        "Pakistan Army officers Major Gul, Major Javed Bakhtiar and Colonel Shafi"
+      ],
+      "namedMartyrs": [
+        "ফজলুর রহমান",
+        "রফিকুল ইসলাম",
+        "আনোয়ার হোসেন",
+        "রুহুল আমিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485767,
+          "archiveUrl": "https://songramernotebook.com/archives/485767",
+          "evidenceSnippetBn": "পাকিস্তানি আর্মি ও তাদের সহযোগীরা এই স্কুলটিকে হত্যা ও নারী নির্যাতন কেন্দ্রে পরিণত করে। ১ এপ্রিল মেজর গুল, মেজর জাভেদ বখতিয়ার, কর্নেল শফিসহ কয়েকজন পাক আর্মি বাড়ি থেকে ধরে এনে প্রকৌশলী ফজলুর রহমান, তাঁর ভাই মেডিক্যাল প্রথম বর্ষের ছাত্র রফিকুল ইসলাম, এসএসসি পরীক্ষার্থী ভাগিনেয় আনোয়ার হোসেন এবং রুহুল আমিনকে এখানে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371422,
+          "archiveUrl": "https://songramernotebook.com/archives/371422",
+          "evidenceSnippetBn": "পাক বাহিনী ও তাঁদের বিহারি দোসররা সৈয়দপুরে টেকনিক্যাল স্কুলটিকে হত্যা ও নারী নির্যাতন কেন্দ্রে পরিণত করেছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371422,
+          "archiveUrl": "https://songramernotebook.com/archives/371422",
+          "evidenceSnippetBn": "প্রকৌশলী ফজলুর রহমানের স্ত্রীসহ আরও অন্তত ৬/৭শ’ নারীকে বিহারিদের প্রত্যক্ষ সহযোগিতায় পাক হায়েনারা ধরে এনে এই স্কুলে আটকে রাখে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "সৈয়দপুর টেকনিক্যাল স্কুল বধ্যভূমি\nসৈয়দপুর\nসৈয়দপুর, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-palpara-shmashan-ghat-killing-field": {
+      "summaryBn": "হিন্দু অধ্যুষিত পালপাড়ায় একাত্তরে পাকিস্তানি বাহিনী ব্যাপক গণহত্যা চালায়। নিহতদের লাশ পালপাড়া শ্মশানঘাটে ও কাছের চিকলী ব্রিজের পাশে ফেলে রাখা হতো; কাউকেই ধর্মীয় রীতিতে সৎকার বা দাফন করা হয়নি এবং কিছু লাশ পানিতে ভেসে যায়। সব শহীদের নাম উদ্ধার করা যায়নি; জানা নামগুলোর মধ্যে সোনারায়, পলাশবাড়ী, হাজীপাড়া, সংগলসী ও উকিলপাড়ার বাসিন্দারা রয়েছেন।",
+      "summaryEn": "Pakistani forces carried out large-scale killings in the Hindu-majority neighbourhood of Palpara in 1971. The bodies of those killed were dumped at the Palpara cremation ghat and near the nearby Chikli bridge; none received religious rites, and some were carried away by the water. Not all the victims' names have been recovered; the known names include residents of Sonaray, Palashbari, Hajipara, Sangalshi and Ukilpara.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সঠিক সংখ্যা অজ্ঞাত; ১৪ জনের নাম জানা)",
+        "displayEn": "Countless (exact number unknown; 14 named)",
+        "perSource": [
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "Countless Hindu and Muslim victims; partial list of 14 names",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "করুণাকান্ত রায়",
+        "যতীন দাস",
+        "ভূপেন্দ্রনাথ দাস",
+        "স্বদেশ কুসুম রায়",
+        "খর্গ নারায়ণ",
+        "মণি নারায়ণ",
+        "ভাদু",
+        "ঝড়িয়া দাস",
+        "ঠাকুর দাস",
+        "মনভোলা",
+        "জমি বেওয়া",
+        "কল্পনা বেগম",
+        "আছিমন",
+        "টুনু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488505,
+          "archiveUrl": "https://songramernotebook.com/archives/488505",
+          "evidenceSnippetBn": "এই পাড়াটি হিন্দু অধ্যুষিত। এখানে একাত্তরে ব্যাপক গণহত্যা করে পাকিস্তানি বাহিনী। যাদের হত্যা করা হতো তাদেরকে পাশে চিকলী ব্রিজের কাছে ও পালপাড়া শ্মশানঘাটে ফেলে আসত। তাঁদের কাউকেই ধর্মমতে সমাহিত করা হয়নি।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "পালপাড়া শ্মশানঘাট বধ্যভূমি\nসৈয়দপুর\nসৈয়দপুর, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-chikli-bridge-killing-field": {
+      "summaryBn": "এসএম আব্রাহামের বিবরণ অনুযায়ী, পালপাড়ায় পাকিস্তানি বাহিনীর হাতে নিহতদের লাশ কাছের চিকলী ব্রিজের পাশে ও পালপাড়া শ্মশানঘাটে ফেলে রাখা হতো। এই দুই বধ্যভূমিতে অসংখ্য হিন্দু ও মুসলমানের লাশ একসঙ্গে মিশে যায়; জেলার তালিকায় চিকলী ব্রিজ বধ্যভূমিকে সৈয়দপুরের অধীনে দেখানো হয়েছে।",
+      "summaryEn": "According to S. M. Abraham, the bodies of people killed by Pakistani forces at Palpara were dumped near the nearby Chikli bridge and at the Palpara cremation ghat, where the remains of countless Hindus and Muslims lay mingled together. His district list records the Chikli Bridge killing field under Saidpur.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সঠিক সংখ্যা অজ্ঞাত)",
+        "displayEn": "Countless (exact number unknown)",
+        "perSource": [
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "Countless (shared with Palpara cremation ghat)",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488505,
+          "archiveUrl": "https://songramernotebook.com/archives/488505",
+          "evidenceSnippetBn": "যাদের হত্যা করা হতো তাদেরকে পাশে চিকলী ব্রিজের কাছে ও পালপাড়া শ্মশানঘাটে ফেলে আসত। তাঁদের কাউকেই ধর্মমতে সমাহিত করা হয়নি। ওই বধ্যভূমিতে দু’টিতে অসংখ্য হিন্দু-মুসলিমের লাশ একত্রে মিশে গিয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "চিকলী ব্রিজ বধ্যভূমি\nসৈয়দপুর\nসৈয়দপুর, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-govt-college-killing-field": {
+      "summaryBn": "নীলফামারী সরকারি কলেজে ছিল এলাকার সবচেয়ে বড় পাকিস্তানি সেনা ক্যাম্প এবং সদর থানার সবচেয়ে বড় বধ্যভূমি ও গণকবর; ২৩ মার্চ থেকে ১৪ ডিসেম্বর পর্যন্ত এখানে হত্যাকাণ্ড চলে। বিভিন্ন এলাকা থেকে ধরে আনা মানুষকে নির্যাতনের পর হত্যা করে কলেজের নানা স্থানে পুঁতে রাখা বা পাশের খালে ফেলা হতো; ম্যানেজমেন্ট বিভাগের সেমিনার কক্ষের পেছনের ইঁদারায় দুই শতাধিক লাশ ফেলা হয় এবং ছাত্রাবাস ও কলেজ স্টেশনের পাশের বালুচরে শত শত মানুষকে পুঁতে রাখা হয়। শান্তি কমিটির নেতার সহায়তায় ছাত্রলীগ নেতা মো. মাহফুজার রহমান (দুলু মিয়া) ও ব্যবসায়ী নরেশ চন্দ্র রায়সহ রাজনৈতিক কর্মীদের এখানে হত্যা করা হয়। স্থানটিতে একটি স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "Nilphamari Government College housed the largest Pakistani army camp in the area and became the largest killing field and mass grave of the Sadar thana, with killings from 23 March to 14 December. People seized from across the area were tortured and killed, and their bodies buried at several spots on campus or thrown into the canal behind the old mosque; more than two hundred bodies were dumped into the well behind the Management department's seminar room, and hundreds more were buried in the sandbank beside the hostel and College station. With the help of a Peace Committee leader, political activists including Chhatra League leader Md. Mahfuzar Rahman (Dulu Mia) and businessman Naresh Chandra Roy were killed here. A memorial has been built at the site.",
+      "date": {
+        "iso": "1971-03-23",
+        "displayBn": "২৩ মার্চ – ১৪ ডিসেম্বর ১৯৭১",
+        "displayEn": "23 March – 14 December 1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "দুই শতাধিক লাশ শুধু ইঁদারায়; বালুচরে আরও শত শত (সঠিক পরিসংখ্যান নেই)",
+        "displayEn": "Over 200 bodies in the well alone; hundreds more buried in the sandbank (no exact count)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Over 200 bodies in the well; hundreds buried in the sandbank",
+            "note": "Entry by Ahmed Sharif"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr",
+        "Al-Shams",
+        "Razakars",
+        "Peace Committee (leader Advocate Abdul Latif)"
+      ],
+      "namedMartyrs": [
+        "মো. মাহফুজার রহমান (দুলু মিয়া)",
+        "নরেশ চন্দ্র রায়"
+      ],
+      "memorialStatus": "A memorial (smritisoudho) has been built at the Nilphamari Government College killing field and mass grave.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "আহমেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500345,
+          "archiveUrl": "https://songramernotebook.com/archives/500345",
+          "evidenceSnippetBn": "নীলফামারী সরকারি কলেজ বধ্যভূমি ও গণকবর (নীলফামারী সদর) এ এলাকায় পাকবাহিনীর সবচেয়ে বড় ক্যাম্প। এ ক্যাম্প ছিল সদর থানার সবচেয়ে বড় বধ্যভূমি ও গণকবর। ২৩শে মার্চ থেকে শুরু করে ১৪ই ডিসেম্বর পর্যন্ত এ বধ্যভূমিতে হত্যাকাণ্ড সংঘটিত হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485767,
+          "archiveUrl": "https://songramernotebook.com/archives/485767",
+          "evidenceSnippetBn": "এছাড়া নীলফামারী কলেজে একটি বধ্যভূমি রয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "নীলফামারী কলেজ গণহত্যা\nনীলফামারী সদর\nনীলফামারী সদর, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-dakbungalow-killing-field": {
+      "summaryBn": "নীলফামারী শহরের চৌরঙ্গী ও পাঁচমাথা মোড়ের মাঝামাঝি ডাকবাংলোয় ২৩ মার্চ থেকে ১৪ ডিসেম্বর পর্যন্ত গণহত্যা চলে। জেলা সদরের দায়িত্বপ্রাপ্ত ক্যাপ্টেন আল্লারাক্ষা খানের আবাসস্থল ভকেশনাল ইনস্টিটিউট টর্চার সেল হিসেবে ব্যবহৃত হতো; সেখানে কয়েক দিন আটকে রেখে তথ্য আদায়ের পর বন্দিদের ডাকবাংলোয় এনে হত্যা করা হতো। কুন্দুপুকুর ইউনিয়নের সাবেক চেয়ারম্যান ঘীনা সাহাকে ধর্মান্তরিত হতে অস্বীকার করায় এপ্রিলের প্রথম সপ্তাহে এখানে গুলি করে হত্যা করা হয়; শান্তি কমিটির সভায় অনুপস্থিত থাকায় পলাশবাড়ি কলোনি হিন্দুপাড়ার কয়েকজনকেও এখানে হত্যা করা হয়। ঘীনা সাহার স্মরণে কাছেই একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "Killings took place at the dak bungalow between the Chowrangi and Panchmatha crossings in Nilphamari town from 23 March to 14 December. The Vocational Institute, residence of Captain Allarakha Khan who commanded the district headquarters, served as a torture cell where detainees were held for days and interrogated before being brought to the dak bungalow and killed. Ghina Saha, a former chairman of Kundupukur union, was shot here in the first week of April for refusing to convert, and several residents of the Palashbari colony Hindu neighbourhood were killed here for not attending a Peace Committee meeting. A memorial pillar to Ghina Saha stands nearby.",
+      "date": {
+        "iso": "1971-03-23",
+        "displayBn": "২৩ মার্চ – ১৪ ডিসেম্বর ১৯৭১ (ঘীনা সাহা: এপ্রিলের প্রথম সপ্তাহ)",
+        "displayEn": "23 March – 14 December 1971 (Ghina Saha: first week of April)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা উল্লেখ নেই; অন্তত ৫ জনের নাম জানা",
+        "displayEn": "Number not stated; at least 5 named",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Number not stated; 5 victims named",
+            "note": "Entry by Ahmed Sharif"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee",
+        "Local collaborators (Abdullah, Toyob Ali Khan, Advocate Abdul Latif)",
+        "Local non-Bengali (Bihari) collaborators (Kawsar Bihari, Majid Bihari)",
+        "Captain Allarakha Khan (Pakistan Army)"
+      ],
+      "namedMartyrs": [
+        "ঘীনা সাহা",
+        "খগেশ্বর বর্মণ",
+        "ঝড়িয়া বর্মণ",
+        "খর্গ নারায়ণ",
+        "সারদা কৈ"
+      ],
+      "memorialStatus": "A memorial pillar to Ghina Saha has been built beside the Kanial Khata road near the dak bungalow.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500347,
+          "archiveUrl": "https://songramernotebook.com/archives/500347",
+          "evidenceSnippetBn": "নীলফামারী ডাকবাংলো বধ্যভূমি (নীলফামারী সদর) নীলফামারী শহরের চৌরঙ্গী ও পাঁচমাথা মোড়ের মাঝামাঝি স্থানে অবস্থিত। ২৩শে মার্চ এ বধ্যভূমিতে গণহত্যা শুরু হয় এবং ১৪ই ডিসেম্বর পর্যন্ত তা অব্যাহত থাকে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "নীলফামারী ডাকবাঙলো গণহত্যা\nনীলফামারী সদর\nনীলফামারী সদর, নীলফামারী\n২৫\nভকেশনাল ইনস্টিটিউট গণহত্যা\nনীলফামারী সদর\nনীলফামারী সদর, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-darowani-textile-mills-mass-grave": {
+      "summaryBn": "নীলফামারী শহর থেকে সৈয়দপুরের পথে অবাঙালি অধ্যুষিত দারোয়ানী টেক্সটাইল মিলস এলাকায় ২৩ মার্চ থেকে ১৮ ডিসেম্বর পর্যন্ত হত্যাকাণ্ড চলে। পাকসেনা ও তাদের দোসররা নীলফামারী শহর ও আশপাশ থেকে বহু মানুষকে ধরে এনে এখানে হত্যা করে পুঁতে রাখে। ১২ এপ্রিল বিহারি কাওছারের নেতৃত্বে রাজাকাররা ব্রজনাথ ঘোষ ও তাঁর দুই ছেলে স্বপন ও তপনকে বাড়ি থেকে তুলে ডাকবাংলোর সেনা ক্যাম্পে নির্যাতনের পর এখানে হত্যা করে।",
+      "summaryEn": "At Darowani Textile Mills, in a non-Bengali-dominated area on the road from Nilphamari town to Saidpur, killings went on from 23 March to 18 December. Pakistani troops and their collaborators brought many people from Nilphamari town and its surroundings here, killed them and buried them. On 12 April Razakars led by the Bihari Kawsar abducted Brajanath Ghosh and his sons Swapan and Tapan, tortured them at the army camp in the dak bungalow and killed them here.",
+      "date": {
+        "iso": "1971-03-23",
+        "displayBn": "২৩ মার্চ – ১৮ ডিসেম্বর ১৯৭১ (ব্রজনাথ ঘোষ ও তাঁর পুত্রদের ১২ এপ্রিল তুলে নেওয়া হয়)",
+        "displayEn": "23 March – 18 December 1971 (Brajanath Ghosh and his sons abducted 12 April)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহুসংখ্যক (সঠিক সংখ্যা অজ্ঞাত; ৬ জনের নাম জানা)",
+        "displayEn": "Many (exact number unknown; 6 named)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "Many people from Nilphamari town and surroundings; 6 named",
+            "note": "Entry by Ahmed Sharif"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators (Kawsar Bihari, Majid Bihari)",
+        "Local collaborators (Abdullah, Toyob Ali Khan, Advocate Abdul Latif)"
+      ],
+      "namedMartyrs": [
+        "ব্রজনাথ ঘোষ (বোথা বাবু)",
+        "স্বপন ঘোষ",
+        "তপন ঘোষ",
+        "হেমন্ত ডাক্তার",
+        "বিশু",
+        "শম্ভু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499814,
+          "archiveUrl": "https://songramernotebook.com/archives/499814",
+          "evidenceSnippetBn": "দারোয়ানী টেক্সটাইল মিলস বধ্যভূমি ও গণকবর (নীলফামারী সদর) নীলফামারী জেলা শহর থেকে সৈয়দপুরের পথে অবস্থিত। এখানে পাকিস্তানের সমর্থক অবাঙালি গোষ্ঠীর প্রাধান্য ছিল। ২৩শে মার্চ থেকে ১৮ই ডিসেম্বর পর্যন্ত এ বধ্যভূমিতে হত্যাকাণ্ড সংঘটিত হয়। পাকসেনা ও তাদের দোসররা দারোয়ানী টেক্সটাইল মিলস গণকবরে নীলফামারী শহর ও আশপাশের বহুসংখ্যক মানুষ ধরে এনে হত্যা করে পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "দারোয়ানী মিল গণহত্যা ও গণকবর\nনীলফামারী সদর\nনীলফামারী সদর, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-chilahati-merchants-high-school-killing-field": {
+      "summaryBn": "সীমান্তবর্তী চিলাহাটি স্থলবন্দর ও রেলস্টেশন দিয়ে বহু শরণার্থী ভারতে যেত; মুক্তিযোদ্ধাদের প্রবেশ ঠেকাতে পাকবাহিনী এখানে শক্ত ঘাঁটি গড়ে। এপ্রিলের মাঝামাঝি থেকে ৬ ডিসেম্বর পর্যন্ত চিলাহাটি মার্চেন্টস উচ্চ বিদ্যালয়ে হত্যাকাণ্ড চলে; স্থানীয় রাজাকাররা শরণার্থীদের মালামাল লুট করত এবং বাধা পেলে হত্যা করত। এখানে নিহতদের প্রায় সবাই ছিলেন বহিরাগত; এক দিনেই প্রায় অর্ধশতাধিক মানুষকে হত্যা করে পুঁতে রাখা হয়, ফলে স্কুলের দেয়ালঘেরা স্থানটি কবরস্থান হিসেবে পরিচিতি পায়।",
+      "summaryEn": "Many refugees crossed into India through the border land port and railway station at Chilahati, and the Pakistani army built a strong base here to stop freedom fighters entering. Killings took place at Chilahati Merchants High School from mid-April to 6 December; local Razakars looted refugees and killed those who resisted. Nearly all the victims were outsiders; on a single day about fifty people were killed and buried here, and the walled school ground came to be known as a graveyard.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিলের মাঝামাঝি – ৬ ডিসেম্বর ১৯৭১",
+        "displayEn": "Mid-April – 6 December 1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": null,
+        "displayBn": "এক দিনেই প্রায় অর্ধশতাধিক; মোট সংখ্যা অজ্ঞাত",
+        "displayEn": "About 50 or more on a single day; total unknown",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "About fifty or more killed in one day (mostly refugees from elsewhere)",
+            "note": "Entry by Ahmed Sharif"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Yunus Ali Sarkar, Ihad Ullah Mondal, Zillur Rahman, Yasin Ali and others of Chilahati)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "The walled ground inside the school became known as a graveyard because of the scale of the killings.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499066,
+          "archiveUrl": "https://songramernotebook.com/archives/499066",
+          "evidenceSnippetBn": "চিলাহাটি মার্চেন্টস উচ্চ বিদ্যালয় বধ্যভূমি (ডোমার, নীলফামারী) নীলফামারী জেলার ডোমার উপজেলার চিলাহাটিতে অবস্থিত। এপ্রিলের মাঝামাঝি থেকে ৬ই ডিসেম্বর পর্যন্ত এ বধ্যভূমিতে হত্যাকাণ্ড সংঘটিত হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "মার্চেন্ট হাইস্কুল গণহত্যা\nচিলাহাটি\nডোমার, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-chilahati-khanka-sharif-killing-field": {
+      "summaryBn": "মধ্য এপ্রিলে পাকবাহিনী সীমান্তবর্তী স্থলবন্দর চিলাহাটিতে ঘাঁটি স্থাপন করে; চিলাহাটি পুলিশ তদন্ত কেন্দ্রটি একই সঙ্গে চেকপয়েন্ট ও নির্যাতনকেন্দ্র হিসেবে ব্যবহৃত হয়। এর উত্তর পাশে ফুলবাড়ী খানকা শরীফের বধ্যভূমিতে নয় মাস ধরে স্বাধীনতার পক্ষের ও নিরীহ বহু মানুষকে হত্যা করা হয়; একদিন প্রকাশ্যে ৬ জন মুক্তিযোদ্ধাকে হত্যা করে পুঁতে রাখা হয়। রাজাকাররা শরণার্থী দলে হামলা চালিয়ে লুটপাট করত এবং নারীদের ধরে এনে ক্যাম্পে নির্যাতনের জন্য তুলে দিত; ১২ ডিসেম্বর চিলাহাটি মুক্ত হওয়া পর্যন্ত এ নিপীড়ন চলে।",
+      "summaryEn": "In mid-April the Pakistani army set up a base at the border land port of Chilahati, using the Chilahati police investigation centre as both a checkpoint and a torture centre. At the killing field at Phulbari Khanka Sharif just north of it, countless pro-independence and ordinary people were killed over nine months; on one day six freedom fighters were killed in public and buried. Razakars attacked refugee groups, looted them and seized young women who were abused at the camp, until Chilahati was freed on 12 December.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "মধ্য এপ্রিল – ১২ ডিসেম্বর ১৯৭১",
+        "displayEn": "Mid-April – 12 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (একদিনে প্রকাশ্যে ৬ জন মুক্তিযোদ্ধা)",
+        "displayEn": "Countless (including 6 freedom fighters killed publicly on one day)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Countless killed; 6 freedom fighters killed publicly on one day",
+            "note": "Entry by Ahmed Sharif"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Yasin Ali, Zillur Rahman, Afizuddin and others)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499046,
+          "archiveUrl": "https://songramernotebook.com/archives/499046",
+          "evidenceSnippetBn": "চিলাহাটি বধ্যভূমি (ডোমার, নীলফামারী) নীলফামারী জেলার ডোমার উপজেলার চিলাহাটি পুলিশ তদন্ত কেন্দ্রের উত্তর পাশে চিলাহাটি ফুলবাড়ী খানকা শরীফে অবস্থিত।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "খানকা শরীফ বধ্যভূমি\nচিলাহাটি\nডোমার, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-gomnati-chowdhurypara-killing-field": {
+      "summaryBn": "২৭ মার্চ বাঙালি ইপিআর সদস্যদের সহায়তায় মুক্তিযোদ্ধারা কেতকীবাড়ি ইপিআর ক্যাম্প আক্রমণ করলে কয়েকজন পাকিস্তানি সৈনিক ও বিহারি নিহত হয়। এপ্রিলের শেষ দিকে চিলাহাটিতে ক্যাম্প স্থাপনের পর পাকবাহিনী ঘটনাটি জেনে ফেরার পথে গোমনাতি বাজারে এলোপাতাড়ি গুলি চালায়, এতে শিক্ষক রাজা মিয়াসহ অনেকে নিহত হন। ২ মে স্থানীয় রাজাকারদের সহায়তায় গোমনাতি চৌধুরীপাড়া মোড়ে ১৫ জনকে গুলি করে হত্যা করা হয়; পুকুরে কচুরিপানার নিচে লুকিয়ে থাকা এক মায়ের ছয় মাসের শিশুকন্যা ঠাণ্ডায় মারা যায়। শহীদদের স্মরণে এখানে একটি শহীদ মিনার নির্মিত হয়েছে।",
+      "summaryEn": "On 27 March freedom fighters, aided by Bengali EPR men, attacked the Ketkibari EPR camp, killing several Pakistani soldiers and Biharis. In late April, after setting up camp at Chilahati and learning of this, Pakistani troops fired indiscriminately into Gomnati bazar on their way back, killing teacher Raja Mia and many others. On 2 May, helped by local Razakars, they shot dead 15 people at the Gomnati Chowdhurypara crossing; a six-month-old girl died of cold while her mother hid with her under water hyacinth in a pond. A Shaheed Minar has been built here in their memory.",
+      "date": {
+        "iso": "1971-05-02",
+        "displayBn": "এপ্রিলের শেষ দিক ও ২ মে ১৯৭১",
+        "displayEn": "Late April and 2 May 1971"
+      },
+      "casualties": {
+        "min": 15,
+        "max": null,
+        "displayBn": "২ মে ১৫ জন ও এক শিশুকন্যা; এর আগে এপ্রিলের শেষে বাজারে গুলিতে আরও অনেকে",
+        "displayEn": "15 people and an infant girl on 2 May; many others in the late-April shooting at the bazar",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "15 shot on 2 May plus an infant; many killed in late-April shooting",
+            "note": "Entry by Ahmed Sharif"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "হবিবর রহমান",
+        "মোশারফ হোসেন",
+        "শা আ নূরনবী চৌধুরী রাজা",
+        "জয়েন উদ্দিন দাইজু",
+        "থৈলু মামুদ",
+        "আছদ্দিন মামুদ",
+        "বড়বুড়া",
+        "কদরতউল্লাহ্",
+        "কুদ্দুছ",
+        "আমর উদ্দিন",
+        "বাচ্চু",
+        "ইসমাইল হোসেন",
+        "লুৎফর রহমান",
+        "আব্দুল কাদের"
+      ],
+      "memorialStatus": "A Shaheed Minar has been built at the site in memory of the martyrs.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498721,
+          "archiveUrl": "https://songramernotebook.com/archives/498721",
+          "evidenceSnippetBn": "২রা মে গোমনাতি চৌধুরীপাড়া মোড়ে স্থানীয় রাজাকারদের সহায়তায় পাকবাহিনী ১৫ জনকে গুলি করে হত্যা করে"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "গোমনাতী চৌধুরী পাড়া বধ্যভূমি\nগোমনাতী\nডোমার, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-boragari-primary-school-killing-field": {
+      "summaryBn": "ডোমার উপজেলার পশ্চিম বোড়াগাড়ী সরকারি প্রাথমিক বিদ্যালয়ের উত্তর পাশে এপ্রিলের মাঝামাঝি থেকে আলবদর, আলশামস ও রাজাকারদের সহায়তায় হত্যাকাণ্ড শুরু হয়। একদিন পাকসেনারা এখানে ৭ জন মুক্তিযোদ্ধা ও দুজন নির্যাতিত নারীকে হত্যা করে নিরাপত্তা চৌকির কাছে ছাতিম গাছের নিচে পুঁতে রাখে। নয় মাস ধরে প্রায় প্রতিদিন বিভিন্ন এলাকা থেকে মানুষ ধরে এনে এখানে হত্যা করা হতো; রাজাকাররা মুক্তিযুদ্ধের সমর্থক পরিবারগুলোর খবর পাকবাহিনীকে জানাত।",
+      "summaryEn": "From mid-April, with the help of Al-Badr, Al-Shams and Razakars, killings began on the north side of West Boragari Government Primary School in Domar. One day Pakistani soldiers killed seven freedom fighters and two women who had been sexually assaulted, burying them under a chhatim tree near the security post. Throughout the nine months people seized from various areas were brought here and killed almost daily, with Razakars informing the army about families that supported the liberation struggle.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিলের মাঝামাঝি থেকে মুক্তিযুদ্ধের নয় মাস",
+        "displayEn": "From mid-April 1971 through the war"
+      },
+      "casualties": {
+        "min": 9,
+        "max": null,
+        "displayBn": "একদিনে ৯ জন (৭ মুক্তিযোদ্ধা ও ২ নারী); নয় মাস প্রায় প্রতিদিন হত্যা, মোট সংখ্যা অজ্ঞাত",
+        "displayEn": "9 on one day (7 freedom fighters and 2 women); killings almost daily for nine months, total unknown",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "9 killed on one day; daily killings through the war",
+            "note": "Entry by Ahmed Sharif"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr",
+        "Al-Shams",
+        "Razakars",
+        "Local collaborators (Domar thana daroga Habibur Rahman Chowdhury and others)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501670,
+          "archiveUrl": "https://songramernotebook.com/archives/501670",
+          "evidenceSnippetBn": "বোড়াগাড়ী সরকারি প্রাথমিক বিদ্যালয় বধ্যভূমি (ডোমার, নীলফামারী) নীলফামারী জেলার ডোমার উপজেলার পশ্চিম বোড়াগাড়ী সরকারি প্রাথমিক বিদ্যালয়ের উত্তর পাশে অবস্থিত। এপ্রিল মাসের মাঝামাঝি সময় থেকে -আলবদর, -আলশামস ও রাজাকারদের সহযোগিতায় এখানে হত্যাকাণ্ড শুরু হয়। এখানে একদিন পাকসেনারা ৭ জন মুক্তিযোদ্ধা এবং দুজন ধর্ষিত নারীকে হত্যা করে নিরাপত্তা চৌকির নিকট ছাতিম গাছের নিচে পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "বোড়াগাড়ী প্রাথমিক বিদ্যালয় বধ্যভূমি\nবোড়াগাড়ী\nডোমার, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-bamunia-river-bank-killing-field": {
+      "summaryBn": "ডোমার উপজেলার বামুনিয়া ইউনিয়নের নদীতীরে এপ্রিলের মাঝামাঝি থেকে ১৪ ডিসেম্বর পর্যন্ত বিভিন্ন এলাকা থেকে মানুষ ধরে এনে হত্যা করা হতো, তাই সব শহীদের পরিচয় জানা যায়নি। সেপ্টেম্বরে বামুনিয়ার গোয়ালপাড়ার হেমন্ত কুমার রায়, তাঁর অন্তঃসত্ত্বা স্ত্রী, তিন শিশুসন্তান ও বাড়ির কাজের ছেলেকে হত্যা করে এখানে পুঁতে রাখা হয়। রাজাকার কমান্ডার মফিজ উদ্দিনসহ স্থানীয় একটি সংঘবদ্ধ দল এ হত্যাকাণ্ডে পাকবাহিনীকে সহায়তা করে।",
+      "summaryEn": "On the river bank in Bamunia union of Domar, people brought from various areas were killed from mid-April until 14 December, so not all victims have been identified. In September Hemanta Kumar Roy of Goalpara in Bamunia, his pregnant wife, their three young children and a boy who worked in their home were killed and buried here. A local group led by Razakar commander Mofiz Uddin helped the Pakistani army carry out the killings.",
+      "date": {
+        "iso": "1971-09",
+        "displayBn": "এপ্রিলের মাঝামাঝি – ১৪ ডিসেম্বর ১৯৭১ (হেমন্ত কুমার রায়ের পরিবার: সেপ্টেম্বর)",
+        "displayEn": "Mid-April – 14 December 1971 (Hemanta Kumar Roy's family: September)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": null,
+        "displayBn": "সেপ্টেম্বরে এক পরিবারের ৬ জন; মোট সংখ্যা অজ্ঞাত",
+        "displayEn": "6 members of one household in September; total unknown",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "6 of one household killed in September; total unknown",
+            "note": "Entry by Ahmed Sharif"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (commander Mofiz Uddin and others)"
+      ],
+      "namedMartyrs": [
+        "হেমন্ত কুমার রায়",
+        "সুরবালা রায়",
+        "বাবলু রায়",
+        "বাচ্চু রাম রায়",
+        "সুরমা বালা রায়",
+        "মজিন রায়"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501431,
+          "archiveUrl": "https://songramernotebook.com/archives/501431",
+          "evidenceSnippetBn": "বামুনিয়া নদীতীর বধ্যভূমি (ডোমার, নীলফামারী) নীলফামারী জেলার ডোমার উপজেলার বামুনিয়া ইউনিয়নে অবস্থিত। এখানে এপ্রিল মাসের মাঝামাঝি থেকে ডিসেম্বরের ১৪ তারিখ পর্যন্ত হত্যাকাণ্ড সংঘটিত হয়। বিভিন্ন এলাকা থেকে মানুষজনকে ধরে এনে এখানে হত্যা করা হতো, এ কারণে সকল শহীদের পরিচয় জানা যায়নি। সেপ্টেম্বর মাসে এখানে বামুনিয়া ইউনিয়নের গোয়ালপাড়ার হেমন্ত কুমার রায়ের পরিবারের ৬ জনকে হত্যা করে পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "বামুনিয়া নদীর তীর গণকবর\nতেসায়ারপাড়\nডোমার, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-muktirhat-mass-grave": {
+      "summaryBn": "ডোমারের চিলাহাটি থেকে প্রায় ৭ কিলোমিটার উত্তরে সীমান্তবর্তী মুক্তিরহাট মুক্তিযুদ্ধের সময় মুক্তাঞ্চল ছিল। অক্টোবরের মাঝামাঝি মুক্তিবাহিনীর তিনটি কোম্পানি টুনিরহাটে পাকবাহিনীর শক্ত ঘাঁটিতে আক্রমণ চালায়; এর আগে পাকবাহিনীর অতর্কিত আক্রমণে তিনজন মুক্তিযোদ্ধা শহীদ হন। তাঁদের মুক্তিরহাট গণকবরে সমাহিত করা হয়; রংপুরের বাসিন্দা হওয়ায় তাঁদের নাম-পরিচয় জানা যায়নি।",
+      "summaryEn": "Muktirhat, on the border about 7 km north of Chilahati in Domar, was a liberated area during the war. In mid-October three Mukti Bahini companies attacked the strong Pakistani base at Tunirhat; before the assault, a surprise Pakistani attack killed three freedom fighters. They were buried in the Muktirhat mass grave; as they came from Rangpur, their names and identities remain unknown.",
+      "date": {
+        "iso": "1971-10",
+        "displayBn": "অক্টোবরের মাঝামাঝি ১৯৭১",
+        "displayEn": "Mid-October 1971"
+      },
+      "casualties": {
+        "min": 3,
+        "max": 3,
+        "displayBn": "৩ জন শহীদ মুক্তিযোদ্ধা (পরিচয় অজ্ঞাত)",
+        "displayEn": "3 martyred freedom fighters (unidentified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "3 freedom fighters buried",
+            "note": "Entry by Ahmed Sharif"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "আহম্মেদ শরীফ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502390,
+          "archiveUrl": "https://songramernotebook.com/archives/502390",
+          "evidenceSnippetBn": "মুক্তিরহাট গণকবর (ডোমার, নীলফামারী) নীলফামারী জেলার ডোমার উপজেলার চিলাহাটি থেকে প্রায় ৭ কিলোমিটার উত্তরে অবস্থিত। সীমান্তবর্তী হওয়ায় মুক্তিযুদ্ধের সময় এটি মুক্তাঞ্চল ছিল। তিনজন শহীদ মুক্তিযোদ্ধাকে মুক্তিরহাট গণকবরে কবর দেয়া হয়। রংপুরে বাড়ি হওয়ায় তাঁদের নাম-পরিচয় জানা যায়নি। তাঁরা টুনিরহাটে পাকবাহিনীর ক্যাম্প দখলের যুদ্ধে শহীদ হন।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "মুক্তিরহাট গণকবর\nমুক্তিরহাট\nডিমলা, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-dimla-killing-field": {
+      "summaryBn": "ডিমলা উপজেলার বালাপাড়া ইউনিয়নের পশ্চিম বালাপাড়ায় একাত্তরে ১১ জন গ্রামবাসী গণহত্যার শিকার হন। রাজাকারদের অত্যাচার ও নিপীড়নের প্রতিবাদ করায় ১৯৭১ সালের ২০ সেপ্টেম্বর পাকসেনারা তাঁদের ওপর গুলি চালায়। শহীদদের স্মরণে সেখানে একটি স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "Eleven villagers were killed at West Balapara in Balapara union of Dimla upazila in 1971. On 20 September 1971 Pakistani soldiers opened fire on them for protesting against abuses by Razakars. A memorial has been built there in their memory.",
+      "date": {
+        "iso": "1971-09-20",
+        "displayBn": "২০ সেপ্টেম্বর ১৯৭১",
+        "displayEn": "20 September 1971"
+      },
+      "casualties": {
+        "min": 11,
+        "max": 11,
+        "displayBn": "১১ জন",
+        "displayEn": "11",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "11 villagers shot",
+            "note": "Songramer Notebook post; no source cited"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial (smritisoudho) has been built at West Balapara in memory of the 11 martyrs.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371437,
+          "archiveUrl": "https://songramernotebook.com/archives/371437",
+          "evidenceSnippetBn": "ডিমলা উপজেলার বালাপাড়া ইউনিয়নের পশ্চিম বালাপাড়ায় ’৭১-এ গণহত্যার শিকার হন ১১ জন। রাজাকারদের অত্যাচার নিপীড়নের প্রতিবাদ করায় ১৯৭১ সালের ২০ সেপ্টেম্বর পাকসেনারা সেখানে ১১ জন প্রতিবাদী গ্রামবাসীর ওপর গুলি চালায়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "বালাপাড়া গণহত্যা ও বধ্যভূমি\nখোয়ারডাঙ্গা\nডিমলা, নীলফামারী"
+        }
+      ]
+    },
+    "nilphamari-kaliganj-killing-field": {
+      "summaryBn": "৮ এপ্রিলের মধ্যে পাকিস্তানি বাহিনী জলঢাকার কালিগঞ্জ ব্যারেজ দখল করে আশপাশের গ্রামে লুটপাট ও অগ্নিসংযোগ চালায়। ২৭ এপ্রিল স্থানীয় বালাপাড়ার হিন্দু পরিবারের পুরুষ সদস্যসহ বিভিন্ন এলাকা থেকে আসা শরণার্থীরা ভারতে যাওয়ার পথে কালিগঞ্জ ক্যানেলের পাশে জলঢাকাগামী একটি সেনাবহরের মুখে পড়লে সেনারা মেশিনগানে ব্রাশফায়ার করে। এসএম আব্রাহামের মতে প্রায় তিনশ শরণার্থীর মধ্যে দুই শতাধিক নিহত হন; অন্য বিবরণে জলঢাকার সাড়ে তিনশ নারী-পুরুষ-শিশুকে হত্যার কথা বলা হয়েছে। দালাল আনোয়ার হোসেন চৌধুরীর নির্দেশে ক্যানেলের পাশেই লাশগুলো মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "By 8 April Pakistani forces had taken the Kaliganj barrage in Jaldhaka and began looting and burning nearby villages. On 27 April refugees bound for India, including men of local Hindu families from Balapara and people from other areas, ran into an army convoy heading for Jaldhaka beside the Kaliganj canal, and the soldiers opened machine-gun fire on them. According to S. M. Abraham more than two hundred of some three hundred refugees were killed; another account speaks of 350 men, women and children from Jaldhaka. The bodies were buried beside the canal on the orders of the collaborator Anwar Hossain Chowdhury.",
+      "date": {
+        "iso": "1971-04-27",
+        "displayBn": "২৭ এপ্রিল ১৯৭১ (৮ এপ্রিল ব্যারেজ দখল)",
+        "displayEn": "27 April 1971 (barrage captured by 8 April)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": 350,
+        "displayBn": "দুই শতাধিক (আব্রাহাম) থেকে সাড়ে তিনশ (অন্য বিবরণ)",
+        "displayEn": "200+ (Abraham) to 350 (another account)",
+        "perSource": [
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "More than 200 of about 300 refugees killed; partial list of 87 names",
+            "note": ""
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "About 350 men, women and children from Jaldhaka",
+            "note": "Songramer Notebook post; no source cited"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators (Anwar Hossain Chowdhury)"
+      ],
+      "namedMartyrs": [
+        "কেরকোস রায়",
+        "দ্বারিকানাথ রায়",
+        "রাধিকা মোহন্ত (রাটিকা)",
+        "খোকা মোহন্ত",
+        "দেবেন হাজরা (হাড়ী)",
+        "খগেশ্বর রায়",
+        "উষ্ণ কান্ত রায়",
+        "চৈতন বর্মণ",
+        "রাতা মোহন রায়",
+        "উমাকান্ত",
+        "জগোকান্ত রায়",
+        "গাদলা রায়",
+        "লালমোহন রায়",
+        "নীলমোহন রায়",
+        "টুরু রায়"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488500,
+          "archiveUrl": "https://songramernotebook.com/archives/488500",
+          "evidenceSnippetBn": "শরণার্থীরা কিছু বোঝার আগেই পাকিস্তানি বাহিনী ভারতমুখী শরণার্থী টিমটির উপরে নির্মমভাবে মেশিনগান দিয়ে ব্রাশ ফায়ার করে। তাদের ব্রাশফায়ারে তিন শত শরণার্থীর মধ্যে দুই শতাধিকের বেশি সেখানে শহিদ হন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371439,
+          "archiveUrl": "https://songramernotebook.com/archives/371439",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৭ এপ্রিল নীলফামারীর জলঢাকা উপজেলার সাড়ে তিনশ’ নারী-পুরুষ-শিশুকে ধরে নিয়ে যাওয়া হয় কালিগঞ্জে। সেখানে পাক হানাদার বাহিনী ও তার দোসররা নির্মমভাবে গুলি করে হত্যা করে তাঁদের।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488378,
+          "archiveUrl": "https://songramernotebook.com/archives/488378",
+          "evidenceSnippetBn": "কালীগঞ্জ গণহত্যা ও বধ্যভূমি\nকালীগঞ্জ\nকালীগঞ্জ, নীলফামারী"
+        }
+      ]
+    }
+  }
+}

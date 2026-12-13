@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.007.007",
+    "district": "Rangpur",
+    "districtBn": "রংপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "rangpur-balakhana-killing-field": {
+      "summaryBn": "অবাঙালি অধ্যুষিত সৈয়দপুরে মুক্তিযুদ্ধকালে পাকসেনা ও পাকিস্তানপন্থী বিহারিরা চিকিৎসক, রাজনৈতিক নেতা, শিক্ষক ও ব্যবসায়ীসহ ৪৮৭ জন বাঙালিকে হত্যা করে বলে উল্লেখ আছে। ২৫ মার্চ রাতে তৎকালীন এমপিএ ডা. জিকরুল হক, ডা. সামশুল হক ও ডা. বদিউজ্জামানসহ স্বাধীনতাকামী কয়েকজনকে সৈয়দপুর ক্যান্টনমেন্টে ধরে নেওয়া হয়। ১২ এপ্রিল রংপুর ক্যান্টনমেন্ট সংলগ্ন বালাখানা নামক স্থানে তাঁদের গুলি করে হত্যা করা হয়।",
+      "summaryEn": "Pakistani troops and pro-Pakistan Biharis are said to have killed 487 Bengalis, among them doctors, political leaders, teachers and traders, in non-Bengali-dominated Saidpur during the war. On the night of 25 March MPA Dr. Zikrul Haque, Dr. Shamsul Haque, Dr. Badiuzzaman and other pro-independence people were taken to Saidpur Cantonment. On 12 April they were shot dead at a place called Balakhana adjoining Rangpur Cantonment.",
+      "date": {
+        "iso": "1971-04-12",
+        "displayBn": "১২ এপ্রিল ১৯৭১",
+        "displayEn": "12 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা উল্লেখ নেই (সৈয়দপুরের কয়েকজন বিশিষ্ট ব্যক্তি)",
+        "displayEn": "Number not stated (several prominent people of Saidpur)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Prominent Saidpur detainees (number not stated)",
+            "note": "Songramer Notebook post; no source cited"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "ডা. জিকরুল হক",
+        "ডা. সামশুল হক",
+        "ডা. বদিউজ্জামান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371420,
+          "archiveUrl": "https://songramernotebook.com/archives/371420",
+          "evidenceSnippetBn": "২৫ মার্চ রাতে তৎকালীন এমপিএ ডা. জিকরুল হক, ডা. সামশুল হক, ডা. বদিউজ্জামান, ডা. স্বাধীনতাকামী মানুষকে ধরে নিয়ে যাওয়া হয় সৈয়দপুর ক্যান্টনমেন্টে। ১২ এপ্রিল রংপুর ক্যান্টনমেন্ট সংলগ্ন বালাখানা নামক স্থানে গুলি করে তাঁদের হত্যা করা হয়।"
+        }
+      ]
+    }
+  }
+}

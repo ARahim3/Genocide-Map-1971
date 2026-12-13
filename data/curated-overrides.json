@@ -829,6 +829,34 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Panchpir Bazar, Panchpir union (Islampur village and Dhapdhup Bil are not mapped; union-level pin)"
+    },
+    "natore-baura-rail-bridge": {
+      "lat": 24.259873,
+      "lng": 88.971789,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Abdulpur Junction; the Bawra rail bridge lies on the line between Azimnagar and Abdulpur and is not mapped"
+    },
+    "netrakona-azgora-massacre": {
+      "lat": 25.07716,
+      "lng": 90.88826,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Azgora village (Kailati union) is not mapped; OSM's 'Kallati' could not be confirmed as Kailati, so kept at the Kalmakanda HQ"
+    },
+    "noakhali-pti-killing-field": {
+      "lat": 22.8743,
+      "lng": 91.09672,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Maijdee town (the PTI and the Madhupur pond are not mapped; automated match was Maijdee Station Road)"
+    },
+    "noakhali-sadar-hospital-killing-field": {
+      "lat": 22.8642,
+      "lng": 91.10014,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Noakhali town centre, Maijdee (the General/Sadar Hospital and its pond are not mapped)"
     }
   }
 }

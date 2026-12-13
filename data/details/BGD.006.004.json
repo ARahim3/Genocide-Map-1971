@@ -1,0 +1,1199 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.006.004",
+    "district": "Natore",
+    "districtBn": "নাটোর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "natore-baura-rail-bridge": {
+      "summaryBn": "লালপুরের আজিমনগর ও আব্দুলপুর জংশনের মাঝে বাওড়া রেলওয়ে ব্রিজ মুক্তিযুদ্ধে পাকিস্তানি বাহিনীর একটি প্রধান হত্যাস্থল ছিল, যা আজও ‘মহাশ্মশান’ নামে পরিচিত। রাজশাহী, নবাবগঞ্জ, নাটোর, ঈশ্বরদী, সৈয়দপুর, রংপুর, দিনাজপুর, বগুড়াসহ নানা স্থান থেকে বন্দি বাঙালিদের রাতে ট্রেন বা ওয়াগনে এনে ব্রিজের ওপর হত্যা করে নিচের স্রোতে ফেলে দেওয়া হতো; জ্ঞানকোষ অনুযায়ী আগস্ট থেকে নভেম্বর পর্যন্ত প্রায় প্রতি রাতেই এ হত্যা চলত। নিহতের সংখ্যা জানা যায়নি; উদ্ধার করা কিছু লাশ গ্রামবাসী ব্রিজ সংলগ্ন স্থানে গণকবর দেয়।",
+      "summaryEn": "The Bawra railway bridge between Azimnagar and Abdulpur junctions in Lalpur was a major Pakistan Army execution site, still remembered as the 'Mohashmashan' (great cremation ground). Prisoners from Rajshahi, Nawabganj, Natore, Ishwardi, Saidpur, Rangpur, Dinajpur, Bogura and elsewhere were brought by night in trains or wagons, killed on the bridge and thrown into the current below; per the encyclopedia entry this happened almost every night from August to November. The toll is unknown; villagers buried the bodies they could recover in a mass grave beside the bridge.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "আগস্ট – নভেম্বর ১৯৭১ (প্রায় প্রতি রাতে)",
+        "displayEn": "August – November 1971 (almost nightly)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; অসংখ্য বাঙালি",
+        "displayEn": "Unknown; countless Bengalis",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Unknown; killings almost every night from August to November",
+            "note": "Entry by Suma Karmakar"
+          },
+          {
+            "sourceId": "regional-history-bd-vol3",
+            "estimate": "Number of dead not known",
+            "note": "Liberation War Museum compilation citing Regional History Vol. 3 pp. 167–168"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hard to determine; killings held once a week",
+            "note": "Entry by Gopal Dutta"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Mass grave beside the bridge (no memorial mentioned in the sources).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "সুমা কর্মকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501225,
+          "archiveUrl": "https://songramernotebook.com/archives/501225",
+          "evidenceSnippetBn": "বাঁশবাড়িয়ার নিকটবর্তী বাওড়া ৩নং চংধুপইল ইউনিয়নের ৮নং ওয়ার্ডে (বর্তমান আজিমনগর ও আব্দুলপুর রেলওয়ে জংশনের মাঝামাঝি স্থানে) বাওড়া রেলওয়ে ব্রিজ অবস্থিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "সুমা কর্মকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501225,
+          "archiveUrl": "https://songramernotebook.com/archives/501225",
+          "evidenceSnippetBn": "আগস্ট থেকে পুরো নভেম্বর মাস পর্যন্ত এমন একটি রাত ছিল না যে-রাতে পাকিস্তানি হানাদাররা এ ব্রিজে মানুষ হত্যা করেনি। রাজশাহী, নবাবগঞ্জ, নাটোর, সৈয়দপুর, রংপুর, দিনাজপুর, পার্বতীপুর, বগুড়া প্রভৃতি স্থান থেকে বাঙালিদের ট্রেনে করে ধরে নিয়ে এসে এখানে গভীর রাতে হত্যা করত।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "সুমা কর্মকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501225,
+          "archiveUrl": "https://songramernotebook.com/archives/501225",
+          "evidenceSnippetBn": "নিহতদের মধ্যে যাদের লাশ উদ্ধার করা সম্ভব হয়েছে, গ্রামবাসী তাদের বাওড়া ব্রিজ সংলগ্ন স্থানে গণকবর দেয়।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৬৭-১৬৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371376,
+          "archiveUrl": "https://songramernotebook.com/archives/371376",
+          "evidenceSnippetBn": "নাটোরের লালপুর থানায় আজিমনগর-আব্দুলপুরের মাঝে ‘বাওড়া’ রেলওয়ে ব্রিজটি মহাশ্মশান নামে আজও খ্যাত। এটি ছিল আবদুলপুর, মালঞ্চি, আড়ানী, লোকমানপুর, ইয়াছিনপুর, গোপালপুর, ঈশ্বরদী ও নাটরের গণবন্দীদের বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485664,
+          "archiveUrl": "https://songramernotebook.com/archives/485664",
+          "evidenceSnippetBn": "আজিমনগর-আবদুলপুরের মাঝে ‘বাওড়া’ রেলওয়ে ব্রিজটি মহাশ্মশান নামে আজও খ্যাত। সেটা ছিল আবদুলপুর, মালঞ্চি, আড়ানী, লোকমানপুর, ইয়াছিনপুর, গোপালপুর, ঈশ্বরদী ও নাটোরের গণবন্দিদের বধ্যভূমি। ওয়াগন করে নিয়ে আসা হতো তাদের রাতের আঁধারে। সপ্তাহে একদিন চলত এই হত্যাকাণ্ড।"
+        }
+      ]
+    },
+    "natore-chhatni-mass-grave": {
+      "summaryBn": "নাটোর সদরের ছাতনী গ্রামে ১৯৭১ সালের ৩ জুন (১৯ জ্যৈষ্ঠ) ভোররাতে পাকিস্তানি সেনা ও অবাঙালি হাফেজ আবদুর রহমানের নেতৃত্বাধীন সশস্ত্র দোসররা গ্রাম ঘিরে ফেলে। ছাতনী, ভাবনী, ভাটপাড়া, আমহাটি, শিবপুরসহ আশপাশের গ্রাম থেকে লোকজনকে হাত বেঁধে নাটোর-তাহিরপুর সড়কের পাশে ছাতনী সুইস গেটের কাছে এনে গুলি ও জবাই করে হত্যা করা হয়; নারী নির্যাতনও চলে। নিহতের সংখ্যা উৎসভেদে আড়াইশর বেশি থেকে ৪৪২ জন। পরে এখানে একটি স্মৃতিসৌধ নির্মিত হয়।",
+      "summaryEn": "Before dawn on 3 June 1971 (19 Jyoishtho), Pakistani troops and armed non-Bengali collaborators led by Hafez Abdur Rahman surrounded Chhatni village in Natore Sadar. People from Chhatni, Bhabni, Bhatpara, Amhati, Shibpur and nearby villages were bound and taken to the Chhatni sluice gate beside the Natore–Tahirpur road, where they were shot or slaughtered; women were also assaulted. Sources put the dead at more than 250 up to 442. A memorial was later built at the site.",
+      "date": {
+        "iso": "1971-06-03",
+        "displayBn": "৩ জুন ১৯৭১ (১৯ জ্যৈষ্ঠ); এক বর্ণনায় ৪ জুন",
+        "displayEn": "3 June 1971 (19 Jyoishtho); one account says 4 June"
+      },
+      "casualties": {
+        "min": 250,
+        "max": 442,
+        "displayBn": "আড়াইশর বেশি থেকে ৪৪২ জন (উৎসভেদে; এক বর্ণনায় ৪০০ জন)",
+        "displayEn": "More than 250 to 442 (by source; one account says 400)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "More than 250 people of all ages killed",
+            "note": "Entry by Swapan Das"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "442 martyrs; also says 400 Bengalis slaughtered",
+            "note": "Liberation War Museum compilation citing Daily Purbodesh (3 Mar 1972), Daily Sangbad (6 Jun 1995), Hasan p. 417 and Biswas pp. 134–135, 185–186"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators",
+        "Hafez Abdur Rahman"
+      ],
+      "namedMartyrs": [
+        "মনিরুদ্দিন সরকার"
+      ],
+      "memorialStatus": "Memorial built on the initiative of the late former MP Shankar Gobinda Chowdhury and later improved by the late Hanif Ali Sheikh; reported as unprotected.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "স্বপন দাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484590,
+          "archiveUrl": "https://songramernotebook.com/archives/484590",
+          "evidenceSnippetBn": "নাটোর-তাহিরপুর পাকা সড়কের পাশে ছাতনী সুইস গেট। ছাতনী, ভাবনী, ভাটপাড়া, আমহাটি, শিবপুর প্রভৃতি গ্রামের আড়াইশর বেশি আবালবৃদ্ধবনিতাকে পাকবাহিনী ও তার দোসররা ধরে এনে তাদেরই পরনের কাপড় ছিঁড়ে বেঁধে ঐদিন ভোর ৪টার দিকে ছাতনী সুইস গেটের নিকট একত্রিত করে নির্বিচারে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "স্বপন দাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484590,
+          "archiveUrl": "https://songramernotebook.com/archives/484590",
+          "evidenceSnippetBn": "হত্যাযজ্ঞ শুরুর পূর্ব মুহূর্তে মনিরুদ্দিন সরকার পাকসেনাদের বলেছিলেন, “আমাকে তোমরা খুন করো, তার বিনিময়ে আমার গ্রামবাসীদের ছেড়ে দাও।”"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-03-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371331,
+          "archiveUrl": "https://songramernotebook.com/archives/371331",
+          "evidenceSnippetBn": "১৯৭১ সালের ৪ জুন নাটোর সদর উপজেলার ছাতনী গ্রামে নিরীহ ৪শ’ বাঙালিকে জবাই করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1995-06-06",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371331,
+          "archiveUrl": "https://songramernotebook.com/archives/371331",
+          "evidenceSnippetBn": "নাটোরের সাবেক সাংসদ প্রয়াত শংকর গোবিন্দ চৌধুরীর উদ্যোগে এখানে একটি সৌধ নির্মাণ করা হয়। পরবর্তীতে প্রয়াত হানিফ আলী শেখ এই সৌধের উন্নয়ন করেন। তবে বর্তমানে এই স্মৃতিসৌধটি অরক্ষিত।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371331,
+          "archiveUrl": "https://songramernotebook.com/archives/371331",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী সহযোগিতায় অবাঙালি হাফেজ আব্দুর রহমানের নেতৃত্বে ১৯৭১ সালের ৩ জুন (১৯ জ্যৈষ্ঠ) ছাতনী গ্রামে চালায় ব্যাপক নির্যাতন, ধর্ষণ ও হত্যাযজ্ঞ।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৩৪-১৩৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371331,
+          "archiveUrl": "https://songramernotebook.com/archives/371331",
+          "evidenceSnippetBn": "সকাল ৫টা থেকে ৯টা পর্যন্ত একটানা গুলির শব্দ শোনা যায়। চলে অত্যাচার, হত্যা ও পাশবিকতার তান্ডবলীলা। এই হত্যাকাণ্ডে ৪৪২ জন শহীদ হন।"
+        }
+      ]
+    },
+    "natore-gopalpur-sugar-mill": {
+      "summaryBn": "লালপুর উপজেলার গোপালপুর নর্থবেঙ্গল সুগার মিল চত্বরের ‘গোপাল সাগর’ পুকুরপাড়ে ১৯৭১ সালের ৫ মে পাকিস্তানি সেনারা চিনিকলের ম্যানেজার আনোয়ারুল আজিমসহ ৫০ জন কর্মকর্তা-কর্মচারীকে লাইনে দাঁড় করিয়ে গুলি চালায়; এতে ৪৬ জন শহীদ হন এবং পুকুরপাড়েই তাঁদের মাটিচাপা দেওয়া হয়। ডিসেম্বর পর্যন্ত এখানে আরও বহু মানুষকে হত্যা করা হয়। স্বাধীনতার পর পুকুর ও পাড় থেকে অসংখ্য কঙ্কাল উদ্ধার হয় এবং পুকুরটির নাম হয় ‘শহীদ সাগর’।",
+      "summaryEn": "On 5 May 1971 Pakistani troops lined up about 50 officers and staff of the North Bengal Sugar Mill at Gopalpur, Lalpur — including manager Anwarul Azim — beside the mill's 'Gopal Sagar' pond and opened fire, killing 46; the bodies were buried on the bank. Many more people were shot there until December. After independence numerous skeletons were recovered from the pond and its banks, and it was renamed 'Shahid Sagar' (Martyrs' Pond).",
+      "date": {
+        "iso": "1971-05-05",
+        "displayBn": "৫ মে ১৯৭১ (পরে ডিসেম্বর পর্যন্ত আরও হত্যা)",
+        "displayEn": "5 May 1971 (further killings until December)"
+      },
+      "casualties": {
+        "min": 46,
+        "max": null,
+        "displayBn": "৫ মে ৪৬ জন; পরে আরও বহু মানুষ",
+        "displayEn": "46 on 5 May; many more later",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "46 mill officers and staff killed on 5 May; many more later",
+            "note": "Liberation War Museum compilation citing Biswas p. 61 and Regional History Vol. 3 p. 170"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আনোয়ারুল আজিম"
+      ],
+      "memorialStatus": "Pond renamed 'Shahid Sagar' after independence.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371374,
+          "archiveUrl": "https://songramernotebook.com/archives/371374",
+          "evidenceSnippetBn": "উত্তরবঙ্গ চিনিকলের ম্যানেজার আনোয়ারুল আজিমসহ চিনিকলের ৫০ জন কর্মকর্তা-কর্মচারীকে এই পুকুরের পাড়ে লাইনে দাঁড় করিয়ে পাক সেনাবাহিনী গুলি চালায়। এই ঘটনায় আনোয়ারুল আজিমসহ চিনিকলের ৪৬ জন কর্মকর্তা-কর্মচারী শহীদ হন।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১৭০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371374,
+          "archiveUrl": "https://songramernotebook.com/archives/371374",
+          "evidenceSnippetBn": "স্বাধীনতার পর এই পুকুরে ও পাড় থেকে অসংখ্য শহীদের কঙ্কাল উদ্ধার করা হয়। পুকুরটির নাম ‘গোপাল সাগর’ – এর বদলে হয়ে যায় ‘শহীদ সাগর’।"
+        }
+      ]
+    },
+    "natore-moyna-mass-grave": {
+      "summaryBn": "লালপুর উপজেলার দুর্গম ময়না গ্রামে ১৯৭১ সালের ২৯ মার্চ পাকিস্তানি সেনাবাহিনীর সঙ্গে মুক্তিবাহিনীর যুদ্ধ হয়, যাকে নাটোরের প্রথম যুদ্ধ বলা হয়। পাকিস্তানি সেনারা পরাজিত হলেও এ যুদ্ধে ৪২ জন মুক্তিযোদ্ধা শহীদ হন। তাঁদের স্মরণে ১৯৯৮ সালে গ্রামে একটি স্মৃতিসৌধ নির্মিত হয়, যা রক্ষণাবেক্ষণের অভাবে জীর্ণ হয়ে পড়ছে।",
+      "summaryEn": "On 29 March 1971 the remote village of Moyna in Lalpur saw what is described as Natore's first battle between the Pakistan Army and liberation forces. Although the Pakistani troops were defeated, 42 freedom fighters were killed. A memorial built in the village in 1998 is deteriorating for lack of maintenance.",
+      "date": {
+        "iso": "1971-03-29",
+        "displayBn": "২৯ মার্চ ১৯৭১",
+        "displayEn": "29 March 1971"
+      },
+      "casualties": {
+        "min": 42,
+        "max": 42,
+        "displayBn": "৪২ জন মুক্তিযোদ্ধা",
+        "displayEn": "42 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "42 freedom fighters killed",
+            "note": "Local account (Tofazzal Hossain and former teacher Altaf Hossain); no published source cited"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial built in 1998 on the initiative of local Awami League leader Momtaz Uddin; deteriorating for lack of maintenance.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371330,
+          "archiveUrl": "https://songramernotebook.com/archives/371330",
+          "evidenceSnippetBn": "নাটোরে প্রথমযুদ্ধ হয়েছিল, ১৯৭১ সালের ২৯ মার্চ। ওই দিন জেলার লালপুর উপজেলার দুর্গম ময়না গ্রামে পাকিস্তানি সেনা বাহিনীর সংগে মুক্তিবাহিনীর যুদ্ধে পাক সেনারা পরাজিত হলেও ৪২ মুক্তিযোদ্ধা শহীদ হন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371330,
+          "archiveUrl": "https://songramernotebook.com/archives/371330",
+          "evidenceSnippetBn": "শহীদ মুক্তিযোদ্ধাদের স্মরণে ১৯৯৮ সালে স্থানীয় আওয়ামী লীগ নেতা মমতাজ উদ্দিনের উদ্যোগে ময়না গ্রামে নির্মান করা হয় স্মৃতিসৌধ। রক্ষণাবেক্ষণের অভাবে হারাতে বসেছে সেটি।"
+        }
+      ]
+    },
+    "natore-dattapara-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় নাটোরের দত্তপাড়ায় নারদ নদের পাড়ের গোরস্থানকে পাকিস্তানি বাহিনী বধ্যভূমি হিসেবে ব্যবহার করে। উত্তরবঙ্গের নানা স্থান থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হতো। নাটোর সদর উপজেলার যে স্থানগুলোতে হানাদার ও রাজাকার-আলবদররা গণহত্যা চালায়, তার তালিকাতেও দত্তপাড়ার নাম রয়েছে।",
+      "summaryEn": "During the war the Pakistan Army used the graveyard on the bank of the Narad river at Dattapara, Natore, as a killing field, bringing Bengalis captured across North Bengal to be executed there. Dattapara also appears in the archive's list of Natore Sadar places where the army and Razakar/Al-Badr collaborators carried out killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; উত্তরবঙ্গের বিভিন্ন স্থান থেকে ধরে আনা বহু বাঙালি",
+        "displayEn": "Unknown; many Bengalis brought from across North Bengal",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "Liberation War Museum compilation citing Daily Purbodesh (3 Mar 1972), Hasan p. 417 and Biswas pp. 134, 281"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-purbodesh-1972-03-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371372,
+          "archiveUrl": "https://songramernotebook.com/archives/371372",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় নাটোরের নারদ নদের পাড় গোরস্থানকে বধ্যভূমি হিসেবে ব্যবহার করা হয়েছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371372,
+          "archiveUrl": "https://songramernotebook.com/archives/371372",
+          "evidenceSnippetBn": "উত্তরবঙ্গের বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে এখানে নির্মমভাবে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৩৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371372,
+          "archiveUrl": "https://songramernotebook.com/archives/371372",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় নাটোরের নারদ নদের পাড় গোরস্থানকে বধ্যভূমি হিসেবে ব্যবহার করা হয়েছিল।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        }
+      ]
+    },
+    "natore-phulbagan-killing-field": {
+      "summaryBn": "১৯৭১ সালে নাটোর ছিল পাকিস্তানি সেনাবাহিনীর ২ নং সামরিক সেক্টরের সদর দপ্তর, এবং নাটোরকে তখন ‘উত্তরবঙ্গের বধ্যভূমি’ বলা হতো। পাকিস্তানি বাহিনী ও তাদের দোসররা নাটোরের ফুলবাগানকে বধ্যভূমি হিসেবে ব্যবহার করে; উত্তরবঙ্গের বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হতো।",
+      "summaryEn": "In 1971 Natore was the headquarters of the Pakistan Army's No. 2 military sector and was called the 'killing ground of North Bengal'. The army and its collaborators used Phulbagan in Natore as a killing field, executing Bengalis captured across North Bengal.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; উত্তরবঙ্গের বিভিন্ন স্থান থেকে ধরে আনা বহু বাঙালি",
+        "displayEn": "Unknown; many Bengalis brought from across North Bengal",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "Liberation War Museum compilation citing Daily Purbodesh (3 Mar 1972), Hasan p. 417 and Biswas pp. 134, 281"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-purbodesh-1972-03-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371332,
+          "archiveUrl": "https://songramernotebook.com/archives/371332",
+          "evidenceSnippetBn": "১৯৭১ সালে নাটোরকে উত্তরবঙ্গের বধ্যভূমি বলা হতো। নাটোর ছিল পাকসেনাদের ২ নং সামরিক সেক্টর হেড কোয়ার্টার।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371332,
+          "archiveUrl": "https://songramernotebook.com/archives/371332",
+          "evidenceSnippetBn": "পাক বাহিনী ও তাঁদের দোসররা নাটোরের ফুলবাগানকে বধ্যভূমি হিসেবে ব্যবহার করেছিল।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৩৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371332,
+          "archiveUrl": "https://songramernotebook.com/archives/371332",
+          "evidenceSnippetBn": "পাক বাহিনী ও তাঁদের দোসররা নাটোরের ফুলবাগানকে বধ্যভূমি হিসেবে ব্যবহার করেছিল। উত্তরবঙ্গের বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে এখানে নির্মমভাবে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "natore-bhagar-killing-field": {
+      "summaryBn": "নাটোরের ভাগার মুক্তিযুদ্ধকালে পাকিস্তানি বাহিনীর একটি বধ্যভূমি ছিল। উত্তরবঙ্গের নানা স্থান থেকে বাঙালিদের ধরে এনে এখানে নির্মমভাবে হত্যা করা হতো। উৎসে স্থানটির উপজেলা বা সুনির্দিষ্ট অবস্থান উল্লেখ নেই।",
+      "summaryEn": "Bhagar in Natore was used by the Pakistan Army as a killing field during the war, where Bengalis captured across North Bengal were brought and killed. The source does not give the site's upazila or exact location.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "Liberation War Museum compilation citing Daily Purbodesh (3 Mar 1972), Hasan p. 417 and Biswas pp. 134, 281"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-purbodesh-1972-03-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371371,
+          "archiveUrl": "https://songramernotebook.com/archives/371371",
+          "evidenceSnippetBn": "নাটোরের ভাগার ছিল পাকবাহিনী একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371371,
+          "archiveUrl": "https://songramernotebook.com/archives/371371",
+          "evidenceSnippetBn": "নাটোরের ভাগার ছিল পাকবাহিনী একটি বধ্যভূমি। তারা উত্তরবঙ্গের বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে এখানে নির্মমভাবে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৩৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371371,
+          "archiveUrl": "https://songramernotebook.com/archives/371371",
+          "evidenceSnippetBn": "নাটোরের ভাগার ছিল পাকবাহিনী একটি বধ্যভূমি। তারা উত্তরবঙ্গের বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে এখানে নির্মমভাবে হত্যা করে।"
+        }
+      ]
+    },
+    "natore-rampura-canal-killing-field": {
+      "summaryBn": "১৯৭১ সালের ৩ মে পাঞ্জাব রেজিমেন্টের মেজর শেরওয়ানী ও অবাঙালি হাফেজ আবদুর রহমান বনপাড়া ক্যাথলিক মিশনে আশ্রয় নেওয়া ভারতগামী নারী-পুরুষ-শিশুদের বেঁধে ট্রাকে করে নাটোর শহরের তিন মাইল পশ্চিমে দোয়াতপাড়া গ্রামে নিয়ে আসে; গোকুলনগর ও নলবাতা/নলবাজ থেকে আরও ৬০ জনকে সেখানে আনা হয়। সে রাতে দোয়াতপাড়ার আধা মাইল দক্ষিণে রামপুরা খালে দাঁড় করিয়ে গুলি করে ১৫৭ জনকে হত্যা করা হয়। প্রত্যক্ষদর্শী জমির উদ্দিনসহ গ্রামবাসীদের দিয়ে লাশ মাটিচাপা দেওয়ানো হয়, এমনকি জীবিত আহতদেরও।",
+      "summaryEn": "On 3 May 1971 Major Sherwani of the Punjab Regiment and the non-Bengali Hafez Abdur Rahman seized refugees bound for India who had sheltered at the Bonpara Catholic Mission and trucked them to Doyatpara village, three miles west of Natore town; another 60 people from Gokulnagar and Nalbata/Nalbaj were brought there as well. That night 157 men and women were shot in the Rampura canal half a mile south of Doyatpara. Villagers, including eyewitness Jamir Uddin, were forced to bury the bodies, among them some who were still alive.",
+      "date": {
+        "iso": "1971-05-03",
+        "displayBn": "৩ মে ১৯৭১ (রাত)",
+        "displayEn": "3 May 1971 (night)"
+      },
+      "casualties": {
+        "min": 157,
+        "max": null,
+        "displayBn": "এক রাতে ১৫৭ জন নারী-পুরুষ; সংকলনে খালের ধারে হাজারো মানুষ হত্যার উল্লেখ",
+        "displayEn": "157 men and women in one night; the compilation also speaks of thousands killed along the canal",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "157 men and women killed that night",
+            "note": "Entries by Sukumar Biswas (eyewitness Jamiruddin) and Manjuma Selim"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "157 killed that night; thousands killed along the canal overall",
+            "note": "Liberation War Museum compilation citing Daily Purbodesh (10 Mar 1972), Muktijuddho Kosh Vol. 4 pp. 47–50, Hasan p. 418 and Biswas pp. 135, 138"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators",
+        "Major Sherwani (Punjab Regiment)",
+        "Hafez Abdur Rahman"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485498,
+          "archiveUrl": "https://songramernotebook.com/archives/485498",
+          "evidenceSnippetBn": "জমিরুদ্দিন (৩৩) বেঁচে আছে। গ্রাম্য কৃষক। প্রত্যক্ষ করেছে স্বচক্ষে কী করে ঐ রাতে খানসেনারা নির্দয়ভাবে ১৫৭ জন নর-নারীকে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485498,
+          "archiveUrl": "https://songramernotebook.com/archives/485498",
+          "evidenceSnippetBn": "গাছটিকে বাঁয়ে ফেলে প্রবাহিত হয়েছে রামপুরা খাল। এই খালেই বহু নর-নারীকে হত্যা করেছে হিংস্র হায়েনার দল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মঞ্জুমা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484846,
+          "archiveUrl": "https://songramernotebook.com/archives/484846",
+          "evidenceSnippetBn": "দোয়াতপাড়া গ্রামটি নাটোর শহর থেকে তিন মাইল পশ্চিমে অবস্থিত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মঞ্জুমা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484846,
+          "archiveUrl": "https://songramernotebook.com/archives/484846",
+          "evidenceSnippetBn": "এখানে হানাদাররা ১৫৭ জন নারী-পুরুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-03-10",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371373,
+          "archiveUrl": "https://songramernotebook.com/archives/371373",
+          "evidenceSnippetBn": "নাটোরের অপর একটি বধ্যভূমির নাম রামপুরা খাল। এই খালের ধারে হাজারো নারী-পুরুষ-শিশুকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "৪৭-৫০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371373,
+          "archiveUrl": "https://songramernotebook.com/archives/371373",
+          "evidenceSnippetBn": "এই গ্রামের আধা মাইল দক্ষিণে রামপুরা খালের পাশে বন্দীদের নিয়ে হত্যা করা হয়। একই রাতে ১৫৭ জন নর-নারীকে হত্যা করেছে খানসেনারা।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371373,
+          "archiveUrl": "https://songramernotebook.com/archives/371373",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শী জমির উদ্দিনসহ ৭ জন গ্রামবাসী মাটি কেটে লাশগুলো ঢেকে দিতে গেলে কয়েকজনকে জীবিত দেখতে পান। জল্লাদ হাফেজ ও শেরওয়ানী জীবন্ত মুমূর্ষ মানুষগুলোকেও মাটি চাপা দিতে তাঁদের বাধ্য করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৩৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371373,
+          "archiveUrl": "https://songramernotebook.com/archives/371373",
+          "evidenceSnippetBn": "পাকসেনা ও তাঁদের দোসররা মিশনে আটককৃত সবাইকে দোয়াতপাড়া গ্রামে নিয়ে আসে। গ্রামটি ছিল নাটোর থেকে ৩ মাইল পশ্চিমে।"
+        }
+      ]
+    },
+    "natore-bonpara-mission-massacre": {
+      "summaryBn": "নাটোর থেকে পাবনার পথে বনপাড়ার রোমান ক্যাথলিক মিশনে ভারতগামী বহু নিরাশ্রয় নারী-পুরুষ-শিশু আশ্রয় নিয়েছিলেন। ১৯৭১ সালের ৩ মে মেজর শেরওয়ানীর নেতৃত্বে পাকিস্তানি সেনারা ও অবাঙালি হাফেজ আবদুর রহমান মিশন ঘিরে ফেলে, ফাদারদের অনুনয় উপেক্ষা করে আশ্রিতদের নির্যাতন করে বেঁধে ফেলে; কিছু জনকে সেখানেই হত্যা করা হয়। প্রত্যক্ষদর্শী সিস্টারদের বর্ণনায়, দেয়াল টপকে পালাতে চাওয়া প্রায় ২০ জনকে বেয়নেটবিদ্ধ অবস্থায় এবং আরও ৮৫ জনকে ট্রাকে তুলে নিয়ে যাওয়া হয়, যাদের দোয়াতপাড়ার রামপুরা খালে হত্যা করা হয়।",
+      "summaryEn": "Many destitute men, women and children heading for India had sheltered at the Roman Catholic Mission at Bonpara on the Natore–Pabna road. On 3 May 1971 Pakistani troops under Major Sherwani, with the non-Bengali Hafez Abdur Rahman, surrounded the mission, ignored the priests' pleas, and beat and bound the refugees; some were killed on the spot. According to nuns who witnessed it, about 20 men who tried to escape over the wall were bayoneted and loaded onto trucks dead or dying, and 85 others were taken away; the captives were later killed at the Rampura canal near Doyatpara.",
+      "date": {
+        "iso": "1971-05-03",
+        "displayBn": "৩ মে ১৯৭১",
+        "displayEn": "3 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কিছু জনকে মিশনেই হত্যা; প্রত্যক্ষদর্শী সিস্টারের মতে প্রায় ২০ জন বেয়নেটবিদ্ধ মৃত/মুমূর্ষু অবস্থায় ট্রাকে তোলা হয়",
+        "displayEn": "Some killed at the mission; per an eyewitness nun about 20 bayoneted men were loaded onto trucks dead or dying",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Some killed at the mission; ~20 bayoneted (eyewitness nun); 85 more taken away",
+            "note": "Entries by Sukumar Biswas and Manjuma Selim"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators",
+        "Major Sherwani (Punjab Regiment)",
+        "Hafez Abdur Rahman"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মঞ্জুমা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484846,
+          "archiveUrl": "https://songramernotebook.com/archives/484846",
+          "evidenceSnippetBn": "কিন্তু পাঞ্জাব রেজিমেন্টের কুখ্যাত মেজর শেরওয়ানি ৩ মে সেই আশ্রিতদের কিছু সংখ্যককে সেখানেই হত্যা করে, বাকিদের ট্রাকে করে দোয়াতপাড়া গ্রামে নিয়ে আসে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485498,
+          "archiveUrl": "https://songramernotebook.com/archives/485498",
+          "evidenceSnippetBn": "নাটোর থেকে পাবনার পথে ১৩ মাইল দূরে বনপাড়া। রোমান ক্যাথলিকদের একটি মিশন রয়েছে এখানে। হানাদার বাহিনীর নির্যাতনকে উপেক্ষা করে ভারতে আশ্রয়ের উদ্দেশ্যে পাশের গ্রামাঞ্চল থেকে বহু সংখ্যক নর-নারী মিশনে আশ্রয় নেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485498,
+          "archiveUrl": "https://songramernotebook.com/archives/485498",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শী একজন সিসটারের মতে, দেয়াল টপকানো ২০ ব্যক্তিকে রক্তরঞ্জিত দেহ, মৃত ও প্রায় মৃতাবস্থায় ট্রাকে উঠানো হয়েছে।"
+        }
+      ]
+    },
+    "natore-nandakuja-riverbank-killing-field": {
+      "summaryBn": "নাটোর সদর উপজেলার পূর্ব প্রান্তে নন্দকুজা নদীর তীরে তেবাড়ীয়া গ্রামে সড়ক ও জনপথ বিভাগের একটি পুরাতন দালানে পাকিস্তানি বাহিনী বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে মুক্তিযোদ্ধাদের খোঁজে নির্যাতন চালাত। নির্যাতনের পর তাঁদের গুলি বা জবাই করে নদীতে ভাসিয়ে দেওয়া হতো, কখনো নদীর ধারে গর্তে মাটিচাপা দেওয়া হতো। স্বাধীনতার পর এখানে শত শত কঙ্কাল পাওয়া যায় এবং মুক্তিযোদ্ধারা স্থানটিকে গণকবর হিসেবে চিহ্নিত করেন।",
+      "summaryEn": "At Tebaria village on the Nandakuja riverbank, at the eastern edge of Natore Sadar, the Pakistan Army used an old Roads & Highways Department building to interrogate and torture Bengalis brought from various places for information about freedom fighters. Afterwards they were shot or slaughtered and thrown into the river, or buried in pits on the bank. Hundreds of skeletons were found after independence, and freedom fighters marked the site as a mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু সংখ্যক; স্বাধীনতার পর শত শত কঙ্কাল পাওয়া যায়",
+        "displayEn": "Many; hundreds of skeletons found after independence",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Hundreds of skeletons found after independence",
+            "note": "Entry by Motiur Rahman Mortuza"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Identified as a mass grave by freedom fighters after independence; the old Roads & Highways building still stands.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মতিউর রহমান মর্তুজা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500118,
+          "archiveUrl": "https://songramernotebook.com/archives/500118",
+          "evidenceSnippetBn": "এ গ্রামে সড়ক ও জনপথ বিভাগের একটি পুরাতন দালান আজো পাকহানাদার বাহিনী কর্তৃক বাঙালি হত্যা- নিপীড়নের নীরব সাক্ষী হয়ে আছে।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মতিউর রহমান মর্তুজা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500118,
+          "archiveUrl": "https://songramernotebook.com/archives/500118",
+          "evidenceSnippetBn": "স্বাধীনতার পর এখানে শতশত মানুষের কঙ্কাল পাওয়া যায়। মুক্তিযোদ্ধারা জায়গাটি গণকবর হিসেবে চিহ্নিত করেন।"
+        }
+      ]
+    },
+    "natore-chakpara-killing-field": {
+      "summaryBn": "নাটোর সদর উপজেলার চকপাড়ায় ১৯৭১ সালের জুন মাসে রাজাকার বাহিনী সত্য সরকার, পরিমল সরকার ও সুধীরচন্দ্র দামকে হত্যা করে গ্রামের একটি কূপে ফেলে দেয়। যুদ্ধের পর ওই কূপ থেকে বহু মানুষের কঙ্কাল উদ্ধার হয়, যা থেকে বোঝা যায় আরও অনেককে হত্যা করে সেখানে ফেলা হয়েছিল।",
+      "summaryEn": "In June 1971 Razakars at Chakpara, Natore Sadar, killed Satya Sarkar, Parimal Sarkar and Sudhir Chandra Dam and threw them into a village well. After the war many skeletons were recovered from the well, indicating that numerous others had also been killed and dumped there.",
+      "date": {
+        "iso": "1971-06",
+        "displayBn": "জুন ১৯৭১",
+        "displayEn": "June 1971"
+      },
+      "casualties": {
+        "min": 3,
+        "max": null,
+        "displayBn": "৩ জন (নামসহ); কূপ থেকে অসংখ্য কঙ্কাল উদ্ধার",
+        "displayEn": "3 named victims; numerous skeletons recovered from the well",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "3 named victims; countless skeletons later recovered",
+            "note": "Entry by Motiur Rahman Mortuza"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "সত্য সরকার",
+        "পরিমল সরকার",
+        "সুধীরচন্দ্র দাম"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "মতিউর রহমান মর্তুজা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498841,
+          "archiveUrl": "https://songramernotebook.com/archives/498841",
+          "evidenceSnippetBn": "জুন মাসের কোনো এক সময় রাজাকার- বাহিনী চকপাড়ায় সত্য সরকার, পরিমল সরকার ও সুধীরচন্দ্র দামকে হত্যা করে গ্রামের একটি কূপের মধ্যে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "মতিউর রহমান মর্তুজা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498841,
+          "archiveUrl": "https://songramernotebook.com/archives/498841",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের পর এই কূপ থেকে অসংখ্য মানুষের কঙ্কাল উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "natore-dhanaidaha-bridge-mass-grave": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলে ঈশ্বরদী দখলের পর পাকিস্তানি সেনাদের একটি দল নাটোরের দিকে অগ্রসর হলে বড়াইগ্রামের রাজাপুর হাটের ধানাইদহে মৃত নদীর ওপরের ব্রিজে স্থানীয় জনতা ও কয়েকজন ইপিআর সদস্য ব্রিজ ভেঙে প্রতিরোধের চেষ্টা করেন। হানাদাররা প্রতিরোধ ভেঙে ফেলে; এ যুদ্ধে ইপিআর সদস্যসহ অনেকে শহীদ হন। তাঁদের কয়েকজনকে ব্রিজের পাশে গণকবর দেওয়া হয়, যার ওপর একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "In April 1971, after capturing Ishwardi, a Pakistani column advancing toward Natore met resistance at the Dhanaidaha bridge over a dead river channel at Rajapur Hat, Baraigram, where local people and a few EPR men had broken the bridge. The troops overcame the resistance; several EPR members and local people were killed. Some of them were buried in a mass grave beside the bridge, now marked by a memorial.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ (১১ এপ্রিল ঈশ্বরদী দখলের পর)",
+        "displayEn": "April 1971 (after the fall of Ishwardi on 11 April)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "ইপিআর সদস্যসহ অনেকে; কয়েকজনকে এখানে গণকবর দেওয়া হয়",
+        "displayEn": "Many, including EPR members; several buried here",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Many killed, including EPR members; several buried in the mass grave",
+            "note": "Entry by Suma Karmakar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial built over the mass grave of those killed in the Dhanaidaha bridge resistance.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "সুমা কর্মকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500019,
+          "archiveUrl": "https://songramernotebook.com/archives/500019",
+          "evidenceSnippetBn": "এখানে স্থানীয় জনগণ ও ইপিআর-এর কয়েকজন সদস্য ধানাইদহ ব্রিজ ভেঙ্গে দিয়ে তাদের প্রতিরোধ করার চেষ্টা করেন।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "সুমা কর্মকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500019,
+          "archiveUrl": "https://songramernotebook.com/archives/500019",
+          "evidenceSnippetBn": "এখানকার প্রতিরোধযুদ্ধে ইপিআর সদস্য ও স্থানীয় অনেকে শহীদ হন। তাদের কয়েকজনকে ধানাইদহ ব্রিজের পাশেই গণকবর দেয়া হয়।"
+        }
+      ]
+    },
+    "natore-poalshura-patpara-mass-grave": {
+      "summaryBn": "গুরুদাসপুরের ধারাবারিষা ইউনিয়নের পশ্চিমে পোয়ালশুড়া-পাটপাড়া গ্রামে ১৯৭১ সালের ১৫ জুলাই সকালে পাকিস্তানি বাহিনী আক্রমণ চালায়; হিন্দু-মুসলমান উভয় সম্প্রদায়ের কয়েকজন সাধারণ মানুষ নিহত হন। ধান কাটার সময় বিলে লুকিয়ে থাকা মজের উদ্দিন প্রামাণিক, আক্কাস আলী ও নাছির উদ্দিনকে বের করে গুলি করে হত্যা করা হয়। স্থানীয়রা তাঁদের গ্রামের কবরস্থানে গণকবর দেয়, সেখানে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "On the morning of 15 July 1971 the Pakistan Army attacked Poalshura-Patpara village west of Dharabarisha Union, Gurudaspur, killing several ordinary Hindu and Muslim villagers. Three farmers — Majer Uddin Pramanik, Akkas Ali and Nasir Uddin — who had hidden in a nearby beel while harvesting were dragged out and shot. Locals buried them together in the village graveyard, where a memorial pillar now stands.",
+      "date": {
+        "iso": "1971-07-15",
+        "displayBn": "১৫ জুলাই ১৯৭১",
+        "displayEn": "15 July 1971"
+      },
+      "casualties": {
+        "min": 3,
+        "max": null,
+        "displayBn": "কয়েকজন; ৩ জনকে গণকবরে সমাহিত (নামসহ)",
+        "displayEn": "Several; 3 named victims buried in the mass grave",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Several killed; 3 named victims buried in the mass grave",
+            "note": "Entry by Suma Karmakar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মজের উদ্দিন প্রামাণিক",
+        "আক্কাস আলী",
+        "নাছির উদ্দিন ওরফে নকছের"
+      ],
+      "memorialStatus": "Memorial pillar built at the mass grave.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "সুমা কর্মকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500775,
+          "archiveUrl": "https://songramernotebook.com/archives/500775",
+          "evidenceSnippetBn": "ধারাবারিষা ইউনিয়নের পশ্চিম দিকে পোয়ালশুড়া-পাটপাড়া গ্রাম অবস্থিত। ১৫ই জুলাই গ্রামের কৃষকরা ক্ষেতে ধান কাটছিলেন। সকাল ১১টার সময় পাকিস্তানি হানাদার বাহিনী গ্রামটিতে আক্রমণ করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "সুমা কর্মকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500775,
+          "archiveUrl": "https://songramernotebook.com/archives/500775",
+          "evidenceSnippetBn": "পরে স্থানীয়রা তাদের পোয়ালশুড়া-পাটপাড়া গ্রামের কবরস্থানে গণকবর দেয়। তাদের স্মরণে সেখানে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।"
+        }
+      ]
+    },
+    "natore-lalpur-nilkuthi-killing-site": {
+      "summaryBn": "গুরুদাসপুরের পোয়ালশুড়া-পাটপাড়া গ্রামের গোসাইপদ সরকার, বানেশ্বর, দীনেশ ও তারাপদ পরিবার নিয়ে গ্রাম ছেড়ে পালানোর পথে পাকিস্তানি হানাদারদের হাতে ধরা পড়েন। তাঁদের লালপুর নীলকুঠিতে নিয়ে গিয়ে হত্যা করা হয়। উৎসে ঘটনার তারিখ বা নিহতের মোট সংখ্যা উল্লেখ নেই।",
+      "summaryEn": "Gosaipada Sarkar, Baneshwar, Dinesh and Tarapada of Poalshura-Patpara village (Gurudaspur) were captured by Pakistani troops while fleeing with their families. They were taken to the Lalpur Nilkuthi (old indigo planters' house) and killed there. The source gives neither the date nor a total death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অন্তত ৪ জন (নামসহ)",
+        "displayEn": "At least 4 named victims",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Four named men (with family members) captured and killed",
+            "note": "Entry by Suma Karmakar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "গোসাইপদ সরকার",
+        "বানেশ্বর",
+        "দীনেশ",
+        "তারাপদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "সুমা কর্মকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500775,
+          "archiveUrl": "https://songramernotebook.com/archives/500775",
+          "evidenceSnippetBn": "একই গ্রামের গোসাইপদ সরকার, বানেশ্বর, দীনেশ ও তারাপদ পরিবারের সদস্যদের নিয়ে গ্রাম ছেড়ে পালাচ্ছিলেন। পথে তারা পাকিস্তানি হানাদারদের হাতে ধরা পড়েন এবং তাদের লালপুর নীলকুঠিতে নিয়ে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "natore-mohanpur-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধকালে নাটোর সদর উপজেলার মোহনপুরে পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগী রাজাকার-আলবদররা গণহত্যা চালায়। নাটোর জেলার অন্যান্য বধ্যভূমির একটি তালিকায় স্থানটির উল্লেখ রয়েছে; ঘটনার তারিখ, বিবরণ বা নিহতের সংখ্যা উৎসে দেওয়া নেই।",
+      "summaryEn": "During the Liberation War the Pakistan Army and its Razakar and Al-Badr collaborators carried out killings at Mohanpur in Natore Sadar upazila, Natore. The place is named in a list of Natore's other killing sites; the source gives no date, details or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "List post #371378 (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        }
+      ]
+    },
+    "natore-lalbazar-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধকালে নাটোর সদর উপজেলার লালবাজারে পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগী রাজাকার-আলবদররা গণহত্যা চালায়। নাটোর জেলার অন্যান্য বধ্যভূমির একটি তালিকায় স্থানটির উল্লেখ রয়েছে; ঘটনার তারিখ, বিবরণ বা নিহতের সংখ্যা উৎসে দেওয়া নেই।",
+      "summaryEn": "During the Liberation War the Pakistan Army and its Razakar and Al-Badr collaborators carried out killings at Lalbazar in Natore Sadar upazila, Natore. The place is named in a list of Natore's other killing sites; the source gives no date, details or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "List post #371378 (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        }
+      ]
+    },
+    "natore-kapuriapatti-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধকালে নাটোর সদর উপজেলার কাপুড়িয়াপট্টিতে পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগী রাজাকার-আলবদররা গণহত্যা চালায়। নাটোর জেলার অন্যান্য বধ্যভূমির একটি তালিকায় স্থানটির উল্লেখ রয়েছে; ঘটনার তারিখ, বিবরণ বা নিহতের সংখ্যা উৎসে দেওয়া নেই।",
+      "summaryEn": "During the Liberation War the Pakistan Army and its Razakar and Al-Badr collaborators carried out killings at Kapuriapatti in Natore Sadar upazila, Natore. The place is named in a list of Natore's other killing sites; the source gives no date, details or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "List post #371378 (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        }
+      ]
+    },
+    "natore-shuklapatti-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধকালে নাটোর সদর উপজেলার শুকলপট্টিতে পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগী রাজাকার-আলবদররা গণহত্যা চালায়। নাটোর জেলার অন্যান্য বধ্যভূমির একটি তালিকায় স্থানটির উল্লেখ রয়েছে; ঘটনার তারিখ, বিবরণ বা নিহতের সংখ্যা উৎসে দেওয়া নেই।",
+      "summaryEn": "During the Liberation War the Pakistan Army and its Razakar and Al-Badr collaborators carried out killings at Shuklapatti in Natore Sadar upazila, Natore. The place is named in a list of Natore's other killing sites; the source gives no date, details or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "List post #371378 (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        }
+      ]
+    },
+    "natore-mallikhati-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধকালে নাটোর সদর উপজেলার মল্লিকহাটিতে পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগী রাজাকার-আলবদররা গণহত্যা চালায়। নাটোর জেলার অন্যান্য বধ্যভূমির একটি তালিকায় স্থানটির উল্লেখ রয়েছে; ঘটনার তারিখ, বিবরণ বা নিহতের সংখ্যা উৎসে দেওয়া নেই।",
+      "summaryEn": "During the Liberation War the Pakistan Army and its Razakar and Al-Badr collaborators carried out killings at Mallikhati in Natore Sadar upazila, Natore. The place is named in a list of Natore's other killing sites; the source gives no date, details or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "List post #371378 (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        }
+      ]
+    },
+    "natore-naribari-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধকালে গুরুদাসপুর উপজেলার নাড়ীবাড়িতে পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগী রাজাকার-আলবদররা গণহত্যা চালায়। নাটোর জেলার অন্যান্য বধ্যভূমির একটি তালিকায় স্থানটির উল্লেখ রয়েছে; ঘটনার তারিখ, বিবরণ বা নিহতের সংখ্যা উৎসে দেওয়া নেই।",
+      "summaryEn": "During the Liberation War the Pakistan Army and its Razakar and Al-Badr collaborators carried out killings at Naribari in Gurudaspur upazila, Natore. The place is named in a list of Natore's other killing sites; the source gives no date, details or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "List post #371378 (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        }
+      ]
+    },
+    "natore-hatiandaha-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধকালে সিংড়া উপজেলার হাতিয়ানদহে পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগী রাজাকার-আলবদররা গণহত্যা চালায়। নাটোর জেলার অন্যান্য বধ্যভূমির একটি তালিকায় স্থানটির উল্লেখ রয়েছে; ঘটনার তারিখ, বিবরণ বা নিহতের সংখ্যা উৎসে দেওয়া নেই।",
+      "summaryEn": "During the Liberation War the Pakistan Army and its Razakar and Al-Badr collaborators carried out killings at Hatiandaha in Singra upazila, Natore. The place is named in a list of Natore's other killing sites; the source gives no date, details or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "List post #371378 (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        }
+      ]
+    },
+    "natore-kalam-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধকালে সিংড়া উপজেলার কলম গ্রামে পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগী রাজাকার-আলবদররা গণহত্যা চালায়। নাটোর জেলার অন্যান্য বধ্যভূমির একটি তালিকায় স্থানটির উল্লেখ রয়েছে; ঘটনার তারিখ, বিবরণ বা নিহতের সংখ্যা উৎসে দেওয়া নেই।",
+      "summaryEn": "During the Liberation War the Pakistan Army and its Razakar and Al-Badr collaborators carried out killings at Kalam village in Singra upazila, Natore. The place is named in a list of Natore's other killing sites; the source gives no date, details or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Not stated",
+            "note": "List post #371378 (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371378,
+          "archiveUrl": "https://songramernotebook.com/archives/371378",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকার-আলবদররা নাটোর সদর উপজেলার দত্তপাড়া, মোহনপুর, লালবাজার, কাপুড়িয়াপট্টি, শুকলপট্টি, মল্লিকহাটি, বড়াইগ্রাম উপজেলার বনপাড়া ক্যাথলিক মিশন, গুরুদাসপুর উপজেলার নাড়ীবাড়ি এবং সিংড়া উপজেলার হাতিয়ানদহ ও কলম গ্রামে গণহত্যা চালায়।"
+        }
+      ]
+    }
+  }
+}
