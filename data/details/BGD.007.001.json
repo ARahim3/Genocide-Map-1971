@@ -1,0 +1,710 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.007.001",
+    "district": "Dinajpur",
+    "districtBn": "দিনাজপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "dinajpur-birol-killing-field": {
+      "summaryBn": "১৯৭১ সালের ডিসেম্বরের প্রথম সপ্তাহে মুক্তিযোদ্ধা ও মিত্রবাহিনীর প্রতিরোধের মুখে বিরল থেকে পিছু হটে পাকিস্তানি সেনারা ১২ ডিসেম্বর বহলা গ্রামে অবস্থান নেয়। সন্ধ্যায় মাগরিবের আজানের পর তারা বাড়ি বাড়ি অভিযান চালিয়ে ৭ বছরের শিশু থেকে বৃদ্ধ পর্যন্ত ৪৩ জন পুরুষকে ধরে এনে গ্রামের দক্ষিণে ফাঁকা মাঠে সারিবদ্ধ করে দাঁড় করায়। মাগরিবের নামাজ পড়ার অনুমতি দিয়ে দুই রাকাত নামাজ আদায়কালেই হালকা মেশিনগানের গুলিতে ৪৩ জনকে হত্যা করে পুরো গ্রাম পুরুষশূন্য করে দেয়। ১৩ ডিসেম্বর ভোরে হানাদাররা গ্রাম ছাড়ার পর বিজয়ের পরদিন ১৭ ডিসেম্বর স্থানীয়রা ৪৩ শহীদের লাশ গণকবরে সমাহিত করেন।",
+      "summaryEn": "Retreating from Birol under joint freedom fighter and allied resistance in early December 1971, Pakistani forces entered Bohla village on 12 December and conducted house-to-house raids, rounding up 43 males ranging from 7-year-old boys to elderly men in an open field south of the village. After allowing them to begin Maghrib prayers, soldiers opened fire with light machine guns mid-prayer, killing all 43 and leaving the village bereft of men. Pakistani troops withdrew toward Dinajpur town on the morning of 13 December, and locals buried the 43 martyrs in a mass grave on 17 December.",
+      "date": {
+        "iso": "1971-12-12",
+        "displayBn": "১২ ডিসেম্বর ১৯৭১",
+        "displayEn": "12 December 1971"
+      },
+      "casualties": {
+        "min": 43,
+        "max": 43,
+        "displayBn": "৪৩ জন",
+        "displayEn": "43",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "43",
+            "note": "Birol Freedom Fighter Sangsad Deputy Commander Rahman Ali documents 43 males massacred during Maghrib prayer"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Mass grave established on 17 December 1971; local MP later initiated renovation of the mass grave and construction of a memorial monument.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371260,
+          "archiveUrl": "https://songramernotebook.com/archives/371260",
+          "evidenceSnippetBn": "দু’রাকাত নামাজ আদায় করার সঙ্গে সঙ্গে পাকিস্তানি হানাদারদের হালকা মেশিনগানের গুলিতে ঢলে পড়ে ৪৩ জন মানুষ।"
+        }
+      ]
+    },
+    "dinajpur-parbatipur-home-signal": {
+      "summaryBn": "১৯৭১ সালের পুরো নয় মাস জুড়ে পার্বতীপুর রেলওয়ে জংশন ও এর কয়েকশ গজ উত্তরে হোম সিগন্যাল সংলগ্ন রেলওয়ে জমি উত্তরবঙ্গের অন্যতম প্রধান হত্যা ও নির্যাতনকেন্দ্র ছিল। কুষ্টিয়ার কুমারখালী, পঞ্চগড়, লালমনিরহাট ও চিলাহাটি রেলপথসহ পার্বতীপুরের গ্রামাঞ্চল থেকে ধরে আনা অসংখ্য বাঙালি নারী-পুরুষ-শিশুকে পাশবিক নির্যাতনের পর হত্যা করে মাটিচাপা দেওয়া হতো এবং বহু মানুষকে নয়টি বড় রেলইঞ্জিনের জ্বলন্ত বয়লারে নিক্ষেপ করা হতো। প্রত্যক্ষদর্শী ও মুক্তিযোদ্ধা কমান্ডারদের হিসাবে এখানে কমপক্ষে এক হাজার থেকে বিশ হাজার বাঙালিকে হত্যা করা হয়, যাদের মধ্যে সঙ্গীতশিল্পী মনুদা, ব্যাংকার সজির উদ্দিন, শিক্ষক ওয়াহিদুর রহমান, ইঞ্জিনিয়ার ওবায়েদুল, ডাক্তার জব্বার ও হাওড়া ইউনিয়নের আওয়ামী লীগপন্থী চেয়ারম্যান ছিলেন। ১৯৭২ সালের শুরুতে হোম সিগন্যালের কাছে বৃহত্তম গণকবরটি আবিষ্কৃত হয় এবং স্বাধীনতার দুই যুগ পর সেখানে একটি স্মৃতিস্তম্ভ নির্মিত হলেও অরক্ষিত স্থানটি দখল হয়ে বস্তি গড়ে উঠছে।",
+      "summaryEn": "Throughout the nine months of 1971, Parbatipur Railway Junction and the railway land a few hundred yards north near the Home Signal functioned as one of North Bengal's largest torture and killing centers. Abducted civilians brought along rail corridors from Kumarkhali, Panchagarh, Lalmonirhat, Chilahati, and rural Parbatipur were tortured, executed, buried in mass graves, or thrown alive and dismembered into the burning boilers of nine large railway locomotives. Estimates range from no fewer than 1,000 (cited by local freedom fighter commander Siddiq Hossain) up to 20,000 across the Parbatipur railway complex (recorded in Muktijuddho Kosh), with victims including singer Monuda, banker Sajir Uddin, teacher Wahidur Rahman, engineer Obaidul, Dr. Jabbar, and the chairman of Haora Union. Although a memorial was erected two decades after liberation where the largest mass grave was uncovered in early 1972, the unprotected ground faces encroachment.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মার্চ – ডিসেম্বর ১৯৭১",
+        "displayEn": "March – December 1971"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": 20000,
+        "displayBn": "১,০০০–২০,০০০ জন",
+        "displayEn": "1,000–20,000",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "20,000",
+            "note": "Sukumar Biswas entry cites eyewitness estimates of 20,000 Bengalis killed at the Parbatipur railway killing center (locomotive boilers & Home Signal mass grave)"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "1,000+",
+            "note": "Liberation War Museum compilation (#371261, citing Biswas p. 92 & Hasan pp. 413–414) quotes Parbatipur FF Commander Siddiq Hossain estimating at least 1,000 killed at Home Signal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "সঙ্গীতশিল্পী মনুদা",
+        "ব্যাংকার সজির উদ্দিন",
+        "শিক্ষক ওয়াহিদুর রহমান",
+        "ইঞ্জিনিয়ার ওবায়েদুল",
+        "ডাক্তার জব্বার",
+        "হাওড়া ইউনিয়নের চেয়ারম্যান (পার্বতীপুর)"
+      ],
+      "memorialStatus": "A memorial monument was erected two decades after independence, but the unprotected killing field and mass grave are being encroached upon by slums.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485031,
+          "archiveUrl": "https://songramernotebook.com/archives/485031",
+          "evidenceSnippetBn": "খালেকুজ্জামান মুকুল জানিয়েছেন, ‘১৯৭২ সালের গোড়ার দিকে শহরের মাঝখানে পার্বতীপুর রেলস্টেশন থেকে কয়েক শ গজ উত্তরে হোম সিগন্যালের কাছে সবচেয়ে বড় গণকবরটি আবিষ্কৃত হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371261,
+          "archiveUrl": "https://songramernotebook.com/archives/371261",
+          "evidenceSnippetBn": "রেলওয়ে হোম সিগন্যালের কাছে এই নারকীয় হত্যাযজ্ঞ হওয়ায় এর নাম হয়েছে হোম সিগন্যাল বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৩-৪১৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371261,
+          "archiveUrl": "https://songramernotebook.com/archives/371261",
+          "evidenceSnippetBn": "বিভিন্ন এলাকার নারী-পুরুষ-শিশু ধরে এনে এখানে পাশবিক নির্যাতনসহ বিভিন্নভাবে নির্যাতন করে হত্যা করে তারা।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-03-25",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371261,
+          "archiveUrl": "https://songramernotebook.com/archives/371261",
+          "evidenceSnippetBn": "পার্বতীপুর উপজেলা মুক্তিযোদ্ধা কমান্ডার সিদ্দিক হোসেন জানান, স্বাধীনতা যুদ্ধের পুরো সময়টা জুড়ে পাকিস্তান হানাদার বাহিনী এখানে হত্যাযজ্ঞ চালায়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-24",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371261,
+          "archiveUrl": "https://songramernotebook.com/archives/371261",
+          "evidenceSnippetBn": "এখানে হত্যা করা হয়েছে সঙ্গীত শিল্পী মনুদা, ব্যাংকার সজির উদ্দিন, শিক্ষক ওয়াহিদুর রহমান, ইঞ্জিনিয়ার ওবায়েদুল ডাক্তার জব্বারকে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488381,
+          "archiveUrl": "https://songramernotebook.com/archives/488381",
+          "evidenceSnippetBn": "পার্বতীপুর রেল হোম সিগন্যাল গণকবর"
+        }
+      ]
+    },
+    "dinajpur-chirirbandar-jb-school": {
+      "summaryBn": "পাকিস্তানি সেনাদের শক্ত ঘাঁটি সৈয়দপুরের লাগোয়া চিরিরবন্দর উপজেলার ইছবপুর ইউনিয়নের কামারপাড়া গ্রাম মুক্তিযোদ্ধাদের সহযোগিতা করায় হানাদারদের লক্ষ্যবস্তুতে পরিণত হয়। ১৯৭১ সালের ২৬ অক্টোবর কাকডাকা ভোরে পাকিস্তানি সেনারা গ্রামটিতে আক্রমণ চালিয়ে যাকে সামনে পায় তাকেই ধরে এনে স্থানীয় জেবি স্কুল মাঠে সারিবদ্ধ করে ব্রাশফায়ারে হত্যা করে। এতে শওকত আলী, রবীন্দ্র কর্মকার, বিনোদ কর্মকার, কামিনী কর্মকার, ধনপতি, নগেন, শাহাদাৎ মিস্ত্রি, রমা নাথ, করুণা কান্ত ও ধনঞ্জয় কর্মকারসহ অন্য স্থান থেকে ধরে আনা ৭ জন অজ্ঞাত ব্যক্তি ও আরও অনেকে শহীদ হন এবং সবাইকে একসঙ্গে বেঁধে একটি গর্তে পুঁতে ফেলা হয়। এলাকাবাসীর দেওয়া চিহ্নিতকরণ সাইনবোর্ডটিও বর্তমানে আর অবশিষ্ট নেই।",
+      "summaryEn": "Located adjacent to the Pakistani stronghold of Saidpur, Kamarpara village in Ichabpur Union, Chirirbandar, was targeted for supporting freedom fighters. At dawn on 26 October 1971, Pakistani soldiers raided the village, rounded up residents onto the local JB School ground, and gunned them down in a line. At least 17 people—including 10 identified villagers, 7 unidentified detainees brought from elsewhere, and others—were killed, tied together, and buried in a single pit; a community signboard once marking the grave has since disappeared.",
+      "date": {
+        "iso": "1971-10-26",
+        "displayBn": "২৬ অক্টোবর ১৯৭১",
+        "displayEn": "26 October 1971"
+      },
+      "casualties": {
+        "min": 17,
+        "max": null,
+        "displayBn": "কমপক্ষে ১৭+ জন (১০ জন চিহ্নিত, ৭ জন অজ্ঞাত ও আরও অনেকে)",
+        "displayEn": "At least 17+ (10 named, 7 unidentified & others)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "17+ (10 named local martyrs + 7 unidentified outsiders + others)",
+            "note": "Archive post #371262 citing freedom fighter Shah Mahtab Sarker and martyrs' families"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "শওকত আলী",
+        "রবীন্দ্র কর্মকার",
+        "বিনোদ কর্মকার",
+        "কামিনী কর্মকার",
+        "ধনপতি",
+        "নগেন",
+        "শাহাদাৎ মিস্ত্রি",
+        "রমা নাথ",
+        "করুণা কান্ত",
+        "ধনঞ্জয় কর্মকার"
+      ],
+      "memorialStatus": "Unpreserved; a signboard previously placed by locals to mark the killing field and mass grave is no longer present, and victims' families continue to demand preservation.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371262,
+          "archiveUrl": "https://songramernotebook.com/archives/371262",
+          "evidenceSnippetBn": "হানাদাররা যাকেই সামনে পেয়েছে তাঁকেই ধরে নিয়ে স্থানীয় জেবি স্কুল মাঠে লাইন করে দাঁড় করায়।"
+        }
+      ]
+    },
+    "dinajpur-setabganj-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৯ এপ্রিল পাকিস্তানি সেনারা বোচাগঞ্জের সেতাবগঞ্জে প্রবেশ করে আজিমাবাদ মহল্লার আনসার ক্লাবে (চিনিকল রোড ও থানা রোড সংলগ্ন) মমতাজ খানের নেতৃত্বে সেনাক্যাম্প স্থাপন করে এবং ব্যাপক গণহত্যা ও নারী নির্যাতন শুরু করে। বিজয়ের পূর্ব পর্যন্ত বীরগঞ্জ, কাহারোল ও বোচাগঞ্জসহ বিভিন্ন এলাকা থেকে বৈরচুনা, রণগাঁ ও মোল্লাপাড়া সীমান্ত পথে ভারতে পালিয়ে যাওয়া শরণার্থী ও গ্রামবাসীদের ধরে এনে আনসার ক্লাবের দক্ষিণ পাশে রেললাইনের উত্তর দিকের বড় পুকুর ও গর্তে কয়েকশ মানুষকে হত্যা ও মাটিচাপা দেওয়া হয় (একটি গর্তেই শতাধিক লাশ পুঁতে রাখা হয়)। এছাড়া চিনিকলের এক কিলোমিটার জুড়ে, তৎকালীন সিও (ডেভেলপমেন্ট) কার্যালয় এবং বোচাগঞ্জ উপজেলা হাসপাতাল সংলগ্ন রাস্তার ধারেও হত্যাকাণ্ড চলে। এসব বধ্যভূমি ও গণকবর সংরক্ষিত হয়নি; পুকুর ভরাট করে এবং রেলওয়ে জমির গণকবরের ওপর বাড়িঘর ও দোকানপাট নির্মিত হয়েছে।",
+      "summaryEn": "Entering Setabganj in Bochaganj on 19 April 1971, Pakistani forces under Momtaz Khan established a camp at the Azimabad Ansar Club (along Sugar Mill / Thana Road) and launched sustained killings and sexual violence with Razakar assistance. Until liberation, hundreds of villagers and refugees fleeing toward the Indian border via Bairchuna, Rangaon, and Mollapara were abducted, looted, and executed at the large pond and pit south of Ansar Club north of the railway line—with over a hundred unidentified bodies buried in a single pit—while killings also extended across a 1-km stretch of Setabganj Sugar Mill, the former CO (Development) office, and near Bochaganj Upazila Hospital. None of these sites have been preserved, and the filled-in pond and railway-land mass grave have been built over with houses and shops.",
+      "date": {
+        "iso": "1971-04-19",
+        "displayBn": "১৯ এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "19 April – December 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "কয়েকশ মানুষ (একটি গর্তেই শতাধিক লাশ)",
+        "displayEn": "Several hundred (100+ buried in a single pit near Ansar Club)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "Hundreds of civilians and fleeing refugees",
+            "note": "Azharul Azad Jewel entry documents continuous executions from 19 April until liberation at the pond beside Azimabad Ansar Club"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Several hundred killed; 100+ buried in one pit",
+            "note": "Archive post #371264 citing Bochaganj FF Commander Md. Zafarullah on the Sugar Mill & Ansar Club camp mass grave"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Momtaz Khan)",
+        "Razakar"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unpreserved; the killing-field pond and railway-land mass grave near Azimabad Ansar Club have been filled in and built over with houses and shops.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496783,
+          "archiveUrl": "https://songramernotebook.com/archives/496783",
+          "evidenceSnippetBn": "ক্লাবের দক্ষিণ পাশে ১৫-২০ গজ দূরে পাকা রাস্তার পশ্চিমে এবং রেল লাইনের উত্তর দিকে একটি বড় পুকুর ছিল, যা পাকিস্তানি সেনা ও রাজাকার বাহিনী বধ্যভূমি হিসেবে ব্যবহার করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371264,
+          "archiveUrl": "https://songramernotebook.com/archives/371264",
+          "evidenceSnippetBn": "চিনিকল রোডে আনসার ক্লাবে পাক হানাদার ক্যাম্প স্থাপন করায় তারা এখানে কয়েকশ লোককে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488381,
+          "archiveUrl": "https://songramernotebook.com/archives/488381",
+          "evidenceSnippetBn": "সেতাবগঞ্জ উন্নয়নকেন্দ্র বধ্যভূমি"
+        }
+      ]
+    },
+    "dinajpur-chararhat-killing-field": {
+      "summaryBn": "বিজুইল হাটখোলায় মুক্তিযোদ্ধাদের হামলায় সাতজন পাকিস্তানি সেনা নিহত হওয়ার প্রতিশোধ নিতে রাজাকার গাড়োয়ান আবদুস সাত্তারের খবরে ১৯৭১ সালের ৯ অক্টোবর রাতে হানাদাররা নবাবগঞ্জ উপজেলার চড়ারহাট (প্রাণকৃষ্ণপুর) ও লাগোয়া আন্দোল গ্রাম ঘেরাও করে। ১০ অক্টোবর ভোরে ভাঙা কালভার্ট ও সেতু মেরামতের কথা বলে পুরুষদের দলার দরগা ও গ্রামের পূর্ব প্রান্তের মাঠে জড়ো করে নির্বিচারে ব্রাশফায়ার চালানো হয় এবং আন্দোল গ্রামে বাড়ি বাড়ি ঢুকে পুরুষদের হত্যা করা হয়। এ গণহত্যায় নবাবগঞ্জ মুক্তিযোদ্ধা কমান্ডার আব্দুর রহমানের হিসাবে ৯৮ জন (চড়ারহাটে ২ নারীসহ ৬৭ ও আন্দোল গ্রামে ৩১ জন) এবং মুক্তিযুদ্ধ কোষের বিবরণে ১৫৭ জন শহীদ হন; বহু কবরে একসঙ্গে ৪–৫টি লাশ জানাজা ও কাফন ছাড়াই দাফন করতে হয়। ঘটনার ৪০ বছর পর ২০১১ সালের ২৮ সেপ্টেম্বর এখানে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "In reprisal for a freedom-fighter ambush at Bijuil Hatkhola that killed seven Pakistani soldiers—reported to Birampur camp by surviving Razakar cart-driver Abdus Sattar—Pakistani forces encircled Chararhat (Prankrishnapur) and neighboring Andol villages in Nababganj on the night of 9 October 1971. On 10 October, troops lured men to Dalar Darga and an eastern village seedbed under the pretext of repairing a broken culvert/bridge, mowed them down with submachine guns, and went house-to-house shooting men in Andol. Casualty figures range from 98 (67 in Chararhat and 31 in Andol, per local commander Abdur Rahman) to 157 (per Muktijuddho Kosh), with victims buried 4–5 to a pit without shrouds; a memorial monument was constructed on 28 September 2011.",
+      "date": {
+        "iso": "1971-10-10",
+        "displayBn": "১০ অক্টোবর ১৯৭১",
+        "displayEn": "10 October 1971"
+      },
+      "casualties": {
+        "min": 98,
+        "max": 157,
+        "displayBn": "৯৮–১৫৭ জন",
+        "displayEn": "98–157",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "157",
+            "note": "Sajedur Rahman Shilu entry (pp. 107–108) records 157 villagers massacred from Chararhat & Andol at Dalar Darga"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "98 (67 in Chararhat + 31 in Andol)",
+            "note": "Archive post #371263 (p. 313) cites Nababganj FF Commander Abdur Rahman's tally of 98 while also noting the 157 count"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakar (cart-driver Abdus Sattar)"
+      ],
+      "namedMartyrs": [
+        "মনছের আলী (চড়ারহাট)",
+        "মকবুল হোসেন (চড়ারহাট)",
+        "আবদুল গফুর (আন্দোল)",
+        "তছির উদ্দিন (আন্দোল)"
+      ],
+      "memorialStatus": "A memorial monument was constructed on 28 September 2011, forty years after the massacre.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সাজেদুর রহমান শিলু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484529,
+          "archiveUrl": "https://songramernotebook.com/archives/484529",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনীর নির্বিচার গুলিবর্ষণে সেদিন এ দুটো গ্রামে শহীদ হয়েছিল ১৫৭ জন।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩১৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371263,
+          "archiveUrl": "https://songramernotebook.com/archives/371263",
+          "evidenceSnippetBn": "দিনাজপুরের নবাবগঞ্জ উপজেলার চড়ারহাট এবং এ গ্রামের লাগোয়া গ্রাম আন্দোল-এ ৯৮ জন সাধারণ গ্রামবাসীকে নির্বিচারে গুলি করে হত্যা করে পাকিস্তানি সেনারা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "১০৭-১০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371263,
+          "archiveUrl": "https://songramernotebook.com/archives/371263",
+          "evidenceSnippetBn": "তবে এ হত্যাকাণ্ডের বর্ণনায় অন্যত্র বলা হয়েছে ১০ অক্টোবর দিনাজপুরের নবাবগঞ্জ থানার চড়ারহাট ও আন্দোল গ্রামে পাক হানাদার বাহিনীর নির্বিচার গুলিবর্ষণে ১৫৭ জন শহীদ হন।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488381,
+          "archiveUrl": "https://songramernotebook.com/archives/488381",
+          "evidenceSnippetBn": "চড়ারহাট গণহত্যা ও বধ্যভূমি"
+        }
+      ]
+    },
+    "dinajpur-balahar-mass-grave": {
+      "summaryBn": "দিনাজপুরের ঘোড়াঘাট উপজেলার হাকিমপুর-ঘোড়াঘাট সড়ক সংলগ্ন ভৌগোলিকভাবে গুরুত্বপূর্ণ বলাহার এলাকায় মুক্তিযুদ্ধকালে পাকিস্তানি হানাদার বাহিনীর একটি ক্যান্টনমেন্ট ছিল। ১৯৭১ সালের ২৫ মার্চের পর স্থানীয় আনসার ও মুজাহিদ বাহিনীতে কর্মরত অবাঙালি সহযোগী এবং রাজাকার-আলবদরদের সহায়তায় পাকবাহিনী ঘোড়াঘাটে হত্যা, লুণ্ঠন ও সন্ত্রাসের রাজত্ব কায়েম করে। এপ্রিল-মে মাসে হানাদার ও তাদের দোসররা বলাহারে দুই শতাধিক নিরীহ সাধারণ মানুষকে হত্যা করে মাটিতে পুঁতে রাখে।",
+      "summaryEn": "Located along the strategically important Hakimpur–Ghoraghat road in Ghoraghat Upazila, Balahar hosted a Pakistani military cantonment during the 1971 Liberation War. Following 25 March, Pakistani troops collaborated with local Razakars, Al-Badr, and non-Bengali Ansar and Mujahid personnel to unleash a reign of terror across Ghoraghat. In April–May 1971, they executed over 200 unarmed civilians at Balahar and buried their bodies in a mass grave.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল – মে ১৯৭১",
+        "displayEn": "April – May 1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "দুই শতাধিক",
+        "displayEn": "200+",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "200+",
+            "note": "Md. Osman Gani entry records over 200 civilians killed and buried at Balahar in April–May 1971"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakar",
+        "Al-Badr",
+        "Local non-Bengali (Bihari) Ansar & Mujahid collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. ওসমান গনী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501184,
+          "archiveUrl": "https://songramernotebook.com/archives/501184",
+          "evidenceSnippetBn": "তারা এপ্রিল-মে মাসে এখানে দুই শতাধিক লোককে হত্যা করে মাটিতে পুঁতে রাখে।"
+        }
+      ]
+    },
+    "dinajpur-dugdugi-mass-grave": {
+      "summaryBn": "ঘোড়াঘাট উপজেলার ২ নং পালশা ইউনিয়নে উসমানপুর-হিলি রোড ও ভাদুরিয়া বাজার সড়কের সংযোগস্থলে অবস্থিত ডুগডুগি বাজারে মুক্তিযুদ্ধকালে বিবিসি ও স্বাধীন বাংলা বেতার কেন্দ্রের খবর শুনতে মানুষের ভিড় জমত। উন্নত যোগাযোগ অথচ নিভৃত অবস্থান হওয়ায় স্থানটি পাকিস্তানি বাহিনী ও তাদের দোসরদের নজরে পড়ে এবং তারা স্বাধীনতাকামী বাঙালিদের ধরে এনে এখানে গুলি করে হত্যা ও মাটিচাপা দিত। ১৯৭১ সালের মার্চ থেকে মে পর্যন্ত পাকসেনা, আলবদর, রাজাকার ও বিহারিরা এখানে প্রায় ৩০০ মানুষকে হত্যা করে গণকবর দেয়, যাদের মধ্যে পুরুইলের বক্স আলী, তাঁর ভাই মকসেদ, দুই পুত্র নবীবর ও মফিজ, বগা মণ্ডল ও তাঁর ছেলে সিরাজ উদ্দিনের পরিচয় জানা গেছে।",
+      "summaryEn": "During 1971, crowds gathered at Dugdugi Bazar in Palsha Union, Ghoraghat—at the junction of the Osmanpur–Hili Road and Bhaduria Bazar road—to listen to BBC and Swadhin Bangla Betar Kendra broadcasts, drawing the attention of Pakistani forces and collaborators. Between March and May 1971, Pakistani soldiers alongside Al-Badr, Razakars, and local Bihari collaborators brought pro-liberation Bengalis to this secluded yet accessible hub, shooting roughly 300 people dead and burying them in mass graves. Identified martyrs include Baks Ali of Puruil, his brother Mokshed, his two sons Nabibor and Mofiz, Baga Mondal, and his son Siraj Uddin.",
+      "date": {
+        "iso": "1971-03",
+        "displayBn": "মার্চ – মে ১৯৭১",
+        "displayEn": "March – May 1971"
+      },
+      "casualties": {
+        "min": 300,
+        "max": null,
+        "displayBn": "প্রায় ৩০০ জন",
+        "displayEn": "~300",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "~300",
+            "note": "Md. Osman Gani entry documents approximately 300 civilians executed and buried between March and May 1971"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr",
+        "Razakar",
+        "Local Bihari collaborators"
+      ],
+      "namedMartyrs": [
+        "বক্স আলী (পুরুইল)",
+        "মকসেদ",
+        "নবীবর",
+        "মফিজ",
+        "বগা মণ্ডল",
+        "সিরাজ উদ্দিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "মো. ওসমান গনী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499487,
+          "archiveUrl": "https://songramernotebook.com/archives/499487",
+          "evidenceSnippetBn": "মার্চ থেকে মে পর্যন্ত এখানে প্রায় ৩০০ লোককে হত্যা করে কবর দেয়া হয়।"
+        }
+      ]
+    },
+    "dinajpur-chehelgazi-mazar-mass-grave": {
+      "summaryBn": "দিনাজপুর জেলা সদর থেকে ৫ কিলোমিটার উত্তরে চেহেলগাজী ইউনিয়নে দিনাজপুর-তেঁতুলিয়া মহাসড়কের পশ্চিম পার্শ্বে ঐতিহ্যবাহী চেহেলগাজী মাজার গণকবর অবস্থিত। প্রায় ৫৪ ফুট দীর্ঘ এ প্রাচীন মাজারে মোগল আমলের চল্লিশ জন গাজী দরবেশের সমাধি রয়েছে। ১৯৭২ সালের ৬ জানুয়ারি দিনাজপুর শহরের মহারাজা হাইস্কুল প্রাঙ্গণে সংঘটিত ট্র্যাজেডিতে শহীদ প্রায় পাঁচশত মুক্তিযোদ্ধার মধ্য থেকে উদ্ধারকৃত ১৬০ জনের মরদেহ পরদিন ৭ জানুয়ারি এই মাজার শরীফে সমাহিত করা হয়।",
+      "summaryEn": "Chehelgazi Mazar Mass Grave lies 5 km north of Dinajpur district headquarters on the west side of the Dinajpur–Tentulia highway in Chehelgazi Union, within the historic 54-foot-long Mughal-era shrine of forty Gazi dervishes. Following the 6 January 1972 tragedy at Maharaja High School grounds in Dinajpur town in which approximately 500 freedom fighters were martyred, the recovered bodies of 160 martyrs were buried here on 7 January 1972.",
+      "date": {
+        "iso": "1972-01-07",
+        "displayBn": "৬–৭ জানুয়ারি ১৯৭২",
+        "displayEn": "6–7 January 1972"
+      },
+      "casualties": {
+        "min": 160,
+        "max": 500,
+        "displayBn": "১৬০ জন সমাহিত (প্রায় ৫০০ শহীদের মধ্যে)",
+        "displayEn": "160 buried (of ~500 martyred freedom fighters)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "160 recovered & buried (out of ~500 freedom fighters martyred on 6 Jan 1972)",
+            "note": "Masudul Haque entry documents the Maharaja High School tragedy and burial at Chehelgazi Mazar"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Martyrs buried within the historic Chehelgazi Mazar shrine complex.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "মাসুদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499082,
+          "archiveUrl": "https://songramernotebook.com/archives/499082",
+          "evidenceSnippetBn": "১৯৭২ সালের ৬ই জানুয়ারি দিনাজপুর শহরস্থ মাহারাজা হাইস্কুল প্রাঙ্গণে সংঘটিত ট্র্যাজেডিতে শহীদ প্রায় পাঁচশত মুক্তিযোদ্ধার মাত্র ১৬০ জনের লাশ উদ্ধার করে পরের দিন ৭ই জানুয়ারি এই মাজার শরীফে সমাহিত করা হয়।"
+        }
+      ]
+    },
+    "dinajpur-ghoraghat-dakbangla-mass-grave": {
+      "summaryBn": "ঘোড়াঘাট থানা সদরের অতি সন্নিকটে ঘোড়াঘাট ডাকবাংলোর পূর্বপাশে মুক্তিযুদ্ধের একটি বড় গণকবর অবস্থিত। ১৯৭১ সালে লে. আফজালের সার্বিক দায়িত্বে ও স্থানীয় অবাঙালি আলবদর, রাজাকার, আলশামস ও মুজাহিদ বাহিনীর সহায়তায় রাজিয়া চৌধুরী উচ্চ বালিকা বিদ্যালয়, হোসেনপুর আমবাগান, বলাহার ও দক্ষিণ জয়দেবপুরে পাকিস্তানি ক্যাম্প স্থাপন করে ব্যাপক নির্যাতন ও হত্যাযজ্ঞ চালানো হয়; ২৩ মে মুজাহিদ বাহিনীর মেজর বদর উদ্দীনকে ২১ দিন নির্যাতনের পর হত্যা করা হয়। দখলদার বাহিনী ও দোসররা কিশোরগাড়ি, রামচন্দ্রপুর, কাশিয়াবাড়ি ও করতোয়া পাড়ায় লুটপাট চালিয়ে ১৬৫ জনকে ধরে আনে এবং তাদের অনেককে ঘোড়াঘাট ডাকবাংলোর পূর্বপাশে হত্যা করে মাটিচাপা দেয়। বর্তমানে পৌরসভার আওতাধীন স্থানটিতে একটি স্মৃতিফলক রয়েছে।",
+      "summaryEn": "Located immediately east of Ghoraghat Dakbangla near the thana headquarters, this mass grave dates from the 1971 Pakistani occupation of Ghoraghat under Lt. Afzal, supported by local non-Bengali Razakar, Al-Badr, Al-Shams, and Mujahid collaborators operating camps at Razia Chowdhury Girls High School, Hossainpur Ambagan, Balahar, and Dakshin Joydebpur. On 23 May, pro-liberation Mujahid officer Major Badar Uddin was killed after 21 days of torture, while occupation forces and collaborators raided Kishorgari, Ramchandrapur, Kashiabari, and Karatoya Para, abducting 165 villagers and executing and burying many of them east of the Dakbangla. A memorial plaque now marks the site within Ghoraghat Municipality.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১ (২৩ মে ও মুক্তিযুদ্ধকালীন)",
+        "displayEn": "May 1971 (23 May & during the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": 165,
+        "displayBn": "বহু মানুষ (ধরে আনা ১৬৫ জনের অনেকে ও মেজর বদর উদ্দীন)",
+        "displayEn": "Many civilians (many of 165 abducted villagers, plus Maj. Badar Uddin)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Many of 165 abducted civilians buried east of Dakbangla (plus Maj. Badar Uddin killed 23 May)",
+            "note": "Md. Osman Gani entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Lt. Afzal)",
+        "Razakar",
+        "Al-Badr",
+        "Al-Shams",
+        "Mujahid",
+        "Local Bihari collaborators"
+      ],
+      "namedMartyrs": [
+        "মেজর বদর উদ্দীন (মুজাহিদ বাহিনী)"
+      ],
+      "memorialStatus": "A memorial plaque (স্মৃতিফলক) stands at the site within Ghoraghat Municipality.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "মো. ওসমান গনী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498821,
+          "archiveUrl": "https://songramernotebook.com/archives/498821",
+          "evidenceSnippetBn": "পরে তাদের অনেককে ঘোড়াঘাট ডাকবাংলোর পূর্বপাশে হত্যা করে পুঁতে রাখে।"
+        }
+      ]
+    },
+    "dinajpur-kanahar-killing-field": {
+      "summaryBn": "দিনাজপুরের ফুলবাড়ী উপজেলা শহরের উত্তর পাশে ঈদগাহ সংলগ্ন কানাহার পুকুরের উত্তর, দক্ষিণ ও পশ্চিম পাড় ১৯৭১ সালের এপ্রিলের প্রথম সপ্তাহ থেকে নভেম্বরের শেষ পর্যন্ত বধ্যভূমি ও গণকবর হিসেবে ব্যবহৃত হয়। শান্তি কমিটির চেয়ারম্যান রুম মোমিন, কেনান সরকার, রাজাকার কমান্ডার সগির আলী, ক্যাপ্টেন সানাউল্লা ও স্থানীয় বিহারিদের সহায়তায় পাকিস্তানি সেনারা ফুলবাড়ী ও দূর-দূরান্ত থেকে নিরীহ বাঙালিদের ধরে এনে দিনভর শহরের মিলিটারি ক্যাম্পে নির্যাতন করে রাতে কানাহার পুকুরপাড়ে গুলি বা জবাই করে হত্যা করত। বহু লাশ মাটিচাপা দিত বা ফেলে রাখত, যা পরে এলাকাবাসী কবর দিতেন। দূর-দূরান্তের বহু শহীদের পরিচয় না মিললেও ডাঙ্গা এলাকার মছির উদ্দিনসহ পাঁচজন, শামসুদ্দিন হাজী ও স্থানীয় আওয়ামী লীগ নেতার মা মোছা. সন্দেষিনীসহ ১৩ জন স্থানীয় শহীদের পরিচয় পাওয়া গেছে।",
+      "summaryEn": "From the first week of April through the end of November 1971, the north, south, and west banks of Kanahar Pond—beside a walled Eidgah just north of Fulbari town—served as a nightly execution ground and mass grave. Aided by Peace Committee chairman Rum Momin, Kenan Sarker, Razakar commander Sagir Ali, Capt. Sanaullah, and local Bihari collaborators, Pakistani soldiers detained suspected liberation sympathizers at the town military camp by day and shot or slaughtered them at Kanahar Pond by night. While many victims brought from outside Fulbari remained unidentified, 13 local martyrs have been documented, including five men from Danga led by Moshir Uddin, Shamsuddin Haji, and Mosammat Sandeshini (mother of local Awami League secretary Mozaffar Hossain).",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল – নভেম্বর ১৯৭১",
+        "displayEn": "April – November 1971"
+      },
+      "casualties": {
+        "min": 14,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (কমপক্ষে ১৪+ জন, ১৩ জন স্থানীয় শহীদের পরিচয় প্রাপ্ত)",
+        "displayEn": "Numerous civilians (at least 14+, including 13 identified local martyrs)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Nightly executions Apr–Nov 1971 (at least 14+ local victims, 13 named, plus unidentified outsiders)",
+            "note": "Abdul Jalil Ahmed entry (5 from Danga including 4 named + 9 other named local martyrs + unidentified victims)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee (Chairman Rum Momin, Kenan Sarker)",
+        "Razakar (Commander Sagir Ali, Capt. Sanaullah, Ataullah, Hormuz, A. Hakim & others)",
+        "Local Bihari collaborators"
+      ],
+      "namedMartyrs": [
+        "মো. মছির উদ্দিন (ডাঙ্গা)",
+        "অকুল উদ্দিন (ডাঙ্গা)",
+        "অফিজ উদ্দিন (ডাঙ্গা)",
+        "ওহাদেল উদ্দিন (ডাঙ্গা)",
+        "শামসুদ্দিন হাজী",
+        "আশরাফ উদ্দিন (কড়াইপাড়া)",
+        "ইনু (পশ্চিম গৌরিপাড়া)",
+        "কফিল (পশ্চিম গৌরিপাড়া)",
+        "আকবর (পশ্চিম গৌরিপাড়া)",
+        "শামসুল হক (মধ্য গৌরিপাড়া)",
+        "মোবারক (মধ্য গৌরিপাড়া)",
+        "আব্দুল হামিদ (কাটাবাড়ি)",
+        "মোছা. সন্দেষিনী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "আব্দুল জলিল আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498016,
+          "archiveUrl": "https://songramernotebook.com/archives/498016",
+          "evidenceSnippetBn": "এপ্রিল মাসের প্রথম সপ্তাহ থেকে নভেম্বর মাসের শেষ পর্যন্ত প্রায় প্রতিদিন রাতের বেলা এখানে নিরপরাধ বাঙালিদের ধরে এনে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "dinajpur-kakra-rail-bridge-killing-field": {
+      "summaryBn": "চিরিরবন্দর রেলস্টেশন থেকে প্রায় এক কিলোমিটার পশ্চিমে কাঁকড়া নদীর ওপর অবস্থিত কাঁকড়া রেলসেতুর দুই প্রান্তে পাকিস্তানি সেনা ও রাজাকারদের আন্ডারগ্রাউন্ড ক্যাম্প ও বন্দিশিবির ছিল এবং সেতুর দক্ষিণ পাশ ও পূর্বদিকের রিভার ভিউ রাইস মিল ছিল ভয়াবহ বধ্যভূমি ও নির্যাতনকেন্দ্র। বাংকার খননের পর যুবকদের সেতুর নিচে হত্যা করে নদীতে ভাসিয়ে দেওয়া হতো, নারীদের ধর্ষণ শেষে হত্যা করা হতো এবং রাতের আঁধারে ট্রেনে করে বিভিন্ন স্থান থেকে লাশ এনে এখানে মাটিচাপা দেওয়া হতো। এপ্রিলের মাঝামাঝি একদিন দুপুরে পার্বতীপুর থেকে আসা পাকিস্তানি সেনা ও বিহারিভর্তি ট্রেন থেকে নেমে এলোপাতাড়ি গুলিবর্ষণে রিভার ভিউ মিলে চাল নিতে আসা আশপাশের বহু গ্রামের প্রায় ৪০০ মানুষ প্রাণ হারান। এছাড়া সেতুর আড়াই-তিন কিলোমিটার এলাকার বাড়িঘর পুড়িয়ে দিয়ে স্থানীয় অনেককে হত্যা করা হয়।",
+      "summaryEn": "Located about 1 km west of Chirirbandar Railway Station, the Kakra Railway Bridge was fortified with underground Pakistani Army and Razakar camps at both ends, while the bridge's southern side and the nearby River View Rice Mill to the east functioned as major torture and execution centers. Youths forced to dig bunkers were killed and thrown into the Kakra River, abducted women were raped and murdered, victims were made to dig their own graves, and corpses were delivered by train at night for burial in the sand. On a single day in mid-April 1971, Pakistani soldiers and Bihari collaborators disembarked from a train arriving from Parbatipur and opened indiscriminate fire on villagers collecting rice at River View Mill, killing roughly 400 people.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "April – December 1971"
+      },
+      "casualties": {
+        "min": 400,
+        "max": null,
+        "displayBn": "চার শতাধিক (একদিনেই রিভার ভিউ মিলে প্রায় ৪০০ জনসহ)",
+        "displayEn": "400+ (including ~400 killed in one day at River View Mill)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "400+ (~400 killed in mid-April at River View Mill plus ongoing executions at Kakra Rail Bridge)",
+            "note": "Azharul Azad Jewel entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakar",
+        "Bihari collaborators"
+      ],
+      "namedMartyrs": [
+        "আব্দুর রজ্জাক সরকার (ছিটমহাদানী)",
+        "সেকেন্দার আলী (ছিটমহাদানী)",
+        "আব্দুল মজিদ শাহ (ছিটমহাদানী)",
+        "আজিমউদ্দিন (ভুষাপাড়া)",
+        "মো. নাসিরউদ্দিন (বাসুদেবপুর)",
+        "আইয়ুব আলী সরকার (থানাপাড়া)",
+        "মফিজউদ্দিন মণ্ডল কাচুয়া",
+        "আব্দুল মালেক সরকার (দক্ষিণ সুখদেবপুর)",
+        "মো. ছাবের আলী",
+        "মো. মজুমদার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497880,
+          "archiveUrl": "https://songramernotebook.com/archives/497880",
+          "evidenceSnippetBn": "কাঁকড়া নদীকে বধ্যভূমি হিসেবে এবং কাঁকড়া রেলসেতুর উভয় দিকের ক্যাম্পকে বন্দিশিবির ও নির্যাতনকেন্দ্র হিসেবেও ব্যবহার করা হতো।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488381,
+          "archiveUrl": "https://songramernotebook.com/archives/488381",
+          "evidenceSnippetBn": "কাঁকড়া নদীর পাড় গণহত্যা ও বধ্যভূমি"
+        }
+      ]
+    },
+    "dinajpur-balupara-mass-grave": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে দিনাজপুরের চিরিরবন্দর উপজেলার বালুপাড়া গ্রামে ব্যাপক গণহত্যা চালানো হয়। বালুপাড়া গ্রামের বহু নিরপরাধ মানুষকে হত্যা করে তাঁদের মরদেহ কাঁকড়া নদীতে ভাসিয়ে দেওয়া হয়। পাশাপাশি চিরিরবন্দরের বিভিন্ন পুকুরপাড় ও নদীতীর বধ্যভূমি হিসেবে ব্যবহৃত হয় এবং একাধিক পুকুরপাড়ে গণকবর রয়েছে।",
+      "summaryEn": "During the 1971 Liberation War, a massacre was carried out in Balupara village of Chirirbandar Upazila, Dinajpur. Many unarmed villagers of Balupara were killed and their bodies cast into the Kakra River, while several nearby pond banks and riverbanks in Chirirbandar were used as killing fields and mass graves.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ",
+        "displayEn": "Many villagers",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many villagers killed and cast into Kakra River; mass graves on multiple pond banks",
+            "note": "Sukumar Biswas entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485241,
+          "archiveUrl": "https://songramernotebook.com/archives/485241",
+          "evidenceSnippetBn": "চিরিরবন্দরের বালুপাড়া গ্রামের বহু মানুষকে হত্যা করে কাঁকড়া নদীতে ভাসিয়ে দেয়া হয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488381,
+          "archiveUrl": "https://songramernotebook.com/archives/488381",
+          "evidenceSnippetBn": "বালুপাড়া গণহত্যা ও গণকবর"
+        }
+      ]
+    },
+    "dinajpur-akhira-killing-field": {
+      "summaryBn": "দিনাজপুর শহর থেকে প্রায় ২৬ কিলোমিটার পূর্বে মহাসড়কের প্রায় ২০০ গজ অদূরে ফুলবাড়ী উপজেলার বাড়াই আখিরা (বাড়াইহাট আখিরা) গ্রামে ১৯৭১ সালের এপ্রিল মাসে সকাল ১১টায় এক নৃশংস গণহত্যা সংঘটিত হয়। পাকিস্তানি বাহিনীর আক্রমণ থেকে বাঁচতে নবাবগঞ্জ, বিরামপুর ও ফুলবাড়ী এলাকার শতাধিক নিরস্ত্র মানুষ ভারতে পালানোর সময় পাকসেনারা তাঁদের আটক করে নারী-শিশু ও বয়স্ক পুরুষদের দুটি সারিতে দাঁড় করিয়ে পুরুষদের ওপর নির্বিচারে ব্রাশফায়ার চালায়। গুলিবিদ্ধ তমিজ উদ্দীন ও ৮ বছরের বালক মখলেসুর রহমান প্রাণে বেঁচে যান এবং মুক্তিযোদ্ধা আব্দুস সাত্তার ঋষি ১১ সেপ্টেম্বর ১৯৭১ সালে গ্রামে প্রবেশ করে সারি সারি নরকঙ্কাল ও করোটি পড়ে থাকতে দেখেন।",
+      "summaryEn": "In April 1971 at 11 a.m., a brutal massacre occurred at Barai Akhira (Baraihat Akhira) village in Fulbari Upazila, roughly 26 km east of Dinajpur town and 200 yards off the highway. Intercepting over a hundred unarmed civilians from Nababganj, Birampur, and Fulbari fleeing toward India, Pakistani soldiers separated women and children from older men into two lines and opened indiscriminate fire on the men. Survivors included wounded witness Tamiz Uddin and 8-year-old Mokhlesur Rahman; freedom fighter Abdus Sattar Rishi later recalled finding rows of human skulls and skeletons scattered across Baraihat Akhira on 11 September 1971.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১",
+        "displayEn": "April 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক নিরস্ত্র মানুষ",
+        "displayEn": "100+ unarmed refugees",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "100+",
+            "note": "Shah Alam Shahi entry records over a hundred unarmed civilians fleeing toward India killed by gunfire"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unpreserved; the killing field has largely faded over time without formal conservation.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "শাহ আলম শাহী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484153,
+          "archiveUrl": "https://songramernotebook.com/archives/484153",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনীর বর্বরোচিত হামলার হাত থেকে রক্ষা পেতে নবাবগঞ্জ, বিরামপুর ও ফুলবাড়ী এলাকার মানুষ প্রাণভয়ে মাতৃভূমি ছেড়ে ভারতের দিকে পালানোর সময় ঘটে এ ঘটনা।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488381,
+          "archiveUrl": "https://songramernotebook.com/archives/488381",
+          "evidenceSnippetBn": "বাড়াই আখিরা বধ্যভূমি"
+        }
+      ]
+    }
+  }
+}

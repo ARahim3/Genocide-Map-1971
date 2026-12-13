@@ -1,0 +1,378 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.002",
+    "district": "Faridpur",
+    "districtBn": "ফরিদপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "faridpur-stadium-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে ফরিদপুর স্টেডিয়ামে (বর্তমানে শেখ জামাল স্টেডিয়াম) পাকিস্তানি সেনাবাহিনীর একটি বড় নির্যাতন ক্যাম্প ছিল। ফরিদপুর চকবাজারের আব্দুল্লাহ ও চরভদ্রাসনের হাজীগঞ্জের সৈয়দ চেয়ারম্যানসহ বহু মুক্তিযোদ্ধা ও সাধারণ নারী-পুরুষকে নিয়মিত ধরে এনে এখানে নির্যাতনের পর হত্যা করা হতো। স্বাধীনতার পর স্টেডিয়ামের পূর্বকোণে বধ্যভূমিটি আবিষ্কৃত হয় এবং সেখান থেকে অসংখ্য মানুষের হাড়গোড়, মাথার খুলি, শাড়ির আঁচল ও চুড়ি উদ্ধার করা হয়; পরে মুক্তিযোদ্ধা নূর মোহাম্মদ ক্যাপ্টেন বাবুলের উদ্যোগে এখানে একটি স্মৃতিফলক নির্মিত হয়েছে।",
+      "summaryEn": "During the 1971 Liberation War, Faridpur Stadium (now Sheikh Jamal Stadium) housed a major Pakistan Army torture camp where freedom fighters and pro-liberation civilians—including Abdullah of Chawkbazar and Syed Chairman of Hajiganj, Char Bhadrasan—were routinely brought, tortured, and executed. After independence, a killing field was uncovered at the stadium's eastern corner containing human skulls, bones, torn saree fabric, and bangles; a memorial plaque was later installed through the initiative of freedom fighter Nur Mohammad Captain Babul.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "April – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য নারী-পুরুষ ও মুক্তিযোদ্ধা",
+        "displayEn": "Countless men, women & freedom fighters",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আব্দুল্লাহ (চকবাজার)",
+        "সৈয়দ চেয়ারম্যান (হাজীগঞ্জ, চরভদ্রাসন)"
+      ],
+      "memorialStatus": "Memorial plaque installed at the eastern corner of Faridpur Stadium by freedom fighter Nur Mohammad Captain Babul.",
+      "citations": [
+        {
+          "sourceId": "khan-muktijuddhe-faridpur",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371610,
+          "archiveUrl": "https://songramernotebook.com/archives/371610",
+          "evidenceSnippetBn": "স্বাধীনতার পর ওই স্টেডিয়ামের পূর্বকোণে একটি বধ্যভূমি আবিষ্কৃত হয়। এখানে মানুষের হাড়, কঙ্কাল, মাথার খুলি, শাড়ির আঁচল, চুড়ি ইত্যাদি পাওয়া যায়।"
+        },
+        {
+          "sourceId": "ali-muktijuddhe-brihottor-faridpur",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371610,
+          "archiveUrl": "https://songramernotebook.com/archives/371610",
+          "evidenceSnippetBn": "ফরিদপুরের চকবাজারের আব্দুল্লাহ, চরভদ্রাসন উপজেলার হাজীগঞ্জের সৈয়দ চেয়ারম্যানসহ অসংখ্য নারী-পুরুষকে এ ক্যাম্পে নির্যাতন করে হত্যা করেছে পাকিস্তানি সেনারা।"
+        }
+      ]
+    },
+    "faridpur-bhanga-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে ফরিদপুরের ভাঙ্গা থানার পার্শ্ববর্তী তহশিল অফিসে পাকিস্তানি হানাদার বাহিনী ক্যাম্প ও নির্যাতনকেন্দ্র স্থাপন করে। বিভিন্ন স্থান থেকে অসংখ্য মানুষকে এখানে ধরে এনে নির্মম নির্যাতন শেষে হত্যা করা হয়। স্বাধীনতার পর তহশিল অফিস প্রাঙ্গণ থেকে বেশ কিছু নরকঙ্কাল ও মানুষের দেহাবশেষ উদ্ধার করা হয়।",
+      "summaryEn": "During 1971, the Pakistan Army established a camp and torture center at the Tahsil Office adjacent to Bhanga Police Station in Faridpur. Numerous detainees were brought here, tortured, and executed; following liberation, multiple human skeletons and skeletal remains were recovered on the Tahsil Office grounds.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (স্বাধীনতার পর বেশ কিছু কঙ্কাল ও দেহাবশেষ উদ্ধার)",
+        "displayEn": "Many civilians (numerous skeletons & remains recovered after liberation)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "Many victims (skeletons and remains recovered after independence)",
+            "note": "Abu Saeed Khan entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "আবু সাঈদ খান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501757,
+          "archiveUrl": "https://songramernotebook.com/archives/501757",
+          "evidenceSnippetBn": "ফরিদপুর জেলার ভাঙ্গা থানার পার্শ্বস্থ তহশিল অফিসে পাকবাহিনীর ক্যাম্প ছিল। এ ক্যাম্পকে তারা নির্যাতনকেন্দ্র হিসেবেও ব্যবহার করত।"
+        }
+      ]
+    },
+    "faridpur-nagarkanda-killing-field": {
+      "summaryBn": "১৯৭১ সালের মে মাসের শেষে চাঁদহাট যুদ্ধের পর পাকিস্তানি সেনারা হেলিকপ্টার শেলিং ও স্থল অভিযান চালিয়ে মুকসুদপুর, ভাঙ্গা, নগরকান্দা ও কাশিয়ানী চারদিক থেকে ঘিরে নগরকান্দায় তিন দিনব্যাপী নারকীয় হত্যাযজ্ঞ, অগ্নিসংযোগ ও লুটপাট চালায়। ভাঙ্গার চণ্ডীদাসদী গ্রামে অন্তত ২০ জনসহ ঈশ্বরদী, আটকাউনিয়া, বনগ্রাম, গোয়ালদী, পোড়াপাড়া, চাঁদহাট, বাগাট ও রঘুরদিয়া (যেখানে পাকিস্তানের পতাকা টানানো চান্দ খন্দকার ও লাল খন্দকার দুই ভাইকেও হত্যা করা হয়) জুড়ে তিন দিনে দুই শতাধিক নিরস্ত্র গ্রামবাসীকে হত্যা করা হয়। নগরকান্দার কোদালিয়ায় (কোদারিয়া) শহীদদের দুটি গণকবর রয়েছে।",
+      "summaryEn": "Following the late-May 1971 Battle of Chandhat, Pakistani troops backed by helicopter shelling converged on Nagarkanda from four directions for a three-day rampage beginning 30 May 1971. Sweeping through Ishwardi, Chandidasdi (at least 20 killed), Atkahonia, Bangram, Goaldi, Porapara, Chandhat, Bagat, and Raghurdia—where even pro-Pakistan brothers Chand and Lal Khandakar were executed despite hoisting a Pakistani flag—troops killed over 200 unarmed villagers alongside widespread arson, looting, and sexual violence. Two mass graves of martyrs lie at Kodalia (Kodaria) in Nagarkanda.",
+      "date": {
+        "iso": "1971-05-30",
+        "displayBn": "৩০ মে – ১ জুন ১৯৭১ (তিন দিনব্যাপী অভিযান)",
+        "displayEn": "30 May – 1 June 1971 (3-day rampage)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "২০০+ জন (দুই শতাধিক গ্রামবাসী)",
+        "displayEn": "200+ villagers",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "200+ killed over three days (two mass graves at Kodaria/Kodalia)",
+            "note": "Abu Saeed Khan entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (ground troops & helicopter gunships)",
+        "Local Razakars"
+      ],
+      "namedMartyrs": [
+        "চান্দ খন্দকার",
+        "লাল খন্দকার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবু সাঈদ খান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484888,
+          "archiveUrl": "https://songramernotebook.com/archives/484888",
+          "evidenceSnippetBn": "তিন দিনে তারা নগরকান্দায় দুই শতাধিক লোক হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371631,
+          "archiveUrl": "https://songramernotebook.com/archives/371631",
+          "evidenceSnippetBn": "জেলার নগরকান্দার কোদালিয়া শহীদনগরের চাদহাট,"
+        }
+      ]
+    },
+    "faridpur-sriangan-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ২১ এপ্রিল ফরিদপুর শহরে প্রবেশের দিনই পাকিস্তানি সেনাবাহিনী শহরের গোয়ালচামট এলাকার শ্রী অঙ্গন আশ্রমে হানা দিয়ে কীর্তনরত ৮ জন নিরস্ত্র সাধুকে নির্মমভাবে গুলি করে হত্যা করে। শহীদ ৮ সাধু হলেন কীর্তনব্রত ব্রহ্মচারী, নিদান বন্ধু ব্রহ্মচারী, অন্ধকানাই ব্রহ্মচারী, বন্ধু দাস ব্রহ্মচারী, ক্ষিতিবন্ধু ব্রহ্মচারী, গৌর ব্রহ্মচারী, চিরবন্ধু ব্রহ্মচারী ও রবিবন্ধু ব্রহ্মচারী। তাঁদের স্মরণে শ্রী অঙ্গন চত্বরে ৮টি কালো স্মৃতিফলক নির্মাণ করা হয়েছে।",
+      "summaryEn": "On 21 April 1971—the very day Pakistani forces entered Faridpur town—soldiers stormed the Sriangan Ashram in Goalchamat and shot dead eight unarmed Hindu monks while they were chanting kirtan. All eight martyrs are commemorated by eight black memorial plaques erected inside the Sriangan Ashram compound.",
+      "date": {
+        "iso": "1971-04-21",
+        "displayBn": "২১ এপ্রিল ১৯৭১",
+        "displayEn": "21 April 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": 8,
+        "displayBn": "৮ জন সাধু",
+        "displayEn": "8 monks (sadhus)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "8 (all named, confirmed by Sriangan Ashram authorities)",
+            "note": "Archive post #371611"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "কীর্তনব্রত ব্রহ্মচারী",
+        "নিদান বন্ধু ব্রহ্মচারী",
+        "অন্ধকানাই ব্রহ্মচারী",
+        "বন্ধু দাস ব্রহ্মচারী",
+        "ক্ষিতিবন্ধু ব্রহ্মচারী",
+        "গৌর ব্রহ্মচারী",
+        "চিরবন্ধু ব্রহ্মচারী",
+        "রবিবন্ধু ব্রহ্মচারী"
+      ],
+      "memorialStatus": "Eight black memorial plaques erected inside the Sriangan Ashram compound in honor of the 8 martyred monks.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371611,
+          "archiveUrl": "https://songramernotebook.com/archives/371611",
+          "evidenceSnippetBn": "১৯৭১ সালের ২১ এপ্রিল ফরিদপুর শহরের গোয়ালচামট এলাকার শ্রী অঙ্গনে কীর্তনরত ৮ সাধুকে পাকিস্তানি সেনারা গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "faridpur-ishan-gopalpur-massacre": {
+      "summaryBn": "১৯৭১ সালের ২ মে ভাষানচর এলাকার রাজাকার জব্বার ও সোনামুদ্দি এবং স্থানীয় সিআইডি গোয়েন্দাদের প্ররোচনায় ৬০–৭০ জন পাকিস্তানি সেনা ফরিদপুর শহর থেকে ১০ কিলোমিটার দূরে ঈশান গোপালপুর জমিদার বাড়িতে হানা দেয়। সেনারা প্রচণ্ড ঝড়বৃষ্টির মধ্যে জমিদার বাড়িতে আশ্রয় নেওয়া ৮–১০ জন নারীর ওপর নির্যাতন চালায় এবং ক্ষিতিশ চন্দ্র ভবনে আটক ২৯ জনের মধ্য থেকে ২৮ জন নিরস্ত্র মানুষকে দুজন দুজন করে পুকুরপাড়ে খেজুর গাছতলায় নিয়ে গুলি করে হত্যা করে (ন্যাপ নেতা চিত্তরঞ্জন ঘোষের পিতা যোগেশ চন্দ্র ঘোষ, ভাই গৌর গোপাল ঘোষসহ ২৩ জনের নাম শনাক্ত হয়েছে)। প্রতিবেশী কৃষক ইউনুস মোল্লাকে অস্ত্রের মুখে ২৮টি লাশ জমিদার বাড়ির দক্ষিণ-পশ্চিমের গর্তে ফেলতে বাধ্য করা হয়; তিনি সারারাত লাশগুলো পাহারা দেন এবং পরদিন গ্রামবাসীদের সহায়তায় গণকবরটি মাটি দিয়ে ঢেকে দেন।",
+      "summaryEn": "On 2 May 1971, guided by local Razakars Jabbar and Sonamuddi and CID informants, 60–70 Pakistani soldiers raided Ishan Babu's zamindar estate in Ishan Gopalpur, 10 km from Faridpur town. During a heavy storm, soldiers assaulted 8–10 women sheltering inside the estate before marching 28 of 29 male detainees two by two to a date palm tree by the pond and shooting them dead, including NAP leader Chittaranjan Ghosh's father Jogesh Chandra Ghosh and brother Gour Gopal Ghosh. Soldiers forced beaten Muslim neighbor Yunus Molla at gunpoint to dump all 28 corpses into a pit southwest of the house; he guarded the bodies overnight from scavengers and buried them the next morning with fellow villagers.",
+      "date": {
+        "iso": "1971-05-02",
+        "displayBn": "২ মে ১৯৭১",
+        "displayEn": "2 May 1971"
+      },
+      "casualties": {
+        "min": 28,
+        "max": 28,
+        "displayBn": "২৮ জন (২৩ জন চিহ্নিত ও ৫ জন অজ্ঞাত)",
+        "displayEn": "28 (23 named & 5 unidentified)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "28 corpses buried in pit SW of zamindar house",
+            "note": "Dilruba Begum entry citing eyewitness Yunus Molla (age 69) and wounded survivor Babul Sarkar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (60–70 troops)",
+        "Bhasanchar Razakars (Jabbar, Sonamuddi), Peace Committee, Al-Badr & CID informants (Lutfar Rahman, Abdul Aziz)"
+      ],
+      "namedMartyrs": [
+        "আশুতোষ সরকার ফটিক",
+        "বাদল সরকার",
+        "বাদল গোস্বামী",
+        "যাদব চন্দ্র বিশ্বাস",
+        "তারাপদ গাঙ্গুলী",
+        "অশ্রু গাঙ্গুলী",
+        "যোগেশ চন্দ্র ঘোষ",
+        "গৌর গোপাল ঘোষ",
+        "বাবুল ঘোষ",
+        "মনীন্দ্র নাথ সিকদার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484212,
+          "archiveUrl": "https://songramernotebook.com/archives/484212",
+          "evidenceSnippetBn": "হত্যাযজ্ঞের পরে পাকসেনারা ইউনুস মোল্লাকে টেনে হিঁচড়ে উঠিয়ে অস্ত্রের মুখে এক এক করে ২৮টি মৃতদেহ জমিদার বাড়ির দক্ষিন-পশ্চিমের একটি গর্তের মধ্যে ফেলতে বলে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371631,
+          "archiveUrl": "https://songramernotebook.com/archives/371631",
+          "evidenceSnippetBn": "ঈশান গোপালপুর সরকার বাড়ি, কানাইপুর সিকদার বাড়ির অন্ধকূপ, ময়লাগার,"
+        }
+      ]
+    },
+    "faridpur-moylagari-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে ফরিদপুর শহরের পশ্চিমে ময়লাগাড়ি এলাকায় পাকিস্তানি সেনাদের একটি বধ্যভূমি ছিল। প্রায় প্রতি সন্ধ্যায় সেনারা ভ্যানে করে মুক্তিযোদ্ধা ও আটক যুবকদের পিছমোড়া করে বেঁধে এনে এখানে গুলি করে হত্যা করত; অসংখ্য বাঙালি নর-নারী এখানে শহীদ হন এবং অনেক লাশ খোলা জায়গায় পড়ে থাকত। পরবর্তীকালে নতুন আবাসন প্রকল্পের ভেতরে এই ঐতিহাসিক বধ্যভূমিটি বিলীন হয়ে গেছে।",
+      "summaryEn": "Located west of Faridpur town, Moylagari served as a frequent evening execution ground in 1971 where Pakistani troops brought bound freedom fighters and detained youths by van and shot them dead. Countless Bengali men and women were killed here, with bodies often left exposed; the site has since been obliterated by a new housing development.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য বাঙালি নর-নারী ও মুক্তিযোদ্ধা",
+        "displayEn": "Countless Bengali men, women & freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless men & women shot in evening executions",
+            "note": "Abu Saeed Khan entry noting the site disappeared beneath a modern housing project"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Site obliterated by a new housing project (per Muktijuddho Kosh Vol. 2).",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবু সাঈদ খান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485340,
+          "archiveUrl": "https://songramernotebook.com/archives/485340",
+          "evidenceSnippetBn": "ফরিদপুর শহরের পশ্চিমে ময়লাগাড়িতে একটি বধ্যভূমি। প্রায়ই সন্ধ্যায় ওখানে পাকসেনাদের ভ্যানে মুক্তিযোদ্ধা কিংবা ধৃত যুবকদের পিছমোড়া করে বেঁধে আনত, তারপর গুলি করে হত্যা করা হতো।"
+        }
+      ]
+    },
+    "faridpur-jandi-bhanga-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ২ মে ফরিদপুরের ভাঙ্গা উপজেলার জানদী (জানদিগ্রাম) গ্রামে পাকিস্তানি হানাদার বাহিনী ভয়াবহ গণহত্যা চালায়। মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যানুযায়ী, জানদী গ্রামের সেনবাড়িতে বিভিন্ন এলাকা থেকে আশ্রয় নেওয়া ৮–১০টি পরিবারকে ঘেরাও করে পাকবাহিনী ২৫০ জনকে হত্যা করে এবং সেনবাড়ি আঙিনায় তাঁদের গণকবর সৃষ্টি হয়; অন্যদিকে স্থানীয় মুক্তিযোদ্ধাদের প্রদত্ত তথ্যে ২ মে জানদীতে ৩১ জন বাঙালিকে গুলি করে হত্যার কথা নথিবদ্ধ রয়েছে, যাঁদের স্মরণে সেখানে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "On 2 May 1971, Pakistani forces carried out a major massacre at Jandi (Jandigram) village in Bhanga Upazila. Liberation War Museum compilations record that soldiers surrounded the village's Sen Bari—where 8–10 displaced families had taken refuge—killing 250 people buried in a mass grave in the courtyard, while local freedom fighters' testimony separately records 31 Bengalis shot dead at Jandi on 2 May, where a memorial monument has been erected.",
+      "date": {
+        "iso": "1971-05-02",
+        "displayBn": "২ মে ১৯৭১",
+        "displayEn": "2 May 1971"
+      },
+      "casualties": {
+        "min": 31,
+        "max": 250,
+        "displayBn": "৩১–২৫০ জন (সূত্রভেদে: ২ মে ৩১ জন / সেনবাড়িতে ২৫০ জন)",
+        "displayEn": "31–250 (varies by source: 31 on 2 May / 250 at Sen Bari)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "250 at Sen Bari (8–10 sheltering families)",
+            "note": "Archive post #371629 (Liberation War Museum compilation)"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "31 shot dead on 2 May 1971",
+            "note": "Archive post #371627 (local freedom fighters' testimony; memorial monument built)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial monument constructed at Jandi mass grave in Bhanga.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371629,
+          "archiveUrl": "https://songramernotebook.com/archives/371629",
+          "evidenceSnippetBn": "সেনবাড়ি ঘেরাও করে পাকিস্তানি বাহিনী ২৫০ জনকে হত্যা করে। সেনবাড়ি আঙ্গিণায় রয়েছে এঁদের গণকবর।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371627,
+          "archiveUrl": "https://songramernotebook.com/archives/371627",
+          "evidenceSnippetBn": "১৯৭১ সালের ২ মে জেলার জানদীতে পাকিস্তানি সেনারা গুলি করে ৩১ জন বাঙালিকে হত্যা করে।"
+        }
+      ]
+    },
+    "faridpur-chander-hat-killing-field": {
+      "summaryBn": "১৯৭১ সালের সেপ্টেম্বর মাসে পাকিস্তানি হানাদার বাহিনী ফরিদপুরের নগরকান্দা উপজেলার চাঁদের হাট (চাঁদহাট) গ্রাম চারদিক থেকে ঘিরে ফেলে। প্রাণ বাঁচাতে গ্রামের নিরীহ নারী, পুরুষ ও শিশুরা গ্রামের ভেতরের একটি শুকনো ডোবায় আত্মগোপন করলে হানাদাররা সেখানে নির্বিচারে গুলি চালিয়ে ১৬১ জন মানুষকে হত্যা করে।",
+      "summaryEn": "In September 1971, Pakistani occupation forces encircled Chander Hat (Chandhat) village in Nagarkanda Upazila, Faridpur. When unarmed men, women, and children hid inside a dry village ditch hoping to survive, soldiers discovered them and gunned down 161 civilians on the spot.",
+      "date": {
+        "iso": "1971-09",
+        "displayBn": "সেপ্টেম্বর ১৯৭১",
+        "displayEn": "September 1971"
+      },
+      "casualties": {
+        "min": 161,
+        "max": 161,
+        "displayBn": "১৬১ জন",
+        "displayEn": "161",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "161",
+            "note": "Archive post #371628 (Liberation War Museum compilation)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371628,
+          "archiveUrl": "https://songramernotebook.com/archives/371628",
+          "evidenceSnippetBn": "হানাদার বাহিনী গুলি করে ওই ডবায় আশ্রয় নেওয়া ১৬১ জনকে হত্যা করে।"
+        }
+      ]
+    }
+  }
+}

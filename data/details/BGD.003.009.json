@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.009",
+    "district": "Narayanganj",
+    "districtBn": "নারায়ণগঞ্জ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "narayanganj-adamjee-killing-field": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে পাকিস্তানি হানাদার বাহিনী ও তাদের স্থানীয় দোসররা বিভিন্ন স্থান থেকে বহু নিরীহ বাঙালিকে ধরে এনে নারায়ণগঞ্জের সিদ্ধিরগঞ্জ এলাকার আদমজীনগর শিমুলপাড়া ব্লকে হত্যা করে। নিহতদের মরদেহ এলাকার বিভিন্ন কল-কারখানার আঙ্গিনায় এবং রাস্তার পাশে মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani occupation forces and local collaborators abducted numerous Bengalis from surrounding areas and killed them at Adamjeenagar Shimulpara Block in Siddhirganj, Narayanganj. The victims' bodies were buried inside nearby factory compounds and along roadsides.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নিরস্ত্র বাঙালি",
+        "displayEn": "Numerous unarmed Bengalis",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "Numerous Bengalis killed and buried inside factory yards and along roadsides",
+            "note": "Documented under Adamjeenagar Shimulpara Block in the Dhaka & environs entry of Bangladesh Muktijuddho Gyankosh Vol. 4"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "ডা. এম এ হাসান ও হারুন-অর-রশিদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499526,
+          "archiveUrl": "https://songramernotebook.com/archives/499526",
+          "evidenceSnippetBn": "আদমজীনগর শিমুলপাড়া ব্লক: পাকিস্তানি বাহিনী ও তাদের দোসররা বিভিন্ন স্থান থেকে বহু বাঙালিদের ধরে এনে শিমুলপাড়া ব্লকে হত্যা করে। তাদের লাশ বিভিন্ন কল- কারখানার আঙ্গিনা এবং রাস্তার পাশে মাটিচাপা দেয়া হয়।"
+        }
+      ]
+    }
+  }
+}

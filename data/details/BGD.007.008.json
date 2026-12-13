@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.007.008",
+    "district": "Thakurgaon",
+    "districtBn": "ঠাকুরগাঁও",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "thakurgaon-pirerdangi-killing-field": {
+      "summaryBn": "১৯৭১ সালে পাকিস্তানি হানাদার বাহিনী তৎকালীন দিনাজপুর জেলার পীরগঞ্জের (বর্তমানে ঠাকুরগাঁও জেলা) পীরেরডাঙ্গিকে বধ্যভূমি হিসেবে ব্যবহার করে। সোয়া নদীর কোল ঘেঁষা জনমানবহীন বিস্তীর্ণ প্রান্তরে বন্দিশিবির গড়ে বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে অমানুষিক নির্যাতনের পর জবাই করে, বেয়নেটে খুঁচিয়ে, গুলি করে ও পেট্রোল ঢেলে জীবন্ত পুড়িয়ে হত্যা করা হয়। প্রান্তর জুড়ে ছড়িয়ে ছিল সহস্র বাঙালির মাথার খুলি, হাড়গোড় ও রক্তমাখা বস্ত্র। পীরেরডাঙ্গির কিশোর লালুয়া এ হত্যাযজ্ঞের বিস্তারিত বিবরণ দিয়েছে; প্রত্যক্ষদর্শীর বিবরণ অনুযায়ী এখানে ত্রিশ হাজার নারী-পুরুষকে হত্যা করা হয়েছে বলে জানা যায়।",
+      "summaryEn": "In 1971 the Pakistani occupation army used Pirerdangi — a desolate stretch of open land beside the Soya river in Pirganj, then part of Dinajpur district and now in Thakurgaon — as a killing field. Bengalis seized from different places were held in a detention camp there and, after inhuman torture, were slaughtered, bayoneted, shot or burned alive with petrol; the skulls, bones and blood-stained clothing of thousands lay strewn across the plain. A local teenager, Lalua, gave a detailed account, and according to eyewitness testimony some thirty thousand men and women were reportedly killed here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৩০,০০০ নারী-পুরুষ (প্রত্যক্ষদর্শীর বিবরণ অনুযায়ী)",
+        "displayEn": "30,000 men and women (according to eyewitness accounts)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "30,000 men and women (eyewitness account)",
+            "note": "Entry by Dr. M. A. Hasan in Muktijuddho Kosh Vol. 2; figure attributed to eyewitness testimony"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485065,
+          "archiveUrl": "https://songramernotebook.com/archives/485065",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শীর বিবরণ অনুযায়ী, এই বধ্যভূমিতে ত্রিশ হাজার নারী-পুরুষকে হত্যা করা হয়েছে বলে জানা যায়।"
+        }
+      ]
+    }
+  }
+}

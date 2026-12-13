@@ -4,7 +4,7 @@
     "adm2Pcode": "BGD.002.003",
     "district": "Chandpur",
     "districtBn": "চাঁদপুর",
-    "lastUpdated": "2026-12-13"
+    "lastUpdated": "2026-12-14"
   },
   "sites": {
     "chandpur-barstation-killing-field": {
@@ -448,6 +448,44 @@
           "archivePostId": 484560,
           "archiveUrl": "https://songramernotebook.com/archives/484560",
           "evidenceSnippetBn": "চিতোষী খেয়াঘাট ও কাকৈয়া ব্রিজ দুটি বধ্যভূমির নাম। চিতোষী স্টেশন থেকে খানিকটা হাঁটলেই কাকৈয়া ব্রিজ। এ দুটি বধ্যভূমিতে হাজার হাজার নারী-পুরুষকে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "chandpur-mokimabad-wetland-killing-field": {
+      "summaryBn": "বৃহত্তর কুমিল্লার তৎকালীন হাজীগঞ্জ (বর্তমান চাঁদপুর জেলার হাজীগঞ্জ উপজেলা) এলাকায় ডাকাতিয়া নদীর উত্তর তীরে অবস্থিত মকিমাবাদের জলাভূমিতে মুক্তিযুদ্ধকালীন একটি বধ্যভূমি ও গণকবরের সন্ধান পাওয়া যায়। স্বাধীনতার পর এই জলাভূমিতে প্রায় তিনশ মানুষের মাথার খুলি এবং অসংখ্য হাড় বিচ্ছিন্নভাবে পড়ে থাকতে দেখা যায়।",
+      "summaryEn": "A 1971 killing field and mass grave was discovered at the Mokimabad wetland along the northern bank of the Dakatia River in Hajiganj (formerly under Greater Comilla, now Hajiganj Upazila of Chandpur District). Roughly three hundred human skulls and scattered human bones were found strewn across the wetland.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 300,
+        "max": null,
+        "displayBn": "প্রায় ৩০০ জন (প্রায় ৩০০ মাথার খুলি ও হাড় উদ্ধার)",
+        "displayEn": "~300 (~300 human skulls & scattered bones found)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~300 human skulls and scattered human bones",
+            "note": "Dr. M. A. Hasan entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485318,
+          "archiveUrl": "https://songramernotebook.com/archives/485318",
+          "evidenceSnippetBn": "ডাকাতিয়া নদীর উত্তর তীরে অবস্থিত মকিমাবাদের জলাভূমিতে প্রায় তিনশ মাথার খুলি এবং মানুষের হাড় বিচ্ছিন্নভাবে পড়ে ছিল।"
         }
       ]
     }

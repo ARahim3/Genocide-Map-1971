@@ -266,6 +266,252 @@
       "titleBn": "দৈনিক বাংলা (১৯ ফেব্রুয়ারি ১৯৭২)",
       "year": 1972,
       "type": "newspaper"
+    },
+    "gaffar-2016": {
+      "title": "Smritimoy Muktijuddho O Amar Samorik Jibon",
+      "titleBn": "স্মৃতিময় মুক্তিযুদ্ধ ও আমার সামরিক জীবন",
+      "author": "H. M. Abdul Gaffar, Bir Uttam",
+      "authorBn": "এইচ এম আব্দুল গাফফার, বীর উত্তম",
+      "publisher": "Prothoma",
+      "publisherBn": "প্রথমা",
+      "year": 2016,
+      "type": "book"
+    },
+    "hridoy-mukti-songrame-cumilla": {
+      "title": "Mukti Songrame Cumilla",
+      "titleBn": "মুক্তি সংগ্রামে কুমিল্লা",
+      "author": "Abul Kashem Hridoy",
+      "authorBn": "আবুল কাশেম হৃদয়",
+      "type": "book"
+    },
+    "islam-dabanal-1983": {
+      "title": "Dabanal (Cumilla, 1983)",
+      "titleBn": "দাবানল (কুমিল্লা, ১৯৮৩)",
+      "editor": "Zahirul Islam",
+      "editorBn": "জহিরুল ইসলাম",
+      "year": 1983,
+      "type": "book"
+    },
+    "hossain-mofizuler-nijer-khora-kobore": {
+      "title": "Mofizuler Nijer Khora Kobore Shayito Du'shatadhik Bangali",
+      "titleBn": "মফিজুলের নিজের খোঁড়া কবরে শায়িত দু'শতাধিক বাঙালি",
+      "author": "Mostafa Hossain",
+      "authorBn": "মোস্তফা হোসেইন",
+      "type": "field_report"
+    },
+    "daily-rupashi-bangla-1998-12-15": {
+      "title": "Daily Rupashi Bangla (15 December 1998)",
+      "titleBn": "দৈনিক রূপসী বাংলা (১৫ ডিসেম্বর ১৯৯৮)",
+      "author": "Md. Farid Uddin Ahmed",
+      "authorBn": "মো. ফরিদ উদ্দিন আহমেদ",
+      "year": 1998,
+      "type": "newspaper"
+    },
+    "daily-rupashi-bangla-1998-12-01": {
+      "title": "Daily Rupashi Bangla (1 December 1998)",
+      "titleBn": "দৈনিক রূপসী বাংলা (১ ডিসেম্বর ১৯৯৮)",
+      "author": "Abul Kashem Hridoy",
+      "authorBn": "আবুল কাশেম হৃদয়",
+      "year": 1998,
+      "type": "newspaper"
+    },
+    "daily-rupashi-bangla-1997-11-07": {
+      "title": "Daily Rupashi Bangla, Cumilla (7 November 1997)",
+      "titleBn": "দৈনিক রূপসী বাংলা, কুমিল্লা (৭ নভেম্বর ১৯৯৭)",
+      "author": "Abul Kashem Hridoy",
+      "authorBn": "আবুল কাশেম হৃদয়",
+      "year": 1997,
+      "type": "newspaper"
+    },
+    "daily-janakantha-1999-10-17": {
+      "title": "Daily Janakantha (17 October 1999)",
+      "titleBn": "দৈনিক জনকণ্ঠ (১৭ অক্টোবর ১৯৯৯)",
+      "author": "Gias Uddin Farhad",
+      "authorBn": "গিয়াস উদ্দিন ফরহাদ",
+      "year": 1999,
+      "type": "newspaper"
+    },
+    "weekly-saptaha-1971-04-16": {
+      "title": "Weekly Saptaha (16 April 1971), reprinted in Antorjatik Gonomadhyom O Muktijuddho 1971 (Vol. 1)",
+      "titleBn": "সাপ্তাহিক সপ্তাহ (১৬ এপ্রিল ১৯৭১), সংকলিত: আন্তর্জাতিক গণমাধ্যম ও মুক্তিযুদ্ধ ১৯৭১ (১ম খণ্ড)",
+      "editor": "Prof. Muntasir Mamoon",
+      "editorBn": "অধ্যাপক মুনতাসীর মামুন",
+      "year": 1971,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-01-05": {
+      "title": "Daily Purbodesh (5 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৫ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "muktijuddho-kosh-vol1": {
+      "title": "Muktijuddho Kosh (Vol. 1)",
+      "titleBn": "মুক্তিযুদ্ধ কোষ (প্রথম খণ্ড)",
+      "editor": "Prof. Muntasir Mamoon",
+      "editorBn": "অধ্যাপক মুনতাসীর মামুন",
+      "volume": "1",
+      "type": "book"
+    },
+    "bahadur-gonohatya-o-badhyabhumi-71": {
+      "title": "Gonohatya O Badhyabhumi 71",
+      "titleBn": "গণহত্যা ও বধ্যভূমি ৭১",
+      "author": "Saeed Bahadur",
+      "authorBn": "সাঈদ বাহাদুর",
+      "type": "book"
+    },
+    "daily-purbodesh-1972-01-07": {
+      "title": "Daily Purbodesh (7 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৭ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-01-08": {
+      "title": "Daily Purbodesh (8 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৮ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-01-11": {
+      "title": "Daily Purbodesh (11 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (১১ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-01-18": {
+      "title": "Daily Purbodesh (18 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (১৮ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-01-20": {
+      "title": "Daily Purbodesh (20 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (২০ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-01-31": {
+      "title": "Daily Purbodesh (31 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৩১ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-02-23": {
+      "title": "Daily Purbodesh (23 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (২৩ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-02-25": {
+      "title": "Daily Purbodesh (25 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (২৫ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-02-29": {
+      "title": "Daily Purbodesh (29 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (২৯ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-04-03": {
+      "title": "Daily Purbodesh (3 April 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৩ এপ্রিল ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-04-21": {
+      "title": "Daily Purbodesh (21 April 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (২১ এপ্রিল ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-05-10": {
+      "title": "Daily Purbodesh (10 May 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (১০ মে ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-01-05": {
+      "title": "Dainik Bangla (5 January 1972)",
+      "titleBn": "দৈনিক বাংলা (৫ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-02-24": {
+      "title": "Dainik Bangla (24 February 1972)",
+      "titleBn": "দৈনিক বাংলা (২৪ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-ittefaq-1972-01-05": {
+      "title": "The Daily Ittefaq (5 January 1972)",
+      "titleBn": "দৈনিক ইত্তেফাক (৫ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-ittefaq-1972-04-21": {
+      "title": "The Daily Ittefaq (21 April 1972)",
+      "titleBn": "দৈনিক ইত্তেফাক (২১ এপ্রিল ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1972-01-23": {
+      "title": "Daily Sangbad (23 January 1972)",
+      "titleBn": "দৈনিক সংবাদ (২৩ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1972-02-05": {
+      "title": "Daily Sangbad (5 February 1972)",
+      "titleBn": "দৈনিক সংবাদ (৫ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1999-07-19-to-09-11": {
+      "title": "Daily Sangbad (19 July – 11 September 1999)",
+      "titleBn": "দৈনিক সংবাদ (১৯ জুলাই – ১১ সেপ্টেম্বর ১৯৯৯)",
+      "year": 1999,
+      "type": "newspaper"
+    },
+    "daily-prothom-alo-1999-11-23": {
+      "title": "Prothom Alo (23 November 1999)",
+      "titleBn": "দৈনিক প্রথম আলো (২৩ নভেম্বর ১৯৯৯)",
+      "year": 1999,
+      "type": "newspaper"
+    },
+    "abraham-uttar-ranangane": {
+      "title": "Uttar Ranangane Shankhalaghu Gonohatya O Nari Nirjaton",
+      "titleBn": "উত্তর রণাঙ্গনে সংখ্যালঘু গণহত্যা ও নারী নির্যাতন",
+      "author": "S. M. Abraham",
+      "authorBn": "এসএম আব্রাহাম",
+      "type": "book"
+    },
+    "daily-sangbad-1972-03-25": {
+      "title": "Daily Sangbad (25 March 1972)",
+      "titleBn": "দৈনিক সংবাদ (২৫ মার্চ ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-01-24": {
+      "title": "Dainik Bangla (24 January 1972)",
+      "titleBn": "দৈনিক বাংলা (২৪ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "khan-muktijuddhe-faridpur": {
+      "title": "Muktijuddhe Faridpur",
+      "titleBn": "মুক্তিযুদ্ধে ফরিদপুর",
+      "author": "Abu Saeed Khan",
+      "authorBn": "আবু সাঈদ খান",
+      "type": "book"
+    },
+    "ali-muktijuddhe-brihottor-faridpur": {
+      "title": "Muktijuddhe Brihottor Faridpur",
+      "titleBn": "মুক্তিযুদ্ধে বৃহত্তর ফরিদপুর",
+      "author": "Md. Solaiman Ali",
+      "authorBn": "মো. সোলাইমান আলী",
+      "type": "book"
     }
   }
 }

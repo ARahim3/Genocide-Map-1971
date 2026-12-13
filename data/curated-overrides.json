@@ -248,6 +248,90 @@
       "precision": "exact",
       "source": "osm-photon",
       "label": "Rohanpur Railway Station / Stationpara, Gomastapur, Chapainababganj"
+    },
+    "cumilla-mainamati-cantonment-gate-mass-grave": {
+      "lat": 23.479136,
+      "lng": 91.119998,
+      "precision": "locality",
+      "source": "osm-nominatim",
+      "label": "Mainamati (Cumilla) Cantonment area; main-gate grave not pinpointed (automated match was the WWII Mainamati War Cemetery)"
+    },
+    "cumilla-muzaffarganj-mass-grave": {
+      "lat": 23.26984,
+      "lng": 91.04599,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Mudafarganj village, Laksam"
+    },
+    "dhaka-bangla-college-ambagan": {
+      "lat": 23.78495,
+      "lng": 90.35276,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "Government Bangla College (সরকারি বাঙলা কলেজ), Mirpur; killing ground behind the college"
+    },
+    "dhaka-dhanmondi-girls-school-torture-camp": {
+      "lat": 23.74791,
+      "lng": 90.37459,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Dhanmondi (school building not verified in OSM; automated match was the Boys' High School)"
+    },
+    "dhaka-panir-tank-killing-field": {
+      "lat": 23.82538,
+      "lng": 90.36972,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Mirpur Section 12 (1971 water-tank killing ground; exact spot not pinpointed)"
+    },
+    "dhaka-ceramic-factory-killing-field": {
+      "lat": 23.82538,
+      "lng": 90.36972,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Mirpur Section 12 (ceramic factory entrance; automated match was the glass & ceramics institute in Tejgaon)"
+    },
+    "dhaka-mirpur-30-january-1972-massacre": {
+      "lat": 23.82538,
+      "lng": 90.36972,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Mirpur Sections 11–12"
+    },
+    "dhaka-mirpur-bridge-killing-field": {
+      "lat": 23.78277,
+      "lng": 90.34373,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Gabtoli, east bank of the Turag by the old Mirpur bridge (bridge site not pinpointed)"
+    },
+    "dhaka-sareng-bari-killing-field": {
+      "lat": 23.79691,
+      "lng": 90.34897,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Near Hazrat Shah Ali Baghdadi Mazar, Mirpur 1 (Sareng Bari lies to its north by the Turag)"
+    },
+    "dhaka-shirnirtek-killing-field": {
+      "lat": 23.83681,
+      "lng": 90.39709,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Shirnirtek, Mirpur: location unverified, kept at the city corporation HQ (automated match was the Rayerbazar memorial)"
+    },
+    "dhaka-mohammadpur-thana-north": {
+      "lat": 23.83681,
+      "lng": 90.39709,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Northern border of the 1971 Mohammadpur Thana: not pinpointed, kept at the city corporation HQ"
+    },
+    "dhaka-tejgaon-orphanage-massacre": {
+      "lat": 23.83681,
+      "lng": 90.39709,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Tejgaon Orphanage: not found in OSM, kept at the city corporation HQ (automated match was Tejgaon Airport)"
     }
   }
 }
