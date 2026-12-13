@@ -8,8 +8,8 @@
   },
   "sites": {
     "tangail-water-tank-killing-field": {
-      "summaryBn": "একাত্তরে টাঙ্গাইলে পাকিস্তানি বাহিনী ব্যাপক ধ্বংসযজ্ঞ ও হত্যাকাণ্ড চালায়। স্বাধীনতার পর টাঙ্গাইল শহরের পানির ট্যাংকের কাছে ডি-কোয়ার্টারের পেছনে এবং চতুর্থ শ্রেণির কর্মচারীদের কোয়ার্টারের সামনে অনেকগুলো গর্তের সন্ধান মেলে, যেগুলোতে অসংখ্য মানুষের কঙ্কাল পাওয়া যায়।",
-      "summaryEn": "Pakistani forces carried out widespread destruction and killing in Tangail in 1971. After liberation, numerous pits were found near the water tank in Tangail town, behind the D-quarters and in front of the quarters of fourth-class employees, containing countless human skeletons.",
+      "summaryBn": "একাত্তরে টাঙ্গাইলে পাকিস্তানি বাহিনী ব্যাপক ধ্বংসযজ্ঞ, হত্যাকাণ্ড ও নারী নির্যাতন চালায়। নির্জন জেলা হেডকোয়ার্টার এলাকায় তারা নিরীহ মানুষদের ধরে এনে হত্যা করত। স্বাধীনতার পর টাঙ্গাইল শহরের পানির ট্যাংকের কাছে ডি-কোয়ার্টারের পেছনে এবং চতুর্থ শ্রেণির কর্মচারীদের কোয়ার্টারের সামনে অনেকগুলো গর্তের সন্ধান মেলে, যেগুলোতে অসংখ্য মানুষের কঙ্কাল এবং আশপাশে ছেঁড়া লুঙ্গি, জামা, চাদর ও দড়ি পাওয়া যায়। মুক্তিযুদ্ধ কোষের ভুক্তিতে অনুমান করা হয়েছে, কেবল এখানেই অন্তত পাঁচ-ছয় শ মানুষকে হত্যা করা হয়।",
+      "summaryEn": "Pakistani forces carried out widespread destruction, killing and violence against women in Tangail in 1971, bringing unarmed people to the secluded district headquarters area to kill them. After liberation, numerous pits were found near the water tank in Tangail town, behind the D-quarters and in front of the quarters of fourth-class employees, containing countless human skeletons, with torn lungis, shirts, wraps and ropes lying nearby. A Muktijuddho Kosh entry estimates that at least 500–600 people were killed at this site alone.",
       "date": {
         "iso": "1971",
         "displayBn": "১৯৭১ (স্বাধীনতার পর গণকবর আবিষ্কৃত)",
@@ -25,6 +25,11 @@
             "sourceId": "daily-bangla-1972-02-07",
             "estimate": "Many pits with countless skeletons",
             "note": "Liberation War Museum compilation also citing Hasan p. 368 and Biswas p. 107"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Estimated at least 500–600 killed; countless skeletons in many pits",
+            "note": "Entry by Sukumar Biswas; figure given as an estimate ('অনুমান করা হচ্ছে')"
           }
         ]
       },
@@ -60,6 +65,430 @@
           "archivePostId": 371105,
           "archiveUrl": "https://songramernotebook.com/archives/371105",
           "evidenceSnippetBn": "স্বাধীনতার পর টাঙ্গাইল শহরের পানির ট্যাংকের কাছে ডি-কোয়ার্টারের পিছনে ও চতুর্থ শ্রেণীর কর্মচারিদের কোয়ার্টারের সম্মুখে আবিষ্কৃত হয়েছে অনেকগুলো গর্ত। এসব গর্তে পাওয়া গেছে অসংখ্য নরকঙ্কাল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485038,
+          "archiveUrl": "https://songramernotebook.com/archives/485038",
+          "evidenceSnippetBn": "টাঙ্গাইল শহরের পানির ট্যাঙ্কের কাছে ডি-কোয়ার্টারের পেছনে ও চতুর্থ শ্রেণীর কর্মচারীদের কোয়ার্টারের সম্মুখে আবিষ্কৃত হয়েছে অনেকগুলো গর্ত। আর এসব গর্তে পাওয়া গিয়েছে অসংখ্য নরকঙ্কাল।"
+        }
+      ]
+    },
+    "tangail-bangshahi-river-killing-field": {
+      "summaryBn": "মে মাসের প্রথম সপ্তাহে পাকিস্তানি বাহিনী মধুপুরে বংশাই নদীর দক্ষিণ তীরে সিও অফিসে ক্যাম্প স্থাপন করে (মুক্তিযুদ্ধ কোষে তৎকালীন মার্কেট উন্নয়ন অফিসকে ক্যাম্প বলা হয়েছে)। টাঙ্গাইল, জামালপুর ও ময়মনসিংহের নানা এলাকা থেকে স্বাধীনতাকামী বাঙালিদের ধরে এনে রাতে নদীতীরে গুলি বা বেয়নেটে হত্যা করে লাশ খরস্রোতা নদীতে ফেলে দেওয়া হতো; মে থেকে নভেম্বর পর্যন্ত এখানে সহস্রাধিক মানুষ নিহত হন বলে জ্ঞানকোষে উল্লেখ আছে। আলবদর কমান্ডার আবদুল অদুদ মাওলানার সহযোগিতায় ১৪ মে মির্জাপুর এলাকার ১২ জন এবং ১৮ মে ভাতগ্রাম-বাগজানের ২২ জনকে টাঙ্গাইল সার্কিট হাউজ ক্যাম্প হয়ে এখানে এনে হত্যা করা হয়। মির্জাপুরের সাধন ভট্টাচার্য ও গান্ধী সাহা এই বধ্যভূমি থেকে বেঁচে গিয়েছিলেন।",
+      "summaryEn": "In the first week of May 1971 the Pakistan Army set up a camp at the CO office on the south bank of the Bangshai river in Madhupur (Muktijuddho Kosh names the then Market Development Office as the camp). Pro-liberation Bengalis seized across Tangail, Jamalpur and Mymensingh were taken to the riverbank at night, shot or bayoneted, and thrown into the fast-flowing river; the Gyankosh puts the toll from May to November at over a thousand. With the help of Al-Badr commander Abdul Odud Maulana, 12 people from the Mirzapur area were brought here via the Tangail Circuit House camp on 14 May, and 22 people from Bhatgram–Bagjan on 18 May, and shot. Sadhan Bhattacharya and Gandhi Saha of Mirzapur survived the killings here.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে – নভেম্বর ১৯৭১ (১৪ ও ১৮ মে-র হত্যাকাণ্ডসহ)",
+        "displayEn": "May – November 1971 (including the killings of 14 and 18 May)"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "সহস্রাধিক (জ্ঞানকোষ); অসংখ্য, এর মধ্যে মির্জাপুর থানা থেকে আনা শতাধিক (মুক্তিযুদ্ধ কোষ ও হাসান)",
+        "displayEn": "Over 1,000 (Gyankosh); countless, including 100+ brought from Mirzapur thana (Muktijuddho Kosh, Hasan)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Over 1,000 (May–November); 12 named victims on 14 May and 22 on 18 May",
+            "note": "Entry by Shafiuddin Talukdar"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless; 100+ brought from Mirzapur thana",
+            "note": "Entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "Countless; 100+ brought from Mirzapur thana",
+            "note": "Liberation War Museum compilation also citing Kosh Vol. 3 p. 38, Biswas p. 108 and Daily Sangbad 11 April 1994"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr",
+        "Local collaborators",
+        "Abdul Odud Maulana (Al-Badr commander)",
+        "Mahbub Maulana"
+      ],
+      "namedMartyrs": [
+        "হরিদাস সাহা",
+        "ধীরেন্দ্র সাহা",
+        "সুদাম চন্দ্র সাহা",
+        "দীনেশ চন্দ্র পোদ্দার",
+        "নিতাই চন্দ্র সাহা",
+        "ধীরেন্দ্রনাথ চৌধুরী",
+        "পান্না লাল সাহা",
+        "রবীন্দ্রনাথ সাহা",
+        "সুবাস চন্দ্র সাহা",
+        "শ্যামসুন্দর পোদ্দার ওরফে ফজু পোদ্দার",
+        "সুরেশ চন্দ্র সাহা",
+        "ডা. রেবতী মোহন সাহা",
+        "হরিনারায়ণ সরকার ওরফে কালিপদ সরকার",
+        "জ্ঞানেন্দ্রনাথ সরকার",
+        "চিন্তাহরণ সরকার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500962,
+          "archiveUrl": "https://songramernotebook.com/archives/500962",
+          "evidenceSnippetBn": "বংশাই নদীতীর বধ্যভূমি (মধুপুর, টাঙ্গাইল) টাঙ্গাইল জেলার মধুপুর উপজেলায় অবস্থিত। মুক্তিযুদ্ধের সময় এখানে সহস্রাধিক লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500962,
+          "archiveUrl": "https://songramernotebook.com/archives/500962",
+          "evidenceSnippetBn": "এভাবে মে থেকে নভেম্বর পর্যন্ত সহস্রাধিক মানুষকে তারা হত্যা করে তাদের লাশ নদীতে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500962,
+          "archiveUrl": "https://songramernotebook.com/archives/500962",
+          "evidenceSnippetBn": "১৪ই মে মির্জাপুরের বাইমহাটী গ্রামের কুখ্যাত দালাল ও আলবদর কমান্ডার আবদুল অদুদ মাওলানা ও তার পুত্র মাহবুব মাওলানার নেতৃত্বে স্থানীয় দালালদের প্রত্যক্ষ সহযোহিতায় পাকবাহিনী মির্জাপুর গ্রাম থেকে ১০ জন, দুর্গাপুর, পোস্টকামুরী ও কাষ্ঠালিয়া গ্রাম থেকে একজন করে স্বাধীনতাকামী মানুষকে মির্জাপুর থানায় স্থাপিত হানাদার ক্যাম্পে নিয়ে যায়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500962,
+          "archiveUrl": "https://songramernotebook.com/archives/500962",
+          "evidenceSnippetBn": "১৮ই মে আলবদর কমান্ডার আব্দুল ওদুদ মাওলানার প্রত্যক্ষ সহযোগিতায় পাকবাহিনীর একটি গ্রুপ ভাতগ্রাম- বাগজান গ্রামে অভিযান চালিয়ে ২২ জনকে জোরপূর্বক হাত-পা বেঁধে জিপে তুলে টাঙ্গাইল সার্কিট হাউজে নিয়ে যায় এবং সেখান থেকে ট্রাকযোগে গভীর রাতে বংশাই নদীতীর বধ্যভূমিতে নিয়ে গুলি করে হত্যা করে তাদের লাশ নদীতে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485139,
+          "archiveUrl": "https://songramernotebook.com/archives/485139",
+          "evidenceSnippetBn": "মির্জাপুর থানা থেকে ধরে এনে শতাধিক বাঙালিকে এখানে হত্যা করেছ পাকসেনারা। এই নদীর তীরের তৎকালীন মার্কেট উন্নয়ন অফিসটি ছিল পাকহানাদার ক্যাম্প।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371107,
+          "archiveUrl": "https://songramernotebook.com/archives/371107",
+          "evidenceSnippetBn": "পাক সেনারা মির্জাপুর থানা থেকে ধরে এনে শতাধিক বাঙালিকে এখানে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371107,
+          "archiveUrl": "https://songramernotebook.com/archives/371107",
+          "evidenceSnippetBn": "একাত্তরে পাক হানাদার বাহিনী এখানে অসংখ্য বাঙালিকে হত্যা করেছে। টাঙ্গাইল, জামালপুর, ময়মনসিংহ জেলার বিভিন্ন জায়গা থেকে তারা বাঙালিদের ধরে আনতো এবং ব্রাশ ফায়ারে ও বেয়োনেট দিয়ে খুঁচিয়ে হত্যা করে বংশাই নদীতে ফেলে দিতো।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371107,
+          "archiveUrl": "https://songramernotebook.com/archives/371107",
+          "evidenceSnippetBn": "পাক সেনারা মির্জাপুর থানা থেকে ধরে এনে শতাধিক বাঙালিকে এখানে হত্যা করে। এই বংশাই নদীর তীরের বধ্যভূমি থেকে বেঁচে যাওয়া দুজন প্রত্যক্ষদর্শী হলেন মির্জাপুরের সাধন ভট্টাচার্য ও গান্ধী সাহা।"
+        },
+        {
+          "sourceId": "daily-sangbad-1994-04-11",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371107,
+          "archiveUrl": "https://songramernotebook.com/archives/371107",
+          "evidenceSnippetBn": "বংশাই নদীর তীরে রয়েছে বধ্যভূমি। একাত্তরে পাক হানাদার বাহিনী এখানে অসংখ্য বাঙালিকে হত্যা করেছে।"
+        }
+      ]
+    },
+    "tangail-mirzapur-killing-field": {
+      "summaryBn": "৭ মে ১৯৭১, শুক্রবার, মির্জাপুর থানা সদরে সাপ্তাহিক হাট চলাকালে দুপুরের পর ক্যাপ্টেন আইয়ুবের নেতৃত্বে পাকিস্তানি সেনারা স্থানীয় সহযোগী মাওলানা ওয়াদুদকে সঙ্গে নিয়ে কুমুদিনী হাসপাতালের ফটকে নেমে বাজার ও মির্জাপুর গ্রাম তিন দিক থেকে ঘিরে ফেলে এবং সামনে যাকে পায় তাকেই গুলি করে। প্রায় দেড় ঘণ্টার এই হত্যাযজ্ঞে মির্জাপুর ও আন্ধরা গ্রামের ২৭ জন সাধারণ মানুষ নিহত হন; মুক্তিযুদ্ধ কোষের ভুক্তি অনুযায়ী সেদিন মোট ৫০ জন বাঙালিকে হত্যা করা হয়। এরপর লুটপাট ও অগ্নিসংযোগ চলে, ভারতেশ্বরী হোম্‌সে হামলা হয় এবং রণদাপ্রসাদ সাহার মতো আরও অনেককে হত্যা করা হয়। পরদিন ৮ মে আওয়ামী লীগ কর্মী মাজম আলীকে মির্জাপুর বাসস্ট্যান্ডে গুলি করে হত্যা করা হয়।",
+      "summaryEn": "On Friday 7 May 1971, during the weekly hat at Mirzapur thana sadar, Pakistani troops led by Captain Ayub, accompanied by local collaborator Maulana Wadud, arrived at the Kumudini Hospital gate, encircled the bazar and Mirzapur village from three sides and shot whoever they found. About 27 ordinary people of Mirzapur and neighbouring Andhra village were killed in roughly an hour and a half; a Muktijuddho Kosh entry puts the day's toll at 50 Bengalis. Looting and arson followed, Bharateswari Homes was attacked, and many others, such as Ranada Prasad Saha, were killed around that time. On 8 May, Awami League supporter Majam Ali was shot dead at the Mirzapur bus stand.",
+      "date": {
+        "iso": "1971-05-07",
+        "displayBn": "৭ মে ১৯৭১ (শুক্রবার, হাটবার)",
+        "displayEn": "7 May 1971 (Friday, market day)"
+      },
+      "casualties": {
+        "min": 27,
+        "max": 50,
+        "displayBn": "২৭ জন সাধারণ গ্রামবাসী; মুক্তিযুদ্ধ কোষ মতে মোট ৫০ জন বাঙালি",
+        "displayEn": "27 villagers; 50 Bengalis in total per Muktijuddho Kosh",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "50 Bengalis including 27 ordinary villagers",
+            "note": "Entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "27 civilians of Mirzapur and Andhra villages",
+            "note": "Liberation War Museum compilation also citing Kosh Vol. 3 p. 289, Biswas p. 108, Daily Sangbad 11 April 1994 and 9 May 1993, and local freedom fighter Durlav Biswas"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Captain Ayub (Pakistan Army)",
+        "Maulana Wadud (local collaborator)"
+      ],
+      "namedMartyrs": [
+        "মধুসূদন সাহা",
+        "সুভাষ সাহা",
+        "কমল সাহা",
+        "উমাচরন সাহা",
+        "মঙ্গল চন্দ্র সাহা",
+        "ধীরেন্দ্র কুমার সাহা",
+        "বলাই সাহা",
+        "কেরু শীল",
+        "যুগলপদ বণিক",
+        "গোপাল বণিক",
+        "গণেশ বণিক",
+        "সাধু মালী",
+        "রাম চন্দ্র সাহা",
+        "গণেশ নমদাস",
+        "মাজম আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485402,
+          "archiveUrl": "https://songramernotebook.com/archives/485402",
+          "evidenceSnippetBn": "দুপুর আড়াইটার দিকে পাকিস্তানি অফিসার ক্যাপ্টেন আইয়ুবের নেতৃত্বে তিন দিক থেকে মির্জাপুরের বাজারটি ঘিরে ফেলে ব্যাপক ধ্বংসযজ্ঞ চালায়। এদিন ২৭ জন সাধারণ গ্রামবাসীসহ ৫০ জন বাঙালিকে হত্যা করে পাকিস্তানি সেনারা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485402,
+          "archiveUrl": "https://songramernotebook.com/archives/485402",
+          "evidenceSnippetBn": "এ সময় দানবীর নামে খ্যাত রণদাপ্রসাদ সাহা প্রতিষ্ঠিত ভারতেশ্বরী হোম্‌স পাকবাহিনী দ্বারা আক্রান্ত হয় এবং অন্যান্য প্রতিষ্ঠান ধ্বংসপ্রাপ্ত হয়। রণদাপ্রসাদ সাহার মতো আরও অনেক মানুষকে পাকসেনারা ঐ সময় হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371106,
+          "archiveUrl": "https://songramernotebook.com/archives/371106",
+          "evidenceSnippetBn": "প্রায় দেড় ঘন্টার এই হত্যাযজ্ঞে মির্জাপুর ও পার্শবর্তী আন্ধরা গ্রামের আবাল বৃদ্ধা ও বনিতাসহ ২৭ জন সাধারণ বাঙালি শহীদ হন।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "২৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371106,
+          "archiveUrl": "https://songramernotebook.com/archives/371106",
+          "evidenceSnippetBn": "পৌণে তিনটার দিকে ক্যাপ্টেন আইয়ুব ও তার স্থানীয় সহযোগী মাওলানা ওয়াদুদের নেতৃত্বে একটি জীপ ও দু’টি ত্রাকে করে প্রায় ৭০/৮০ জন পাক সেনা কুমুদিনী হাসপাতালের প্রধান ফটকে এসে নামে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371106,
+          "archiveUrl": "https://songramernotebook.com/archives/371106",
+          "evidenceSnippetBn": "তারা দ্রুত বাশের সাকো পেরিয়ে কেউ কিছু বুঝে ওঠার আগেই মির্জাপুর গ্রামকে তিনদিক থেকে ঘিরে ফেলে। যাকে সামনে পায় তাঁকেই গুলি করে হত্যা করতে থাকে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1994-04-11",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371106,
+          "archiveUrl": "https://songramernotebook.com/archives/371106",
+          "evidenceSnippetBn": "একাত্তরের ৭ মে পাক হানাদার বাহিনীর হত্যা, লুটপাট ও অগ্নিসংযোগে বংশাই ও লৌহজং তীরবর্তী মির্জাপুর পরিণত হয় এক ভুতুড়ে পুরীতে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-05-09",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371106,
+          "archiveUrl": "https://songramernotebook.com/archives/371106",
+          "evidenceSnippetBn": "৮ মে সন্ধ্যায় বাসায় আওয়ামী লীগের কার্যালয় থাকায় ও হানাদারদের কাজে বিরোধীতা করায় মাজম আলীকে মির্জাপুর বাস স্ট্যান্ডে দার করিয়ে ব্রাশ ফায়ার করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "tangail-gorai-sohagpara-bridge-killing-field": {
+      "summaryBn": "যুদ্ধের সময় পাকিস্তানি বাহিনী ঢাকা-টাঙ্গাইল মহাসড়কের সেতুগুলোর দুই পাশে চেকপোস্ট বসায়, যার একটি ছিল মির্জাপুরের গোড়াই-সোহাগপাড়া ব্রিজে। যানবাহন তল্লাশি করে মুক্তিযুদ্ধের পক্ষের বলে সন্দেহভাজনদের নামিয়ে নির্যাতন করা হতো, আর বহু তরুণীকে পাশের জঙ্গলে নিয়ে নির্যাতনের পর হত্যা করে মাটিচাপা দেওয়া হতো। স্বাধীনতার পর স্থানীয়রা এখান থেকে ৩০-৪০ জন নারীর খুলি, চুড়ি ও ছেঁড়া পোশাক উদ্ধার করেন।",
+      "summaryEn": "During the war the Pakistan Army set up checkposts at both ends of every bridge on the Dhaka–Tangail highway, including the Gorai-Sohagpara bridge in Mirzapur. Vehicles were searched and anyone suspected of supporting the liberation struggle was taken off and tortured; many young women were taken into the adjoining jungle, abused, killed and buried. After liberation, local people recovered the skulls, bangles and torn clothing of 30–40 women from the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (যুদ্ধকালীন)",
+        "displayEn": "1971 (during the war)"
+      },
+      "casualties": {
+        "min": 30,
+        "max": 40,
+        "displayBn": "৩০-৪০ জন নারীর দেহাবশেষ উদ্ধার",
+        "displayEn": "Remains of 30–40 women recovered",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Skulls of 30–40 women recovered after liberation",
+            "note": "Entry by Shafiuddin Talukdar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A market has since been built on the site of the killing field (per Gyankosh).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498644,
+          "archiveUrl": "https://songramernotebook.com/archives/498644",
+          "evidenceSnippetBn": "যুদ্ধকালীন সময়ে পাকবাহিনী ঢাকা-টাঙ্গাইল মহাসড়কের প্রতিটি ব্রিজের উভয় পাশে চেকপোস্ট বসায়। গোড়াই- সোহাগপাড়া ব্রিজেও তাদের একটি চেকপোস্ট ছিল।"
+        },
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498644,
+          "archiveUrl": "https://songramernotebook.com/archives/498644",
+          "evidenceSnippetBn": "স্বাধীনতার পর স্থানীয়রা গোড়াই- সোহাগপাড়া ব্রিজ ভূমি থেকে ৩০-৪০ জন মহিলার চুলসহ মাথার খুলি, হাতের চুরি, ছেঁড়া শাড়ি ও ব্লাউজ উদ্ধার করে। বর্তমানে বধ্যভূমিটির স্থানে একটি মার্কেট নির্মিত হয়েছে।"
+        }
+      ]
+    },
+    "tangail-lohajang-riverbank-killing-field": {
+      "summaryBn": "মির্জাপুরে কুমুদিনী হাসপাতালের কাছে রণদাপ্রসাদ সাহার বাড়ির পশ্চিম সীমানা ঘেঁষে লৌহজং নদীর তীরে এই বধ্যভূমি। স্থানীয়দের ভাষ্যমতে রাজাকারদের ইঙ্গিতে সাত-আটজন নিরীহ শ্রমজীবী মানুষকে ধরে পাকিস্তানি ক্যাম্পে আটকে রেখে পরদিন গুলি করে হত্যা করে এখানে মাটিচাপা দেওয়া হয়। আরেক ভুক্তিতে এক প্রত্যক্ষদর্শী জানান, পাকবাহিনী মির্জাপুরে ঢুকে দোকানি কমলচন্দ্র সাহাসহ বিভিন্ন বাড়ির পুরুষদের হত্যা করে; কিছু লাশ নদীতে ফেলা হয় এবং ১৮-২০ জনের লাশ রণদাপ্রসাদ সাহার বাড়ির কাছের ঘাটে গণকবর দেওয়া হয়।",
+      "summaryEn": "This killing field lies on the bank of the Lohajang river along the western boundary of Ranada Prasad Saha's house, near Kumudini Hospital in Mirzapur. According to local people, seven or eight innocent working people were seized at the prompting of Razakars, held at a Pakistani army camp and shot a day later, and buried here. In a separate entry, a witness recounts that when Pakistani troops entered Mirzapur they killed shopkeeper Kamal Chandra Saha and men taken from various homes; some bodies were thrown into the river and those of 18–20 people were buried in a mass grave at the ghat near Ranada Prasad Saha's house.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সাত-আট জন (স্থানীয়দের ভাষ্য); ঘাটের গণকবরে ১৮-২০ জনের লাশ (প্রত্যক্ষদর্শীর জানামতে)",
+        "displayEn": "7–8 people (per local residents); 18–20 bodies in the ghat mass grave (per a witness's knowledge)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "7–8 working people shot and buried",
+            "note": "Entry by Hasina Ahmed, based on local residents' accounts"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "18–20 bodies buried at the ghat near Ranada Prasad Saha's house",
+            "note": "Entry by Dilruba Begum, based on the account of victim's brother Haripada Saha ('to his knowledge')"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "কমলচন্দ্র সাহা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485880,
+          "archiveUrl": "https://songramernotebook.com/archives/485880",
+          "evidenceSnippetBn": "টাঙ্গাইল জেলার এই বধ্যভূমিটি মির্জাপুর সদর থানার মির্জাপুর কুমুদিনী হাসপাতালের কাছে বহুল পরিচিত রণদা প্রসাদ সাহার বাড়ির ঠিক পশ্চিম পার্শ্বের সীমানা ঘেষে লৌহজং নদীর তীরে। স্থানীয় জনগণ জানান এলাকার রাজাকারদের ইশারায় সাত-আট জন নির্দোষ কর্মজীবী মানুষকে ধরে এনে পাক সেনাবাহিনীর ক্যাম্পে আটক রাখা হয় এবং একদিন পরে তাদের ব্রাশফায়ার করে হত্যা করে সেখানে মাটি চাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485455,
+          "archiveUrl": "https://songramernotebook.com/archives/485455",
+          "evidenceSnippetBn": "তিনি আরও জানান, সেদিন পাকবহিনী বিভিন্ন বাড়ি থেকে পুরুষদের ধরে নিয়ে হত্যা করে। তাঁর জানা মতে, এই হত্যাকাণ্ডের পর কিছু লাশ নদীতে ফেলে দেয়া হয় এবং ১৮ থেকে ২০ জনের লাশ রণদাপ্রসাদ সাহার বাড়ির কাছে ঘাটে গণকবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485455,
+          "archiveUrl": "https://songramernotebook.com/archives/485455",
+          "evidenceSnippetBn": "টাঙ্গাইলের মির্জাপুর এলাকার বাসিন্দা ছিলেন কমলচন্দ্র সাহা। পাকবাহিনী যখন এলাকায় প্রবেশ করে তখন তিনি দোকানে ছিলেন।"
+        }
+      ]
+    },
+    "tangail-madhupur-kup-killing-field": {
+      "summaryBn": "মধুপুর সদরের শহীদ স্মৃতি উচ্চ মাধ্যমিক বিদ্যালয় সংলগ্ন একটি বাড়ির ভেতরে, টিনের ঘরের উত্তর-পশ্চিম কোণে ‘কূপ’ বধ্যভূমির অবস্থান; একাত্তরে জায়গাটি জনবসতিহীন ছিল। ভারতে পালানোর সময় কালিমাঝির গ্রামের পাঁচজন হিন্দু ও একজন অপরিচিত ব্যক্তিকে স্থানীয় রাজাকাররা আটক করে এবং ওই গ্রামের আরও পাঁচজন মুসলমানকেও পাকসেনাদের হাতে তুলে দেয়। পাকসেনারা বেয়নেট দিয়ে নির্যাতনের পর মোট ১২ জনকে হত্যা করে কূপে ফেলে দেয়।",
+      "summaryEn": "The 'Kup' (well) killing field lies inside a house next to Shaheed Smriti Higher Secondary School in Madhupur Sadar, at the north-west corner of a tin-roofed dwelling; the spot was uninhabited in 1971. Local Razakars seized five Hindus of Kalimajhir village and an unidentified man as they were fleeing to India, and also handed five Muslim villagers of the same village to the Pakistan Army. The soldiers tortured them with bayonets and threw the bodies of twelve people into the well.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (যুদ্ধকালীন)",
+        "displayEn": "1971 (during the war)"
+      },
+      "casualties": {
+        "min": 12,
+        "max": 12,
+        "displayBn": "১২ জন",
+        "displayEn": "12",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "12 killed",
+            "note": "Entry by Hasina Ahmed"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485823,
+          "archiveUrl": "https://songramernotebook.com/archives/485823",
+          "evidenceSnippetBn": "টাঙ্গাইল জেলার মধুপুর সদরস্থ শহীদ স্মৃতি উচ্চ মাধ্যমিক বিদ্যালয় সংলগ্ন একটি বাড়ির ভেতর টিনের বসতঘরের উত্তর-পশ্চিম কোনে ‘কূপ’ বধ্যভূমিটির অবস্থান।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485823,
+          "archiveUrl": "https://songramernotebook.com/archives/485823",
+          "evidenceSnippetBn": "যুদ্ধকালীন সময়ে স্থানীয় রাজাকার বাহিনী ভারতে পালিয়ে যাওয়ার সময় মধুপুর উপজেলার কালিমাঝির গ্রামের পাঁচ জন হিন্দু ও অপরিচিত একজন লোককে আটক করে। সে সময় ঐ গ্রামেরই আরো পাঁচজন সাধারণ মুসলমানকেও তারা পাক সেনাদের হাতে তুলে দেয়। পাক সেনারা সবাইকে বেয়োনেট দিয়ে খুঁচিয়ে খুঁচিয়ে অমানুষিক নির্যাতন করে। তারা মোট বারো জন লোককে হত্যা করে কূপের ভেতর ফেলে দেয়।"
         }
       ]
     }

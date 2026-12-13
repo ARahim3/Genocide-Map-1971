@@ -7,13 +7,13 @@ const genocideData = {
     "schemaVersion": "1.0.0",
     "adminBoundarySource": "UN OCHA HDX COD-AB (Bangladesh Bureau of Statistics / BBS)",
     "datasetSlug": "cod-ab-bgd",
-    "totalSites": 971,
+    "totalSites": 1026,
     "precisionLevels": {
       "exact": "Verified specific landmark, memorial, building, bridge, ghat, or institution",
       "locality": "Verified village, union, neighborhood, bazar, or town locality",
       "upazila": "Upazila or City Corporation headquarters/centroid (sub-location approximate)"
     },
-    "enrichedSites": 895
+    "enrichedSites": 964
   },
   "intro": {
     "title": "Scars of a Nation: Mapping the 1971 Killing Fields of Bangladesh",
@@ -23,13 +23,13 @@ const genocideData = {
   },
   "stats": {
     "totalDistricts": 64,
-    "documentedSites": 971,
-    "enrichedSites": 895,
-    "mappedUpazilas": 294,
+    "documentedSites": 1026,
+    "enrichedSites": 964,
+    "mappedUpazilas": 305,
     "precisionBreakdown": {
       "exact": 76,
-      "locality": 269,
-      "upazila": 626
+      "locality": 282,
+      "upazila": 668
     },
     "estimatedCasualties": "1.5M+",
     "coverage": "100% of Bangladesh"
@@ -9146,15 +9146,15 @@ const genocideData = {
         "lng": 90.00361,
         "lat": 24.36563
       },
-      "siteCount": 4,
-      "enrichedCount": 1,
+      "siteCount": 7,
+      "enrichedCount": 6,
       "sites": [
         {
           "id": "tangail-water-tank-killing-field",
-          "name": "Water Tank Killing Field",
-          "nameBn": "পানির ট্যাঙ্ক বধ্যভূমি",
-          "location": "District Sadar, behind DC Quarters",
-          "locationBn": "জেলা সদর, ডিসি কোয়ার্টারের পেছনে",
+          "name": "Water Tank Mass Graves & Killing Field",
+          "nameBn": "পানির ট্যাঙ্ক গণকবর ও বধ্যভূমি",
+          "location": "Near the water tank, behind the D-Quarters and in front of fourth-class staff quarters, district headquarters area, Tangail town",
+          "locationBn": "পানির ট্যাঙ্কের কাছে, ডি-কোয়ার্টারের পেছনে ও চতুর্থ শ্রেণির কর্মচারীদের কোয়ার্টারের সামনে, জেলা হেডকোয়ার্টার এলাকা, টাঙ্গাইল শহর",
           "adm3Pcode": "BGD.003.013.012",
           "upazila": "Tangail Sadar",
           "upazilaBn": "টাঙ্গাইল সদর",
@@ -9166,7 +9166,7 @@ const genocideData = {
           "precision": "exact",
           "category": "killing_field",
           "hasDetails": true,
-          "citationCount": 3,
+          "citationCount": 4,
           "casualtiesDisplayBn": "অসংখ্য নরকঙ্কাল উদ্ধার",
           "casualtiesDisplayEn": "Countless skeletons recovered",
           "date": "1971",
@@ -9175,15 +9175,16 @@ const genocideData = {
           "sources": [
             "daily-bangla-1972-02-07",
             "hasan-2001",
-            "biswas-2000"
+            "biswas-2000",
+            "muktijuddho-kosh-vol2"
           ]
         },
         {
           "id": "tangail-mirzapur-killing-field",
-          "name": "Mirzapur Killing Field",
-          "nameBn": "মির্জাপুর বধ্যভূমি",
-          "location": "Mirzapur Cadet College and Thana Sadar",
-          "locationBn": "মির্জাপুর ক্যাডেট কলেজ ও থানা সদর",
+          "name": "Mirzapur Bazar (Thana Sadar Hat) Killing Field",
+          "nameBn": "মির্জাপুর বাজার (থানা সদরের হাট) বধ্যভূমি",
+          "location": "Weekly hat at Mirzapur thana sadar and Mirzapur village (near Kumudini Hospital main gate), Mirzapur",
+          "locationBn": "মির্জাপুর থানা সদরের হাট ও মির্জাপুর গ্রাম (কুমুদিনী হাসপাতালের প্রধান ফটকের কাছে), মির্জাপুর",
           "adm3Pcode": "BGD.003.013.009",
           "upazila": "Mirzapur",
           "upazilaBn": "মির্জাপুর",
@@ -9193,28 +9194,56 @@ const genocideData = {
             "lng": 90.09789
           },
           "precision": "upazila",
-          "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 7,
+          "casualties": 27,
+          "casualtiesDisplayBn": "২৭ জন সাধারণ গ্রামবাসী; মুক্তিযুদ্ধ কোষ মতে মোট ৫০ জন বাঙালি",
+          "casualtiesDisplayEn": "27 villagers; 50 Bengalis in total per Muktijuddho Kosh",
+          "date": "1971-05-07",
+          "dateDisplayBn": "৭ মে ১৯৭১ (শুক্রবার, হাটবার)",
+          "dateDisplayEn": "7 May 1971 (Friday, market day)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "hasan-2001",
+            "muktijuddho-kosh-vol3",
+            "biswas-2000",
+            "daily-sangbad-1994-04-11",
+            "daily-sangbad-1993-05-09"
+          ]
         },
         {
           "id": "tangail-bangshahi-river-killing-field",
-          "name": "Bangshahi River Killing Field",
-          "nameBn": "বংশাই নদী বধ্যভূমি",
-          "location": "Mirzapur",
-          "locationBn": "মির্জাপুর",
-          "adm3Pcode": "BGD.003.013.009",
-          "upazila": "Mirzapur",
-          "upazilaBn": "মির্জাপুর",
+          "name": "Bangshahi (Bangshai) Riverbank Killing Field",
+          "nameBn": "বংশাই নদীতীর বধ্যভূমি",
+          "location": "South bank of the Bangshai river by the former CO office (Pakistani army camp), Madhupur",
+          "locationBn": "বংশাই নদীর দক্ষিণ তীর, তৎকালীন সিও অফিস (পাকবাহিনীর ক্যাম্প) সংলগ্ন, মধুপুর",
+          "adm3Pcode": "BGD.003.013.008",
+          "upazila": "Madhupur",
+          "upazilaBn": "মধুপুর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.10429,
-            "lng": 90.09789
+            "lat": 24.60716,
+            "lng": 90.02892
           },
           "precision": "upazila",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 9,
+          "casualties": 1000,
+          "casualtiesDisplayBn": "সহস্রাধিক (জ্ঞানকোষ); অসংখ্য, এর মধ্যে মির্জাপুর থানা থেকে আনা শতাধিক (মুক্তিযুদ্ধ কোষ ও হাসান)",
+          "casualtiesDisplayEn": "Over 1,000 (Gyankosh); countless, including 100+ brought from Mirzapur thana (Muktijuddho Kosh, Hasan)",
+          "date": "1971-05",
+          "dateDisplayBn": "মে – নভেম্বর ১৯৭১ (১৪ ও ১৮ মে-র হত্যাকাণ্ডসহ)",
+          "dateDisplayEn": "May – November 1971 (including the killings of 14 and 18 May)",
+          "sources": [
+            "gyankosh-vol6",
+            "muktijuddho-kosh-vol2",
+            "hasan-2001",
+            "muktijuddho-kosh-vol3",
+            "biswas-2000",
+            "daily-sangbad-1994-04-11"
+          ]
         },
         {
           "id": "tangail-nagarpur-killing-field",
@@ -9234,6 +9263,89 @@ const genocideData = {
           "category": "killing_field",
           "hasDetails": false,
           "citationCount": 0
+        },
+        {
+          "id": "tangail-gorai-sohagpara-bridge-killing-field",
+          "name": "Gorai-Sohagpara Bridge Killing Field",
+          "nameBn": "গোড়াই-সোহাগপাড়া ব্রিজ বধ্যভূমি",
+          "location": "Beside the Gorai-Sohagpara bridge (Pakistani checkpost) on the Dhaka-Tangail highway, Mirzapur",
+          "locationBn": "ঢাকা-টাঙ্গাইল মহাসড়কের গোড়াই-সোহাগপাড়া ব্রিজের পাশে (পাকবাহিনীর চেকপোস্ট), মির্জাপুর",
+          "adm3Pcode": "BGD.003.013.009",
+          "upazila": "Mirzapur",
+          "upazilaBn": "মির্জাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.09617,
+            "lng": 90.151836
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 30,
+          "casualtiesDisplayBn": "৩০-৪০ জন নারীর দেহাবশেষ উদ্ধার",
+          "casualtiesDisplayEn": "Remains of 30–40 women recovered",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (যুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the war)",
+          "sources": [
+            "gyankosh-vol3"
+          ]
+        },
+        {
+          "id": "tangail-lohajang-riverbank-killing-field",
+          "name": "Lohajang Riverbank (Ranada Prasad Saha House Ghat) Killing Field & Mass Grave",
+          "nameBn": "লৌহজং নদীর তীর (রণদাপ্রসাদ সাহার বাড়িসংলগ্ন ঘাট) বধ্যভূমি ও গণকবর",
+          "location": "Lohajang riverbank bordering the west side of Ranada Prasad Saha's house, near Kumudini Hospital, Mirzapur Sadar",
+          "locationBn": "রণদাপ্রসাদ সাহার বাড়ির পশ্চিম পাশের সীমানা ঘেঁষে লৌহজং নদীর তীর, কুমুদিনী হাসপাতালের কাছে, মির্জাপুর সদর",
+          "adm3Pcode": "BGD.003.013.009",
+          "upazila": "Mirzapur",
+          "upazilaBn": "মির্জাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.10429,
+            "lng": 90.09789
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualtiesDisplayBn": "সাত-আট জন (স্থানীয়দের ভাষ্য); ঘাটের গণকবরে ১৮-২০ জনের লাশ (প্রত্যক্ষদর্শীর জানামতে)",
+          "casualtiesDisplayEn": "7–8 people (per local residents); 18–20 bodies in the ghat mass grave (per a witness's knowledge)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "tangail-madhupur-kup-killing-field",
+          "name": "Madhupur Kup (Well) Killing Field",
+          "nameBn": "মধুপুর কূপ বধ্যভূমি",
+          "location": "Well inside a house next to Shaheed Smriti Higher Secondary School, Madhupur Sadar, Madhupur",
+          "locationBn": "শহীদ স্মৃতি উচ্চ মাধ্যমিক বিদ্যালয় সংলগ্ন একটি বাড়ির ভেতরের কূপ, মধুপুর সদর, মধুপুর",
+          "adm3Pcode": "BGD.003.013.008",
+          "upazila": "Madhupur",
+          "upazilaBn": "মধুপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.60716,
+            "lng": 90.02892
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 12,
+          "casualtiesDisplayBn": "১২ জন",
+          "casualtiesDisplayEn": "12",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (যুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the war)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
         }
       ]
     },
@@ -9250,15 +9362,15 @@ const genocideData = {
         "lng": 88.34435,
         "lat": 26.0178
       },
-      "siteCount": 6,
-      "enrichedCount": 2,
+      "siteCount": 15,
+      "enrichedCount": 15,
       "sites": [
         {
           "id": "thakurgaon-tangon-river-killing-field",
-          "name": "Tangon River Killing Field",
-          "nameBn": "টাঙ্গন নদী বধ্যভূমি",
-          "location": "Under the old bridge",
-          "locationBn": "পুরানো সেতুর নিচে",
+          "name": "Tangon River Old (Iron) Bridge Killing Field",
+          "nameBn": "টাঙ্গন নদীর পুরোনো (লোহার) সেতুর বধ্যভূমি",
+          "location": "Near the old bridge over the Tangon river, Thakurgaon town (the Gyankosh's 'Lohar Bridge' on the Thakurgaon–Baliadangi road)",
+          "locationBn": "টাঙ্গন নদীর পুরোনো সেতুর কাছে, ঠাকুরগাঁও শহর (জ্ঞানকোষে ঠাকুরগাঁও-বালিয়াডাঙ্গী সড়কের 'লোহার ব্রিজ')",
           "adm3Pcode": "BGD.007.008.005",
           "upazila": "Thakurgaon Sadar",
           "upazilaBn": "ঠাকুরগাঁও সদর",
@@ -9269,15 +9381,29 @@ const genocideData = {
           },
           "precision": "locality",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 7,
+          "casualties": 15,
+          "casualtiesDisplayBn": "২৪ মে ১৫ জন (ইসলামনগরের ৭ জন ও বালিয়াডাঙ্গীর ৮ জন); আরও অসংখ্য মানুষকে হত্যা করে নদীতে ফেলা হয়; অন্য দিনগুলোতে আরও প্রায় ৩০ জন (জ্ঞানকোষ)",
+          "casualtiesDisplayEn": "15 on 24 May (7 from Islamnagar and 8 from Baliadangi); countless others killed and thrown into the river; about 30 more killed here on other days (Gyankosh)",
+          "date": "1971-05-24",
+          "dateDisplayBn": "২৪ মে ১৯৭১ (২০ মে রাতে ইসলামনগর ঘেরাও)",
+          "dateDisplayEn": "24 May 1971 (Islamnagar raided on the night of 20 May)",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddho-kosh-vol2",
+            "biswas-muktijuddhe-dinajpur",
+            "abraham-uttar-ranangane",
+            "gyankosh-vol9"
+          ]
         },
         {
           "id": "thakurgaon-jagtha-killing-field",
-          "name": "Jagtha Killing Field",
-          "nameBn": "জগথা বধ্যভূমি",
-          "location": "Pirganj, rice mill area",
-          "locationBn": "পীরগঞ্জ, রাইস মিল এলাকা",
+          "name": "Jagtha Killing Field (Jagtha village, Rice Mill & Government College mass graves)",
+          "nameBn": "জগথা বধ্যভূমি (জগথা গ্রাম, রাইস মিল ও সরকারি কলেজ গণকবর)",
+          "location": "Jagtha village, about 2 km west of Pirganj town; beside Jagtha rice mill and the Government College, Pirganj",
+          "locationBn": "জগথা গ্রাম, পীরগঞ্জ শহরের প্রায় ২ কিলোমিটার পশ্চিমে; জগথা রাইস মিল ও সরকারি কলেজের পাশে, পীরগঞ্জ",
           "adm3Pcode": "BGD.007.008.003",
           "upazila": "Pirganj",
           "upazilaBn": "পীরগঞ্জ",
@@ -9287,16 +9413,24 @@ const genocideData = {
             "lng": 88.36175
           },
           "precision": "upazila",
-          "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualtiesDisplayBn": "জগথা গ্রামে প্রায় ২০০ জন (প্রত্যক্ষদর্শীর ভাষ্য); রাইস মিল ও কলেজ এলাকায় প্রায় ৩,০০০ জন বলে অন্য বিবরণ",
+          "casualtiesDisplayEn": "About 200 at Jagtha village (local elder's account); another account gives about 3,000 at the rice mill and college",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (বিভিন্ন সময়ে)",
+          "dateDisplayEn": "1971 (at various times)",
+          "sources": [
+            "songramernotebook"
+          ]
         },
         {
           "id": "thakurgaon-khunia-dighi",
-          "name": "Khunia Dighi",
-          "nameBn": "খুনিয়া দিঘি",
-          "location": "Ranishankail (one of the largest killing fields)",
-          "locationBn": "রানীশংকৈল (অন্যতম বৃহত্তম বধ্যভূমি)",
+          "name": "Khunia Dighi Killing Field",
+          "nameBn": "খুনিয়া দিঘি বধ্যভূমি",
+          "location": "Khunia Dighi (a pond of about six acres), Bhandara village, Hosengaon union, about a quarter mile south-west of Ranishankail thana HQ",
+          "locationBn": "খুনিয়া দিঘি (প্রায় ছয় একরের জলাশয়), ভাণ্ডারা গ্রাম, হোসেনগাঁও ইউনিয়ন, রাণীশংকৈল থানা সদর থেকে প্রায় সিকি মাইল দক্ষিণ-পশ্চিমে",
           "adm3Pcode": "BGD.007.008.004",
           "upazila": "Ranishankail",
           "upazilaBn": "রাণীশংকৈল",
@@ -9307,34 +9441,56 @@ const genocideData = {
           },
           "precision": "exact",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 8,
+          "casualties": 2000,
+          "casualtiesDisplayBn": "অন্তত ২,০০০ জন; মতান্তরে প্রায় ৩,০০০ বা চার থেকে পাঁচ হাজার",
+          "casualtiesDisplayEn": "At least 2,000; by other accounts about 3,000, or four to five thousand",
+          "date": "1971",
+          "dateDisplayBn": "মে–আগস্ট ১৯৭১ (২২ এপ্রিল রাণীশংকৈল দখলের পর)",
+          "dateDisplayEn": "May–August 1971 (after Ranishankail fell on 22 April)",
+          "sources": [
+            "gyankosh-vol3",
+            "muktijuddho-kosh-vol2",
+            "biswas-2000",
+            "hasan-2001",
+            "biswas-muktijuddhe-dinajpur"
+          ]
         },
         {
           "id": "thakurgaon-deshiapara-killing-field",
           "name": "Deshiapara Killing Field",
           "nameBn": "দেশিয়াপাড়া বধ্যভূমি",
-          "location": "Ranishankail",
-          "locationBn": "রানীশংকৈল",
-          "adm3Pcode": "BGD.007.008.004",
-          "upazila": "Ranishankail",
-          "upazilaBn": "রাণীশংকৈল",
+          "location": "Deshiapara, Bhomradaha union, Pirganj",
+          "locationBn": "দেশিয়াপাড়া, ভোমরাদহ ইউনিয়ন, পীরগঞ্জ",
+          "adm3Pcode": "BGD.007.008.003",
+          "upazila": "Pirganj",
+          "upazilaBn": "পীরগঞ্জ",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.90152,
-            "lng": 88.25439
+            "lat": 25.92799,
+            "lng": 88.343978
           },
-          "precision": "upazila",
+          "precision": "locality",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualtiesDisplayBn": "শতাধিক নারী, পুরুষ ও শিশু",
+          "casualtiesDisplayEn": "More than a hundred men, women and children",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "songramernotebook",
+            "abraham-uttar-ranangane"
+          ]
         },
         {
           "id": "thakurgaon-jathibhanga-killing-field",
-          "name": "Jathibhanga Killing Field",
-          "nameBn": "জাঠিভাঙ্গা বধ্যভূমি",
-          "location": "Sadar upazila",
-          "locationBn": "সদর উপজেলা",
+          "name": "Jathibhanga (Jatibhanga) Killing Field",
+          "nameBn": "জাঠিভাঙ্গা (জাটিভাঙ্গা) বধ্যভূমি",
+          "location": "Jathibhanga village and hat, Kismat Sukanpukuri mouza, Balia union, Thakurgaon Sadar; small bridge west of the hat, about 16 km north-east of Thakurgaon town",
+          "locationBn": "জাঠিভাঙ্গা গ্রাম ও হাট, কিসমাত সুকানপুকুরী মৌজা, বালিয়া ইউনিয়ন, ঠাকুরগাঁও সদর; হাটের পশ্চিম পাশের ছোট পুল, ঠাকুরগাঁও শহর থেকে প্রায় ১৬ কিলোমিটার উত্তর-পূর্বে",
           "adm3Pcode": "BGD.007.008.005",
           "upazila": "Thakurgaon Sadar",
           "upazilaBn": "ঠাকুরগাঁও সদর",
@@ -9346,16 +9502,18 @@ const genocideData = {
           "precision": "upazila",
           "category": "killing_field",
           "hasDetails": true,
-          "citationCount": 1,
-          "casualties": 3000,
-          "casualtiesDisplayBn": "অসংখ্য (প্রায় দুই হাজার হিন্দু পরিবার সেখানে জড়ো হয়েছিল)",
-          "casualtiesDisplayEn": "Countless (about 2,000 Hindu families had gathered there)",
+          "citationCount": 4,
+          "casualties": 1000,
+          "casualtiesDisplayBn": "প্রায় ১,০০০ থেকে ৩,০০০ জন (একদিনেই আড়াইশ নারী বিধবা)",
+          "casualtiesDisplayEn": "About 1,000 to 3,000 (250 women widowed in a single day)",
           "date": "1971-04",
           "dateDisplayBn": "এপ্রিল ১৯৭১ (এক শুক্রবার)",
           "dateDisplayEn": "April 1971 (a Friday)",
           "note": "Over 3000 people killed",
           "sources": [
-            "muktijuddho-kosh-vol2"
+            "muktijuddho-kosh-vol2",
+            "songramernotebook",
+            "abraham-uttar-ranangane"
           ]
         },
         {
@@ -9383,6 +9541,271 @@ const genocideData = {
           "dateDisplayEn": "1971",
           "sources": [
             "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "thakurgaon-haripur-camp-killing-field",
+          "name": "Haripur Pakistani Army Camp Killing Field",
+          "nameBn": "হরিপুর পাকবাহিনীর ক্যাম্পের বধ্যভূমি",
+          "location": "Pakistani army camp, Haripur",
+          "locationBn": "পাকবাহিনীর ক্যাম্প, হরিপুর",
+          "adm3Pcode": "BGD.007.008.002",
+          "upazila": "Haripur",
+          "upazilaBn": "হরিপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.83136,
+            "lng": 88.12974
+          },
+          "precision": "upazila",
+          "category": "torture_and_killing_site",
+          "hasDetails": true,
+          "citationCount": 5,
+          "casualtiesDisplayBn": "শতাধিক ব্যক্তিকে ধরে নেওয়া হয়, কেউ ফেরেননি",
+          "casualtiesDisplayEn": "Over a hundred people taken; none returned",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddho-kosh-vol2",
+            "biswas-muktijuddhe-dinajpur",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "thakurgaon-farabari-well-mass-grave",
+          "name": "Farabari Well Mass Grave (beside Abdur Rashid Degree College)",
+          "nameBn": "ফারাবাড়ি (ফাড়াবাড়ী) কুয়া গণকবর",
+          "location": "Well beside Abdur Rashid Degree College, Farabari (Farabari Hat) village, about 8 km north of Thakurgaon town, Thakurgaon Sadar",
+          "locationBn": "আব্দুর রশিদ ডিগ্রী কলেজের পাশের কূপ, ফারাবাড়ি (ফাড়াবাড়ী হাট) গ্রাম, ঠাকুরগাঁও শহর থেকে প্রায় ৮ কিলোমিটার উত্তরে, ঠাকুরগাঁও সদর",
+          "adm3Pcode": "BGD.007.008.005",
+          "upazila": "Thakurgaon Sadar",
+          "upazilaBn": "ঠাকুরগাঁও সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.08602,
+            "lng": 88.46217
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 9,
+          "casualties": 18,
+          "casualtiesDisplayBn": "১৮ জন (অন্য সূত্রে ১৯ জন)",
+          "casualtiesDisplayEn": "18 (19 in other sources)",
+          "date": "1971-05-15",
+          "dateDisplayBn": "১৫ মে ১৯৭১ (মুক্তিযুদ্ধ কোষে ‘পহেলা জ্যৈষ্ঠ, ১৫ এপ্রিল’)",
+          "dateDisplayEn": "15 May 1971 (Muktijuddho Kosh: 'Pohela Jyoishtho, 15 April')",
+          "sources": [
+            "gyankosh-vol6",
+            "muktijuddho-kosh-vol2",
+            "songramernotebook",
+            "biswas-2000",
+            "hasan-2001",
+            "biswas-muktijuddhe-dinajpur",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "thakurgaon-kashipur-jharbari-killing-field",
+          "name": "Kashipur (Jharbari) Killing Field",
+          "nameBn": "কাশিপুর (ঝাড়বাড়ি) বধ্যভূমি",
+          "location": "Jharbari, Kashipur union, Ranishankail",
+          "locationBn": "ঝাড়বাড়ি, কাশিপুর ইউনিয়ন, রাণীশংকৈল",
+          "adm3Pcode": "BGD.007.008.004",
+          "upazila": "Ranishankail",
+          "upazilaBn": "রাণীশংকৈল",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.040425,
+            "lng": 88.216726
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualtiesDisplayBn": "অনেক নিরীহ মানুষ (৬ জনের পরিচয় জানা গেছে)",
+          "casualtiesDisplayEn": "Many unarmed people (6 identified)",
+          "date": "1971",
+          "dateDisplayBn": "মার্চ–মে ১৯৭১",
+          "dateDisplayEn": "March–May 1971",
+          "sources": [
+            "gyankosh-vol2",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "thakurgaon-ramnath-hat-mass-grave",
+          "name": "Ramnath Hat Massacre & Mass Grave (Ruhia)",
+          "nameBn": "রুহিয়ার রামনাথ হাট গণহত্যা ও গণকবর",
+          "location": "House of Nurul Islam (used as an army camp), Ramnath Hat, No. 1 Ruhia union (upazila per Abraham list: 'Ruhia Sadar thana')",
+          "locationBn": "নুরুল ইসলামের বাড়ি (পাকবাহিনীর আস্তানা), রামনাথ হাট, ১ নম্বর রুহিয়া ইউনিয়ন (আব্রাহামের তালিকায় ‘রুহিয়া সদর থানা’)",
+          "adm3Pcode": "BGD.007.008.005",
+          "upazila": "Thakurgaon Sadar",
+          "upazilaBn": "ঠাকুরগাঁও সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.08602,
+            "lng": 88.46217
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualties": 6,
+          "casualtiesDisplayBn": "৬ জন (পরস্পরের আত্মীয়)",
+          "casualtiesDisplayEn": "6 (all related to one another)",
+          "date": "1971-08-10",
+          "dateDisplayBn": "৮–১০ আগস্ট ১৯৭১ (১৯৭২ সালের ২৪ জানুয়ারি পুনঃসমাহিত)",
+          "dateDisplayEn": "8–10 August 1971 (reburied 24 January 1972)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "thakurgaon-gobindanagar-temple-mass-grave",
+          "name": "Gobindanagar Temple Massacre & Mass Grave",
+          "nameBn": "গোবিন্দনগর মন্দির গণহত্যা ও গণকবর",
+          "location": "Beside Gobindanagar temple, Thakurgaon (victims taken from Station Road, Thakurgaon town; upazila not stated in source)",
+          "locationBn": "গোবিন্দনগর মন্দিরের পাশে, ঠাকুরগাঁও (ঠাকুরগাঁও শহরের স্টেশন রোড থেকে ধরে আনা; উপজেলা উৎসে উল্লেখ নেই)",
+          "adm3Pcode": "BGD.007.008.005",
+          "upazila": "Thakurgaon Sadar",
+          "upazilaBn": "ঠাকুরগাঁও সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.08602,
+            "lng": 88.46217
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 9,
+          "casualtiesDisplayBn": "৯ জন (ইয়াসিন আলীর ৫ পুত্র, আব্দুল মজিদ, আনিসুর রহমান, পড়া মোহাম্মদ ও তাঁর পুত্র)",
+          "casualtiesDisplayEn": "9 (Yasin Ali's five sons, Abdul Majid, Anisur Rahman, Pora Mohammad and his son)",
+          "date": "1971-05-12",
+          "dateDisplayBn": "১২ মে ১৯৭১",
+          "dateDisplayEn": "12 May 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "thakurgaon-sugar-mill-mass-grave",
+          "name": "Thakurgaon Sugar Mill Area Mass Grave",
+          "nameBn": "ঠাকুরগাঁও চিনিকল এলাকার গণকবর",
+          "location": "Thakurgaon Sugar Mill area (Sadar thana per Abraham list)",
+          "locationBn": "ঠাকুরগাঁও চিনিকল এলাকা (আব্রাহামের তালিকায় সদর থানা)",
+          "adm3Pcode": "BGD.007.008.005",
+          "upazila": "Thakurgaon Sadar",
+          "upazilaBn": "ঠাকুরগাঁও সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.042572,
+            "lng": 88.423628
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 3,
+          "casualtiesDisplayBn": "৩ জন (চিনিকলের ২ কর্মচারী ও কৃষি ব্যাংকের ১ প্রহরী)",
+          "casualtiesDisplayEn": "3 (two sugar mill employees and one Krishi Bank guard)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "songramernotebook",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "thakurgaon-baliadangi-camp-killing-field",
+          "name": "Baliadangi Camp Killing Field",
+          "nameBn": "বালিয়াডাঙ্গী ক্যাম্প বধ্যভূমি",
+          "location": "Pakistani army camp, Baliadangi",
+          "locationBn": "পাকবাহিনীর ক্যাম্প, বালিয়াডাঙ্গী",
+          "adm3Pcode": "BGD.007.008.001",
+          "upazila": "Baliadangi",
+          "upazilaBn": "বালিয়াডাঙ্গী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.08561,
+            "lng": 88.2764
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 25,
+          "casualtiesDisplayBn": "২৫ জন",
+          "casualtiesDisplayEn": "25",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "songramernotebook",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "thakurgaon-tirnoi-river-killing-field",
+          "name": "Tirnoi River Killing Site",
+          "nameBn": "তিরনই নদী বধ্যভূমি",
+          "location": "Tirnoi river, Baliadangi (upazila not stated in source; inferred from the victim's family being of Baliadangi)",
+          "locationBn": "তিরনই নদী, বালিয়াডাঙ্গী (উপজেলা উৎসে উল্লেখ নেই; নিহতের পরিবার বালিয়াডাঙ্গীর বলে অনুমিত)",
+          "adm3Pcode": "BGD.007.008.001",
+          "upazila": "Baliadangi",
+          "upazilaBn": "বালিয়াডাঙ্গী",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 26.08561,
+            "lng": 88.2764
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 1,
+          "casualtiesDisplayBn": "১ জন (আকবর আলী)",
+          "casualtiesDisplayEn": "1 (Akbar Ali)",
+          "date": "1971-04",
+          "dateDisplayBn": "এপ্রিল ১৯৭১",
+          "dateDisplayEn": "April 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "thakurgaon-tetultala-sugarcane-farm-killing-field",
+          "name": "Tetultala Sugarcane Farm Killing Field",
+          "nameBn": "তেতুলতলা আখফার্ম বধ্যভূমি",
+          "location": "Tetultala sugarcane farm beside the Pirganj–Thakurgaon road, Pirganj",
+          "locationBn": "পীরগঞ্জ-ঠাকুরগাঁও পাকা সড়কের পাশে তেতুলতলা আখফার্ম, পীরগঞ্জ",
+          "adm3Pcode": "BGD.007.008.003",
+          "upazila": "Pirganj",
+          "upazilaBn": "পীরগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.85229,
+            "lng": 88.36175
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualties": 7,
+          "casualtiesDisplayBn": "৭ জন রাজনৈতিক নেতা",
+          "casualtiesDisplayEn": "7 political leaders",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "songramernotebook",
+            "abraham-uttar-ranangane"
           ]
         }
       ]
@@ -27673,15 +28096,15 @@ const genocideData = {
         "lng": 91.9374,
         "lat": 24.94602
       },
-      "siteCount": 6,
-      "enrichedCount": 1,
+      "siteCount": 46,
+      "enrichedCount": 46,
       "sites": [
         {
           "id": "sylhet-cadet-college-killing-field",
-          "name": "Cadet College Killing Field",
-          "nameBn": "ক্যাডেট কলেজ বধ্যভূমি",
-          "location": "Sylhet Cadet College area",
-          "locationBn": "সিলেট ক্যাডেট কলেজ এলাকা",
+          "name": "Cadet College (former Model School, Salutikar) Torture Centre & Killing Field",
+          "nameBn": "ক্যাডেট কলেজ (সাবেক মডেল স্কুল, সালুটিকর) নির্যাতন কেন্দ্র ও বধ্যভূমি",
+          "location": "Former Model School (now Cadet College) beside Salutikar airport, with the camp by Chenger khal and Salutikar ghat, Sylhet Sadar",
+          "locationBn": "সালুটিকর বিমানবন্দর সংলগ্ন সাবেক মডেল স্কুল (বর্তমানে ক্যাডেট কলেজ), চেঙ্গের খালের পাশের ক্যাম্প ও সালুটিকর ঘাট, সিলেট সদর",
           "adm3Pcode": "BGD.008.004.012",
           "upazila": "Sylhet Sadar",
           "upazilaBn": "সিলেট সদর",
@@ -27691,16 +28114,25 @@ const genocideData = {
             "lng": 91.871091
           },
           "precision": "exact",
-          "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "category": "torture_and_killing_site",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualtiesDisplayBn": "অজ্ঞাত; স্থানীয়দের ধারণা নয় মাসে তিন শতাধিক মানুষ নিহত হন, স্বাধীনতার পর প্রাঙ্গণ ও আশপাশে বহু নরকঙ্কাল পাওয়া যায়",
+          "casualtiesDisplayEn": "Unknown; locals believe more than 300 were killed here over nine months, and many skeletons were found on and around the grounds after independence",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাস)",
+          "dateDisplayEn": "1971 (throughout the nine months of the war)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "songramernotebook"
+          ]
         },
         {
           "id": "sylhet-mc-college-killing-field",
-          "name": "MC College Killing Field",
-          "nameBn": "এমসি কলেজ বধ্যভূমি",
-          "location": "MC College hostel",
-          "locationBn": "এমসি কলেজ ছাত্রাবাস",
+          "name": "MC College Killing Field & Mass Grave",
+          "nameBn": "এমসি কলেজ বধ্যভূমি ও গণকবর",
+          "location": "North-east hillock of the MC College campus (mass grave); college hostel burned, Sylhet town",
+          "locationBn": "এম সি কলেজের উত্তর-পূর্ব টিলা (গণকবর); কলেজ ছাত্রাবাস, সিলেট শহর",
           "adm3Pcode": "BGD.008.004.014",
           "upazila": "Sylhet City Corporation",
           "upazilaBn": "সিলেট সিটি কর্পোরেশন",
@@ -27711,15 +28143,24 @@ const genocideData = {
           },
           "precision": "locality",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 6,
+          "casualtiesDisplayBn": "৬ জন",
+          "casualtiesDisplayEn": "6",
+          "date": "1971-04-04",
+          "dateDisplayBn": "৪ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "4 April 1971",
+          "sources": [
+            "gyankosh-vol10"
+          ]
         },
         {
           "id": "sylhet-khadimnagar-killing-field",
-          "name": "Khadimnagar Killing Field",
-          "nameBn": "খাদিমনগর বধ্যভূমি",
-          "location": "Tea garden area",
-          "locationBn": "চা বাগান এলাকা",
+          "name": "Khadimnagar (Tea Garden Workers) Killing Field",
+          "nameBn": "খাদিমনগর (চা শ্রমিক হত্যা) বধ্যভূমি",
+          "location": "Khadimnagar tea garden, beside the right of the garden entrance path, Sylhet Sadar",
+          "locationBn": "খাদিমনগর চা বাগান, বাগানে প্রবেশ পথের ডান পাশে, সিলেট সদর",
           "adm3Pcode": "BGD.008.004.012",
           "upazila": "Sylhet Sadar",
           "upazilaBn": "সিলেট সদর",
@@ -27729,9 +28170,18 @@ const genocideData = {
             "lng": 91.86144
           },
           "precision": "upazila",
-          "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 64,
+          "casualtiesDisplayBn": "৬৪ জন চা শ্রমিক",
+          "casualtiesDisplayEn": "64 tea-garden workers",
+          "date": "1971-04-19",
+          "dateDisplayBn": "১৯ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "19 April 1971",
+          "sources": [
+            "songramernotebook"
+          ]
         },
         {
           "id": "sylhet-malnicharra-tea-garden",
@@ -27749,8 +28199,17 @@ const genocideData = {
           },
           "precision": "exact",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualtiesDisplayBn": "অজ্ঞাতসংখ্যক (মালনিছড়ার ৪ জন শ্রমিক নিহতের উল্লেখ)",
+          "casualtiesDisplayEn": "Unknown (four Malnicharra workers reported killed)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (বিভিন্ন সময়ে)",
+          "dateDisplayEn": "1971 (at various times)",
+          "sources": [
+            "songramernotebook",
+            "muktijuddho-kosh-vol2"
+          ]
         },
         {
           "id": "sylhet-lakkatura-tea-garden",
@@ -27768,8 +28227,16 @@ const genocideData = {
           },
           "precision": "exact",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অজ্ঞাতসংখ্যক",
+          "casualtiesDisplayEn": "Unknown number",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (বিভিন্ন সময়ে)",
+          "dateDisplayEn": "1971 (at various times)",
+          "sources": [
+            "songramernotebook"
+          ]
         },
         {
           "id": "sylhet-zakiganj-palbari-mass-grave",
@@ -27788,15 +28255,1134 @@ const genocideData = {
           "precision": "upazila",
           "category": "mass_grave",
           "hasDetails": true,
-          "citationCount": 1,
-          "casualties": 27,
-          "casualtiesDisplayBn": "অন্তত ২৭ জন (সতীশ পালের বাড়িতে ১৫, করুণা পালের বাড়িতে ১২), এছাড়া যুদ্ধে শহীদ মুক্তিযোদ্ধাদের মাটিচাপা",
-          "casualtiesDisplayEn": "At least 27 (15 at Satish Pal's house, 12 at Karuna Pal's house), plus freedom fighters killed in battle buried here",
+          "citationCount": 2,
+          "casualties": 24,
+          "casualtiesDisplayBn": "২৪ জন (মুক্তিযুদ্ধ কোষ) থেকে অন্তত ২৭ জন (জ্ঞানকোষ: সতীশ পালের বাড়িতে ১৫, করুণা পালের বাড়িতে ১২), এছাড়া যুদ্ধে শহীদ মুক্তিযোদ্ধাদের মাটিচাপা",
+          "casualtiesDisplayEn": "24 (Muktijuddho Kosh) to at least 27 (Gyankosh: 15 at Satish Pal's house, 12 at Karuna Pal's house), plus freedom fighters killed in battle buried here",
           "date": "1971",
           "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
           "dateDisplayEn": "1971 (during the Liberation War)",
           "sources": [
-            "gyankosh-vol5"
+            "gyankosh-vol5",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-akhali-massacre",
+          "name": "Akhali (Madina Market) Massacre",
+          "nameBn": "আখালি (মদিনা মার্কেট) গণহত্যা",
+          "location": "Madina Market camp area and Noapara village, Akhali (mostly within the former municipality, now Sylhet City Corporation)",
+          "locationBn": "মদিনা মার্কেট ক্যাম্প এলাকা ও নোয়াপাড়া গ্রাম, আখালি (অধিকাংশ এলাকা সাবেক পৌরসভা, বর্তমানে সিলেট সিটি কর্পোরেশনের অন্তর্ভুক্ত)",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.89482,
+            "lng": 91.87055
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অনেকে (মদিনা মার্কেটে গুলিতে বহু নিহত; পরে আরও অন্তত ৪ জন)",
+          "casualtiesDisplayEn": "Many (numerous killed in the Madina Market firing; at least 4 more later)",
+          "date": "1971-03-28",
+          "dateDisplayBn": "২৮ মার্চ ১৯৭১ (পরে ১০, ২৩ ও ২৫ এপ্রিলেও হত্যা)",
+          "dateDisplayEn": "28 March 1971 (further killings on 10, 23 and 25 April)",
+          "sources": [
+            "tajul-sylhete-gonohotya"
+          ]
+        },
+        {
+          "id": "sylhet-kalapara-killing-field",
+          "name": "Kalapara Tila Killing Field (Paschim Pir Mahalla Massacre)",
+          "nameBn": "কলাপাড়া টিলা বধ্যভূমি (পশ্চিম পীর মহল্লা গণহত্যা)",
+          "location": "Hillock (tila) beside Kalapara basti, Tultikar union, about three miles north-west of Sylhet town (upazila not stated in source; the Tultikar post says the union is now in the city corporation)",
+          "locationBn": "কলাপাড়া বস্তি সংলগ্ন টিলা, টুলটিকর ইউনিয়ন, সিলেট শহর থেকে উত্তর-পশ্চিমে প্রায় তিন মাইল",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.89482,
+            "lng": 91.87055
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualties": 17,
+          "casualtiesDisplayBn": "অন্তত ১৭ জন শনাক্ত (১৫ জনের নাম ও কন্টি সাধুর ২ ছেলে); সবার নাম জানা যায়নি, পরে টিলায় আরও বহু হত্যা",
+          "casualtiesDisplayEn": "At least 17 identified (15 named plus two sons of Konti Sadhu); not all victims are known, with many more later killed on the hillock",
+          "date": "1971-04-06",
+          "dateDisplayBn": "৬ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "6 April 1971",
+          "sources": [
+            "tajul-sylhete-gonohotya",
+            "biswas-2000",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-tultikar-killing-field",
+          "name": "Tultikar Union Killing Field",
+          "nameBn": "টুলটিকর ইউনিয়ন বধ্যভূমি",
+          "location": "Tultikar union, along the eastern and northern edge of the 1971 Sylhet municipality (now within Sylhet City Corporation per source)",
+          "locationBn": "টুলটিকর ইউনিয়ন, তৎকালীন সিলেট পৌরসভার পুব ও উত্তর প্রান্ত (বর্তমানে সিটি কর্পোরেশনের অন্তর্ভুক্ত)",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.89482,
+            "lng": 91.87055
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অসংখ্য; ১৩ জনের নাম ও শাপলাবাগের আরও ৩ জন, এছাড়া অন্তত আরও ৫০ জন নিহত বলে জানা যায়",
+          "casualtiesDisplayEn": "Numerous; 13 named plus 3 from Shaplabagh, and at least 50 others reportedly killed",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন বিভিন্ন সময়ে)",
+          "dateDisplayEn": "1971 (at various times during the war)",
+          "sources": [
+            "tajul-sylhete-gonohotya"
+          ]
+        },
+        {
+          "id": "sylhet-chhotobagha-pond-mass-grave",
+          "name": "Chhotobagha Pond (Jalashay) Killing Field & Mass Grave",
+          "nameBn": "ছোটবাঘা জলাশয় বধ্যভূমি ও গণকবর",
+          "location": "Chhotobagha pond, Tultikar village, about 5 km west of Sylhet town (upazila not stated in source; Tultikar per the Tultikar post is now in the city corporation)",
+          "locationBn": "ছোটবাঘা জলাশয়, টুলটিকর গ্রাম, সিলেট শহর থেকে ৫ কিলোমিটার পশ্চিমে",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.89482,
+            "lng": 91.87055
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অজ্ঞাত; গ্রামবাসীর মতে বহু নারী-পুরুষ নিহত",
+          "casualtiesDisplayEn": "Unknown; villagers say many men and women were killed",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (পরবর্তীকালে জলাশয়ে কঙ্কাল উদ্ধার)",
+          "dateDisplayEn": "1971 (skeletal remains later found in the pond)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-khajanchi-bari-killing-field",
+          "name": "Khajanchi Bari Killing Field (Biswanath Chakraborty's House, Naya Sarak)",
+          "nameBn": "খাজাঞ্চি বাড়ি বধ্যভূমি (বিশ্বনাথ চক্রবর্তীর বাড়ি, নয়া সড়ক)",
+          "location": "House of Biswanath Chakraborty known as Khajanchi Bari, Naya Sarak, Sylhet town",
+          "locationBn": "নয়া সড়কস্থ খাজাঞ্চি বাড়ি নামে পরিচিত বিশ্বনাথ চক্রবর্তীর বাড়ি, সিলেট শহর",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.89482,
+            "lng": 91.87055
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualtiesDisplayBn": "বিশ্বনাথ চক্রবর্তী ছাড়া পরিবারের সবাই (সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "All of Biswanath Chakraborty's family except himself (number not stated)",
+          "date": "1971-05-29",
+          "dateDisplayBn": "২৯ মে ১৯৭১",
+          "dateDisplayEn": "29 May 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-gyan-babur-bari-killing-field",
+          "name": "Gyan Babu's House (Babu Bari, Puran Lane) Killing Field",
+          "nameBn": "জ্ঞানবাবুর বাড়ি (বাবু বাড়ি, পুরান লেন) বধ্যভূমি",
+          "location": "Gyan Babu's house (Babu Bari), in front of the puja mandap, Puran Lane, central Sylhet town",
+          "locationBn": "পুরান লেনস্থ জ্ঞানবাবুর বাড়ি (বাবু বাড়ি), পূজামণ্ডপের সামনে, সিলেট শহরের কেন্দ্রস্থল",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.89482,
+            "lng": 91.87055
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 4,
+          "casualtiesDisplayBn": "৪ জন (বাড়িতে); একই সময়ে শহরে আরও কয়েকজন নিহত",
+          "casualtiesDisplayEn": "4 at the house; several others killed in the town around the same time",
+          "date": "1971-04-13",
+          "dateDisplayBn": "১৩ এপ্রিল ১৯৭১ (সন্ধ্যা)",
+          "dateDisplayEn": "13 April 1971 (evening)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-telchipara-mass-grave",
+          "name": "Telchipara Massacre & Mass Grave",
+          "nameBn": "তেলচিপাড়া গণহত্যা ও গণকবর",
+          "location": "Empty house south of Telchipara basti; mass grave in Telchipara graveyard, Sylhet Sadar",
+          "locationBn": "তেলচিপাড়া বস্তির দক্ষিণ পাশের খালি বাড়ি; তেলচিপাড়া কবরস্থানে গণকবর, সিলেট সদর",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অনেকে (৫ জনের নাম জানা যায়)",
+          "casualtiesDisplayEn": "Many (5 named)",
+          "date": "1971-04",
+          "dateDisplayBn": "এপ্রিলের প্রথম দিকে, ১৯৭১",
+          "dateDisplayEn": "Early April 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-angshungi-tila-mass-grave",
+          "name": "Angshungi Tila Mass Grave",
+          "nameBn": "আংশুংগী টিলা গণকবর",
+          "location": "Angshungi hillock (tila), Sylhet Sadar",
+          "locationBn": "আংশুংগী টিলা, সিলেট সদর",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অজ্ঞাত",
+          "casualtiesDisplayEn": "Unknown",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the war)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-anarosh-tila-mass-grave",
+          "name": "Anarosh Tila Mass Grave",
+          "nameBn": "আনারস টিলা গণকবর",
+          "location": "Anarosh hillock (tila), Sylhet Sadar",
+          "locationBn": "আনারস টিলা, সিলেট সদর",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "বহু বাঙালি (সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "Many Bengalis (number not stated)",
+          "date": "1971-04",
+          "dateDisplayBn": "এপ্রিলের শেষ দিকে, ১৯৭১",
+          "dateDisplayEn": "Late April 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-ilashkandi-killing-field",
+          "name": "Ilashkandi Killing Field",
+          "nameBn": "ইলাশকান্দি বধ্যভূমি",
+          "location": "Ilashkandi, near Lakkatura tea garden, Sylhet Sadar",
+          "locationBn": "ইলাশকান্দি, লাক্কাতুরা চা বাগানের অনতিদূরে, সিলেট সদর",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 18,
+          "casualtiesDisplayBn": "১৮ জন",
+          "casualtiesDisplayEn": "18",
+          "date": "1971-04-08",
+          "dateDisplayBn": "৮ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "8 April 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-kanthaltala-killing-field",
+          "name": "Kanthaltala Killing Field (Beanibazar)",
+          "nameBn": "কাঁঠালতলা বধ্যভূমি (বিয়ানীবাজার)",
+          "location": "Jackfruit-tree spot on the hillock west of Beanibazar thana, near the dak bungalow (Pakistan Army camp); now inside the Beanibazar upazila complex",
+          "locationBn": "বিয়ানীবাজার থানার পশ্চিম দিকের টিলা, ডাকবাংলো (পাকবাহিনীর ক্যাম্প) সংলগ্ন কাঁঠাল গাছতলা; বর্তমানে বিয়ানীবাজার উপজেলা কমপ্লেক্সের ভেতরে",
+          "adm3Pcode": "BGD.008.004.002",
+          "upazila": "Beanibazar",
+          "upazilaBn": "বিয়ানীবাজার",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.82155,
+            "lng": 92.15901
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualties": 100,
+          "casualtiesDisplayBn": "শতাধিক (স্বাধীনতার পর শতাধিক কঙ্কাল উদ্ধার)",
+          "casualtiesDisplayEn": "More than 100 (over a hundred skeletons recovered after independence)",
+          "date": "1971",
+          "dateDisplayBn": "৭ জুন – ৬ ডিসেম্বর ১৯৭১",
+          "dateDisplayEn": "7 June – 6 December 1971",
+          "sources": [
+            "gyankosh-vol2",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-alinagar-massacre",
+          "name": "Alinagar Massacre",
+          "nameBn": "আলীনগর গণহত্যা",
+          "location": "Alinagar union, Beanibazar thana (victims from Kadimallik, Tikarpara, Nairpur and nearby villages)",
+          "locationBn": "আলীনগর ইউনিয়ন, বিয়ানীবাজার থানা (কাদিমল্লিক, টিকরপাড়া, নইরপুরসহ আশপাশের গ্রাম)",
+          "adm3Pcode": "BGD.008.004.002",
+          "upazila": "Beanibazar",
+          "upazilaBn": "বিয়ানীবাজার",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.82155,
+            "lng": 92.15901
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অন্তত ১০ জন নামোল্লেখিত (বিমান হামলায় নিহতসহ)",
+          "casualtiesDisplayEn": "At least 10 named (including victims of air shelling)",
+          "date": "1971-04-10",
+          "dateDisplayBn": "১০ ও ১২ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "10 and 12 April 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-adityapur-massacre",
+          "name": "Adityapur Massacre & Mass Grave",
+          "nameBn": "আদিত্যপুর গণহত্যা ও গণকবর",
+          "location": "Adityapur Government Primary School ground; mass grave near the school, Adityapur, Balaganj (1971 thana)",
+          "locationBn": "আদিত্যপুর সরকারি প্রাথমিক বিদ্যালয় মাঠ; বিদ্যালয়ের অদূরে গণকবর, আদিত্যপুর, বালাগঞ্জ",
+          "adm3Pcode": "BGD.008.004.001",
+          "upazila": "Balaganj",
+          "upazilaBn": "বালাগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.65787,
+            "lng": 91.84142
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 63,
+          "casualtiesDisplayBn": "৬৩ জন (৬৫ জনকে গুলি, ২ জন বেঁচে যান)",
+          "casualtiesDisplayEn": "63 (65 shot; 2 survived)",
+          "date": "1971-06-14",
+          "dateDisplayBn": "১৪ জুন ১৯৭১",
+          "dateDisplayEn": "14 June 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-galimpur-massacre",
+          "name": "Galimpur Massacre & Mass Grave",
+          "nameBn": "গালিমপুর গণহত্যা ও গণকবর",
+          "location": "Galimpur village; mass grave beside the present Hurunnessa High School, Balaganj (1971 thana)",
+          "locationBn": "গালিমপুর গ্রাম; বর্তমান হুরুন্নেছা উচ্চ বিদ্যালয়ের পাশে গণকবর, বালাগঞ্জ",
+          "adm3Pcode": "BGD.008.004.001",
+          "upazila": "Balaganj",
+          "upazilaBn": "বালাগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.65787,
+            "lng": 91.84142
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 29,
+          "casualtiesDisplayBn": "২৯ জন",
+          "casualtiesDisplayEn": "29",
+          "date": "1971-05-20",
+          "dateDisplayBn": "২০ মে ১৯৭১",
+          "dateDisplayEn": "20 May 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-goalabazar-killing-field",
+          "name": "Goalabazar Killing Field",
+          "nameBn": "গোয়ালাবাজার বধ্যভূমি",
+          "location": "Goalabazar union, including the haor east of Goalabazar; Balaganj thana in 1971, now Osmaninagar",
+          "locationBn": "গোয়ালাবাজার ইউনিয়ন ও বাজারের পূর্বের হাওর; ১৯৭১-এ বালাগঞ্জ থানা, বর্তমানে ওসমানীনগর",
+          "adm3Pcode": "BGD.008.004.011",
+          "upazila": "Osmaninagar",
+          "upazilaBn": "ওসমানী নগর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.701895,
+            "lng": 91.732688
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 5,
+          "casualtiesDisplayBn": "অন্তত ৫ জন নামোল্লেখিত, এছাড়া অজ্ঞাতপরিচয় দুজনের উল্লেখ",
+          "casualtiesDisplayEn": "At least 5 named, plus two unidentified people mentioned",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the war)",
+          "sources": [
+            "tajul-sylhete-gonohotya",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-gowain-river-killing-field",
+          "name": "Gowain Riverbank Killing Field & Gowainghat Mass Grave",
+          "nameBn": "গোয়াইন নদী তীর বধ্যভূমি ও গোয়াইনঘাট গণকবর",
+          "location": "Bank of the Gowain river, Gowainghat (exact spot not stated in source)",
+          "locationBn": "গোয়াইন নদীর তীর, গোয়াইনঘাট",
+          "adm3Pcode": "BGD.008.004.008",
+          "upazila": "Gowainghat",
+          "upazilaBn": "গোয়াইনঘাট",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.111235,
+            "lng": 92.010723
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualties": 50,
+          "casualtiesDisplayBn": "৫০ জনের বেশি",
+          "casualtiesDisplayEn": "More than 50",
+          "date": "1971-09",
+          "dateDisplayBn": "সেপ্টেম্বর–নভেম্বর ১৯৭১",
+          "dateDisplayEn": "September–November 1971",
+          "sources": [
+            "tajul-sylhete-gonohotya",
+            "gyankosh-vol3"
+          ]
+        },
+        {
+          "id": "sylhet-tamabil-mass-grave",
+          "name": "Tamabil Customs Station Mass Grave",
+          "nameBn": "তামাবিল শুল্ক স্টেশন গণকবর",
+          "location": "Beside the Tamabil customs station on the India–Bangladesh border, Gowainghat",
+          "locationBn": "তামাবিল শুল্ক স্টেশনের পাশে, ভারত-বাংলাদেশ সীমান্ত, গোয়াইনঘাট",
+          "adm3Pcode": "BGD.008.004.008",
+          "upazila": "Gowainghat",
+          "upazilaBn": "গোয়াইনঘাট",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.183204,
+            "lng": 92.031963
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualties": 13,
+          "casualtiesDisplayBn": "১৩ জন শহীদ মুক্তিযোদ্ধা (জ্ঞানকোষ); অন্য বিবরণে ৫০ জনের বেশি শহীদ সমাহিত বলে জানা যায়",
+          "casualtiesDisplayEn": "13 freedom fighters (Gyankosh); another account says more than 50 martyrs are buried here",
+          "date": "1971",
+          "dateDisplayBn": "মে–ডিসেম্বর ১৯৭১",
+          "dateDisplayEn": "May–December 1971",
+          "sources": [
+            "gyankosh-vol4",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-khariser-pul-killing-field",
+          "name": "Khariser Pul Killing Field",
+          "nameBn": "খরিসের পুল বধ্যভূমি",
+          "location": "Near Khariser Pul (bridge) on the Tamabil road, about three miles from Khan Tea Garden (Jaintapur) (upazila of the bridge not stated in source)",
+          "locationBn": "তামাবিল সড়কে খরিসের পুলের কাছে, খান চা বাগান (জৈন্তাপুর) থেকে প্রায় তিন মাইল",
+          "adm3Pcode": "BGD.008.004.009",
+          "upazila": "Jaintapur",
+          "upazilaBn": "জৈন্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.13558,
+            "lng": 92.12339
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 17,
+          "casualtiesDisplayBn": "১৭ জন চা শ্রমিক",
+          "casualtiesDisplayEn": "17 tea-garden workers",
+          "date": "1971-04-17",
+          "dateDisplayBn": "১৭ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "17 April 1971",
+          "sources": [
+            "tajul-sylhete-gonohotya"
+          ]
+        },
+        {
+          "id": "sylhet-jaintapur-killing-field",
+          "name": "Jaintapur (Jainta Rajbari–Jainta Bazar) Killing Field",
+          "nameBn": "জৈন্তাপুর (জৈন্তা রাজবাড়ি–জৈন্তা বাজার) বধ্যভূমি",
+          "location": "Pakistan Army base around the ruined Rajbari and Jainta Bazar, Jaintapur",
+          "locationBn": "ধ্বংসপ্রাপ্ত রাজবাড়ি ও জৈন্তা বাজার কেন্দ্রিক পাকবাহিনীর ঘাঁটি, জৈন্তাপুর",
+          "adm3Pcode": "BGD.008.004.009",
+          "upazila": "Jaintapur",
+          "upazilaBn": "জৈন্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.064654,
+            "lng": 92.110617
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অসংখ্য; অন্তত ১৮ জনের নাম জানা যায়",
+          "casualtiesDisplayEn": "Numerous; at least 18 named",
+          "date": "1971-05",
+          "dateDisplayBn": "মে ১৯৭১-এর প্রথম দিক থেকে",
+          "dateDisplayEn": "From early May 1971",
+          "sources": [
+            "tajul-sylhete-gonohotya"
+          ]
+        },
+        {
+          "id": "sylhet-chiknagul-killing-field",
+          "name": "Chiknagul (Kahaigarh) Martyrs' Site",
+          "nameBn": "চিকনাগুল (কাহাইগড়) শহীদ স্মৃতিস্থান",
+          "location": "Freedom fighters' camp at Chiknagul, Kahaigarh area, Jaintapur",
+          "locationBn": "চিকনাগুল এলাকার মুক্তিযোদ্ধা ক্যাম্প, কাহাইগড়, জৈন্তাপুর",
+          "adm3Pcode": "BGD.008.004.009",
+          "upazila": "Jaintapur",
+          "upazilaBn": "জৈন্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.13558,
+            "lng": 92.12339
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 3,
+          "casualtiesDisplayBn": "৩ জন মুক্তিযোদ্ধা (সম্মুখ যুদ্ধে শহীদ)",
+          "casualtiesDisplayEn": "3 freedom fighters (killed in battle)",
+          "date": "1971-12",
+          "dateDisplayBn": "ডিসেম্বর ১৯৭১",
+          "dateDisplayEn": "December 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-nimbarka-ashram-killing-field",
+          "name": "Nimbarka Ashram Killing Field",
+          "nameBn": "নিম্বার্ক আশ্রম বধ্যভূমি",
+          "location": "Nimbarka Ashram, Sylhet town",
+          "locationBn": "নিম্বার্ক আশ্রম, সিলেট শহর",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.894769,
+            "lng": 91.863708
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 4,
+          "casualtiesDisplayBn": "৪ জন (নামসহ উল্লিখিত)",
+          "casualtiesDisplayEn": "4 (named)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (তারিখ অনুল্লিখিত)",
+          "dateDisplayEn": "1971 (date not stated)",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-pakri-mouza-torture-centre",
+          "name": "Pakri Mouza Torture Centre & Mass Grave",
+          "nameBn": "পাকড়ী মৌজা নির্যাতন কেন্দ্র ও গণকবর",
+          "location": "Detention camp at Pakri mouza, Jaintapur",
+          "locationBn": "পাকড়ী মৌজার বন্দিশিবির, জৈন্তাপুর",
+          "adm3Pcode": "BGD.008.004.009",
+          "upazila": "Jaintapur",
+          "upazilaBn": "জৈন্তাপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.13558,
+            "lng": 92.12339
+          },
+          "precision": "upazila",
+          "category": "torture_and_killing_site",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অজ্ঞাতসংখ্যক",
+          "casualtiesDisplayEn": "Unknown number",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the Liberation War)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-barshala-massacre",
+          "name": "Barshala Village Massacre & Mass Grave",
+          "nameBn": "বড়শালা গ্রাম গণহত্যা ও গণকবর",
+          "location": "North of the Model School, Barshala mouza, Sylhet Sadar (1971 thana)",
+          "locationBn": "বড়শালা মৌজার মডেল স্কুলের উত্তরে, সিলেট সদর",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 10,
+          "casualtiesDisplayBn": "১০ জন",
+          "casualtiesDisplayEn": "10",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the Liberation War)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-baishtila-mass-grave",
+          "name": "Baishtila Mass Grave",
+          "nameBn": "বাইশটিলা গণকবর",
+          "location": "Baishtila, Sylhet Sadar (1971 thana)",
+          "locationBn": "বাইশটিলা, সিলেট সদর",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualtiesDisplayBn": "অনেক বাঙালি (৫ জনের নাম উল্লিখিত)",
+          "casualtiesDisplayEn": "Many Bengalis (5 named)",
+          "date": "1971-05-08",
+          "dateDisplayBn": "৮ মে ১৯৭১",
+          "dateDisplayEn": "8 May 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-barutkhana-killing-field",
+          "name": "Barutkhana Killing Field",
+          "nameBn": "বারুতখানা বধ্যভূমি",
+          "location": "Barutkhana area beside Bandar Bazar, Sylhet town",
+          "locationBn": "বন্দর বাজারের পাশে বারুতখানা এলাকা, সিলেট শহর",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.895385,
+            "lng": 91.871431
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 14,
+          "casualtiesDisplayBn": "৫ এপ্রিল: ৭ কারাবন্দি ও সংলগ্ন এলাকায় আরও ৭ জন; ১৮ ডিসেম্বর: প্রায় ১৩ জন",
+          "casualtiesDisplayEn": "5 April: 7 prisoners plus 7 others nearby; 18 December: about 13",
+          "date": "1971",
+          "dateDisplayBn": "৫ এপ্রিল ও ১৮ ডিসেম্বর ১৯৭১",
+          "dateDisplayEn": "5 April and 18 December 1971",
+          "sources": [
+            "tajul-sylhete-gonohotya",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-burunga-massacre",
+          "name": "Burunga High School Massacre & Mass Grave",
+          "nameBn": "বুরুঙ্গা উচ্চ বিদ্যালয় গণহত্যা ও গণকবর",
+          "location": "Burunga High School grounds and the mass grave beside the neighbouring primary school, Burunga, Osmaninagar (Balaganj thana in 1971)",
+          "locationBn": "বুরুঙ্গা উচ্চ বিদ্যালয় মাঠ ও পার্শ্ববর্তী প্রাইমারি স্কুলের সীমানায় গণকবর, বুরুঙ্গা, ওসমানীনগর (১৯৭১-এ বালাগঞ্জ)",
+          "adm3Pcode": "BGD.008.004.011",
+          "upazila": "Osmaninagar",
+          "upazilaBn": "ওসমানী নগর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.6309,
+            "lng": 91.68482
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualties": 72,
+          "casualtiesDisplayBn": "৭২–৭৮ জন (স্মৃতিসৌধে ৭২ জনের নাম; অন্য বিবরণে ৭৮টি লাশ মাটিচাপা)",
+          "casualtiesDisplayEn": "72–78 (72 names on the memorial; another account says 78 bodies were buried)",
+          "date": "1971-05-26",
+          "dateDisplayBn": "২৬ মে ১৯৭১",
+          "dateDisplayEn": "26 May 1971",
+          "sources": [
+            "songramernotebook",
+            "gyankosh-vol7",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-bhabaibari-tila-mass-grave",
+          "name": "Bhabaibari Tila Mass Grave",
+          "nameBn": "ভবাইবাড়ী টিলা গণকবর",
+          "location": "Hillock at Bhabaibari, Sylhet Sadar (1971 thana)",
+          "locationBn": "ভবাইবাড়ীর টিলা, সিলেট সদর",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "বহু বাঙালি",
+          "casualtiesDisplayEn": "Many Bengalis",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the Liberation War)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-mochhkonder-khal-killing-field",
+          "name": "Mochhkonder Khal Killing Field",
+          "nameBn": "মছকন্দের খাল বধ্যভূমি",
+          "location": "Bank of the Mochhkonder canal, near the army base in the abandoned house of Zakiganj union member Anwar Hossain, Zakiganj",
+          "locationBn": "মছকন্দের খালের পাড়, জকিগঞ্জ ইউনিয়ন পরিষদ সদস্য আনোয়ার হোসেনের পরিত্যক্ত বাড়ির ঘাঁটির নিকটে, জকিগঞ্জ",
+          "adm3Pcode": "BGD.008.004.013",
+          "upazila": "Zakiganj",
+          "upazilaBn": "জকিগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.87746,
+            "lng": 92.36988
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 60,
+          "casualtiesDisplayBn": "৬০ জনেরও বেশি",
+          "casualtiesDisplayEn": "More than 60",
+          "date": "1971",
+          "dateDisplayBn": "১৯ এপ্রিল – ২০ নভেম্বর ১৯৭১",
+          "dateDisplayEn": "19 April – 20 November 1971",
+          "sources": [
+            "tajul-sylhete-gonohotya"
+          ]
+        },
+        {
+          "id": "sylhet-maligram-bishnupur-mass-grave",
+          "name": "Maligram–Bishnupur Mass Grave",
+          "nameBn": "মালিগ্রাম-বিষ্ণুপুর গণকবর",
+          "location": "Bank of the Bishnupur canal near the Bishnupur bridge on the Darbast–Kanaighat road; victims seized from Maligram, Barachatul union (upazila not stated in source)",
+          "locationBn": "দরবস্ত-কানাইঘাট সড়কের বিষ্ণুপুর সেতুর কাছে বিষ্ণুপুর খালের পাড়; নিহতরা বড়চতুল ইউপির মালিগ্রামের (উপজেলা সূত্রে উল্লেখ নেই)",
+          "adm3Pcode": "BGD.008.004.010",
+          "upazila": "Kanaighat",
+          "upazilaBn": "কানাইঘাট",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.019867,
+            "lng": 92.26217
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 22,
+          "casualtiesDisplayBn": "২২ জন (১৯ জন জীবন্ত মাটিচাপা, ৩ জন গুলিতে নিহত)",
+          "casualtiesDisplayEn": "22 (19 buried alive, 3 shot dead)",
+          "date": "1971-08-31",
+          "dateDisplayBn": "৩১ আগস্ট ১৯৭১",
+          "dateDisplayEn": "31 August 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-jogitila-mass-grave",
+          "name": "Jogitila Mass Grave",
+          "nameBn": "যোগীটিলা গণকবর",
+          "location": "Jogitila hillock, Isgul village, Sylhet (upazila not stated in source)",
+          "locationBn": "ইসগুল গ্রামের যোগীটিলা, সিলেট (উপজেলা সূত্রে উল্লেখ নেই)",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অজ্ঞাতসংখ্যক",
+          "casualtiesDisplayEn": "Unknown number",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the Liberation War)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-lalmatia-killing-field",
+          "name": "Lalmatia (Sonatikandi) Killing Field & Mass Grave",
+          "nameBn": "লালমাটিয়া (সোনাতিকান্দি) বধ্যভূমি ও গণকবর",
+          "location": "Beside Bhararu beel on the south side of Kuchai union, left of the Sylhet–Fenchuganj road by the railway line, past Shibbari bazar from Kadamtali; also known as Sadhukona and Baghmara; includes the Sonatikandi killing field beside the Sylhet–Dhaka railway line, Dakkhin Surma",
+          "locationBn": "কুচাই ইউনিয়নের দক্ষিণে ভরারু বিলের পাশে, সিলেট-ফেঞ্চুগঞ্জ রাস্তার বাম পাশে রেললাইনের কাছে, কদমতলী থেকে শিববাড়ি বাজার পেরিয়ে; সাধুকোনা ও বাঘমারা নামেও পরিচিত; সিলেট-ঢাকা রেললাইনের পাশে লালমাটিয়াস্থ সোনাতিকান্দি বধ্যভূমিসহ, দক্ষিণ সুরমা",
+          "adm3Pcode": "BGD.008.004.005",
+          "upazila": "Dakkhin Surma",
+          "upazilaBn": "দক্ষিণ সুরমা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.86729,
+            "lng": 91.85656
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 300,
+          "casualtiesDisplayBn": "কমপক্ষে দেড় হাজার (জ্ঞানকোষ); সোনাতিকান্দিতে প্রায় তিন শতাধিক মাটিচাপা (অন্য বিবরণ)",
+          "casualtiesDisplayEn": "At least 1,500 (Gyankosh); about 300 buried at Sonatikandi (another account)",
+          "date": "1971",
+          "dateDisplayBn": "মার্চের শেষ সপ্তাহ – ডিসেম্বরের প্রথম সপ্তাহ ১৯৭১",
+          "dateDisplayEn": "Last week of March – first week of December 1971",
+          "sources": [
+            "gyankosh-vol9",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-sadipur-killing-field",
+          "name": "Sadipur Ferry Ghat Killing Field",
+          "nameBn": "সাদিপুর বধ্যভূমি (সাদিপুর ফেরিঘাট)",
+          "location": "Sadipur ferry ghat and Sadipur village; Balaganj thana in 1971, now Osmaninagar",
+          "locationBn": "সাদিপুর খেয়াঘাট ও সাদিপুর গ্রাম; ১৯৭১-এ বালাগঞ্জ থানা, বর্তমানে ওসমানীনগর",
+          "adm3Pcode": "BGD.008.004.011",
+          "upazila": "Osmaninagar",
+          "upazilaBn": "ওসমানী নগর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.643219,
+            "lng": 91.6874
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 12,
+          "casualtiesDisplayBn": "অন্তত ১২ জন নামসহ উল্লিখিত, আরও অনেকে",
+          "casualtiesDisplayEn": "At least 12 named, and many others",
+          "date": "1971-04-08",
+          "dateDisplayBn": "৮ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "8 April 1971",
+          "sources": [
+            "tajul-sylhete-gonohotya"
+          ]
+        },
+        {
+          "id": "sylhet-sadhu-babar-gachtala-killing-field",
+          "name": "Sadhu Babar Gachtala Killing Field",
+          "nameBn": "সাধু বাবার গাছতলা বধ্যভূমি",
+          "location": "Sadhu Babar Gachtala, near No. 1 BDR camp, Sylhet (upazila not stated in source)",
+          "locationBn": "১নং বিডিআর ক্যাম্পের নিকটস্থ সাধু বাবার গাছতলা, সিলেট (উপজেলা সূত্রে উল্লেখ নেই)",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অজ্ঞাতসংখ্যক (স্বাধীনতার পর বহু কঙ্কাল পাওয়া যায়)",
+          "casualtiesDisplayEn": "Unknown (many skeletons found after independence)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the Liberation War)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "sylhet-civil-surgeon-bungalow-killing-field",
+          "name": "Civil Surgeon's Bungalow Killing Field",
+          "nameBn": "সিভিল সার্জনের বাংলো বধ্যভূমি",
+          "location": "Civil Surgeon's bungalow on a hillock, Sylhet town",
+          "locationBn": "টিলার ওপর সিভিল সার্জনের বাংলো, সিলেট শহর",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.89482,
+            "lng": 91.87055
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অসংখ্য",
+          "casualtiesDisplayEn": "Countless",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the Liberation War)",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-meteorological-office-massacre",
+          "name": "Sylhet Meteorological Office Massacre",
+          "nameBn": "সিলেট আবহাওয়া অফিস গণহত্যা",
+          "location": "Meteorological office, Shahi Eidgah area, Sylhet (upazila not stated in source)",
+          "locationBn": "শাহী ঈদগাহ এলাকার আবহাওয়া কার্যালয়, সিলেট (উপজেলা সূত্রে উল্লেখ নেই)",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.90594,
+            "lng": 91.88062
+          },
+          "precision": "locality",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 9,
+          "casualtiesDisplayBn": "৯ জন কর্মকর্তা-কর্মচারী (পাশের যুগীবাড়িতে আরও ৪ জন)",
+          "casualtiesDisplayEn": "9 officers and staff (4 more at neighbouring Jugibari)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (তারিখ অনুল্লিখিত)",
+          "dateDisplayEn": "1971 (date not stated)",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-hospital-massacre",
+          "name": "Sylhet Hospital Massacre",
+          "nameBn": "সিলেট হাসপাতাল গণহত্যা",
+          "location": "South-east corner of the hospital, Sylhet town; graves beside the Central Shaheed Minar",
+          "locationBn": "হাসপাতালের দক্ষিণ-পূর্ব কোণ, সিলেট শহর; কবর কেন্দ্রীয় শহীদ মিনারের পাশে",
+          "adm3Pcode": "BGD.008.004.014",
+          "upazila": "Sylhet City Corporation",
+          "upazilaBn": "সিলেট সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.89482,
+            "lng": 91.87055
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "২ চিকিৎসক, কর্মচারী ও ৭ জন রোগীসহ ১২ জনকে গুলি; একজন বেঁচে যান",
+          "casualtiesDisplayEn": "12 people (2 doctors, staff and 7 patients) shot; one survived",
+          "date": "1971-04-09",
+          "dateDisplayBn": "৯ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "9 April 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-sundishail-massacre",
+          "name": "Sundishail Massacre",
+          "nameBn": "সুন্দিশাইল গণহত্যা",
+          "location": "Sundishail village, Golapganj (source spells the upazila 'গোপালগঞ্জ'; Ranaping union and Badepasha are named in the same post)",
+          "locationBn": "সুন্দিশাইল গ্রাম, গোলাপগঞ্জ (সূত্রে উপজেলার নাম 'গোপালগঞ্জ' লেখা)",
+          "adm3Pcode": "BGD.008.004.007",
+          "upazila": "Golapganj",
+          "upazilaBn": "গোলাপগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.85688,
+            "lng": 92.013
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 23,
+          "casualtiesDisplayBn": "২৩ জন (১৮ জনের নাম জানা; উপজেলায় মোট ৩৪ জন)",
+          "casualtiesDisplayEn": "23 (18 named; 34 in the upazila overall)",
+          "date": "1971-10",
+          "dateDisplayBn": "২৫–২৬ অক্টোবর ১৯৭১",
+          "dateDisplayEn": "25–26 October 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-surikona-massacre",
+          "name": "Surikona Massacre & Mass Grave",
+          "nameBn": "সুরিকোনা গণহত্যা ও গণকবর",
+          "location": "Surikona village, Sadipur union; Balaganj thana in 1971, now Osmaninagar",
+          "locationBn": "সুরিকোনা গ্রাম, সাদিপুর ইউনিয়ন; ১৯৭১-এ বালাগঞ্জ থানা, বর্তমানে ওসমানীনগর",
+          "adm3Pcode": "BGD.008.004.011",
+          "upazila": "Osmaninagar",
+          "upazilaBn": "ওসমানী নগর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.6309,
+            "lng": 91.68482
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 33,
+          "casualtiesDisplayBn": "৩৩ জন নারী-পুরুষ",
+          "casualtiesDisplayEn": "33 men and women",
+          "date": "1971-07-19",
+          "dateDisplayBn": "১৯ জুলাই ১৯৭১",
+          "dateDisplayEn": "19 July 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-star-tea-garden-massacre",
+          "name": "Star Tea Garden Massacre",
+          "nameBn": "স্টার চা বাগান গণহত্যা",
+          "location": "Star Tea Garden, adjoining Sylhet town (upazila not stated in source)",
+          "locationBn": "সিলেট শহর সংলগ্ন স্টার চা বাগান (উপজেলা সূত্রে উল্লেখ নেই)",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 38,
+          "casualtiesDisplayBn": "৩৮ জন",
+          "casualtiesDisplayEn": "38",
+          "date": "1971-04-18",
+          "dateDisplayBn": "১৮ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "18 April 1971",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "sylhet-harikona-killing-field",
+          "name": "Harikona Killing Field",
+          "nameBn": "হরিকোনা বধ্যভূমি",
+          "location": "Harikona, Sylhet (upazila not stated in source)",
+          "locationBn": "হরিকোনা, সিলেট (উপজেলা সূত্রে উল্লেখ নেই)",
+          "adm3Pcode": "BGD.008.004.012",
+          "upazila": "Sylhet Sadar",
+          "upazilaBn": "সিলেট সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.97394,
+            "lng": 91.86144
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualtiesDisplayBn": "বহু বাঙালি",
+          "casualtiesDisplayEn": "Many Bengalis",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+          "dateDisplayEn": "1971 (during the Liberation War)",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "daily-purbodesh-1972-01-30"
           ]
         }
       ]
@@ -27814,15 +29400,15 @@ const genocideData = {
         "lng": 91.37665,
         "lat": 24.92523
       },
-      "siteCount": 4,
-      "enrichedCount": 0,
+      "siteCount": 7,
+      "enrichedCount": 6,
       "sites": [
         {
           "id": "sunamganj-dolura-mass-grave",
           "name": "Dolura Mass Grave",
           "nameBn": "ডলুরা গণকবর",
-          "location": "Dolura border",
-          "locationBn": "ডলুরা সীমান্ত",
+          "location": "Dolura village on the Meghalaya border (Bangarchar union per district list), Sunamganj Sadar",
+          "locationBn": "মেঘালয় সীমান্তবর্তী ডলুরা গ্রাম (জেলা তালিকা অনুযায়ী বঙ্গারচর ইউনিয়ন), সুনামগঞ্জ সদর",
           "adm3Pcode": "BGD.008.003.011",
           "upazila": "Sunamganj Sadar",
           "upazilaBn": "সুনামগঞ্জ সদর",
@@ -27833,15 +29419,26 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "mass_grave",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualties": 48,
+          "casualtiesDisplayBn": "৪৮ জন শহীদের সমাধি (৪২ জন মুসলমান, ৬ জন হিন্দু)",
+          "casualtiesDisplayEn": "48 martyrs buried or cremated (42 Muslim, 6 Hindu)",
+          "date": "1971-07",
+          "dateDisplayBn": "জুলাই ১৯৭১ থেকে (প্রথম সমাধি ১৮ জুলাই; মুক্তিযুদ্ধ কোষে নলুয়ার সংঘর্ষ ১৭ জুলাই)",
+          "dateDisplayEn": "From July 1971 (first burial 18 July; Muktijuddho Kosh dates the Noluya clash to 17 July)",
+          "sources": [
+            "gyankosh-vol4",
+            "muktijuddho-kosh-vol2",
+            "songramernotebook"
+          ]
         },
         {
           "id": "sunamganj-pti-killing-field",
           "name": "PTI Killing Field",
           "nameBn": "পিটিআই বধ্যভূমি",
-          "location": "Sunamganj town",
-          "locationBn": "সুনামগঞ্জ শহর",
+          "location": "PTI campus, Sunamganj town",
+          "locationBn": "পিটিআই ক্যাম্পাস, সুনামগঞ্জ শহর",
           "adm3Pcode": "BGD.008.003.011",
           "upazila": "Sunamganj Sadar",
           "upazilaBn": "সুনামগঞ্জ সদর",
@@ -27852,8 +29449,17 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualtiesDisplayBn": "অজ্ঞাত; যুদ্ধের পর অসংখ্য নরকঙ্কাল পাওয়া যায়",
+          "casualtiesDisplayEn": "Unknown; numerous skeletons found after the war",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকাল জুড়ে)",
+          "dateDisplayEn": "1971 (throughout the war)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "songramernotebook"
+          ]
         },
         {
           "id": "sunamganj-chhatak-cement-factory",
@@ -27876,10 +29482,10 @@ const genocideData = {
         },
         {
           "id": "sunamganj-raniganj-massacre",
-          "name": "Raniganj Massacre",
-          "nameBn": "রানিগঞ্জ গণহত্যা",
-          "location": "Jagannathpur",
-          "locationBn": "জগন্নাথপুর",
+          "name": "Raniganj Bazar Massacre",
+          "nameBn": "রানিগঞ্জ বাজার গণহত্যা",
+          "location": "Raniganj Bazar, about five miles from Jagannathpur thana headquarters",
+          "locationBn": "রানিগঞ্জ বাজার, জগন্নাথপুর থানা সদর থেকে পাঁচ মাইল দূরে",
           "adm3Pcode": "BGD.008.003.006",
           "upazila": "Jagannathpur",
           "upazilaBn": "জগন্নাথপুর",
@@ -27890,8 +29496,108 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "massacre",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualtiesDisplayBn": "দুইশ'র বেশি মানুষকে লাইনে দাঁড় করিয়ে গুলি করা হয় (নিহতের সঠিক সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "More than 200 people were lined up and shot (exact death toll not stated)",
+          "date": "1971-09-01",
+          "dateDisplayBn": "১ সেপ্টেম্বর ১৯৭১",
+          "dateDisplayEn": "1 September 1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "tajul-sylhete-gonohotya"
+          ]
+        },
+        {
+          "id": "sunamganj-sreeramsi-massacre",
+          "name": "Sreeramsi Massacre (Sreeramsi High School Field)",
+          "nameBn": "শ্রীরামসি গণহত্যা ও গণকবর",
+          "location": "Sreeramsi High School field, Sreeramsi village, eastern Jagannathpur",
+          "locationBn": "শ্রীরামসি হাইস্কুল মাঠ, শ্রীরামসি গ্রাম, জগন্নাথপুর",
+          "adm3Pcode": "BGD.008.003.006",
+          "upazila": "Jagannathpur",
+          "upazilaBn": "জগন্নাথপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.78191,
+            "lng": 91.55702
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 6,
+          "casualties": 126,
+          "casualtiesDisplayBn": "১২৬ জন (স্থানীয় সংগ্রাহকের বিবরণ)",
+          "casualtiesDisplayEn": "126 (local collector's account)",
+          "date": "1971-08-31",
+          "dateDisplayBn": "৩১ আগস্ট ১৯৭১",
+          "dateDisplayEn": "31 August 1971",
+          "sources": [
+            "songramernotebook",
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddho-kosh-vol4",
+            "tajul-sylhete-gonohotya"
+          ]
+        },
+        {
+          "id": "sunamganj-madhabpur-shikha-satero-mass-grave",
+          "name": "Madhabpur (Shikha Satero) Mass Grave",
+          "nameBn": "মাধবপুর (শিখা সতের) গণকবর",
+          "location": "Madhabpur (Lalpur), Chhatak–Gobindaganj road, Kalaruka union, Chhatak",
+          "locationBn": "মাধবপুর (লালপুর), ছাতক-গোবিন্দগঞ্জ সড়ক, কালারুকা ইউনিয়ন, ছাতক",
+          "adm3Pcode": "BGD.008.003.002",
+          "upazila": "Chhatak",
+          "upazilaBn": "ছাতক",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.03374,
+            "lng": 91.66183
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualties": 17,
+          "casualtiesDisplayBn": "১৭ জন যুবক",
+          "casualtiesDisplayEn": "17 young men",
+          "date": "1971-05-26",
+          "dateDisplayBn": "২৬ মে ১৯৭১ (একটি স্থানীয় বিবরণে আগস্টের মাঝামাঝি)",
+          "dateDisplayEn": "26 May 1971 (one local account says mid-August)",
+          "sources": [
+            "songramernotebook",
+            "tajul-sylhete-gonohotya",
+            "biswas-2000"
+          ]
+        },
+        {
+          "id": "sunamganj-chhatak-killing-field",
+          "name": "Chhatak Killing Field",
+          "nameBn": "ছাতক বধ্যভূমি",
+          "location": "Chhatak (exact spot not stated in source)",
+          "locationBn": "ছাতক (নির্দিষ্ট স্থান সূত্রে উল্লেখ নেই)",
+          "adm3Pcode": "BGD.008.003.002",
+          "upazila": "Chhatak",
+          "upazilaBn": "ছাতক",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.03374,
+            "lng": 91.66183
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualtiesDisplayBn": "সঠিক সংখ্যা অজ্ঞাত; অন্তত ৬ জনের নাম জানা যায়",
+          "casualtiesDisplayEn": "Exact number unknown; at least 6 victims named",
+          "date": "1971-04-28",
+          "dateDisplayBn": "২৮ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "28 April 1971",
+          "sources": [
+            "tajul-sylhete-gonohotya",
+            "biswas-2000"
+          ]
         }
       ]
     },

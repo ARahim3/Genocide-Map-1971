@@ -915,6 +915,31 @@
       "titleBn": "দৈনিক ভোরের কাগজ (৩ নভেম্বর ১৯৯৯)",
       "year": 1999,
       "type": "newspaper"
+    },
+    "daily-purbodesh-1972-01-30": {
+      "title": "Daily Purbodesh (30 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৩০ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1994-04-11": {
+      "title": "Daily Sangbad (11 April 1994)",
+      "titleBn": "দৈনিক সংবাদ (১১ এপ্রিল ১৯৯৪)",
+      "year": 1994,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1993-05-09": {
+      "title": "Daily Sangbad (9 May 1993)",
+      "titleBn": "দৈনিক সংবাদ (৯ মে ১৯৯৩)",
+      "year": 1993,
+      "type": "newspaper"
+    },
+    "biswas-muktijuddhe-dinajpur": {
+      "title": "Muktijuddhe Dinajpur: Ongshogrohonkari O Prottokkhodorshir Biboron",
+      "titleBn": "মুক্তিযুদ্ধে দিনাজপুর: অংশগ্রহণকারী ও প্রত্যক্ষদর্শীর বিবরণ",
+      "editor": "Sukumar Biswas",
+      "editorBn": "সুকুমার বিশ্বাস",
+      "type": "book"
     }
   }
 }

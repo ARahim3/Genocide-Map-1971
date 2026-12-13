@@ -16,15 +16,20 @@
         "displayEn": "1971 (during the Liberation War)"
       },
       "casualties": {
-        "min": 27,
-        "max": null,
-        "displayBn": "অন্তত ২৭ জন (সতীশ পালের বাড়িতে ১৫, করুণা পালের বাড়িতে ১২), এছাড়া যুদ্ধে শহীদ মুক্তিযোদ্ধাদের মাটিচাপা",
-        "displayEn": "At least 27 (15 at Satish Pal's house, 12 at Karuna Pal's house), plus freedom fighters killed in battle buried here",
+        "min": 24,
+        "max": 27,
+        "displayBn": "২৪ জন (মুক্তিযুদ্ধ কোষ) থেকে অন্তত ২৭ জন (জ্ঞানকোষ: সতীশ পালের বাড়িতে ১৫, করুণা পালের বাড়িতে ১২), এছাড়া যুদ্ধে শহীদ মুক্তিযোদ্ধাদের মাটিচাপা",
+        "displayEn": "24 (Muktijuddho Kosh) to at least 27 (Gyankosh: 15 at Satish Pal's house, 12 at Karuna Pal's house), plus freedom fighters killed in battle buried here",
         "perSource": [
           {
             "sourceId": "gyankosh-vol5",
             "estimate": "15 + 12 executed; 9+ freedom fighters killed at Sharifganj also buried",
             "note": "Al Hasib Tapadar entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "24 in total, incl. 9 freedom fighters and 2 soldiers",
+            "note": "Entry by Gulnahar Tuhin"
           }
         ]
       },
@@ -59,6 +64,2231 @@
           "archivePostId": 500674,
           "archiveUrl": "https://songramernotebook.com/archives/500674",
           "evidenceSnippetBn": "পালবাড়ি বধ্যভূমি ও গণকবর (জকিগঞ্জ, সিলেট) সিলেট জেলার জকিগঞ্জ উপজেলার পৌর এলাকার বিলেরবন্দ গ্রামে অবস্থিত। এখানকার সতীশ পাল, সুধীর পাল ও করুণা পালের বাড়িতে বিভিন্ন সময়ে বহু লোককে হত্যা করে কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485658,
+          "archiveUrl": "https://songramernotebook.com/archives/485658",
+          "evidenceSnippetBn": "পাকহানাদারেরা বিলের বন্দরে ৯ জন মুক্তিযোদ্ধা, ২ জন সৈনিকসহ মোট ২৪ জনকে হত্যা করে।"
+        }
+      ]
+    },
+    "sylhet-cadet-college-killing-field": {
+      "summaryBn": "সিলেট শহর থেকে প্রায় পাঁচ মাইল দূরের সালুটিকরে বিমানবন্দর ও পাশের রেসিডেন্সিয়াল (মডেল) স্কুলকে পাকিস্তানি বাহিনী দুর্গে পরিণত করে এবং ২৫ মার্চের পর চেঙ্গের খালের পাশে আরেকটি ক্যাম্প বসায়। শহর, চা বাগান ও গ্রামগুলো থেকে প্রতিদিন ধরে আনা নিরস্ত্র মানুষ ও নারীদের নির্যাতনের পর মডেল স্কুল প্রাঙ্গণ ও সালুটিকর ঘাটে হত্যা করে লাশ মাটিচাপা দেওয়া, জঙ্গলে বা নদীতে ফেলে দেওয়া হতো; চেঙ্গের খাল দিয়ে প্রায় প্রতিদিন লাশ ভেসে যেত। সাক্ষাৎকারে একসঙ্গে ২২ জন, ১৫ এপ্রিল ২ জন এবং জিপে আনা ১০ জনকে হত্যার কথা জানা যায়; স্থানীয়দের ধারণা নয় মাসে এখানে তিন শতাধিক মানুষ নিহত হন। স্বাধীনতার পর মডেল স্কুল ও আশপাশে অসংখ্য কঙ্কাল ও লাশ পাওয়া যায়। মডেল স্কুলটি বর্তমানে সিলেট ক্যাডেট কলেজ; ১৯৭১ সালে এটি ছিল পাকিস্তান সেনাবাহিনীর ২০২ পদাতিক ব্রিগেডের সদর দপ্তর এবং পুরো নয় মাস বন্দিশিবির ও নির্যাতন কেন্দ্র হিসেবে ব্যবহৃত হয়।",
+      "summaryEn": "At Salutikar, about five miles from Sylhet town, Pakistani forces turned the airport and the adjacent residential (model) school into a stronghold and after 25 March set up a second camp beside Chenger khal. Unarmed people and women seized daily from the town, tea gardens and villages were tortured and then killed in the model school grounds and at Salutikar ghat, their bodies buried, thrown into the jungle or into the river; bodies floated down Chenger khal almost daily. Interviews recall 22 people killed at once, 2 on 15 April and 10 brought by jeep; locals believe more than 300 people were killed here over nine months. After independence countless skeletons and bodies were found in and around the model school. The model school is now the Sylhet Cadet College; in 1971 it was the headquarters of the Pakistan Army's 202 Infantry Brigade and served for all nine months as a prison camp and torture centre.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাস)",
+        "displayEn": "1971 (throughout the nine months of the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; স্থানীয়দের ধারণা নয় মাসে তিন শতাধিক মানুষ নিহত হন, স্বাধীনতার পর প্রাঙ্গণ ও আশপাশে বহু নরকঙ্কাল পাওয়া যায়",
+        "displayEn": "Unknown; locals believe more than 300 were killed here over nine months, and many skeletons were found on and around the grounds after independence",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "More than 300 at Salutikar ghat (local estimate); incidents of 22, 2 and 10 killed",
+            "note": "Entry by Tajul Mohammad"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "More than 300 (local estimate)",
+            "note": "Uncited archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Pakistan Army (incl. a soldier named Banka Khan)"
+      ],
+      "namedMartyrs": [
+        "সুখাই শব্দকর",
+        "তাজউল্লাহ",
+        "ওয়াতির আলী",
+        "হাজী কুটি মিয়া",
+        "গাটনা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484412,
+          "archiveUrl": "https://songramernotebook.com/archives/484412",
+          "evidenceSnippetBn": "সিলেট জেলার সদরে সালুটিকর বিমানবন্দরের কাছে সাবেক মডেল স্কুলটিই বর্তমানে ক্যাডেট কলেজ মহান স্বাধীনতা যুদ্ধের সময় পাকবাহিনীর ২০২ পদাতিক ব্রিগেডের সদর দপ্তর হিসেবে ব্যবহৃত হয় স্কুলটি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তাজুল মোহাম্মদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485703,
+          "archiveUrl": "https://songramernotebook.com/archives/485703",
+          "evidenceSnippetBn": "স্থানীয় লোকজনের ধারণা, একাত্তরের নয় মাসে পাকবাহিনী শুধু সালুটিকর ঘাটেই তিন শতাধিক লোককে হত্যা করেছে। এক সাক্ষাৎকারে জানা যায়, বৈশাখ মাসের শেষদিকে এক সাথে সালুটিকর ঘাটে হত্যা করা হয় ২২ জনকে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372381,
+          "archiveUrl": "https://songramernotebook.com/archives/372381",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালীন সিলেটের সালুটিকর বিমানবন্দরের নিকটবর্তী মডেল স্কুলটিকে হানাদার বাহিনী ও তাঁদের দোসররা বধ্যভূমি ও নির্যাতন কেন্দ্র হিসাবে ব্যবহার করে।"
+        }
+      ]
+    },
+    "sylhet-khadimnagar-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৯ এপ্রিল সিলেট সদরের খাদিমনগর চা বাগানে কাজ ও রেশন দেওয়ার কথা বলে চা শ্রমিকদের এক জায়গায় জড়ো করে পাকবাহিনী ৬৪ জন শ্রমিককে গুলি করে হত্যা করে। মৃত্যু নিশ্চিত করতে আহতদের একটি পাকা ঘরে আটকে টিয়ার গ্যাস ছোড়া হয়। নিহতদের সবার পরিচয় জানা যায়নি; স্বাধীনতার পর বাগান কর্তৃপক্ষ প্রবেশ পথের ডান পাশে শহীদ চা শ্রমিকদের স্মৃতিস্তম্ভ নির্মাণ করে।",
+      "summaryEn": "On 19 April 1971 the Pakistan Army gathered tea workers at Khadimnagar tea garden in Sylhet Sadar on the pretext of giving them work and rations, and shot 64 of them. To make sure none survived, the wounded were shut in a brick building and tear gas was thrown in. Not all victims have been identified; after independence the garden management built a memorial to the martyred tea workers beside the entrance path.",
+      "date": {
+        "iso": "1971-04-19",
+        "displayBn": "১৯ এপ্রিল ১৯৭১",
+        "displayEn": "19 April 1971"
+      },
+      "casualties": {
+        "min": 64,
+        "max": null,
+        "displayBn": "৬৪ জন চা শ্রমিক",
+        "displayEn": "64 tea-garden workers",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "64",
+            "note": "Undated archive write-up (no book cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Khadimnagar martyred tea workers' memorial built by the garden management beside the entrance path.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372391,
+          "archiveUrl": "https://songramernotebook.com/archives/372391",
+          "evidenceSnippetBn": "সিলেট সদর উপজেলার খাদিমনগর চা বাগানে ১৯৭১ সালের ১৯ এপ্রিল চা শ্রমিকদেরকে কাজ ও রেশন দেওয়ার কথা বলে এক স্থানে দাঁড় করিয়ে ৬৪ জন শ্রমিককে গুলি করে হত্যা করে পাক বাহিনী।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372391,
+          "archiveUrl": "https://songramernotebook.com/archives/372391",
+          "evidenceSnippetBn": "বাগানে প্রবেশ পথের ডান পাশে ৬৪ জন শ্রমিকের রক্তে ভেজা এ স্থানটি ইটপাথর দিয়ে তৈরি করা হয় খাদিমনগর শহীদ চা শ্রমিকদের স্মৃতিস্তম্ভ।"
+        }
+      ]
+    },
+    "sylhet-akhali-massacre": {
+      "summaryBn": "সিলেট শহরের অনতিদূরে আখালিতে ২৮ মার্চ ১৯৭১ পাকবাহিনী প্রবেশ করে মদিনা মার্কেটে ক্যাম্প বসায় এবং নিরস্ত্র জনতার ওপর গুলি চালায়; মানিক মিয়া, একজন রিকশাচালক ও এক বৃদ্ধসহ অনেকে নিহত হন। ১০ এপ্রিল নোয়াপাড়া গ্রামে আওয়ামী লীগ সমর্থক আব্দুল আজিজ ভুজুকে না পেয়ে বাড়িঘর পুড়িয়ে দেয় এবং আব্দুছ সাত্তার ও আব্দুর রাজ্জাককে গুলি করে হত্যা করে। ২৩ ও ২৫ এপ্রিল আড়িখাইয়ের সুশীল চন্দ্র ঘোষ ও কলাপাড়ার পুলিন চন্দ্র দেবকেও হত্যা করা হয়; যুদ্ধজুড়ে এলাকায় লুটপাট ও নারী নির্যাতন চলে।",
+      "summaryEn": "On 28 March 1971 the Pakistan Army entered Akhali, just outside Sylhet town, set up a camp at Madina Market and opened fire on unarmed people there, killing Manik Mia, a rickshaw puller, an old man and many others. On 10 April, failing to find Awami League supporter Abdul Aziz Bhuju at Noapara village, troops burned houses and shot Abdus Sattar and Abdur Razzak. Sushil Chandra Ghosh of Arikhai and Pulin Chandra Deb of Kalapara were shot on 23 and 25 April; looting, killing and violence against women continued in the area throughout the war.",
+      "date": {
+        "iso": "1971-03-28",
+        "displayBn": "২৮ মার্চ ১৯৭১ (পরে ১০, ২৩ ও ২৫ এপ্রিলেও হত্যা)",
+        "displayEn": "28 March 1971 (further killings on 10, 23 and 25 April)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেকে (মদিনা মার্কেটে গুলিতে বহু নিহত; পরে আরও অন্তত ৪ জন)",
+        "displayEn": "Many (numerous killed in the Madina Market firing; at least 4 more later)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মানিক মিয়া",
+        "আব্দুছ সাত্তার",
+        "আব্দুর রাজ্জাক",
+        "সুশীল চন্দ্র ঘোষ",
+        "পুলিন চন্দ্র দেব"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১৯-২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372430,
+          "archiveUrl": "https://songramernotebook.com/archives/372430",
+          "evidenceSnippetBn": "একাত্তরের ২৮ মার্চ পাকিস্তানি হায়েনার দল আখালিতে প্রবেশ করে। এখানে মদিনা মার্কেটে তারা ক্যম্প প্রতিষ্ঠা করে এবং শুরু করে গণহত্যা। তারা মদিনা মার্কেটে নিরস্ত্র জনতার উপর গুলিবর্ষণ করে। এতে মানিক মিয়া, একজন রিক্সাচালক, এক বৃদ্ধসহ আরও অনেকে নিহত হয়।"
+        }
+      ]
+    },
+    "sylhet-kalapara-killing-field": {
+      "summaryBn": "সিলেট শহর থেকে প্রায় তিন মাইল দূরে টুলটিকর ইউনিয়নের কলাপাড়ায় ৬ এপ্রিল ১৯৭১ বিকেলে পাকবাহিনী হানা দিয়ে বাড়ি বাড়ি থেকে লোকজন ধরে এনে নির্যাতন চালায়। তারা হিন্দু ও মুসলমানদের আলাদা করে মুসলমানদের ছেড়ে দেয় এবং হিন্দুদের পাশের টিলায় নিয়ে সারিবদ্ধ করে গুলি করে হত্যা করে; পাড়াটি আগুনে পুড়িয়ে দেওয়া হয় ও নারীদের ওপর নির্যাতন চালানো হয়। পরেও টিলাটি বধ্যভূমি হিসেবে ব্যবহৃত হতো—লাশ নিচে ফেলে দেওয়া হতো, কখনো পুড়িয়ে বা মাটিচাপা দেওয়া হতো। আরেকটি বিবরণে নিহতদের পশ্চিম পীর মহল্লার বস্তির বাসিন্দা বলা হয়েছে, যাঁদের বেশির ভাগ উড়িয়া সম্প্রদায়ের; তাঁদের ধরে কলাপাড়ার একটি বাড়ির সামনে লাইনে দাঁড় করিয়ে গুলি করা হয়, আর টিলায় জমে থাকা লাশ পরে পেট্রোল দিয়ে পোড়ানো বা গর্তে পুঁতে ফেলা হয়।",
+      "summaryEn": "On the afternoon of 6 April 1971 a large Pakistan Army column raided Kalapara in Tultikar union, about three miles from Sylhet town, dragging people from their homes and torturing them. The troops separated Hindus from Muslims, released the Muslims, and took the Hindus up a nearby hillock where they were lined up and shot; the settlement was burned and women were abused. The hillock continued to be used as a killing ground, with bodies thrown down the slope and later burned or buried. Another account describes the victims as residents of the Paschim Pir Mahalla slum, most of them from the Oriya community, who were rounded up and shot in front of a house at Kalapara; bodies that piled up on the hillock were later burned with petrol or buried in pits.",
+      "date": {
+        "iso": "1971-04-06",
+        "displayBn": "৬ এপ্রিল ১৯৭১",
+        "displayEn": "6 April 1971"
+      },
+      "casualties": {
+        "min": 17,
+        "max": null,
+        "displayBn": "অন্তত ১৭ জন শনাক্ত (১৫ জনের নাম ও কন্টি সাধুর ২ ছেলে); সবার নাম জানা যায়নি, পরে টিলায় আরও বহু হত্যা",
+        "displayEn": "At least 17 identified (15 named plus two sons of Konti Sadhu); not all victims are known, with many more later killed on the hillock",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "15 named + 2 sons of Konti Sadhu; others unnamed",
+            "note": "Entry by Gulnahar Tuhin"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "কালিয়া উড়িয়া",
+        "নকুল উড়িয়া",
+        "সধব উড়িয়া",
+        "বীর উড়িয়া",
+        "বেণী উড়িয়া",
+        "নিতাই উড়িয়া",
+        "রমণ উড়িয়া",
+        "ছকু উড়িয়া",
+        "মধ্য উড়িয়া",
+        "নিমাই উড়িয়া",
+        "সাইবা উড়িয়া",
+        "ছামিয়া উড়িয়া",
+        "বেনী উড়িয়া",
+        "ছকুরিয়া উড়িয়া",
+        "বুধিয়া উড়িয়া"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "২৫-২৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372429,
+          "archiveUrl": "https://songramernotebook.com/archives/372429",
+          "evidenceSnippetBn": "৬ এপ্রিল বিকাল তিনটায় কলাপাড়া বস্তিতে পাক হানাদার বাহিনীর এক বিরাট বহর নেমে আসে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372429,
+          "archiveUrl": "https://songramernotebook.com/archives/372429",
+          "evidenceSnippetBn": "তাঁদের হিন্দু-মুসলমান দুই ভাগ করে মুসলমানদেরকে মুক্তি দিয়ে হিন্দুদেরকে ধরে একটি টিলার উপরে নিয়ে যায়। সেখানে সারিবদ্ধভাবে দাঁড় করিয়ে তাঁদের গুলি করে হত্যা করে পাক হানাদাররা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485000,
+          "archiveUrl": "https://songramernotebook.com/archives/485000",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ চলাকালীন ১৯৭১ সালের ৬ এপ্রিল বিকেল প্রায় ৩টার দিকে পাকহানাদারদের একটা বিরাট বহর ঢুকে পড়ে পশ্চিম পীর মহল্লার বস্তিতে। বস্তির ঘরে ঘরে ঢুকে বস্তির সাধারণ মানুষকে একত্রে জড়ো করে কলাপাড়ার এক বাড়ির সামনে এনে এদের ওপর বিনা কারণে অবর্ণনীয় অত্যাচার করে। তারপর সবাইকে এক লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "sylhet-tultikar-killing-field": {
+      "summaryBn": "তৎকালীন সিলেট পৌরসভা ঘেঁষা টুলটিকর ইউনিয়নে (বর্তমানে সিটি কর্পোরেশনের অংশ) মুক্তিযুদ্ধজুড়ে পাকবাহিনী ব্যাপক হত্যাযজ্ঞ চালায়। শাপলাবাগ, আরামবাগ, শিবগঞ্জ দাসপাড়া, ভাটপাড়া, মুখিরপাড়া, আম্বরখানা, মিরাপাড়া ও মমিরপাড়ার বিভিন্ন জন এবং এম. সি. কলেজের ছাত্র শ্রীকান্ত বিভিন্ন সময়ে নিহত হন। এর বাইরেও যুদ্ধের শেষ পর্যন্ত অন্তত আরও ৫০ জনকে হত্যা করা হয়েছে বলে জানা যায়।",
+      "summaryEn": "Throughout the war the Pakistan Army carried out widespread killings in Tultikar union, on the edge of the 1971 Sylhet municipality (now part of the city corporation). Victims at different times came from Shaplabagh, Arambagh, Shibganj Daspara, Bhatpara, Mukhirpara, Ambarkhana, Mirapara and Momirpara, and included MC College student Srikanta. At least 50 more people are reported to have been killed in the union by the end of the war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন বিভিন্ন সময়ে)",
+        "displayEn": "1971 (at various times during the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; ১৩ জনের নাম ও শাপলাবাগের আরও ৩ জন, এছাড়া অন্তত আরও ৫০ জন নিহত বলে জানা যায়",
+        "displayEn": "Numerous; 13 named plus 3 from Shaplabagh, and at least 50 others reportedly killed",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আত্তর আলী",
+        "মনির উদ্দিন",
+        "শ্রীকান্ত",
+        "রাধাগোবিন্দ দাস",
+        "মানিক দাস",
+        "লায়েক মিয়া",
+        "ছালিক",
+        "গিয়াস উদ্দিন জায়গির",
+        "পিরানী বিবি",
+        "ফুল বিবি",
+        "মেছু মিয়া",
+        "ফিরোজ আলী",
+        "আব্দুর রউফ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "০৮-১০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372434,
+          "archiveUrl": "https://songramernotebook.com/archives/372434",
+          "evidenceSnippetBn": "তৎকালীন সিলেট পৌরসভার পুব ও উত্তর প্রান্ত ঘেঁষে টুলটিকর ইউনিয়ন, যা বর্তমানে সিটি কর্পোরেশনের অন্তর্ভুক্ত হয়েছে। যুদ্ধকালে পাকহানাদার বাহিনী টুলটিকর ইউনিয়নে ব্যাপক হত্যাযজ্ঞ চালায়। তাতে নিহত হয়েছে অসংখ্য বাঙালি।"
+        }
+      ]
+    },
+    "sylhet-chhotobagha-pond-mass-grave": {
+      "summaryBn": "সিলেট শহর থেকে ৫ কিলোমিটার পশ্চিমে টুলটিকর গ্রামের ছোটবাঘা জলাশয়ে মাছ ধরতে গিয়ে কিশোরেরা একটি কঙ্কাল, হাড়গোড়, গ্রেনেড, বেয়নেট ও ৫৮ রাউন্ড গুলি পায়। গ্রামবাসীর মতে একাত্তরে গ্রামে পাকবাহিনীর দুটি ক্যাম্প ছিল এবং জঙ্গলে ভরা এই জলাশয়ে বহু নারী-পুরুষকে নির্যাতন করে হত্যা করা হয়েছিল; এখানে একটি গণকবর রয়েছে বলে ধারণা করা হয়।",
+      "summaryEn": "Boys fishing in Chhotobagha pond in Tultikar village, 5 km west of Sylhet town, found a skeleton and bones together with a grenade, a bayonet and 58 rounds of ammunition. Villagers say the Pakistan Army had two camps in the village in 1971 and that many men and women were tortured and killed at this then-overgrown pond, which is believed to hold a mass grave from the war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (পরবর্তীকালে জলাশয়ে কঙ্কাল উদ্ধার)",
+        "displayEn": "1971 (skeletal remains later found in the pond)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; গ্রামবাসীর মতে বহু নারী-পুরুষ নিহত",
+        "displayEn": "Unknown; villagers say many men and women were killed",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "পার্থ সারথি দাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484591,
+          "archiveUrl": "https://songramernotebook.com/archives/484591",
+          "evidenceSnippetBn": "শহর থেকে ৫ কিলোমিটার পশ্চিমে টুলটিকর গ্রামের ছোটবাঘা জলাশয়ে গ্রামের কিছু কিশোর মাছ ধরতে গিয়ে এসব আলামতের সন্ধান পায়। জলাশয়টিতে মুক্তিযুদ্ধকালীন পাকিস্তান সেনাবাহিনীর হাতে নিহতদের একটি গণকবর রয়েছে বলে ধারণা হচ্ছে।"
+        }
+      ]
+    },
+    "sylhet-khajanchi-bari-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৯ মে সিলেট শহরের নয়া সড়কে খাজাঞ্চি বাড়ি নামে পরিচিত বিশ্বনাথ চক্রবর্তীর বাড়িতে পাকবাহিনী গণহত্যা চালায়। দিনভর বাড়ির লোকদের দিয়ে একটি ‘এল’ আকৃতির গর্ত খোঁড়ানোর পর রাত ৯টায় ফিরে এসে খেতে বসা সবাইকে গর্তের কাছে দাঁড় করিয়ে গুলি করে হত্যা করা হয়। বিশ্বনাথ চক্রবর্তী পালিয়ে বাঁচলেও পরিবারের বাকি সবাই নিহত হন।",
+      "summaryEn": "On 29 May 1971 Pakistani troops massacred the household of Biswanath Chakraborty at his house, known as Khajanchi Bari, on Naya Sarak in Sylhet town. After forcing the family to dig an L-shaped pit during the day, the soldiers returned at 9 pm, called everyone from their meal, lined them up by the pit and shot them. Biswanath Chakraborty escaped, but all other members of his family were killed.",
+      "date": {
+        "iso": "1971-05-29",
+        "displayBn": "২৯ মে ১৯৭১",
+        "displayEn": "29 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বিশ্বনাথ চক্রবর্তী ছাড়া পরিবারের সবাই (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "All of Biswanath Chakraborty's family except himself (number not stated)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484404,
+          "archiveUrl": "https://songramernotebook.com/archives/484404",
+          "evidenceSnippetBn": "২৯ মে সিলেট শহরের নয়া সড়কস্থ খাজাঞ্চি বাড়ি নামে পরিচিত বিশ্বনাথ চক্রবর্তীর বাড়িতে পাক হানাদাররা গণহত্যা চালায়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372386,
+          "archiveUrl": "https://songramernotebook.com/archives/372386",
+          "evidenceSnippetBn": "খাজাঞ্চি বাড়িতে হামলা চালিয়ে বাড়ির সবাইকে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "sylhet-gyan-babur-bari-killing-field": {
+      "summaryBn": "১৩ এপ্রিল ১৯৭১ সন্ধ্যায় সিলেট শহরের কেন্দ্রস্থল পুরান লেনে জ্ঞানবাবুর বাড়িতে হামলা চালিয়ে পাকবাহিনী জ্ঞানচন্দ্র দে, বিজয় কুমার দত্ত, প্রীতিশচন্দ্র দে ও মুকুল চন্দ্র দেকে পূজামণ্ডপের সামনে দাঁড় করিয়ে হত্যা করে। একই দিনে খাঁ পাড়ার দালালেরা ইনকাম ট্যাক্স সুপারভাইজার জিতেন্দ্রনাথ চৌধুরীকে কুপিয়ে হত্যা করে এবং ব্যবসায়ী বিমলাংশু সেনগুপ্তকে ধরে নেওয়া হয়, যিনি আর ফেরেননি; ১৯ এপ্রিল আইনজীবী অর্ধেন্দ্র শেখর রায় ও শুভেন্দ্র শেখরকে হত্যা করা হয়।",
+      "summaryEn": "On the evening of 13 April 1971 Pakistani troops raided Gyan Babu's house on Puran Lane in central Sylhet and killed Gyan Chandra Dey, Bijoy Kumar Dutta, Pritish Chandra Dey and Mukul Chandra Dey, lined up in front of the puja mandap. The same day collaborators from Khan Para hacked to death income tax supervisor Jitendranath Chowdhury, and businessman Bimalangshu Sengupta was taken away and never returned; lawyers Ardhendra Shekhar Roy and Shubhendra Shekhar were killed on 19 April.",
+      "date": {
+        "iso": "1971-04-13",
+        "displayBn": "১৩ এপ্রিল ১৯৭১ (সন্ধ্যা)",
+        "displayEn": "13 April 1971 (evening)"
+      },
+      "casualties": {
+        "min": 4,
+        "max": null,
+        "displayBn": "৪ জন (বাড়িতে); একই সময়ে শহরে আরও কয়েকজন নিহত",
+        "displayEn": "4 at the house; several others killed in the town around the same time",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "4",
+            "note": "Entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "4",
+            "note": "Same four names (Babu Bari, Puran Lane)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "জ্ঞানচন্দ্র দে",
+        "বিজয় কুমার দত্ত",
+        "প্রীতিশচন্দ্র দে",
+        "মুকুল চন্দ্র দে"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484613,
+          "archiveUrl": "https://songramernotebook.com/archives/484613",
+          "evidenceSnippetBn": "১৩ এপ্রিল সন্ধ্যায় আক্রমণ চালানো হয় শহরের কেন্দ্রস্থল পুরনো লেনস্থ জ্ঞানবাবুর বাড়িতে। হানাদাররা জ্ঞানচন্দ্র দে, বিজয় কুমার দত্ত, প্রীতিশচন্দ্র দে এবং মুকুল চন্দ্র দেকে পূজামণ্ডপের সামনে দাঁড় করিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372386,
+          "archiveUrl": "https://songramernotebook.com/archives/372386",
+          "evidenceSnippetBn": "একইভাবে পুরানলেনের বাবু বাড়িতে হামলা চালিয়ে হায়েনারা জ্ঞান চন্দ্র দে, বিজয় কুমার দত্ত, প্রীতিশ চন্দ্র দে এবং মুকুল চন্দ্র দে কে নির্মমভাবে হত্যা করে।"
+        }
+      ]
+    },
+    "sylhet-telchipara-mass-grave": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলের প্রথম দিকে পাকবাহিনী সিলেট সদরের তেলচিপাড়ায় গণহত্যা চালায়। গরেশ, মাখন, রাচিয়া, বিনোদ ও রাবিয়াসহ অনেককে ঘর থেকে ধরে এনে তেলচিপাড়া বস্তির দক্ষিণের একটি খালি বাড়িতে জড়ো করে গুলি করে হত্যা করা হয় এবং তেলচিপাড়া কবরস্থানে গণকবর দেওয়া হয়।",
+      "summaryEn": "In early April 1971 Pakistani troops carried out a massacre at Telchipara in Sylhet Sadar. Goresh, Makhon, Rachia, Binod, Rabia and many others were taken from their homes, gathered in an empty house south of Telchipara basti and shot, and were buried in a mass grave in the Telchipara graveyard.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিলের প্রথম দিকে, ১৯৭১",
+        "displayEn": "Early April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেকে (৫ জনের নাম জানা যায়)",
+        "displayEn": "Many (5 named)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "গরেশ",
+        "মাখন",
+        "রাচিয়া",
+        "বিনোদ",
+        "রাবিয়া"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484817,
+          "archiveUrl": "https://songramernotebook.com/archives/484817",
+          "evidenceSnippetBn": "১৯৭১ সালে স্বাধীনতা যুদ্ধ চলাকালীন এপ্রিলের প্রথম দিকে সিলেট জেলার সদর তেলচিপাড়ায় পাক হানাদারেরা গণহত্যা চালায়। গরেশ, মাখন, রাচিয়া, বিনোদ ও রাবিয়াসহ অনেককে ঘরে নিয়ে এসে একত্র করে তেলচিপাড়া বস্তির দক্ষিণ পাশের খালি বাড়িতে। এদের সবাইকে গুলি করে হত্যা করে এবং তেলচিপাড়া কবরস্থানে গণকবর দেয়।"
+        }
+      ]
+    },
+    "sylhet-angshungi-tila-mass-grave": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় পাকবাহিনী সিলেট শহর ও শহরতলি থেকে বাঙালিদের ধরে সিলেট সদরের আংশুংগী টিলায় নিয়ে আসত। সেখানে তাঁদের একত্র করে ব্রাশফায়ারে হত্যার পর গর্ত খুঁড়ে মাটিচাপা দিয়ে গণকবর দেওয়া হতো।",
+      "summaryEn": "During the war the Pakistan Army brought Bengalis seized in Sylhet town and its outskirts to Angshungi Tila, a hillock in Sylhet Sadar. They were gathered there, killed by automatic fire and buried in pits as a mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484156,
+          "archiveUrl": "https://songramernotebook.com/archives/484156",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় পাকনাহিনীর সদস্যরা সিলেট শহর ও শহরতলি থেকে বাঙালিদের ধরে আনত সিলেট জেলার সদরে অবস্থিত আংশুংগী টিলায়। এঁদের একত্র করে ব্রাশফায়ার করে হত্যা করে গর্ত করে মাটিচাপা দিয়ে গণকবর দিত পাকহানাদারেরা।"
+        }
+      ]
+    },
+    "sylhet-anarosh-tila-mass-grave": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলের শেষ দিকে স্থানীয় রাজাকারদের সহায়তায় পাকবাহিনী বহু বাঙালিকে ধরে সিলেট সদরের আনারস টিলায় নিয়ে আসে। টিলাতেই ব্রাশফায়ারে তাঁদের হত্যা করে গর্ত খুঁড়ে মাটিচাপা দিয়ে গণকবর দেওয়া হয়।",
+      "summaryEn": "In late April 1971 the Pakistan Army, helped by local Razakars, rounded up many Bengalis and brought them to Anarosh Tila, a hillock in Sylhet Sadar. They were killed there by automatic fire and buried in pits as a mass grave.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিলের শেষ দিকে, ১৯৭১",
+        "displayEn": "Late April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু বাঙালি (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Many Bengalis (number not stated)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484179,
+          "archiveUrl": "https://songramernotebook.com/archives/484179",
+          "evidenceSnippetBn": "১৯৭১ সালে মুক্তিযুদ্ধ চলাকালে পাক হানাদারেরা সিলেট সদরে আনারস টিলায় গণহত্যা চালায়। এপ্রিলের শেষের দিকে স্থানীয় রাজাকারদের সহায়তায় পাকবাহিনী বহু বাঙালি ধরে টিলাতেই এনে ব্রাশফায়ার করে হত্যার পরে গর্ত করে মাটিচাপা দিয়ে গণকবর দেয়।"
+        }
+      ]
+    },
+    "sylhet-ilashkandi-killing-field": {
+      "summaryBn": "৮ এপ্রিল ১৯৭১ পাকবাহিনী সিলেট সদরের লাক্কাতুরা চা বাগানের কাছের ইলাশকান্দিতে প্রবেশ করে। অনেকে আগেই সরে গেলেও যাঁরা রয়ে গিয়েছিলেন তাঁদের ধরে এক সারিতে দাঁড় করিয়ে ১৮ জনকে হত্যা করা হয়; লাশ দীর্ঘদিন সেখানেই পড়ে ছিল। বধ্যভূমিতে কোনো স্মৃতিস্তম্ভ হয়নি, স্থানটিতে এখন আবাসিক স্থাপনা।",
+      "summaryEn": "On 8 April 1971 the Pakistan Army entered Ilashkandi, near Lakkatura tea garden in Sylhet Sadar. Many residents had already fled; those who stayed were seized, lined up and 18 of them were killed, their bodies left to decay at the spot for a long time. No memorial was ever built and the site is now covered by housing.",
+      "date": {
+        "iso": "1971-04-08",
+        "displayBn": "৮ এপ্রিল ১৯৭১",
+        "displayEn": "8 April 1971"
+      },
+      "casualties": {
+        "min": 18,
+        "max": null,
+        "displayBn": "১৮ জন",
+        "displayEn": "18",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "18",
+            "note": "Undated archive write-up (no book cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; residential buildings now stand on the site.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372404,
+          "archiveUrl": "https://songramernotebook.com/archives/372404",
+          "evidenceSnippetBn": "১৯৭১ সালের ৮ এপ্রিল সদর উপজেলার লাক্কাতুরা চা বাগানের অনতিদূরে ইলাশকান্দি এলাকায় পাকবাহিনী প্রবেশ করে। পূর্বেই এ এলাকা থেকে নিরাপদ স্থানে চলে যান অনেকে। যারা যাননি তাঁদের ধরে নিয়ে যায় পাক সেনারা। এক কাতারে দাঁড় করিয়ে হত্যা করা হয় ১৮ জনকে।"
+        }
+      ]
+    },
+    "sylhet-kanthaltala-killing-field": {
+      "summaryBn": "৭ জুন ১৯৭১ বিয়ানীবাজার থানার দক্ষিণে ডাকবাংলোয় ক্যাম্প স্থাপনের পর থেকে ৬ ডিসেম্বর বিয়ানীবাজার মুক্ত হওয়া পর্যন্ত পাকবাহিনী থানার পশ্চিমের টিলায় কাঁঠালতলাকে বধ্যভূমি হিসেবে ব্যবহার করে; ডাকবাংলোর রান্নাঘর ছিল নির্যাতন কেন্দ্র। পাকিস্তানি ক্যাপ্টেন ইফতেখার হোসেন গন্ডলের রায়ে মৃত্যুদণ্ডপ্রাপ্তদের প্রায়ই নিজেদের দিয়ে কবর খুঁড়িয়ে চোখ বেঁধে গুলি করে মাটিচাপা দেওয়া হতো; বাউলশিল্পী কমরউদ্দিনসহ কয়েকজন শহীদের নাম জানা যায়, যাঁদের অনেককে স্থানীয় রাজাকার ও শান্তি কমিটির নেতাদের ইন্ধনে ধরে আনা হয়। স্বাধীনতার পর এখানে শতাধিক কঙ্কাল পাওয়া যায় এবং জেনারেল ওসমানী স্থানটি পরিদর্শন করে শ্রদ্ধা জানান।",
+      "summaryEn": "From 7 June 1971, when the Pakistan Army set up a camp at the dak bungalow south of Beanibazar thana, until Beanibazar was freed on 6 December, the jackfruit-tree spot (Kanthaltala) on the hillock west of the thana was used as a killing field, with the bungalow kitchen serving as a torture room. People condemned by Pakistani Captain Iftekhar Hossain Gondal were often made to dig their own graves, then blindfolded, shot and buried; named victims include the popular Baul singer Komoruddin, several of them seized at the instigation of local Razakar and Peace Committee figures. After independence skeletons of more than a hundred people were found here, and General M. A. G. Osmani visited and saluted the remains.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৭ জুন – ৬ ডিসেম্বর ১৯৭১",
+        "displayEn": "7 June – 6 December 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক (স্বাধীনতার পর শতাধিক কঙ্কাল উদ্ধার)",
+        "displayEn": "More than 100 (over a hundred skeletons recovered after independence)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "শতাধিক লোকের কঙ্কাল",
+            "note": "Entry by Azizul Parvez"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "শতাধিক কঙ্কাল",
+            "note": "As told by freedom fighter Abdul Malik Faruk"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Peace Committee",
+        "Captain Iftekhar Hossain Gondal",
+        "Jamil Redwan alias Borka Haji",
+        "Furkan Master",
+        "Bachan Haji"
+      ],
+      "namedMartyrs": [
+        "কমরউদ্দিন",
+        "আবদুল হাসিব",
+        "আবদুল লতিফ",
+        "জামালউদ্দিন",
+        "মতিউর রহমান ওরফে মাসুক মিয়া",
+        "আবদুল হামিদ চৌধুরী",
+        "লতিব আলী",
+        "আমই"
+      ],
+      "memorialStatus": "Memorial plaque/column built in front of the site in 1993 by the Beanibazar UNO; a flood shelter and dormitory were later built on the killing field; a central Shaheed memorial stands on Shaheed Tila.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "আজিজুল পারভেজ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497879,
+          "archiveUrl": "https://songramernotebook.com/archives/497879",
+          "evidenceSnippetBn": "সিলেটের বিয়ানীবাজার থানার পশ্চিম দিকের টিলায় অবস্থিত। বর্তমানে বিয়ানীবাজার উপজেলা কমপ্লেক্সের ভেতরে এর অবস্থান।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "আজিজুল পারভেজ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497879,
+          "archiveUrl": "https://songramernotebook.com/archives/497879",
+          "evidenceSnippetBn": "স্বাধীনতার পর কাঁঠালতলায় স্তূপীকৃত অবস্থায় শতাধিক লোকের কঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372407,
+          "archiveUrl": "https://songramernotebook.com/archives/372407",
+          "evidenceSnippetBn": "সিলেটের বিয়ানীবাজার ডাকবাংলোর রান্নাঘরকে ব্যবহার করা হতো নির্যাতন কেন্দ্র হিসেবে। এখানেই ধুকে ধুকে মৃত্যুকে আলিঙ্গণ করেছেন অসংখ্য মানুষ। এর অদূরে টিলা সংলগ্ন কাঁঠাল গাছের তলাকে পরিণত করা হয় বধ্যভূমি হিসাবে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372407,
+          "archiveUrl": "https://songramernotebook.com/archives/372407",
+          "evidenceSnippetBn": "স্বাধীনতার পর এখান থেকে শতাধিক কঙ্কাল উদ্ধার করা হয় বলে জানান মুক্তিযোদ্ধা আবদুল মালীক ফারুক।"
+        }
+      ]
+    },
+    "sylhet-alinagar-massacre": {
+      "summaryBn": "১০ এপ্রিল ১৯৭১ সিলেটের কদমতলী বাস স্টেশনে গাড়িচালকেরা ভয়ে গাড়ি চালানো বন্ধ করলে দালাল আব্দুর রহিম ওরফে বচন হাজী তাঁদের তালিকা করে পাকবাহিনীকে ডেকে আনে; প্রথম শিকার হন বিয়ানীবাজারের আলীনগর ইউনিয়নের কাদিমল্লিক গ্রামের চালক আব্দুল হামিদ চৌধুরী। একই দিনে স্কুলছাত্র আসফাক উদ্দিন, দালাল ফয়েজ আহমদের দেখানো পথে টিকরপাড়ার আব্দুল লতিফ এবং হিন্দুদের খোঁজ দিতে অস্বীকার করা আব্দুল বারিক নিহত হন; বিমান থেকে গোলাবর্ষণে আরও কয়েকজন প্রাণ হারান। ১২ এপ্রিল নইরপুর গ্রাম থেকে রুপি নমঃশূদ্র ও নরেশ নমঃশূদ্রকে ধরে নিয়ে হত্যা করা হয়।",
+      "summaryEn": "On 10 April 1971, after drivers at Sylhet's Kadamtali bus station stopped work out of fear, collaborator Abdur Rahim alias Bachan Haji drew up a list of them and called in the Pakistan Army; the first victim was driver Abdul Hamid Chowdhury of Kadimallik village in Alinagar union, Beanibazar. The same day schoolboy Asfak Uddin, Abdul Latif of Tikarpara (whose house was pointed out by collaborator Foyez Ahmed) and Abdul Barik, shot for refusing to say where Hindus were hiding, were killed, and air shelling killed several more. On 12 April troops seized Rupi Namasudra and Naresh Namasudra at Nairpur village and killed them.",
+      "date": {
+        "iso": "1971-04-10",
+        "displayBn": "১০ ও ১২ এপ্রিল ১৯৭১",
+        "displayEn": "10 and 12 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অন্তত ১০ জন নামোল্লেখিত (বিমান হামলায় নিহতসহ)",
+        "displayEn": "At least 10 named (including victims of air shelling)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Razakars",
+        "Abdur Rahim alias Bachan Haji",
+        "Foyez Ahmed"
+      ],
+      "namedMartyrs": [
+        "আব্দুল হামিদ চৌধুরী",
+        "আসফাক উদ্দিন",
+        "আব্দুল লতিফ",
+        "আব্দুল বারিক",
+        "সাইদুর রহমান",
+        "সইয়ব আলী",
+        "সোনা মিয়া",
+        "রুপি নমঃশূদ্র",
+        "নরেশ নমঃশূদ্র"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তাজুল মোহাম্মদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484191,
+          "archiveUrl": "https://songramernotebook.com/archives/484191",
+          "evidenceSnippetBn": "তালিকা মতে, ঐ পরিকল্পিত হত্যাযজ্ঞের প্রথম শিকার হন বিয়ানীবাজার থানার আলীনগর ইউনিয়নস্থ কাদিমল্লিক গ্রামের গাড়িচালক আব্দুল হামিদ চৌধুরী।"
+        }
+      ]
+    },
+    "sylhet-adityapur-massacre": {
+      "summaryBn": "১৯৭১ সালের ১৪ জুন চারটি সাঁজোয়া যান নিয়ে ২৫–৩০ জন পাকসেনা বালাগঞ্জের আদিত্যপুর সরকারি প্রাথমিক বিদ্যালয় মাঠে আসে। দালালেরা শান্তি কমিটির কার্ড দেওয়ার কথা বলে গ্রামের পুরুষদের মাঠে ডেকে আনলে ৬৫ জনকে বেঁধে গুলি করা হয়; ৬৩ জন নিহত হন, শিবপ্রসাদ সেন ও কংকন সেন গুলিবিদ্ধ হয়েও বেঁচে যান, আর রাজাকারদের নেতৃত্বে গ্রামে লুটপাট চলে। ১৭ জুন রাজাকারেরা মাঠেই লাশ মাটিচাপা দেয়; ২২ জুন জেনারেল ওসমানীর নির্দেশে লাশ তুলে ময়নাতদন্তের পর বিদ্যালয়ের অদূরে বর্তমান গণকবরে সমাহিত করা হয়।",
+      "summaryEn": "On 14 June 1971 some 25–30 Pakistani soldiers arrived with four armoured vehicles at the Adityapur Government Primary School ground in Balaganj. Collaborators summoned the village men there on the pretext of issuing Peace Committee cards; 65 men were tied up and shot, killing 63, while Shibaprasad Sen and Kankan Sen survived their wounds, and Razakars looted the village. Razakars buried the bodies in the school ground on 17 June; on 22 June, on General Osmani's orders, they were exhumed, examined at Sylhet Sadar Hospital and reburied in the present mass grave near the school.",
+      "date": {
+        "iso": "1971-06-14",
+        "displayBn": "১৪ জুন ১৯৭১",
+        "displayEn": "14 June 1971"
+      },
+      "casualties": {
+        "min": 63,
+        "max": null,
+        "displayBn": "৬৩ জন (৬৫ জনকে গুলি, ২ জন বেঁচে যান)",
+        "displayEn": "63 (65 shot; 2 survived)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "63",
+            "note": "Per local freedom fighters; 65 tied up, 2 survived"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Peace Committee",
+        "Abdul Ahad Chowdhury (Chhad Mia)",
+        "Masru Mia"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "The mass grave near the primary school was first walled in; a memorial column has recently been built.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372389,
+          "archiveUrl": "https://songramernotebook.com/archives/372389",
+          "evidenceSnippetBn": "১৯৭১ সালে ১৪ জুন বালাগঞ্জের আদিত্যপুরে পাকবাহিনী গণহত্যা চালায়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372389,
+          "archiveUrl": "https://songramernotebook.com/archives/372389",
+          "evidenceSnippetBn": "কার্ড নিতে বিদ্যালয় মাঠে আসা গ্রামের ৬৫ জন পুরুষকে রশি দিয়ে বেঁধে ফেলে পাক সেনারা। অন্যদিকে রাজাকার আবদুল আহাদ চৌধুরী আর মসরু মিয়ার নেতৃত্বে গ্রামের প্রতিটা বাড়িতে চলে লুণ্ঠণ। পাক সেনাদের গুলিতে মুহূর্তেই নিস্তেজ ৬৩টি প্রাণ হয়ে যায়।"
+        }
+      ]
+    },
+    "sylhet-galimpur-massacre": {
+      "summaryBn": "১৯৭১ সালের মে মাসে শেরপুরের পাকিস্তানি ক্যাম্প বালাগঞ্জের গালিমপুর গ্রামের কাছে চাঁদা দাবি করে; ২০ মে গ্রামবাসী টাকা দিয়ে শান্তি কার্ড নেওয়ার পরও সেদিন দুপুরে রাজাকার আবদুল আহাদ চৌধুরী (সাদ মিয়া) ও শেরপুর মাদ্রাসার শিক্ষক কালা মৌলভীর নেতৃত্বে পাকসেনারা গ্রামে ঢুকে হত্যাযজ্ঞ চালায়। প্রথমে ছয়জনকে লাইনে দাঁড় করিয়ে গুলি করা হয়, পরে পালাতে থাকা গ্রামবাসীর ওপর এলোপাতাড়ি গুলিতে মোট ২৯ জন শহীদ হন এবং শতাধিক বাড়ি লুট করে পুড়িয়ে দেওয়া হয়। এলাকাবাসী লাশগুলো বর্তমান হুরুন্নেছা উচ্চ বিদ্যালয়ের পাশে গণকবর দেয়।",
+      "summaryEn": "In May 1971 the Pakistani camp at Sherpur demanded a levy from Galimpur village in Balaganj; although villagers paid and obtained peace cards on 20 May, troops led by Razakar Abdul Ahad Chowdhury (Sad Mia) and Sherpur madrasa teacher Kala Moulvi entered the village that afternoon and began killing. Six men were lined up and shot first, then troops fired indiscriminately at fleeing villagers, killing 29 in all, and more than a hundred houses were looted and burned. Local people buried the dead beside the present Hurunnessa High School.",
+      "date": {
+        "iso": "1971-05-20",
+        "displayBn": "২০ মে ১৯৭১",
+        "displayEn": "20 May 1971"
+      },
+      "casualties": {
+        "min": 29,
+        "max": null,
+        "displayBn": "২৯ জন",
+        "displayEn": "29",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "29",
+            "note": "Undated archive write-up (no book cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators",
+        "Abdul Ahad Chowdhury (Sad Mia)",
+        "Kala Moulvi",
+        "Madris Ali"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "After the war the grave was partly filled and a boundary wall built at the front; a memorial has recently been built.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372390,
+          "archiveUrl": "https://songramernotebook.com/archives/372390",
+          "evidenceSnippetBn": "১৯৭১ সালের ২০ মে ২৯ জন বাঙালির রক্তে রঞ্জিত হয়েছিল বালাগঞ্জের গালিমপুর গ্রাম।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372390,
+          "archiveUrl": "https://songramernotebook.com/archives/372390",
+          "evidenceSnippetBn": "পাকবাহিনী চলে গেলে পরে এলাকাবাসী লাশগুলো বর্তমান হুরুন্নেছা উচ্চ বিদ্যালয়ের পাশে গণকবর দেয়।"
+        }
+      ]
+    },
+    "sylhet-goalabazar-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় পাকবাহিনী গোয়ালাবাজার ইউনিয়ন আওয়ামী লীগের সম্পাদক আব্দুল মান্নান চৌধুরী, গদিয়ার চরগ্রামের আব্দুল মনাফ ও মোড়লদাশ গ্রামের তোতা মিয়াকে আটক করে হত্যা করে। গোয়ালাবাজারের পুব দিকের হাওরে অজ্ঞাতপরিচয় দুজন এবং তাপেশ লাল ও নয়ান শুক্লা বৈদ্যকে গুলি করে হত্যা করা হয়। আর্কাইভের আরেকটি তালিকায় বালাগঞ্জের গণহত্যার স্থান হিসেবে গোয়ালাবাজারের নাম আছে।",
+      "summaryEn": "During the war the Pakistan Army seized and killed Abdul Mannan Chowdhury, secretary of the Goalabazar union Awami League, Abdul Monaf of Godiar Chargram and Tota Mia of Moroldash village. In the haor east of Goalabazar troops shot two unidentified people as well as Tapesh Lal and Nayan Shukla Baidya. Another archive list names Goalabazar among the massacre sites of Balaganj.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the war)"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "অন্তত ৫ জন নামোল্লেখিত, এছাড়া অজ্ঞাতপরিচয় দুজনের উল্লেখ",
+        "displayEn": "At least 5 named, plus two unidentified people mentioned",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আব্দুল মান্নান চৌধুরী",
+        "আব্দুল মনাফ",
+        "তোতা মিয়া",
+        "তাপেশ লাল",
+        "নয়ান শুক্লা বৈদ্য"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "৪৮-৫০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372431,
+          "archiveUrl": "https://songramernotebook.com/archives/372431",
+          "evidenceSnippetBn": "পাকসেনারা আওয়ামী লীগের গোয়ালাবাজার ইউনিয়নের সম্পাদক আব্দুল মান্নান চৌধুরী, গদিয়ার চরগ্রামের আব্দুল মনাফ ও মোড়লদাশ গ্রামের তোতা মিয়াকে আটক করে নির্মমভাবে হত্যা করে। পাকসেনারা গোয়ালাবাজারের পুব দিকের হাওরে অজ্ঞাতপরিচয় দু’জন, তাপেশ লাল ও নয়ান শুক্লা বৈদ্যকে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372412,
+          "archiveUrl": "https://songramernotebook.com/archives/372412",
+          "evidenceSnippetBn": "এছাড়া বালাগঞ্জের ইলাশপুর, লালকৈলাশ, গোয়ালাবাজার, সাদিপুর, শেরপুর, জকিগঞ্জের লোহারমহল, কালিগঞ্জ, চারগ্রাম, জৈন্তাপুরের খান চা বাগান, হেমু, গোয়াইনঘাটের পুর্ণানগর, ছাতারগ্রাম, মিত্রিমহল, কামাইদ, কছুয়ারপাড়, গৌরীনগর এলাকায় একাত্তরে পাক হানাদার বাহিনী গণহত্যা চালায়।"
+        }
+      ]
+    },
+    "sylhet-gowain-river-killing-field": {
+      "summaryBn": "যুদ্ধকালে পাকবাহিনী গোয়াইনঘাটের রাধানগর, সারিঘাট, কাকরাইসহ বিভিন্ন স্থানে ক্যাম্প গড়ে সেপ্টেম্বর থেকে নভেম্বর পর্যন্ত গণহত্যা চালায়, আর গোয়াইন নদীর তীর ছিল তাদের অন্যতম বধ্যভূমি। সেপ্টেম্বরের শুরুতে অজ্ঞাতপরিচয় সাতজনকে নদীর তীরে সারিবদ্ধ করে গুলি করে মাটিচাপা দেওয়া হয়; নভেম্বরে গোয়াইন গ্রামের মাহমুদ আলী ও তৈয়ব আলী এবং পশ্চিম জাফলংয়ের পিরিজপুর গ্রামের কয়েকজনকেও এখানে হত্যা করে কবর দেওয়া হয়। দুটি সূত্রই জানায়, এখানে ৫০ জনের বেশি মানুষকে হত্যা করে সমাহিত করা হয়; বর্তমানে নদীতীরের সেই গণকবরের কোনো চিহ্ন নেই।",
+      "summaryEn": "During the war the Pakistan Army set up camps at Radhanagar, Sarighat, Kakrai and other places in Gowainghat and carried out killings from September to November; the bank of the Gowain river was one of its main killing grounds. In early September seven unidentified men were lined up on the riverbank, shot and buried there; in November Mahmud Ali and Toiyob Ali of Gowain village and several people from Pirijpur in West Jaflong were also killed and buried at the site. Both sources say more than 50 people were killed and buried here; no trace of the riverbank grave remains today.",
+      "date": {
+        "iso": "1971-09",
+        "displayBn": "সেপ্টেম্বর–নভেম্বর ১৯৭১",
+        "displayEn": "September–November 1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": null,
+        "displayBn": "৫০ জনের বেশি",
+        "displayEn": "More than 50",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "৭ জন (সেপ্টেম্বর), এছাড়া প্রায় ৫০ জনেরও বেশি",
+            "note": "Liberation War Museum compilation"
+          },
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "৫০ জনের অধিক",
+            "note": "Entry by Tapan Palit"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Captain Basarat"
+      ],
+      "namedMartyrs": [
+        "খুরশেদ আলী",
+        "হাসমত আলী",
+        "মাহমুদ আলী",
+        "তৈয়ব আলী"
+      ],
+      "memorialStatus": "No trace of the riverbank mass grave remains (per Gyankosh entry).",
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "৮৯-৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372443,
+          "archiveUrl": "https://songramernotebook.com/archives/372443",
+          "evidenceSnippetBn": "সিলেট শহর থেকে সারিঘাট হয়ে ৩২ মাইল দূরত্বে গোয়াইনঘাট উপজেলার পাশ দিয়ে বয়ে গেছে গোয়াইন নদী। যুদ্ধকালে পাকবাহিনী গোয়াইনঘাটের বিভিন্ন স্থানে ক্যাম্প ও বধ্যভূমি গড়ে তুলেছিল। এর মধ্যে গোয়াইন নদীর তীর ছিল তাঁদের অন্যতম বধ্যভূমি।"
+        },
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "৮৯-৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372443,
+          "archiveUrl": "https://songramernotebook.com/archives/372443",
+          "evidenceSnippetBn": "এছাড়া পাকবাহিনী একাত্তরের যুদ্ধকালীন বিভিন্ন সময়ে অন্যান্য স্থান থেকে প্রায় ৫০ জনেরও বেশি মানুষকে ধরে এনে এই বধ্যভূমিতে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "তপন পালিত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498717,
+          "archiveUrl": "https://songramernotebook.com/archives/498717",
+          "evidenceSnippetBn": "সেপ্টেম্বর মাসের শুরুর দিকে তারা ৭ জন অজ্ঞাতপরিচয় লোককে ধরে গোয়াইন নদীর তীরে নিয়ে হত্যা করে মাটিচাপা দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "তপন পালিত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498717,
+          "archiveUrl": "https://songramernotebook.com/archives/498717",
+          "evidenceSnippetBn": "গোয়াইনঘাট গণকবরে ৫০ জনের অধিক লোককে সমাহিত করা হয়।"
+        }
+      ]
+    },
+    "sylhet-tamabil-mass-grave": {
+      "summaryBn": "গোয়াইনঘাটের সীমান্তবর্তী তামাবিলে মে থেকে ডিসেম্বর পর্যন্ত পাকবাহিনীর একটি শক্ত ঘাঁটি ছিল এবং সেপ্টেম্বর–নভেম্বরে এখানে বেশি গণহত্যা চালানো হয়। যুদ্ধের শেষ দিকে মুক্তিযোদ্ধারা ঘাঁটিগুলো দখল করলেও সম্মুখ যুদ্ধে অনেকে শহীদ হন; জ্ঞানকোষ অনুযায়ী রাধানগর ও কাফাউরার যুদ্ধে শহীদ ১৩ জন মুক্তিযোদ্ধাকে শুল্ক স্টেশনের পাশের গণকবরে সমাহিত করা হয়, যাঁদের ৯ জনের নাম জানা যায়। জেলা মুক্তিযোদ্ধা সংসদের এক নেতার ভাষ্যে, তামাবিল এলাকায় বিভিন্ন সময়ে নিহত ৫০ জনের বেশি শহীদকে এখানে সমাহিত করা হয়েছে।",
+      "summaryEn": "The Pakistan Army held a strong base at Tamabil on the Gowainghat border from May to December 1971 and carried out most of its killings there between September and November. Freedom fighters captured the posts near the end of the war, but many fell in frontal fighting; according to the Gyankosh, 13 freedom fighters killed in battles at Radhanagar and Kafaura were buried in the mass grave beside the customs station, nine of them identified by name. A district freedom fighters' council leader states that more than 50 martyrs killed in the Tamabil area at different times are buried here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মে–ডিসেম্বর ১৯৭১",
+        "displayEn": "May–December 1971"
+      },
+      "casualties": {
+        "min": 13,
+        "max": null,
+        "displayBn": "১৩ জন শহীদ মুক্তিযোদ্ধা (জ্ঞানকোষ); অন্য বিবরণে ৫০ জনের বেশি শহীদ সমাহিত বলে জানা যায়",
+        "displayEn": "13 freedom fighters (Gyankosh); another account says more than 50 martyrs are buried here",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "13 freedom fighters",
+            "note": "Entry by Tapan Palit; 9 named"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "৫০ জনের বেশি",
+            "note": "As stated by Sylhet district Muktijoddha Sangsad deputy commander Lutfur Rahman Lebu"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মজিবুর রহমান পাটোয়ারী",
+        "আবুল হোসেন",
+        "ইব্রাহিম মিয়া",
+        "আব্দুর রহমান",
+        "আসমান মিয়া",
+        "ফজলুল হক",
+        "ফরমান আলী",
+        "আব্দুল আজিজ ওরফে আজিম মিয়া",
+        "দুলাল মিয়া ওরফে তুলা মিয়া"
+      ],
+      "memorialStatus": "Walled off after the war to mark the graves, but now largely unprotected.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "তপন পালিত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499564,
+          "archiveUrl": "https://songramernotebook.com/archives/499564",
+          "evidenceSnippetBn": "সিলেট জেলার গোয়াইনঘাট উপজেলায় ভারত-বাংলাদেশ সীমান্তে অবস্থিত। মুক্তিযুদ্ধের সময় এখানে ১৩ জন শহীদ মুক্তিযোদ্ধাকে কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "তপন পালিত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499564,
+          "archiveUrl": "https://songramernotebook.com/archives/499564",
+          "evidenceSnippetBn": "শহীদ ১৩ জন মুক্তিযোদ্ধাকে তামাবিল শুল্ক স্টেশনের পাশের গণকবরে সমাহিত করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372409,
+          "archiveUrl": "https://songramernotebook.com/archives/372409",
+          "evidenceSnippetBn": "গোয়াইনঘাট উপজেলার তামাবিলে পাক সেনাদের শক্তিশালী ঘাঁটি ছিল।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372409,
+          "archiveUrl": "https://songramernotebook.com/archives/372409",
+          "evidenceSnippetBn": "সিলেট জেলা মুক্তিযোদ্ধা সংসদের ডেপুটি কমান্ডার লুৎফুর রহমান লেবু জানান, তামাবিল এলাকায় বিভিন্ন সময়ে নিহত ৫০ জনের বেশি শহীদকে এখানে সমাহিত করা হয়েছে।"
+        }
+      ]
+    },
+    "sylhet-khariser-pul-killing-field": {
+      "summaryBn": "১৭ এপ্রিল ১৯৭১ পাকবাহিনী আসার খবরে জৈন্তাপুরের খান চা বাগানের শ্রমিকরা তামাবিল সড়ক ধরে পালাতে শুরু করেন। প্রায় তিন মাইল দূরে খরিসের পুলের কাছে পাকসেনারা তাঁদের পথ আটকায় এবং ১৭ জন যুবক শ্রমিককে আলাদা করে বাকিদের ছেড়ে দেয়। ওই ১৭ জনকে দিয়ে পুলের কাছে গর্ত খুঁড়িয়ে তার ভেতরে বসিয়ে গুলি করে হত্যা করা হয়।",
+      "summaryEn": "On 17 April 1971, hearing that the Pakistan Army was coming, workers of Khan Tea Garden in Jaintapur fled along the Tamabil road. About three miles on, near Khariser Pul, troops blocked their way, held back 17 young workers and let the others go. The 17 were made to dig a pit near the bridge, ordered to crouch inside it and were then shot.",
+      "date": {
+        "iso": "1971-04-17",
+        "displayBn": "১৭ এপ্রিল ১৯৭১",
+        "displayEn": "17 April 1971"
+      },
+      "casualties": {
+        "min": 17,
+        "max": null,
+        "displayBn": "১৭ জন চা শ্রমিক",
+        "displayEn": "17 tea-garden workers",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "17",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "বংশী মাঝি",
+        "নন্দলাল বাড়াই",
+        "অগ্ল কুরুয়া"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "৮৮-৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372436,
+          "archiveUrl": "https://songramernotebook.com/archives/372436",
+          "evidenceSnippetBn": "সিলেট শহর থেকে ১২ মাইল দূরে তামাবিল সড়কে খান চা বাগান। এই বাগানটি বর্তমানে জৈন্তাপুর উপজেলার অন্তর্গত।"
+        },
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "৮৮-৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372436,
+          "archiveUrl": "https://songramernotebook.com/archives/372436",
+          "evidenceSnippetBn": "আটককৃত এই ১৭ জন যুবক শ্রমিককে দিয়ে পাকবাহিনী খরিসের পুলের কাছে একটি গর্ত খোড়ায়।"
+        }
+      ]
+    },
+    "sylhet-jaintapur-killing-field": {
+      "summaryBn": "১৯৭১ সালের মে মাসের প্রথম দিকে ক্যাপ্টেন হামিদের নেতৃত্বে পাকবাহিনী সিলেট শহর থেকে ২৬ মাইল দূরের জৈন্তাপুরে ঢুকে ধ্বংসপ্রাপ্ত রাজবাড়ি ও জৈন্তা বাজার ঘিরে ঘাঁটি গাড়ে এবং এলাকাটিকে বধ্যভূমিতে পরিণত করে। দালালদের সহায়তায় প্রথমে নিজপাট গ্রামের আলতাফ হোসেন ও রাসিক আলীকে ধরে গুলি করে হত্যা করা হয়; পরে নিজপাট, বিড়াখাই, রূপচেং, হেলিরাই, জাঙ্গালহাটি ও খলা গ্রামের অসংখ্য মানুষকে একে একে হত্যা করা হয়।",
+      "summaryEn": "In early May 1971 Pakistani troops under Captain Hamid entered Jaintapur, 26 miles from Sylhet town, made their base around the ruined Rajbari and Jainta Bazar and turned the area into a killing ground. With collaborators' help they first seized and shot Altaf Hossain and Rasik Ali of Nijpat village, and went on to kill many people from Nijpat, Birakhai, Rupcheng, Helirai, Jangalhati and Khala villages.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১-এর প্রথম দিক থেকে",
+        "displayEn": "From early May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; অন্তত ১৮ জনের নাম জানা যায়",
+        "displayEn": "Numerous; at least 18 named",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Captain Hamid"
+      ],
+      "namedMartyrs": [
+        "আলতাফ হোসেন",
+        "রাসিক আলী",
+        "মনই মিয়া",
+        "ময়না খাসিয়া",
+        "আবুল হোসেন",
+        "মিছিয়া বিবি",
+        "আবদুল লতিফ",
+        "বাচ্চু মিয়া",
+        "আবদুর রশিদ",
+        "মবশ্বর আলী",
+        "মুছা মিয়া",
+        "ফরমান মিয়া",
+        "কনু মিয়া",
+        "মতচ্ছির আলী",
+        "আবদুর রহিম"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "৮৫-৮৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372437,
+          "archiveUrl": "https://songramernotebook.com/archives/372437",
+          "evidenceSnippetBn": "সিলেট শহর থেকে ২৬ মাইল দূরে জৈন্তাপুর। একাত্তরের মে মাসের প্রথমদিকে পাকিস্তানি জল্লাদ বাহিনী ক্যাপ্টেন হামিদের নেতৃত্বে জৈন্তাপুর প্রবেশ করে। তারা ধ্বংসপ্রাপ্ত রাজবাড়ি আর জৈন্তা বাজারকে কেন্দ্র করে স্থাপন করে তাঁদের ডেরা। জৈন্তাকে তারা একটি বধ্যভূমিতে পরিণত করে।"
+        }
+      ]
+    },
+    "sylhet-chiknagul-killing-field": {
+      "summaryBn": "১৯৭১ সালের ডিসেম্বরে পাকবাহিনী জৈন্তাপুরের চিকনাগুল এলাকার মুক্তিযোদ্ধা ক্যাম্প ঘেরাও করলে সম্মুখ যুদ্ধ হয়। তৎকালীন ইপিআর সদস্য হাবিলদার গোলাম রসুল, আব্দুর রব ও আব্দুল মালেক লড়াই করে সঙ্গী মুক্তিযোদ্ধাসহ প্রায় দুই শতাধিক মানুষকে রক্ষা করলেও নিজেরা ঘটনাস্থলেই শহীদ হন। পরে কাহাইগড়ের এলাকাবাসী সেখানে তাঁদের স্মরণে একটি স্মৃতিফলক নির্মাণ করে।",
+      "summaryEn": "In December 1971 the Pakistan Army surrounded the freedom fighters' camp at Chiknagul in Jaintapur, leading to a frontal battle. Former EPR members Havildar Golam Rasul, Abdur Rob and Abdul Malek held off the attack and saved some two hundred people, including fellow freedom fighters, but were themselves killed on the spot. Residents of Kahaigarh later put up a memorial plaque there.",
+      "date": {
+        "iso": "1971-12",
+        "displayBn": "ডিসেম্বর ১৯৭১",
+        "displayEn": "December 1971"
+      },
+      "casualties": {
+        "min": 3,
+        "max": null,
+        "displayBn": "৩ জন মুক্তিযোদ্ধা (সম্মুখ যুদ্ধে শহীদ)",
+        "displayEn": "3 freedom fighters (killed in battle)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3",
+            "note": "Per Jaintapur upazila assistant freedom fighter commander Ali Akbar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "হাবিলদার গোলাম রসুল",
+        "আব্দুর রব",
+        "আব্দুল মালেক"
+      ],
+      "memorialStatus": "Memorial plaque built at the spot by Kahaigarh residents.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372410,
+          "archiveUrl": "https://songramernotebook.com/archives/372410",
+          "evidenceSnippetBn": "সিলেটের জৈন্তাপুর উপজেলার চিকনাগুল এলাকায় ৭১ সালের ডিসেম্বরে ঐ এলাকার মুক্তিযোদ্ধা ক্যাম্প ঘেরাও করে পাক হানাদার বাহিনী।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372410,
+          "archiveUrl": "https://songramernotebook.com/archives/372410",
+          "evidenceSnippetBn": "পরে কাহাইগড় এলাকাবাসী এই তিন শহীদের স্মরণে ওই স্থানে একটি স্মৃতিফলক নির্মাণ করে।"
+        }
+      ]
+    },
+    "sylhet-nimbarka-ashram-killing-field": {
+      "summaryBn": "পাকিস্তানি সেনারা সিলেট শহরের নিম্বার্ক আশ্রমে আক্রমণ চালায়। এই হামলায় রাসবিহারী ধর, সরতি ধর, নরেন্দ্র ধর ও পাচু বাবু নিহত হন। ঘটনার তারিখ সূত্রে উল্লেখ নেই।",
+      "summaryEn": "Pakistani troops raided the Nimbarka Ashram in Sylhet town. Rasbihari Dhar, Sorati Dhar, Narendra Dhar and Pachu Babu were killed in the attack. The source does not give a date.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ অনুল্লিখিত)",
+        "displayEn": "1971 (date not stated)"
+      },
+      "casualties": {
+        "min": 4,
+        "max": null,
+        "displayBn": "৪ জন (নামসহ উল্লিখিত)",
+        "displayEn": "4 (named)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "4 named victims",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "রাসবিহারী ধর",
+        "সরতি ধর",
+        "নরেন্দ্র ধর",
+        "পাচু বাবু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372385,
+          "archiveUrl": "https://songramernotebook.com/archives/372385",
+          "evidenceSnippetBn": "এ ছাড়াও পাক সেনারা সিলেট শহরের নিম্বার্ক আশ্রমে হামলা চালিয়ে রাসবিহারী ধর, সরতি ধর, নরেন্দ্র ধর ও পাচু বাবুকে হত্যা করে।"
+        }
+      ]
+    },
+    "sylhet-pakri-mouza-torture-centre": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় পাকিস্তানি সেনারা সিলেটের জৈন্তাপুরের পাকড়ী মৌজায় একটি বন্দিশিবির চালাত। বিভিন্ন এলাকা থেকে নারী-পুরুষ নির্বিশেষে বাঙালিদের সেখানে ধরে এনে নির্যাতনের পর হত্যা করা হতো এবং গর্ত খুঁড়ে লাশ মাটিচাপা দেওয়া হতো।",
+      "summaryEn": "During the Liberation War Pakistani troops ran a detention camp at Pakri mouza in Jaintapur, Sylhet. Bengali men and women seized from various areas were tortured and killed there, and their bodies were buried in pits.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক",
+        "displayEn": "Unknown number",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Unspecified",
+            "note": "Entry by Gulnahar Tuhin"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484999,
+          "archiveUrl": "https://songramernotebook.com/archives/484999",
+          "evidenceSnippetBn": "১৯৭১ সালে মহান মুক্তিযুদ্ধ চলাকালীন পাকহানাদারেরা সিলেট জেলার জৈন্তাপুরের পাকড়ী মৌজায় বন্দিশিবিরে নির্যাতন করত। তারা শহরের বিভিন্ন অঞ্চল থেকে নারী-পুরুষ নির্বিশেষে বাঙালিদের বন্দি করে এনে পাকড়ী মৌজায় নির্যাতন করে হত্যার পরে গর্ত করে মাটিচাপা দিত।"
+        }
+      ]
+    },
+    "sylhet-barshala-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে পাকিস্তানি সেনারা সিলেট শহর ও শহরতলি থেকে ১০ জন বাঙালিকে ধরে এনে সদরের বড়শালা মৌজার মডেল স্কুলের উত্তর পাশে গুলি করে হত্যা করে এবং গর্তে মাটিচাপা দেয়। আরেকটি বিবরণে বড়শালাকে সিলেটের শহরতলির সেই এলাকাগুলোর মধ্যে উল্লেখ করা হয়েছে যেখানে বিভিন্ন সময়ে বাঙালিদের হত্যা করা হয়।",
+      "summaryEn": "During the war Pakistani troops brought 10 Bengalis from Sylhet town and its outskirts to the north side of the Model School in Barshala mouza, shot them and buried them in a pit. Another account lists Barshala among the suburbs of Sylhet where Bengalis were killed at various times.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 10,
+        "max": null,
+        "displayBn": "১০ জন",
+        "displayEn": "10",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "10",
+            "note": "Entry by Gulnahar Tuhin"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485160,
+          "archiveUrl": "https://songramernotebook.com/archives/485160",
+          "evidenceSnippetBn": "হানাদার বাহিনীর সদস্যরা সিলেট জেলার শহর ও শহরতলি থেকে ১০ জন বাঙালিকে ধরে এনে বড়শালা গ্রামে গুলি করে গণহত্যা করে গর্ত করে মাটি চাপা দেয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372387,
+          "archiveUrl": "https://songramernotebook.com/archives/372387",
+          "evidenceSnippetBn": "শহরতলীর বড়শালা, মহালদিক, কেওয়াছড়া, মালনিছড়া,কলাপাড়া, লাক্কতুড়ায় বিভিন্ন সময়ে বাঙালিদের হত্যা করে পাক বাহিনী।"
+        }
+      ]
+    },
+    "sylhet-baishtila-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ৮ মে পাকিস্তানি সেনারা সিলেট সদরের বাইশটিলায় দেশ না ছাড়া বাঙালিদের বাড়ি ঘেরাও করে সবাইকে বন্দি করে এক জায়গায় জড়ো করে হত্যা করে; শিশু, নারী, বৃদ্ধ কেউই রেহাই পায়নি। নিহতদের মধ্যে রামচরণ দাস, শ্রীকৃষ্ণ দাস, বাটিয়া দাস, সনেস দাশ ও রুও পঞ্জের নাম পাওয়া যায়। লাশের দুর্গন্ধে এলাকা বসবাসের অযোগ্য হয়ে পড়ে; কিছু লাশ গর্তে মাটিচাপা দিয়ে গণকবর দেওয়া হয়। মুক্তিযুদ্ধ কোষের সালুটিকর ভুক্তিতেও বলা হয়েছে, বিভিন্ন বাড়ি থেকে ধরে আনা মানুষকে বাইশটিলায় এনে হত্যা করা হতো।",
+      "summaryEn": "On 8 May 1971 Pakistani troops surrounded the homes of Bengalis who had not fled at Baishtila in Sylhet Sadar, rounded everyone up and killed them, sparing neither children, women nor the elderly. Victims named include Ramcharan Das, Srikrishna Das, Batia Das, Sones Das and Ruo Ponj. The stench of the bodies made the area uninhabitable; some were buried in a pit as a mass grave. The Muktijuddho Kosh entry on Salutikar also records people seized from their homes being brought to Baishtila and killed.",
+      "date": {
+        "iso": "1971-05-08",
+        "displayBn": "৮ মে ১৯৭১",
+        "displayEn": "8 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক বাঙালি (৫ জনের নাম উল্লিখিত)",
+        "displayEn": "Many Bengalis (5 named)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many; 5 named",
+            "note": "Entry by Gulnahar Tuhin"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "রামচরণ দাস",
+        "শ্রীকৃষ্ণ দাস",
+        "বাটিয়া দাস",
+        "সনেস দাশ",
+        "রুও পঞ্জ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485177,
+          "archiveUrl": "https://songramernotebook.com/archives/485177",
+          "evidenceSnippetBn": "তারা ৮ মে দেশত্যাগ না করা কিছু বাঙালির বাসস্থান ঘেরাও করে বন্দি করে একসাথে জড়ো করে সবাইকে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তাজুল মোহাম্মদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485703,
+          "archiveUrl": "https://songramernotebook.com/archives/485703",
+          "evidenceSnippetBn": "বিভিন্ন বাড়ি থেকে ধরে নিয়ে আসার পর পাক সৈন্যরা তাঁদের বাইশটিলায় এনে হত্যা করে।"
+        }
+      ]
+    },
+    "sylhet-barutkhana-killing-field": {
+      "summaryBn": "সিলেট শহরের বন্দর বাজারের পাশের বারুতখানা এলাকায় মুক্তিযুদ্ধকালে একাধিকবার প্রাণহানি ঘটে। ৫ এপ্রিল যুদ্ধবিমান থেকে সিলেট কারাগারে বোমাবর্ষণে সাতজন বন্দি নিহত হন এবং বারুতখানা সংলগ্ন এলাকায় আরও সাতজন প্রাণ হারান। ১৮ ডিসেম্বর সন্ধ্যায় এখানে গোলাবর্ষণে প্রায় ১৩ জন নিহত হন বলে সূত্রে উল্লেখ আছে। আরেকটি বিবরণে বারুতখানাকে সিলেট নগরীর সেই এলাকাগুলোর মধ্যে ধরা হয়েছে যেখানে পাকিস্তানি সেনারা হত্যাযজ্ঞ চালায়।",
+      "summaryEn": "The Barutkhana area beside Bandar Bazar in Sylhet town saw repeated loss of life during the war. On 5 April an air raid on Sylhet jail killed seven prisoners, and seven more people died in the area adjoining Barutkhana. The source also records shelling here on the evening of 18 December that killed about 13 people. Another account lists Barutkhana among the parts of Sylhet city where Pakistani troops carried out killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৫ এপ্রিল ও ১৮ ডিসেম্বর ১৯৭১",
+        "displayEn": "5 April and 18 December 1971"
+      },
+      "casualties": {
+        "min": 14,
+        "max": null,
+        "displayBn": "৫ এপ্রিল: ৭ কারাবন্দি ও সংলগ্ন এলাকায় আরও ৭ জন; ১৮ ডিসেম্বর: প্রায় ১৩ জন",
+        "displayEn": "5 April: 7 prisoners plus 7 others nearby; 18 December: about 13",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "7 prisoners + 7 (5 April); about 13 (18 December)",
+            "note": "Via Liberation War Museum collection, p. 07"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "আফিয়া বিবি",
+        "মরিয়ম বিবি",
+        "হাজেরা বিবি",
+        "ইয়ারুন বিবি",
+        "আমেনা বিবি",
+        "আব্দুল ওদুদ",
+        "সরবত আলী",
+        "কালু মিয়া",
+        "বসু মিয়া"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "০৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372433,
+          "archiveUrl": "https://songramernotebook.com/archives/372433",
+          "evidenceSnippetBn": "৫ এপ্রিল জঙ্গি বোমারু বিমান সিলেট কারাগারে গোলাবর্ষণ করলে নিহত হন সাতজন কারাবন্দি। এছাড়া বারুতখানা সংলগ্ন এলাকায় প্রাণ দিয়েছে আরও ৭ জন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372387,
+          "archiveUrl": "https://songramernotebook.com/archives/372387",
+          "evidenceSnippetBn": "এছাড়া সিলেট নগরীর আখালি, হাওয়াপাড়া, দাড়িয়াপাড়া, সুবিদবাজার, মিরাবাজার, টুলটিকর, ন্যাশনাল ব্যাংক, বারুতখানা, বন্দরবাজার, কামালগড়, আম্বরখানা, নয়াসড়ক, খালপাড়, এলাকায় হত্যাযজ্ঞ চালায় পাক সেনারা।"
+        }
+      ]
+    },
+    "sylhet-burunga-massacre": {
+      "summaryBn": "১৯৭১ সালের ২৬ মে পরিচয়পত্র দেওয়া ও শান্তি কমিটি গঠনের সভার কথা বলে আশপাশের গ্রামের পুরুষদের বুরুঙ্গা উচ্চ বিদ্যালয়ে ডেকে আনা হয়। ক্যাপ্টেন নূরউদ্দিন খানের নেতৃত্বে পাকিস্তানি সেনারা স্থানীয় দালালদের সহায়তায় হিন্দু ও মুসলমানদের আলাদা করে, হিন্দু পুরুষদের দড়িতে বেঁধে বিদ্যালয় মাঠে এলএমজি দিয়ে গুলি করে এবং পরে কেরোসিন ঢেলে আগুন ধরিয়ে দেয়; আইনজীবী রামরঞ্জন ভট্টাচার্যকে আলাদাভাবে হত্যা করা হয়। পরদিন লাশগুলো পাশের প্রাইমারি স্কুলের সীমানায় একটি গর্তে মাটিচাপা দেওয়া হয়; গুলিবিদ্ধ হয়েও কয়েকজন বেঁচে যান। গণকবরটি পরে প্রাচীরঘেরা করা হয় এবং ২০১২ সালে ৭২ শহীদের নামসহ স্মৃতিসৌধ নির্মিত হয়।",
+      "summaryEn": "On 26 May 1971 men from surrounding villages were summoned to Burunga High School on the pretext of a meeting to issue identity cards and form a Peace Committee. Pakistani troops led by Captain Nuruddin Khan, aided by local collaborators, separated Hindus from Muslims, tied up the Hindu men, machine-gunned them on the school grounds and then set the bodies alight with kerosene; advocate Ramranjan Bhattacharya was killed separately. The next day the bodies were buried in a pit within the boundary of the neighbouring primary school; several people survived their wounds. The grave was later walled in, and in 2012 a memorial bearing the names of 72 martyrs was built.",
+      "date": {
+        "iso": "1971-05-26",
+        "displayBn": "২৬ মে ১৯৭১",
+        "displayEn": "26 May 1971"
+      },
+      "casualties": {
+        "min": 72,
+        "max": 78,
+        "displayBn": "৭২–৭৮ জন (স্মৃতিসৌধে ৭২ জনের নাম; অন্য বিবরণে ৭৮টি লাশ মাটিচাপা)",
+        "displayEn": "72–78 (72 names on the memorial; another account says 78 bodies were buried)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "About 90 lined up and shot; 78 bodies buried",
+            "note": "Uncited archive narrative"
+          },
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "72 buried in the mass grave; 72 names on the memorial",
+            "note": "Entry by Muhammad Sayedur Rahman Talukdar"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "About a hundred Hindu men bound and shot; several survived",
+            "note": "Entry by Al Azad"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Captain Nuruddin Khan)",
+        "Razakars (Abdul Ahad alias Chhad Mia, Dr. Abdul Khalik)",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "রাম রঞ্জন ভট্টাচার্য",
+        "সমরজিৎ চক্রবর্তী",
+        "নিকুঞ্জ বিহারী চক্রবর্তী",
+        "নিত্য রঞ্জন চক্রবর্তী",
+        "বিশ্বতোষ চক্রবর্তী",
+        "দুর্গাপদ আচার্য",
+        "যোগেশ চন্দ্র দেব",
+        "রজনী কান্ত দেব",
+        "রেবতি মোহন দত্ত",
+        "রণজিৎ দেব",
+        "গজেন্দ্র কুমার সেন",
+        "সুকুমার বৈদ্য",
+        "দ্বিগেন্দ্র বৈদ্য",
+        "হরিচরণ বৈদ্য",
+        "সুধীর বৈদ্য"
+      ],
+      "memorialStatus": "Mass grave walled in (1984 per one account, 1988 per the Gyankosh); government memorial with 72 names inaugurated on 26 May 2012.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372388,
+          "archiveUrl": "https://songramernotebook.com/archives/372388",
+          "evidenceSnippetBn": "দিন-রাত পোড়া, আধাপোড়া ৭৮টি লাশ একই জায়গায় পড়ে থাকার পরদিন সকালে আবার কিছু পাকিস্তানি সৈন্য বুরুঙ্গায় এসে লাশগুলোকে বুরুঙ্গা স্কুলের পাশে (বর্তমানে গণকবরে) একটি গর্ত খুঁড়ে মাটি চাপা দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মুহম্মদ সায়েদুর রহমান তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501618,
+          "archiveUrl": "https://songramernotebook.com/archives/501618",
+          "evidenceSnippetBn": "বুরুঙ্গা গণকবর (ওসমানীনগর, সিলেট) সিলেট জেলার ওসমানীনগর উপজেলায় অবস্থিত। ২৬শে মে সংঘটিত বুরুঙ্গা গণহত্যায় শহীদদের মধ্যে ৭২ জনকে এ গণকবরে সমাহিত করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আল আজাদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485238,
+          "archiveUrl": "https://songramernotebook.com/archives/485238",
+          "evidenceSnippetBn": "প্রায় দুপুর ১২টায় বন্দি হিন্দুদের বুরুঙ্গা উচ্চবিদ্যালয়ের সামনের সবুজ চত্বরে একটি গাছের নিচে এসে বসানো হয়।"
+        }
+      ]
+    },
+    "sylhet-bhabaibari-tila-mass-grave": {
+      "summaryBn": "মুক্তিযুদ্ধকালে পাকিস্তানি সেনারা সিলেট শহর ও শহরতলি থেকে বাঙালিদের ধরে এনে সদরের ভবাইবাড়ীর টিলায় জড়ো করত। সেখানে ব্রাশফায়ারে তাদের হত্যা করে গর্তে মাটিচাপা দিয়ে গণকবর দেওয়া হয়।",
+      "summaryEn": "During the war Pakistani troops gathered Bengalis seized from Sylhet town and its outskirts on the hillock at Bhabaibari in Sylhet Sadar. They were killed there with automatic fire and buried in pits as a mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু বাঙালি",
+        "displayEn": "Many Bengalis",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many",
+            "note": "Entry by Gulnahar Tuhin"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485302,
+          "archiveUrl": "https://songramernotebook.com/archives/485302",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনীর সদস্যরা সিলেট জেলার সদরে ভবাইবাড়ীর টিলায় বহু বাঙালিকে হত্যা করে গণকবর দেয়।"
+        }
+      ]
+    },
+    "sylhet-mochhkonder-khal-killing-field": {
+      "summaryBn": "পাকিস্তানি সেনারা জকিগঞ্জ ইউনিয়ন পরিষদের সদস্য আনোয়ার হোসেনের পরিত্যক্ত বাড়িতে ঘাঁটি গড়ে এবং কাছের মছকন্দের খালের পাড়কে বধ্যভূমিতে পরিণত করে। ১৯৭১ সালের ১৯ এপ্রিল থেকে ২০ নভেম্বর পর্যন্ত পাকিস্তানি সেনা ও রাজাকাররা এখানে ৬০ জনেরও বেশি মানুষকে হত্যা করে।",
+      "summaryEn": "Pakistani troops set up a base in the abandoned house of Zakiganj union council member Anwar Hossain and turned the bank of the Mochhkonder canal into a killing ground. Between 19 April and 20 November 1971 Pakistani soldiers and Razakars killed more than 60 people here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯ এপ্রিল – ২০ নভেম্বর ১৯৭১",
+        "displayEn": "19 April – 20 November 1971"
+      },
+      "casualties": {
+        "min": 60,
+        "max": null,
+        "displayBn": "৬০ জনেরও বেশি",
+        "displayEn": "More than 60",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "More than 60",
+            "note": "Via Liberation War Museum collection, pp. 76-77"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "৭৬-৭৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372435,
+          "archiveUrl": "https://songramernotebook.com/archives/372435",
+          "evidenceSnippetBn": "এসময় পাকবাহিনী মছকন্দের খাল পাড়কে বধ্যভূমি পরিণত করে। একাত্তরের ১৯ এপ্রিল থেকে ২০ নভেম্বর পর্যন্ত ৬০ জনেরও বেশি মানুষকে এখানে পাকসেনা ও রাজাকাররা হত্যা করে।"
+        }
+      ]
+    },
+    "sylhet-maligram-bishnupur-mass-grave": {
+      "summaryBn": "১৯৭১ সালের আগস্টে মুক্তিযোদ্ধারা দরবস্ত-কানাইঘাট সড়কের বিষ্ণুপুর সেতু ভেঙে দেন এবং তখন তিন রাজাকার নিহত হয়। এর প্রতিশোধ নিতে ৩১ আগস্ট পাকিস্তানি ক্যাপ্টেন বশারত বড়চতুল ইউপির মালিগ্রাম থেকে ২৪ জনকে ধরে এনে বিষ্ণুপুর খালের পাড়ে তাঁদের দিয়েই কবর খোঁড়ায়; ১৯ জনকে জীবন্ত মাটিচাপা দেওয়া হয় এবং ৩ জনকে গুলি করে অদূরে পুঁতে ফেলা হয়, গুলিবিদ্ধ ২ জন বেঁচে যান। পরে সেনারা মালিগ্রামের প্রায় ৭৪টি ঘর পুড়িয়ে দেয় এবং বহু গ্রামবাসীকে নির্যাতন করে। ১৯ শহীদের গণকবরে স্মৃতিসৌধ নির্মিত হয়েছে, তবে কাছের ৩ জনের কবর অবহেলিত রয়েছে।",
+      "summaryEn": "In August 1971 freedom fighters destroyed the Bishnupur bridge on the Darbast–Kanaighat road, and three Razakars were killed. In reprisal, on 31 August Pakistani Captain Basharat seized 24 people described as freedom fighters from Maligram in Barachatul union and made them dig graves on the bank of the Bishnupur canal; 19 were buried alive and 3 were shot and buried nearby, while 2 survived with gunshot wounds. The troops later burned about 74 homes in Maligram and abused hundreds of villagers. A memorial now stands over the grave of the 19, while the graves of the other three lie neglected nearby.",
+      "date": {
+        "iso": "1971-08-31",
+        "displayBn": "৩১ আগস্ট ১৯৭১",
+        "displayEn": "31 August 1971"
+      },
+      "casualties": {
+        "min": 22,
+        "max": null,
+        "displayBn": "২২ জন (১৯ জন জীবন্ত মাটিচাপা, ৩ জন গুলিতে নিহত)",
+        "displayEn": "22 (19 buried alive, 3 shot dead)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "19 buried alive + 3 shot; 2 survived",
+            "note": "Uncited archive narrative"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Captain Basharat)"
+      ],
+      "namedMartyrs": [
+        "বতু মিয়া",
+        "চান্দ আলী",
+        "খলিলুর রহমান",
+        "আবদুল ওহাব",
+        "আবদুল কাদির",
+        "আবদুল মুতলিব",
+        "জহির আলী",
+        "তবারক আলী",
+        "ইছরাক আলী",
+        "মোবারক আলী",
+        "তুতা মিয়া",
+        "সওকত আলী",
+        "আবদুল খালিক",
+        "আব্দুর রশিদ",
+        "শামছুল হক"
+      ],
+      "memorialStatus": "Memorial built over the grave of the 19 martyrs by the upazila administration with district council support; the nearby graves of 3 others are unmarked.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372406,
+          "archiveUrl": "https://songramernotebook.com/archives/372406",
+          "evidenceSnippetBn": "১৯৭১ সালের ৩১ আগস্ট সেই ৩ রাজাকারকে হত্যার প্রতিশোধ নিতে পাক বাহিনীর ক্যাপ্টেন বশারত ছুটে যায় বড়চতুল ইউপির মালিগ্রামে। সেখান থেকে ২৪ জন মুক্তিযোদ্ধাকে ধরে আনে। বিষ্ণুপুর খালের পারে তাঁদেরকে দিয়ে কবর খুঁড়িয়ে ১৯ জনকে জীবন্ত মাটি চাপা দেওয়া হয়। ৩ জনকে গুলি করে হত্যা করে সামান্য দূরেই মাটি চাপা দেয় তারা।"
+        }
+      ]
+    },
+    "sylhet-jogitila-mass-grave": {
+      "summaryBn": "মুক্তিযুদ্ধকালে পাকিস্তানি সেনারা সিলেট জেলার ইসগুল গ্রামের যোগীটিলায় গণহত্যা চালাত। শহরের বিভিন্ন এলাকা থেকে বন্দি করে আনা বাঙালিদের এখানে একসঙ্গে হত্যা করে গর্তে মাটিচাপা দেওয়া হতো।",
+      "summaryEn": "During the war Pakistani troops used Jogitila, a hillock in Isgul village, Sylhet district, as an execution site. Bengalis detained in various parts of the town were brought here, killed together and buried in pits.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক",
+        "displayEn": "Unknown number",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Unspecified",
+            "note": "Entry by Gulnahar Tuhin"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গুলনাহার তুহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485462,
+          "archiveUrl": "https://songramernotebook.com/archives/485462",
+          "evidenceSnippetBn": "মহান স্বাধীনতা যুদ্ধ চলাকালীন সিলেট জেলার ইসগুল গ্রামের যোগীটিলায় পাকহানাদার বাহিনী গণহত্যা চালিয়ে গণকবর দিত।"
+        }
+      ]
+    },
+    "sylhet-lalmatia-killing-field": {
+      "summaryBn": "সিলেট শহরের কাছে দক্ষিণ সুরমার লালমাটিয়ায় সিলেট-ফেঞ্চুগঞ্জ সড়কে রেললাইনের পাশে পাকিস্তানি সেনারা একটি ক্যাম্প স্থাপন করে এবং মার্চের শেষ সপ্তাহ থেকে ডিসেম্বরের প্রথম সপ্তাহ পর্যন্ত এটিকে বধ্যভূমি হিসেবে ব্যবহার করে। প্রত্যক্ষদর্শীদের মতে শহরের নানা স্থান থেকে প্রায় প্রতিদিন হাত-চোখ বাঁধা মানুষকে লাল জিপে এনে গুলি করে রাস্তার পাশে প্রায় এক মাইল জুড়ে খোঁড়া গর্তে মাটিচাপা দেওয়া হতো; কোনো কোনো গর্তে ১০-১২ জন পর্যন্ত, এবং মাঠে কাজ করা কৃষক-জেলেদের দিয়ে কবর খোঁড়ানো হতো। জ্ঞানকোষের হিসাবে এখানে কমপক্ষে দেড় হাজার মানুষ নিহত হন; লালমাটিয়ার সোনাতিকান্দি অংশে প্রায় তিন শতাধিক মানুষকে মাটিচাপা দেওয়ার কথা অন্য বিবরণে আছে। স্বাধীনতার পর এখানে বহু কঙ্কাল পাওয়া যায়, তবে স্থানটি সংরক্ষণের উদ্যোগ নেওয়া হয়নি বলে জানা যায়।",
+      "summaryEn": "Near Sylhet town, at Lalmatia in Dakkhin Surma, Pakistani troops set up a camp beside the railway line on the Sylhet–Fenchuganj road and used the area as a killing ground from the last week of March to the first week of December. Eyewitnesses said people with bound hands and blindfolds were brought almost daily in a red jeep from across the town, shot, and buried in pits dug along about a mile of roadside, sometimes 10–12 to a pit, with local farmers and fishermen forced to dig the graves. The Gyankosh puts the dead at no fewer than 1,500; another account says about 300 people were buried at the Sonatikandi part of Lalmatia. Many skeletons were found after independence, but the site is reported to have been left unprotected.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মার্চের শেষ সপ্তাহ – ডিসেম্বরের প্রথম সপ্তাহ ১৯৭১",
+        "displayEn": "Last week of March – first week of December 1971"
+      },
+      "casualties": {
+        "min": 300,
+        "max": null,
+        "displayBn": "কমপক্ষে দেড় হাজার (জ্ঞানকোষ); সোনাতিকান্দিতে প্রায় তিন শতাধিক মাটিচাপা (অন্য বিবরণ)",
+        "displayEn": "At least 1,500 (Gyankosh); about 300 buried at Sonatikandi (another account)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "At least 1,500 over nine months",
+            "note": "Entry by Tapan Palit"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "About 300 buried at Sonatikandi",
+            "note": "Uncited archive post on Sonatikandi"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Sarfaraz Khan, Colonel Sarfaraz Malik, Captain Nuruddin Khan, Brigadier Iftekhar Rana)",
+        "Razakars",
+        "Al-Badr",
+        "Peace Committee (Chan Mia, chairman of Kuchai union)",
+        "Local collaborators (Abdullah, Roid Khan)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Skeletons and bones found after independence; the Sonatikandi grave site was reported unprotected and overgrown about 40 years after the war.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "তপন পালিত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503314,
+          "archiveUrl": "https://songramernotebook.com/archives/503314",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের নয় মাসে এখানে কমপক্ষে দেড় হাজার লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372415,
+          "archiveUrl": "https://songramernotebook.com/archives/372415",
+          "evidenceSnippetBn": "পাক হানাদাররা গুলি করে হত্যা করা পর প্রায় তিন শতাধিক মানুষকে সিলেট-ঢাকা রেললাইনের পাশে সোনাতিকান্দিতে এই বধ্যভূমিতে মাটিচাপা দেয়। প্রায় ৩ বিঘা জায়গা জুড়ে লালমাটিয়াস্থ সোনাতিকান্দির বধ্যভূমি এখন জলডোবা আর ঝোপ-জঙ্গলে পরিণত হয়েছে।"
+        }
+      ]
+    },
+    "sylhet-sadipur-killing-field": {
+      "summaryBn": "১৯৭১ সালের ৮ এপ্রিল পাকিস্তানি সেনারা সিলেটের সাদিপুরে ঢুকে নির্বিচারে হত্যা শুরু করে; প্রথমে মাসুক আহমদ নামের এক যুবককে গুলি করে মারা হয়। এরপর গ্রাম থেকে যাকে পাওয়া যায় তাকে সাদিপুর ফেরিঘাটে ধরে নিয়ে দড়িতে বেঁধে সারিবদ্ধ করে গুলি করা হয়, যাতে আলী বকস, বেটু মিয়া, তরণী চন্দ্র বৈদ্যসহ অনেকে শহীদ হন। পরে সাদিপুর গ্রামে হামলার সময় পালাতে থাকা গ্রামবাসীদের মধ্যেও কয়েকজনকে গুলি করে হত্যা করা হয়।",
+      "summaryEn": "On 8 April 1971 Pakistani troops entered Sadipur in Sylhet and began killing indiscriminately, first shooting a young man named Masuk Ahmad. They then seized whoever they found in the village, took them to the Sadipur ferry ghat, tied them with rope, lined them up and shot them; Ali Boks, Betu Mia, Toroni Chandra Baidya and many others were killed. When the troops then attacked Sadipur village, several fleeing villagers were also shot dead.",
+      "date": {
+        "iso": "1971-04-08",
+        "displayBn": "৮ এপ্রিল ১৯৭১",
+        "displayEn": "8 April 1971"
+      },
+      "casualties": {
+        "min": 12,
+        "max": null,
+        "displayBn": "অন্তত ১২ জন নামসহ উল্লিখিত, আরও অনেকে",
+        "displayEn": "At least 12 named, and many others",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "12 named and many others",
+            "note": "Via Liberation War Museum collection, pp. 50-51"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মাসুক আহমদ",
+        "আলী বকস",
+        "বেটু মিয়া",
+        "টেনাই মিয়া",
+        "তরণী চন্দ্র বৈদ্য",
+        "খয়ের উদ্দিন চৌকিদার",
+        "লদই",
+        "টেনাই উল্লাহ",
+        "সুলতান উল্লাহ",
+        "সাধু মিয়া",
+        "সৈয়দ আনসার আলী",
+        "করম উল্লাহ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "৫০-৫১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372432,
+          "archiveUrl": "https://songramernotebook.com/archives/372432",
+          "evidenceSnippetBn": "পাকবাহিনী এক সময় রাজপথ ছেড়ে গ্রামে প্রবেশ করে এবং যেখানে যাকে পায় তাঁকেই সাদিপুর ফেরিঘাটে ধরে নিয়ে যায়। তারপর দড়ি দিয়ে বেঁধে তাঁদেরকে একটি সারিতে দাঁড় করিয়ে গুলি করে হত্যা করে তারা। এই ঘটনায় আলী বকস, বেটু মিয়া, টেনাই মিয়া, তরণী চন্দ্র বৈদ্য, খয়ের উদ্দিন চৌকিদার ও লদইসহ আরো অনেকে শহীদ হন।"
+        }
+      ]
+    },
+    "sylhet-sadhu-babar-gachtala-killing-field": {
+      "summaryBn": "পাকিস্তানি সেনা ও তাদের দোসররা সিলেটের ১নং বিডিআর ক্যাম্পের কাছের সাধু বাবার গাছতলা নামের স্থানটিকে বধ্যভূমি হিসেবে ব্যবহার করত। বিভিন্ন জায়গা থেকে মানুষ ধরে এনে এখানে হত্যা করা হতো; স্বাধীনতার পর গাছতলাটি মানুষের কঙ্কালে ভরা ছিল।",
+      "summaryEn": "Pakistani troops and their collaborators used a spot known as Sadhu Babar Gachtala, near No. 1 BDR camp in Sylhet, as a killing ground. People seized from various places were brought here and killed; after independence the site was found full of human skeletons.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক (স্বাধীনতার পর বহু কঙ্কাল পাওয়া যায়)",
+        "displayEn": "Unknown (many skeletons found after independence)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Unspecified; site full of skeletons after independence",
+            "note": "Entry by Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485679,
+          "archiveUrl": "https://songramernotebook.com/archives/485679",
+          "evidenceSnippetBn": "পাকহানাদার ও তাদের দোসররা ১নং বিডিআর ক্যাম্পের (সিলেট) নিকটস্থ সাধু বাবার গাছতলা নামক স্থানটিকে বধ্যভূমি হিসেবে ব্যবহার করত। বিভিন্ন স্থান থেকে লোকজন ধরে এনে এখানে হত্যা করা হতো। স্বাধীনতার পর এই গাছতলা মানুষের কঙ্কালে পরিপূর্ণ ছিল।"
+        }
+      ]
+    },
+    "sylhet-civil-surgeon-bungalow-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধকালে সিলেট শহরে টিলার ওপরের সিভিল সার্জনের বাংলো বধ্যভূমি হিসেবে ব্যবহৃত হয়। এখানে অসংখ্য বাঙালিকে হত্যা করে মাটিতে পুঁতে রাখা হতো, অনেকের লাশ খোলা জায়গায় ফেলে রাখা হতো; লাশের গন্ধে ওই এলাকা দিয়ে চলাচল করা যেত না।",
+      "summaryEn": "During the war the Civil Surgeon's bungalow on a hillock in Sylhet town was used as a killing ground. Countless Bengalis were killed and buried here, and many bodies were left in the open; the stench made the area impassable.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Countless",
+            "note": "Uncited archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372384,
+          "archiveUrl": "https://songramernotebook.com/archives/372384",
+          "evidenceSnippetBn": "শহরে অবস্থিত সিভিল সার্জনের বাংলো ব্যবহার করা হতো বধ্যভূমি হিসেবে। এই বাংলোতে অসংখ্য মানুষকে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "sylhet-meteorological-office-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধকালে একদিন সকাল ৮টায় পাকিস্তানি সেনারা সিলেটের শাহী ঈদগাহ এলাকার আবহাওয়া কার্যালয়ে ঢুকে ৯ জন কর্মকর্তা-কর্মচারীকে গুলি করে হত্যা করে। স্বাধীনতার পর তাঁদের কবরের স্থানটি দেয়াল দিয়ে ঘেরা হয়। এরপর সেনারা পাশের যুগীবাড়িতে অভিযান চালিয়ে আরও ৪ জনকে হত্যা করে।",
+      "summaryEn": "During the war Pakistani troops entered the meteorological office in the Shahi Eidgah area of Sylhet at 8 a.m. one day and shot dead nine officers and staff. After independence their burial place was enclosed with a wall. The troops then raided neighbouring Jugibari and killed four more people.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ অনুল্লিখিত)",
+        "displayEn": "1971 (date not stated)"
+      },
+      "casualties": {
+        "min": 9,
+        "max": null,
+        "displayBn": "৯ জন কর্মকর্তা-কর্মচারী (পাশের যুগীবাড়িতে আরও ৪ জন)",
+        "displayEn": "9 officers and staff (4 more at neighbouring Jugibari)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "9 staff; 4 more at Jugibari",
+            "note": "Uncited archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মো. আব্দুছ ছবুর খন্দকার",
+        "আমিনুল হক",
+        "আনয়ার হোসেন",
+        "আবু তাহের",
+        "জামাল হোসেন",
+        "বিএম মমতাজ উদ্দিন",
+        "রেনু মিয়া",
+        "আকদ্দস আলী"
+      ],
+      "memorialStatus": "A wall was built around the victims' burial place after independence.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372382,
+          "archiveUrl": "https://songramernotebook.com/archives/372382",
+          "evidenceSnippetBn": "সকাল ৮টায় আবহাওয়া কার্যালয়ে ঢুকেই ৯ জন কর্মকর্তা-কর্মচারীকে হত্যা করে তারা।"
+        }
+      ]
+    },
+    "sylhet-mc-college-killing-field": {
+      "summaryBn": "সিলেট শহর দখলের পর ১৯৭১ সালের ৪ এপ্রিল পাকিস্তানি সেনারা এম সি কলেজ ক্যাম্পাসে আক্রমণ চালিয়ে নির্বিচারে মেশিনগানের গুলি ছোড়ে। এতে সুবেদার ফয়েজ আহমদসহ ৬ জন শহীদ হন এবং তাঁদের কলেজের উত্তর-পূর্ব টিলায় গণকবর দেওয়া হয়। ৫ এপ্রিল সেনারা কলেজ ছাত্রাবাসের মিলনায়তনে আগুন দেয়; যুদ্ধকালে শহীদ ছাত্র শ্রীকান্তের নামে পরে একটি ছাত্রাবাসের নামকরণ করা হয়। কলেজে শহীদ স্মৃতিস্তম্ভ ও শহীদ মিনার নির্মিত হয়েছে।",
+      "summaryEn": "After taking Sylhet town, Pakistani troops attacked the MC College campus on 4 April 1971, raking it with machine-gun fire. Six men, including Subedar Foyez Ahmed, were killed and buried in a mass grave on the north-east hillock of the college. On 5 April the troops set fire to the hostel auditorium; a hostel was later named after Srikanta, a student killed during the war. A martyrs' memorial and Shaheed Minar stand on the campus.",
+      "date": {
+        "iso": "1971-04-04",
+        "displayBn": "৪ এপ্রিল ১৯৭১",
+        "displayEn": "4 April 1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": null,
+        "displayBn": "৬ জন",
+        "displayEn": "6",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "6 buried in the mass grave",
+            "note": "Entry by Md. Muhibur Rahman"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "সুবেদার ফয়েজ আহমদ",
+        "সিপাহি বাচ্চু মিয়া",
+        "নায়েক নুরুন্নবী",
+        "ফজর আলী",
+        "সিপাহি মহিউদ্দিন",
+        "নায়েক আফসর আলী"
+      ],
+      "memorialStatus": "A martyrs' memorial and Shaheed Minar have been built on the college campus; a hostel is named after martyred student Srikanta.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মো. মুহিবুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503995,
+          "archiveUrl": "https://songramernotebook.com/archives/503995",
+          "evidenceSnippetBn": "সিলেট শহরের দখল নেয়ার পর পাকসেনারা ৪ঠা এপ্রিল এম সি কলেজে আক্রমণ করে। তারা ক্যাম্পাসে নির্বিচারে মেশিনগানের গুলিবর্ষণ করে। এ হামলায় সুবেদার ফয়েজ আহমদ, সিপাহি বাচ্চু মিয়া, নায়েক নুরুন্নবী, ফজর আলী, সিপাহি মহিউদ্দিন ও নায়েক আফসর আলী শহীদ হন। পরে তাঁদের এম সি কলেজের উত্তর-পূর্ব টিলায় গণকবর দেয়া হয়।"
+        }
+      ]
+    },
+    "sylhet-hospital-massacre": {
+      "summaryBn": "১৯৭১ সালের ৯ এপ্রিল সিলেট শহরে তীব্র যুদ্ধ ও বিমান হামলার দিনে আহতরা হাসপাতালে আশ্রয় নিলে চিকিৎসকেরা তাঁদের সেবা দেন। বেলা ১১টার দিকে পাকিস্তানি সেনারা হাসপাতাল ঘিরে গুলিবর্ষণ করে এবং ডা. শামসুদ্দিন আহমদ, ডা. শ্যামলকান্তি লালা, গাড়িচালক কোরবান আলী, ওয়ার্ডবয় মখলেছুর রহমান, মাহমুদুর রহমান ও আরও ৭ জন রোগীকে হাসপাতালের দক্ষিণ-পূর্ব কোণে নিয়ে গুলি করে; শুধু মখলেছুর রহমান আহত অবস্থায় বেঁচে যান। কেন্দ্রীয় শহীদ মিনারের পাশে শহীদদের কবরস্থানে স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "On 9 April 1971, a day of heavy fighting and air raids in Sylhet town, the wounded sheltered at the hospital where doctors treated them. Around 11 a.m. Pakistani troops surrounded the hospital, opened fire, and took Dr. Shamsuddin Ahmed, Dr. Shyamal Kanti Lala, driver Korban Ali, ward boy Mokhlesur Rahman, Mahmudur Rahman and seven patients to the south-east corner of the hospital and shot them; only Mokhlesur Rahman survived, wounded. A memorial stands at the martyrs' graves beside the Central Shaheed Minar.",
+      "date": {
+        "iso": "1971-04-09",
+        "displayBn": "৯ এপ্রিল ১৯৭১",
+        "displayEn": "9 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "২ চিকিৎসক, কর্মচারী ও ৭ জন রোগীসহ ১২ জনকে গুলি; একজন বেঁচে যান",
+        "displayEn": "12 people (2 doctors, staff and 7 patients) shot; one survived",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "12 shot, 1 survived",
+            "note": "Uncited archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ডা. শামসুদ্দিন আহমদ",
+        "ডা. শ্যামলকান্তী লালা",
+        "কোরবান আলী",
+        "মাহমুদুর রহমান"
+      ],
+      "memorialStatus": "Memorial built at the martyrs' graves beside the Central Shaheed Minar, Sylhet.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372383,
+          "archiveUrl": "https://songramernotebook.com/archives/372383",
+          "evidenceSnippetBn": "বেলা ১১টার দিকে হাসপাতালের চারপাশ ঘেরাও করে গুলি বর্ষণ শুরু করে পাক সেনারা। পরে ডা. শামসুদ্দিন আহমদ, ডা. শ্যামলকান্তী লালা, গাড়ি চালক কোরবান আলী, ওয়ার্ডবয় মখলেছুর রহমান, মাহমুদুর রহমান ও আরো ৭ জন রোগীকে ধরে নিয়ে যায় হাসপাতালের দক্ষিণ০পূর্ব কোণে। সেখানে নিয়েই তাঁদের গুলি করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "sylhet-sundishail-massacre": {
+      "summaryBn": "১৯৭১ সালের ২৫ ও ২৬ অক্টোবর রাজাকার ও আলবদরদের সহায়তায় পাকিস্তানি সেনারা সুন্দিশাইল গ্রামে ২৩ জনকে হত্যা করে; ১৮ জনের নাম জানা গেছে, ৫ জনের পরিচয় অজানা। সূত্রে উপজেলাটিকে 'গোপালগঞ্জ' লেখা হয়েছে; সেখানে যুদ্ধকালে মোট ৩৪ জনকে হত্যার কথা বলা হয়েছে, যার মধ্যে মুকিতলা গ্রামে ৪ জন ও বইটিকর বাজারে ৪ জন। স্থানীয় প্রশাসন সুন্দিশাইল ও মুকিতলায় হত্যার স্থান চিহ্নিত করে স্মৃতিসৌধ নির্মাণ করেছে।",
+      "summaryEn": "On 25 and 26 October 1971 Pakistani troops, aided by Razakars and Al-Badr, killed 23 people in Sundishail village; 18 have been named and 5 remain unidentified. The source spells the upazila 'Gopalganj' and puts the wartime toll there at 34, including 4 killed in Mukitala village and 4 at Boitikar bazar. The local administration has marked the killing sites at Sundishail and Mukitala with memorials.",
+      "date": {
+        "iso": "1971-10",
+        "displayBn": "২৫–২৬ অক্টোবর ১৯৭১",
+        "displayEn": "25–26 October 1971"
+      },
+      "casualties": {
+        "min": 23,
+        "max": null,
+        "displayBn": "২৩ জন (১৮ জনের নাম জানা; উপজেলায় মোট ৩৪ জন)",
+        "displayEn": "23 (18 named; 34 in the upazila overall)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "23 at Sundishail; 34 in the upazila",
+            "note": "Uncited archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "খুর্শেদ আলী",
+        "আসদ আলী",
+        "তুতা মিয়া",
+        "চান্দ মিয়া",
+        "মুবেশ্বর আলী",
+        "কুটু চান্দ মিয়া",
+        "ওয়ারিছ আলী",
+        "মস্তন আলী",
+        "ওহাব আলী",
+        "সুনু মিয়া",
+        "সমুজ আলী",
+        "মাতাই মিয়া",
+        "আনু মিয়া",
+        "কুটলা মিয়া",
+        "মুতলিব আলী"
+      ],
+      "memorialStatus": "Memorials built by the local administration at the Sundishail and Mukitala killing sites.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372408,
+          "archiveUrl": "https://songramernotebook.com/archives/372408",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৫ ও ২৬ অক্টোবর রাজাকার আলবদরদের সহায়তায় উপজেলার সুন্দিশাইল গ্রামে ২৩ ব্যক্তিকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "sylhet-surikona-massacre": {
+      "summaryBn": "১৯৭১ সালের ১৯ জুলাই বালাগঞ্জের সাদিপুর ইউনিয়নের সুরিকোনা গ্রামে হামলা চালিয়ে ৩৩ জন নারী-পুরুষকে হত্যা করা হয়। নিহতদের গণকবরটি সরকারিভাবে চিহ্নিত হয়নি এবং কোনো চিহ্ন ছাড়াই পতিত জমির মতো পড়ে আছে বলে স্থানীয় মুক্তিযোদ্ধারা জানান।",
+      "summaryEn": "On 19 July 1971 an attack on Surikona village in Sadipur union, Balaganj, left 33 men and women dead. Local freedom fighters say the mass grave has never been officially marked and lies unmarked like fallow land.",
+      "date": {
+        "iso": "1971-07-19",
+        "displayBn": "১৯ জুলাই ১৯৭১",
+        "displayEn": "19 July 1971"
+      },
+      "casualties": {
+        "min": 33,
+        "max": null,
+        "displayBn": "৩৩ জন নারী-পুরুষ",
+        "displayEn": "33 men and women",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "33",
+            "note": "Uncited archive post"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Mass grave unmarked and not officially recognised (as reported in the post).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372411,
+          "archiveUrl": "https://songramernotebook.com/archives/372411",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৯ জুলাই বালাগঞ্জের সাদিপুর ইউনিয়নের সুরিকোনা গ্রামে ধ্বংসযজ্ঞ চালিয়ে ৩৩জন নারী পুরুষকে নির্মমভাবে হত্যা করা হয়। কিন্তু সরকারিভাবে গণকবরটি চিহ্নিতই করা হয়নি।"
+        }
+      ]
+    },
+    "sylhet-star-tea-garden-massacre": {
+      "summaryBn": "১৯৭১ সালের ১৮ এপ্রিল পাকিস্তানি সেনারা সিলেট শহর সংলগ্ন স্টার চা বাগানে ঢুকে বাগান মালিক রাজেন্দ্র লাল গুপ্তের পরিবারের সদস্য ও বাগানের শ্রমিকসহ ৩৮ জনকে গুলি করে হত্যা করে। রাজেন্দ্র লাল গুপ্তের শিশুপুত্র পঙ্কজ বেঁচে যায়। স্বাধীনতার পর বাগান কর্তৃপক্ষ শহীদদের স্মরণে 'স্টার চা বাগান স্মৃতিস্তম্ভ' নির্মাণ করে।",
+      "summaryEn": "On 18 April 1971 Pakistani troops entered the Star Tea Garden adjoining Sylhet town and shot dead 38 people, including members of owner Rajendra Lal Gupta's family and garden workers. Rajendra Lal Gupta's young son Pankaj survived. After independence the garden management built the Star Tea Garden memorial to the victims.",
+      "date": {
+        "iso": "1971-04-18",
+        "displayBn": "১৮ এপ্রিল ১৯৭১",
+        "displayEn": "18 April 1971"
+      },
+      "casualties": {
+        "min": 38,
+        "max": null,
+        "displayBn": "৩৮ জন",
+        "displayEn": "38",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "38",
+            "note": "Uncited archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial ('Star Cha Bagan Smritistambha') built by the garden management after independence.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372380,
+          "archiveUrl": "https://songramernotebook.com/archives/372380",
+          "evidenceSnippetBn": "৭১ সালের ১৮ এপ্রিল পাকিস্তানি সেনারা এ বাগানে প্রবেশ করে। তারা গুলি করে হত্যা করে রাজেন্দ্র লাল গুপ্তের পরিবারের সদস্য, বাগানের শমিকসহ ৩৮ জনকে।"
+        }
+      ]
+    },
+    "sylhet-harikona-killing-field": {
+      "summaryBn": "সিলেটের হরিকোনা মুক্তিযুদ্ধকালে একটি বধ্যভূমি ছিল। পাকিস্তানি সেনারা এখানে বহু বাঙালিকে হত্যা করে লাশ একটি গর্তে মাটিচাপা দিত।",
+      "summaryEn": "Harikona in Sylhet was a killing ground during the war. Pakistani troops killed many Bengalis here and buried their bodies in a pit.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু বাঙালি",
+        "displayEn": "Many Bengalis",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many",
+            "note": "pp. 117, 387"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "Many",
+            "note": "pp. 429, 681"
+          },
+          {
+            "sourceId": "daily-purbodesh-1972-01-30",
+            "estimate": "Many",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৭, ৩৮৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372413,
+          "archiveUrl": "https://songramernotebook.com/archives/372413",
+          "evidenceSnippetBn": "এখানে বহু বাঙালিকে নৃশংসভাবে হত্যা করেছে পাকবাহিনী।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৯, ৬৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372413,
+          "archiveUrl": "https://songramernotebook.com/archives/372413",
+          "evidenceSnippetBn": "এখানে বহু বাঙালিকে নৃশংসভাবে হত্যা করেছে পাকবাহিনী।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-01-30",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372413,
+          "archiveUrl": "https://songramernotebook.com/archives/372413",
+          "evidenceSnippetBn": "তারা এই হত্যাকাণ্ডের পর এসব বাঙালির লাশ একটি গর্তে মাটি চাপা দিয়ে রাখতো।"
+        }
+      ]
+    },
+    "sylhet-malnicharra-tea-garden": {
+      "summaryBn": "সিলেট শহরতলির মালনিছড়া সেই এলাকাগুলোর একটি যেখানে মুক্তিযুদ্ধকালে বিভিন্ন সময়ে পাকিস্তানি সেনারা বাঙালিদের হত্যা করে। মুক্তিযুদ্ধ কোষের সালুটিকর ভুক্তিতে মালনিছড়ার চারজন শ্রমিককে পাকিস্তানি সেনাদের হত্যার কথাও উল্লেখ আছে। এখানকার হত্যাকাণ্ডের তারিখ বা মোট সংখ্যা সূত্রে নেই।",
+      "summaryEn": "Malnicharra on the outskirts of Sylhet is listed among the places where Pakistani troops killed Bengalis at various times during the war. The Muktijuddho Kosh entry on Salutikar also records Pakistani troops killing four Malnicharra workers. The sources give no date or overall toll for killings here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিভিন্ন সময়ে)",
+        "displayEn": "1971 (at various times)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক (মালনিছড়ার ৪ জন শ্রমিক নিহতের উল্লেখ)",
+        "displayEn": "Unknown (four Malnicharra workers reported killed)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "4 Malnicharra workers killed",
+            "note": "Entry by Tajul Mohammad (Salutikar)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372387,
+          "archiveUrl": "https://songramernotebook.com/archives/372387",
+          "evidenceSnippetBn": "শহরতলীর বড়শালা, মহালদিক, কেওয়াছড়া, মালনিছড়া,কলাপাড়া, লাক্কতুড়ায় বিভিন্ন সময়ে বাঙালিদের হত্যা করে পাক বাহিনী।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তাজুল মোহাম্মদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485703,
+          "archiveUrl": "https://songramernotebook.com/archives/485703",
+          "evidenceSnippetBn": "লাখাউর হাজী কুটি মিয়া, পোড়াবাড়ির গাটনা এবং তাঁর তিন ভাগ্নেসহ মালনিছড়ার চারজন শ্রমিককে হত্যা করে পাকিস্তানি সেনা দল।"
+        }
+      ]
+    },
+    "sylhet-lakkatura-tea-garden": {
+      "summaryBn": "সিলেট শহরতলির লাক্কাতুরা (সূত্রে 'লাক্কতুড়া') সেই এলাকাগুলোর একটি যেখানে মুক্তিযুদ্ধকালে বিভিন্ন সময়ে পাকিস্তানি সেনারা বাঙালিদের হত্যা করে। এখানকার হত্যাকাণ্ডের তারিখ, নিহতের সংখ্যা বা পরিচয় সূত্রে উল্লেখ নেই।",
+      "summaryEn": "Lakkatura (spelled 'Lakkaturha' in the source) on the outskirts of Sylhet is listed among the places where Pakistani troops killed Bengalis at various times during the war. The source gives no date, toll or victims' names for killings here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিভিন্ন সময়ে)",
+        "displayEn": "1971 (at various times)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক",
+        "displayEn": "Unknown number",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372387,
+          "archiveUrl": "https://songramernotebook.com/archives/372387",
+          "evidenceSnippetBn": "শহরতলীর বড়শালা, মহালদিক, কেওয়াছড়া, মালনিছড়া,কলাপাড়া, লাক্কতুড়ায় বিভিন্ন সময়ে বাঙালিদের হত্যা করে পাক বাহিনী।"
         }
       ]
     }

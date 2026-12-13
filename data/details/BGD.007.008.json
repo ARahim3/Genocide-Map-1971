@@ -46,33 +46,44 @@
       ]
     },
     "thakurgaon-jathibhanga-killing-field": {
-      "summaryBn": "১৯৭১ সালের এপ্রিলের এক শুক্রবার পাকিস্তানি বাহিনীর ভয়ে ঘরবাড়ি ছেড়ে প্রায় দুই হাজার হিন্দু পরিবার নিরাপদ আশ্রয়ের আশায় ঠাকুরগাঁও সদর থানার জাঠিভাঙ্গা বাজারের কাছে পাথরাজ নদীর তীরে জড়ো হয়। স্থানীয় রাজাকার ও আলবদরদের সহায়তায় পাকিস্তানি সেনারা সেখানে হত্যাযজ্ঞ চালিয়ে অসংখ্য নিরীহ মানুষকে হত্যা করে। পালিয়ে যাওয়া অনেককে পরে বোদার ইসলামপুর থেকে ধরে ধাপঢুপ বিলে হত্যা করা হয়।",
-      "summaryEn": "On a Friday in April 1971, about two thousand Hindu families who had abandoned their homes for fear of the Pakistani army gathered on the bank of the Pathraj River near Jathibhanga bazar in Thakurgaon Sadar thana, hoping to find safety. Aided by local Razakars and Al-Badr, Pakistani troops carried out a massacre there, killing countless unarmed people. Many who escaped were later seized from Islampur in Boda and killed at Dhapdhup Bil.",
+      "summaryBn": "ঠাকুরগাঁও সদরের বালিয়া ইউনিয়নের জাঠিভাঙ্গা (জাটিভাঙ্গা) ছিল হিন্দু-অধ্যুষিত একটি সমৃদ্ধ এলাকা, শহর থেকে প্রায় ১৬ কিলোমিটার উত্তর-পূর্বে। ১৯৭১ সালের এপ্রিলের মাঝামাঝি পাকিস্তানি বাহিনী এলাকা দখল করে অগ্নিসংযোগ শুরু করলে প্রাণভয়ে ভারতমুখী ও আশ্রয়প্রার্থী অসংখ্য মানুষ—প্রায় দুই হাজার হিন্দু পরিবার—জাঠিভাঙ্গা বাজারের কাছে পাথরাজ নদীর তীরে জড়ো হন। স্থানীয় রাজাকার, আলবদর ও অবাঙালি বিহারিদের সহায়তায় পাকিস্তানি সেনারা আশপাশের বহু গ্রাম থেকে ধরে আনা মানুষকে হাটের পশ্চিমে একটি ছোট পুলের নিচে গুলি ও ধারালো অস্ত্রে হত্যা করে এবং অনেককে বাড়িতে আটকে পুড়িয়ে মারে; পালিয়ে যাওয়া কয়েকজনকে পরে বোদার ইসলামপুর থেকে ধরে ধাপঢুপ বিলে হত্যা করা হয়। নিহতের সংখ্যা প্রায় এক হাজার থেকে তিন হাজার বলে বিভিন্ন সূত্রে উল্লেখ আছে; একদিনেই আড়াইশ নারী বিধবা হন। যুদ্ধের পর এখানে বহু মাথার খুলি ও হাড়গোড় পাওয়া যায়; বর্তমানে এখানে একটি স্মৃতিসৌধ রয়েছে।",
+      "summaryEn": "Jathibhanga (Jatibhanga), in Balia union of Thakurgaon Sadar about 16 km north-east of the town, was a prosperous, largely Hindu area. In mid-April 1971, as the Pakistani army overran the area and set villages on fire, large numbers of people — about two thousand Hindu families, many trying to reach India — gathered on the bank of the Pathraj River near Jathibhanga bazar. Aided by local Razakars, Al-Badr and non-Bengali Bihari collaborators, Pakistani troops shot and hacked to death people rounded up from many surrounding villages beneath a small bridge west of the hat, and burned others alive inside a house; some who escaped were later seized at Islampur in Boda and killed at Dhapdhup Bil. Sources put the dead at roughly one thousand to three thousand, and some 250 women were widowed in a single day. Many skulls and bones were found there after the war; a memorial now stands at the site.",
       "date": {
         "iso": "1971-04",
         "displayBn": "এপ্রিল ১৯৭১ (এক শুক্রবার)",
         "displayEn": "April 1971 (a Friday)"
       },
       "casualties": {
-        "min": null,
-        "max": null,
-        "displayBn": "অসংখ্য (প্রায় দুই হাজার হিন্দু পরিবার সেখানে জড়ো হয়েছিল)",
-        "displayEn": "Countless (about 2,000 Hindu families had gathered there)",
+        "min": 1000,
+        "max": 3000,
+        "displayBn": "প্রায় ১,০০০ থেকে ৩,০০০ জন (একদিনেই আড়াইশ নারী বিধবা)",
+        "displayEn": "About 1,000 to 3,000 (250 women widowed in a single day)",
         "perSource": [
           {
             "sourceId": "muktijuddho-kosh-vol2",
             "estimate": "countless",
             "note": "Ataur Rahman entry (filed under Dhapdhup, Panchagarh); about 2,000 Hindu families had gathered"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "about 1,000",
+            "note": "Entry by Mohammad Emdadul Haq (post #484622)"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "about 3,000",
+            "note": "Archive entry (post #371177): some 3,000 villagers from surrounding villages; 250 women widowed in one day"
           }
         ]
       },
       "perpetrators": [
         "Pakistan Army",
         "Razakars",
-        "Al-Badr"
+        "Al-Badr",
+        "Local non-Bengali (Bihari) collaborators"
       ],
       "namedMartyrs": [],
-      "memorialStatus": null,
+      "memorialStatus": "A memorial has been built at the site; skulls and bones found after the war were covered with earth.",
       "citations": [
         {
           "sourceId": "muktijuddho-kosh-vol2",
@@ -82,6 +93,959 @@
           "archivePostId": 485840,
           "archiveUrl": "https://songramernotebook.com/archives/485840",
           "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনীর ভয়ে একাত্তরের এপ্রিল মাসের এক শত্রুবার ঠাকুরগাঁও সদর থানার জাঠিভাঙ্গা বাজারের কাছে পাথরাজ নদী তীরে এসে জড়ো হয়ে প্রায় দুই হাজার হিন্দু পরিবার। প্রাণের ভয়ে ঘরবাড়ি ফেলে তারা এসেছিল জাঠিভাঙ্গা বাজারে উদ্দেশ্য নিরাপদ আশ্রয়। কিন্তু এদেশীয় রাজাকার, আল-বদরদের সহায়তায় পাকিস্তানি হানাদারদের হিংস্র থাবায় এক নিমেষের হত্যাযজ্ঞে নিভে গেল আশ্রয় নিতে আসা অসংখ্য নিরাপরাধ মানুষের প্রাণ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ এমদাদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484622,
+          "archiveUrl": "https://songramernotebook.com/archives/484622",
+          "evidenceSnippetBn": "ঠাকুরগাঁও থানার বালিয়া ইউনিয়নের কিসমাত সুকানপুকুরী মৌজার জাটিভাঙ্গা গ্রামটি এখন বধ্যভূমির গ্রাম হিসেবে সমধিক পরিচিত। জাটিভাঙ্গা হাটসংলগ্ন পশ্চিম পাশে উপজেলা পরিষদের রাস্তার উপরে একটি ছোট পুল। এরই নিচ দিয়ে বয়ে যাওয়া ছোট্ট খালের শুকনো মাটি প্রায় এক হাজার মানুষের রক্তে সিক্ত হয়েছিল একাত্তরের এপ্রিল মাস।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371177,
+          "archiveUrl": "https://songramernotebook.com/archives/371177",
+          "evidenceSnippetBn": "সেখানে স্থানীয় কিছু লোকের সহায়তায় আশেপাশের অনেক গ্রাম থেকে প্রায় ৩ হাজার গ্রামবাসীকে ধরে এনে পাকবাহিনী গুলি করে ও ধারালো অস্ত্র দিয়ে তাঁদের হত্যা করে। এরপর তাঁদের লাশ মাটি চাপা দেয় তারা। একদিনেই আড়াইশ মহিলা বিধবা হয়। এখানে একটি স্মৃতিসৌধ তৈরি করা হয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "জাঠিভাঙ্গা গণহত্যা\nসদর থানা"
+        }
+      ]
+    },
+    "thakurgaon-khunia-dighi": {
+      "summaryBn": "রাণীশংকৈল উপজেলার ভাণ্ডারা গ্রামের প্রায় ছয় একরের জলাশয় খুনিয়া দিঘি ছিল জেলার অন্যতম বৃহৎ বধ্যভূমি। ২২ এপ্রিল রাণীশংকৈল দখলের পর থানায় স্থাপিত পাকিস্তানি সেনাক্যাম্পে ‘মালদাইয়া’ বা ‘সেকেন্ড বিহারি’ নামে পরিচিত স্থানীয় দোসর, রাজাকার ও শান্তি কমিটির লোকেরা বিভিন্ন এলাকা থেকে মানুষ ধরে আনত; প্রহসনমূলক ‘কোর্ট মার্শালের’ পর সন্ধ্যায় তাঁদের হাত-চোখ বেঁধে দিঘির পাড়ে লাইনে দাঁড় করিয়ে গুলি ও বেয়নেটে হত্যা করে লাশ দিঘিতে ফেলা হতো। মে থেকে আগস্ট পর্যন্ত চলা এ হত্যাযজ্ঞে অন্তত দুই হাজার (বিভিন্ন সূত্রে তিন থেকে পাঁচ হাজার) মানুষ নিহত হন বলে জানা যায়; একবার একসঙ্গে গুলি করা ১৮ জনের একজন কচুরিপানার মধ্যে লুকিয়ে বেঁচে ভারতে পালিয়ে যান। স্বাধীনতার পর এখান থেকে কয়েক ট্রাক মাথার খুলি ও হাড়গোড় সরিয়ে নেওয়া হয় এবং দিঘির পাড়ে একটি স্মৃতিসৌধ নির্মিত হয়।",
+      "summaryEn": "Khunia Dighi, a pond of about six acres in Bhandara village of Ranishankail upazila, was one of the largest killing fields of the district. After Ranishankail fell on 22 April, local collaborators known as 'Maldaiya' or 'second Biharis', together with Razakars and Peace Committee members, seized people from across the area and brought them to the Pakistani army camp at the thana; after a sham 'court martial' they were taken blindfolded and bound to the bank at dusk, lined up and shot or bayoneted, and their bodies were thrown into the pond. Between May and August at least two thousand people (three to five thousand by other accounts) are reported to have been killed; of eighteen men shot together one night, one survived by hiding among the water hyacinth and escaped to India. After liberation several truckloads of skulls and bones were removed, and a memorial was raised on the bank.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মে–আগস্ট ১৯৭১ (২২ এপ্রিল রাণীশংকৈল দখলের পর)",
+        "displayEn": "May–August 1971 (after Ranishankail fell on 22 April)"
+      },
+      "casualties": {
+        "min": 2000,
+        "max": 5000,
+        "displayBn": "অন্তত ২,০০০ জন; মতান্তরে প্রায় ৩,০০০ বা চার থেকে পাঁচ হাজার",
+        "displayEn": "At least 2,000; by other accounts about 3,000, or four to five thousand",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "not less than 2,000",
+            "note": "Entry by Probir Chanda; 4–5 truckloads of skulls and bones taken to Dhaka after liberation"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "not less than 2,000 (4,000–5,000 by some accounts)",
+            "note": "Entry by Mohammad Emdadul Haq, based on interviews"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "about 3,000 (eyewitnesses: more than 3,000)",
+            "note": "Liberation War Museum compilation citing Biswas p. 94, Hasan p. 412, Muktijuddho Kosh Vol. 2 p. 63 and Muktijuddhe Dinajpur pp. 31–32; local residents Pobar Ali and Nurul Islam give 3,000"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Peace Committee",
+        "Local collaborators",
+        "Captain Md. Nazir (camp in charge)",
+        "Major Taj"
+      ],
+      "namedMartyrs": [
+        "সিরাজুল ইসলাম প্রধান",
+        "খায়রুল ইসলাম প্রধান",
+        "গাজিমউদ্দিন ওরফে আলসিয়া",
+        "আনছার আলী",
+        "আব্দুর রহমান",
+        "আমীর আলী",
+        "চান্দুউল্লাহ",
+        "আব্দুল বারেক",
+        "ওসমান গনি",
+        "আবু তাহের",
+        "হবিবর রহমান",
+        "আশরাফ আলী",
+        "আব্দুল হক",
+        "নফিজউদ্দিন মাস্টার",
+        "খোকা"
+      ],
+      "memorialStatus": "A memorial was built on the bank of the pond in 1972; after liberation four to five truckloads of skulls and bones were removed.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "প্রবীর চন্দ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498461,
+          "archiveUrl": "https://songramernotebook.com/archives/498461",
+          "evidenceSnippetBn": "প্রায় ছয় একর বিস্তৃত এ দিঘিতে মে মাস থেকে আগস্ট মাস পর্যন্ত নৃশংস হত্যাকাণ্ড সংঘটিত হয়। পাকসেনা ও তাদের দোসর, যাদের স্থানীয় ভাষায় ‘মালদাইয়া’ বা ‘সেকেন্ড বিহারি’ বলা হয়, তারা যৌথভাবে এ গণহত্যা ঘটায়।"
+        },
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "প্রবীর চন্দ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498461,
+          "archiveUrl": "https://songramernotebook.com/archives/498461",
+          "evidenceSnippetBn": "খুনিয়াদিঘি বধ্যভূমিতে শহীদদের সংখ্যা দু-হাজারের কম নয়। স্বাধীনতার পর চার-পাঁচ ট্রাক মাথার খুলি ও হাড়গোড় ঢাকায় নিয়ে যাওয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ এমদাদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484444,
+          "archiveUrl": "https://songramernotebook.com/archives/484444",
+          "evidenceSnippetBn": "মতান্তরে এখানে চার থেকে পাঁচ হাজার লোককে খুন করা হয়েছে। তবে বিভিন্ন জনের সাক্ষাৎকারের ভিত্তিতে এ সংখ্যা দু হাজারের কম হবে না বলে জানা যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ এমদাদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484444,
+          "archiveUrl": "https://songramernotebook.com/archives/484444",
+          "evidenceSnippetBn": "রানিশংকৈল থানা সদর খানসেনাদের দখলে যায় এপ্রিল মাসের ২২ তারিখে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "শত্রু বাহিনী স্থানীয় রাজাকারদের সহায়তায় আশপাশের বিভিন্ন গ্রাম থেকে প্রায় ৩ হাজার মানুষকে ধরে এনে খুনিয়াদিঘী নামক পুকুর পাড়ে হত্যা করে তাঁদের লাশ পুকুরের পানিতে ভাসিয়ে দেয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শীদের মতে, তিন হাজারেরও বেশি বাঙালিকে হত্যা করে খুনিয়াদীঘিতে ফেলে দেওয়া হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৬৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "একদিন পাক বাহিনী ১৮ জন বাঙালিকে এক সঙ্গে গুলি করে লাশ দিঘিতে ফেলে দেয়। এঁদের মধ্যে ১ জন প্রাণে বেঁচে যান।"
+        },
+        {
+          "sourceId": "biswas-muktijuddhe-dinajpur",
+          "entryAuthorBn": null,
+          "page": "৩১-৩২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "১৯৭২ সালে এখানে তৈরি করা হয় একটি স্মৃতিসৌধ।"
+        }
+      ]
+    },
+    "thakurgaon-haripur-camp-killing-field": {
+      "summaryBn": "হরিপুর উপজেলার সাইফুদ্দিন, মহিরউদ্দিন, নুরুল ইসলাম, নজরুল ইসলাম, মজিবর রহমান ও তাঁর ভাই এবং হরিপুর মসজিদের ইমামসহ শতাধিক মানুষকে হরিপুরের পাকিস্তানি সেনাক্যাম্পে ধরে নিয়ে যাওয়া হয়। তাঁদের কেউই আর ফিরে আসেননি। এখানে কোনো স্মৃতিসৌধ নির্মিত হয়নি।",
+      "summaryEn": "Over a hundred people of Haripur upazila — among them Saifuddin, Mohiruddin, Nurul Islam, Nazrul Islam, Mojibur Rahman and his brother, and the imam of the Haripur mosque — were taken to the Pakistani army camp at Haripur. None of them ever returned. No memorial has been built at the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শতাধিক ব্যক্তিকে ধরে নেওয়া হয়, কেউ ফেরেননি",
+        "displayEn": "Over a hundred people taken; none returned",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "about a hundred or more taken, none returned",
+            "note": "Liberation War Museum compilation (post #371172) citing Biswas, Hasan, Muktijuddho Kosh Vol. 2 and Muktijuddhe Dinajpur"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "সাইফুদ্দিন",
+        "মহিরউদ্দিন",
+        "নুরুল ইসলাম",
+        "নজরুল ইসলাম",
+        "মজিবর রহমান"
+      ],
+      "memorialStatus": "No memorial has been built.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "হরিপুর উপজেলার সাইফুদ্দিন, মহিরউদ্দিন, নুরুল ইসলাম, নজরুল ইসলাম, মজিবর রহমান ও তার ভাই এবং হরিপুর মসজিদের ইমামসহ প্রায় শতাধিক ব্যক্তিকে হরিপুর পাকবাহিনীর ক্যাম্পে ধরে আনা হয়। কিন্তু সেখান থেকে কেউ আর ফিরে আসেনি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "হরিপুর উপজেলার সাইফুদ্দিন, মহিরউদ্দিন, নুরুল ইসলাম, নজরুল ইসলাম, মজিবর রহমান ও তার ভাই এবং হরিপুর মসজিদের ইমামসহ প্রায় শতাধিক ব্যক্তিকে হরিপুর পাকবাহিনীর ক্যাম্পে ধরে আনা হয়। কিন্তু সেখান থেকে কেউ আর ফিরে আসেনি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৬৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "হরিপুর উপজেলার সাইফুদ্দিন, মহিরউদ্দিন, নুরুল ইসলাম, নজরুল ইসলাম, মজিবর রহমান ও তার ভাই এবং হরিপুর মসজিদের ইমামসহ প্রায় শতাধিক ব্যক্তিকে হরিপুর পাকবাহিনীর ক্যাম্পে ধরে আনা হয়। কিন্তু সেখান থেকে কেউ আর ফিরে আসেনি।"
+        },
+        {
+          "sourceId": "biswas-muktijuddhe-dinajpur",
+          "entryAuthorBn": null,
+          "page": "৩১-৩২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "হরিপুর উপজেলার সাইফুদ্দিন, মহিরউদ্দিন, নুরুল ইসলাম, নজরুল ইসলাম, মজিবর রহমান ও তার ভাই এবং হরিপুর মসজিদের ইমামসহ প্রায় শতাধিক ব্যক্তিকে হরিপুর পাকবাহিনীর ক্যাম্পে ধরে আনা হয়। কিন্তু সেখান থেকে কেউ আর ফিরে আসেনি।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "হরিপুর ক্যাম্প গণহত্যা\nহরিপুর থানা"
+        }
+      ]
+    },
+    "thakurgaon-farabari-well-mass-grave": {
+      "summaryBn": "ঠাকুরগাঁও শহর থেকে প্রায় ৮ কিলোমিটার উত্তরের ফারাবাড়ি (ফাড়াবাড়ী) হাট এলাকায় শহর ছেড়ে আসা প্রায় ১৫০ জন আশ্রয় নিয়েছিলেন। ১৫ মে (মুক্তিযুদ্ধ কোষে ‘পহেলা জ্যৈষ্ঠ, ১৫ এপ্রিল’) দুপুরে এক লরি পাকিস্তানি সেনা, অবাঙালি বিহারি ও রাজাকাররা এলাকা ঘিরে পুরুষদের ধরে নিয়ে যায় এবং ১৮ জনকে (অন্য সূত্রে ১৯ জন) একটি কুয়ার পাশে হাত বেঁধে গুলি করে হত্যা করে লাশ কুয়ায় ফেলে দেয়। নিহতদের মধ্যে ছিলেন এক মুক্তিযোদ্ধার পিতা শেখ সহর আলী ও তাঁর ভাই বহর আলী। স্বজনরা মাটি দিয়ে কুয়াটি ভরাট করে ভারতে আশ্রয় নেন; আব্দুর রশিদ ডিগ্রী কলেজের পাশের এই গণকবর এখন চারদিক ঘিরে ও কংক্রিটে বাঁধিয়ে চিহ্নিত।",
+      "summaryEn": "About 150 people who had fled Thakurgaon town were sheltering around Farabari Hat, some 8 km north of the town. On 15 May (given in Muktijuddho Kosh as 'Pohela Jyoishtho, 15 April') a lorry of Pakistani soldiers with non-Bengali Bihari collaborators and Razakars surrounded the area, rounded up the men, and shot 18 of them (19 in other sources) with their hands tied beside a well, throwing the bodies into it. Among the dead were Sheikh Sahar Ali, father of a freedom fighter, and his brother Bahar Ali. Relatives filled the well with earth before fleeing to India; the grave beside Abdur Rashid Degree College is now enclosed and marked with concrete.",
+      "date": {
+        "iso": "1971-05-15",
+        "displayBn": "১৫ মে ১৯৭১ (মুক্তিযুদ্ধ কোষে ‘পহেলা জ্যৈষ্ঠ, ১৫ এপ্রিল’)",
+        "displayEn": "15 May 1971 (Muktijuddho Kosh: 'Pohela Jyoishtho, 15 April')"
+      },
+      "casualties": {
+        "min": 18,
+        "max": 19,
+        "displayBn": "১৮ জন (অন্য সূত্রে ১৯ জন)",
+        "displayEn": "18 (19 in other sources)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "18",
+            "note": "Entry by Montosh Kumar Dey"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "18",
+            "note": "Entry by Mohammad Emdadul Haq, quoting a Dainik Purbodesh feature of 17 December 1972"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "19",
+            "note": "Archive entry (post #371174); the Liberation War Museum compilation (post #371172) also gives 19"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "সহর আলী",
+        "মো. বহর আলী",
+        "মো. আকতার হোসেন",
+        "আলতাফ হোসেন",
+        "মোক্তার হোসেন"
+      ],
+      "memorialStatus": "The filled-in well has been enclosed; Sahar Ali's sons marked the spot with concrete. No memorial structure.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মনতোষ কুমার দে",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500879,
+          "archiveUrl": "https://songramernotebook.com/archives/500879",
+          "evidenceSnippetBn": "ফারাবাড়ি গণকবর (ঠাকুরগাঁও সদর) ঠাকুরগাঁও সদর উপজেলার ফারাবাড়ি গ্রামে অবস্থিত। ১৫ই মে ফারাবাড়ি গণহত্যায় নিহত ১৮ জনকে একটি কুয়োর মধ্যে ফেলে দেয়া হলে নিহতদের স্বজনরা পরে সেটি মাটি দিয়ে ভরাট করে দেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ এমদাদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485089,
+          "archiveUrl": "https://songramernotebook.com/archives/485089",
+          "evidenceSnippetBn": "১৮ জনকে একত্রে হাত বেঁধে দাঁড় করাল এক বাড়ির উত্তর-পূর্ব কোণের একটি কুয়ার পাশে। তারপর সবাইকে একত্রে গুলি করে হত্যা করা হলো এবং লাশগুলোকে ফেলে দেয়া হলো কুয়ার মধ্যে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ এমদাদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485089,
+          "archiveUrl": "https://songramernotebook.com/archives/485089",
+          "evidenceSnippetBn": "ফাড়াবাড়ী হাট। ঠাকুরগাঁও শহর থেকে ৮ কিলোমিটার উত্তরে"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371174,
+          "archiveUrl": "https://songramernotebook.com/archives/371174",
+          "evidenceSnippetBn": "সদর উপজেলার ফাড়াবাড়িতে মুক্তিযোদ্ধার পিতা শেখ সহর আলী ও তার ভাই শেখ বহর আলীসহ ১৯ জন সাধারণ গ্রামবাসীকে ধরে এনে হত্যা করে তাঁদের লাশ আব্দুর রশিদ ডিগ্রী কলেজের পাশে একটি কূপে ফেলে দেওয়া হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "সন্তান মুক্তিযোদ্ধা হওয়ায় সদর থানার ফারা বাড়ির শেখ শহর আলী ও তার ভাই শেখ বাহার আলিসহ ১৯ জন নিরীহ গ্রামবাসীকে ১৫ মে পাক বাহিনী তাঁদের ক্যাম্পে ধরে আনে এবং গুলি করে হত্যা করার পর মৃতদেহগুলো একটি গর্তে মাটিচাপা দিয়ে রাখে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "সন্তান মুক্তিযোদ্ধা হওয়ায় সদর থানার ফারা বাড়ির শেখ শহর আলী ও তার ভাই শেখ বাহার আলিসহ ১৯ জন নিরীহ গ্রামবাসীকে ১৫ মে পাক বাহিনী তাঁদের ক্যাম্পে ধরে আনে এবং গুলি করে হত্যা করার পর মৃতদেহগুলো একটি গর্তে মাটিচাপা দিয়ে রাখে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৬৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "সন্তান মুক্তিযোদ্ধা হওয়ায় সদর থানার ফারা বাড়ির শেখ শহর আলী ও তার ভাই শেখ বাহার আলিসহ ১৯ জন নিরীহ গ্রামবাসীকে ১৫ মে পাক বাহিনী তাঁদের ক্যাম্পে ধরে আনে এবং গুলি করে হত্যা করার পর মৃতদেহগুলো একটি গর্তে মাটিচাপা দিয়ে রাখে।"
+        },
+        {
+          "sourceId": "biswas-muktijuddhe-dinajpur",
+          "entryAuthorBn": null,
+          "page": "৩১-৩২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371172,
+          "archiveUrl": "https://songramernotebook.com/archives/371172",
+          "evidenceSnippetBn": "সন্তান মুক্তিযোদ্ধা হওয়ায় সদর থানার ফারা বাড়ির শেখ শহর আলী ও তার ভাই শেখ বাহার আলিসহ ১৯ জন নিরীহ গ্রামবাসীকে ১৫ মে পাক বাহিনী তাঁদের ক্যাম্পে ধরে আনে এবং গুলি করে হত্যা করার পর মৃতদেহগুলো একটি গর্তে মাটিচাপা দিয়ে রাখে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "ফারাবাড়ি কুয়া গণকবর\nসদর থানা"
+        }
+      ]
+    },
+    "thakurgaon-kashipur-jharbari-killing-field": {
+      "summaryBn": "রাণীশংকৈল উপজেলার কাশিপুর ইউনিয়নের ঝাড়বাড়ি নামক স্থানে মার্চ থেকে মে মাসের মধ্যে পাকিস্তানি বাহিনী, রাজাকার ও বিহারিরা উপজেলার বিভিন্ন গ্রাম থেকে স্বাধীনতার পক্ষের লোকজনকে ধরে এনে হত্যা করে। নিহতদের মধ্যে লোকমান দেওয়ানী, নিজামউদ্দিন মণ্ডল, ডা. মো. দবিরউদ্দিন, মো. তফাজুল হক এবং ঢেমরু ও তাঁর ভাই—এই ছয়জনের পরিচয় জানা গেছে। অবসরপ্রাপ্ত হাবিলদার মেজর সিদ্দিকুর রহমান ও প্রাক্তন সুবেদার আব্দুর রহমানসহ কয়েকজন স্থানীয় ব্যক্তি এ হত্যাকাণ্ডে পাকসেনাদের সহযোগিতা করে।",
+      "summaryEn": "Between March and May, the Pakistani army, Razakars and Biharis brought pro-independence people from villages across Ranishankail upazila to Jharbari in Kashipur union and killed them there. Six of the victims have been identified: Lokman Dewani, Nizamuddin Mondal, Dr. Md. Dabiruddin, Md. Tofazul Haq, and Dhemru and his brother. Several local men, including retired Havildar Major Siddiqur Rahman and former Subedar Abdur Rahman, actively assisted the Pakistani troops in the killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মার্চ–মে ১৯৭১",
+        "displayEn": "March–May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক নিরীহ মানুষ (৬ জনের পরিচয় জানা গেছে)",
+        "displayEn": "Many unarmed people (6 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "many; 6 identified",
+            "note": "Entry by Osman Goni"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators",
+        "Siddiqur Rahman (retired Havildar Major)",
+        "Abdur Rahman (former Subedar)"
+      ],
+      "namedMartyrs": [
+        "লোকমান দেওয়ানী",
+        "নিজামউদ্দিন মণ্ডল",
+        "ডা. মো. দবিরউদ্দিন",
+        "মো. তফাজুল হক",
+        "ঢেমরু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "ওসমান গনি",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498149,
+          "archiveUrl": "https://songramernotebook.com/archives/498149",
+          "evidenceSnippetBn": "কাশিপুর বধ্যভূমি (রাণীশংকৈল, ঠাকুরগাঁও) ঠাকুরগাঁও জেলার রানীশংকৈল উপজেলার কাশিপুর ইউনিয়নের ঝাড়বাড়ি নামক স্থানে অবস্থিত। মার্চ থেকে মে মাসের মধ্যে পাকবাহিনী, রাজাকার- ও বিহারিরা এখানে অনেক নিরীহ মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "ওসমান গনি",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498149,
+          "archiveUrl": "https://songramernotebook.com/archives/498149",
+          "evidenceSnippetBn": "এখানে হত্যার শিকার ৬ জনের পরিচয় জানা গেছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "কাশীপুর গণহত্যা\nরাণীশংকৈল"
+        }
+      ]
+    },
+    "thakurgaon-ramnath-hat-mass-grave": {
+      "summaryBn": "৮ আগস্ট পাকিস্তানি বাহিনী রুহিয়া ইউনিয়নের কানিকশালগাঁ গ্রাম থেকে পরস্পরের আত্মীয় ছয়জনকে ধরে রামনাথ হাটে নুরুল ইসলামের বাড়িতে নিয়ে যায়, যেখানে তারা আস্তানা গেড়েছিল। ১০ আগস্ট পর্যন্ত নির্যাতনের পর তাঁদের হাত-পা-চোখ বেঁধে গুলি করে হত্যা করে একসঙ্গে মাটিচাপা দেওয়া হয়। মুক্তিযুদ্ধের সংগঠক ও স্থানীয় এমপিএ ফজলুল করিমের নিকটাত্মীয় হওয়ায় তাঁদের হত্যা করা হয় বলে জানা যায়। ১৯৭২ সালের ২৪ জানুয়ারি লাশ শনাক্ত করে নুরুল ইসলামের বাড়ির সামনে মর্যাদার সঙ্গে পুনরায় সমাহিত করা হয়।",
+      "summaryEn": "On 8 August the Pakistani army seized six related men from Kanikshalgaon village in Ruhia union and took them to the house of Nurul Islam at Ramnath Hat, where the troops had set up a base. After torturing them until 10 August, the soldiers bound their hands, feet and eyes, shot them and buried them together. They were reportedly targeted for being close relatives of Fazlul Karim, a Liberation War organiser and local MPA. On 24 January 1972 the bodies were identified and reburied with honour in front of Nurul Islam's house.",
+      "date": {
+        "iso": "1971-08-10",
+        "displayBn": "৮–১০ আগস্ট ১৯৭১ (১৯৭২ সালের ২৪ জানুয়ারি পুনঃসমাহিত)",
+        "displayEn": "8–10 August 1971 (reburied 24 January 1972)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন (পরস্পরের আত্মীয়)",
+        "displayEn": "6 (all related to one another)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "6",
+            "note": "Entry by Mohammad Emdadul Haq"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Victims reburied on 24 January 1972 in front of Nurul Islam's house at Ramnath Hat.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ এমদাদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485521,
+          "archiveUrl": "https://songramernotebook.com/archives/485521",
+          "evidenceSnippetBn": "৮ আগস্ট রুহিয়া ইউনিয়নের কানিকশালগাঁ গ্রাম থেকে একই সঙ্গে ছয়জনকে পাকবাহিনী ধরে নিয়ে আসে রামনাথ হাটের জনাব নুরুল ইসলামের বাড়িতে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ এমদাদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485521,
+          "archiveUrl": "https://songramernotebook.com/archives/485521",
+          "evidenceSnippetBn": "এই হত্যাকাণ্ডে প্রাণ দিয়েছিলেন মোট ৬ জন"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "রামনাথহাট গণহত্যা\nরুহিয়া সদর থান"
+        }
+      ]
+    },
+    "thakurgaon-gobindanagar-temple-mass-grave": {
+      "summaryBn": "১৫ এপ্রিল ঠাকুরগাঁও শহরের পতনের পর ইপিআর ক্যাম্পকে সদর দপ্তর বানিয়ে পাকিস্তানি সেনারা অবাঙালি বিহারিদের সহায়তায় হত্যাযজ্ঞ চালায়। বিহারিদের দেওয়া তালিকা ধরে ১২ মে তারা স্টেশন রোডের বৃদ্ধ ইয়াসিন আলী ও তাঁর পাঁচ পুত্রকে গোবিন্দনগর মন্দিরের কাছে নিয়ে আসে এবং পাশের বাড়ির পড়া মোহাম্মদ ও তাঁর কিশোর পুত্রকে দিয়ে কবর খোঁড়ায়। ইয়াসিন আলীর চোখের সামনে তাঁর পাঁচ পুত্রকে গুলি করে হত্যা করা হয়; এরপর আব্দুল মজিদ ও আনিসুর রহমান এবং শেষে কবর খোঁড়া পড়া মোহাম্মদ ও মাইনুদ্দিনকেও হত্যা করে একই গর্তে মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "After Thakurgaon town fell on 15 April, Pakistani troops used the EPR camp as their headquarters and, with non-Bengali Bihari collaborators, carried out killings in the town. Acting on a list supplied by Biharis, on 12 May they brought the elderly Yasin Ali of Station Road and his five sons to Gobindanagar temple and forced a neighbour, Pora Mohammad, and his teenage son to dig a grave. Yasin Ali's five sons were shot in front of him; Abdul Majid and Anisur Rahman were then killed, and finally Pora Mohammad and his son Mainuddin, all buried in the same pit.",
+      "date": {
+        "iso": "1971-05-12",
+        "displayBn": "১২ মে ১৯৭১",
+        "displayEn": "12 May 1971"
+      },
+      "casualties": {
+        "min": 9,
+        "max": 9,
+        "displayBn": "৯ জন (ইয়াসিন আলীর ৫ পুত্র, আব্দুল মজিদ, আনিসুর রহমান, পড়া মোহাম্মদ ও তাঁর পুত্র)",
+        "displayEn": "9 (Yasin Ali's five sons, Abdul Majid, Anisur Rahman, Pora Mohammad and his son)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "9 (5 sons + 2 + Pora Mohammad and son)",
+            "note": "Entry by Mohammad Emdadul Haq; count derived from the narrative ('৭ জনকে মারার পর' plus two)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "আব্দুল মজিদ",
+        "আনিসুর রহমান",
+        "পড়া মোহাম্মদ",
+        "মাইনুদ্দিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ এমদাদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484503,
+          "archiveUrl": "https://songramernotebook.com/archives/484503",
+          "evidenceSnippetBn": "অবাঙালি বিহারিদের দেয়া তালিকা অনুসারে খানসেনারা মে মাসের ১২ তারিখে স্টেশন রোডের ৬০ বছরের বৃদ্ধ ইয়াসিন আলীসহ তাঁর ৫ পুত্র ধরে নিয়ে আসে গোবিন্দনগর মন্দিরের কাছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ এমদাদুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484503,
+          "archiveUrl": "https://songramernotebook.com/archives/484503",
+          "evidenceSnippetBn": "৭ জনকে মারার পর তারা পড়া মোহাম্মদ ও মাইনুদ্দিনকেও গুলি করে মেরে ফেলে এবং একই গর্তে মাটি দিয়ে চলে যায়।"
+        }
+      ]
+    },
+    "thakurgaon-tangon-river-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২০ মে রাতে ঠাকুরগাঁও ইপিআর ক্যাম্প থেকে আসা পাকিস্তানি সেনারা শহরের ইসলামনগর মহল্লা ঘেরাও করে; ক্যাপ্টেন আফজাল ও ক্যাপ্টেন হারুন অর রশিদ নির্বাচনে আওয়ামী লীগকে ভোট দেওয়ার কথা জিজ্ঞাসা করে একটি তালিকা পড়ে শোনায় এবং তালিকাভুক্তদের পরদিন ক্যাম্পে হাজির হতে বলে, নইলে গোটা মহল্লা ধ্বংসের হুমকি দেয়। পরদিন হাজিরা দিতে যাওয়া সাতজনকে ২৪ মে ট্রাকে করে টাঙ্গন নদীর পুরোনো সেতুর কাছের বধ্যভূমিতে নিয়ে বালিয়াডাঙ্গী থেকে ধরে আনা অজ্ঞাতপরিচয় আরও আটজনের সঙ্গে গুলি করে হত্যা করে মাটিচাপা দেওয়া হয়। অন্য সূত্রমতে পাকিস্তানি সেনা ও তাদের দোসররা আরও অসংখ্য মানুষকে হত্যা করে টাঙ্গন নদীতে ফেলে দেয়। বধ্যভূমিটি চিহ্নিত করে বাঁধানো হয়েছে। মুক্তিযুদ্ধ জ্ঞানকোষে শহরের নিকটে ঠাকুরগাঁও-বালিয়াডাঙ্গী সড়কের লোহার ব্রিজ সংলগ্ন যে বধ্যভূমির বর্ণনা আছে, যেখানে টাঙ্গন নদীর তীরে গণহত্যার দিন ১৫ জন এবং অন্য দিনগুলোতে আরও প্রায় ৩০ জনকে হত্যা করা হয়, সেটি একই স্থান বলে প্রতীয়মান; স্থানটি এখন দেয়ালে ঘেরা এবং সেখানে শহীদদের নামফলক রয়েছে।",
+      "summaryEn": "On the night of 20 May 1971 Pakistani soldiers from the Thakurgaon EPR camp surrounded the Islamnagar neighbourhood of the town; Captains Afzal and Harun-or-Rashid questioned residents about voting for the Awami League, read out a list of names and ordered those listed to report to the camp the next morning, threatening to kill the whole neighbourhood otherwise. The seven men who reported were taken by truck on 24 May to a killing ground near the old bridge over the Tangon river and shot, together with eight unidentified people brought from Baliadangi, and buried there. Other sources say countless more were killed and thrown into the Tangon river. The site has been marked and enclosed. The Muktijuddho Gyankosh describes a killing ground beside the iron bridge (Lohar Bridge) on the Thakurgaon–Baliadangi road near the town, where 15 people were killed on the day of the Tangon riverbank massacre and about 30 more on other days; it appears to be the same place, now walled and marked with a plaque bearing the martyrs' names.",
+      "date": {
+        "iso": "1971-05-24",
+        "displayBn": "২৪ মে ১৯৭১ (২০ মে রাতে ইসলামনগর ঘেরাও)",
+        "displayEn": "24 May 1971 (Islamnagar raided on the night of 20 May)"
+      },
+      "casualties": {
+        "min": 15,
+        "max": null,
+        "displayBn": "২৪ মে ১৫ জন (ইসলামনগরের ৭ জন ও বালিয়াডাঙ্গীর ৮ জন); আরও অসংখ্য মানুষকে হত্যা করে নদীতে ফেলা হয়; অন্য দিনগুলোতে আরও প্রায় ৩০ জন (জ্ঞানকোষ)",
+        "displayEn": "15 on 24 May (7 from Islamnagar and 8 from Baliadangi); countless others killed and thrown into the river; about 30 more killed here on other days (Gyankosh)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "15 on 24 May; countless others thrown into the Tangon",
+            "note": "Liberation War Museum compilation (post #371131) citing Biswas p. 94, Hasan p. 412, Muktijuddho Kosh Vol. 2 p. 63 and Muktijuddhe Dinajpur pp. 31–32"
+          },
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "15 on 24 May + about 30 on other days",
+            "note": "Entry by Montosh Kumar Dey"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Captain Afzal",
+        "Captain Harun-or-Rashid"
+      ],
+      "namedMartyrs": [
+        "আহম্মেদ হোসেন",
+        "এসএমএ ইসলামুল হক",
+        "মো. মাহাদি ওরফে দবিরউদ্দিন",
+        "সিরাজউদ্দিন আহম্মদ",
+        "ইয়াকুব হোসেন",
+        "মাজহারুল ইসলাম",
+        "মো. নুরুজ্জামান"
+      ],
+      "memorialStatus": "The killing field has been marked and enclosed.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371131,
+          "archiveUrl": "https://songramernotebook.com/archives/371131",
+          "evidenceSnippetBn": "পরে জানা যায়, ২৪ মে তাঁদেরকে ট্রাকে করে নিয়ে যাওয়া হয় টাংগন নদীর পুরোনো সেতুর কাছে এক বধ্যভূমিতে। সেখানে আরও ৮ জনের সঙ্গে গুলি করে হত্যা করা হয় তাঁদের।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371131,
+          "archiveUrl": "https://songramernotebook.com/archives/371131",
+          "evidenceSnippetBn": "পাক সেনারা অসংখ্য মানুষকে হত্যা করে টাঙ্গন নদীতেও ফেলে দেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৬৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371131,
+          "archiveUrl": "https://songramernotebook.com/archives/371131",
+          "evidenceSnippetBn": "এই ৮ জনকে ধরে আনা হয়েছিল বালিয়াডাঙ্গী থেকে। এঁদের পরিচয় জানা যায়নি। নৃশংসতার সাক্ষী এই বধ্যভুমিটি চিহ্নিত করে বাঁধানো হয়েছে।"
+        },
+        {
+          "sourceId": "biswas-muktijuddhe-dinajpur",
+          "entryAuthorBn": null,
+          "page": "৩১-৩২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371131,
+          "archiveUrl": "https://songramernotebook.com/archives/371131",
+          "evidenceSnippetBn": "ইসলামনগর মহলটি ঘেরাও করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "টাঙ্গন ব্রিজ গণহত্যা ও বধ্যভূমি\nসদর থানা"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "মনতোষ কুমার দে",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503354,
+          "archiveUrl": "https://songramernotebook.com/archives/503354",
+          "evidenceSnippetBn": "শহরের নিকটবর্তী ঠাকুরগাঁও-বালিয়াডাঙ্গী সড়কের ওপর একটি লোহার ব্রিজ ছিল। লোহার ব্রিজ সংলগ্ন স্থানটি ছিল নির্জন এবং জঙ্গলাকীর্ণ।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "মনতোষ কুমার দে",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503354,
+          "archiveUrl": "https://songramernotebook.com/archives/503354",
+          "evidenceSnippetBn": "এখানে পাকবাহিনী কেবল ২৪শে মে টাঙ্গন নদের পাড় গণহত্যার দিন ১৫ জন নিরীহ মানুষকে হত্যা করে। অন্যান্য দিন তারা আরো প্রায় ৩০ জনকে এখানে হত্যা করে। চারদিকে পাকা দেয়াল দিয়ে এ বধ্যভূমিটি সংরক্ষণ করা হয়েছে। এখানে শহীদদের নামফলকও রয়েছে।"
+        }
+      ]
+    },
+    "thakurgaon-sugar-mill-mass-grave": {
+      "summaryBn": "১৯৭১ সালে ঠাকুরগাঁও চিনিকল এলাকায় চিনিকলের দুজন কর্মচারী ও কৃষি ব্যাংকের একজন প্রহরীকে হত্যা করে সেখানেই মাটিচাপা দেওয়া হয়। এস এম আব্রাহামের তালিকায় স্থানটি সদর থানার ‘সুগার মিল জোড়া কবর’ নামে উল্লেখিত। কবরটি অবহেলিত অবস্থায় রয়েছে।",
+      "summaryEn": "In 1971 two employees of the Thakurgaon Sugar Mill and a guard of the Krishi Bank were killed in the sugar mill area and buried on the spot. S. M. Abraham's list records the site as the 'Sugar Mill twin grave' in Sadar thana. The grave lies neglected.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 3,
+        "max": 3,
+        "displayBn": "৩ জন (চিনিকলের ২ কর্মচারী ও কৃষি ব্যাংকের ১ প্রহরী)",
+        "displayEn": "3 (two sugar mill employees and one Krishi Bank guard)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3",
+            "note": "Archive entry (post #371157)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Neglected; not preserved.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371157,
+          "archiveUrl": "https://songramernotebook.com/archives/371157",
+          "evidenceSnippetBn": "ঠাকুরগাঁও চিনিকল এলাকায় ঠাকুরগাঁও চিনি কলের ২জন কর্মচারী ও কৃষি ব্যাংকের ১জন গার্ডকে হত্যা করে মাটি চাপা দেয়া হয়। অবহেলায় রয়েছে এই কবর।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "সুগার মিল জোড়া কবর\nসদর থানা"
+        }
+      ]
+    },
+    "thakurgaon-baliadangi-camp-killing-field": {
+      "summaryBn": "১৯৭১ সালে ধুকুরঝারি ও ঝিকরগাছা গ্রামের ২৫ জন মানুষকে বাড়ি থেকে ডেকে নিয়ে বালিয়াডাঙ্গী ক্যাম্পে এক সারিতে দাঁড় করিয়ে গুলি করে হত্যা করা হয়। এ উপজেলার গণকবরগুলো অরক্ষিত অবস্থায় রয়েছে।",
+      "summaryEn": "In 1971, 25 people from Dhukurjhari and Jhikargachha villages were called out of their homes, lined up at the Baliadangi camp and shot dead. The mass graves of this upazila remain unprotected.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 25,
+        "max": 25,
+        "displayBn": "২৫ জন",
+        "displayEn": "25",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "25",
+            "note": "Archive entry (post #371202)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unprotected; not preserved.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371202,
+          "archiveUrl": "https://songramernotebook.com/archives/371202",
+          "evidenceSnippetBn": "ধুকুরঝারি ও ঝিকরগাছা গ্রামের ২৫ জন লোককে বাড়ি থেকে ডেকে এনে বালিয়াডাঙ্গী ক্যাম্পে এক লাইনে দাঁড় করিয়ে গুলি করে হত্যা করা হয়। এই উপজেলার গণকবরগুলো রয়েছে অরক্ষিত।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "বালিয়াডাঙ্গি ক্যাম্প গণহত্যা\nবালিয়াডাঙ্গা থানা"
+        }
+      ]
+    },
+    "thakurgaon-tirnoi-river-killing-field": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলে পাকিস্তানি বাহিনী বালিয়াডাঙ্গী উপজেলার মুক্তিযোদ্ধা সংগঠক আলহাজ্ব দবিরুল ইসলামের পিতা আকবর আলীকে বাড়ি থেকে ধরে নিয়ে গুলি করে হত্যা করে এবং লাশ তিরনই নদীতে ফেলে দেয়।",
+      "summaryEn": "In April 1971 the Pakistani army seized Akbar Ali — father of Alhaj Dabirul Islam, a Liberation War organiser of Baliadangi upazila — from his home, shot him dead and threw his body into the Tirnoi river.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১",
+        "displayEn": "April 1971"
+      },
+      "casualties": {
+        "min": 1,
+        "max": 1,
+        "displayBn": "১ জন (আকবর আলী)",
+        "displayEn": "1 (Akbar Ali)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "1",
+            "note": "Archive entry (post #371176)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আকবর আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371176,
+          "archiveUrl": "https://songramernotebook.com/archives/371176",
+          "evidenceSnippetBn": "একাত্তরের এপ্রিলে বালিয়াডাঙ্গী উপজেলার মুক্তিযোদ্ধা সংগঠক আলহাজ্ব দবিরুল ইসলামের (বর্তমান এমপি) পিতা আকবর আলীকে বাড়ি থেকে ধরে এনে গুলি করে হত্যা করে লাশ তিরনই নদীতে ফেলে দেয় পাকবাহিনী।"
+        }
+      ]
+    },
+    "thakurgaon-tetultala-sugarcane-farm-killing-field": {
+      "summaryBn": "পীরগঞ্জ উপজেলার আওয়ামী লীগ নেতা ডা. সুজাউদ্দিন, অধ্যাপক গোলাম মোস্তফা, আতাউর রহমান, আবদুল জব্বার ও মোজাফফর আলীসহ সাতজন রাজনৈতিক নেতাকে ধরে নিয়ে পীরগঞ্জ-ঠাকুরগাঁও পাকা সড়কের পাশে তেতুলতলা আখফার্মে নির্মমভাবে হত্যা করা হয়। এখানে কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি। শহীদ অধ্যাপক গোলাম মোস্তফার স্মরণে বুদ্ধিজীবী স্মারক ডাকটিকিট প্রকাশিত হলেও পীরগঞ্জে তাঁর সমাধিস্থান সংরক্ষণে কোনো সরকারি উদ্যোগ নেই; পরিবার ইট দিয়ে স্থানটি চিহ্নিত করে রেখেছে।",
+      "summaryEn": "Seven political leaders of Pirganj upazila, including Awami League leader Dr. Sujauddin, Professor Golam Mostafa, Ataur Rahman, Abdul Jabbar and Mozaffar Ali, were seized and brutally killed at the Tetultala sugarcane farm beside the Pirganj–Thakurgaon road. No memorial has been built there. Although a commemorative stamp for martyred intellectuals honours Professor Golam Mostafa, there has been no official effort to preserve his grave in Pirganj; his family has marked it with bricks.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন রাজনৈতিক নেতা",
+        "displayEn": "7 political leaders",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7",
+            "note": "Archive entry (post #371171)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "ডা. সুজাউদ্দিন",
+        "অধ্যাপক গোলাম মোস্তফা",
+        "আতাউর রহমান",
+        "আবদুল জব্বার",
+        "মোজাফফর আলী"
+      ],
+      "memorialStatus": "No memorial at the farm; Prof. Golam Mostafa's grave in Pirganj is marked with bricks by his family, with no official preservation.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371171,
+          "archiveUrl": "https://songramernotebook.com/archives/371171",
+          "evidenceSnippetBn": "পীরগঞ্জ উপজেলার আওয়ামী লীগ নেতা ডা. সুজাউদ্দিন, অধ্যাপক গোলাম মোস্তফা, আতাউর রহমান, আবদুল জব্বার ও মোজাফফর আলীসহ ৭জন রাজনৈতিক নেতাকে ধরে এনে পীরগঞ্জ-ঠাকুরগাও পাকা সড়কের পাশে তেতুলতলা নামক আখফার্মে নিষ্ঠুরভাবে হত্যা করা হয়। কিন্তু এখানে কোন স্মৃতিস্তম্ভ তৈরি করা হয়নি।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371169,
+          "archiveUrl": "https://songramernotebook.com/archives/371169",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধে শহীদদের মধ্যে পীরগঞ্জের অধ্যাপক গোলাম মোস্তফার স্মরনে বাংলাদেশ ডাকবিভাগ বুদ্ধিজীবী স্মারক ডাকটিকিট প্রকাশ করলেও তার সমাধিস্থান সংরক্ষনে কোন সরাক্রি উদ্যোগ নেওয়া হয়নি। পারিবারিকভাবে ইট দিয়ে সেখানে সমাধিস্থান চিহ্নিত করে রাখা হয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "তেঁতুলতলা ফার্ম গণহত্যা\nপীরগঞ্জ থানা"
+        }
+      ]
+    },
+    "thakurgaon-deshiapara-killing-field": {
+      "summaryBn": "১৯৭১ সালে ভোমরাদহ ইউনিয়নের দেশিয়াপাড়া এলাকায় স্থানীয় শতাধিক নারী, পুরুষ ও শিশুকে ধরে এনে গণহত্যা চালানো হয় এবং পরে সবার লাশ একটি গর্তে মাটিচাপা দেওয়া হয়। এস এম আব্রাহামের তালিকায় এটি পীরগঞ্জ থানার ‘দেশিয়া পাড়া গণহত্যা’ নামে উল্লেখিত। স্থানটিতে কোনো স্মৃতিসৌধ নেই এবং এটি সংরক্ষণও করা হচ্ছে না।",
+      "summaryEn": "In 1971 more than a hundred local men, women and children were rounded up and massacred at Deshiapara in Bhomradaha union, and their bodies were buried together in a single pit. S. M. Abraham's list records it as the 'Deshia Para massacre' of Pirganj thana. There is no memorial and the site is not being preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শতাধিক নারী, পুরুষ ও শিশু",
+        "displayEn": "More than a hundred men, women and children",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "over a hundred",
+            "note": "Archive entry (post #371173)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; the site is not preserved.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371173,
+          "archiveUrl": "https://songramernotebook.com/archives/371173",
+          "evidenceSnippetBn": "ভোমরাদহ ইউনিয়নের দেশিয়াপাড়া এলাকায় স্থানীয় শতাধিক নারি-পুরুষ ও শিশুদের ধরে এনে গণহত্যা চালানো হয়। পরে তাঁদের লাশ একই গর্তে মাটি চাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488380,
+          "archiveUrl": "https://songramernotebook.com/archives/488380",
+          "evidenceSnippetBn": "দেশিয়া পাড়া গণহত্যা\nপীরগঞ্জ থানা"
+        }
+      ]
+    },
+    "thakurgaon-jagtha-killing-field": {
+      "summaryBn": "পীরগঞ্জ শহরের প্রায় ২ কিলোমিটার পশ্চিমে জগথা গ্রামে রয়েছে পীরগঞ্জের বড় একটি গণকবর। রাজাকারদের সহায়তায় পাকিস্তানি বাহিনী বিভিন্ন সময়ে উপজেলার মানুষকে ক্যাম্পে ধরে এনে হত্যা করে জগথা রাইস মিল ও সরকারি কলেজের পাশে মাটিচাপা দেয়। গ্রামের প্রবীণ দরিমান আলীর ভাষ্যমতে জগথা গ্রামে প্রায় ২০০ জনকে গুলি করে হত্যা করা হয়, যাঁদের মধ্যে এক মায়ের চার সন্তানসহ একই পরিবারের আটজন ছিলেন; আরেকটি বিবরণে রাইস মিল ও কলেজ এলাকায় প্রায় ৩,০০০ মানুষকে হত্যার কথা বলা হয়েছে। গণকবরটি এখনো চিহ্নিত বা সংরক্ষিত হয়নি।",
+      "summaryEn": "Jagtha village, about 2 km west of Pirganj town, holds one of Pirganj's largest mass graves. With the help of Razakars the Pakistani army repeatedly brought people of the upazila to its camp, killed them and buried them beside the Jagtha rice mill and the Government College. According to village elder Doriman Ali about 200 people were shot dead at Jagtha, including eight members of one family among them four brothers; another account puts the number killed and buried at the rice mill and college at about 3,000. The mass grave has still not been marked or preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিভিন্ন সময়ে)",
+        "displayEn": "1971 (at various times)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "জগথা গ্রামে প্রায় ২০০ জন (প্রত্যক্ষদর্শীর ভাষ্য); রাইস মিল ও কলেজ এলাকায় প্রায় ৩,০০০ জন বলে অন্য বিবরণ",
+        "displayEn": "About 200 at Jagtha village (local elder's account); another account gives about 3,000 at the rice mill and college",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "about 3,000",
+            "note": "Archive entry (post #371175): rice mill and Government College mass grave, people from across Pirganj upazila"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "about 200",
+            "note": "Archive entry (post #371170): Jagtha village, per elder Doriman Ali"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "জামালউদ্দিন আহমেদ",
+        "লতিফর রহমান",
+        "হাসান আলি",
+        "আজিজুর রহমান"
+      ],
+      "memorialStatus": "Neglected; never marked or excavated, and the location is fading from memory.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371175,
+          "archiveUrl": "https://songramernotebook.com/archives/371175",
+          "evidenceSnippetBn": "বিভিন্ন সময়ে পীরগঞ্জ উপজেলার প্রায় ৩ হাজার মানুষকে স্থানীয় রাজাকারদের সহায়তায় ক্যাম্পে ধরে এনে তাঁদের হত্যা করে জগথা রাইস মিল ও সরকারি কলেজের পাশে মাটি চাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371170,
+          "archiveUrl": "https://songramernotebook.com/archives/371170",
+          "evidenceSnippetBn": "পীরগঞ্জে শহরের ২ কিলোমিটার পশ্চিমে জগথা গ্রামে রয়েছে একটি গণকবর। গ্রামের বৃদ্ধ দরিমান আলি জানান, মুক্তিযুদ্ধের সময় রাজাকারের সহযোগিতায় পাকবাহিনী বাঙালিদের ধরে এনে এখানে গুলি করে মারে। সেসময় এখানে প্রায় ২শ মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371170,
+          "archiveUrl": "https://songramernotebook.com/archives/371170",
+          "evidenceSnippetBn": "১৯৭১ সালে এক মায়ের ৪ সন্তান জামালউদ্দিন আহমেদ, লতিফর রহমান, হাসান আলি ও আজিজুর রহমানকে এখানে হত্যা করা হয়।"
         }
       ]
     }

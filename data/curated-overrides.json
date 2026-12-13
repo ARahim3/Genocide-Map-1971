@@ -878,6 +878,48 @@
       "precision": "upazila",
       "source": "hdx-adm3-centroid",
       "label": "Sheri bridge over the Mrigi is not mapped (automated match was a point on the river line); kept at the Sherpur Sadar HQ"
+    },
+    "sunamganj-madhabpur-shikha-satero-mass-grave": {
+      "lat": 25.03374,
+      "lng": 91.66183,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Madhabpur (Lalpur), Kalaruka union is not mapped (automated match was Gobindaganj Bazar at the far end of the Chhatak–Gobindaganj road); kept at the Chhatak HQ"
+    },
+    "tangail-water-tank-killing-field": {
+      "lat": 24.248012,
+      "lng": 89.911682,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "Water tank (OSM water tower) behind the D-Quarters, district headquarters area, Tangail town"
+    },
+    "sylhet-goalabazar-killing-field": {
+      "lat": 24.701895,
+      "lng": 91.732688,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Goalabazar, now in Osmaninagar upazila (Balaganj thana in 1971); pin at Goalabazar Government Primary School, the haor east of the bazar is not mapped"
+    },
+    "sylhet-sadipur-killing-field": {
+      "lat": 24.643219,
+      "lng": 91.6874,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Sadipur village, now in Osmaninagar upazila (Balaganj thana in 1971); the ferry ghat itself is not mapped"
+    },
+    "sylhet-surikona-massacre": {
+      "lat": 24.6309,
+      "lng": 91.68482,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Surikona (Sadipur union) is not mapped; OSM places Sadipur in Osmaninagar (Balaganj thana in 1971), so kept at the Osmaninagar HQ"
+    },
+    "sylhet-meteorological-office-massacre": {
+      "lat": 24.90594,
+      "lng": 91.88062,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Shahi Eidgah area, Sylhet city (pin at the Shahi Eidgah; the meteorological office is not mapped)"
     }
   }
 }

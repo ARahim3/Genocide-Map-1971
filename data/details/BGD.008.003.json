@@ -1,0 +1,428 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.008.003",
+    "district": "Sunamganj",
+    "districtBn": "সুনামগঞ্জ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "sunamganj-dolura-mass-grave": {
+      "summaryBn": "মেঘালয় সীমান্তঘেঁষা গারো-অধ্যুষিত ডলুরা গ্রামে মুক্তিযুদ্ধে শহীদ ৪৮ জনের গণকবর রয়েছে। আনসার সদস্য আবুল কালাম ওরফে মধু মিয়া সীমান্তের খাস জমিতে শহীদদের মর্যাদার সঙ্গে দাফনের উদ্যোগ নেন; ১৮ জুলাই বালাট সাব-সেক্টরের যুদ্ধে শহীদ মন্তাজ মিয়াকে দিয়ে এর সূচনা, পরে মুজিবনগর সরকার অনুমোদিত ৯ সদস্যের কমিটি দাফন ও আহতদের চিকিৎসার দায়িত্ব নেয়। মধু মিয়ার ডায়রি অনুযায়ী এখানে ৪২ জন মুসলমান ও ৬ জন হিন্দু শহীদকে সমাহিত বা দাহ করা হয়। মুক্তিযুদ্ধ কোষের বিবরণে নলুয়া-কৃষ্ণতলা এলাকায় ১৭ জুলাইয়ের সংঘর্ষের পর পাকবাহিনী বহু বেসামরিক মানুষকে হত্যা, গ্রামে অগ্নিসংযোগ, লুটপাট ও নারী নির্যাতন চালায় বলেও উল্লেখ আছে।",
+      "summaryEn": "Dolura, a Garo-inhabited village on the Meghalaya border, holds the graves of 48 people killed in the Liberation War. Ansar member Abul Kalam alias Madhu Mia began burying martyrs with dignity on government land at the border, starting with Montaj Mia, killed on 18 July in a battle in the Balat sub-sector; a nine-member committee approved by the Mujibnagar government later handled burials and care of the wounded. According to Madhu Mia's diary, 42 Muslim and 6 Hindu martyrs were buried or cremated here. The Muktijuddho Kosh account adds that after a clash near Noluya and Krishnatala on 17 July the Pakistan Army killed many civilians, burned villages and committed looting and violence against women in the area.",
+      "date": {
+        "iso": "1971-07",
+        "displayBn": "জুলাই ১৯৭১ থেকে (প্রথম সমাধি ১৮ জুলাই; মুক্তিযুদ্ধ কোষে নলুয়ার সংঘর্ষ ১৭ জুলাই)",
+        "displayEn": "From July 1971 (first burial 18 July; Muktijuddho Kosh dates the Noluya clash to 17 July)"
+      },
+      "casualties": {
+        "min": 48,
+        "max": 48,
+        "displayBn": "৪৮ জন শহীদের সমাধি (৪২ জন মুসলমান, ৬ জন হিন্দু)",
+        "displayEn": "48 martyrs buried or cremated (42 Muslim, 6 Hindu)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "48",
+            "note": "42 Muslim and 6 Hindu martyrs, per Madhu Mia's diary; buried martyrs came from Sunamganj and other districts"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "48",
+            "note": "48 graves marked with individual pillars (account of freedom fighter Abdul Majid)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "unspecified",
+            "note": "Bodies of freedom fighters killed in operations in the area that could be recovered were buried at Dolura; six named killed in the 17 July clash"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মো. মন্তাজ মিয়া",
+        "সালাউদ্দিন",
+        "মো. রহিম বখত",
+        "মো. জবান আলী",
+        "মো. তাহের আলী",
+        "মো. আবদুল হক",
+        "মো. মজিবুর রহমান",
+        "মো. নূরুল ইসলাম",
+        "মো. আবদুল করিম",
+        "মো. সুরুজ মিয়া",
+        "মো. ওয়াজেদ আলী",
+        "মো. সাজু মিয়া",
+        "যোগেন্দ্র দাস",
+        "শ্রীকান্ত বাবু",
+        "হরলাল দাস"
+      ],
+      "memorialStatus": "Preserved: a boundary wall (82 × 81 ft) and a memorial with the martyrs' names engraved in marble were built through the administration in 1979 (Gyankosh); another account dates the memorial to 1973. Graves are marked with individual pillars.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499444,
+          "archiveUrl": "https://songramernotebook.com/archives/499444",
+          "evidenceSnippetBn": "ডলুরা গণকবর (সুনামগঞ্জ সদর) সুনামগঞ্জ জেলার মেঘালয় সীমান্তবর্তী গারো অধ্যুষিত একটি গ্রামে অবস্থিত। এখানে স্বাধীনতা যুদ্ধে শহীদ ৪৮ জন মুক্তিযোদ্ধার গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "তাজুল মোহাম্মদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484645,
+          "archiveUrl": "https://songramernotebook.com/archives/484645",
+          "evidenceSnippetBn": "এই অঞ্চলে বিভিন্ন অপারেশনে প্রাণ হারিয়েছেন অসংখ্য মুক্তিযোদ্ধা। তাঁদের যত জনের লাশ সংগ্রহ করা সম্ভব হয়েছিল সেগুলো ডলুরায় সমাহিত করা হয়েছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372467,
+          "archiveUrl": "https://songramernotebook.com/archives/372467",
+          "evidenceSnippetBn": "রণাঙ্গনে সম্মুখ যুদ্ধে যারা শহীদ হয়েছিলেন, তাঁদের সমাহিত করা হয়েছিল সীমান্তবর্তী ডলুরা এলাকায়। ডলুরা শহীদ সমাধীসৌধ আলাদা আলাদা পিলার বসিয়ে চিহ্নিত করে রাখা হয়েছে ৪৮ জন বীর শহিদের কবর।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489054,
+          "archiveUrl": "https://songramernotebook.com/archives/489054",
+          "evidenceSnippetBn": "ডলুয়া,\nইউনিয়ন: বঙ্গারচর,\nথানা: সদর ।\n৫৩৫৯৯৮, এমএস ৭৮ ৩/১২\n \nএখানে বেরিগাঁও, ঝরঝরিয়া, ভাদেরটেক, নলুয়া যুদ্ধে শহীদদের দাফন করা হয় ।"
+        }
+      ]
+    },
+    "sunamganj-pti-killing-field": {
+      "summaryBn": "সুনামগঞ্জ শহরের পিটিআই ক্যাম্পাস ছিল শহরের একমাত্র বধ্যভূমি এবং পাকবাহিনীর প্রধান ঘাঁটি, যেখান থেকে জেলার বিভিন্ন উপজেলায় তাদের অভিযান নিয়ন্ত্রিত হতো। স্থানীয় দালালদের সহায়তায় শহরের নানা স্থান থেকে মুক্তিযুদ্ধের সমর্থক ও নিরীহ মানুষকে ধরে এনে এখানে নির্যাতন ও হত্যা করা হতো; কিছু লাশ ড্রামে ভরে পিটিআই খালে ফেলে দেওয়া হতো বলে জানা যায়। যুদ্ধের পর এখানে বহু কঙ্কাল এবং নারীদের কাপড় ও চুল পাওয়া যায়। নিহতের সংখ্যা জানা যায়নি।",
+      "summaryEn": "The PTI (Primary Training Institute) campus in Sunamganj town was the town's only killing field and the Pakistan Army's main base, from which its operations across the district's upazilas were directed. With help from local collaborators, supporters of the liberation struggle and ordinary civilians were brought here from around the town, tortured and killed; some bodies were reportedly sealed in drums and thrown into the PTI canal. After the war many skeletons and women's clothing and hair were found. The number killed is not known.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকাল জুড়ে)",
+        "displayEn": "1971 (throughout the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; যুদ্ধের পর অসংখ্য নরকঙ্কাল পাওয়া যায়",
+        "displayEn": "Unknown; numerous skeletons found after the war",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial plaque was built at the killing field by the district administration in 1992.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মঞ্জুমা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485863,
+          "archiveUrl": "https://songramernotebook.com/archives/485863",
+          "evidenceSnippetBn": "সুনামগঞ্জ জেলার পিটিআই ক্যাম্পাস শহরের একমাত্র বধ্যভূমি। এখানে পাকিস্তানি সেনাবাহিনী শহরের বিভিন্ন স্থান থেকে মুক্তিযুদ্ধের পক্ষের এবং সাধারণ নিরীহ মানুষকে ধরে এনে হত্যা করে সেই সঙ্গে ক্যাম্পাসকে পাকবাহিনী নির্যাতন কেন্দ্র হিসেবেও ব্যবহার করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372472,
+          "archiveUrl": "https://songramernotebook.com/archives/372472",
+          "evidenceSnippetBn": "নিরীহ বাঙালিদের হত্যা করে ড্রামের মধ্যে ঢুকিয়ে পিটিআই খালে ফেলে দিতো তারা। তবে কত জনকে এখানে হত্যা করা হয়েছে তার হিসেব পাওয়া যায়নি। পাক হানাদাররা পিটিআই ছেড়ে যাওয়ার সেখানে অনেক মানুষের কঙ্কাল ও হাড়গোড় পাওয়া যায়। ১৯৯২ সালে জেলা প্রশাসন বধ্যভূমিটিতে স্মৃতিফলক নির্মাণ করে।"
+        }
+      ]
+    },
+    "sunamganj-raniganj-massacre": {
+      "summaryBn": "জগন্নাথপুর থানা সদর থেকে প্রায় পাঁচ মাইল দূরের রানিগঞ্জ বাজারে ১৯৭১ সালের ১ সেপ্টেম্বর বেলা এগারোটায় পাকবাহিনী এসে বাজারটি ঘেরাও করে। বাজারে উপস্থিত দুইশ'র বেশি মানুষকে বেঁধে সারিবদ্ধ করে রাইফেলে গুলি চালানো হয়। শহীদদের মধ্যে তছর উদ্দিন, সোনাহর আলী, আলতা মিয়াসহ কয়েকজনের নাম জানা যায়।",
+      "summaryEn": "At about 11 a.m. on 1 September 1971 the Pakistan Army arrived at Raniganj Bazar, about five miles from the Jagannathpur thana headquarters, and surrounded the market. More than two hundred people in the bazar were tied up, lined up and fired upon with rifles. Some of those killed are named, including Tachhar Uddin, Sonahar Ali and Alta Mia.",
+      "date": {
+        "iso": "1971-09-01",
+        "displayBn": "১ সেপ্টেম্বর ১৯৭১",
+        "displayEn": "1 September 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "দুইশ'র বেশি মানুষকে লাইনে দাঁড় করিয়ে গুলি করা হয় (নিহতের সঠিক সংখ্যা উল্লেখ নেই)",
+        "displayEn": "More than 200 people were lined up and shot (exact death toll not stated)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "তছর উদ্দিন",
+        "সোনাহর আলী",
+        "আলতা মিয়া",
+        "মদরিছ উল্লা",
+        "ধন মিয়া",
+        "মিছির আলী",
+        "আব্দুল হেকিম",
+        "আপিল মাহমুদ",
+        "আছাল মিয়া",
+        "ছয়েব উদ্দিন",
+        "আতাউর রহমান",
+        "বোরহান উদ্দিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372464,
+          "archiveUrl": "https://songramernotebook.com/archives/372464",
+          "evidenceSnippetBn": "একাত্তরের ১ সেপ্টেম্বর এগারোটায় পাকহানাদার বাহিনীর আগমন ঘটে রানিগঞ্জ বাজারে। পাকসেনারা এই বাজার ঘিরে ফেলে এবং বাজারের দুইশ’র বেশি লোককে বেঁধে এক লাইনে দাঁড় করায়। তারপর গর্জে ওঠে পাকসেনাদের হাতের রাইফেলগুলো, মুহূর্তেই সব স্তব্ধ হয়ে যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372464,
+          "archiveUrl": "https://songramernotebook.com/archives/372464",
+          "evidenceSnippetBn": "একাত্তরের ১ সেপ্টেম্বর এগারোটায় পাকহানাদার বাহিনীর আগমন ঘটে রানিগঞ্জ বাজারে। পাকসেনারা এই বাজার ঘিরে ফেলে এবং বাজারের দুইশ’র বেশি লোককে বেঁধে এক লাইনে দাঁড় করায়। তারপর গর্জে ওঠে পাকসেনাদের হাতের রাইফেলগুলো, মুহূর্তেই সব স্তব্ধ হয়ে যায়।"
+        },
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১০৮-১১১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372464,
+          "archiveUrl": "https://songramernotebook.com/archives/372464",
+          "evidenceSnippetBn": "একাত্তরের ১ সেপ্টেম্বর এগারোটায় পাকহানাদার বাহিনীর আগমন ঘটে রানিগঞ্জ বাজারে। পাকসেনারা এই বাজার ঘিরে ফেলে এবং বাজারের দুইশ’র বেশি লোককে বেঁধে এক লাইনে দাঁড় করায়। তারপর গর্জে ওঠে পাকসেনাদের হাতের রাইফেলগুলো, মুহূর্তেই সব স্তব্ধ হয়ে যায়।"
+        }
+      ]
+    },
+    "sunamganj-sreeramsi-massacre": {
+      "summaryBn": "১৯৭১ সালের ৩১ আগস্ট সকালে পাকবাহিনী ৭-৮টি নৌকায় স্থানীয় রাজাকারদের নিয়ে জগন্নাথপুর উপজেলার শ্রীরামসি গ্রামে আসে এবং শান্তি কমিটির সভার কথা বলে গ্রামবাসীদের শ্রীরামসি হাইস্কুল মাঠে জড়ো করে। সেখানে ছোট ছোট দলে হাত-পা বেঁধে সারিবদ্ধভাবে গুলি করে হত্যা করা হয়; নিহতদের মধ্যে ছিলেন বিদ্যালয়ের প্রধান শিক্ষক, তহসিলদার, পোস্টমাস্টার, ছাত্র ও সাধারণ গ্রামবাসী। এরপর গ্রামের প্রায় ২৫০টি ঘর পুড়িয়ে দেওয়া হয়; ৪-৫ দিন পর ফিরে আসা গ্রামবাসীরা লাশগুলো একটি গর্তে মাটিচাপা দেন। স্থানীয় বিবরণ অনুযায়ী সেদিন ১২৬ জন নিহত হন।",
+      "summaryEn": "On the morning of 31 August 1971 the Pakistan Army came by seven or eight boats with local Razakars to Sreeramsi village in Jagannathpur upazila and, on the pretext of a Peace Committee meeting, assembled the villagers on the Sreeramsi High School field. There they were tied in small groups, lined up and shot; the dead included the school's headmaster, a tahsildar, the postmaster, students and ordinary villagers. About 250 houses in the village were then set on fire; villagers who returned four or five days later buried the bodies in a single pit. According to the local account, 126 people were killed that day.",
+      "date": {
+        "iso": "1971-08-31",
+        "displayBn": "৩১ আগস্ট ১৯৭১",
+        "displayEn": "31 August 1971"
+      },
+      "casualties": {
+        "min": 126,
+        "max": 126,
+        "displayBn": "১২৬ জন (স্থানীয় সংগ্রাহকের বিবরণ)",
+        "displayEn": "126 (local collector's account)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "126",
+            "note": "Account collected by Jagannathpur journalist Ali Ahmad; the compiled book sources in the same post give no figure"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "শহীদ উদ্দিন আহমদ",
+        "মাওলানা আ. হাই",
+        "সতেন্দ্র নারায়ণ চক্রবর্তী",
+        "এহিয়া চৌধুরী",
+        "সৈয়দ আসরাফ হোসেন",
+        "আ. বারী",
+        "ফিরোজ মিয়া",
+        "এখলাছুর রহমান",
+        "সামসু মিয়া",
+        "আব্দুল জলিল",
+        "আলা মিয়া",
+        "ওয়ারিস মিয়া",
+        "ছুয়াব মিয়া",
+        "আব্দুল লতিফ",
+        "রইছ উল্যা"
+      ],
+      "memorialStatus": "A memorial was built by the government in 1973; the day is observed locally as a regional day of mourning.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372471,
+          "archiveUrl": "https://songramernotebook.com/archives/372471",
+          "evidenceSnippetBn": "এরপর পাকসেনারা ১০/১২ জন করে বিদ্যালয়ের মাঠে ডেকে নিয়ে হাত-পা বেঁধে লাইন ধরিয়ে নির্বিচারে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372471,
+          "archiveUrl": "https://songramernotebook.com/archives/372471",
+          "evidenceSnippetBn": "সেদিন হানাদার বাহিনী নির্মমভাবে ১২৬ জনকে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৪-১২৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372471,
+          "archiveUrl": "https://songramernotebook.com/archives/372471",
+          "evidenceSnippetBn": "এই মাঠে তাঁদের সবাইকে বেঁধে সারিবদ্ধভাবে দাঁড় করিয়ে ব্রাশফায়ার করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪৩২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372471,
+          "archiveUrl": "https://songramernotebook.com/archives/372471",
+          "evidenceSnippetBn": "এই মাঠে তাঁদের সবাইকে বেঁধে সারিবদ্ধভাবে দাঁড় করিয়ে ব্রাশফায়ার করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৪৮-১৫০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372471,
+          "archiveUrl": "https://songramernotebook.com/archives/372471",
+          "evidenceSnippetBn": "এই মাঠে তাঁদের সবাইকে বেঁধে সারিবদ্ধভাবে দাঁড় করিয়ে ব্রাশফায়ার করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১০৫-১০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372471,
+          "archiveUrl": "https://songramernotebook.com/archives/372471",
+          "evidenceSnippetBn": "এই মাঠে তাঁদের সবাইকে বেঁধে সারিবদ্ধভাবে দাঁড় করিয়ে ব্রাশফায়ার করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "sunamganj-madhabpur-shikha-satero-mass-grave": {
+      "summaryBn": "ছাতক থানার কালারুকা ইউনিয়নের মাধবপুরে এই গণকবর। জেলার গণকবর তালিকা ও মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্য অনুযায়ী ১৯৭১ সালের ২৬ মে বেতুরা গ্রামের পাশ দিয়ে মুক্তিযুদ্ধে যোগ দিতে সীমান্তের দিকে যাওয়া ১৮ জন যুবককে ধরে পাকবাহিনীর হাতে তুলে দেওয়া হয়; তাঁদের ১৭ জনকে গুলি করে হত্যা করে মাটিচাপা দেওয়া হয়। স্থানীয় এক সাংবাদিকের বিবরণে আগস্টের মাঝামাঝি ছাতক-গোবিন্দগঞ্জ সড়কের মাধবপুরের লালপুরে রাজাকারদের সহায়তায় ১৭ যুবককে জীবন্ত কবর দেওয়ার কথা বলা হয়েছে। ১৯৭২ সালের ১২ মার্চ জেনারেল এমএজি ওসমানী গণকবরটি খনন করিয়ে দেহাবশেষ পুনরায় সমাহিত করান এবং 'শিখা সতের' স্মৃতিফলকের ভিত্তিপ্রস্তর স্থাপন করেন।",
+      "summaryEn": "This mass grave lies at Madhabpur in Kalaruka union, Chhatak thana. According to the district mass-grave list and information compiled by the Liberation War Museum, on 26 May 1971 eighteen young men passing Betura village on their way to the border to join the liberation war were handed over to the Pakistan Army; seventeen of them were shot and buried. A local journalist's account instead describes seventeen young men being buried alive at Lalpur, Madhabpur, on the Chhatak–Gobindaganj road in mid-August, with the help of Razakars. On 12 March 1972 General M. A. G. Osmani had the grave exhumed, reburied the remains and laid the foundation stone of the 'Shikha Satero' memorial.",
+      "date": {
+        "iso": "1971-05-26",
+        "displayBn": "২৬ মে ১৯৭১ (একটি স্থানীয় বিবরণে আগস্টের মাঝামাঝি)",
+        "displayEn": "26 May 1971 (one local account says mid-August)"
+      },
+      "casualties": {
+        "min": 17,
+        "max": 17,
+        "displayBn": "১৭ জন যুবক",
+        "displayEn": "17 young men",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "17",
+            "note": "District mass-grave list: 17 of 18 youths shot on 26 May; local journalist's account: 17 buried alive in mid-August"
+          },
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "17",
+            "note": "17 of 18 youths shot and buried on 26 May (compiled by the Liberation War Museum with Biswas)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators",
+        "Fakir Chairman of Betura (named in source)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial plaque known as 'Shikha Satero' (Satero Shikha) commemorates the 17; its foundation stone was laid by M. A. G. Osmani after the grave was exhumed on 12 March 1972.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 489054,
+          "archiveUrl": "https://songramernotebook.com/archives/489054",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৬ মে ছাতক থানার বেতুরা গ্রামের পাশ দিয়ে ১৮জন যুবক মুক্তিযুদ্ধে যোগদানের জন্য যাওয়ার সময় পাকিস্তানিরা তাঁদের ধরে ফেলে এবং ১৭জনকে গুলি করে হত্যা করে । এখানে শহীদদের স্মরণে একটি স্মৃতিফলক নির্মিত হয়েছে। এটি শহীদ ১৭জনের স্মৃতিস্বরূপ ‘সতের শিখা’  নামে পরিচিত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372466,
+          "archiveUrl": "https://songramernotebook.com/archives/372466",
+          "evidenceSnippetBn": "স্থানীয় রাজাকারদের সহায়তায় মুক্তিযুদ্ধ চলাকালীন অগাস্টের মাঝামাঝি ছাতক-গোবিন্দগঞ্জ সড়কের মাধবপুরের লালপুরে ১৭ যুবককে জীবন্ত কবর দেয় পাকবাহিনী। জীবন্ত কবর দেওয়া এই ১৭ মুক্তিযোদ্ধার পরিচয় পাওয়া যায়নি। ১৯৭২ সালের ১২ মার্চ মুক্তিযুদ্ধের সর্বাধিনায়ক এমএজি ওসমানী এ গণকবর খনন করিয়ে মাথার খুলি ও হাড়গোড় উদ্ধার করেন। পরে আবার খুলিগুলো পুনারায় সমাহিত করান এবং সরকারি সহায়তায় স্মৃতিফলক শিখাসতের এর ভিত্তি প্রস্তর স্থাপন করেন তিনি।"
+        },
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১০১-১০৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372474,
+          "archiveUrl": "https://songramernotebook.com/archives/372474",
+          "evidenceSnippetBn": "এছাড়া ২৬ মে ছাতকের বেতুরা গ্রামের পাশ দিয়ে সীমান্তে মুক্তিযুদ্ধে গমনরত ১৮ জন যুবককে বেতুরার ফকির চেয়ারম্যান পাক হায়েনাদের হাতে তুলে দেয়। হায়েনারা এর মধ্যে ১৭ জনকে গুলি করে হত্যা করে মাটিচাপা দিয়ে রাখে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372474,
+          "archiveUrl": "https://songramernotebook.com/archives/372474",
+          "evidenceSnippetBn": "এছাড়া ২৬ মে ছাতকের বেতুরা গ্রামের পাশ দিয়ে সীমান্তে মুক্তিযুদ্ধে গমনরত ১৮ জন যুবককে বেতুরার ফকির চেয়ারম্যান পাক হায়েনাদের হাতে তুলে দেয়। হায়েনারা এর মধ্যে ১৭ জনকে গুলি করে হত্যা করে মাটিচাপা দিয়ে রাখে।"
+        }
+      ]
+    },
+    "sunamganj-chhatak-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৮ এপ্রিল পাকবাহিনী ছাতকে প্রবেশ করে হত্যাকাণ্ড, লুটপাট ও অগ্নিসংযোগ শুরু করে। সেদিন সিলেট কারিগরি মহাবিদ্যালয়ের দুই ছাত্র, ছাতক সিমেন্ট ফ্যাক্টরির এক কেরানি এবং ছাতকের কয়েকজন ব্যবসায়ী নিহত হন। সূত্রে হত্যার নির্দিষ্ট স্থান উল্লেখ নেই। একই বিবরণে ছাতক উপজেলার ১১ জন মুক্তিযোদ্ধার সম্মুখযুদ্ধে শহীদ হওয়ার কথাও রয়েছে।",
+      "summaryEn": "On 28 April 1971 the Pakistan Army entered Chhatak and began killing, looting and burning. Those killed that day included two students of Sylhet Technical College, a clerk of the Chhatak Cement Factory and several Chhatak traders. The source does not state the exact spot of the killings. The same account notes that 11 freedom fighters from Chhatak upazila were killed in combat.",
+      "date": {
+        "iso": "1971-04-28",
+        "displayBn": "২৮ এপ্রিল ১৯৭১",
+        "displayEn": "28 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সঠিক সংখ্যা অজ্ঞাত; অন্তত ৬ জনের নাম জানা যায়",
+        "displayEn": "Exact number unknown; at least 6 victims named",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "দিলীপ কুমার তরাত",
+        "জ্যোতির্ময় দত্ত নানু",
+        "কলিম উদ্দিন",
+        "যোগেন্দ্র দত্ত",
+        "রুনু দাস",
+        "জিতেন্দ্র দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১০১-১০৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372474,
+          "archiveUrl": "https://songramernotebook.com/archives/372474",
+          "evidenceSnippetBn": "একাত্তরের ২৮ এপ্রিল পাকবাহিনী সুনামগঞ্জ জেলার ছাতক উপজেলায় প্রবেশ করে। শুরু হয় হত্যাকাণ্ড, লুটতরাজ ও অগ্নিসংযোগ। ঐদিন পাকবাহিনীর হাতে শহীদ হয়েছিলেন, তারা হলেন-সিলেট কারিগরি মহাবিদ্যালয়ের ছাত্র দিলীপ কুমার তরাত ও জ্যোতির্ময় দত্ত নানু,ছাতক সিমেন্ট ফ্যাক্টরির কেরানি কলিম উদ্দিন, ছাতকের ব্যবসায়ী যোগেন্দ্র দত্ত ও রুনু দাস, জিতেন্দ্র দাস প্রমুখ।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372474,
+          "archiveUrl": "https://songramernotebook.com/archives/372474",
+          "evidenceSnippetBn": "একাত্তরের ২৮ এপ্রিল পাকবাহিনী সুনামগঞ্জ জেলার ছাতক উপজেলায় প্রবেশ করে। শুরু হয় হত্যাকাণ্ড, লুটতরাজ ও অগ্নিসংযোগ। ঐদিন পাকবাহিনীর হাতে শহীদ হয়েছিলেন, তারা হলেন-সিলেট কারিগরি মহাবিদ্যালয়ের ছাত্র দিলীপ কুমার তরাত ও জ্যোতির্ময় দত্ত নানু,ছাতক সিমেন্ট ফ্যাক্টরির কেরানি কলিম উদ্দিন, ছাতকের ব্যবসায়ী যোগেন্দ্র দত্ত ও রুনু দাস, জিতেন্দ্র দাস প্রমুখ।"
+        }
+      ]
+    }
+  }
+}
