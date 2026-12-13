@@ -27,6 +27,10 @@
     categoryFilter: '',
     citedOnly: false,
 
+    // Selection & view baseline
+    initialZoom: 6.5,
+    initialCenter: null,
+
     // Layer toggles
     showPins: true,
     showAllUpazilas: false,
@@ -452,6 +456,7 @@
     if (shouldZoom) zoomToDistrict(pcode);
     renderUpazilaLayer();
     renderPanel();
+    updateReturnMainVisibility();
   }
 
   async function focusSiteFromMap(site) {
@@ -462,6 +467,7 @@
     if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
     renderUpazilaLayer();
     await renderPanel(site.id);
+    updateReturnMainVisibility();
   }
 
   function flyToSite(site) {
@@ -492,14 +498,68 @@
     });
   }
 
-  function resetView() {
+  function isAwayFromMainView() {
+    if (
+      state.selectedDistrictPcode ||
+      state.selectedUpazilaPcode ||
+      state.highlightedSiteId ||
+      hasActiveFilters()
+    ) {
+      return true;
+    }
+    if (state.map && state.initialCenter) {
+      const zDiff = Math.abs(state.map.getZoom() - state.initialZoom);
+      const c = state.map.getCenter();
+      const cDiff = Math.hypot(c.lat - state.initialCenter.lat, c.lng - state.initialCenter.lng);
+      if (zDiff > 0.3 || cDiff > 0.4) return true;
+    }
+    return false;
+  }
+
+  function updateReturnMainVisibility() {
+    const btn = document.getElementById('returnMainBtn');
+    if (btn) btn.hidden = !isAwayFromMainView();
+  }
+
+  function resetView(announce = false) {
+    const hadFilters = hasActiveFilters();
     state.selectedDistrictPcode = null;
     state.selectedUpazilaPcode = null;
     setHighlightedSite(null);
+
+    if (hadFilters) {
+      state.searchQuery = '';
+      state.divisionFilter = '';
+      state.categoryFilter = '';
+      state.citedOnly = false;
+      const searchInput = document.getElementById('searchInput');
+      const divSel = document.getElementById('divisionFilter');
+      const catSel = document.getElementById('categoryFilter');
+      const citedBtn = document.getElementById('citedOnlyBtn');
+      const clearBtn = document.getElementById('clearFiltersBtn');
+      if (searchInput) searchInput.value = '';
+      if (divSel) divSel.value = '';
+      if (catSel) catSel.value = '';
+      if (citedBtn) citedBtn.setAttribute('aria-pressed', 'false');
+      if (clearBtn) clearBtn.hidden = true;
+      renderMarkers();
+    }
+
+    if (state.map) state.map.closePopup();
     if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
     renderUpazilaLayer();
     state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
     renderPanel();
+    updateReturnMainVisibility();
+
+    if (announce) {
+      const statusEl = document.getElementById('filterStatus');
+      if (statusEl) {
+        statusEl.textContent = currentLang === 'bn'
+          ? 'মূল মানচিত্রে ফিরে যাওয়া হয়েছে'
+          : 'Returned to main Bangladesh view';
+      }
+    }
   }
 
   // --- Side Panel Rendering (with Lazy-Loaded Citations) ---
@@ -942,6 +1002,7 @@
 
     renderMarkers();
     renderPanel();
+    updateReturnMainVisibility();
 
     clearTimeout(statusTimer);
     statusTimer = setTimeout(() => {
@@ -1057,8 +1118,33 @@
 
     const resetViewBtn = document.getElementById('resetViewBtn');
     if (resetViewBtn) {
-      resetViewBtn.addEventListener('click', resetView);
+      resetViewBtn.addEventListener('click', () => resetView(true));
     }
+
+    const returnMainBtn = document.getElementById('returnMainBtn');
+    if (returnMainBtn) {
+      returnMainBtn.addEventListener('click', () => resetView(true));
+    }
+
+    const panelBackBtn = document.getElementById('panelBackBtn');
+    if (panelBackBtn) {
+      panelBackBtn.addEventListener('click', () => resetView(true));
+    }
+
+    // Global Esc shortcut to return to main Bangladesh overview from any view
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const active = document.activeElement;
+      if (active && active.tagName === 'SELECT') return;
+      if (active && active.id === 'searchInput') {
+        active.blur();
+      }
+      const hasOpenPopup = Boolean(state.map && state.map._popup && state.map._popup.isOpen());
+      if (isAwayFromMainView() || hasOpenPopup) {
+        e.preventDefault();
+        resetView(true);
+      }
+    });
   }
 
   // Hook for app.js language toggle
@@ -1068,6 +1154,7 @@
     renderUpazilaLayer();
     renderMarkers();
     renderPanel();
+    updateReturnMainVisibility();
   };
 
   // --- Bootstrap ---
@@ -1090,6 +1177,9 @@
 
     initBasemaps();
     state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
+    state.initialZoom = state.map.getZoom();
+    state.initialCenter = state.map.getCenter();
+    state.map.on('moveend zoomend', updateReturnMainVisibility);
 
     try {
       const res = await fetch('data/districts.geojson');

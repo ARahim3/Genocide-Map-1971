@@ -82,11 +82,13 @@ function updateStaticChrome() {
   );
   setTxt('clearFiltersBtn', 'রিসেট', 'Reset');
 
-  // Toolbar labels
+  // Toolbar & main-view return labels
   setTxt('togglePins', 'বধ্যভূমি পিন', 'Site Pins');
   setTxt('toggleUpazilas', 'উপজেলা সীমানা', 'Upazila Borders');
   setTxt('toggleChoropleth', 'জেলার ঘনত্ব', 'District Shading');
-  setTxt('resetViewBtn', 'পুরো বাংলাদেশ', 'Full Bangladesh');
+  setTxt('resetViewLabel', 'মূল দৃশ্য', 'Main View');
+  setTxt('returnMainLabel', '← মূল মানচিত্রে ফিরুন', '← Main View');
+  setTxt('panelBackLabel', 'মূল দৃশ্য', 'Main View');
 
   const basemapLabels = {
     archival: ['আর্কাইভ ম্যাপ', 'Archival Light'],

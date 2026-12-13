@@ -165,14 +165,30 @@
                         <span class="toolbar-sep" role="separator" aria-orientation="vertical"></span>
 
                         <div class="toolbar-group" id="tbGroupView" role="group" aria-label="দৃশ্য">
-                            <button type="button" class="tb-btn tb-action" id="resetViewBtn">
-                                পুরো বাংলাদেশ
+                            <button
+                                type="button"
+                                class="tb-btn tb-action"
+                                id="resetViewBtn"
+                                aria-keyshortcuts="Escape"
+                            >
+                                <span id="resetViewLabel">মূল দৃশ্য</span>
+                                <kbd class="kbd-hint" aria-hidden="true">Esc</kbd>
                             </button>
                         </div>
                     </div>
 
                     <!-- Leaflet Map Container -->
                     <div class="map-frame">
+                        <button
+                            type="button"
+                            class="return-main-btn"
+                            id="returnMainBtn"
+                            aria-keyshortcuts="Escape"
+                            hidden
+                        >
+                            <span id="returnMainLabel">← মূল মানচিত্রে ফিরুন</span>
+                            <kbd class="kbd-hint" aria-hidden="true">Esc</kbd>
+                        </button>
                         <div
                             id="map"
                             class="leaflet-map-canvas"
@@ -212,7 +228,18 @@
 
                     <div class="info-content" id="infoContent" hidden>
                         <div class="panel-header">
-                            <nav class="panel-breadcrumb" id="panelBreadcrumb" aria-label="অবস্থান নির্দেশিকা"></nav>
+                            <div class="panel-top-row">
+                                <nav class="panel-breadcrumb" id="panelBreadcrumb" aria-label="অবস্থান নির্দেশিকা"></nav>
+                                <button
+                                    type="button"
+                                    class="panel-back-btn"
+                                    id="panelBackBtn"
+                                    aria-keyshortcuts="Escape"
+                                >
+                                    <span id="panelBackLabel">মূল দৃশ্য</span>
+                                    <kbd class="kbd-hint" aria-hidden="true">Esc</kbd>
+                                </button>
+                            </div>
                             <h2 id="districtName"></h2>
                             <p class="site-count" id="siteCount"></p>
                             <div class="upazila-chips" id="upazilaChips" hidden></div>

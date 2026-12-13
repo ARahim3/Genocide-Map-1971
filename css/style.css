@@ -249,9 +249,103 @@ body {
 }
 
 .tb-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     background: var(--bg-surface);
     border-color: var(--border-strong);
     font-weight: 600;
+}
+
+.kbd-hint {
+    display: inline-block;
+    font-family: 'Inter', ui-monospace, monospace;
+    font-size: 0.68rem;
+    font-weight: 600;
+    line-height: 1;
+    padding: 2px 5px;
+    border-radius: 4px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg-subtle);
+    color: var(--text-secondary);
+}
+
+/* Floating Return-to-Main-View control inside map frame */
+.return-main-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 650;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-block-size: 34px;
+    padding: 6px 11px;
+    border: 1px solid var(--crimson);
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--crimson);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(35, 32, 29, 0.16);
+}
+
+.return-main-btn[hidden] {
+    display: none;
+}
+
+.return-main-btn .kbd-hint {
+    border-color: rgba(139, 0, 0, 0.35);
+    background: var(--crimson-soft);
+    color: var(--crimson);
+}
+
+@media (hover: hover) {
+    .return-main-btn:hover {
+        background: var(--crimson);
+        color: #fff;
+    }
+
+    .return-main-btn:hover .kbd-hint {
+        background: rgba(255, 255, 255, 0.18);
+        border-color: rgba(255, 255, 255, 0.5);
+        color: #fff;
+    }
+}
+
+.panel-top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.panel-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+    min-block-size: 28px;
+    padding: 3px 8px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg-subtle);
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 0.76rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+@media (hover: hover) {
+    .panel-back-btn:hover {
+        border-color: var(--crimson);
+        color: var(--crimson);
+        background: var(--crimson-soft);
+    }
 }
 
 @media (hover: hover) {
@@ -266,7 +360,9 @@ body {
     .filter-toggle-btn,
     .clear-btn,
     .upazila-chip,
-    .locate-btn {
+    .locate-btn,
+    .return-main-btn,
+    .panel-back-btn {
         min-block-size: 40px;
     }
 }
@@ -553,7 +649,6 @@ body {
     gap: 5px;
     font-size: 0.8rem;
     color: var(--text-muted);
-    margin-bottom: 6px;
 }
 
 .crumb-btn {
