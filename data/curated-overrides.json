@@ -808,6 +808,27 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Gopalganj town; the pond beside the Upazila Parishad is not mapped (automated match was the Joy Bangla Chattar memorial at the science & technology university, 4 km south)"
+    },
+    "pirojpur-nazirpur-killing-fields": {
+      "lat": 22.72937,
+      "lng": 89.96088,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Thana-wide list of 11 killing fields (Sriramkathi, Gabtala, Chouthaimahal …); no single location, kept at the Nazirpur HQ"
+    },
+    "patuakhali-laukathi-river-killing-field": {
+      "lat": 22.3275,
+      "lng": 90.32277,
+      "precision": "upazila",
+      "source": "hdx-adm3-centroid",
+      "label": "Laukathi river bridge is not mapped (automated match was a point on the river line); kept at the Patuakhali Sadar HQ"
+    },
+    "panchagarh-chapchup-bil": {
+      "lat": 26.117878,
+      "lng": 88.632802,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Panchpir Bazar, Panchpir union (Islampur village and Dhapdhup Bil are not mapped; union-level pin)"
     }
   }
 }

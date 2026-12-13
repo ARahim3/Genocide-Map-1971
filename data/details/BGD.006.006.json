@@ -1,0 +1,1060 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.006.006",
+    "district": "Pabna",
+    "districtBn": "পাবনা",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "pabna-ishwardi-killing-field": {
+      "summaryBn": "পাকবাহিনী পাকশী পেপার মিলস অফিসার্স মেস ও হার্ডিঞ্জ ব্রিজের নিচের পুলিশ ফাঁড়িতে ক্যাম্প স্থাপন করে। বিহারি, রাজাকার ও শান্তি কমিটির সহযোগিতায় ঈশ্বরদী, পাকশী, দাশুড়িয়া ও আশপাশ থেকে মানুষ ধরে এনে নির্যাতনের পর ভোরে ব্রিজের নিচে হত্যা করে লাশ পদ্মায় ভাসিয়ে দেওয়া হতো; ফেরিঘাটের শ্রমিকদের দিয়ে ট্রেঞ্চ খুঁড়িয়ে গুলি করে স্টেশনের কাছের একটি পুরোনো ইঁদারায় ফেলা হতো। স্বাধীনতার পর সেতুর দুই পাশে ও স্প্যানে অসংখ্য কঙ্কাল, খুলি এবং নারীদের কাপড় পাওয়া যায়।",
+      "summaryEn": "The Pakistan Army set up camps in the Paksey Paper Mills officers' mess and the police outpost beneath the Hardinge Bridge. With Bihari, Razakar and Peace Committee collaborators, people seized from Ishwardi, Paksey, Dashuria and nearby areas were tortured and shot at dawn under the bridge, their bodies thrown into the Padma; ferry-ghat labourers forced to dig trenches were shot and dumped into an old well near the station. After liberation, numerous skeletons, skulls and women's clothing were found on both sides of the bridge and inside its spans.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মুক্তিযুদ্ধের নয় মাস (১৯৭১)",
+        "displayEn": "During the nine months of the 1971 war"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সঠিক সংখ্যা অজানা)",
+        "displayEn": "Countless (exact number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators",
+        "Razakars",
+        "Peace Committee"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No mass grave was found under the bridge itself because bodies were thrown into the Padma; the well beside the road from the railway station to Paksey has recently been identified as a mass grave.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "আবুল কালাম আজাদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504419,
+          "archiveUrl": "https://songramernotebook.com/archives/504419",
+          "evidenceSnippetBn": "এ স্কুল শিক্ষক ঘন্টুকে বলেন, প্রতিরাতেই বন্দিদের নির্যাতন করে ভোরবেলা হার্ডিঞ্জ ব্রিজের বধ্যভূমিতে হত্যা করে পদ্মায় লাশ ভাসিয়ে দেয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484993,
+          "archiveUrl": "https://songramernotebook.com/archives/484993",
+          "evidenceSnippetBn": "পাকশী হার্ডিঞ্জ ব্রিজের নিচে সেতুর দু দিকেই ছিল অসংখ্য মানুষের কঙ্কাল, মাথার খুলি, শাড়ি-ব্লাউজ, জুতা।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৭-৯৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371584,
+          "archiveUrl": "https://songramernotebook.com/archives/371584",
+          "evidenceSnippetBn": "পাকশী ব্রিজের নিচে সেতুর দু’দিকেই অসংখ্য মানুষের কঙ্কাল, খুলি, শাড়ি-ব্লাউজ, জুতো ইত্যাদি পাওয়া গিয়েছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371584,
+          "archiveUrl": "https://songramernotebook.com/archives/371584",
+          "evidenceSnippetBn": "এই বিপুল পরিমাণ কাপড়-চোপড় দেখে সহজেই অনুমান করা যায় যে সেতুর দু’দিকের স্প্যানে অসংখ্য মহিলাকে ধরে এনে অত্যাচার করে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৪২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371584,
+          "archiveUrl": "https://songramernotebook.com/archives/371584",
+          "evidenceSnippetBn": "ঈশ্বরদীর দক্ষিণে সমগ্র পশ্চিমাঞ্চল রেলের বিভাগীয় কেন্দ্র পাকশী। এখানে রয়েছে অনেক গণকবর ও বধ্যভূমি।"
+        }
+      ]
+    },
+    "pabna-majhdia-killing-field": {
+      "summaryBn": "ঈশ্বরদীর পশ্চিমে পদ্মাতীরের মাঝদিয়া গ্রামে মাদ্রাসার সুপার মওলানা নাজিম উদ্দিন খানের উদ্যোগে রাজাকার বাহিনী গঠিত হয় এবং ললিত পালের দখল করা বাড়িতে রাজাকার ক্যাম্প বসে। বিশ্বাস, হাসান ও মুক্তিযুদ্ধ কোষের বিবরণ অনুযায়ী ২২ এপ্রিল ভোরে অবাঙালিরা গ্রাম ঘিরে আগুন দিয়ে গুলি চালালে প্রায় ৫০০ মানুষ নিহত হন। জ্ঞানকোষের বিবরণে, পরে এক ভোরে রাজাকার ও অবাঙালিদের হামলায় নিহত ৪০-৪৫ জনের লাশ মাদ্রাসা সংলগ্ন মসজিদের পাশের ইঁদারায় ফেলা হয়, যেখান থেকে পরে ৩৮টি মাথার খুলি উদ্ধার হয়।",
+      "summaryEn": "At Majhdia, a Padma-side village west of Ishwardi, the madrasa superintendent Maulana Nazim Uddin Khan organised a Razakar unit that occupied Lalit Pal's house as its camp. According to the Biswas/Hasan/Muktijuddho Kosh account, on the morning of 22 April non-Bengali gunmen surrounded and set fire to the village and about 500 people were killed. The Encyclopedia (Gyankosh) describes a later dawn attack by Razakars and non-Bengalis after which 40-45 bodies were thrown into the well beside the madrasa mosque; 38 skulls were later recovered from it.",
+      "date": {
+        "iso": "1971-04-22",
+        "displayBn": "২২ এপ্রিল ১৯৭১ (গ্রামে গণহত্যা); পরে এক ভোরে মাদ্রাসাপাড়া-মৃধাপাড়ায় হামলা",
+        "displayEn": "22 April 1971 (village massacre); a later dawn attack on Madrasapara and Mridhapara"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ৫০০ (২২ এপ্রিল); মাদ্রাসার ইঁদারায় ৪০-৪৫ জনের লাশ (পরবর্তী হামলা)",
+        "displayEn": "About 500 (22 April); 40-45 bodies in the madrasa well (later attack)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "প্রায় ৫০০",
+            "note": "Liberation War Museum compilation citing Biswas, Hasan and Muktijuddho Kosh vol. 3 (22 April massacre)"
+          },
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "৪০-৪৫ জনের লাশ; ইঁদারা থেকে ৩৮টি খুলি উদ্ধার",
+            "note": "Later dawn attack; figures from teacher Ashok Ghosh and ex-UP member Delwar Hossain"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators",
+        "Razakars",
+        "Peace Committee",
+        "Pakistan Army",
+        "Maulana Nazim Uddin Khan (madrasa superintendent, Peace Committee member)"
+      ],
+      "namedMartyrs": [
+        "আরশেদ আলী",
+        "ইশরাত",
+        "ডুমনা",
+        "ডাক্তার হারুবাবু",
+        "রূপবান",
+        "হাবিল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "আবুল কালাম আজাদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502150,
+          "archiveUrl": "https://songramernotebook.com/archives/502150",
+          "evidenceSnippetBn": "এ গ্রামের অধিবাসী পাকশী পেপার মিলস হাইস্কুলের শিক্ষক অশোক ঘোষ জানান, সেদিন প্রায় ৪০-৪৫ জনের লাশ একটি শিমুল গাছের নিচে স্তূপ করে রাখা হয়। এ লাশগুলোই পরে রাজাকাররা ফাজিল মাদ্রাসা সংলগ্ন মসজিদের পাশের ইঁদারায় ফেলে দেয়। একই গ্রামের সাবেক ইউপি সদস্য দেলওয়ার হোসেনের ভাষ্যমতে, পরবর্তীকালে এ ইঁদারা থেকে ৩৮টি মাথার খুলি ও হাড়গোড় উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৮-৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371590,
+          "archiveUrl": "https://songramernotebook.com/archives/371590",
+          "evidenceSnippetBn": "২২ এপ্রিল ভোর না হতেই গ্রামে জ্বলে উঠল আগুন।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371590,
+          "archiveUrl": "https://songramernotebook.com/archives/371590",
+          "evidenceSnippetBn": "শত শত মানুষ বুলেটের আঘাতে লুটিয়ে পড়লো। পাচশ’র মতো মানুষ সেদিন প্রাণ দিয়েছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "২৬৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371590,
+          "archiveUrl": "https://songramernotebook.com/archives/371590",
+          "evidenceSnippetBn": "পাবনা শহরের পশ্চিমে পদ্মার পলি-জমা ছোট গ্রাম মাঝদিয়া ও মাছপাড়া। ১১ এপ্রিল পাকসেনারা ঈশ্বরদী দখল করে নেওয়ার পর গ্রাম দুটোর মানুষ ঘর ছেড়ে পালিয়েছিল।"
+        }
+      ]
+    },
+    "pabna-ishwardi-coal-depot-killing-field": {
+      "summaryBn": "ঈশ্বরদী রেল স্টেশনের দক্ষিণে রেললাইনের পূর্ব পাশের নির্জন কয়লা ডিপোকে পাকসেনা ও তাদের দোসররা বধ্যভূমি হিসেবে বেছে নেয়; কাছেই স্টেশন রোডের জামে মসজিদের পেছনে ছিল রাজাকার ক্যাম্প। ১২ এপ্রিল জামায়াত নেতা খোদাবক্স খানের উস্কানিতে মসজিদে আশ্রয় নেওয়া শহরবাসীদের ধরে এখানে হত্যা করা হয় এবং ১৯ এপ্রিল পর্যন্ত আশপাশের মহল্লা থেকে বহু বাঙালিকে এনে হত্যা করে গর্তে পুঁতে ফেলা হয়। নিহতদের মধ্যে ১৯ জনের নাম জানা যায়; ২০১০ সালে এখানে একটি স্মৃতিসৌধ নির্মিত হয়।",
+      "summaryEn": "The secluded railway coal depot south of Ishwardi station, across Station Road from a mosque behind which the Razakars later had a camp, was chosen as a killing site. On 12 April, at the instigation of Jamaat leader Khoda Bakhsh Khan, Pakistani troops seized townspeople who had sheltered in the mosque and killed them here; until 19 April many more Bengalis from surrounding neighbourhoods were brought, killed and buried in pits. Nineteen of the victims are known by name, and a memorial was built at the site in 2010.",
+      "date": {
+        "iso": "1971-04-12",
+        "displayBn": "১২–১৯ এপ্রিল ১৯৭১",
+        "displayEn": "12–19 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু বাঙালি; ১৯ জনের নাম জানা যায়",
+        "displayEn": "Many Bengalis; 19 known by name",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators",
+        "Razakars",
+        "Khoda Bakhsh Khan (Jamaat leader)",
+        "Ismail Maulana"
+      ],
+      "namedMartyrs": [
+        "মোয়াজ্জেম হোসেন",
+        "আজিজুল গণি চৌধুরী",
+        "আজিজুল হক",
+        "আজাহার উদ্দীন চৌধুরী",
+        "তরুণ",
+        "বাবর আলী সরকার",
+        "মোত্তালেব আহমেদ খান",
+        "নাজমুল হক",
+        "রফিক পাটোয়ারী",
+        "আব্দুল বারেক খলিফা",
+        "আবুল হোসেন",
+        "শামসুদ্দিন",
+        "খোরশেদ আনোয়ার",
+        "শফিকুল আনোয়ার",
+        "সাইফুল আনোয়ার জিলু"
+      ],
+      "memorialStatus": "Memorial built in 2010 under the Ishwardi Muktijoddha Command Council with funding from Pabna Roads and Highways, designed by freedom fighter Alhaj Tahurul Alam Molla; its plaque lists several victims.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "আবুল কালাম আজাদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497416,
+          "archiveUrl": "https://songramernotebook.com/archives/497416",
+          "evidenceSnippetBn": "১২ থেকে ১৯শে এপ্রিলের মধ্যে আশপাশের মহল্লা থেকে বহু বাঙালিকে ধরে এনে এখানে হত্যা করে লাশগুলাে গর্তে করে পুঁতে ফেলা হয়। এখানে যাদের হত্যা করা হয়, তাদের মধ্যে ১৯ জনের নাম জানা যায়।"
+        }
+      ]
+    },
+    "pabna-alhaj-textile-mills-killing-field": {
+      "summaryBn": "ঈশ্বরদী শহরে আই কে রোডের পাশে আলহাজ্ব টেক্সটাইল মিলস ছিল পাকবাহিনীর একটি ক্যাম্প। মিলের পেছনে রিফিউজি ক্যাম্পের জন্য নির্ধারিত পরিত্যক্ত কাশবনকে পাকবাহিনী, রাজাকার ও অবাঙালিরা বধ্যভূমি হিসেবে ব্যবহার করে। ১১ এপ্রিল থেকে ডিসেম্বর পর্যন্ত আশপাশের বাঙালি এবং গবেষণা প্রতিষ্ঠান, তুত ফার্ম ও মিল কলোনির কর্মচারীদের এখানে হত্যা করা হয়; নিহত প্রায় ২০০ জনের মধ্যে মাত্র দুজনের নাম জানা যায়। স্থানটি সংরক্ষিত হয়নি।",
+      "summaryEn": "Alhaj Textile Mills beside I.K. Road in Ishwardi town housed a Pakistan Army camp. The abandoned, overgrown land (Kashban) behind it was used by the army, Razakars and non-Bengalis as a killing ground. From 11 April until December, local Bengalis and employees of nearby research institutes, the mulberry farm and the mill colony were killed here; of about 200 victims only two are known by name. The site has not been preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১১ এপ্রিল – ১৬ ডিসেম্বর ১৯৭১",
+        "displayEn": "11 April – 16 December 1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": 200,
+        "displayBn": "প্রায় ২০০ জন",
+        "displayEn": "About 200",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "রিয়াজ",
+        "জিন্না"
+      ],
+      "memorialStatus": "Not preserved; housing is now being built on the site (as of the source).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "আবুল কালাম আজাদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497257,
+          "archiveUrl": "https://songramernotebook.com/archives/497257",
+          "evidenceSnippetBn": "এ নির্জন স্থানটিকে পাকবাহিনী এবং তাদের দোসর রাজাকার ও অবাঙালিরা বধ্যভূমি হিসেবে ব্যবহার করে।"
+        }
+      ]
+    },
+    "pabna-fate-mohammadpur-killing-field": {
+      "summaryBn": "ঈশ্বরদীর অবাঙালি অধ্যুষিত এলাকার কাছে ফতে মোহাম্মদপুরে আত্মরক্ষার জন্য খোঁড়া দুটি বাঙ্কার বধ্যভূমিতে পরিণত হয়; একটিতে পুরুষদের এবং অন্যটিতে নারী ও শিশুদের হত্যা করা হতো। ১২-১৩ এপ্রিল অবাঙালি বিহারিরা বৃদ্ধ আবদুল জব্বারের পরিবারের ২০ জনকে কুপিয়ে ও পিটিয়ে হত্যা করে বাঙ্কার দুটিতে মাটিচাপা দেয়। প্রতিবেশী হোসেন মোল্লার পরিবারসহ ১১ জন এবং আরেক পরিবারের ৫ জনকেও হত্যা করা হয়।",
+      "summaryEn": "At Fate Mohammadpur, near Ishwardi's non-Bengali-dominated area, two bunkers dug for shelter became killing sites, one for men and the other for women and children. On 12-13 April non-Bengali (Bihari) attackers hacked and beat to death 20 members of elderly Abdul Jabbar's family and buried them in the two bunkers. Eleven people from neighbour Hossain Molla's household and five members of another family were also killed.",
+      "date": {
+        "iso": "1971-04-12",
+        "displayBn": "১২–১৩ এপ্রিল ১৯৭১",
+        "displayEn": "12–13 April 1971"
+      },
+      "casualties": {
+        "min": 20,
+        "max": null,
+        "displayBn": "আবদুল জব্বারের পরিবারের ২০ জন; প্রতিবেশী পরিবারের ১১ জন ও আরেক পরিবারের ৫ জন",
+        "displayEn": "20 members of Abdul Jabbar's family; 11 from a neighbouring household and 5 from another family",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "করিমন নেসা",
+        "কাশেম আলী দুলাল",
+        "কেরু",
+        "মিঠু",
+        "সাইদা খাতুন",
+        "সিরাজ",
+        "আমেনা খাতুন",
+        "আজাদ",
+        "তোফাজ্জেল",
+        "ভানু বিবি",
+        "ইবাদত হোসেন",
+        "মেহেরুন্নেছা",
+        "জরিনা",
+        "খুরশেদ",
+        "হাবিব"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485095,
+          "archiveUrl": "https://songramernotebook.com/archives/485095",
+          "evidenceSnippetBn": "ফতে মোহাম্মদপুরের বৃদ্ধ আবদুল জব্বারের পরিবারের ২০ জনকে অবাঙালিরা নির্মমভাবে হত্যা করে এ বাঙ্কার দুটিতে মাটিচাপা দেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৭৪-৩৭৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371587,
+          "archiveUrl": "https://songramernotebook.com/archives/371587",
+          "evidenceSnippetBn": "একাত্তরের ১২/১৩ এপ্রিল ফতে মোহাম্মদপুরের বৃদ্ধ আবদুল জব্বারের পরিবারের ২০ জনকে অবাঙালিরা নির্মমভাবে হত্যা করে এ বাংকার দু’টিতে মাটি চাপা দেয়।"
+        }
+      ]
+    },
+    "pabna-ishwardi-railway-pump-house-killing-field": {
+      "summaryBn": "ঈশ্বরদী রেলওয়ের পরিত্যক্ত পাম্প হাউস ছিল ঈশ্বরদীর প্রধান বধ্যভূমি। এপ্রিল থেকে পাকসেনা, রাজাকার ও বিহারিরা ঈশ্বরদীর বিভিন্ন এলাকা থেকে মুক্তিযুদ্ধের পক্ষের মানুষদের ধরে এনে এখানে জবাই করে হত্যা করত। মক্কা থেকে হজ শেষে ফিরে সান্তাহারগামী ট্রেনের খোঁজ করা ২০ জন বাঙালি হাজিকেও এখানে হত্যা করা হয়। স্বাধীনতার পর পাম্প হাউসের ভেতরে রক্তের দাগ ও স্তূপীকৃত হাড়গোড় পাওয়া যায়।",
+      "summaryEn": "The abandoned railway pump house was Ishwardi's main killing site. From April the Pakistan Army, Razakars and Biharis brought pro-liberation people from across Ishwardi here and slaughtered them. Twenty Bengali pilgrims returning from Hajj, who were looking for a train to Santahar, were also killed here. After liberation, bloodstains and heaps of bones were found inside the pump house.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "April – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (হিসাব পাওয়া যায় না); হজফেরত ২০ জনসহ",
+        "displayEn": "Countless (no count available), including 20 returning Hajj pilgrims",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "সামিনা",
+        "ইমু",
+        "ইকবাল",
+        "নাজির"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485035,
+          "archiveUrl": "https://songramernotebook.com/archives/485035",
+          "evidenceSnippetBn": "পবিত্র মক্কা থেকে হজ করে ফিরে আসা ২০ জন বাঙালি ঈশ্বরদী স্টেশনের সান্তাহারগামী ট্রেনের খোঁজ করছিল বাড়ি যাবার জন্য। কিন্তু দুশমন বিহারিরা এই হাজীদেরও ধরে এনে জবাই করে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371583,
+          "archiveUrl": "https://songramernotebook.com/archives/371583",
+          "evidenceSnippetBn": "ঈশ্বরদীর প্রধান বধ্যভূমি ছিল স্থানীয় রেলওয়ের পরিত্যক্ত পাম্প হাউজ। রেলওয়ের এই পরিত্যক্ত পাম্প হাউজে কতো বাঙালিকে যে জবাই করে হত্যা করা হয়েছে তার হিসাব পাওয়া যায় না।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৯-৪২০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371583,
+          "archiveUrl": "https://songramernotebook.com/archives/371583",
+          "evidenceSnippetBn": "স্বাধীনতার পর এখানে কুকুরগুলোকে লাশের শরীর থেকে মাংস খুবলে খেতে দেখে গেছে। পাম্প হাউজের ভেতরে চাপ চাপ রক্তের স্পষ্ট দাগ ছিল। এখানে বহুদিন পর্যন্ত শহীদদের গাদা গাদা হাড়গোড় পরে ছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৫৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371583,
+          "archiveUrl": "https://songramernotebook.com/archives/371583",
+          "evidenceSnippetBn": "এই পাম্প হাউজেই হত্যা করা হয় সামিনা, ইমু, ইকবাল, নাজির, এক হাজী সাহেবের পরিবারসহ অসংখ্য নিরীহ বাঙালি নারী-পুরুষ ও শিশুকে।"
+        }
+      ]
+    },
+    "pabna-bagbati-massacre": {
+      "summaryBn": "বাগবাটি গ্রামকে নিরাপদ ভেবে বগুড়া, শেরপুর, চান্দাইকোনা ও রায়গঞ্জ থেকে বহু মানুষ এখানে আশ্রয় নিয়েছিলেন। ৩১ মে রাতের শেষ প্রহরে পাকবাহিনী স্থানীয় দোসরদের সহায়তায় গ্রামে ঢুকে ঘুমন্ত মানুষের ওপর গুলি চালায় এবং লুট, অগ্নিসংযোগ ও নারী নির্যাতন করে। সেদিন ৮০ জনকে হত্যা করে পুঁতে ফেলা হয়; সুবলচন্দ্র পালের পনেরো জন আত্মীয়ও নিহত হন।",
+      "summaryEn": "Believing Bagbati village to be safe, many people from Bogura, Sherpur, Chandaikona and Raiganj had taken shelter there. In the last hours of the night of 31 May the Pakistan Army, with local collaborators, entered the village and fired on sleeping people, looting, burning and assaulting women. Eighty people were killed and buried that day, including fifteen relatives of Subal Chandra Pal.",
+      "date": {
+        "iso": "1971-05-31",
+        "displayBn": "৩১ মে ১৯৭১ (রাতের শেষ প্রহর)",
+        "displayEn": "31 May 1971 (last hours of the night)"
+      },
+      "casualties": {
+        "min": 80,
+        "max": 80,
+        "displayBn": "৮০ জন",
+        "displayEn": "80",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "হরিপদ",
+        "শ্যামাপদ",
+        "কালীপদ দত্ত",
+        "তারাপদ দত্ত"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485202,
+          "archiveUrl": "https://songramernotebook.com/archives/485202",
+          "evidenceSnippetBn": "৩১ মে রাতের শেষ প্রহরে পাক আর্মি তাদের এদেশীয় দোসরদের সহায়তায় এ গ্রামে প্রবেশ করে।"
+        }
+      ]
+    },
+    "pabna-nurpur-killing-field": {
+      "summaryBn": "১১ এপ্রিল পাবনা শহরে ঢুকে পাকবাহিনী নূরপুর ডাকবাংলোতে অফিস ও বিচারিক দপ্তর স্থাপন করে; এর পাশের নির্জন ও জঙ্গলাকীর্ণ নূরপুর বিদ্যুৎ কেন্দ্র এলাকা বধ্যভূমিতে পরিণত হয়। নকশাল, আলবদর প্রধান আব্দুল মতিন ঘেটু, রাজাকার, বিহারি ও মিলিশিয়াদের সহায়তায় বিভিন্ন স্থান থেকে লোকজন ধরে এনে ডাকবাংলোসহ নির্যাতনকেন্দ্রে নির্যাতনের পর এখানে গুলি বা বেয়নেটে হত্যা করা হতো। বেশিরভাগ লাশ খোলা জায়গায় ফেলে রাখা হতো; বিজয়ের ১-২ দিন আগেও এখানে হত্যাকাণ্ড চলে।",
+      "summaryEn": "After entering Pabna town on 11 April, the Pakistan Army set up its office and tribunal at the Nurpur Dak Bungalow; the secluded, overgrown Nurpur power station grounds beside it became a killing field. Helped by Naxalites, Pabna Al-Badr chief Abdul Matin Ghetu, Razakars, Biharis and militia, the army brought people from many places, tortured them at the dak bungalow and other centres, and shot or bayoneted them here. Most bodies were left in the open, and killings continued until a day or two before victory.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১১ এপ্রিল – ডিসেম্বর ১৯৭১ (বিজয়ের ১-২ দিন আগ পর্যন্ত)",
+        "displayEn": "11 April – December 1971 (until a day or two before victory)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সঠিক সংখ্যা অজানা)",
+        "displayEn": "Many people (exact number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators",
+        "EPCAF / Militia",
+        "Local collaborators (Naxalites)",
+        "Abdul Matin Ghetu (Al-Badr chief, Pabna)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মো. ছাবেদ আলী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500361,
+          "archiveUrl": "https://songramernotebook.com/archives/500361",
+          "evidenceSnippetBn": "ডাকবাংলোর পাশেই ছিল নূরপুর বিদ্যুৎ কেন্দ্র। মুক্তিযুদ্ধকালে এটি একটি বধ্যভূমিতে পরিণত হয়।"
+        }
+      ]
+    },
+    "pabna-wapda-bhaban-mass-grave": {
+      "summaryBn": "পাবনার ওয়াপদা ভবন ছিল পাকবাহিনীর সদর দপ্তর ও টর্চার সেল। নকশাল ও রাজাকারদের সহায়তায় জেলার বিভিন্ন স্থান থেকে মানুষ ধরে এনে নির্যাতনের পর হত্যা করে প্রাঙ্গণের দেয়াল ঘেঁষে গর্তে পুঁতে রাখা হতো, কখনো এসিডে দেহ গলিয়ে দেওয়া হতো এবং অর্ধমৃতদেরও মাটিচাপা দেওয়া হতো। প্রত্যক্ষদর্শীদের মতে এখানে কমপক্ষে ৩ হাজার মানুষকে হত্যা করা হয়। ১৯৭২ সালে গণকবরগুলো খুঁড়ে হাজার হাজার নরকঙ্কাল পাওয়া যায়; ঝাড়ুদার ভানুলালের দেখানো একটি কবরে ১৬টি এবং আরেকটি কবরে ৬০টি কঙ্কাল মেলে। এটি পাবনা জেলার সর্ববৃহৎ গণকবর।",
+      "summaryEn": "The WAPDA building in Pabna was the Pakistan Army's headquarters and torture cell. With Naxalite and Razakar help, people seized from across the district were tortured and killed, sometimes dissolved with acid, and buried in pits along the compound's inner walls, the half-dead alongside the dead. Eyewitnesses put the toll at no fewer than 3,000. When the graves were opened in 1972 thousands of skeletons were found, including 16 in one grave pointed out by sweeper Bhanulal and 60 in another; it is described as the largest mass grave in Pabna district.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (আত্মসমর্পণের ঠিক আগ পর্যন্ত; ১৯৭২-এ গণকবর উদ্ঘাটিত)",
+        "displayEn": "April – December 1971 (until just before the surrender; graves uncovered in 1972)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কমপক্ষে ৩,০০০ (প্রত্যক্ষদর্শীদের মতে); হাজার হাজার নরকঙ্কাল উদ্ধার",
+        "displayEn": "At least 3,000 (according to eyewitnesses); thousands of skeletons recovered",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "কমপক্ষে ৩,০০০",
+            "note": "According to eyewitnesses; one grave held 60 skeletons, another about 50 victims"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "কমপক্ষে ৩,০০০; হাজার হাজার নরকঙ্কাল",
+            "note": "1972 press compilation; 16 bodies in one grave shown by Bhanulal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators (Naxalites)",
+        "Razakars",
+        "Al-Badr",
+        "Al-Shams",
+        "Captain Taher (in charge of the torture cell)",
+        "Gara Mannan (informer)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মো. ছাবেদ আলী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500626,
+          "archiveUrl": "https://songramernotebook.com/archives/500626",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শীদের মতে এ স্থানে কমপক্ষে ৩ হাজার মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484257,
+          "archiveUrl": "https://songramernotebook.com/archives/484257",
+          "evidenceSnippetBn": "ওয়াপদার পাওয়ার অফিস প্রাঙ্গণের অভ্যান্তরে বহু কবর খুঁড়ে হাজার হাজার নরকঙ্কাল পাওয়া গেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484256,
+          "archiveUrl": "https://songramernotebook.com/archives/484256",
+          "evidenceSnippetBn": "এখানে একটি গর্তে অনেক নরকঙ্কাল ও একটি গর্তে ৬০ কঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371563,
+          "archiveUrl": "https://songramernotebook.com/archives/371563",
+          "evidenceSnippetBn": "পাবনা শহর থেকে ৩ কিলোমিটার উত্তরে নুরপুর এলাকায় অবস্থিত। স্বাধীনতা যুদ্ধকালীন এটি ছিল পাক বাহিনীর ক্যাম্প।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371563,
+          "archiveUrl": "https://songramernotebook.com/archives/371563",
+          "evidenceSnippetBn": "এই কার্যালয়ে প্রাঙ্গনে অসংখ্য গণকবরের সন্ধান পাওয়া গেছে। স্বাধীনতার পর এই স্থানের বিভিন্ন গণকবর খুঁড়ে হাজার হাজার নরকঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol1",
+          "entryAuthorBn": null,
+          "page": "৩৭১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371563,
+          "archiveUrl": "https://songramernotebook.com/archives/371563",
+          "evidenceSnippetBn": "পাক সেনারা এই কার্যালয়টিকে তাঁদের সদর দপ্তর হিসেবে ব্যবহার করতো।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-08",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371563,
+          "archiveUrl": "https://songramernotebook.com/archives/371563",
+          "evidenceSnippetBn": "ওয়াপদা কার্যালয়ের ঝাড়ুদার ছিলেন ভানুলাল। ভানুলাল স্বাধীনতা যুদ্ধকালীন অসংখ্য ঘটনার প্রত্যক্ষদর্শী। তিনি এরকম একটি মাত্র গণকবর থেকে অন্তত ষোলটি নরকঙ্কাল গুনতে পেরেছিলেন।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-07",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371563,
+          "archiveUrl": "https://songramernotebook.com/archives/371563",
+          "evidenceSnippetBn": "তিনি এরকম একটি মাত্র গণকবর থেকে অন্তত ষোলটি নরকঙ্কাল গুনতে পেরেছিলেন।"
+        }
+      ]
+    },
+    "pabna-baliahalot-graveyard-killing-field": {
+      "summaryBn": "১১ এপ্রিল পাবনা দখলের পর পাকবাহিনী বালিয়াহালট ব্রিজের কাছে চেকপোস্ট বসায়; রাজাকার ও নকশালরা যাদের শত্রু বলে চিহ্নিত করত, তাদের চোখ বেঁধে নির্যাতনের পর হত্যা করে গোরস্থানের আশপাশে ফেলে রাখা হতো। ওয়াপদার টর্চার সেল থেকেও আধমরা মানুষদের এনে গোরস্থান, ঈদগাহ মাঠ ও একটি রাইস মিলের পুকুরপাড়ে হত্যা করা হতো। ৬ মে রাতে ডিআইও-১ মির্জা হাবিবুর রহমান বেগ ও আনসার এডজুট্যান্ট আব্দুল বরকতকে গ্রেপ্তার করে এখানে হত্যা করা হয়। স্বাধীনতার পর আশপাশের ঝোপঝাড়ে অসংখ্য কঙ্কাল পাওয়া যায়।",
+      "summaryEn": "After occupying Pabna on 11 April, the Pakistan Army set up a checkpost near the Baliahalot bridge; people singled out by Razakars and Naxalites were blindfolded, tortured, killed and left around the graveyard. Half-dead prisoners from the WAPDA torture cell were also brought to be killed at the graveyard, the Eidgah field and a rice-mill pond. On the night of 6 May, District Intelligence Officer Mirza Habibur Rahman Beg and Ansar Adjutant Abdul Barkat were arrested and killed here. After liberation countless skeletons were found in the surrounding scrub.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (৬ মে রাতে দুই কর্মকর্তা হত্যা)",
+        "displayEn": "April – December 1971 (two officials killed on the night of 6 May)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত বাঙালি (সঠিক সংখ্যা অজানা)",
+        "displayEn": "Hundreds of Bengalis (exact number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators (Naxalites)",
+        "Captain Azgar Hossain Zaidi (Pakistan Army, chief planner)",
+        "Abdullah Khan (Kabuliwala leader, informer)"
+      ],
+      "namedMartyrs": [
+        "মির্জা হাবিবুর রহমান বেগ",
+        "আব্দুল বরকত"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মো. ছাবেদ আলী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501474,
+          "archiveUrl": "https://songramernotebook.com/archives/501474",
+          "evidenceSnippetBn": "৬ই মে রাত ১২টায় পাকিস্তানি সৈন্যরা পাবনার ডিআইও-১ মির্জা হাবিবুর রহমান বেগ এবং জেলা আনসার এডজুট্যান্ট আব্দুল বরকতকে শহরের একটি বাসা থেকে গ্রেপ্তার করে।"
+        }
+      ]
+    },
+    "pabna-nazirpur-school-killing-field": {
+      "summaryBn": "নাজিরপুর গ্রামে হেমায়েতপুর ইউনিয়নের চেয়ারম্যান নজরুল ইসলাম হাবুর বাড়িতে মুক্তিযোদ্ধাদের প্রশিক্ষণ ক্যাম্প থাকায় এলাকায় পাকবাহিনীর নির্যাতন ছিল তীব্র। নাজিরপুর নজরুল ইসলাম উচ্চ বিদ্যালয়ের পশ্চিমে হেদারদহ মোড়ের পাশের একটি বড় গর্তে এপ্রিল থেকে ডিসেম্বর পর্যন্ত অগণিত মানুষকে হত্যা করে ফেলে রাখা হয়, অনেককে হাত-পা বেঁধে জীবন্ত মাটিচাপা দেওয়া হয়। ডিসেম্বরের প্রথম দিকে একদিনেই ৬৮ জনকে এখানে গলা কেটে হত্যা করা হয়।",
+      "summaryEn": "Because the house of Hemayetpur union chairman Nazrul Islam Habu in Nazirpur served as a freedom fighters' training camp, the Pakistan Army's repression in the area was especially severe. In a large pit near the Hedardah crossing, west of Nazirpur Nazrul Islam High School, countless people were killed and dumped between April and December, some buried alive with their hands and feet tied. In early December, 68 people were killed here by throat-cutting in a single day.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (ডিসেম্বরের প্রথম দিকে একদিনে ৬৮ জন)",
+        "displayEn": "April – December 1971 (68 killed in one day in early December)"
+      },
+      "casualties": {
+        "min": 68,
+        "max": null,
+        "displayBn": "অগণিত; ডিসেম্বরের প্রথম দিকে একদিনেই ৬৮ জন",
+        "displayEn": "Countless; 68 in a single day in early December",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "আলী প্রামাণিক",
+        "লোকমান সরদার",
+        "রব্বেল সরদার",
+        "মোয়াজ্জেম হোসেন",
+        "পচা প্রামাণিক",
+        "পাঞ্জাব আলী",
+        "খইরুদ্দিন প্রামাণিক",
+        "মালু প্রামাণিক",
+        "কুলুমদ্দিন প্রামাণিক",
+        "আব্বাস আলী",
+        "খোরসেদ আলী",
+        "আমিমুদ্দিন প্রামাণিক",
+        "ছামেদ প্রামাণিক",
+        "আসলাম প্রামাণিক",
+        "ইউনুস আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মো. ছাবেদ আলী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500226,
+          "archiveUrl": "https://songramernotebook.com/archives/500226",
+          "evidenceSnippetBn": "তবে ডিসেম্বরের প্রথম দিকে একদিনেই ৬৮ জন লোককে এখানে গলা কেটে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "pabna-tebunia-seed-godown-killing-field": {
+      "summaryBn": "পাবনা শহর থেকে ১০ কিমি দূরে টেবুনিয়া সীড গোডাউনের পুকুরপাড়ের নারিকেল বাগান ও পাশের খালপাড়ে পাকসেনারা শহরের টর্চার সেলে নির্যাতিত বন্দিদের চোখ ও হাত-পা বেঁধে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে হত্যা করত। প্রত্যক্ষদর্শীদের মতে প্রায় প্রতিদিনই গাড়িতে করে লোক এনে হত্যা করা হতো। নূরপুর ডাকবাংলোতে দুদিন নির্যাতনের পর মোটর ব্যবসায়ী হাছেন খাঁসহ ১৫ জনকে এখানে গুলি করা হয়; তাঁদের মধ্যে বাদশা মিয়া গুলিবিদ্ধ হয়েও বেঁচে যান। পরে গণকবরগুলো চিহ্নিত করে অক্ষত রাখা হয়।",
+      "summaryEn": "At the coconut grove by the pond of the Tebunia seed godown, 10 km from Pabna town, and along the adjoining canal, Pakistani troops lined up prisoners tortured in the town's torture cells, blindfolded and bound, and shot them. Eyewitnesses said people were brought by vehicle and killed almost daily. Fifteen people, including motor trader Hasen Khan, were shot here after two days of torture at the Nurpur Dak Bungalow; one of them, Badsha Mia, survived a gunshot wound. The graves were later identified and left undisturbed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "April – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ; একটি ঘটনায় ১৫ জনকে গুলি (একজন বেঁচে যান)",
+        "displayEn": "Many people; in one incident 15 were shot (one survived)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "হাছেন খাঁ",
+        "আকমল হোসেন (আকু ড্রাইভার)",
+        "আল্লারাখা খান"
+      ],
+      "memorialStatus": "Graves were marked and left intact when a deep tube-well was installed; a plaque reading 'Tebunia Badhyabhumi o Gonokobor' placed after independence is now gone, and no other memorial exists (as of the source).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "ছাবেদ আলী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499447,
+          "archiveUrl": "https://songramernotebook.com/archives/499447",
+          "evidenceSnippetBn": "পাকসেনারা পাবনার বিশিষ্ট মোটর ব্যবসায়ী হাছেন খাঁ, রাধানগর মক্তব পাড়ার আকমল হোসেন (আকু ড্রাইভার) ও শহরের কৃষ্ণপুরের আল্লারাখা খানসহ ১৫ জনকে নূরপুর ডাকবাংলোতে দুদিন ধরে নির্যাতনের পর টেবুনিয়া বধ্যভূমিতে নিয়ে গুলি করে হত্যা করে। তাদের দলে বাদশা মিয়াও ছিলেন।"
+        }
+      ]
+    },
+    "pabna-edward-college-killing-field": {
+      "summaryBn": "পাবনার প্রাচীনতম শিক্ষাপ্রতিষ্ঠান এডওয়ার্ড কলেজের পুব পাশে ইছামতি নদীর ধারে একটি বধ্যভূমি ছিল। যুদ্ধের সময় পাকসেনারা নূরপুর ও বিসিকে হত্যা করা মানুষদের লাশ এখানে নদীর পাড়ে পুঁতে রাখত। যুদ্ধের পর এখানে অনেক হাড়গোড় ও কঙ্কাল পাওয়া যায়; কোনো স্মৃতিসৌধ গড়ে ওঠেনি।",
+      "summaryEn": "A killing field lay on the bank of the Ichamati River on the east side of Edward College, Pabna's oldest educational institution. During the war Pakistani troops buried here the bodies of people killed at Nurpur and BSCIC. Many bones and skeletons were found after the war; no memorial has been built.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মুক্তিযুদ্ধকাল (১৯৭১)",
+        "displayEn": "During the 1971 war"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ (সংখ্যা অজানা)",
+        "displayEn": "Many people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial has been built (as of the source).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371562,
+          "archiveUrl": "https://songramernotebook.com/archives/371562",
+          "evidenceSnippetBn": "পাক সেনারা যুদ্ধ চলাকালে নুরপুর এবং বিসিকে সাধারণ মানুষকে হত্যার পর এডওয়ার্ড কলেজের পাশ দিয়ে প্রবাহিত ইছামতি নদীর পাড়ে পুঁতে রাখতো। যুদ্ধের পর এখানে অনেক মানুষের হাড়গোড় ও কঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485037,
+          "archiveUrl": "https://songramernotebook.com/archives/485037",
+          "evidenceSnippetBn": "এই জেলার বিসিক শিল্পনগরী এডওয়ার্ড কলেজ, হেমায়েতপুর, কৃষ্ণপুর, হাদল, নাগা ডেমরা, সাতবাড়িয়া, ডাব বাগান, নগরবাড়িঘাট প্রভৃতি স্থানে ছিল অসংখ্য গণকবর ও বধ্যভূমি।"
+        }
+      ]
+    },
+    "pabna-bscic-industrial-estate-killing-field": {
+      "summaryBn": "পাবনা শহর থেকে ৩ কিলোমিটার পশ্চিমে পাবনা-পাকশী সড়কের পাশে ছাতীয়ানীর বিসিক শিল্পনগরীতে ২৫ মার্চ রাতেই পাকবাহিনী ঘাঁটি গাড়ে। যুদ্ধকালে পাবনায় হত্যাযজ্ঞ চালিয়ে তারা এখানে লাশ পুঁতে রাখত। মুক্তিযোদ্ধা বেবী ইসলামের ভাষ্যে বিসিক শিল্পনগরী ছিল পাকসেনাদের অন্যতম বধ্যভূমি; মুক্তিযুদ্ধ কোষেও এটিকে জেলার গণকবর ও বধ্যভূমিগুলোর মধ্যে উল্লেখ করা হয়েছে।",
+      "summaryEn": "Pakistani troops set up a base at the BSCIC industrial estate at Chhatiani, beside the Pabna–Paksey road 3 km west of Pabna town, on the night of 25 March. During the war they buried there the bodies of people killed in Pabna. Freedom fighter Baby Islam described the estate as one of the army's main killing fields, and Muktijuddho Kosh lists it among the district's mass graves and killing fields.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৫ মার্চ – ডিসেম্বর ১৯৭১",
+        "displayEn": "25 March – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য নাম-না-জানা শহীদ",
+        "displayEn": "Countless unidentified victims",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371564,
+          "archiveUrl": "https://songramernotebook.com/archives/371564",
+          "evidenceSnippetBn": "পাবনার মুক্তিযোদ্ধা বেবী ইসলাম জানান, এই জেলার বিসিক শিল্পনগরী ছিল পাকসেনাদের অন্যতম বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371564,
+          "archiveUrl": "https://songramernotebook.com/archives/371564",
+          "evidenceSnippetBn": "তারা যুদ্ধাকালে পাবনায় হত্যাযজ্ঞ চালায় এবং এখানে লাশ পূতে রাখতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371564,
+          "archiveUrl": "https://songramernotebook.com/archives/371564",
+          "evidenceSnippetBn": "তারা যুদ্ধাকালে পাবনায় হত্যাযজ্ঞ চালায় এবং এখানে লাশ পূতে রাখতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485037,
+          "archiveUrl": "https://songramernotebook.com/archives/485037",
+          "evidenceSnippetBn": "এই জেলার বিসিক শিল্পনগরী এডওয়ার্ড কলেজ, হেমায়েতপুর, কৃষ্ণপুর, হাদল, নাগা ডেমরা, সাতবাড়িয়া, ডাব বাগান, নগরবাড়িঘাট প্রভৃতি স্থানে ছিল অসংখ্য গণকবর ও বধ্যভূমি।"
+        }
+      ]
+    },
+    "pabna-nagarbari-ghat": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলে পাকবাহিনী বেড়া থানার নগরবাড়িতে স্থায়ী ক্যাম্প স্থাপন করে, যা ছিল পাবনায় তাদের সবচেয়ে শক্তিশালী ঘাঁটি। শান্তি কমিটি, রাজাকার, আলবদর ও আলশামসের সহায়তায় বেড়া ও উত্তরবঙ্গের বিভিন্ন স্থান থেকে নারী-পুরুষদের ধরে এনে নির্যাতনের পর যমুনার তীরে গুলি বা বেয়নেটে হত্যা করে লাশ নদীতে ফেলা হতো; হিন্দু জনগোষ্ঠী বিশেষভাবে আক্রান্ত হয়। ১৩ সেপ্টেম্বর ধরা পড়া চার মুক্তিযোদ্ধাকে সারাদিন নির্যাতনের পর হাত-পা বেঁধে নদীতে ফেলে দেওয়া হয়। লাশ নদীতে ভাসিয়ে দেওয়ায় এখানে কোনো গণকবর পাওয়া যায়নি।",
+      "summaryEn": "In April 1971 the Pakistan Army set up a permanent camp at Nagarbari in Bera thana, its strongest base in Pabna. With the Peace Committee, Razakars, Al-Badr and Al-Shams, men and women seized from Bera and across North Bengal were tortured and then shot or bayoneted on the bank of the Jamuna and thrown into the river; the Hindu community was particularly targeted. On 13 September four captured freedom fighters were tortured all day and thrown, bound, into the river. Because bodies were cast into the river, no mass grave has been found here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (১৩ সেপ্টেম্বর চার মুক্তিযোদ্ধা হত্যা)",
+        "displayEn": "April – December 1971 (four freedom fighters killed on 13 September)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অগণিত (হিন্দু সম্প্রদায়ের শত শত মানুষসহ)",
+        "displayEn": "Countless (including hundreds from the Hindu community)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Peace Committee",
+        "Al-Badr",
+        "Al-Shams",
+        "Nuru Mia, Alhaj Entaj Uddin, Piru Mia, Asad (local collaborators)"
+      ],
+      "namedMartyrs": [
+        "গোলাম সরোয়ার সাধন",
+        "আলমগীর কবির স্বপন",
+        "নজরুল ইসলাম সাচ্চু",
+        "আব্দুর রাজ্জাক শাফি"
+      ],
+      "memorialStatus": "No mass grave has been found because bodies were thrown into the Jamuna.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মো. ছাবেদ আলী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500103,
+          "archiveUrl": "https://songramernotebook.com/archives/500103",
+          "evidenceSnippetBn": "তাঁদের গ্রুপ লিডার জাহাঙ্গীর হোসেন সেলিম পাকবাহিনীর ভ্যান থেকে লাফ দিয়ে প্রাণে বাঁচলেও সাধন, স্বপন, সাচ্চু ও শাফিকে নগরবাড়ি ঘাটের ক্যাম্পে নিয়ে যাওয়া হয়। রাজাকার ও পাকসেনারা মিলে সারাদিন তাঁদের ওপর নির্যাতন চালানোর পর সন্ধ্যার দিকে আধমরা অবস্থায় হাত-পা বেঁধে নদীতে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "azad-muktijuddher-kichu-kotha-pabna",
+          "entryAuthorBn": null,
+          "page": "৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371582,
+          "archiveUrl": "https://songramernotebook.com/archives/371582",
+          "evidenceSnippetBn": "১৯৭১ সালের এপ্রিলে পাক বাহিনী নগরবাড়িতে স্থায়ী ক্যাম্প প্রতিষ্ঠা করে। এই ক্যাম্পেই ছিল নগরবাড়ি এলাকায় হামলা চালানোর কেন্দ্র।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371582,
+          "archiveUrl": "https://songramernotebook.com/archives/371582",
+          "evidenceSnippetBn": "এছাড়া যুদ্ধকালীন সময়ে তারা নগরবাড়ি ঘাটকে বধ্যভূমি হিসেবে ব্যবহার করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371582,
+          "archiveUrl": "https://songramernotebook.com/archives/371582",
+          "evidenceSnippetBn": "এখানকার বাড়ি-ঘর পুড়িয়ে ভস্মীভূত করে তারা। এছাড়া যুদ্ধকালীন সময়ে তারা নগরবাড়ি ঘাটকে বধ্যভূমি হিসেবে ব্যবহার করে।"
+        }
+      ]
+    },
+    "pabna-hadol-killing-field": {
+      "summaryBn": "হিন্দুপ্রধান হাদল-কালিকাপুর গ্রামে পাবনা শহরসহ বিভিন্ন স্থান থেকে আনুমানিক ১০-১২শ মানুষ আশ্রয় নিয়েছিলেন। ২৪ মে রাতে প্রায় ৩০০ পাকসেনা গ্রামটি ঘিরে ফেলে এবং ভোর থেকে বেলা ১১টা পর্যন্ত হত্যা, লুট, ধর্ষণ ও অগ্নিসংযোগ চালায়; কালিকাপুরের সাহাপাড়ায় ১০-১৫ জনকে লাইনে দাঁড় করিয়ে গুলি করা হয়। নিহতদের অধিকাংশ ছিলেন আশ্রয় নিতে আসা বাইরের মানুষ। গ্রামের বিভিন্ন স্থানে ৯টি গণকবরের উল্লেখ আছে, যার সবচেয়ে বড়টি কুমড়াগাড়া শ্মশানের পাশে চিকনাই নদীর উত্তর পাড়ে।",
+      "summaryEn": "Some 1,000-1,200 people from Pabna town and elsewhere had sheltered in the Hindu-majority villages of Hadol and Kalikapur in Faridpur upazila. On the night of 24 May about 300 Pakistani troops surrounded the village and from dawn until 11 am carried out killings, looting, rape and arson; at Kalikapur's Sahapara 10-15 people were lined up and shot. Most of those killed were outsiders who had come for refuge. Nine mass graves are recorded across the villages, the largest on the north bank of the Chiknai river beside Kumragara cremation ground.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "২৪ মে ১৯৭১ রাতে গ্রাম ঘেরাও, পরদিন ভোর থেকে হত্যাযজ্ঞ (৯-১০ জ্যৈষ্ঠ)",
+        "displayEn": "Village surrounded on the night of 24 May 1971; killings from the following dawn"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অগণিত; ৯টি গণকবর (যেমন একটিতে ১০ জন, একটিতে ৮ জন)",
+        "displayEn": "Countless; nine mass graves (e.g. 10 in one, 8 in another)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "মধু সাহা"
+      ],
+      "memorialStatus": "No memorial at the site (as of the source).",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485805,
+          "archiveUrl": "https://songramernotebook.com/archives/485805",
+          "evidenceSnippetBn": "মুক্তিবাহিনীর ট্রেনিং ক্যাম্প ও আশ্রিত পরিবারগুলোর কাছে প্রচুর অর্থ ও স্বর্ণ অলংকার আছে—এ তথ্য পাকবাহিনীর কাছে পৌঁছালে তারা ২৪ মে, সোমবার রাতে ৩০০ সদস্যসহ পুরো গ্রামটি ঘিরে ফেলে। ভোরবেলা অপারেশন শুরু করে বেলা ১১টা পর্যন্ত হত্যা, লুট, ধর্ষণ, অগ্নিসংযোগসহ হেন কাজ নেই যা তারা করেনি।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371580,
+          "archiveUrl": "https://songramernotebook.com/archives/371580",
+          "evidenceSnippetBn": "পাবনা জেলার ফরিদপুর উপজেলার একটি প্রত্যান্ত এলাকার নাম হাদল।"
+        }
+      ]
+    },
+    "pabna-santhia-killing-field": {
+      "summaryBn": "পাবনার সাঁথিয়া থানার করমজা গ্রামে একটি গণকবর রয়েছে। গ্রামের প্রত্যক্ষদর্শী বিশ্বনাথ দাস ও গোপাল চন্দ্র দাসের ভাষ্যমতে এখানে ৮ জনকে একসঙ্গে কবর দেওয়া হয়েছিল এবং পরে সেখান থেকে হাড়গোড় তোলা হয়। এছাড়া একটি কৃষি ফার্মেও গণকবরের সন্ধান পাওয়া যায়।",
+      "summaryEn": "There is a mass grave in Koromja village, Santhia thana, Pabna. According to village eyewitnesses Biswanath Das and Gopal Chandra Das, eight people were buried there together and their remains were later exhumed. Another mass grave was also found at an agricultural farm.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৮ জনকে একসঙ্গে কবর (প্রত্যক্ষদর্শীদের ভাষ্য)",
+        "displayEn": "8 buried together (according to eyewitnesses)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371585,
+          "archiveUrl": "https://songramernotebook.com/archives/371585",
+          "evidenceSnippetBn": "পাবনার সাথিয়া থানার করমজা গ্রামে একটি গণকবর রয়েছে। এখানে ৮ জনকে একসঙ্গে কবর দেওয়া হয়েছিল বলে গ্রামের প্রত্যক্ষদর্শী বিশ্বনাথ দাস ও গোপাল চন্দ্র দাস জানান।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "০৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371585,
+          "archiveUrl": "https://songramernotebook.com/archives/371585",
+          "evidenceSnippetBn": "এছাড়াও কৃষি ফার্ম একটি গণকবরের সন্ধান পাওয়া যায়।"
+        }
+      ]
+    },
+    "pabna-baushgari-rupshi-mass-grave": {
+      "summaryBn": "সাঁথিয়া উপজেলার বাউশগাড়ি-রূপশিতে ১৪ মে সংঘটিত গণহত্যায় শহীদ প্রায় ৬০০ মানুষকে গণকবর দেওয়া হয়। শনাক্ত শহীদদের অনেকেই ফরিদপুর উপজেলার ডেমরার বাসিন্দা, যাঁদের মধ্যে কুণ্ডু, দাশ, ঘোষ ও প্রামাণিক পরিবারের সদস্যরা আছেন। ১৯৭২ সালে পাবনার সাহায্য ও পুনর্বাসন কমিটির দেওয়া তথ্যে রূপসীর বধ্যভূমিতে প্রায় তিনশ লোকের কঙ্কাল পাওয়ার কথা উল্লেখ আছে। ২০১০ সালে পার্শ্ববর্তী ডেমরা বাজারে একটি স্মৃতিস্তম্ভ নির্মিত হয়।",
+      "summaryEn": "About 600 people killed in the Baushgari-Rupshi massacre of 14 May were buried in a mass grave here in Santhia upazila. Many of the identified victims were residents of Demra in Faridpur upazila, including members of Kundu, Das, Ghosh and Pramanik families. A 1972 statement by Pabna's relief and rehabilitation committee records that skeletons of about 300 people were found at the Rupshi killing field. A memorial was built at nearby Demra Bazar in 2010.",
+      "date": {
+        "iso": "1971-05-14",
+        "displayBn": "১৪ মে ১৯৭১",
+        "displayEn": "14 May 1971"
+      },
+      "casualties": {
+        "min": 300,
+        "max": 600,
+        "displayBn": "প্রায় ৬০০ জন (জ্ঞানকোষ); প্রায় ৩০০ কঙ্কাল উদ্ধার (১৯৭২)",
+        "displayEn": "About 600 (Gyankosh); about 300 skeletons recovered (1972)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "প্রায় ৬০০",
+            "note": "Victims of the 14 May massacre buried here"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "প্রায় ৩০০ কঙ্কাল",
+            "note": "Skeletons found at the Rupshi (রূপসী) killing field, per 1972 statement of Abu Sayeed MCA"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "জগদীশ কুণ্ডু",
+        "নেপাল কুণ্ডু",
+        "ঋষিকেশ কুণ্ডু",
+        "গোরা দাশ",
+        "নিমাই দাশ",
+        "ফটিক ঘোষ",
+        "গোবিন্দ ঘোষ",
+        "কালা ঠাকুর",
+        "খোরশেদ আলী প্রামাণিক",
+        "খবির উদ্দিন প্রামাণিক",
+        "ইউসুফ আলী প্রামণিক",
+        "আলম সেখ",
+        "মলম সেখ",
+        "মহিন সেখ"
+      ],
+      "memorialStatus": "Memorial built in 2010 at Demra Bazar, Faridpur upazila, adjacent to Rupshi.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. আবদুল মজিদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501228,
+          "archiveUrl": "https://songramernotebook.com/archives/501228",
+          "evidenceSnippetBn": "১৪ই মে বাউশগাড়ি- রূপশি গণহত্যায় শহীদ প্রায় ৬০০ মানুষকে এখানে গণকবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484257,
+          "archiveUrl": "https://songramernotebook.com/archives/484257",
+          "evidenceSnippetBn": "রূপসীতে যে বধ্যভূমির সন্ধান পাওয়া যায়, তাতে প্রায় তিনশ লোকের কঙ্কাল পাওয়া গেছে।"
+        }
+      ]
+    },
+    "pabna-nagdemra-killing-field": {
+      "summaryBn": "সাঁথিয়া উপজেলার হিন্দু অধ্যুষিত নাগডেমরায় ১৯৭১ সালের জুনে পাকবাহিনী অতর্কিতে হামলা চালায়। তারা ঘরে ঘরে ঢুকে নারী ও শিশুদের হত্যা করে এবং বাকি গ্রামবাসীকে একটি খাদের ধারে সারিবদ্ধ করে গুলি করে। কয়েক ঘণ্টার মধ্যে প্রায় ৩০০-৪০০ মানুষ নিহত হন এবং গ্রামটি জনশূন্য হয়ে পড়ে।",
+      "summaryEn": "In June 1971 the Pakistan Army launched a surprise attack on Nagdemra, a Hindu-majority area of Santhia upazila. Troops went house to house killing women and children, then lined up the remaining villagers at the edge of a ditch and shot them. Within a few hours some 300-400 people were killed and the village was left deserted.",
+      "date": {
+        "iso": "1971-06",
+        "displayBn": "জুন ১৯৭১",
+        "displayEn": "June 1971"
+      },
+      "casualties": {
+        "min": 300,
+        "max": 400,
+        "displayBn": "প্রায় ৩০০-৪০০ জন",
+        "displayEn": "About 300-400",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "azad-muktijuddher-kichu-kotha-pabna",
+          "entryAuthorBn": null,
+          "page": "৩৮-৩৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371581,
+          "archiveUrl": "https://songramernotebook.com/archives/371581",
+          "evidenceSnippetBn": "পাবনার হিন্দু অধ্যুষিত এলাকা সাথিয়া উপজেলার নাগডেমরা। ১৯৭১ সালের জুনে পাক বাহিনী নাগডেমরায় অতর্কিতে আক্রমণ চালায়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371581,
+          "archiveUrl": "https://songramernotebook.com/archives/371581",
+          "evidenceSnippetBn": "এছাড়া অবশিষ্ট গ্রামবাসীকে একটি খাদের ধারে নিয়ে লাইন করে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371581,
+          "archiveUrl": "https://songramernotebook.com/archives/371581",
+          "evidenceSnippetBn": "সেদিন হানাদাররা এখানে প্রায় ৩/৪শ’ নর-নারী, বৃদ্ধ-যুবক, শিশুকে হত্যা করেছিল।"
+        }
+      ]
+    }
+  }
+}

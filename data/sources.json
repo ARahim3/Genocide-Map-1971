@@ -803,6 +803,37 @@
       "titleBn": "দৈনিক পূর্বদেশ (৩ ফেব্রুয়ারি ১৯৭২)",
       "year": 1972,
       "type": "newspaper"
+    },
+    "azad-muktijuddher-kichu-kotha-pabna": {
+      "title": "Muktijuddher Kichhu Kotha: Pabna Jela",
+      "titleBn": "মুক্তিযুদ্ধের কিছু কথা: পাবনা জেলা",
+      "author": "Abul Kalam Azad",
+      "authorBn": "আবুল কালাম আজাদ",
+      "type": "regional-history"
+    },
+    "daily-bangla-1972-02-08": {
+      "title": "Dainik Bangla (8 February 1972)",
+      "titleBn": "দৈনিক বাংলা (৮ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-02-07": {
+      "title": "Dainik Purbodesh (7 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৭ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1993-12-19": {
+      "title": "Daily Sangbad (19 December 1993)",
+      "titleBn": "দৈনিক সংবাদ (১৯ ডিসেম্বর ১৯৯৩)",
+      "year": 1993,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1993-07-09": {
+      "title": "Daily Sangbad (9 July 1993)",
+      "titleBn": "দৈনিক সংবাদ (৯ জুলাই ১৯৯৩)",
+      "year": 1993,
+      "type": "newspaper"
     }
   }
 }

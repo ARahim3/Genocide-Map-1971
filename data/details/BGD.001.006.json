@@ -5,12 +5,12 @@
     "district": "Pirojpur",
     "districtBn": "পিরোজপুর",
     "note": "Initial entry remapped from historical 1971 Greater Barishal archive during Phase 2A pilot; full Pirojpur extraction scheduled in alphabetical order.",
-    "lastUpdated": "2026-12-13"
+    "lastUpdated": "2026-12-14"
   },
   "sites": {
     "pirojpur-atghar-kuriana-peyarabagan": {
-      "summaryBn": "১৯৭১ সালের ৭, ৯ ও ১০ জুন তৎকালীন বরিশাল জেলার পিরোজপুর মহকুমার (বর্তমান পিরোজপুর জেলার নেছারাবাদ/স্বরূপকাঠি উপজেলা) আটঘর কুড়িয়ানা পেয়ারাবাগান এলাকায় আশ্রয় নেওয়া শত শত নিরস্ত্র নারী-পুরুষ ও শিশুর ওপর পাকিস্তানি সেনাবাহিনী ব্যাপক আক্রমণ চালায়। প্রত্যক্ষদর্শী ব্রজেন্দ্রনাথ মল্লিকের ভাষ্যমতে, হামলার পর কেবল আটঘর কুড়িয়ানার অধিবাসীদের মধ্য থেকেই ৪৮৩ জনের মৃতদেহ উদ্ধার করা হয়েছিল।",
-      "summaryEn": "On 7, 9, and 10 June 1971, Pakistani forces surrounded and attacked hundreds of civilians sheltering in the guava orchards of Atghar Kuriana (historically Pirojpur subdivision of Barishal; now Nesarabad/Swarupkathi Upazila, Pirojpur). According to survivor Brajendranath Mallik, 483 bodies were recovered from among the residents of Atghar Kuriana alone.",
+      "summaryBn": "১৯৭১ সালের ২৫ এপ্রিল বরিশাল শহর পতনের পর বরিশাল, ঝালকাঠি ও বিভিন্ন জেলা থেকে অসংখ্য মানুষ তৎকালীন পিরোজপুর মহকুমার (বর্তমান নেছারাবাদ/স্বরূপকাঠি উপজেলা) আটঘর-কুড়িয়ানার বিস্তীর্ণ পেয়ারা বাগানে আশ্রয় নেয়, এবং এলাকাটি একটি উদ্বাস্তু শিবিরে পরিণত হয়। রাজাকারদের মাধ্যমে খবর পেয়ে পাকিস্তানি সেনারা শর্ষিনা মাদ্রাসাকেন্দ্রিক রাজাকার-আলবদরদের সঙ্গে নিয়ে ৭, ৯ ও ১০ জুন পেয়ারা বাগানে ব্যাপক হামলা চালায়; তারা হত্যা, ধর্ষণ, লুট ও অগ্নিসংযোগ করে এবং বাগান কেটে উজাড় করে। মানিকসহ ২৯ জনকে গুলি করে হত্যা করা হয়, একদিনেই ২৫ শিশুকে হত্যা করা হয়। প্রত্যক্ষদর্শী ব্রজেন্দ্রনাথ মল্লিকের ভাষ্যমতে কেবল আটঘর কুড়িয়ানার অধিবাসীদের মধ্য থেকেই ৪৮৩ জনের মৃতদেহ উদ্ধার করা হয়েছিল।",
+      "summaryEn": "After Barishal town fell on 25 April 1971, large numbers of people from Barishal, Jhalokati and other districts took refuge in the extensive guava orchards of Atghar Kuriana (then Pirojpur subdivision of Barishal; now Nesarabad/Swarupkathi Upazila), which became a refugee camp. Tipped off by Razakars, Pakistani troops together with Razakars and Al-Badr from the Sharshina madrasa attacked the orchards on 7, 9 and 10 June, killing, raping, looting and burning, and cutting down the orchards. Twenty-nine people including one Manik were shot, and 25 children were killed in a single day. According to survivor Brajendranath Mallik, 483 bodies were recovered from among the residents of Atghar Kuriana alone.",
       "date": {
         "iso": "1971-06-07",
         "displayBn": "৭, ৯ ও ১০ জুন ১৯৭১",
@@ -26,11 +26,23 @@
             "sourceId": "muktijuddho-kosh-vol2",
             "estimate": "483 bodies recovered",
             "note": "Dr. M. A. Hasan entry citing eyewitness Brajendranath Mallik"
+          },
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "29 shot (incl. Manik); 25 children killed in one day; many others",
+            "note": "Habibullah Rasel entry (Kuriana killing field)"
           }
         ]
       },
-      "perpetrators": ["Pakistan Army"],
-      "namedMartyrs": [],
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "সুধীর বড়াল",
+        "মানিক"
+      ],
       "memorialStatus": null,
       "citations": [
         {
@@ -41,6 +53,988 @@
           "archivePostId": 485067,
           "archiveUrl": "https://songramernotebook.com/archives/485067",
           "evidenceSnippetBn": "সেদিন আটঘর কুড়িয়ানার অধিবাসীদের মধ্য থেকে ৪৮৩ জনের মৃতদেহ খুঁজে পাওয়া যায়।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "হাবিবুল্লাহ রাসেল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498200,
+          "archiveUrl": "https://songramernotebook.com/archives/498200",
+          "evidenceSnippetBn": "আটঘর-কুড়িয়ানার অধিকাংশ এলাকা জুড়ে পেয়ারা বাগান। ২৫শে এপ্রিল বরিশাল শহর পাকিস্তানি বাহিনীর নিয়ন্ত্রণে চলে গেলে বরিশাল এবং ঝালকাঠি শহর থেকে অসংখ্য মানুষ এসে এখানে নিরাপদ আশ্রয় নেয়। মুক্তিযুদ্ধের সময় অত্র এলাকায় পাকসেনা ও তাদের এ দেশীয় দোসরদের তৎপরতা বেড়ে গেলে সাধারণ মানুষ প্রাণ বাঁচাতে ঘরবাড়ি ছেড়ে পেয়ারা বাগানে আশ্রয় নেয়। বিভিন্ন জেলা থেকেও অসহায় মানুষ এসে এখানে নিরাপদ আশ্রয় নেয়। আটঘর- কুড়িয়ানার পেয়ারা বাগান পরিণত হয় এক উদ্বাস্তু শিবিরে।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "হাবিবুল্লাহ রাসেল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503415,
+          "archiveUrl": "https://songramernotebook.com/archives/503415",
+          "evidenceSnippetBn": "এখান থেকেই তারা আটঘর-কুড়িয়ানা পেয়ারা বাগানে আশ্রয় নেয়া অসহায় মানুষদের ওপর হামলা, পেয়ারা বাগান কেটে উজাড় এবং লুণ্ঠন ও অগ্নিসংযোগ করে।"
+        }
+      ]
+    },
+    "pirojpur-baleshwar-ferry-ghat": {
+      "summaryBn": "পিরোজপুর শহরে বলেশ্বর নদের পুরাতন খেয়াঘাটের সিঁড়িতে নিরীহ বাঙালিদের দাঁড় করিয়ে গুলি করে হত্যা করা হতো; এটি জেলার বৃহত্তম বধ্যভূমি হিসেবে পরিচিত। ১৯৭১ সালের ৫ মে (অন্য সূত্রে ৬ মে) এখানে মহকুমা প্রশাসক আ. রাজ্জাক, ম্যাজিস্ট্রেট সাঈফ মিজানুর রহমান, মহকুমা পুলিশ অফিসার ফয়জুর রহমান আহম্মেদ ও দারোগা হীরেন্দ্র মহাজনসহ অনেককে হত্যা করা হয়; সূত্রমতে পাকিস্তানি ক্যাপ্টেন এজাজ নিজে গুলি চালায় এবং স্থানীয় দালালরা সহযোগিতা করে। এখানে সহস্রাধিক মানুষ শহীদ হন বলে উল্লেখ রয়েছে।",
+      "summaryEn": "The steps of the old ferry ghat on the Baleshwar River in Pirojpur town were used to line up and shoot unarmed Bengalis, and the site is described as the largest killing field in the district. On 5 May 1971 (6 May in another source) the subdivisional officer A. Razzak, magistrate Saif Mizanur Rahman, subdivisional police officer Foyzur Rahman Ahmed, anti-corruption inspector Hirendra Mahajan and others were shot here, reportedly by Pakistani Captain Ejaz himself with help from local collaborators. Sources state that more than a thousand people were killed at this ghat.",
+      "date": {
+        "iso": "1971-05-05",
+        "displayBn": "৫ মে ১৯৭১ (অন্য সূত্রে ৬ মে) ও পরবর্তী সময়",
+        "displayEn": "5 May 1971 (6 May per another source) and after"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "সহস্রাধিক",
+        "displayEn": "1,000+",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Over 1,000 killed; largest killing field in the district",
+            "note": "Liberation War Museum compilation (Biswas, Hasan, Muktijuddho Kosh Vol. 3, Regional History Vol. 1, Daily Sangbad 9 Jul 1993)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Numerous unarmed Bengalis (no figure)",
+            "note": "Dr. M. A. Hasan entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Captain Ejaz (Pakistan Army)",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "আ. রাজ্জাক",
+        "সাঈফ মিজানুর রহমান",
+        "ফয়জুর রহমান আহম্মেদ",
+        "হীরেন্দ্র মহাজন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485182,
+          "archiveUrl": "https://songramernotebook.com/archives/485182",
+          "evidenceSnippetBn": "পিরোজপুর শহরের বলেশ্বর নদীর ঘাটের একটি সিঁড়ির ওপর দাঁড় করিয়ে হত্যা করা হতো নিরীহ বাঙালিদের।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৪, ৩৩৯-৩৪২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371586,
+          "archiveUrl": "https://songramernotebook.com/archives/371586",
+          "evidenceSnippetBn": "পিরোজপুর শহরের বালেশ্বর নদ সংলগ্ন (পুরাতন) খেয়াঘাটের সিড়িতে ৫ মে অনেক নিরীহ মানুষকে দাঁড় করিয়ে ব্রাশ ফায়ার করে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371586,
+          "archiveUrl": "https://songramernotebook.com/archives/371586",
+          "evidenceSnippetBn": "এসময় মহকুমা প্রশাসক আ. রাজ্জাক, প্রথম শ্রেণীর ম্যাজিস্ট্রেট সাঈফ মিজানুর রহমান, মহকুমা পুলিশ অফিসার ফয়জুর রহমান আহম্মেদ, জেলা দুর্নীতি দমন বিভাগের দারোগা হীরেন্দ্র মহাজনকে দখলদার বাহিনী ক্যাপ্টেন এজাজ নিজেই গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371586,
+          "archiveUrl": "https://songramernotebook.com/archives/371586",
+          "evidenceSnippetBn": "বালেশ্বর নদ বধ্যভূমি জেলার সব চেয়ে বড় বধ্যভূমি হিসেবে পরিচিত। এখানে সহস্রাধিক নিরীহ মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol1",
+          "entryAuthorBn": null,
+          "page": "১৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371586,
+          "archiveUrl": "https://songramernotebook.com/archives/371586",
+          "evidenceSnippetBn": "অন্যসূত্রে দেখা যায়-পিরোজপুর শহরের বালেশ্বর নদীর ঘাটের ওপর দাঁড় করিয়ে পাক বাহিনীরা অসংখ্য নিরীহ বাঙালিদের হত্যা করত।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-07-09",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371586,
+          "archiveUrl": "https://songramernotebook.com/archives/371586",
+          "evidenceSnippetBn": "তারা স্থানীয় দালালদের সহযোগিতায় একাত্তরের ৬ মে দূর্নীতি দমন বিভাগের দারোগা হীরেন্দ্র মহাজনসহ আরো কয়েকজনকে এই ঘাটে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "pirojpur-chandmari-killing-field": {
+      "summaryBn": "পিরোজপুর শহরে বালেশ্বর নদের পুরাতন খেয়াঘাট বধ্যভূমির অদূরে চাঁদমারী নামের স্থানটিও ১৯৭১ সালে একটি বধ্যভূমি ছিল। সূত্র অনুযায়ী এখানে অসংখ্য মানুষকে হত্যা করা হয়; নিহতদের সংখ্যা বা তারিখ উল্লেখ নেই।",
+      "summaryEn": "Chandmari, close to the old Baleshwar ferry-ghat killing field in Pirojpur town, was another killing site in 1971. The source states that countless people were killed here but gives no figure or date.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Countless (no figure given)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Countless",
+            "note": "Archive post #371589 (no source cited)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371589,
+          "archiveUrl": "https://songramernotebook.com/archives/371589",
+          "evidenceSnippetBn": "পিরোজপুর শহরের বালেশ্বর নদ সংলগ্ন (পুরাতন) খেয়াঘাটের বধ্যভূমি অদূরে চাঁদমারী বধ্যভূমিতেও অসংখ্য মানুষকে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "pirojpur-hularhat-river-port-killing-field": {
+      "summaryBn": "কচা নদের তীরে হুলারহাট নৌবন্দরের ঘাটেও ১৯৭১ সালে হত্যাযজ্ঞ চালানো হয় এবং বন্দরের তীরে একটি বধ্যভূমি রয়েছে বলে সূত্রে উল্লেখ আছে। পাকিস্তানি বাহিনী এই নৌবন্দর দিয়েই ২ মে পিরোজপুরে প্রবেশ করেছিল। নিহতের সংখ্যা জানা যায়নি।",
+      "summaryEn": "Sources record killings at the river ghat of Hularhat, the river port on the Kocha River, and a killing field on the port's bank. Pakistani troops had entered Pirojpur through this port on 2 May 1971. No casualty figure is given.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485182,
+          "archiveUrl": "https://songramernotebook.com/archives/485182",
+          "evidenceSnippetBn": "হুলারহাটের নদীঘাট ও কাউখালীর নদীঘাটেও চলত হত্যাযজ্ঞ।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371589,
+          "archiveUrl": "https://songramernotebook.com/archives/371589",
+          "evidenceSnippetBn": "হুলারহাট নৌবন্দের তীরে রয়েছে আরও একটি বধ্যভূমি।"
+        }
+      ]
+    },
+    "pirojpur-machhimpur-krishnanagar-mondolpara-massacre": {
+      "summaryBn": "১৯৭১ সালের ২ মে ক্যাপ্টেন এজাজের নেতৃত্বে পাকিস্তানি বাহিনী কচা নদের হুলারহাট নৌবন্দর হয়ে পিরোজপুরে ঢোকে। শহরের দিকে আসার পথে তারা মাছিমপুর, কৃষ্ণনগর ও মন্ডলপাড়ায় গুলি চালিয়ে ২৮ জন নিরীহ বাঙালিকে হত্যা করে এবং ঘরবাড়িতে আগুন দেয়।",
+      "summaryEn": "On 2 May 1971 Pakistani troops led by Captain Ejaz entered Pirojpur via the Hularhat river port on the Kocha River. On their way into town they opened fire in Machhimpur, Krishnanagar and Mondolpara, killing 28 unarmed Bengalis, and set houses on fire.",
+      "date": {
+        "iso": "1971-05-02",
+        "displayBn": "২ মে ১৯৭১",
+        "displayEn": "2 May 1971"
+      },
+      "casualties": {
+        "min": 28,
+        "max": 28,
+        "displayBn": "২৮ জন",
+        "displayEn": "28",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "28 shot dead",
+            "note": "Archive post #371588 (no source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Captain Ejaz (Pakistan Army)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371588,
+          "archiveUrl": "https://songramernotebook.com/archives/371588",
+          "evidenceSnippetBn": "ক্যাপ্টেন এজাজের নেতৃত্বে ২ মে পিরোজপুরে পাক হানাদার বাহিনী প্রবেশ করে। কচা নদের হুলারহাট নৌ বন্দর দিয়ে পাক সেনারা আসার পথে শহরের মাছিমপুর, কৃষ্ণনগর ও মন্ডলপাড়ায় হত্যাযজ্ঞ চালায়। এতে ২৮ জন নিরীহ বাঙালি গুলিবিদ্ধ হয়ে নিহত হন।"
+        }
+      ]
+    },
+    "pirojpur-tejdaskathi-school-killing-field": {
+      "summaryBn": "১৯৭১ সালের জুনে পাকিস্তানি সেনারা পিরোজপুর সদরের টোনা ইউনিয়নের তেজদাসকাঠী প্রাথমিক বিদ্যালয়ের পাশে খালের পাড়ে (খেজুরতলা) একসঙ্গে ২৩ জনকে হত্যা করে। একই সূত্রে কদমতলার পোরগোলা এবং জুজখোলা গ্রামের আইউব আলী মেম্বরের পরিবারের ১৪ জনকে হত্যার কথাও উল্লেখ আছে; সদর উপজেলার এসব বধ্যভূমিতে সব মিলিয়ে ৫ সহস্রাধিক নারী-পুরুষ নিহত হন বলে দাবি করা হয়েছে।",
+      "summaryEn": "In June 1971 Pakistani soldiers killed 23 people together on the canal bank beside Tejdaskathi Primary School (Khejurtala) in Tona Union, Pirojpur Sadar. The same compilation also mentions killings at Porgola in Kadamtala and of 14 members of Ayub Ali Member's family in Jujkhola village, and states that more than 5,000 men and women were killed across these Sadar killing fields combined.",
+      "date": {
+        "iso": "1971-06",
+        "displayBn": "জুন ১৯৭১",
+        "displayEn": "June 1971"
+      },
+      "casualties": {
+        "min": 23,
+        "max": null,
+        "displayBn": "২৩ জন (তেজদাসকাঠী); সদরের বধ্যভূমিগুলোতে সম্মিলিতভাবে ৫ সহস্রাধিক বলে উল্লেখ",
+        "displayEn": "23 (Tejdaskathi); 5,000+ reported across the Sadar killing fields combined",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "23 killed at Tejdaskathi; 5,000+ across Sadar killing fields combined",
+            "note": "Liberation War Museum compilation (Biswas, Hasan, Muktijuddho Kosh Vol. 2, Regional History Vol. 1, Daily Sangbad 9 Jul 1993)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৩৪১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371602,
+          "archiveUrl": "https://songramernotebook.com/archives/371602",
+          "evidenceSnippetBn": "সদর উপজেলার কদমতলার পোরগোলা, টোনা ইউনিয়নের তেজদাসকাঠীর খেজুরতলায় ২৩ জনকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371602,
+          "archiveUrl": "https://songramernotebook.com/archives/371602",
+          "evidenceSnippetBn": "এছাড়া জুজখোলা গ্রামের আইউব আলী মেম্বরের পরিবারের ১৪ জনকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৫৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371602,
+          "archiveUrl": "https://songramernotebook.com/archives/371602",
+          "evidenceSnippetBn": "এসব বধ্যভূমিতে ৫ সহস্রাধিক নারী-পুরুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol1",
+          "entryAuthorBn": null,
+          "page": "১৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371602,
+          "archiveUrl": "https://songramernotebook.com/archives/371602",
+          "evidenceSnippetBn": "অন্যসূত্রে বলা হয়েছে – একাত্তরের জুনে পাকসেনারা পিরোজপুর সদর থানার তেজদাসকাঠী প্রাথমিক বিদ্যালয় সংলগ্ন খালের পাড়ে একসঙ্গে ২৩ জনকে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-07-09",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371602,
+          "archiveUrl": "https://songramernotebook.com/archives/371602",
+          "evidenceSnippetBn": "অন্যসূত্রে বলা হয়েছে – একাত্তরের জুনে পাকসেনারা পিরোজপুর সদর থানার তেজদাসকাঠী প্রাথমিক বিদ্যালয় সংলগ্ন খালের পাড়ে একসঙ্গে ২৩ জনকে হত্যা করে।"
+        }
+      ]
+    },
+    "pirojpur-parerhat-fish-port-killing-field": {
+      "summaryBn": "পিরোজপুর সদর উপজেলার পাড়েরহাট মৎস্য বন্দরে ১৯৭১ সালের একটি বধ্যভূমি রয়েছে বলে মুক্তিযুদ্ধ জাদুঘরের সংকলনে উল্লেখ আছে। এখানে আলাদাভাবে নিহতের সংখ্যা দেওয়া নেই; সদরের কয়েকটি বধ্যভূমি মিলিয়ে ৫ সহস্রাধিক মানুষ হত্যার কথা বলা হয়েছে।",
+      "summaryEn": "A Liberation War Museum compilation records a 1971 killing field at the Parerhat fish port in Pirojpur Sadar Upazila. No separate figure is given for this site; the entry states that more than 5,000 people were killed across several Sadar killing fields combined.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা আলাদাভাবে উল্লেখ নেই (সদরের বধ্যভূমিগুলোতে সম্মিলিতভাবে ৫ সহস্রাধিক)",
+        "displayEn": "Not given separately (5,000+ across Sadar killing fields combined)",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৩৪১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371602,
+          "archiveUrl": "https://songramernotebook.com/archives/371602",
+          "evidenceSnippetBn": "সদর উপজেলার পাড়েরহাট মৎস্য বন্দরেও রয়েছে একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371602,
+          "archiveUrl": "https://songramernotebook.com/archives/371602",
+          "evidenceSnippetBn": "সদর উপজেলার পাড়েরহাট মৎস্য বন্দরেও রয়েছে একটি বধ্যভূমি। এসব বধ্যভূমিতে ৫ সহস্রাধিক নারী-পুরুষকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "pirojpur-kawkhali-launch-ghat-killing-field": {
+      "summaryBn": "কাউখালী লঞ্চঘাট ছিল পিরোজপুরের একটি বড় বধ্যভূমি; এই নদীঘাটে নিয়মিত হত্যাযজ্ঞ চলত এবং এখানে একটি গণকবরও রয়েছে। সুভাষ চন্দ্র দত্ত ও কালু মহাজনসহ আওয়ামী লীগের ৫ জনকে এখানে কুড়াল দিয়ে কুপিয়ে হত্যা করা হয়; ২২ মে পিরোজপুর কলেজের ছাত্র মোক্তদিরুল ইসলামকেও এখানে নির্যাতন করে হত্যা করা হয়। সূত্রমতে এখানে সহস্রাধিক নারী-পুরুষকে নির্যাতন করে হত্যা করা হয়।",
+      "summaryEn": "The Kawkhali launch ghat was one of Pirojpur's major killing fields: killings were carried out regularly at this river ghat, and a mass grave lies there. Five Awami League members, including Subhash Chandra Dutta and Kalu Mahajan, were hacked to death with axes here, and on 22 May 1971 Pirojpur College student Moktadirul Islam was tortured and killed at the ghat. Sources state that more than a thousand men and women were tortured and killed here.",
+      "date": {
+        "iso": "1971-05-22",
+        "displayBn": "১৯৭১ (২২ মে মোক্তদিরুল ইসলাম হত্যা)",
+        "displayEn": "1971 (Moktadirul Islam killed 22 May)"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "সহস্রাধিক (আওয়ামী লীগের ৫ জনসহ)",
+        "displayEn": "1,000+ (including 5 Awami League members)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "5 Awami League members plus over 1,000 men and women",
+            "note": "Liberation War Museum compilation (Biswas, Hasan, Muktijuddho Kosh Vols. 2–3, Daily Sangbad 9 Jul 1993)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "সুভাষ চন্দ্র দত্ত",
+        "কালু মহাজন",
+        "মোক্তদিরুল ইসলাম"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485182,
+          "archiveUrl": "https://songramernotebook.com/archives/485182",
+          "evidenceSnippetBn": "হুলারহাটের নদীঘাট ও কাউখালীর নদীঘাটেও চলত হত্যাযজ্ঞ। এ ছাড়া মঠবাড়িয়া ও কাউখালী ঘাটে রয়েছে দুটি গণকবর।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৪-১১৫, ৩৪১-৩৪২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371612,
+          "archiveUrl": "https://songramernotebook.com/archives/371612",
+          "evidenceSnippetBn": "পিরোজপুর কাউখালী লঞ্চঘাটে রয়েছে একটি বড় বধ্যভূমি। এখানে কুড়াল দিয়ে কুপিয়ে হত্যা করা হয় সুভাষ চন্দ্র দত্ত ও কালু মহাজনসহ আওয়ামী লীগের ৫ জনকে এছাড়াও সহস্রাধিক নারী-পুরুষকে নির্যাতন করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৬-৪২৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371612,
+          "archiveUrl": "https://songramernotebook.com/archives/371612",
+          "evidenceSnippetBn": "এখানে কুড়াল দিয়ে কুপিয়ে হত্যা করা হয় সুভাষ চন্দ্র দত্ত ও কালু মহাজনসহ আওয়ামী লীগের ৫ জনকে এছাড়াও সহস্রাধিক নারী-পুরুষকে নির্যাতন করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৫৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371612,
+          "archiveUrl": "https://songramernotebook.com/archives/371612",
+          "evidenceSnippetBn": "অন্যসূত্রে বলা হয়েছে- একাত্তরের ২২ মে কাউখালি লঞ্চঘাটে পিরোজপুর কলেজের ছাত্র মোক্তদিরুল ইসলামকে হাত-পা ভেঙে নির্মমভাবে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371612,
+          "archiveUrl": "https://songramernotebook.com/archives/371612",
+          "evidenceSnippetBn": "কাউখালির জনৈক সুভাষ দত্তকে এই ঘাটে কুড়াল দিয়ে কুপিয়ে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-07-09",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371612,
+          "archiveUrl": "https://songramernotebook.com/archives/371612",
+          "evidenceSnippetBn": "পিরোজপুর কাউখালী লঞ্চঘাটে রয়েছে একটি বড় বধ্যভূমি।"
+        }
+      ]
+    },
+    "pirojpur-mathbaria-killing-field": {
+      "summaryBn": "মঠবাড়িয়া থানায় ১৯৭১ সালে কয়েকটি বধ্যভূমি ছিল: ধানীসাফা ইউনিয়নের ফুলঝুড়ি, মিরুখালী-সাপলেজা ইউনিয়নের বাড়ৈবাড়ি এবং বড় মাছুয়া ইউনিয়নের স্টিমার ঘাট; এছাড়া মঠবাড়িয়ার ঘাটে একটি গণকবর রয়েছে। সূর্যমনি বেড়িবাঁধসহ এসব বধ্যভূমিতে সম্মিলিতভাবে সাড়ে তিন হাজারেরও বেশি বাঙালিকে হত্যা করা হয় বলে উল্লেখ আছে।",
+      "summaryEn": "Mathbaria thana had several killing fields in 1971: Fuljhuri in Dhanisafa Union, the Barai Bari in Mirukhali-Sapleja Union and the steamer ghat in Boro Machhua Union, and a mass grave lies at the Mathbaria ghat. Together with the Surjamoni embankment, more than 3,500 Bengalis are reported to have been killed at these sites.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 3500,
+        "max": null,
+        "displayBn": "সাড়ে ৩ সহস্রাধিক (সূর্যমনি বেড়িবাঁধসহ এসব বধ্যভূমিতে সম্মিলিতভাবে)",
+        "displayEn": "3,500+ (combined across these sites incl. Surjamoni embankment)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3,500+ across Surjamoni, Fuljhuri, Barai Bari and steamer ghat combined",
+            "note": "Archive post #371603 (no source cited)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371603,
+          "archiveUrl": "https://songramernotebook.com/archives/371603",
+          "evidenceSnippetBn": "এখানে রয়েছে ধানীসাফা ইউনিয়নের ফুলঝুড়ি, মিরুখালী-সাপলেজা ইউনিয়নের বাড়ৈবাড়ি, বড় মাছুয়া ইউনিয়নের স্টিমার ঘাট বধ্যভূমি। এসব বধ্যভূমিতে সাড়ে ৩ সহস্রাধিক বাঙালিকে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485182,
+          "archiveUrl": "https://songramernotebook.com/archives/485182",
+          "evidenceSnippetBn": "এ ছাড়া মঠবাড়িয়া ও কাউখালী ঘাটে রয়েছে দুটি গণকবর।"
+        }
+      ]
+    },
+    "pirojpur-surjamoni-beribandh-killing-field": {
+      "summaryBn": "মঠবাড়িয়া থানার সূর্যমনি বেড়িবাঁধ ১৯৭১ সালের অন্যতম প্রধান বধ্যভূমি হিসেবে উল্লেখিত। এখানে আলাদাভাবে নিহতের সংখ্যা দেওয়া নেই; ফুলঝুড়ি, বাড়ৈবাড়ি ও স্টিমার ঘাটসহ থানার এসব বধ্যভূমিতে সম্মিলিতভাবে সাড়ে তিন হাজারের বেশি মানুষ হত্যার কথা বলা হয়েছে।",
+      "summaryEn": "The Surjamoni embankment is named as one of the principal killing fields of Mathbaria thana in 1971. No separate figure is given for it; the source reports more than 3,500 people killed across this and the thana's other killing fields (Fuljhuri, Barai Bari, steamer ghat) combined.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "আলাদাভাবে উল্লেখ নেই (মঠবাড়িয়ার বধ্যভূমিগুলোতে সম্মিলিতভাবে সাড়ে ৩ সহস্রাধিক)",
+        "displayEn": "Not given separately (3,500+ across Mathbaria sites combined)",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371603,
+          "archiveUrl": "https://songramernotebook.com/archives/371603",
+          "evidenceSnippetBn": "মঠবাড়ীয়া থানার (উপজেলা) সূর্যমনি বেড়িবাঁধ বধ্যভূমি অন্যতম।"
+        }
+      ]
+    },
+    "pirojpur-bhandaria-killing-fields": {
+      "summaryBn": "১৯৭১ সালে ভাণ্ডারিয়া থানার পশারিবুনিয়া, কাপালির হাট ও ভাণ্ডারিয়া খেয়াঘাট বধ্যভূমিতে পরিণত হয়। সূত্রমতে এসব স্থানে অসংখ্য মানুষকে জবাই করে ও বেয়নেট দিয়ে আঘাত করে হত্যা করা হয়; ঘাতকদের পরিচয় ও নিহতের সংখ্যা নির্দিষ্টভাবে উল্লেখ নেই।",
+      "summaryEn": "In 1971 Pashari Bunia, Kapalir Hat and the Bhandaria ferry ghat in Bhandaria thana became killing fields. The source says countless people were killed there by slaughter and bayonet, without naming the perpetrators or giving a figure.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Countless",
+            "note": "Archive post #371608 (no source cited)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371608,
+          "archiveUrl": "https://songramernotebook.com/archives/371608",
+          "evidenceSnippetBn": "ভাণ্ডারদিয়া থানার পশারিবুনিয়া, কাপালির হাট, ভাণ্ডারদিয়া খেয়া ঘাটের বধ্যভূমিতে অসংখ্য মানুষকে জবাই করে ও বেয়োনেট দিয়ে খুঁচিয়ে খুঁচিয়ে হত্যা করে হায়েনার দল।"
+        }
+      ]
+    },
+    "pirojpur-nazirpur-killing-fields": {
+      "summaryBn": "নাজিরপুর থানার শ্রীরামকাঠী, গাবতলা, চৌঠাইমহল, কালিকাঠী, চালিতাবাড়ী, ঘোষকাঠী, দীর্ঘা, গোবর্ধন, বলিবাবলা, শাখারীকাঠী ও রঘুনাথপুরসহ বিভিন্ন স্থানে ১৯৭১ সালে বধ্যভূমি গড়ে ওঠে। সূত্র অনুযায়ী এসব বধ্যভূমিতে নাজিরপুরের সহস্রাধিক স্বাধীনতাকামী মানুষ প্রাণ হারান।",
+      "summaryEn": "In 1971 killing fields arose at several places in Nazirpur thana, including Sriramkathi, Gabtala, Chouthaimahal, Kalikathi, Chalitabari, Ghoshkathi, Dirgha, Gobardhan, Balibabla, Shakharikathi and Raghunathpur. According to the source, more than a thousand freedom-seeking people of Nazirpur were killed at these sites.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "সহস্রাধিক (এসব বধ্যভূমিতে সম্মিলিতভাবে)",
+        "displayEn": "1,000+ (across these sites combined)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Over 1,000 across the listed sites",
+            "note": "Archive post #371606 (no source cited)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371606,
+          "archiveUrl": "https://songramernotebook.com/archives/371606",
+          "evidenceSnippetBn": "নাজিরপুর থানার শ্রীরামকাঠী, গাবতলা, চৌঠাইমহল, কালিকাঠী, চালিতাবাড়ী, ঘোষকাঠী, দীর্ঘা, গোবর্ধন, বলিবাবলা, শাখারীকাঠী, রঘুনাথপুর বধ্যভূমিতে প্রাণ দেন সহস্রাধিক স্বাধীনতাকামী নাজিরপুরবাসী।"
+        }
+      ]
+    },
+    "pirojpur-daihari-union-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৪ মে পাকিস্তানি হানাদার বাহিনী পিরোজপুরের দইহারি ইউনিয়ন পরিষদের চেয়ারম্যানের বাড়িতে ১৭ জনকে গুলি করে হত্যা করে। মুক্তিযুদ্ধ জাদুঘরের সংকলনে একাধিক গ্রন্থ ও দৈনিক সংবাদের প্রতিবেদনের ভিত্তিতে ঘটনাটি নথিভুক্ত।",
+      "summaryEn": "On 24 May 1971 Pakistani forces shot dead 17 people at the house of the Daihari Union Parishad chairman in Pirojpur. The killing is recorded in a Liberation War Museum compilation drawing on several books and a Daily Sangbad report.",
+      "date": {
+        "iso": "1971-05-24",
+        "displayBn": "২৪ মে ১৯৭১",
+        "displayEn": "24 May 1971"
+      },
+      "casualties": {
+        "min": 17,
+        "max": 17,
+        "displayBn": "১৭ জন",
+        "displayEn": "17",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "17 shot dead",
+            "note": "Liberation War Museum compilation (Biswas, Hasan, Regional History Vol. 1, Daily Sangbad 9 Jul 1993)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৩৪১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371609,
+          "archiveUrl": "https://songramernotebook.com/archives/371609",
+          "evidenceSnippetBn": "একাত্তরের ২৪ মে পাক হানাদার বাহিনী পিরোজপুরের দইহারি ইউনিয়ন পরিষদের চেয়ারম্যান বাড়িতে ১৭ জনকে নির্মমভাবে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371609,
+          "archiveUrl": "https://songramernotebook.com/archives/371609",
+          "evidenceSnippetBn": "একাত্তরের ২৪ মে পাক হানাদার বাহিনী পিরোজপুরের দইহারি ইউনিয়ন পরিষদের চেয়ারম্যান বাড়িতে ১৭ জনকে নির্মমভাবে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol1",
+          "entryAuthorBn": null,
+          "page": "১৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371609,
+          "archiveUrl": "https://songramernotebook.com/archives/371609",
+          "evidenceSnippetBn": "একাত্তরের ২৪ মে পাক হানাদার বাহিনী পিরোজপুরের দইহারি ইউনিয়ন পরিষদের চেয়ারম্যান বাড়িতে ১৭ জনকে নির্মমভাবে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-07-09",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371609,
+          "archiveUrl": "https://songramernotebook.com/archives/371609",
+          "evidenceSnippetBn": "একাত্তরের ২৪ মে পাক হানাদার বাহিনী পিরোজপুরের দইহারি ইউনিয়ন পরিষদের চেয়ারম্যান বাড়িতে ১৭ জনকে নির্মমভাবে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "pirojpur-sohagdal-mass-grave": {
+      "summaryBn": "ইন্দরহাট বন্দর পুড়িয়ে ফেরার পথে পাকিস্তানি বাহিনী রাজাকারদের তথ্যের ভিত্তিতে স্বরূপকাঠির সোহাগদল গ্রামের বরচাকাঠির মাঝিবাড়ি আক্রমণ করে, যেখানে মুক্তিযোদ্ধারা আশ্রয় নিতেন। সেখান থেকে একই পরিবারের ৭ জনকে ধরে নিয়ে ১৯৭১ সালের ৮ নভেম্বর একই দড়িতে বেঁধে সোহাগদল ভূমি অফিসের সামনে গুলি করে হত্যা করা হয়। দুই দিন পর গ্রামবাসী বরচাকাঠিতে নদীর পাড়ে সাতজনকে একই কবরে মাটিচাপা দেন; গণকবরটি আজও টিকে আছে।",
+      "summaryEn": "Returning from burning Indarhat bazar, Pakistani troops acting on Razakar information raided the Majhi Bari at Barachakathi in Sohagdal village, Swarupkathi, a house used by freedom fighters. Seven members of one family were taken away and, on 8 November 1971, tied to a single rope and shot in front of the Sohagdal land office. Two days later villagers buried all seven in a single grave on the riverbank at Barachakathi; the mass grave still stands.",
+      "date": {
+        "iso": "1971-11-08",
+        "displayBn": "৮ নভেম্বর ১৯৭১",
+        "displayEn": "8 November 1971"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন (একই পরিবারের)",
+        "displayEn": "7 (members of one family)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "7 of one family",
+            "note": "Riaz Ahmed entry"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "7 of one family",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Single mass grave of the seven victims at Barachakathi, Sohagdal, described as still standing.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485762,
+          "archiveUrl": "https://songramernotebook.com/archives/485762",
+          "evidenceSnippetBn": "স্বরূপকাঠির সোহাগদল গ্রামে একই পরিবারের ৭ জন পাকহানাদার বাহিনীর গুলিতে নিহত হন। পাকবাহিনী ইন্দরহাট বন্দর জ্বালিয়ে দিয়ে চলে যাওয়ার সময় রাজাকারদের সহায়তায় সোহাগদল গ্রামের বরচাকাঠির মাঝিবাড়ি আক্রমণ করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485762,
+          "archiveUrl": "https://songramernotebook.com/archives/485762",
+          "evidenceSnippetBn": "৮ নভেম্বর একই দড়িতে বেঁধে সোহাগদল ভূমি অফিসের সামনে দাঁড় করিয়ে পেছন থেকে ব্রাশফায়ার করে হত্যা করে। দুদিন পর গ্রামের ৪ জন লোকের সহায়তায় বরচাকাঠিতে নদীর পাড়ে তাদের মাটিচাপা দিয়ে রাখা হয়। দাফনের কাপড়ের অভাবে গ্রামবাসী এ ৭ শহীদকে একই কবরে মাটিচাপা দিয়ে রাখেন।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৩৪১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371607,
+          "archiveUrl": "https://songramernotebook.com/archives/371607",
+          "evidenceSnippetBn": "পিরোজপুরের স্বরূপকাঠি থানার সোহাগদল গ্রামের একই পরিবারের ৭ জনকে পাক হানাদার বাহিনী গুলি করে হত্যা করে ফেলে রেখে যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371607,
+          "archiveUrl": "https://songramernotebook.com/archives/371607",
+          "evidenceSnippetBn": "গ্রামবাসী এই ৭ জন শহীদকে একই কবরে মাটি চাপা দিয়ে রাখে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২২৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371607,
+          "archiveUrl": "https://songramernotebook.com/archives/371607",
+          "evidenceSnippetBn": "সোহাগদলের এই গণকবরটি এখনও একাত্তরের গণহত্যার সাক্ষ্য বহন করছে।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol1",
+          "entryAuthorBn": null,
+          "page": "১৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371607,
+          "archiveUrl": "https://songramernotebook.com/archives/371607",
+          "evidenceSnippetBn": "পিরোজপুরের স্বরূপকাঠি থানার সোহাগদল গ্রামের একই পরিবারের ৭ জনকে পাক হানাদার বাহিনী গুলি করে হত্যা করে ফেলে রেখে যায়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-07-09",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371607,
+          "archiveUrl": "https://songramernotebook.com/archives/371607",
+          "evidenceSnippetBn": "গ্রামবাসী এই ৭ জন শহীদকে একই কবরে মাটি চাপা দিয়ে রাখে। সোহাগদলের এই গণকবরটি এখনও একাত্তরের গণহত্যার সাক্ষ্য বহন করছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371607,
+          "archiveUrl": "https://songramernotebook.com/archives/371607",
+          "evidenceSnippetBn": "বরছাকাঠীতে একই পরিবারের ৭ জনকে একই দড়িতে বেঁধে গুলি করে হত্যা করে এবং পরে গর্ত করে তাঁদের কবর দেওয়া হয় বলে জানান পিরোজপুর মুক্তিযোদ্ধা কমাণ্ড কাউন্সিল।"
+        }
+      ]
+    },
+    "pirojpur-swarupkathi-killing-field": {
+      "summaryBn": "হিন্দু-অধ্যুষিত স্বরূপকাঠীতে ১৯৭১ সালে পাকিস্তানি সেনা ও তাদের দোসররা ব্যাপক হত্যাযজ্ঞ চালায়। সূত্রে থানার অলংকারকাঠী, পাইলট বিদ্যালয়ের পেছনের জলাশয়, স্বরূপকাঠি মাদ্রাসা, ভীমকাঠী, ছৈলাবুনিয়া, বাশতলা, দৈহারী চিলতলা, বরছাকাঠীর দুটি স্থান ও গুয়ারেখাসহ বহু বধ্যভূমির নাম পাওয়া যায়, যেখানে হাজার হাজার নারী-পুরুষকে হত্যা করা হয় বলে উল্লেখ আছে।",
+      "summaryEn": "Pakistani troops and their collaborators carried out widespread killings in Hindu-majority Swarupkathi in 1971. The sources list many killing fields in the thana, including Alankarkathi, the pond behind the Pilot school, Swarupkathi madrasa, Bhimkathi, Chhoilabunia, Bashtala, Daihari Chiltala, two sites at Barachakathi and Guarekha, where thousands of men and women are said to have been killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "হাজার হাজার নারী-পুরুষ (সূত্রমতে)",
+        "displayEn": "Thousands of men and women (per source)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Thousands across the listed Swarupkathi sites",
+            "note": "Archive posts #371604, #371607 (no source cited for these passages)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371604,
+          "archiveUrl": "https://songramernotebook.com/archives/371604",
+          "evidenceSnippetBn": "হিন্দু অধ্যুষিত স্বরূপকাঠীতে পাক সেনা ও তাঁদের দোসররা চালায় ব্যাপক হত্যাযজ্ঞ।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371607,
+          "archiveUrl": "https://songramernotebook.com/archives/371607",
+          "evidenceSnippetBn": "এছাড়া, অলংকারকাঠী বধ্যভূমি, পাইলট বিদ্যালয়ের পিছনের জলাশয় বধ্যভূমি, স্বরূপকাঠি মাদ্রাসা বধ্যভূমি, ভীমকাঠী বধ্যভূমি, ছৈলাবুনিয়া বধ্যভূমি, বাশতলা বধ্যভূমি, দৈহারী চিলতলা বধ্যভূমি, বরছাকাঠীতে দু’টি বধ্যভূমি, গুয়ারেখা বধ্যভূমিতে হাজার হাজার নর-নারীকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "pirojpur-kuriana-school-killing-field": {
+      "summaryBn": "স্বরূপকাঠির কুড়িয়ানা আর্য সম্মীলনী মাধ্যমিক বিদ্যালয়ের পেছনে ও কুড়িয়ানা বাজারের পশ্চিমে এই বধ্যভূমি। মে মাসের মাঝামাঝি পাকিস্তানি বাহিনী এখানে ১২ দিনের জন্য ক্যাম্প স্থাপন করে এবং আশপাশ ও পেয়ারা বাগান থেকে ধরে আনা মানুষদের স্কুল মাঠে বেঁধে রেখে দুই-তিনজন করে গুলি করে হত্যা করে; কাশীনাথ হালদার ও তাঁর ছেলে নির্মল হালদার এবং স্কুলে আগুন দেওয়ার প্রতিবাদকারী দপ্তরি শশীভূষণ মজুমদার এভাবে নিহত হন। এক সূত্রমতে বিদ্যালয় সংলগ্ন ডোবায় প্রায় ৪০০ জনকে হত্যা করে পুঁতে রাখা হয়; ১৬ ডিসেম্বরের পর সেখান থেকে কঙ্কালসহ ২৫০টি মাথার খুলি উদ্ধার করা হয় এবং দেশি-বিদেশি সাংবাদিকরা তা প্রত্যক্ষ করেন।",
+      "summaryEn": "This killing field lies behind Kuriana Arya Sammilani Secondary School and west of Kuriana bazar in Swarupkathi. From mid-May 1971 Pakistani troops kept a camp here for 12 days, tying people seized from the area and the guava orchards to the school-ground fixtures and shooting them two or three at a time; Kashinath Haldar and his son Nirmal, and the school's peon Shashibhushan Majumder, who protested the burning of the school, were among those killed. One compilation says about 400 people were killed and buried in the pond beside the school; after 16 December, 250 skulls with skeletal remains were recovered from it and seen by Bangladeshi and foreign journalists.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১ (মে মাসের মাঝামাঝি স্থাপিত ক্যাম্প ১২ দিন স্থায়ী ছিল)",
+        "displayEn": "May 1971 (camp set up mid-May, lasted 12 days)"
+      },
+      "casualties": {
+        "min": 400,
+        "max": null,
+        "displayBn": "প্রায় ৪০০ জন (এক সূত্রে); ডোবা থেকে কঙ্কালসহ ২৫০টি খুলি উদ্ধার",
+        "displayEn": "~400 (one source); 250 skulls recovered from the pond",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "400 killed and buried in the pond beside the school",
+            "note": "Liberation War Museum compilation (Biswas, Hasan, Muktijuddho Kosh Vol. 1, Regional History Vol. 1, Daily Sangbad 9 Jul 1993)"
+          },
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Countless killed; 250 skulls with skeletons recovered after 16 December",
+            "note": "Habibullah Rasel entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "কাশীনাথ হালদার",
+        "নির্মল হালদার",
+        "শশীভূষণ মজুমদার"
+      ],
+      "memorialStatus": "After 16 December 1971, 250 skulls with skeletal remains were exhumed from the pond behind the school; journalists (BBC, New York Times) documented the site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "হাবিবুল্লাহ রাসেল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498200,
+          "archiveUrl": "https://songramernotebook.com/archives/498200",
+          "evidenceSnippetBn": "কুড়িয়ানা বধ্যভূমি (স্বরূপকাঠি, পিরোজপুর) স্বরূপকাঠি উপজেলার কুড়িয়ানা আর্য সম্মীলনী মাধ্যমিক বিদ্যালয়ের পেছন ও কুড়িয়ানা বাজারের পশ্চিমে রাস্তার দক্ষিণ পাশে অবস্থিত। মে মাসের মাঝামাঝি হানাদার বাহিনী এখানে ক্যাম্প স্থাপন করে, যা ১২ দিন স্থায়ী ছিল। এ-সময় তারা বিভিন্ন জায়গা থেকে অগণিত মানুষকে ধরে এনে এখানে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "হাবিবুল্লাহ রাসেল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498200,
+          "archiveUrl": "https://songramernotebook.com/archives/498200",
+          "evidenceSnippetBn": "পাকসেনারা এসকল নিরপরাধ মানুষদের ধরে- ধরে কুড়িয়ানা স্কুল মাঠে নিয়ে আসত। মাঠে খেলার রিঙের সঙ্গে হাত-পা বেঁধে তাদের ঝুলিয়ে রাখত। ২-৩ জনকে একসঙ্গে বেঁধে গুলি করে হত্যা করত।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "হাবিবুল্লাহ রাসেল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498200,
+          "archiveUrl": "https://songramernotebook.com/archives/498200",
+          "evidenceSnippetBn": "১৬ই ডিসেম্বরের পর কুড়িয়ানা স্কুলের পেছনের ডোবা থেকে কঙ্কালসহ ২৫০টি মাথার খুলি উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৩৪১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371605,
+          "archiveUrl": "https://songramernotebook.com/archives/371605",
+          "evidenceSnippetBn": "এসময় তারা আটঘর-কুড়িয়ানা মাধ্যমিক বিদ্যালয় সংলগ্ন ডোবায় ৪শ’ জনকে হত্যা করার পর তাঁদের লাশ মাটিতে পুঁতে রাখে তারা।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371605,
+          "archiveUrl": "https://songramernotebook.com/archives/371605",
+          "evidenceSnippetBn": "একাত্তরের ৬ মে পাকবাহিনী পিরোজপুরের স্বরূপকাঠীতে ঘাঁটি স্থাপন করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol1",
+          "entryAuthorBn": null,
+          "page": "৮৪-৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371605,
+          "archiveUrl": "https://songramernotebook.com/archives/371605",
+          "evidenceSnippetBn": "স্বাধীনতার পর ঐ জায়গা থেকে কয়েকশ’ মানুষের মাথার খুলি উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol1",
+          "entryAuthorBn": null,
+          "page": "১৯৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371605,
+          "archiveUrl": "https://songramernotebook.com/archives/371605",
+          "evidenceSnippetBn": "এসময় তারা আটঘর-কুড়িয়ানা মাধ্যমিক বিদ্যালয় সংলগ্ন ডোবায় ৪শ’ জনকে হত্যা করার পর তাঁদের লাশ মাটিতে পুঁতে রাখে তারা।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-07-09",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371605,
+          "archiveUrl": "https://songramernotebook.com/archives/371605",
+          "evidenceSnippetBn": "এসময় তারা আটঘর-কুড়িয়ানা মাধ্যমিক বিদ্যালয় সংলগ্ন ডোবায় ৪শ’ জনকে হত্যা করার পর তাঁদের লাশ মাটিতে পুঁতে রাখে তারা। স্বাধীনতার পর ঐ জায়গা থেকে কয়েকশ’ মানুষের মাথার খুলি উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371604,
+          "archiveUrl": "https://songramernotebook.com/archives/371604",
+          "evidenceSnippetBn": "জেলার স্বরূপকাঠী (নেছারাবাদ) উপজেলার আটঘর-কুড়িয়ানা গ্রামের মাধ্যমিক বিদ্যালয়ের পিছনের ডোবায় ৪শ’ জনকে হত্যা করে পুঁতে রাখা হয়।"
+        }
+      ]
+    },
+    "pirojpur-sharshina-pir-bari-killing-field": {
+      "summaryBn": "স্বরূপকাঠির শর্ষিনা পীরের বাড়ি ও মাদ্রাসায় ১৯৭১ সালে থানার প্রধান রাজাকার ক্যাম্প স্থাপিত হয় এবং মাদ্রাসার ছাত্রদের নিয়ে রাজাকার-আলবদর বাহিনী গড়ে তোলা হয়; পীর শাহ আবু জাফর মোহাম্মদ সালেহ ছিলেন এর প্রধান পৃষ্ঠপোষক। বিভিন্ন এলাকা থেকে স্বাধীনতাকামী মানুষদের এখানে ধরে এনে নির্যাতনের পর হত্যা করা হতো; এখান থেকেই আটঘর-কুড়িয়ানার পেয়ারা বাগানে হামলা চালানো হয়। এই বধ্যভূমিতে শতাধিক মানুষকে হত্যা করা হয়, যাঁদের মধ্যে কাজী মতিহার রহমান ও মো. আনসার উদ্দিনের নাম জানা যায়।",
+      "summaryEn": "In 1971 the house and madrasa of the Pir of Sharshina in Swarupkathi became the thana's main Razakar camp, and a Razakar/Al-Badr force was raised from the madrasa's students, with Pir Shah Abu Jafar Mohammad Saleh as its chief patron. Pro-independence people seized from across the area were brought here, tortured and killed, and the attacks on the Atghar-Kuriana guava orchards were launched from here. More than a hundred people were killed at this site; known victims include Kazi Motihar Rahman and Md. Ansar Uddin.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক",
+        "displayEn": "100+",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Over 100 killed",
+            "note": "Habibullah Rasel entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars",
+        "Al-Badr",
+        "Peace Committee",
+        "Shah Abu Jafar Mohammad Saleh (Pir of Sharshina)"
+      ],
+      "namedMartyrs": [
+        "কাজী মতিহার রহমান",
+        "মো. আনসার উদ্দিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "হাবিবুল্লাহ রাসেল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503415,
+          "archiveUrl": "https://songramernotebook.com/archives/503415",
+          "evidenceSnippetBn": "শর্ষিনা বধ্যভূমি (স্বরূপকাঠি, পিরোজপুর) শর্ষিনা পীরের বাড়ি ছিল পাকিস্তানি হানাদার বাহিনীর একটি বধ্যভূমি। পীরের বাড়িতে রাজাকার ও আলবদর বাহিনীর স্থায়ী ক্যাম্প থাকায় মুক্তিযুদ্ধ চলাকালীন সময়ে এখানে নির্যাতন ও গণহত্যা চালানো হয়। এ বধ্যভূমিতে শতাধিক জনকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "হাবিবুল্লাহ রাসেল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503415,
+          "archiveUrl": "https://songramernotebook.com/archives/503415",
+          "evidenceSnippetBn": "তার মাদ্রাসায় প্রতিষ্ঠিত হয় স্বরূপকাঠির প্রধান রাজাকার ক্যাম্প। শাহ আবু জাফর মোহাম্মদ সালেহ ছিল এ ক্যাম্পের প্রধান পৃষ্ঠপোষক ও পরিচালক।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "হাবিবুল্লাহ রাসেল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503415,
+          "archiveUrl": "https://songramernotebook.com/archives/503415",
+          "evidenceSnippetBn": "শর্ষিনার রাজাকারআলবদর বাহিনী বিভিন্ন অঞ্চলে হামলা চালিয়ে স্বাধীনতাকামী মানুষজন এখানে ধরে নিয়ে আসত। তারা ধৃতদের ওপর নিষ্ঠুর নির্যাতন চালিয়ে হত্যা করত।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "হাবিবুল্লাহ রাসেল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503415,
+          "archiveUrl": "https://songramernotebook.com/archives/503415",
+          "evidenceSnippetBn": "এ বধ্যভূমিতে শহীদ হন কাজী মতিহার রহমান (সলিয়া বাকপুর, বানারীপাড়া; চাখার কলেজের ছাত্র)। শর্ষিনা যুদ্ধে কাজী মতিয়ার রহমান রাজাকারদের হাতে ধরা পড়লে এ বধ্যভূমিতে তাঁকে হত্যা করা হয়। এছাড়া এ বধ্যভূমিতে শহীদ হন মো. আনসার উদ্দিন (কাউখালী)।"
         }
       ]
     }

@@ -44,6 +44,46 @@
           "evidenceSnippetBn": "প্রত্যক্ষদর্শীর বিবরণ অনুযায়ী, এই বধ্যভূমিতে ত্রিশ হাজার নারী-পুরুষকে হত্যা করা হয়েছে বলে জানা যায়।"
         }
       ]
+    },
+    "thakurgaon-jathibhanga-killing-field": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলের এক শুক্রবার পাকিস্তানি বাহিনীর ভয়ে ঘরবাড়ি ছেড়ে প্রায় দুই হাজার হিন্দু পরিবার নিরাপদ আশ্রয়ের আশায় ঠাকুরগাঁও সদর থানার জাঠিভাঙ্গা বাজারের কাছে পাথরাজ নদীর তীরে জড়ো হয়। স্থানীয় রাজাকার ও আলবদরদের সহায়তায় পাকিস্তানি সেনারা সেখানে হত্যাযজ্ঞ চালিয়ে অসংখ্য নিরীহ মানুষকে হত্যা করে। পালিয়ে যাওয়া অনেককে পরে বোদার ইসলামপুর থেকে ধরে ধাপঢুপ বিলে হত্যা করা হয়।",
+      "summaryEn": "On a Friday in April 1971, about two thousand Hindu families who had abandoned their homes for fear of the Pakistani army gathered on the bank of the Pathraj River near Jathibhanga bazar in Thakurgaon Sadar thana, hoping to find safety. Aided by local Razakars and Al-Badr, Pakistani troops carried out a massacre there, killing countless unarmed people. Many who escaped were later seized from Islampur in Boda and killed at Dhapdhup Bil.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ (এক শুক্রবার)",
+        "displayEn": "April 1971 (a Friday)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (প্রায় দুই হাজার হিন্দু পরিবার সেখানে জড়ো হয়েছিল)",
+        "displayEn": "Countless (about 2,000 Hindu families had gathered there)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "countless",
+            "note": "Ataur Rahman entry (filed under Dhapdhup, Panchagarh); about 2,000 Hindu families had gathered"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আতাউর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485840,
+          "archiveUrl": "https://songramernotebook.com/archives/485840",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনীর ভয়ে একাত্তরের এপ্রিল মাসের এক শত্রুবার ঠাকুরগাঁও সদর থানার জাঠিভাঙ্গা বাজারের কাছে পাথরাজ নদী তীরে এসে জড়ো হয়ে প্রায় দুই হাজার হিন্দু পরিবার। প্রাণের ভয়ে ঘরবাড়ি ফেলে তারা এসেছিল জাঠিভাঙ্গা বাজারে উদ্দেশ্য নিরাপদ আশ্রয়। কিন্তু এদেশীয় রাজাকার, আল-বদরদের সহায়তায় পাকিস্তানি হানাদারদের হিংস্র থাবায় এক নিমেষের হত্যাযজ্ঞে নিভে গেল আশ্রয় নিতে আসা অসংখ্য নিরাপরাধ মানুষের প্রাণ।"
+        }
+      ]
     }
   }
 }

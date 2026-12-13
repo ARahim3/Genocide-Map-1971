@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.007.006",
+    "district": "Panchagarh",
+    "districtBn": "পঞ্চগড়",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "panchagarh-chapchup-bil": {
+      "summaryBn": "বোদা উপজেলার পাঁচপীর ইউনিয়নের ইসলামপুর গ্রামের পাশে ঢাপঢুপ (ধাপঢুপ) বিল। ১৯৭১ সালের এপ্রিলে (একটি সূত্রমতে মাসের শেষ দিকের এক শুক্রবার) ভারতে আশ্রয় নিতে জড়ো হওয়া ও রওনা হওয়া হিন্দু গ্রামবাসীদের রাজাকার-আলবদরদের সহায়তায় পাকিস্তানি সেনারা ধরে এনে বিলের পাশে হত্যা করে এবং লাশ বিলে ফেলে দেয়। মুক্তিযুদ্ধ কোষের বিবরণে ধারালো অস্ত্রে কুপিয়ে হত্যার কথা আছে, অন্য বিবরণে লাইনে দাঁড় করিয়ে ব্রাশফায়ারের কথা। বেঁচে যাওয়া প্রত্যক্ষদর্শীদের হিসাবে প্রায় সাড়ে তিন হাজার পুরুষ নিহত হন; স্থানটি ঢাপঢুপ বধ্যভূমি নামে পরিচিত।",
+      "summaryEn": "Dhapdhup (Dhapdhup/Chapchup) Bil lies beside Islampur village in Panchpir union, Boda upazila. In April 1971 (one account says a Friday late in the month), Pakistani troops, guided by Razakars and Al-Badr, seized Hindu villagers who had gathered or set out to seek refuge in India and killed them beside the bil, throwing the bodies into the water. The Muktijuddho Kosh entry says the victims were hacked to death; the other account describes them being lined up and shot. Two survivors estimated that about 3,500 men were killed; the site became known as the Dhapdhup killing field.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ (এক শুক্রবার; একটি বিবরণে এপ্রিলের শেষ দিকে)",
+        "displayEn": "April 1971 (a Friday; one account says late April)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় সাড়ে তিন হাজার পুরুষ (বেঁচে যাওয়া প্রত্যক্ষদর্শীদের হিসাব); মুক্তিযুদ্ধ কোষ: প্রায় তিনশ হিন্দু পরিবারের সদস্য",
+        "displayEn": "About 3,500 men (survivors' estimate); Muktijuddho Kosh: members of about 300 Hindu families",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "members of about 300 Hindu families",
+            "note": "Ataur Rahman entry; no head count given"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "about 3,500 men",
+            "note": "Estimate of survivors Sapendra Nath Roy and Lalit Mohan Roy"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আতাউর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485840,
+          "archiveUrl": "https://songramernotebook.com/archives/485840",
+          "evidenceSnippetBn": "যারা পালিয়ে প্রাণ-রক্ষা করতে চেয়েছিল তাদের বোদা উপজেলার পাঁচনীর ইউনিয়নের ইসলামপুর গ্রাম থেকে ধরে আনা হয় ধাপঢুপ বিলে। তাদেরসহ আশেপাশের গ্রামের প্রায় তিনশ’ হিন্দু পরিবারের সদস্যদের দিনের বেলায় ধারাল অস্ত্রদিয়ে কুপিয়ে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371555,
+          "archiveUrl": "https://songramernotebook.com/archives/371555",
+          "evidenceSnippetBn": "এঁদের দু’জন সপেন্দ্র নাথ রায় ও বোদা উপজেলা মুক্তিযোদ্ধা সংসদের কমান্ডার ললিত মোহন রায় এ ঘটনার বর্ণনা দিয়ে জানান, তাঁদের হিসেবে ঐ দিন হিন্দু পরিবারগুলোর প্রায় সাড়ে তিন হাজার পুরুষ সদস্যকে পাক সেনারা হত্যা করে।"
+        }
+      ]
+    },
+    "panchagarh-mirzapur-killing-field": {
+      "summaryBn": "এস এম আব্রাহামের 'উত্তর রণাঙ্গনে সংখ্যালঘু গণহত্যা ও নারী নির্যাতন' গ্রন্থে পঞ্চগড় জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকায় আটোয়ারী উপজেলার মির্জাপুর পুন্নাদিঘি গণহত্যা ও বধ্যভূমির উল্লেখ আছে। সূত্রে তারিখ, নিহতের সংখ্যা বা ঘটনার বিবরণ দেওয়া নেই।",
+      "summaryEn": "S. M. Abraham's list of massacres, mass graves and killing fields of Panchagarh district records a massacre and killing field at Mirzapur Punnadighi in Atowari upazila. The source gives no date, death toll or account of the killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "not stated",
+            "note": "List entry only."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488379,
+          "archiveUrl": "https://songramernotebook.com/archives/488379",
+          "evidenceSnippetBn": "মির্জাপুর পুন্নাদিঘি গণহত্যা ও বধ্যভূমি\nআটোয়ারী\nআটোয়ারী, পঞ্চগড়"
+        }
+      ]
+    }
+  }
+}

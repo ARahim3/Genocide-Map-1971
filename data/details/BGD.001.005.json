@@ -1,0 +1,500 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.001.005",
+    "district": "Patuakhali",
+    "districtBn": "পটুয়াখালী",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "patuakhali-old-jail": {
+      "summaryBn": "পটুয়াখালী শহরের পুরাতন জেলখানায় (বর্তমানে আনসার ব্যাটালিয়ান দপ্তর) পাকবাহিনী ঘাঁটি গেড়েছিল। শহর ও আশপাশ থেকে বাঙালিদের ধরে এনে জেলের প্রাচীরের পাশে সারিবদ্ধ করে গুলি করে হত্যা করা হতো এবং জেলখানার ভেতরে, বিশেষত দক্ষিণ-পূর্ব কোণে, গর্ত করে লাশ মাটিচাপা দেওয়া হতো। স্বাধীনতার পর জেলখানার প্রতিটি গণকবরে ৪-৫টি করে কঙ্কাল এবং প্রাচীরে অসংখ্য গুলির চিহ্ন পাওয়া যায়। মেজর নাদির পারভেজের নির্দেশে এক দিনেই ৬০-৭০ জনকে এখানে হত্যার কথা উল্লেখ আছে।",
+      "summaryEn": "The Pakistan Army based itself in Patuakhali's old jail (now the Ansar Battalion office). Bengalis seized in and around the town were lined up against the jail wall and shot, and their bodies buried in pits inside the compound, particularly in its south-east corner. After liberation, mass graves inside the jail each yielded 4-5 skeletons, and the walls bore numerous bullet marks. Sources record that 60-70 people were killed here in a single day on the orders of Major Nadir Parvez.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (যুদ্ধকালীন নয় মাস)",
+        "displayEn": "1971 (throughout the occupation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "আনুমানিক ন্যূনতম ৫০০ জন; স্থানীয় ধারণায় হাজারের বেশি (এক দিনেই ৬০-৭০ জন)",
+        "displayEn": "Estimated at least 500; local accounts believe over 1,000 (60-70 in a single day)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "At least 500 (estimated); 60-70 killed in one day",
+            "note": "Entry by Dr. M.A. Hasan; graves held 4-5 skeletons each, 8-10 bodies per pit"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "At least 500 (estimated); 60-70 killed in one day",
+            "note": "Liberation War Museum compilation citing Biswas pp. 115, 352, 453; Hasan pp. 427-428; Kosh Vol. 2 p. 340; Dainik Bangla 17 Feb 1972; Daily Sangbad 19 Dec 1993"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Hundreds from the town; believed over 1,000 buried",
+            "note": "Freedom fighters Badal Banerjee and Nirmal Kumar Rakshit (no exact count kept)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Nadir Parvez)",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484951,
+          "archiveUrl": "https://songramernotebook.com/archives/484951",
+          "evidenceSnippetBn": "পটুয়াখালী জেলখানার অভ্যন্তরেও বধ্যভূমি ও গণকবরের সন্ধান পাওয়া গেছে। জেলখানার গণকবরের প্রতিটিতে ৪-৫ জন করে মানুষের কঙ্কাল পাওয়া গেছে। অনুমান করা হয়, জেলের অভ্যন্তরে ন্যূনতম ৫শ লোককে হত্যা করে বিভিন্ন গর্তে মাটিচাপা দেয়া হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484951,
+          "archiveUrl": "https://songramernotebook.com/archives/484951",
+          "evidenceSnippetBn": "মেজর নাদের পারভেজের নির্দেশে এক দিনে ৬০-৭০ জনকে জেলের অভ্যন্তরে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371558,
+          "archiveUrl": "https://songramernotebook.com/archives/371558",
+          "evidenceSnippetBn": "শহরের পুরাতন জেলাখানা বর্তমানে আনসার ব্যাটালিয়ান দপ্তরে অবস্থান নেয় পাক বাহিনী। কোথাও বাঙালি পেলেই ধরে নিয়ে গিয়ে হত্যা করত। তারপরে জেলখানার দক্ষিণ-পুব কোণে মাটি চাপা দেওয়া হতো। ধারণা করা হচ্ছে হাজারের বেশি শহীদকে এখানে মাটি চাপা দেওয়া হয়েছিল।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৩৫২, ৪৫৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371558,
+          "archiveUrl": "https://songramernotebook.com/archives/371558",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, জেলখানার গণকবরের প্রতিটিতে ৪/৫জন করে মানুষের কঙ্কাল পাওয়া গেছে। অনুমান করা হয়, জেলের অভ্যান্তরে কমপক্ষে ৫শ’ লোককে হত্যা করে বিভিন্ন গর্তে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৭-৪২৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371558,
+          "archiveUrl": "https://songramernotebook.com/archives/371558",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, জেলখানার গণকবরের প্রতিটিতে ৪/৫জন করে মানুষের কঙ্কাল পাওয়া গেছে। অনুমান করা হয়, জেলের অভ্যান্তরে কমপক্ষে ৫শ’ লোককে হত্যা করে বিভিন্ন গর্তে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371558,
+          "archiveUrl": "https://songramernotebook.com/archives/371558",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, জেলখানার গণকবরের প্রতিটিতে ৪/৫জন করে মানুষের কঙ্কাল পাওয়া গেছে। অনুমান করা হয়, জেলের অভ্যান্তরে কমপক্ষে ৫শ’ লোককে হত্যা করে বিভিন্ন গর্তে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-17",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371558,
+          "archiveUrl": "https://songramernotebook.com/archives/371558",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, জেলখানার গণকবরের প্রতিটিতে ৪/৫জন করে মানুষের কঙ্কাল পাওয়া গেছে। অনুমান করা হয়, জেলের অভ্যান্তরে কমপক্ষে ৫শ’ লোককে হত্যা করে বিভিন্ন গর্তে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-12-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371558,
+          "archiveUrl": "https://songramernotebook.com/archives/371558",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, জেলখানার গণকবরের প্রতিটিতে ৪/৫জন করে মানুষের কঙ্কাল পাওয়া গেছে। অনুমান করা হয়, জেলের অভ্যান্তরে কমপক্ষে ৫শ’ লোককে হত্যা করে বিভিন্ন গর্তে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৩৫২, ৪৫৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371558,
+          "archiveUrl": "https://songramernotebook.com/archives/371558",
+          "evidenceSnippetBn": "দাবি করা হয়, মেজর নাদির পারভেজের নির্দেশে একদিনের ৬০-৭০ জনকে জেলের অভ্যন্তরে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "patuakhali-kalikapur-mass-grave": {
+      "summaryBn": "পটুয়াখালী জেলার কালিকাপুরে একাত্তরের একটি গণকবর রয়েছে। যুদ্ধের সময় পটুয়াখালীতে পাকবাহিনীর গুলিতে নিহত অসংখ্য অজ্ঞাতপরিচয় মানুষকে এখানে সমাহিত করা হয়েছিল। স্বাধীনতার পর গণকবরটির সন্ধান মেলে।",
+      "summaryEn": "Kalikapur in Patuakhali holds a 1971 mass grave. Numerous unidentified people shot by the Pakistan Army in Patuakhali during the war were buried here. The grave was discovered after independence.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর গণকবর আবিষ্কৃত)",
+        "displayEn": "1971 (grave discovered after independence)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত অসংখ্য শহীদ",
+        "displayEn": "Numerous unidentified victims",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৪৫৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371561,
+          "archiveUrl": "https://songramernotebook.com/archives/371561",
+          "evidenceSnippetBn": "পটুয়াখালী জেলার কালিকাপুরে রয়েছে গণকবর। যুদ্ধকালীন সময়ে পটুয়াখালীতে পাক বাহিনীর গুলিতে নিহত অজ্ঞাত অসংখ্য শহীদকে এই গণকবরে সমাহিত করা হয়। স্বাধীনতার পর এই গণকবরটি আবিষ্কৃত হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371561,
+          "archiveUrl": "https://songramernotebook.com/archives/371561",
+          "evidenceSnippetBn": "পটুয়াখালী জেলার কালিকাপুরে রয়েছে গণকবর। যুদ্ধকালীন সময়ে পটুয়াখালীতে পাক বাহিনীর গুলিতে নিহত অজ্ঞাত অসংখ্য শহীদকে এই গণকবরে সমাহিত করা হয়। স্বাধীনতার পর এই গণকবরটি আবিষ্কৃত হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371561,
+          "archiveUrl": "https://songramernotebook.com/archives/371561",
+          "evidenceSnippetBn": "পটুয়াখালী জেলার কালিকাপুরে রয়েছে গণকবর। যুদ্ধকালীন সময়ে পটুয়াখালীতে পাক বাহিনীর গুলিতে নিহত অজ্ঞাত অসংখ্য শহীদকে এই গণকবরে সমাহিত করা হয়। স্বাধীনতার পর এই গণকবরটি আবিষ্কৃত হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-12-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371561,
+          "archiveUrl": "https://songramernotebook.com/archives/371561",
+          "evidenceSnippetBn": "পটুয়াখালী জেলার কালিকাপুরে রয়েছে গণকবর। যুদ্ধকালীন সময়ে পটুয়াখালীতে পাক বাহিনীর গুলিতে নিহত অজ্ঞাত অসংখ্য শহীদকে এই গণকবরে সমাহিত করা হয়। স্বাধীনতার পর এই গণকবরটি আবিষ্কৃত হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484951,
+          "archiveUrl": "https://songramernotebook.com/archives/484951",
+          "evidenceSnippetBn": "পটুয়াখালীর মাতবর বাড়ি, কালিকাপুর এবং জেলা প্রশাসকের বাসভবনের দক্ষিণ পাশে রয়েছে গণকবর।"
+        }
+      ]
+    },
+    "patuakhali-laukathi-river-killing-field": {
+      "summaryBn": "পটুয়াখালীর লাউকাঠী নদীর বর্তমান সেতুর দক্ষিণ পাড়ে, রাস্তার ওপরের একটি খালের কালভার্ট ও নদীর মাঝের জায়গায় পাকবাহিনী ১০-১২ জন মুক্তিযোদ্ধা ও মুক্তিকামী মানুষকে গুলি করে হত্যা করে। নিহতদের মধ্যে ছিলেন আনসারের পি.সি. আব্দুর রহমান ও সোনালী ব্যাংকের গাড়িচালক আকবর মিয়া। মুক্তিযোদ্ধা এড. সর্দার আব্দুর রশিদের ভাষ্যে, ডিসেম্বরের মাঝামাঝি তিনি ফিরে এসে দেখেন শহীদদের দাফনের সুযোগও হয়নি; হত্যার তারিখ তিনি মনে করতে পারেননি।",
+      "summaryEn": "On the south bank of the Laukathi river in Patuakhali, at the site of the present bridge, between a roadside canal culvert and the river, the Pakistan Army shot dead 10-12 freedom fighters and independence supporters. Those killed included Ansar platoon commander Abdur Rahman and Sonali Bank driver Akbar Mia. Freedom fighter Adv. Sardar Abdur Rashid recalled that when he returned around 17-18 December the dead had not even been buried; he could not recall the date of the killing.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ অজ্ঞাত)",
+        "displayEn": "1971 (date not recalled)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১০-১২ জন (এক মুক্তিযোদ্ধার বিবরণ অনুযায়ী)",
+        "displayEn": "10-12 (according to one freedom fighter's account)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "10-12",
+            "note": "Account of freedom fighter Adv. Sardar Abdur Rashid, first general secretary of the district Chhatra League"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আব্দুর রহমান",
+        "আকবর মিয়া"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371560,
+          "archiveUrl": "https://songramernotebook.com/archives/371560",
+          "evidenceSnippetBn": "নদী ও খাল পারের ওই জায়গায় পাক বাহিনী গুলি করে মেরে ফেলে পটুয়াখালীর আনসারের পি.সি. আব্দুর রহমান, সোনালী ব্যাংকের ড্রাইভার শহরের মুসলিম পাড়া এলাকার আকবর মিয়াসহ ১০-১২ জন মুক্তিযোদ্ধা ও মুক্তিকামী মানুষকে।"
+        }
+      ]
+    },
+    "patuakhali-itabaria-massacre": {
+      "summaryBn": "পটুয়াখালী শহর থেকে সাত কিলোমিটার পশ্চিমে ইটবাড়ীয়া গ্রামে পাকবাহিনী স্পিডবোটে কচাবুনিয়া ঘাটে নেমে অভিযান চালায়। এক প্রত্যক্ষদর্শীর বিবরণে ১৯ বৈশাখ রোববার প্যাদা বাড়ি, সিকদার বাড়ি ও হাওলাদার বাড়িতে ৪ জন করে মোট ১২ জনকে গুলি করে হত্যা করা হয় এবং ঝোপে লুকিয়ে থাকা প্রায় ১৫ জন নারীকে শিশুসহ শহরের সার্কিট হাউজে নিয়ে নির্যাতন করা হয়। গ্রামের পূর্ব প্রান্তের আরেক প্রত্যক্ষদর্শী জানান, মসজিদের সামনে মুক্তিযোদ্ধা ডা. আশ্রাফকে গুলি করে হত্যা করা হয় এবং সেদিন পূর্ব ইটবাড়ীয়ায় ২৭-২৮ জন শহীদ হন।",
+      "summaryEn": "Pakistani troops arrived by speedboat at Kachabunia ghat and raided Itbaria village, seven kilometres west of Patuakhali town. One eyewitness recalled that on 19 Baishakh, a Sunday, four people each were shot at the Pyada, Sikdar and Howlader homesteads (12 in all), and about 15 women hiding in the undergrowth with their infants were taken to the town's Circuit House and abused. Another eyewitness from the village's eastern end said freedom fighter Dr. Ashraf was shot in front of the mosque and that 27-28 people from East Itbaria were killed that day.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "১৯ বৈশাখ (রোববার), ১৯৭১",
+        "displayEn": "19 Baishakh (a Sunday), 1971 - early May"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রত্যক্ষদর্শীদের বিবরণে তিন বাড়িতে ১২ জন; পূর্ব ইটবাড়ীয়ায় ২৭-২৮ জন",
+        "displayEn": "Per eyewitnesses: 12 at three homesteads; 27-28 in East Itbaria",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "12 shot (4 each at three homesteads); ~15 women abducted",
+            "note": "Eyewitness Kanchan Gazi and survivor Monowara Begum"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "27-28 killed in East Itbaria",
+            "note": "Eyewitness Abdur Rashid Gazi, as told to bdnews24.com; may be the same raid"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "করম আলী",
+        "সামশুল হক",
+        "সেরাজ হাওলাদার",
+        "মেনাজ সিকদার",
+        "অফেজ সিকদার",
+        "কদম আলী সিকদার",
+        "সলেমান সিকদার",
+        "কাঞ্চন গ্যাদা",
+        "মোসলেম সিকদার",
+        "ডা.আশ্রাফ",
+        "সেকান্দার কাজী",
+        "গনি হাওলাদার",
+        "বেল্লাত খাঁ",
+        "মেনাজ ফকির",
+        "হাফেজ মাতুব্বর"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371565,
+          "archiveUrl": "https://songramernotebook.com/archives/371565",
+          "evidenceSnippetBn": "যুদ্ধচলাকালীন ১৯ বৈশাখ রোববার দুপুর ২টায় পাক বাহিনীর বড় একটা স্পিড বোট কচাবুনিয়া ঘাটে ভেড়ে। সেখানে নেমেই প্যাদা বাড়িতে অভিযান চালায়। ওই বাড়ির পুকুর পাড়ে ৪ জনকে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371565,
+          "archiveUrl": "https://songramernotebook.com/archives/371565",
+          "evidenceSnippetBn": "ওই গ্রামে শহীদ হন করম আলী, সামশুল হক, সেরাজ হাওলাদার, মেনাজ সিকদার, অফেজ সিকদার, কদম আলী সিকদার, সলেমান সিকদার, কাঞ্চন  গ্যাদা, মোসলেম সিকদারসহ অনেকে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371559,
+          "archiveUrl": "https://songramernotebook.com/archives/371559",
+          "evidenceSnippetBn": "সেদিন পাক বাহিনীর গুলিতে শহীদ হন ইটবাড়ীয়া পূর্ব গ্রাম এলাকার সেকান্দার কাজী, গনি হাওলাদার, বেল্লাত খাঁ, মেনাজ ফকির, হাফেজ মাতুব্বর, নুরুজ্জামান গাজী, ধলু হাওলাদারসহ ২৭.২৮ জন।"
+        }
+      ]
+    },
+    "patuakhali-dc-bungalow-killing-field": {
+      "summaryBn": "পটুয়াখালী জেলা প্রশাসকের বাংলোর দক্ষিণ পাশে শহরের প্রবেশপথের রাস্তায় পাকিস্তানি ছত্রীসেনাদের প্রথম প্রতিরোধ করতে গিয়ে সাতজন আনসার সদস্য শহীদ হন। মুক্তিযুদ্ধ জাদুঘরের সংগৃহীত তথ্য অনুযায়ী, পাকবাহিনীর হাতে শহীদ আনসারদের বাসভবনের দক্ষিণ পাশের গণকবরে দাফন করা হয়।",
+      "summaryEn": "On the road at the town's entrance, south of the Patuakhali Deputy Commissioner's bungalow, seven Ansar members were killed while mounting the first resistance to Pakistani paratroopers. According to information collected by the Liberation War Museum, the Ansars killed by the Pakistan Army were buried in a mass grave on the south side of the residence.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (ছত্রীসেনাদের প্রথম প্রতিরোধের দিন)",
+        "displayEn": "1971 (day of the first resistance to the paratroopers)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৭ জন আনসার সদস্য (এক মুক্তিযোদ্ধার বিবরণ অনুযায়ী)",
+        "displayEn": "7 Ansar members (according to one freedom fighter's account)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7 Ansar members",
+            "note": "Freedom fighter Md. Azahar Ali"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371557,
+          "archiveUrl": "https://songramernotebook.com/archives/371557",
+          "evidenceSnippetBn": "পাক ছত্রী সেনাদের প্রথম প্রতিরোধ করতে গিয়ে সেদিন পটুয়াখালী জেলা প্রশাসকের বাংলোর দক্ষিণ পাশে শহরের প্রবেশ দ্বারে রাস্তার উপর শহীদ হয় সাত আনসার সদস্য।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৪৫৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371557,
+          "archiveUrl": "https://songramernotebook.com/archives/371557",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, পটুয়াখালীতে জেলা প্রশাসকের বাসভবনের দক্ষিণ পাশে রয়েছে গণকবর। পাকবাহিনীর হাতে শহীদ আনসারদের এই গণকবরে দাফন করা হয়েছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371557,
+          "archiveUrl": "https://songramernotebook.com/archives/371557",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, পটুয়াখালীতে জেলা প্রশাসকের বাসভবনের দক্ষিণ পাশে রয়েছে গণকবর। পাকবাহিনীর হাতে শহীদ আনসারদের এই গণকবরে দাফন করা হয়েছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371557,
+          "archiveUrl": "https://songramernotebook.com/archives/371557",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, পটুয়াখালীতে জেলা প্রশাসকের বাসভবনের দক্ষিণ পাশে রয়েছে গণকবর। পাকবাহিনীর হাতে শহীদ আনসারদের এই গণকবরে দাফন করা হয়েছিল।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-12-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371557,
+          "archiveUrl": "https://songramernotebook.com/archives/371557",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, পটুয়াখালীতে জেলা প্রশাসকের বাসভবনের দক্ষিণ পাশে রয়েছে গণকবর। পাকবাহিনীর হাতে শহীদ আনসারদের এই গণকবরে দাফন করা হয়েছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484951,
+          "archiveUrl": "https://songramernotebook.com/archives/484951",
+          "evidenceSnippetBn": "পটুয়াখালীর মাতবর বাড়ি, কালিকাপুর এবং জেলা প্রশাসকের বাসভবনের দক্ষিণ পাশে রয়েছে গণকবর।"
+        }
+      ]
+    },
+    "patuakhali-matbar-bari-killing-field": {
+      "summaryBn": "পটুয়াখালী শহর থেকে দেড় কিলোমিটার দক্ষিণ-পশ্চিমে মাতবর বাড়ির পশ্চিম পাশে বিমান থেকে নামা পাকিস্তানি ছত্রীসেনারা জঙ্গলে আশ্রয় নেওয়া শিশু, নারী ও পুরুষদের ওপর গুলি চালায়; এতে ১৯ জন নিহত হন, যাঁদের ১৮ জনই ছিলেন এই পরিবারের স্বজন। বাড়ির ঘরগুলোতে আগুন দেওয়া হয় এবং পচে যাওয়া লাশ পরে মাটিচাপা দেওয়া হয়। মুক্তিযুদ্ধ জাদুঘরের সংগৃহীত তথ্যে যুদ্ধের আট মাসে এখানে শত শত বাঙালিকে হত্যার কথা বলা হয়েছে, যাঁদের অনেককে মাতব্বর বাড়ির গণকবরে দাফন করা হয়।",
+      "summaryEn": "West of the Matbar homestead, 1.5 km south-west of Patuakhali town, Pakistani paratroopers who had landed from aircraft opened fire on children, women and men sheltering in the undergrowth, killing 19, eighteen of them members of the family. The houses were set on fire and the decomposed bodies were later buried where they lay. Information collected by the Liberation War Museum states that hundreds of Bengalis were killed here over the eight months of war, many of them buried in the Matbar Bari mass grave.",
+      "date": {
+        "iso": "1971-04-26",
+        "displayBn": "২৬ এপ্রিল ১৯৭১ (ছত্রীসেনাদের পটুয়াখালী দখলের দিন); পরবর্তী আট মাস",
+        "displayEn": "26 April 1971 (day paratroopers seized Patuakhali); continued over eight months"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রথম দিনে ১৯ জন (পরিবারের সদস্যের বিবরণ); আট মাসে শত শত",
+        "displayEn": "19 on the first day (per a family member); hundreds over eight months",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "19 killed (18 of them relatives)",
+            "note": "Nurul Islam Matbar, former district Chhatra League president, whose uncles and sisters were among the dead"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Hundreds over eight months",
+            "note": "Liberation War Museum compilation citing Biswas pp. 115, 453; Hasan p. 427; Kosh Vol. 2 p. 340; Daily Sangbad 19 Dec 1993"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371556,
+          "archiveUrl": "https://songramernotebook.com/archives/371556",
+          "evidenceSnippetBn": "সর্ব প্রথম একাত্তরের ২৬ এপ্রিল পাক হানাদার বাহিনীর ছত্রীসেনারা পটুয়াখালী দখল করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371556,
+          "archiveUrl": "https://songramernotebook.com/archives/371556",
+          "evidenceSnippetBn": "আমাদের বাড়ির (মাতবর) পশ্চিম পাশে পাকিস্তানি ২টি বিমান থেকে ছত্রী সেনা নেমে জঙ্গলে আশ্রয় নেওয়া বাড়ির শিশু-নারী-পুরুষদের ওপর গুলি চালায়। এতে ১৯ জন নিহত হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১১৫, ৪৫৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371556,
+          "archiveUrl": "https://songramernotebook.com/archives/371556",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, যুদ্ধের আট মাসে পাক হানাদাররা ও তাঁদের দালালরা এখানে শতশত বাঙালিকে নির্বিচারে হত্যা করে। এ সমস্ত শহীদদের লাশ কিছু তাঁদের আত্মীয়-স্বজন নিয়ে গিয়ে দাফন করে। অন্যদের লাশ মাতব্বর বাড়ীর গণকবরে দাফন করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371556,
+          "archiveUrl": "https://songramernotebook.com/archives/371556",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, যুদ্ধের আট মাসে পাক হানাদাররা ও তাঁদের দালালরা এখানে শতশত বাঙালিকে নির্বিচারে হত্যা করে। এ সমস্ত শহীদদের লাশ কিছু তাঁদের আত্মীয়-স্বজন নিয়ে গিয়ে দাফন করে। অন্যদের লাশ মাতব্বর বাড়ীর গণকবরে দাফন করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371556,
+          "archiveUrl": "https://songramernotebook.com/archives/371556",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, যুদ্ধের আট মাসে পাক হানাদাররা ও তাঁদের দালালরা এখানে শতশত বাঙালিকে নির্বিচারে হত্যা করে। এ সমস্ত শহীদদের লাশ কিছু তাঁদের আত্মীয়-স্বজন নিয়ে গিয়ে দাফন করে। অন্যদের লাশ মাতব্বর বাড়ীর গণকবরে দাফন করা হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-12-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371556,
+          "archiveUrl": "https://songramernotebook.com/archives/371556",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে বলা হয়েছে, যুদ্ধের আট মাসে পাক হানাদাররা ও তাঁদের দালালরা এখানে শতশত বাঙালিকে নির্বিচারে হত্যা করে। এ সমস্ত শহীদদের লাশ কিছু তাঁদের আত্মীয়-স্বজন নিয়ে গিয়ে দাফন করে। অন্যদের লাশ মাতব্বর বাড়ীর গণকবরে দাফন করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484951,
+          "archiveUrl": "https://songramernotebook.com/archives/484951",
+          "evidenceSnippetBn": "পটুয়াখালীর মাতবর বাড়ি, কালিকাপুর এবং জেলা প্রশাসকের বাসভবনের দক্ষিণ পাশে রয়েছে গণকবর।"
+        }
+      ]
+    }
+  }
+}
