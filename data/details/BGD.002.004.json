@@ -1,0 +1,2629 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.002.004",
+    "district": "Chattogram",
+    "districtBn": "চট্টগ্রাম",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "chattogram-halishahar-killing-field": {
+      "summaryBn": "১৯৭১ সালের ৩০ মার্চ পাকিস্তানি সেনারা হালিশহর ইপিআর ক্যাম্প দখল করলে স্থানীয় অবাঙালি বিহারিরা মধ্যম নাথপাড়ায় গণহত্যা চালায় এবং বি-ব্লক ট্রেড স্কুল, জান মোহাম্মদ দিঘি ও সংলগ্ন রেললাইনে তিনটি নির্যাতন ও হত্যাকেন্দ্র স্থাপন করে। হালিশহর, মইন্যাপাড়া, আনন্দবাজার, ফুল চৌধুরী পাড়া, মুন্সিপাড়া, জাইল্যাপাড়া, রামপুর, পাহাড়তলী ও সিএসডি গোডাউন এলাকা থেকে বহু বাঙালি—বিশেষত আওয়ামী লীগ ও ছাত্রলীগ সমর্থকদের—ধরে এনে ট্রেড স্কুলে নৃশংস নির্যাতনের পর হত্যা করে লাশ রেললাইনের পাশের ধানক্ষেতে ও ইট বেঁধে জান মোহাম্মদ দিঘিতে ফেলে দেওয়া হতো। পরবর্তীকালে বাঙালি বাবুর্চি মালেক ও আগ্রাবাদ বেপারিপাড়ার ডা. মুহাম্মদ শহীদ উল্লাহর গোপন প্রতিরোধে ভোজের খাবারে বিষ প্রয়োগে ৪৮ জন ঘাতক নিহত হলে নির্যাতন কিছুটা স্তিমিত হয়; স্বাধীনতার পর জান মোহাম্মদ দিঘির পানি সেঁচে অসংখ্য শহীদের কঙ্কাল উদ্ধার করা হয়।",
+      "summaryEn": "After Pakistani troops occupied the Halishahar EPR camp on 30 March 1971, local non-Bengali (Bihari) collaborators carried out a massacre in Madhyam Nathpara and set up three torture and killing centers at Halishahar B-Block Trade School, Jan Mohammad Dighi, and the adjoining railway line. Backed by Pakistani forces at the EPR camp and CSD godown, perpetrators abducted civilians—especially Awami League and Chhatra League supporters—from Halishahar, Moinnapara, Anandabazar, Rampur, and nearby neighborhoods, torturing them inside the Trade School before dumping their bodies in paddy fields or weighting them with bricks in Jan Mohammad Dighi. Later in the war, a Bengali cook named Malek, aided by Agrabad physician Dr. Muhammad Shahid Ullah, poisoned a perpetrators' feast killing 48 collaborators and soldiers; after liberation, draining Jan Mohammad Dighi uncovered countless human skeletons.",
+      "date": {
+        "iso": "1971-03-30",
+        "displayBn": "৩০ মার্চ – ডিসেম্বর ১৯৭১",
+        "displayEn": "30 March – December 1971"
+      },
+      "casualties": {
+        "min": 79,
+        "max": 79,
+        "displayBn": "৭৯ জন (৪০ জন ইপিআর সদস্যসহ)",
+        "displayEn": "79 (including 40 EPR personnel)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Numerous civilians (countless skeletons recovered)",
+            "note": "Sakhawat Hossain Majnu records massacres at Madhyam Nathpara and three B-Block torture centers, with countless skeletons recovered from Jan Mohammad Dighi post-liberation"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "79 (incl. 40 EPR)",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 59, 235–236"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "79 (incl. 40 EPR)",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan pp. 379, 382"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Halishahar EPR Camp & CSD Godown)",
+        "Local non-Bengali (Bihari) collaborators",
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators (led by Shaukat)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "সাখাওয়াত হোসেন মজনু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504414,
+          "archiveUrl": "https://songramernotebook.com/archives/504414",
+          "evidenceSnippetBn": "হালিশহর, মইন্যাপাড়া, আনন্দবাজার, ফুল চৌধুরী পাড়া, মুন্সিপাড়া, জাইল্যাপাড়া, রামপুর, পাহাড়তলী ও সিএসডি গোডাউন এলাকার বাঙালিদের এখানে এনে নির্যাতন করে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370720,
+          "archiveUrl": "https://songramernotebook.com/archives/370720",
+          "evidenceSnippetBn": "চট্টগ্রামের হালিশহরে নাথপাড়ায় একাত্তরের ৩১ মার্চ একটি পরিকল্পিত গণহত্যা চালানো হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭৯, ৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370720,
+          "archiveUrl": "https://songramernotebook.com/archives/370720",
+          "evidenceSnippetBn": "অল্প সময়ের মধ্যে কুড়াল, কিরিচ এবং রামদা দিয়ে কুপিয়ে ৪০ জন ইপিআরসহ ৭৯ জনকে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370720,
+          "archiveUrl": "https://songramernotebook.com/archives/370720",
+          "evidenceSnippetBn": "পাক বাহিনীর সাঁড়াশী অভিযানের সমর্থনে শওকত নামে এক জল্লাদের নেতৃত্বে স্থানীয় বিহারিরা এই হত্যাকাণ্ড চালায়।"
+        }
+      ]
+    },
+    "chattogram-lalkhan-bazar": {
+      "summaryBn": "১৯৭১ সালের ২৮ মার্চ দামপাড়া পুলিশ লাইন্সে বাঙালি পুলিশের প্রতিরোধ যুদ্ধের ফলে এলাকায় পানি সরবরাহ বন্ধ হয়ে গেলে ৩০ মার্চ সকালে হাই লেভেল রোডের ওয়াসা কলের সামনে পানি সংগ্রহ করতে আসা নিরস্ত্র বাঙালিদের ওপর পাকিস্তানি সেনা ও বিহারি পুলিশ নির্বিচারে গুলি চালিয়ে গণহত্যা সংঘটিত করে। সেদিন বিশিষ্ট নাট্যব্যক্তিত্ব কাজী আলী ইমাম, ডা. এ কে এম গোলাম মোস্তফা ও প্রফেসর দোহাসহ বহু মানুষ শহীদ হন এবং ১ এপ্রিল পুলিশ লাইন্স দখলের পর পুরো মুক্তিযুদ্ধকালে লালখান বাজারের পশ্চিম পাহাড়, জিলাপি পাহাড় ও ইস্পাহানি মোড়ের ডোবায় কয়েক হাজার বাঙালিকে হত্যা করে লাশ ফেলা হয়। আগস্টে জাতিসংঘ প্রতিনিধিদলের সফরের আগে পাকিস্তানি বাহিনী পৌরসভাকে বাধ্য করে ইস্পাহানি মোড়ের ডোবা থেকে লাশ সরিয়ে সাগরে ও গরীবউল্লাহ শাহ মাজার গণকবরে স্থানান্তর করে; শহীদদের স্মরণে এখানে ‘শহীদ লেইন’ নামকরণ করা হলেও ইস্পাহানি মোড়ের গণকবরের ওপর বর্তমানে হাইওয়ে প্লাজা নির্মিত হয়েছে।",
+      "summaryEn": "After Bengali police resisted Pakistani forces at Dampara Police Lines from 28 March 1971 and water supply was cut off, Pakistani troops and Bihari policemen gunned down unarmed residents who gathered for water near the WASA tap on High Level Road on 30 March, killing prominent dramatist Kazi Ali Imam, Dr. A. K. M. Golam Mostafa, Professor Doha, and many others. Following the capture of Dampara Police Lines on 1 April, occupation forces turned the western hills of Lalkhan Bazar, Jilapi Pahar, and a pit at Ispahani Mor into killing fields where several thousand bodies were dumped over nine months. Before a UN delegation visited Chattogram in August, the army forced municipal workers to remove corpses from Ispahani Mor—dumping some at sea and reburying others at Garibullah Shah Mazar; while a local street was named 'Shaheed Lane,' the Ispahani Mor mass grave has since been built over by Highway Plaza.",
+      "date": {
+        "iso": "1971-03-30",
+        "displayBn": "৩০ মার্চ – ডিসেম্বর ১৯৭১ (৩০ মার্চ গণহত্যা শুরু)",
+        "displayEn": "30 March – December 1971 (massacre began 30 March)"
+      },
+      "casualties": {
+        "min": 2000,
+        "max": null,
+        "displayBn": "কয়েক হাজার",
+        "displayEn": "Several thousand",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Several thousand",
+            "note": "Sakhawat Hossain Majnu records several thousand bodies dumped in the Ispahani Mor pit and found across the surrounding Lalkhan Bazar hills after liberation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Non-Bengali (Bihari) police & collaborators",
+        "Pakistan Army & collaborators"
+      ],
+      "namedMartyrs": [
+        "কাজী আলী ইমাম",
+        "ডা. এ কে এম গোলাম মোস্তফা",
+        "প্রফেসর দোহা",
+        "নাসির",
+        "রুস্তম আলী",
+        "ম আলী নূর",
+        "সাদেক হাসান বাবুজি",
+        "আবুল ফজল",
+        "সরওয়ার",
+        "ওয়াহাব",
+        "ইসহাক",
+        "মেম্বার হোসেন ও তাঁর দুই ছেলে"
+      ],
+      "memorialStatus": "A street named 'Shaheed Lane' commemorates the 30 March 1971 massacre; the Ispahani Mor mass grave has been obliterated and built over by Highway Plaza.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "সাখাওয়াত হোসেন মজনু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503300,
+          "archiveUrl": "https://songramernotebook.com/archives/503300",
+          "evidenceSnippetBn": "পুরো নয়মাস যুদ্ধের সময় এখানে কয়েক হাজার মানুষের লাশ ফেলা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৮-৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370719,
+          "archiveUrl": "https://songramernotebook.com/archives/370719",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের লালখান বাজারে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370719,
+          "archiveUrl": "https://songramernotebook.com/archives/370719",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের লালখান বাজারে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370719,
+          "archiveUrl": "https://songramernotebook.com/archives/370719",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের লালখান বাজারে রয়েছে বধ্যভূমি।"
+        }
+      ]
+    },
+    "chattogram-mirsarai-killing-field": {
+      "summaryBn": "১৯৭১ সালের এপ্রিল মাসে মীরসরাইয়ে রাজাকার বাহিনী ও শান্তি কমিটি গঠনের পর পাকিস্তানি সেনা ও এদেশীয় দালালরা নির্বিচার হত্যাযজ্ঞ, অগ্নিসংযোগ ও নারী নির্যাতন শুরু করে। মীরসরাইয়ের অদূরে লোহারপুল (যার নিচে হাজার হাজার মানুষকে জবাই করে হত্যা করা হয়), হিঙ্গুলী ব্রিজ, তছি মিয়ার পুল, করেরহাট ইউনিয়ন সীমান্তবর্তী ফেনী নদীর পূর্ব-পশ্চিম পাড়, হিঙ্গুলী কোর্টের পাড়, ছুটি খাঁ দিঘির পাড় ও পশ্চিম হিঙ্গুলীসহ অসংখ্য স্থানে মানুষকে হত্যা করে গণকবর দেওয়া হয়। এছাড়া মুক্তিবাহিনী ফেনী রেলসেতুর দক্ষিণ অংশ ধ্বংস করলে প্রতিশোধ হিসেবে পাকিস্তানি সেনারা তৎকালীন নোয়াখালীর ছাগলনাইয়ার একটি গ্রাম থেকে ২৪০ জনকে ধরে এনে এখানে হত্যা করে।",
+      "summaryEn": "After organizing the Razakar force and Peace Committee in Mirsarai in April 1971, Pakistani troops and local collaborators unleashed systematic massacres, arson, torture, and sexual violence across the area. Victims were killed and buried in mass graves at Loharpul—where thousands were reportedly slaughtered beneath the bridge—Hinguli Bridge, Tachhi Miar Pul, both banks of the Feni River along Karerhat Union, Hinguli Court bank, Chhuti Khan Dighi, and West Hinguli. In retaliation after freedom fighters blew up the southern span of the Feni Railway Bridge, Pakistani forces abducted 240 residents from a village in neighboring Chhagalnaiya (then Noakhali) and executed them at the bridge, where eyewitnesses noted killings occurred nearly every single day.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "April – December 1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": 2000,
+        "displayBn": "শত শত মুক্তিযোদ্ধা ও সাধারণ মানুষ",
+        "displayEn": "Hundreds of freedom fighters & civilians",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "Hundreds (শতশত)",
+            "note": "Jagannath Barua records hundreds of freedom fighters and civilians slaughtered and shot before burial in mass graves"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "15,000–25,000 (Mirsarai & Sitakunda combined)",
+            "note": "Dilruba Begum entry recording 50–100 executed daily and local estimate of 15,000–25,000 killed across Mirsarai and Sitakunda"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Thousands beneath Loharpul + 240 at Feni Rail Bridge + 83 at West Hinguli",
+            "note": "Gopal Dutta entry detailing massacres at Loharpul, Hinguli Bridge, Feni Rail Bridge south end, and surrounding Mirsarai sites"
+          },
+          {
+            "sourceId": "regional-history-bd-vol3",
+            "estimate": "Numerous mass graves across Mirsarai",
+            "note": "Liberation War Museum compilation citing Regional History Vol. 3 pp. 114–119"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Mirsarai Thana Razakars & Al-Badr (Commander Moulvi Azhar Sobhan alias Azrail Sobhan)",
+        "Civil Pioneer Force",
+        "Mirsarai Razakars, Peace Committee & local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial monument was built at the killing field by Chattogram Zila Parishad.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "জগন্নাথ বড়ুয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502302,
+          "archiveUrl": "https://songramernotebook.com/archives/502302",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনী এবং মিরসরাই থানা কুখ্যাত রাজাকার কমান্ডার মৌলভী আজহার সোবহান (আজরাইল সোবহান) ও অন্যান্য রাজাকাররা এখানে মুক্তিযোদ্ধাসহ শতশত সাধারণ মানুষকে জবাই করে ও গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485721,
+          "archiveUrl": "https://songramernotebook.com/archives/485721",
+          "evidenceSnippetBn": "স্থানীয় জনসাধারণের ধারণামতে শুধু মিরশ্বরাই ও সীতাকুণ্ডের বধ্যভূমিগুলোতে ১৫ থেকে ২৫ হাজার লোককে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485403,
+          "archiveUrl": "https://songramernotebook.com/archives/485403",
+          "evidenceSnippetBn": "লোহার পুলের নিচে হাজার হাজার সাধারণ মানুষকে জবাই করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১১৪-১১৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370735,
+          "archiveUrl": "https://songramernotebook.com/archives/370735",
+          "evidenceSnippetBn": "পাকবাহিনী মিরশ্বরাইয়ের অদূরে লোহারপুর, হিঙ্গুলী সেতু, তছি মিয়ার পুল, করের হাট ইউনিয়ন, সীমান্তবর্তী ফেনি নদীর পাড় (পূর্ব-পশ্চিমে), হিঙ্গুলী কোর্টের পাড়সহ অনেক জায়গায় নিরীহ মানুষকে হত্যা করে গণকবর দেয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370735,
+          "archiveUrl": "https://songramernotebook.com/archives/370735",
+          "evidenceSnippetBn": "একাত্তরের এপ্রিলে পাকবাহিনী মিরশ্বরাইয়ে রাজাকার বাহিনী ও শান্তি কমিটি গঠনের পর হত্যাযজ্ঞ, অগ্নিসংযোগ ও বিভিন্ন ধরণের নির্যাতন চালাতে থাকে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370735,
+          "archiveUrl": "https://songramernotebook.com/archives/370735",
+          "evidenceSnippetBn": "এই হত্যাকাণ্ড ও গণকবর সৃষ্টিতে অগ্রনী ভূমিকা পালন করে এ দেশীয় দালালরা।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370735,
+          "archiveUrl": "https://songramernotebook.com/archives/370735",
+          "evidenceSnippetBn": "একাত্তরের এপ্রিলে পাকবাহিনী মিরশ্বরাইয়ে রাজাকার বাহিনী ও শান্তি কমিটি গঠনের পর হত্যাযজ্ঞ, অগ্নিসংযোগ ও বিভিন্ন ধরণের নির্যাতন চালাতে থাকে।"
+        }
+      ]
+    },
+    "chattogram-pahartali-killing-field": {
+      "summaryBn": "চট্টগ্রাম মহানগরের খুলশী-পাহাড়তলী এলাকায় (বিটিভি চট্টগ্রাম কেন্দ্র ও ইউএসটিসি-র বিপরীতে ফয়জ লেক সংলগ্ন) অবস্থিত পাহাড়তলী বধ্যভূমি মুক্তিযুদ্ধকালে ‘জল্লাদখানা’ নামে পরিচিত ছিল এবং বাংলাদেশের অন্যতম বৃহত্তম বধ্যভূমি হিসেবে চিহ্নিত। মার্চের শুরু থেকে ডিসেম্বরের মাঝামাঝি পর্যন্ত ২০ বেলুচ রেজিমেন্টের প্রশ্রয়ে ও পাঞ্জাবী ক্যাপ্টেন আহমদ সামশুদ্দীনের তত্ত্বাবধানে জামায়াত নেতা মকবুল খান ও বিহারি জল্লাদরা বাগানবাড়ি, পশু খামার ও টিএন্ডটি রেস্টহাউজ সংলগ্ন বাংলোয় নির্যাতন ও ধর্ষণের পর পাথরের ওপর শুইয়ে অগণিত বাঙালিকে জবাই করে গর্তে ফেলত। ৫ এপ্রিল রেলওয়ে কর্মকর্তা এল আর খান ও মো. আবদুল হামিদসহ ১৬ জনকে হত্যার পর সবচেয়ে ভয়াবহ গণহত্যা ঘটে ১০ নভেম্বর (২০ রমজান), যেদিন পাঞ্জাবী লেন ও মাস্টার লেন থেকে প্রায় ৩০০ বাসিন্দা এবং পাঞ্জাবী লেন, মাস্টার লেন ও ঝাউতলা স্টেশনে ট্রেন থামিয়ে চার শতাধিক যাত্রীকে ধরে এনে নির্মমভাবে হত্যা করা হয়। মুক্তিযুদ্ধকালে এখানে ১১ হাজারেরও বেশি মানুষকে হত্যা করা হয়—স্বাধীনতার পর একটি গর্ত থেকেই প্রায় ১১ হাজার মাথার খুলি উদ্ধার হয়—এবং বর্তমানে স্থানটিতে একটি স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "Located in the Pahartali–Khulshi hill area opposite BTV Chattogram Centre and USTC adjoining Foy's Lake, the Pahartali Killing Field—infamously known as 'Jalladkhana'—is regarded as one of the largest mass execution sites of the 1971 Liberation War. From March to mid-December, backed by the 20 Baloch Regiment stationed at Wireless Colony T&T Office and overseen by Punjabi Capt. Ahmad Shamsuddin, non-Bengali (Bihari) railway collaborators led by Jamaat-e-Islami cadre Maqbul Khan ran torture and rape centers at Baganbari, the nearby livestock farm, and the T&T Rest House bungalow, beheading victims on stone slabs and dumping bodies into chemical-doused pits. Following earlier atrocities including the 5 April slaughter of 16 people from senior railway officers' families, the deadliest massacre occurred on 10 November 1971, when armed Biharis dragged roughly 300 men from Punjabi Lane and Master Lane and pulled over 400 passengers off halted trains at Punjabi Lane, Master Lane, and Jhautola stations for mass execution. More than 11,000 people were murdered here during the war—with roughly 11,000 human skulls recovered from a single pit after liberation—and a memorial monument now stands at the site.",
+      "date": {
+        "iso": "1971-03-03",
+        "displayBn": "৩ মার্চ – ডিসেম্বর ১৯৭১ (৫ এপ্রিল ও ১০ নভেম্বর ভয়াবহ গণহত্যা)",
+        "displayEn": "3 March – December 1971 (major massacres on 5 April & 10 November)"
+      },
+      "casualties": {
+        "min": 11000,
+        "max": null,
+        "displayBn": "১১,০০০+ (একটি গর্ত থেকেই প্রায় ১১,০০০ মাথার খুলি উদ্ধার)",
+        "displayEn": "11,000+ (~11,000 skulls recovered from a single pit)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "11,000+",
+            "note": "Jamal Uddin documents over 11,000 killed overall (incl. ~11,000 skulls recovered from one pit and hundreds slaughtered on 10 November 1971)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Thousands (~200 killed per batch from 6 AM to 3 PM)",
+            "note": "Hasina Ahmed & Sukumar Biswas entries (citing 1973 interview of eyewitness Mohammad Shamsul Haque)"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Thousands (~200 per batch)",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 55–56, 235"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "Thousands (~200 per batch)",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan p. 378"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (20 Baloch Regiment at Wireless Colony T&T Office; Capt. Ahmad Shamsuddin)",
+        "Non-Bengali (Bihari) railway employees & Jamaat-e-Islami cadres (Maqbul Khan, Signal Engineer Yusuf, Ali Akhtar Gama, Jasim Khan, Nato, Khurshid, Apua, Isa, Yunus, Qaiyum)",
+        "Civil Pioneer Force",
+        "Pakistan Army",
+        "Armed non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "এল আর খান",
+        "মোহাম্মদ আবদুল হামিদ",
+        "সাদেকুর রহমান বাবু",
+        "জাহিদুর রহমান খান (শামীম)",
+        "এস কে সিং",
+        "গোলাম ইয়াজদানী",
+        "কাজী নজরুল ইসলাম",
+        "কাজী মাহবুব ইয়াজদানী",
+        "গোলাম হোসেন চৌধুরী",
+        "আলী করিম",
+        "মোসলেম আলী তালুকদার",
+        "আলী আজম মুন্সি"
+      ],
+      "memorialStatus": "A memorial monument has been erected at the Pahartali killing field.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "জামাল উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500670,
+          "archiveUrl": "https://songramernotebook.com/archives/500670",
+          "evidenceSnippetBn": "বধ্যভূমির একটি গর্ত থেকেই প্রায় ১১০০০ মাথার খুলি উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485027,
+          "archiveUrl": "https://songramernotebook.com/archives/485027",
+          "evidenceSnippetBn": "সেদিন এক এক বারে আনুমানিক দুইশত লোককে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484255,
+          "archiveUrl": "https://songramernotebook.com/archives/484255",
+          "evidenceSnippetBn": "সেদিন নরঘাতকরা এক এক বারে আনুমানিক দুইশ লোককে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৫-৫৬, ২৩৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370715,
+          "archiveUrl": "https://songramernotebook.com/archives/370715",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের পাহাড়তলী ওয়্যারলেস কলোনি এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370715,
+          "archiveUrl": "https://songramernotebook.com/archives/370715",
+          "evidenceSnippetBn": "নরঘাতকেরা একেকবারে আনুমানিক ২শ’ লোককে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৫৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370715,
+          "archiveUrl": "https://songramernotebook.com/archives/370715",
+          "evidenceSnippetBn": "হাজার হাজার নারী-পুরুষের লাশ সেখানে পড়েছিল।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370715,
+          "archiveUrl": "https://songramernotebook.com/archives/370715",
+          "evidenceSnippetBn": "আবার কোথাও বাড়িঘর ও লাশ ধ্বংসের জন্য গানপাউডার ব্যবহার করা হয়।"
+        }
+      ]
+    },
+    "chattogram-shankha-river-char-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২২ এপ্রিল চন্দনাইশ উপজেলার দোহাজারী দখলের পর পাকিস্তানি বাহিনী দোহাজারী সিএন্ডবি অফিসে দক্ষিণ চট্টগ্রামের প্রধান ক্যাম্প স্থাপন করে এবং দোহাজারী ব্রিজের দক্ষিণে শঙ্খনদীর চরে ব্যাপক বাঙালি নিধন শুরু করে। চন্দনাইশ, পটিয়া, সাতকানিয়া, লোহাগাড়া, বোয়ালখালী ও বাঁশখালী থেকে নিরীহ মানুষদের ধরে এনে সিএন্ডবি ক্যাম্পে নির্যাতনের পর শঙ্খনদীর এই চরে ও শান্তি কমিটির যুগ্ম-আহ্বায়ক আবু ছৈয়দের পরিত্যক্ত পাম্পঘরের গর্তে হত্যা করে লাশ নদীতে ফেলে বা শেয়াল-কুকুরের ভক্ষণের জন্য ফেলে রাখা হতো। ২২ এপ্রিল থেকে ডিসেম্বরের দ্বিতীয় সপ্তাহ পর্যন্ত এখানে মুক্তিযোদ্ধা ও সেনাসদস্য আবদুল এবং হাজি মোহাম্মদ আলীসহ পাঁচ শতাধিক মানুষকে হত্যা করা হয়; অক্টোবর-নভেম্বরে আট বন্দির মধ্যে সাতজনকে গুলি করে হত্যা করা হলে দক্ষিণ গাছবাড়িয়ার আবুল কালাম চৌধুরী নির্যাতনের পর বেঁচে ফিরে আসেন।",
+      "summaryEn": "After capturing Dohazari in Chandanaish Upazila on 22 April 1971, the Pakistan Army established its main South Chattogram camp at the Dohazari C&B Office and turned the Shankha River sandbar (char) south of Dohazari Bridge into a major killing field. Civilians and freedom fighters abducted from Chandanaish, Patiya, Satkania, Lohagara, Boalkhali, and Banshkhali were interrogated and tortured at the C&B camp before being executed on the char and in an abandoned irrigation pump pit belonging to Keochia Peace Committee joint convener Abu Syed, with bodies thrown into the river or left exposed to scavengers. Between 22 April and mid-December 1971, over 500 people—including freedom fighter Abdul of Kaliash and Haji Mohammad Ali of Kathgar—were killed at this char, while Abul Kalam Chowdhury of South Gachbaria survived an October–November execution in which seven of eight detainees were shot dead.",
+      "date": {
+        "iso": "1971-04-22",
+        "displayBn": "২২ এপ্রিল – ডিসেম্বরের দ্বিতীয় সপ্তাহ ১৯৭১",
+        "displayEn": "22 April – mid-December 1971"
+      },
+      "casualties": {
+        "min": 500,
+        "max": null,
+        "displayBn": "পাঁচ শতাধিক",
+        "displayEn": "500+",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "500+",
+            "note": "Shamsul Arefin records over 500 civilians and freedom fighters killed on the Shankha River char between 22 April and mid-December 1971"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Dohazari C&B Office camp)",
+        "Local Peace Committee & collaborators (Keochia Peace Committee joint convener Abu Syed, Haji Abdul Monaf Company, Amin Sharif, Haji Nurul Islam, Ahmad Shafi alias Cheinga Foir, Yakub Member, Mahfuzur Rahman, Abu Zaher, and others)"
+      ],
+      "namedMartyrs": [
+        "আবদুল (সেনাসদস্য ও মুক্তিযোদ্ধা, কালিয়াইশ, সাতকানিয়া)",
+        "হাজি মোহাম্মদ আলী (কাঠগড়, সাতকানিয়া)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "শামসুল আরেফীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503374,
+          "archiveUrl": "https://songramernotebook.com/archives/503374",
+          "evidenceSnippetBn": "২২শে এপ্রিলের পর থেকে ডিসেম্বরের দ্বিতীয় সপ্তাহ পর্যন্ত এখানে পাঁচ শতাধিক লোককে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "chattogram-dohazari-bridge-killing-field": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলের চতুর্থ সপ্তাহে দোহাজারী সিএন্ডবি অফিস ও শঙ্খ সেতুর দক্ষিণ পাড়ে (বিওসি মোড়) পাকিস্তানি সেনা ক্যাম্প স্থাপনের পর আরাকান সড়কের দোহাজারী সেতুটি (উদয়ন নাগের বিবরণে রেল ও সড়ক সেতু হিসেবেও উল্লিখিত) ডিসেম্বরের দ্বিতীয় সপ্তাহ পর্যন্ত ভয়াবহ বধ্যভূমিতে পরিণত হয়। সেতুর উত্তর ও দক্ষিণ প্রান্তের চেকপোস্টে চট্টগ্রাম–কক্সবাজারগামী বাস ও যানবাহন থেকে যাত্রীদের নামিয়ে ধর্মীয় পরিচয় যাচাই ও নির্যাতন শেষে বেয়নেট দিয়ে খুঁচিয়ে ও গুলি করে হত্যা করে শঙ্খ নদীতে ফেলে দেওয়া হতো এবং নারী যাত্রীদের দক্ষিণ-পশ্চিম পাশের পরিত্যক্ত পাম্প মেশিন ঘরে ধর্ষণের পর সেতুতে এনে হত্যা করা হতো। আগস্ট মাসে দক্ষিণ গাছবাড়িয়ার কৃষ্ণপদ আচার্য এবং উত্তর হাশিমপুরের আবদুশ শুক্কুরসহ ৮ জনকে এখানে এনে হত্যা করা হয়। এ ছাড়া ৬ ডিসেম্বর লোহাগাড়ার চুনতি হিন্দুপাড়া থেকে ধরে আনা ১১ জনের মধ্যে ১০ জনকে এই সেতুতে হত্যা করা হয়।",
+      "summaryEn": "From late April to mid-December 1971, following the establishment of Pakistan Army camps at Dohazari C&B Office and BOC Mor on the south bank of the Shankha River, Dohazari Bridge on the Chattogram–Cox's Bazar (Arakan) highway became a relentless execution site. At checkpoints on both ends of the bridge, Pakistani soldiers, Razakars, Al-Badr, Al-Shams, and Mujahid collaborators pulled passengers off buses, inspected victims to identify Hindus and suspected pro-liberation Bengalis, tortured them with bayonets, shot them on or beneath the bridge, and dumped their bodies into the Shankha River; women seized at the checkpoints were raped in an abandoned irrigation pump house before being executed on the bridge. Specific documented killings include Krishnapada Acharya (of Bainyapara, Dakshin Gachhbaria) and eight victims including Abdush Shukkur (of Uttar Hashimpur) in August 1971. On 6 December 1971, ten of eleven villagers abducted from Chunati Hindupara in Lohagara were murdered on the bridge, while the lone survivor was released after severe torture.",
+      "date": {
+        "iso": "1971-04-22",
+        "displayBn": "২২ এপ্রিল – ডিসেম্বরের প্রথম সপ্তাহ ১৯৭১",
+        "displayEn": "22 April – early December 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক",
+        "displayEn": "100+",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "100+",
+            "note": "Shamsul Arefin records over 100 boatmen and traders killed from bridge guard fire between 22 April and early December 1971"
+          },
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "Numerous (at least 19 documented in specific incidents)",
+            "note": "Shamsul Arefin entry documents 1 + 8 in August and 10 on 6 December among many killed April–December; Udayan Nag entry records numerous bus passengers bayoneted and shot beneath the bridge"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Dohazari Bridge guard post)",
+        "Non-Bengali (Bihari) collaborators",
+        "Pakistan Army",
+        "Razakars, Al-Badr, Al-Shams, Mujahid Force & Peace Committee (Ahmad Shafi, Tajur Muluk, Mahfuzur Rahman)"
+      ],
+      "namedMartyrs": [
+        "কৃষ্ণপদ আচার্য",
+        "আবদুশ শুক্কুর"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "শামসুল আরেফীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503375,
+          "archiveUrl": "https://songramernotebook.com/archives/503375",
+          "evidenceSnippetBn": "এভাবে ডিসেম্বরের প্রথম সপ্তাহ পর্যন্ত এখানে শতাধিক লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "শামসুল আরেফীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499953,
+          "archiveUrl": "https://songramernotebook.com/archives/499953",
+          "evidenceSnippetBn": "এপ্রিলের চতুর্থ সপ্তাহ থেকে ডিসেম্বরের দ্বিতীয় সপ্তাহ পর্যন্ত এখানে বহুসংখ্যক বাঙালিকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "উদয়ন নাগ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499950,
+          "archiveUrl": "https://songramernotebook.com/archives/499950",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালীন ৯ মাস এ রেলসেতুর নিচে পাকসেনারা বহু মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "chattogram-rangunia-college-dighi-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৪ এপ্রিল পাকিস্তানি হানাদার বাহিনী রাঙ্গুনিয়ায় অনুপ্রবেশ করে রাঙ্গুনিয়া কলেজে সামরিক ক্যাম্প স্থাপন করে এবং পরদিন ১৫ এপ্রিল থেকে সৈয়দবাড়ী, দুর্গাপুর, মোগলেরহাট হিন্দুপাড়া, সাবেক রাঙ্গুনিয়া, শান্তিনিকেতন, চন্দ্রঘোনা, শ্যামাপাড়া, কোদালা চা বাগান ও ১৪ জুন ধামাইর হাটে ব্যাপক হত্যাযজ্ঞ, লুণ্ঠন ও অগ্নিসংযোগ চালায়। রাজাকারদের সহযোগিতায় নিরীহ পুরুষ ও বহু নারীকে রাঙ্গুনিয়া কলেজ ক্যাম্পে ধরে এনে নির্যাতন, ধর্ষণ ও গুলি করে হত্যা করা হতো এবং লাশগুলো কলেজের দিঘির পাড়ে গর্ত করে মাটিচাপা দেওয়া হতো। স্বাধীনতার পর মুক্তিযোদ্ধারা ক্যাম্প ও দিঘির পাড় থেকে অগণিত মানুষের হাড়গোড়, মাথার খুলি এবং নির্যাতিত নারীদের পরিধেয় বস্ত্র উদ্ধার করেন।",
+      "summaryEn": "Pakistani troops entered Rangunia on 14 April 1971 and established an occupation camp at Rangunia College, launching widespread raids, arson, and massacres from 15 April across Sayedbari, Durgapur, Mogolerhat Hindupara, Chandraghona, Kodala Tea Estate, and later Dhamair Hat on 14 June. Aided by local Razakars, occupation forces abducted civilians and women to the Rangunia College camp, where detainees were tortured, raped, and shot before their bodies were hastily buried in pits along the college pond (dighi) bank. After liberation, freedom fighters discovered countless human skulls, bones, and women's garments scattered around the camp and pond bank.",
+      "date": {
+        "iso": "1971-04-14",
+        "displayBn": "১৪ এপ্রিল – ডিসেম্বর ১৯৭১ (১৫ এপ্রিল ও ১৪ জুন ব্যাপক গণহত্যা)",
+        "displayEn": "14 April – December 1971 (major raids on 15 April & 14 June)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নিরস্ত্র নারী-পুরুষ (স্বাধীনতার পর অগণিত হাড়গোড় ও মাথার খুলি উদ্ধার)",
+        "displayEn": "Numerous civilians & women (countless skulls and bones discovered after liberation)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Uncounted (countless skulls & bones)",
+            "note": "Jagannath Barua records numerous civilians and abducted women tortured, raped, executed, and buried along the Rangunia College pond bank"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Rangunia College camp)",
+        "Local Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "জগন্নাথ বড়ুয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503019,
+          "archiveUrl": "https://songramernotebook.com/archives/503019",
+          "evidenceSnippetBn": "স্বাধীনতার পর মুক্তিযোদ্ধারা রাঙ্গুনিয়া কলেজে পাকহানাদারদের ক্যাম্প ও রাঙ্গুনিয়া কলেজের দিঘির পাড়ে অগণিত মানুষের হাড়গোড় ও মাথায় খুলি দেখতে পান।"
+        }
+      ]
+    },
+    "chattogram-roisyar-mar-ghat-killing-field": {
+      "summaryBn": "বোয়ালখালী উপজেলা সদরের অদূরে রাইখালী খালের বাঁশের সাঁকো সংলগ্ন রইস্যার মা-র ঘাট মুক্তিযুদ্ধকালে পাকিস্তানি বাহিনী ও রাজাকারদের অন্যতম বধ্যভূমি ছিল। গোমদণ্ডী সিও অফিসে স্থাপিত পাকিস্তানি সেনা ও রাজাকার-আলবদর-শান্তি কমিটির প্রধান কার্যালয়ে বিভিন্ন গ্রাম থেকে সাধারণ মানুষকে ধরে এনে ফ্যানের সঙ্গে ঝুলিয়ে ও বৈদ্যুতিক শক দিয়ে দিনভর নির্যাতনের পর রইস্যার মা-র ঘাটে নিয়ে গুলি করে খালে ফেলে দেওয়া হতো। পাকিস্তানি সেনাদের সন্তুষ্ট করতে রাজাকাররা প্রতিদিন ২০ থেকে ৩০ জন পর্যন্ত নিরপরাধ মানুষকে হত্যা করত এবং পথচারীদেরও ধরে এখানে খুন করত; স্বাধীনতার পর এই ঘাটে অগণিত মানুষের মাথার খুলি ও হাড়গোড় পাওয়া যায়।",
+      "summaryEn": "Located beside a bamboo footbridge over Raikhali Khal near Boalkhali Upazila headquarters, Roisyar Mar Ghat served as a major execution site during the 1971 Liberation War. Villagers abducted across Boalkhali were brought to the Pakistan Army, Razakar, Al-Badr, and Peace Committee headquarters at the Gomdandi CO Office, where they were hung from ceiling fans and tortured with electric shocks all day before being taken to Roisyar Mar Ghat, shot, and dumped into the canal. Collaborators reportedly killed 20 to 30 detainees daily—as well as passersby seized along the ghat—to satisfy Pakistani officers, and countless human skulls and bones were found at the site after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু সাধারণ মানুষ (প্রতিদিন ২০–৩০ জন হত্যা; স্বাধীনতার পর অগণিত খুলি ও হাড়গোড় উদ্ধার)",
+        "displayEn": "Numerous civilians (20–30 reportedly killed daily; countless skulls and bones found after liberation)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Uncounted (20–30 killed daily; countless skulls & bones)",
+            "note": "Udayan Nag records daily executions of 20–30 detainees and passersby at Roisyar Mar Ghat, with countless human skulls and bones recovered after liberation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars, Al-Badr, Al-Shams & Peace Committee (Gomdandi CO Office headquarters)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "উদয়ন নাগ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502890,
+          "archiveUrl": "https://songramernotebook.com/archives/502890",
+          "evidenceSnippetBn": "সারাদিন অমানুষিক নির্যাতন করার পর ধৃতদের রইস্যার মা-র ঘাটে নিয়ে গুলি করে খালে ফেলে দিত।"
+        }
+      ]
+    },
+    "chattogram-banshkhali-degree-college-mass-grave": {
+      "summaryBn": "১৯৭১ সালের অক্টোবরের মাঝামাঝি দশ ট্রাক সাজোয়া বহরে শতাধিক পাকিস্তানি সেনা স্থানীয় রাজাকার, আলবদর ও আলশামসদের সহযোগিতায় রাতের অন্ধকারে বাঁশখালীর কালীপুর ইউনিয়নের হিন্দু অধ্যুষিত কয়েকটি গ্রাম থেকে মুক্তিযোদ্ধা, ছাত্র-যুবক, প্রকৌশলী ও ব্যবসায়ীসহ ৩০ থেকে ৩৫ জনকে ধরে নিয়ে যায়। হাত-পা বেঁধে নির্মম নির্যাতনের পর বাঁশখালী ডিগ্রি কলেজের দক্ষিণ পাশে নির্বিচারে গুলি করে হত্যা করে এবং সত্যেন্দ্রনাথ চক্রবর্তী, জগবন্ধু দত্ত, সরোজ দত্ত ও গণেশ চন্দ্র নাথসহ ১৫ জন শহীদকে কলেজ সংলগ্ন পাহাড়ের পাদদেশে গণকবরে সমাহিত করা হয়। স্বাধীনতার পর স্বজনরা অনেকের মরদেহ অন্যত্র সরিয়ে নেন এবং ১৯৮৯ সালের ১৫ মার্চ উপজেলা প্রশাসন ও মুক্তিযোদ্ধাদের উদ্যোগে গণকবরটিতে একটি স্মৃতিসৌধ নির্মাণ করা হয়।",
+      "summaryEn": "In mid-October 1971, over a hundred Pakistani soldiers arriving in a ten-truck armored convoy, guided by local Razakars, Al-Badr, and Al-Shams collaborators, raided Hindu-majority villages of Kalipur Union in Banshkhali under cover of darkness and abducted 30 to 35 freedom fighters, supporters, students, engineers, and businessmen. After binding and torturing the captives, soldiers shot them dead south of Banshkhali Degree College and interred 15 identified martyrs—including Satyendranath Chakraborty, Jagabandhu Dutta, Saroj Dutta, and Ganesh Chandra Nath—in a mass grave beside the college hillside. Following liberation, families reburied several remains elsewhere, and on 15 March 1989 a memorial monument was erected at the mass grave by local officials and freedom fighters.",
+      "date": {
+        "iso": "1971-10",
+        "displayBn": "অক্টোবর ১৯৭১ (অক্টোবরের মাঝামাঝি)",
+        "displayEn": "Mid-October 1971"
+      },
+      "casualties": {
+        "min": 15,
+        "max": 35,
+        "displayBn": "৩০–৩৫ জন অপহৃত ও নিহত (১৫ জন এই গণকবরে সমাহিত ও চিহ্নিত)",
+        "displayEn": "30–35 abducted & shot (15 identified martyrs buried in this mass grave)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "30–35 executed; 15 identified in mass grave",
+            "note": "Jagannath Barua records 30–35 abducted from Kalipur Union, executed south of Banshkhali Degree College, and 15 named martyrs interred in the adjacent mass grave"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "14",
+            "note": "S. M. Rana entry citing FF Swapan Kumar Bhattacharya on 14 martyrs buried in the hill beside Banshkhali Degree College"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (10-truck armored convoy, 100+ troops)",
+        "Local Razakars, Al-Badr & Al-Shams",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "সত্যেন্দ্রনাথ চক্রবর্তী",
+        "জগবন্ধু দত্ত",
+        "সরোজ দত্ত",
+        "যোগেশ চন্দ্র পাল",
+        "হিরেন্দ্র পাল",
+        "মনোরঞ্জন চৌধুরী",
+        "সরোজ চৌধুরী",
+        "তারক চন্দ্র দত্ত",
+        "মোক্ষদা রঞ্জন দত্ত",
+        "জিতেন্দ্র লাল ভৌমিক",
+        "রজনী দেবনাথ",
+        "অরুণ সরকার"
+      ],
+      "memorialStatus": "A memorial monument was built at the mass grave on 15 March 1989 with support from Upazila Chairman Sujit Kanti Sikdar, the UNO, Freedom Fighters' Command Deputy Commander Master Swapan Bhattacharya, and Khondkar Mohammad Samiuddin.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "জগন্নাথ বড়ুয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501242,
+          "archiveUrl": "https://songramernotebook.com/archives/501242",
+          "evidenceSnippetBn": "পরে তাদের হাত-পা বেঁধে নির্যাতনপূর্বক বাঁশখালী ডিগ্রি কলেজের দক্ষিণ পাশে নির্বিচারে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "এস এম রানা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485254,
+          "archiveUrl": "https://songramernotebook.com/archives/485254",
+          "evidenceSnippetBn": "এঁদের মধ্যে বাঁশখালী (ডিগ্রি) কলেজ-সংলগ্ন পাহাড়ে ১৪ জন, বাণীগ্রাম পাহাড়ে ১৮-২২ জন রয়েছেন।"
+        }
+      ]
+    },
+    "chattogram-panchlaish-killing-field": {
+      "summaryBn": "১৯৭১ সালে চট্টগ্রাম শহরের পাঁচলাইশ থানার অদূরে অবস্থিত পৌরসভার ময়লা-আবর্জনা ফেলার স্থানটি (‘ময়লার ডিপো’, বর্তমান সুগন্ধা আবাসিক এলাকা) ছিল একটি বিশাল গণকবর। পাঁচলাইশ থানা, ষোলশহর রেলগেট, ওয়াজেদিয়া ও সার্সন রোডের বাংলোগুলোতে পাকিস্তানি সেনা ও রাজাকারদের হাতে নির্যাতিত ও নিহত নারী-পুরুষ, প্রবর্তক সংঘ হত্যাকাণ্ডের শহীদ এবং চট্টগ্রাম মেডিকেল কলেজ হাসপাতালসহ নগরীর বিভিন্ন এলাকা থেকে আনা অসংখ্য বাঙালির মরদেহ এখানে ফেলে দেওয়া হতো। পৌরসভার গাড়ির দৈনিক আবর্জনার নিচে চাপা পড়ে যাওয়ায় স্বাধীনতার পর বহু স্বজনহারা পরিবার এখানে এসেও প্রিয়জনদের সন্ধান পাননি।",
+      "summaryEn": "During 1971, the uninhabited municipal refuse ground ('Moylar Depot', now Sugandha Residential Area) just yards from Panchlaish Thana served as a sprawling mass grave for Chattogram city. Bodies of civilians tortured and executed at Pakistan Army and Razakar camps around Panchlaish, Sholashahar Railgate, Wajedia, and Sarson Road officers' bungalows—where abducted women were systematically abused and murdered—along with victims of the Prabartak Sangha massacre and killings across Nasirabad, Muradpur, Bahaddarhat, and CMCH were dumped here. Buried daily beneath municipal garbage, the remains could not be recovered when grieving families searched the site after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পরপরই আবিষ্কৃত)",
+        "displayEn": "1971 (discovered immediately after liberation)"
+      },
+      "casualties": {
+        "min": 500,
+        "max": null,
+        "displayBn": "৫০০+ জন (পাঁচ শতাধিক; শত শত নরকঙ্কাল উদ্ধার)",
+        "displayEn": "500+ (hundreds of skeletons & skulls recovered)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Countless victims from across Chattogram city",
+            "note": "Bodies dumped daily from Panchlaish camps, Sarson Road bungalows, Prabartak Sangha massacre, CMCH, and city neighborhoods"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "500+",
+            "note": "Dr. M. A. Hasan & Sukumar Biswas entries (posts #484994, #484677)"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "500+",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 56, 234–235"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "500+",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan p. 380"
+          },
+          {
+            "sourceId": "daily-bangla-1972-02-07",
+            "estimate": "500+",
+            "note": "Dainik Bangla report of 7 February 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Pakistan Army & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial recorded; the former municipal dumping depot has since been developed into Sugandha Residential Area.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "সাখাওয়াত হোসেন মজনু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500548,
+          "archiveUrl": "https://songramernotebook.com/archives/500548",
+          "evidenceSnippetBn": "এসব ক্যাম্পে যাদের নির্যাতন ও হত্যা করা হতো, তাদের লাশ এই ডাম্পিং ডিপোতে ফেলা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484994,
+          "archiveUrl": "https://songramernotebook.com/archives/484994",
+          "evidenceSnippetBn": "মাথার খুলি এবং হাড়গোড়ের পরিমাণ দেখে এখানকার বধ্যভূমিতে পাঁচ শতাধিক বাঙালিকে হত্যা করা হয়েছে বলে অনুমান করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484677,
+          "archiveUrl": "https://songramernotebook.com/archives/484677",
+          "evidenceSnippetBn": "স্বাধীনতার পরপরই চট্টগ্রামের পাঁচলাইশের ডাম্পিং ডিপোর কাছে আরো একটি বধ্যভূমি আবিষ্কৃত হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৬, ২৩৪-২৩৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370753,
+          "archiveUrl": "https://songramernotebook.com/archives/370753",
+          "evidenceSnippetBn": "এই স্থানের মাটি সরাবার পর শত শত নরকঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370753,
+          "archiveUrl": "https://songramernotebook.com/archives/370753",
+          "evidenceSnippetBn": "মানুষের খুলি এবং হাড়গোড়ের পরিমাণ দেখে এখানকার বধ্যভূমিতে প্রায় পাঁচ শতাধিক বাঙালিকে হত্যা করা হয়েছে বলে অনুমান করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-07",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370753,
+          "archiveUrl": "https://songramernotebook.com/archives/370753",
+          "evidenceSnippetBn": "কোনো কোনো কঙ্কাল তখনও বুলেট বিদ্ধ অবস্থায় ছিল।"
+        }
+      ]
+    },
+    "chattogram-patiya-pti-killing-field": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলের চতুর্থ সপ্তাহ থেকে ডিসেম্বরের দ্বিতীয় সপ্তাহ পর্যন্ত পটিয়া পিটিআই প্রাঙ্গণে পাকিস্তানি বাহিনীর শক্তিশালী ক্যাম্প ও লাইব্রেরি ভবনে গোপন নির্যাতনকেন্দ্র পরিচালিত হয়, যেখানে শান্তি কমিটি ও মুসলিম লীগ নেতাদের ইশারায় অসংখ্য বাঙালিকে নির্যাতন, ধর্ষণ ও হত্যা করে মাটিচাপা দেওয়া হতো। ২২ আগস্ট রাজাকারদের হাতে পূর্ব চন্দনাইশ, টাকখাইয়ার পাড়া ও দক্ষিণ গাছবাড়িয়ার বাইন্যাপাড়া থেকে ধৃত ১৮ জনের মধ্যে নির্মম নির্যাতনের পর ১৫ জনকে পিটিআই প্রাঙ্গণে এবং কৃষ্ণপদ আচার্যকে দোহাজারী ব্রিজে গুলি করে হত্যা করা হয়; স্বাধীনতার পর নিহতের মাতা শিশুবালা দেবী পটিয়া থানায় মামলা দায়ের করেন। ক্যাম্পে বাধ্যতামূলক চিকিৎসা দিতে যাওয়া প্রত্যক্ষদর্শী ডা. প্রিয়দর্শন চৌধুরী এক রাতে মেজর আরিফের চিকিৎসার সময় চোখবাঁধা বন্দিদের এক সারিতে দাঁড় করিয়ে গুলি করে হত্যার নৃশংস দৃশ্য প্রত্যক্ষ করেন। পটিয়া পিটিআই মাঠের এই বধ্যভূমি ও গণকবর স্মরণে বর্তমানে ‘মুক্তি ভাস্কর্য’ নির্মিত হয়েছে।",
+      "summaryEn": "From late April to mid-December 1971, the Pakistan Army maintained a major garrison and secret torture center (inside the library building) at Patiya Primary Teachers Training Institute (PTI), where countless Bengalis were tortured, raped, executed, and buried at the instigation of Peace Committee convener Khair Ahmad Chowdhury and Convention Muslim League leader Adv. Ahmedur Rahman Chowdhury. On 22 August 1971, out of 18 villagers abducted by Razakars from Purba Chandanaish, Takkhaiyar Para, and Bainyapara (Dakshin Gachhbaria), 15 were shot dead on the PTI grounds after brutal torture while Krishnapada Acharya was executed at Dohazari Bridge—prompting his mother Shishubala Devi to file Case No. 31 at Patiya Thana on 14 May 1972. Eyewitness Dr. Priyadarshan Chowdhury, summoned at night to treat Major Arif, witnessed soldiers executing blindfolded detainees lined up front-to-back in the beam of his motorcycle headlight. Today, the 'Mukti Bhaskarja' (Mukti Sculpture) memorial stands on the Patiya PTI field commemorating the genocide and mass grave.",
+      "date": {
+        "iso": "1971-08-22",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (২২ আগস্ট ১৫ জনকে হত্যা)",
+        "displayEn": "April – December 1971 (mass execution of 15 on 22 August)"
+      },
+      "casualties": {
+        "min": 15,
+        "max": null,
+        "displayBn": "বহু নিরস্ত্র বাঙালি (২২ আগস্ট ১৫ জনকে পিটিআই প্রাঙ্গণে হত্যা)",
+        "displayEn": "Numerous civilians (15 executed on PTI grounds on 22 August among many killed secretly)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "15 on 22 August + many secretly executed over 8 months",
+            "note": "Exact toll unknown due to secret executions and immediate burials; 15 of 18 detainees from the 22 August raid were shot on PTI grounds (1 more at Dohazari Bridge)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Arif)",
+        "Peace Committee (Khair Ahmad Chowdhury)",
+        "Convention Muslim League (Adv. Ahmedur Rahman Chowdhury)",
+        "Local Razakars"
+      ],
+      "namedMartyrs": [
+        "শামসুল আলম চৌধুরী",
+        "ব্রজবাঁশি ধর",
+        "রামকানাই ধর",
+        "রজনীকান্ত ধর",
+        "নারায়ণ চন্দ্র ধর",
+        "কালিপদ ধর",
+        "নির্মল ধর",
+        "সাধন চন্দ্র ধর",
+        "সুবাস চন্দ্র ধর",
+        "অমিত ধর",
+        "বিনোদ বিহারী নাথ",
+        "বিপিন চন্দ্র নাথ",
+        "রণধীর নাথ",
+        "কৃষ্ট ঘোষ"
+      ],
+      "memorialStatus": "'Mukti Bhaskarja' (Mukti Sculpture) memorial erected on the Patiya PTI field in memory of the genocide and mass grave.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "শামসুল আরেফীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500447,
+          "archiveUrl": "https://songramernotebook.com/archives/500447",
+          "evidenceSnippetBn": "বাকি ১৬ জনের মধ্যে ১৫ জনকে পিটিআই প্রাঙ্গণে এবং একজনকে (কৃষ্ণপদ আচার্য) আরাকান সড়কের দোহাজারী ব্রিজে গুলি করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "chattogram-patiya-college-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে পটিয়া কলেজের মূল ভবনের দক্ষিণ-পূর্বে নির্মাণাধীন বিজ্ঞান ভবনের নিচতলায় পাকিস্তানি হানাদার বাহিনী বধ্যভূমি ও নির্যাতনকেন্দ্র গড়ে তোলে, যেখানে বহু নিরীহ বাঙালিকে নির্যাতন, ধর্ষণ ও হত্যা করা হয়। সেপ্টেম্বরের শেষ সপ্তাহে মুক্তিযোদ্ধা মো. আবু তাহের ও তাঁর সহযোদ্ধা তপনকে ধরতে ব্যর্থ হয়ে পাকিস্তানি সেনা ও মফিজুর রহমানের নেতৃত্বে রাজাকার-আলবদর-মুজাহিদরা খরনা ইউনিয়নের কইস্যাপাড়ায় তাঁদের বাড়ি লুণ্ঠন ও অগ্নিসংযোগ করে এবং ভাই আবুল কাশেম ও চাচাতো ভাই মাস্টার মো. ইউছুপকে ধরে এই বধ্যভূমিতে নিয়ে আসে। সেখানে পূর্ব থেকে আটক ও গুরুতর আহত ৮ জন বন্দির মধ্য থেকে চক্রশালার দুর্গাবাড়ির গৌতমসহ ৪ জনকে গুলি করে হত্যা করা হয় এবং ৭–৮ দিন অমানুষিক নির্যাতনের পর আবুল কাশেম ও ইউছুপকে ছেড়ে দেওয়া হয়।",
+      "summaryEn": "During 1971, Pakistani forces operated a torture center and killing site on the ground floor of the then-under-construction Science Building southeast of Patiya College's main block, committing numerous murders, tortures, and rapes. In late September, after failing to capture freedom fighter Md. Abu Taher and his comrade Tapan at Koisyapara (Kharna Union), Pakistani soldiers and Razakar, Al-Badr, and Mujahid collaborators led by Mofizur Rahman looted and burned the family home and abducted Taher's brother Abul Kashem and cousin Master Md. Yusuf to this torture cell. Among eight severely injured detainees held alongside them, four—including their acquaintance Gautam of Chakrashala Durgabari—were shot dead before Kashem and Yusuf (whose voice was permanently impaired by torture) were released after 7–8 days.",
+      "date": {
+        "iso": "1971-09",
+        "displayBn": "১৯৭১ (সেপ্টেম্বরের শেষ সপ্তাহে অন্তত ৪ জন বন্দিকে হত্যা)",
+        "displayEn": "1971 (at least 4 detainees executed in late September)"
+      },
+      "casualties": {
+        "min": 4,
+        "max": null,
+        "displayBn": "বহু নিরস্ত্র বাঙালি (সেপ্টেম্বরের শেষ সপ্তাহে ৪ জন বন্দিসহ)",
+        "displayEn": "Many civilians (including 4 detainees shot in late September)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Many unarmed Bengalis (4 witnessed shot in late September)",
+            "note": "Survivors Abul Kashem and Master Md. Yusuf attested to 4 of 8 co-detainees being shot dead, including Gautam of Chakrashala Durgabari"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars, Al-Badr & Mujahid Force (Mofizur Rahman)"
+      ],
+      "namedMartyrs": [
+        "গৌতম (চক্রশালা দুর্গাবাড়ি)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "শামসুল আরেফীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500451,
+          "archiveUrl": "https://songramernotebook.com/archives/500451",
+          "evidenceSnippetBn": "কয়েকদিন পর উক্ত ৮ জন বন্দির ৪ জনকে গুলি করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "chattogram-dohazari-cnb-office": {
+      "summaryBn": "১৯৭১ সালের ২২ এপ্রিল চন্দনাইশ উপজেলার দোহাজারী সিএন্ডবি অফিসে দক্ষিণ চট্টগ্রামে পাকিস্তানি বাহিনীর প্রধান সামরিক ক্যাম্প স্থাপিত হওয়ার পর থেকে এখানে ভয়াবহ বাঙালি নিধনযজ্ঞ শুরু হয়। পটিয়া, চন্দনাইশ, সাতকানিয়া, লোহাগাড়া ও বাঁশখালীসহ দক্ষিণ চট্টগ্রামের বিভিন্ন অঞ্চল থেকে ধরে আনা বন্দিদের এখানকার টর্চার সেলে নির্যাতন শেষে খায়ের আহমদ চৌধুরী, অ্যাডভোকেট আহমদুর রহমান ও মোনাফ কোম্পানিসহ স্থানীয় শান্তি কমিটির নেতাদের নির্দেশে রাতের আঁধারে গোপনে হত্যা করা হতো। মুক্তিযুদ্ধের নয় মাসে এখানে তিন শতাধিক নিরস্ত্র বাঙালিকে হত্যা করে অধিকাংশ মরদেহ শঙ্খ নদীতে ফেলে দেওয়া হয় এবং কিছু লাশ অফিস চত্বরের বাইরে মাটিচাপা দেওয়া হয়। দক্ষিণ পাশের গ্যারেজের পেছনে লোহাগাড়ার এক ধর্মপ্রাণ মুসলমানকে এশার নামাজ আদায়ের পর গুলি করে হত্যা করে মাটিচাপা দেওয়ার ঘটনাও নথিবদ্ধ রয়েছে।",
+      "summaryEn": "Established on 22 April 1971 as the Pakistan Army's principal military garrison in South Chattogram, the Dohazari C&B (PWD) Office in Chandanaish Upazila became a major torture and execution center. Detainees rounded up from Patiya, Chandanaish, Satkania, Lohagara, and Banshkhali were tortured in its cells and covertly murdered at night at the direction of Peace Committee and Muslim League leaders including Khair Ahmad Chowdhury, Adv. Ahmadur Rahman, Dohazari Peace Committee convener Ahmadur Rahman, and Monaf Company. Over the nine months of the war, more than 300 unarmed Bengalis were killed at the C&B Office and nearby Shankha River banks, with most bodies thrown into the river and others buried outside the office compound. Among those buried behind the southern garage was a devout Muslim from Lohagara who was shot dead after requesting permission to offer his Isha prayers.",
+      "date": {
+        "iso": "1971-04-22",
+        "displayBn": "২২ এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "22 April – December 1971"
+      },
+      "casualties": {
+        "min": 300,
+        "max": null,
+        "displayBn": "৩০০+ জন (তিন শতাধিক)",
+        "displayEn": "300+ (over three hundred)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "300+",
+            "note": "Shamsul Arefin entry recording over 300 killed during the nine months of 1971"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee & Convention Muslim League (Khair Ahmad Chowdhury, Adv. Ahmadur Rahman, Ahmadur Rahman, Monaf Company)",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "শামসুল আরেফীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499949,
+          "archiveUrl": "https://songramernotebook.com/archives/499949",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের নয়মাসে এ বধ্যভূমিতে তিন শতাধিক লোককে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "chattogram-tulatali-mass-grave": {
+      "summaryBn": "চন্দনাইশ উপজেলার দোহাজারী ইউনিয়নে সিএন্ডবি অফিসের অল্প দক্ষিণে তুলাগাছ ও গোডাউনের মধ্যবর্তী ‘তুলাতলী’ স্থানে ১৯৭১ সালের এপ্রিলের চতুর্থ সপ্তাহ থেকে ডিসেম্বরের প্রথম সপ্তাহ পর্যন্ত পাকিস্তানি বাহিনী ও তাদের দালালরা ব্যাপক গণহত্যা চালায়। এখানে ইউ-আকৃতির একটি বিশাল গভীর গর্ত খনন করে দক্ষিণ চট্টগ্রামের বিভিন্ন এলাকা থেকে ধরে আনা শতাধিক নিরস্ত্র মানুষকে নির্মম নির্যাতন ও গুলি করে হত্যার পর গোপনে মাটিচাপা দেওয়া হয়। সিএন্ডবি অফিসের শ্রমিক ও প্রত্যক্ষদর্শী আলী আকবর (কালিয়াইশ, সাতকানিয়া) বিভিন্ন সময়ে অন্তত ২৬ জনকে হত্যা করে এই গর্তে ফেলতে নিজে প্রত্যক্ষ করেছেন।",
+      "summaryEn": "Situated in Dohazari Union, Chandanaish, between a silk-cotton tree and the godown just south of the C&B Office, Tulatali operated as a covert execution ground and mass grave from late April to early December 1971. Pakistani troops and local collaborators—including Monak/Monaf Company, Adv. Ahmadur Rahman, Khair Ahmad Chowdhury, Abu Syed, Ahmadur Rahman, Amin Sharif, and Yakub Member—dug a huge, deep U-shaped pit into which over 100 abducted civilians from across South Chattogram were thrown after being tortured and shot dead. C&B Office worker and eyewitness Ali Akbar (of Kaliaish, Satkania) personally witnessed 26 victims being executed and dumped into this pit on separate occasions.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "April – December 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "১০০+ জন (শতাধিক; প্রত্যক্ষদর্শী ২৬ জনকে নিজ চোখে দেখেন)",
+        "displayEn": "100+ (over a hundred; eyewitness Ali Akbar personally saw 26 killed)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "100+",
+            "note": "Over 100 dumped in the deep U-shaped pit April–December 1971; C&B worker Ali Akbar personally witnessed 26 killings"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators & Peace Committee (Monak/Monaf Company, Adv. Ahmadur Rahman, Khair Ahmad Chowdhury, Abu Syed, Ahmadur Rahman, Amin Sharif, Yakub Member)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "শামসুল আরেফীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499629,
+          "archiveUrl": "https://songramernotebook.com/archives/499629",
+          "evidenceSnippetBn": "ডিসেম্বরের প্রথম সপ্তাহ পর্যন্ত শতাধিক লোককে ধরে এনে হত্যার পর তাদের লাশ এভাবে গর্তটিতে ফেলা হয়।"
+        }
+      ]
+    },
+    "chattogram-circuit-house-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধকালে চট্টগ্রাম সার্কিট হাউজ ছিল দখলদার পাকিস্তানি বাহিনীর প্রধান সামরিক সদর দপ্তর এবং ভয়াবহ নির্যাতন ও হত্যাকেন্দ্র, যেখান থেকে ব্রিগেডিয়ার পদমর্যাদার কর্মকর্তার নেতৃত্বে পুরো শহর নিয়ন্ত্রণ করা হতো। মে-জুন মাস থেকে ভবনটিকে প্রশাসনিক দপ্তর, পুরুষ নির্যাতনকেন্দ্র ও নারী নির্যাতনকেন্দ্র—এই তিন ভাগে ভাগ করে ক্যাপ্টেন নেওয়াজ মাহমুদ নজরের তত্ত্বাবধানে আলশামস, বিহারি ও স্থানীয় দোসরদের সহায়তায় বন্দি বাঙালিদের ওপর ইলেকট্রিক শক, ঝুলিয়ে প্রহার, রগ কাটা ও শ্বাসরোধসহ নৃশংস নির্যাতন এবং নারীদের ওপর যৌন সহিংসতা চালানো হতো। এখানে অসংখ্য নিরস্ত্র বাঙালিকে হত্যা করে প্রতিরাতে ট্রাকে করে ফয়’স লেক বধ্যভূমি কিংবা নদী-সাগরে ফেলে দেওয়া হতো এবং সার্কিট হাউজ সংলগ্ন গর্ত থেকে অসংখ্য মাথার খুলি উদ্ধার করা হয়। দেশ স্বাধীন হওয়ার পর মুক্তিযোদ্ধারা এখান থেকে বহু বন্দি নারী ও তরুণকে জীবিত উদ্ধার করেন।",
+      "summaryEn": "Throughout 1971, Chattogram Circuit House served as the Pakistan Army's central military command (under a Brigadier) and primary torture and execution hub for the city. From May–June onward, the complex was divided into administrative, male torture, and female torture wings, where Captain Newaz Mahmud Nazar—backed by Al-Shams, Jamaat-e-Islami, Islami Chhatra Sangha, Muslim League, and Bihari collaborators—subjected Bengali detainees to electrocution, pulley suspension, severed tendons, and systematic sexual violence against abducted women. Countless victims were murdered here and hauled away nightly by truck to Foy's Lake killing field or dumped into rivers and the sea, while numerous human skulls were later uncovered in adjacent pits. Following liberation, freedom fighters rescued many captive women and Bengali youths from the compound.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (মে–জুন থেকে তিনটি শাখায় নির্যাতনকেন্দ্র)",
+        "displayEn": "April – December 1971 (three torture wings operating from May–June)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য নিরস্ত্র বাঙালি (সংলগ্ন গর্তে অসংখ্য মাথার খুলি উদ্ধার)",
+        "displayEn": "Countless civilians (numerous skulls found in adjacent pits)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Countless victims",
+            "note": "Bodies hauled nightly by truck to Foy's Lake or rivers/sea; numerous human skulls recovered from pits beside Circuit House"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless Bengalis (many skulls found in pits)",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 59, 235–236"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "Countless Bengalis",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan pp. 382, 462"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Brigadier HQ, Capt. Newaz Mahmud Nazar)",
+        "Al-Shams, Jamaat-e-Islami, Islami Chhatra Sangha, Muslim League & Bihari collaborators",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "সাখাওয়াত হোসেন মজনু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498884,
+          "archiveUrl": "https://songramernotebook.com/archives/498884",
+          "evidenceSnippetBn": "সার্কিট হাউজ সংলগ্ন গর্তে অসংখ্য মাথার খুলি পাওয়া গেছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370734,
+          "archiveUrl": "https://songramernotebook.com/archives/370734",
+          "evidenceSnippetBn": "চট্টগ্রাম সার্কটি হাউজের ভিতর অসংখ্য বাঙালিকে বৈদ্যুতিক চেয়ারে বসিয়ে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২, ৪৬২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370734,
+          "archiveUrl": "https://songramernotebook.com/archives/370734",
+          "evidenceSnippetBn": "স্বাধীনতার পর অনেক মানুষের খুলি সার্কটি হাউজের গর্তে পাওয়া যায়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370734,
+          "archiveUrl": "https://songramernotebook.com/archives/370734",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের সার্কটি হাউজ এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-janakantha-1999-12-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370734,
+          "archiveUrl": "https://songramernotebook.com/archives/370734",
+          "evidenceSnippetBn": "চট্টগ্রাম সার্কটি হাউজের ভিতর অসংখ্য বাঙালিকে বৈদ্যুতিক চেয়ারে বসিয়ে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "chattogram-marine-academy-killing-field": {
+      "summaryBn": "আনোয়ারা উপজেলায় কর্ণফুলী নদীর মোহনায় দেয়াঙ পাহাড়ের পাদদেশে বন্দর গ্রাম সংলগ্ন চট্টগ্রাম মেরিন একাডেমি ও এর নদীঘাট মুক্তিযুদ্ধের নয় মাস জুড়ে পাকিস্তানি সেনা, নৌবাহিনী ও তিন শতাধিক সদস্যের রাজাকার ক্যাম্পের নৃশংস বধ্যভূমি ছিল। ১৯৭১ সালের ২০ মে মেরিন একাডেমির ক্যাপ্টেন আনোয়ারের নেতৃত্বে পাকিস্তানি সেনা ও নৌবাহিনীর সদস্যরা সংলগ্ন বন্দর গ্রামে নির্বিচারে গুলি চালিয়ে ২১২ জন নিরস্ত্র মানুষকে হত্যা করে এবং নৌ-কমান্ডো অভিযানে ভুলক্রমে একাডেমিতে উঠে পড়া এক মুক্তিযোদ্ধাকেও নির্মমভাবে হত্যা করা হয়। শহর ও দক্ষিণ পাড়ের মধ্যে নদী পারাপারের প্রধান ঘাট হওয়ায় প্রতিদিন অসংখ্য যাত্রীকে ধরে এনে মুক্তিযোদ্ধা বা সমর্থক সন্দেহে একাডেমি সংলগ্ন কর্ণফুলী ঘাটে গুলি করে নদীতে ভাসিয়ে দেওয়া হতো; ১৪ আগস্ট অপারেশন জ্যাকপটের পর এখানে আরও দুই ব্যাটালিয়ন সেনা মোতায়েন হয়। বধ্যভূমি হিসেবে স্বীকৃত হলেও নিহতদের মরদেহ নদীতে ভেসে যাওয়ায় এখানে আজও কোনো স্মৃতিচিহ্ন নির্মিত হয়নি।",
+      "summaryEn": "Located at the mouth of the Karnaphuli River beside Deang Hill and Bandar village in Anwara Upazila, Chattogram Marine Academy and its adjacent ferry ghat functioned as a brutal killing field controlled by Pakistan Army troops under Captain Anwar, Pakistan Navy personnel, and a 300+-strong Razakar camp (reinforced by two additional battalions after Operation Jackpot on 14 August). On 20 May 1971, Pakistani Army and Navy forces perpetrated a massive massacre in adjacent Bandar village, shooting dead 212 unarmed people indiscriminately; a naval commando who accidentally landed at the academy after an outer-anchorage mission was also captured and murdered. Because hundreds used the estuary crossing daily between Chattogram city and the southern bank, countless passengers suspected of supporting the Liberation War were seized throughout the nine-month war, executed at the academy ghat, and thrown into the Karnaphuli River. Although recognized as a killing field, no memorial has been erected here as victims' bodies washed away in the river.",
+      "date": {
+        "iso": "1971-05-20",
+        "displayBn": "২০ মে ১৯৭১ (বন্দর গ্রামে ২১২ জন নিহত) ও মুক্তিযুদ্ধকালব্যাপী",
+        "displayEn": "20 May 1971 (212 killed in Bandar village) & throughout 1971"
+      },
+      "casualties": {
+        "min": 212,
+        "max": null,
+        "displayBn": "২১২+ জন (২০ মে বন্দর গ্রামে ২১২ জনসহ ঘাটে অগণিত মানুষ)",
+        "displayEn": "212+ (212 killed in Bandar village on 20 May, plus countless at the ghat)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "212 on 20 May + countless over 9 months",
+            "note": "212 killed in Bandar village adjacent to Marine Academy on 20 May 1971, plus a captured naval commando and countless ferry-ghat detainees executed and thrown into Karnaphuli River"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Capt. Anwar & two additional battalions after 14 Aug)",
+        "Pakistan Navy",
+        "Razakars (300+ camp)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Recognized as a killing field, but no memorial or marker exists as victims' bodies were washed away in the Karnaphuli River.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "জামাল উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498857,
+          "archiveUrl": "https://songramernotebook.com/archives/498857",
+          "evidenceSnippetBn": "ঐদিন পাকিস্তানি সৈন্যরা এখানে নির্বিচারে গুলি করে ২১২ জন মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "chattogram-dampara-killing-field": {
+      "summaryBn": "চট্টগ্রাম শহরের দামপাড়া পুলিশ ফাঁড়ি থেকে এক কিলোমিটার উত্তরে জাকির হোসেন রোডে অবস্থিত গরীবউল্লাহ্ শাহ্ মাজার সংলগ্ন পাহাড়ি ও জঙ্গলাকীর্ণ এলাকাটি একাত্তরে কুখ্যাত বধ্যভূমি ও গণকবর হিসেবে ব্যবহৃত হয়। শুরুতে পাকিস্তানি সেনারা রাতের আঁধারে বাঙালিদের হত্যা করে মাজারের কবরস্থানে মাটিচাপা দিলেও মসজিদের ইমাম মাওলানা আবু দাউদ ও স্থানীয়দের প্রতিবাদে তা বন্ধ হলে ঘাতকেরা মাজারের উত্তর পাশের নির্জন পাহাড়ি এলাকাটিকে হত্যা, গণকবর ও নারী নির্যাতনের আস্তানায় পরিণত করে। বিহারি দুর্বৃত্ত ও সার্কিট হাউজের পাকিস্তানি সেনারা এখানে অসংখ্য বাঙালিকে গলায় রশি পেঁচিয়ে, জবাই করে, ছুরি নিক্ষেপ করে কিংবা গাছে ঝুলিয়ে নৃশংসভাবে হত্যা করত এবং সার্কিট হাউজ ও স্টেডিয়াম থেকে আনা মরদেহ পুঁতে রাখত বা রাসায়নিক দিয়ে পুড়িয়ে দিত। পরবর্তীতে মুক্তিযোদ্ধা কমান্ডার মৌলভী সৈয়দের নির্দেশে পরিচালিত পাল্টা অভিযানে কয়েকজন পাকিস্তানি পোশাকধারী ও ৯ জন বিহারি ঘাতক নিহত হলে এলাকায় তাদের নৃশংসতা কমে আসে।",
+      "summaryEn": "Located along Zakir Hossain Road one kilometer north of Dampara Police Outpost, the secluded wooded hills beside Garibullah Shah Mazar became a notorious killing field and mass grave in 1971. After Imam Maulana Abu Daud and local residents protested Pakistani soldiers secretly burying murdered Bengalis inside the sacred mazar graveyard, perpetrators shifted executions, mass burials, and sexual violence to the hilly terrain immediately north of the shrine. Bihari collaborators and Circuit House Pakistani troops murdered countless captives here by strangulation, slitting throats, knife-throwing drills, and hanging, while also burying or chemically burning corpses brought from Circuit House and Chattogram Stadium. A subsequent counter-operation ordered by freedom fighter commander Moulvi Syed killed several uniformed perpetrators and nine Bihari collaborators at the site, driving many collaborators to flee and curbing atrocities across the area.",
+      "date": {
+        "iso": "1971-03-30",
+        "displayBn": "৩০ মার্চ – ডিসেম্বরের প্রথম সপ্তাহ ১৯৭১",
+        "displayEn": "30 March – early December 1971"
+      },
+      "casualties": {
+        "min": 40000,
+        "max": 40000,
+        "displayBn": "প্রায় ৪০,০০০ বাঙালি",
+        "displayEn": "~40,000 Bengalis",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Countless victims",
+            "note": "Local executions and bodies brought from Circuit House and Chattogram Stadium buried or burned with chemicals"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~40,000",
+            "note": "Dr. M. A. Hasan & compilation entries (posts #484476, #484849, and p. 261 citation in post #370740)"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "~40,000",
+            "note": "Liberation War Museum compilation citing Biswas (2000) p. 57"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "~40,000",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan p. 381"
+          },
+          {
+            "sourceId": "daily-bangla-1972-02-03",
+            "estimate": "~40,000",
+            "note": "Dainik Bangla report of 3 February 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Circuit House unit)",
+        "Bihari collaborators",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "সাখাওয়াত হোসেন মজনু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498521,
+          "archiveUrl": "https://songramernotebook.com/archives/498521",
+          "evidenceSnippetBn": "সার্কিট হাউজ ও চট্টগ্রাম স্টেডিয়ামে যেসব বাঙালিকে হত্যা করা হতো, তাদের লাশ বিহারি যুবকরা এখানে এনে পুঁতে রাখত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484849,
+          "archiveUrl": "https://songramernotebook.com/archives/484849",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে প্রায় ৪০ হাজার বাঙালিকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484476,
+          "archiveUrl": "https://songramernotebook.com/archives/484476",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে প্রায় ৪০ হাজার বাঙ্গালিকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370740,
+          "archiveUrl": "https://songramernotebook.com/archives/370740",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে প্রায় ৪০ হাজার বাঙালিকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370740,
+          "archiveUrl": "https://songramernotebook.com/archives/370740",
+          "evidenceSnippetBn": "একাত্তরের ৩০ মার্চ থেকে ডিসেম্বরের প্রথম সপ্তাহ পর্যন্ত প্রবল বৃষ্টির দিন ছাড়া প্রতিদিন সন্ধ্যায় কড়া সেনা পাহারায় ৫/৬টি ট্রাক বোঝাই নিরীহ লোক ধরে নিয়ে আসা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "২৬১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370740,
+          "archiveUrl": "https://songramernotebook.com/archives/370740",
+          "evidenceSnippetBn": "তারপর হতভাগ্যদের চোখ বেঁধে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে মাটিচাপা দেওয়া হতো।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370740,
+          "archiveUrl": "https://songramernotebook.com/archives/370740",
+          "evidenceSnippetBn": "মাত্র কয়েকদিনের লাশে এই গভীর গর্ত ভর্তি হয়ে গেলে সদ্যমৃত লাশগুলোকে ট্রাকে অন্যত্র সরিয়ে ফেলার ব্যবস্থা করা হতো।"
+        }
+      ]
+    },
+    "chattogram-kalurghat-killing-field": {
+      "summaryBn": "চট্টগ্রাম মহানগর ও বোয়ালখালী তথা দক্ষিণ চট্টগ্রামের সংযোগস্থলে কর্ণফুলী নদীর ওপর নির্মিত কালুরঘাট রেল ও সড়ক সেতুটি মুক্তিযুদ্ধের নয় মাস জুড়ে ভয়াবহ বধ্যভূমিতে পরিণত হয়েছিল। সেতুতে নিয়মিত পাহারারত রাজাকার-আলবদর ও মাঝেমধ্যে অবস্থানরত পাকিস্তানি সেনারা দোহাজারীগামী ও ফিরতি ট্রেন থেকে সাধারণ যাত্রীদের নামিয়ে ধর্মীয় পরিচয় যাচাই করে বেছে বেছে হিন্দু ধর্মাবলম্বী ও মুক্তিযুদ্ধের সমর্থকদের আটক করত। বন্দিদের কোমরে দড়ি বেঁধে সেতুর নিচে কর্ণফুলী নদীর তীরে নিয়ে বেয়নেট দিয়ে খুঁচিয়ে নির্মম নির্যাতনের পর মাথায় বা বুকে গুলি করে হত্যা করা হতো এবং তাঁদের রক্তে নদীর পানি রঞ্জিত হয়ে উঠত।",
+      "summaryEn": "Spanning the Karnaphuli River between Chattogram city (Chandgaon) and Boalkhali as the main rail-and-road artery to South Chattogram, Kalurghat Railway Bridge served as a killing field throughout all nine months of 1971. Razakars and Al-Badr patrolling the bridge alongside intermittent Pakistani troops routinely pulled ordinary passengers off trains from Dohazari, verified religious identity to single out Hindus and pro-liberation Bengalis, and marked them for execution. Bound by ropes around their waists, victims were marched beneath the bridge to the edge of the Karnaphuli River, tortured with bayonets, and shot in the head or chest.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু সাধারণ মানুষ (হিন্দু ধর্মাবলম্বী ও মুক্তিযুদ্ধের সমর্থক)",
+        "displayEn": "Numerous civilians (targeted Hindus & pro-liberation travelers)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Numerous civilians over 9 months",
+            "note": "Daily train passengers singled out and killed beneath the bridge along the Karnaphuli riverbank"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars & Al-Badr",
+        "Pakistan Army",
+        "Pakistan Army & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "উদয়ন নাগ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498153,
+          "archiveUrl": "https://songramernotebook.com/archives/498153",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের ৯ মাস এভাবে রাজাকাররা কালুরঘাটে নিধনযজ্ঞ চালিয়েছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৮-৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370721,
+          "archiveUrl": "https://songramernotebook.com/archives/370721",
+          "evidenceSnippetBn": "চট্টগ্রামের কালুরঘাটে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২, ৬৩২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370721,
+          "archiveUrl": "https://songramernotebook.com/archives/370721",
+          "evidenceSnippetBn": "চট্টগ্রামের কালুরঘাটে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370721,
+          "archiveUrl": "https://songramernotebook.com/archives/370721",
+          "evidenceSnippetBn": "চট্টগ্রামের কালুরঘাটে রয়েছে বধ্যভূমি।"
+        }
+      ]
+    },
+    "chattogram-apollo-pharmacy-mass-grave": {
+      "summaryBn": "চট্টগ্রাম মেডিকেল কলেজের সামনে অবস্থিত এ্যাপোলো ঔষধের দোকানের পেছনের খালি জায়গাটি (পাঁচলাইশ থানা ডাম্পিং ডিপো গণকবরের সন্নিকটে) মুক্তিযুদ্ধের সময় পাকিস্তানি সেনাবাহিনীর বধ্যভূমি ও গণকবর হিসেবে ব্যবহৃত হয়। এখানে বাঙালিদের ধরে এনে হাত ও চোখ-মুখ বেঁধে সারিবদ্ধভাবে দাঁড় করিয়ে হত্যা করা হতো এবং ১৯৭১ সালের এপ্রিল মাসে ইপিআর-এর চিকিৎসক মেজর আমিনুল ইসলাম ও গ্যাস-তেল কোম্পানির কর্মকর্তা লে. কর্নেল কাদেরসহ ৩৫ জন বাঙালিকে হত্যা করে মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "An empty plot behind Apollo Pharmacy opposite Chittagong Medical College—near the Panchlaish Thana Dumping Depot mass grave—was used by Pakistani forces as an execution site and mass grave in 1971. Soldiers brought Bengali captives here bound and blindfolded, lined them up, and shot them; in April 1971 alone, 35 Bengalis—including EPR medical officer Major Aminul Islam and oil-and-gas official Lt. Col. Kader—were executed and buried at the site.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১",
+        "displayEn": "April 1971"
+      },
+      "casualties": {
+        "min": 35,
+        "max": null,
+        "displayBn": "৩৫+ জন (এপ্রিল মাসে ৩৫ জনকে হত্যা ও দাফন)",
+        "displayEn": "35+ (35 executed and buried in April 1971)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "35+ (35 in April 1971)",
+            "note": "Includes EPR doctor Major Aminul Islam and oil-and-gas official Lt. Col. Kader"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মেজর আমিনুল ইসলাম (ইপিআর চিকিৎসক)",
+        "লে. কর্নেল কাদের"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "সাখাওয়াত হোসেন মজনু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497567,
+          "archiveUrl": "https://songramernotebook.com/archives/497567",
+          "evidenceSnippetBn": "এপ্রিল মাসে ইপিআর-এর ডাক্তার মেজর আমিনুল ইসলাম, গ্যাস ও তেল কোম্পানিতে কর্মরত লে. কর্নেল কাদেরসহ ৩৫ জন বাঙালিকে এখানে হত্যা করে কবর দেয়া হয়।"
+        }
+      ]
+    },
+    "chattogram-ambagan-killing-field": {
+      "summaryBn": "১ এপ্রিল ১৯৭১ পাকিস্তানি বাহিনী চট্টগ্রাম শহর দখলের পর অবাঙালি অধ্যুষিত আমবাগান রেলওয়ে ওয়ার্কশপ ও টাইগারপাস এলাকায় ঝাউতলা বাজারের বিহারি কসাই আনোয়ার খান (‘মেজর সাহাব’) তার গোয়েন্দা বাহিনী নিয়ে ত্রাসের রাজত্ব কায়েম করে এবং প্রকাশ্যে আওয়ামী লীগ সমর্থক মোসলেম খানকে হত্যা করে। রেলওয়ে ওয়ার্কশপে স্থাপিত নির্যাতনকেন্দ্রে টাইগারপাস বখতেয়ার নৌঘাঁটির পাকিস্তানি নৌসেনাদের সহায়তায় বাঙালিদের নির্যাতন করা হতো, পাশের শাহজাহান মাঠে বিহারিদের প্রশিক্ষণ চলত এবং পাহাড়ের বালাখানায় অসংখ্য বাঙালি নারীকে ধর্ষণ করা হতো। ঘাতকেরা অসংখ্য বাঙালিকে হত্যা করে পাহাড়ে মাটিচাপা দিত কিংবা আমবাগান রেললাইনের পাশের বিশাল পানির ট্যাংকে ফেলে রাখত এবং পরে রেলের ট্রলিতে লাশ ফয়’স লেক বধ্যভূমিতে সরিয়ে নিত। অক্টোবর-নভেম্বরে মুক্তিযোদ্ধা লোকমান গ্রুপের অভিযানে আনোয়ার ও তার কয়েকজন দোসর নিহত হয় এবং স্বাধীনতার পর ওই পানির ট্যাংক থেকে অসংখ্য দেহাবশেষ উদ্ধার হওয়ায় স্থানটি ‘৭১-এর গণকবর’ নামে পরিচিতি পায়।",
+      "summaryEn": "Following Pakistan Army's occupation of Chattogram on 1 April 1971, Bihari butcher Anwar Khan (styled 'Major Sahab') seized the Bihari-majority Chattogram Railway Workshop at Ambagan and Tigerpass, murdering Awami League supporter Moslem Khan in Jhautola Bazar and establishing a reign of terror with a 50–60 member informer network. Inside the Railway Workshop torture center, Pakistan Navy personnel from Tigerpass Bakhtiar Naval Base instructed collaborators in torture methods while Al-Badr, Al-Shams, and troops trained Biharis at nearby Shahjahan Field, and Anwar abused countless abducted women at a hilltop house. Countless murdered Bengalis were buried on surrounding hills, dumped into a massive water tank beside the Ambagan rail line, or hauled by rail trolley to Foy's Lake killing field. After freedom fighter Lokman's unit killed Anwar and 4–5 accomplices during Ramadan (October–November 1971), post-liberation recovery of numerous human remains from the railside water tank earned it the local name 'Mass Grave of '71' ('71-er Gonokobor').",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল – নভেম্বর ১৯৭১",
+        "displayEn": "April – November 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য নিরস্ত্র বাঙালি (পানির ট্যাংক থেকে অসংখ্য দেহাবশেষ উদ্ধার)",
+        "displayEn": "Countless civilians (numerous remains recovered from railside water tank)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "Countless victims",
+            "note": "Countless Bengalis killed; bodies buried in hills, dumped in railside water tank ('71-er Gonokobor'), or taken by rail trolley to Foy's Lake"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Bihari collaborators (Anwar Khan / 'Kasai Anwar')",
+        "Pakistan Navy (Tigerpass Bakhtiar Naval Base)",
+        "Pakistan Army, Al-Badr & Al-Shams",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মোসলেম খান (সরদার বাহাদুর নগর)"
+      ],
+      "memorialStatus": "After liberation, numerous skeletal remains were recovered from the Ambagan railside water tank, locally known as '71-er Gonokobor' (Mass Grave of '71').",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "সাখাওয়াত হোসেন মজনু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497168,
+          "archiveUrl": "https://songramernotebook.com/archives/497168",
+          "evidenceSnippetBn": "দেশ স্বাধীন হওয়ার পর মুক্তিযােদ্ধা ও জনতা আমবাগান রেললাইনের পাশের পানির ট্যাংক থেকে অসংখ্য দেহাবশেষ উদ্ধার করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৮-৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370714,
+          "archiveUrl": "https://songramernotebook.com/archives/370714",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের আমবাগানে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370714,
+          "archiveUrl": "https://songramernotebook.com/archives/370714",
+          "evidenceSnippetBn": "এখানে হানাদার খান সেনারা বাঙালি নিধনযজ্ঞ চালিয়েছে।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370714,
+          "archiveUrl": "https://songramernotebook.com/archives/370714",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের আমবাগানে রয়েছে বধ্যভূমি।"
+        }
+      ]
+    },
+    "chattogram-unoshottoor-para": {
+      "summaryBn": "১৯৭১ সালের ১৩ এপ্রিল স্থানীয় মুসলিম লীগ নেতাদের সহযোগিতায় পাকিস্তানি বাহিনী রাউজানের ঊনসত্তর পাড়ার মহাজন বাড়ির পুকুর ঘাট সংলগ্ন পাড়ে ৭০ থেকে ৭২ জন নারী-পুরুষকে দাঁড় করিয়ে ব্রাশফায়ার করে। এতে হিন্দু সম্প্রদায়ের ৬৯ জন শহীদ হন এবং ধর্মীয় রীতিতে দাহ করার পরিবর্তে তাঁদের মরদেহ পুকুরের খাড়িতে কোনো রকমে মাটিচাপা দেওয়া হয়। একই দিন সকালে হানাদাররা রাউজানের কুণ্ডেশ্বরীতে নূতন চন্দ্র সিংহকে নিজ বাড়িতে এবং পার্শ্ববর্তী জগতমলপাড়ায় ৩৭ জনকে হত্যা করে; বধ্যভূমির স্থানে স্মৃতিফলক না থাকলেও ঊনসত্তর পাড়া উচ্চ বিদ্যালয় মাঠে শহীদদের নামসংবলিত একটি ফলক রয়েছে।",
+      "summaryEn": "On 13 April 1971, guided by local Muslim League leaders, Pakistani troops lined up 70 to 72 men and women beside the pond ghat of Mahajan Bari in Unoshottoor Para, Raozan, and opened automatic brushfire, killing 69 members of the Hindu community whose bodies were hastily buried in the pond trench rather than cremated. Earlier that same morning, Pakistani soldiers assisted by local collaborators murdered philanthropist Nutan Chandra Singha at his residence in Kundeshwari and killed 37 villagers together at neighboring Jagatmallapara. Although no plaque marks the pond bank itself, a memorial plaque inscribed with the martyrs' names stands on the grounds of Unoshottoor Para High School.",
+      "date": {
+        "iso": "1971-04-13",
+        "displayBn": "১৩ এপ্রিল ১৯৭১",
+        "displayEn": "13 April 1971"
+      },
+      "casualties": {
+        "min": 70,
+        "max": null,
+        "displayBn": "৭০+ জন",
+        "displayEn": "70+",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "70+",
+            "note": "Hasina Ahmed entry documenting over 70 Bengalis killed by brushfire and buried in a mass grave on 13 April 1971"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "69 killed (70–72 lined up and shot)",
+            "note": "Archive post #370758; also notes Nutan Chandra Singha at Kundeshwari and 37 at Jagatmallapara killed earlier the same morning"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local Muslim League leaders & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No plaque stands at the pond bank killing spot itself, but a memorial plaque bearing the martyrs' names is installed on the grounds of Unoshottoor Para High School.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485882,
+          "archiveUrl": "https://songramernotebook.com/archives/485882",
+          "evidenceSnippetBn": "চোখ-হাত বেঁধে ৭০-এর অধিক বাঙালিকে নির্মমভাবে ব্রাশ ফায়ার করে হত্যার পর এখানে গণকবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370758,
+          "archiveUrl": "https://songramernotebook.com/archives/370758",
+          "evidenceSnippetBn": "১৯৭১ এর ১৩ এপ্রিল রাউজানের ঊনসত্তর পাড়ার মহাজন বাড়ির পুকুর ঘাট সংলগ্ন পাড়ে ৭০-৭২ জন নারী পুরুষকে দাঁড় করিয়ে ব্রাশ ফায়ার করা হয়।"
+        }
+      ]
+    },
+    "chattogram-shibnath-hill": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে পাকিস্তানি বাহিনীর সহায়তায় সিভিল পাইওনিয়ার ফোর্স বিভিন্ন এলাকা থেকে হাজার হাজার নিরস্ত্র বাঙালিকে ধরে এনে সীতাকুণ্ডের শিবনাথ পাহাড় এলাকায় হত্যা করে ফেলে রাখত। সড়ক, বাস, ট্রাক ও ট্রেন থেকে লোকজনকে আটক করে পার্শ্ববর্তী মীরসরাই ও সীতাকুণ্ডের বধ্যভূমিগুলোতে প্রতিদিন ৫০ থেকে ১০০ জন করে হত্যা করা হতো এবং বহু স্থানে অসংখ্য কবর ও শহীদদের কাপড়-জুতা ছড়িয়ে থাকতে দেখা যেত। স্থানীয় জনসাধারণের ধারণামতে, সীতাকুণ্ড ও মীরসরাইয়ের বধ্যভূমিগুলোতে সম্মিলিতভাবে ১৫ থেকে ২৫ হাজার বাঙালিকে হত্যা করা হয়।",
+      "summaryEn": "During the 1971 Liberation War, the Civil Pioneer Force acting with the support of the Pakistan Army brought thousands of abducted Bengalis to Shibnath Hill in Sitakunda, where they were executed and abandoned or buried in mass graves. Alongside adjoining Mirsarai killing sites, detainees seized from highways, buses, trucks, and trains were killed at a rate of 50 to 100 per day, leaving countless graves and scattered clothing and footwear. Local residents estimated that between 15,000 and 25,000 people were killed across the Sitakunda and Mirsarai killing fields combined.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 2000,
+        "max": null,
+        "displayBn": "কয়েক হাজার বাঙালি",
+        "displayEn": "Several thousand Bengalis",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Thousands (15,000–25,000 combined across Sitakunda & Mirsarai)",
+            "note": "Dilruba Begum entry covering Shibnath Hill (Sitakunda) and Mirsarai Thana/Jorarganj killing fields together"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Several thousand Bengalis",
+            "note": "Liberation War Museum compilation citing Biswas (2000) p. 59"
+          },
+          {
+            "sourceId": "daily-purbodesh-1972-02-13",
+            "estimate": "Several thousand Bengalis",
+            "note": "Daily Purbodesh report of 13 February 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Civil Pioneer Force",
+        "Pakistan Army & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485721,
+          "archiveUrl": "https://songramernotebook.com/archives/485721",
+          "evidenceSnippetBn": "সিভিল পাইওনিয়ার ফোর্স পাকবাহিনীর সহায়তায় সীতাকুণ্ডের শিবনাথ পাহাড় ও মিরসরাই থানা এলাকায় হাজার হাজার বাঙালিকে বিভিন্ন স্থান থেকে ধরে এনে হত্যা করে এখানে ফেলে রাখত।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370739,
+          "archiveUrl": "https://songramernotebook.com/archives/370739",
+          "evidenceSnippetBn": "চট্টগ্রামে সীতাকুণ্ডের শিবনাথ পাহাড়ে কয়েক হাজার বাঙালিকে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370739,
+          "archiveUrl": "https://songramernotebook.com/archives/370739",
+          "evidenceSnippetBn": "চট্টগ্রামে সীতাকুণ্ডের শিবনাথ পাহাড়ে কয়েক হাজার বাঙালিকে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "chattogram-jorarganj-killing-field": {
+      "summaryBn": "একাত্তরে মীরসরাই উপজেলার জোরারগঞ্জ ও ওয়্যারলেস এলাকায় পাকিস্তানি বাহিনী ও সিভিল পাইওনিয়ার ফোর্স মানুষ জবাই ও হত্যার স্থায়ী কেন্দ্র স্থাপন করেছিল বলে দৈনিক পূর্বদেশের প্রতিবেদনে উল্লেখ করা হয়। মহাসড়ক, বাস, ট্রাক ও ট্রেন থেকে হাজার হাজার নিরস্ত্র যাত্রী ও পথচারীকে ধরে এনে আটক রাখা হতো এবং প্রতিদিন ৫০ থেকে ১০০ জনকে নির্মমভাবে হত্যা করে আশপাশে মাটিচাপা বা ফেলে রাখা হতো। অসংখ্য কবর ও ছড়িয়ে থাকা পোশাক-জুতা এই নৃশংসতার সাক্ষ্য বহন করে এবং স্থানীয়দের অনুমান অনুযায়ী মীরসরাই ও সীতাকুণ্ডের বধ্যভূমিগুলোতে ১৫ থেকে ২৫ হাজার মানুষ প্রাণ হারান।",
+      "summaryEn": "According to a Daily Purbodesh correspondent's report cited in Muktijuddho Kosh, Pakistani troops and the Civil Pioneer Force established permanent human slaughterhouses at Jorarganj and the Wireless area of Mirsarai in 1971. Thousands of travelers pulled from highways, buses, trucks, and trains were detained here and executed at a rate of 50 to 100 every day, leaving numerous mass graves along with victims' scattered clothes and shoes. Local estimates put the combined death toll across Mirsarai and Sitakunda killing fields at 15,000 to 25,000.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "হাজার হাজার (প্রতিদিন ৫০–১০০ জনকে হত্যা)",
+        "displayEn": "Thousands (50–100 executed daily)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Thousands (50–100/day; 15,000–25,000 combined across Mirsarai & Sitakunda)",
+            "note": "Dilruba Begum entry citing Daily Purbodesh correspondent on permanent slaughter centers at Jorarganj and Wireless area"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "50–100 executed daily",
+            "note": "Liberation War Museum compilation citing Biswas (2000) p. 59"
+          },
+          {
+            "sourceId": "daily-purbodesh-1972-02-13",
+            "estimate": "50–100 executed daily",
+            "note": "Daily Purbodesh report of 13 February 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Civil Pioneer Force",
+        "Pakistan Army & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485721,
+          "archiveUrl": "https://songramernotebook.com/archives/485721",
+          "evidenceSnippetBn": "১৯৭১-এ দৈনিক পূর্বদেশের প্রতিনিধি এ বিষয়ে বলেন, মিরসরাইয়ের জোয়ারগঞ্জ এবং ওয়্যারলেস এলাকায় মানুষ জবাই করার স্থায়ী কেন্দ্র স্থাপন করা হয়েছিল।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370741,
+          "archiveUrl": "https://songramernotebook.com/archives/370741",
+          "evidenceSnippetBn": "চট্টগ্রামের মিরশ্বরাইয়ের জোরারগঞ্জ এলাকায় মানুষ জবাই করার স্থায়ী কেন্দ্র স্থাপন করা হয়েছিল।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370741,
+          "archiveUrl": "https://songramernotebook.com/archives/370741",
+          "evidenceSnippetBn": "এখানে রাস্তা, বাস-ট্রাক এবং ট্রেন থেকে বহু লোককে ধরে এনে আটক রাখা হতো এবং প্রতিদিন ৫০ জন অথবা ১০০ জন করে হত্যা করা হতো।"
+        }
+      ]
+    },
+    "chattogram-sholashahar-cda-market-killing-field": {
+      "summaryBn": "চট্টগ্রাম মহানগরীর ষোলশহর সিডিএ মার্কেটের পাশে মুক্তিযুদ্ধকালীন একটি বৃহৎ বধ্যভূমি আবিষ্কৃত হয়, যেখানে শত শত নরকঙ্কাল, মাথার খুলি ও নিহতদের পরিহিত কাপড়চোপড় পাওয়া যায়। উদ্ধারকৃত দেহাবশেষের অবস্থা পর্যালোচনা করে অনুমান করা হয় যে এখানে নিহত শহীদদের অনেকেই ১৯৭১ সালের ডিসেম্বরের প্রথম দিকে হত্যাকাণ্ডের শিকার হন।",
+      "summaryEn": "A major 1971 killing field was discovered beside Sholashahar CDA Market in Chattogram city, where hundreds of human skeletons, skulls, and garments were uncovered. Based on the condition of the recovered remains, many of the martyrs found here are believed to have been killed in early December 1971.",
+      "date": {
+        "iso": "1971-12",
+        "displayBn": "১৯৭১ (অনেকেই ডিসেম্বরের প্রথম দিকে নিহত)",
+        "displayEn": "1971 (many believed killed in early December)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "শত শত (শত শত নরকঙ্কাল ও মাথার খুলি উদ্ধার)",
+        "displayEn": "Hundreds (hundreds of skeletons and skulls discovered)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds",
+            "note": "Dr. M. A. Hasan entry recording hundreds of skeletons, skulls, and clothing items found beside Sholashahar CDA Market"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485660,
+          "archiveUrl": "https://songramernotebook.com/archives/485660",
+          "evidenceSnippetBn": "সেখানে শত শত নরকঙ্কাল, মাথার খুলি ও কাপড়চোপড় পাওয়া যায়।"
+        }
+      ]
+    },
+    "chattogram-foys-lake-killing-field": {
+      "summaryBn": "চট্টগ্রাম শহরের পাহাড়তলীর তৎকালীন পাঞ্জাবি লেনের পাশে অবস্থিত ফয়’স লেক ১৯৭১ সালে পাকিস্তানি সেনা ও সশস্ত্র বিহারিদের বর্বর হত্যাকাণ্ডে দেশের অন্যতম বৃহত্তম বধ্যভূমিতে পরিণত হয়। ঘাতকেরা রেলওয়ে কলোনির বাঙালিদের নির্বিচারে হত্যা করার পাশাপাশি দোহাজারীগামী লোকাল ট্রেন থামিয়েও যাত্রীদের গণহত্যা চালায় এবং বাঙালি কলোনি থেকে হাজার হাজার নারী-পুরুষকে ধরে এনে হাত-পা বেঁধে জল্লাদ দিয়ে শিরশ্ছেদ করে তাঁদেরই খোঁড়া গণকবরে মাটিচাপা দিত। এছাড়া সেনানিবাসে বন্দি বাঙালি নারীদের ওপর পাশবিক নির্যাতন শেষে হত্যা করে এখানে এনে পুঁতে রাখা হতো; মাটি খুঁড়লে অসংখ্য শহীদের কঙ্কালের সন্ধান মেলে।",
+      "summaryEn": "Located adjacent to the former Punjabi Lane in Pahartali, Chattogram city, Foy's Lake was turned into one of the largest killing fields in Bangladesh by Pakistani troops and armed Bihari perpetrators during 1971. Perpetrators massacred Bengali railway colony residents and halted local Dohazari-bound trains to slaughter passengers, while abducting thousands of men and women from Bengali colonies—binding their hands and feet, beheading them through executioners, and burying victims in mass graves they had been forced to dig themselves. Captive women subjected to brutal sexual violence inside the cantonment were also brought here to be killed and buried, leaving countless human skeletons beneath the ground.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 2000,
+        "max": null,
+        "displayBn": "হাজার হাজার নারী-পুরুষ (দেশের অন্যতম বৃহত্তম বধ্যভূমি)",
+        "displayEn": "Thousands of men & women (one of Bangladesh's largest killing fields)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Thousands of men & women",
+            "note": "Dr. M. A. Hasan entry recording thousands abducted from Bengali colonies, railway colony residents, halted Dohazari train passengers, and cantonment captive women killed and buried here"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless skeletons (one of the largest killing fields)",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 59, 235"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "Countless victims",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan pp. 380–381"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Punjabi soldiers & cantonment forces)",
+        "Armed non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485093,
+          "archiveUrl": "https://songramernotebook.com/archives/485093",
+          "evidenceSnippetBn": "পাঞ্জাবি ও বর্বর বিহারিরা মাত্র একদিনের হত্যাকাণ্ডে পাহাড়তলীর ফয়’স লেককে দেশের বৃহত্তম বধ্যভূমিতে পরিণত করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯, ২৩৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370717,
+          "archiveUrl": "https://songramernotebook.com/archives/370717",
+          "evidenceSnippetBn": "রেল কলোনিবাসীদের বিহারিরা নির্বিচারে হত্যা করেছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮০-৩৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370717,
+          "archiveUrl": "https://songramernotebook.com/archives/370717",
+          "evidenceSnippetBn": "শুধু তাই নয়, লোকাল রুটের দোহাজারীগামী ট্রেন থামিয়েও তারা গণহত্যা চালায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৭৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370717,
+          "archiveUrl": "https://songramernotebook.com/archives/370717",
+          "evidenceSnippetBn": "বাঙালি কলোনি থেকে নারী-পুরুষকে ধরে এনে হাত-পা বেঁধে জল্লাদ দিয়ে মাথা দ্বিখণ্ডিত করে হত্যাযজ্ঞ চালানো হতো।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370717,
+          "archiveUrl": "https://songramernotebook.com/archives/370717",
+          "evidenceSnippetBn": "সেনা নিবাসে বন্দী নারীদের ওপর পাশবিক অত্যাচার চালিয়ে শেষে হত্যা করে এখানে এনে পুঁতে রাখা হতো।"
+        }
+      ]
+    },
+    "chattogram-shershah-colony": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে চট্টগ্রাম মহানগরীর শেরশাহ কলোনি এলাকায় পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগীদের একটি বধ্যভূমি ছিল। স্বাধীনতার পর ১৯৭২ সালের ১৩ ফেব্রুয়ারি দৈনিক পূর্বদেশের প্রতিবেদন এবং ড. সুকুমার বিশ্বাস ও ডা. এম. এ. হাসানের প্রামাণ্য গ্রন্থে শেরশাহ কলোনি বধ্যভূমির অস্তিত্ব নথিবদ্ধ করা হয়েছে।",
+      "summaryEn": "During the 1971 Liberation War, Shershah Colony in Chattogram city served as a killing field used by Pakistani occupation forces and their collaborators. Its existence was recorded shortly after liberation in the 13 February 1972 Daily Purbodesh report as well as in the reference works of Dr. Sukumar Biswas and Dr. M. A. Hasan.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনির্ধারিত (প্রামাণ্য গ্রন্থে বধ্যভূমি হিসেবে চিহ্নিত)",
+        "displayEn": "Unquantified (documented killing field)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৮-৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370716,
+          "archiveUrl": "https://songramernotebook.com/archives/370716",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের শেরশাহ কলোনিতে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370716,
+          "archiveUrl": "https://songramernotebook.com/archives/370716",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের শেরশাহ কলোনিতে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370716,
+          "archiveUrl": "https://songramernotebook.com/archives/370716",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের শেরশাহ কলোনিতে রয়েছে বধ্যভূমি।"
+        }
+      ]
+    },
+    "chattogram-chandgaon-killing-field": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে চট্টগ্রাম মহানগরীর চাঁদগাঁও এলাকায় একটি বধ্যভূমি ছিল। ১৯৭২ সালের ১৩ ফেব্রুয়ারি দৈনিক পূর্বদেশের প্রতিবেদন এবং ড. সুকুমার বিশ্বাস ও ডা. এম. এ. হাসানের প্রামাণ্য গ্রন্থে চাঁদগাঁও বধ্যভূমির অস্তিত্ব নথিবদ্ধ রয়েছে।",
+      "summaryEn": "A 1971 killing field existed in the Chandgaon area of Chattogram city during the Liberation War. Its presence was documented shortly after liberation in the 13 February 1972 issue of Daily Purbodesh as well as in the reference works of Dr. Sukumar Biswas and Dr. M. A. Hasan.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনির্ধারিত (প্রামাণ্য গ্রন্থে বধ্যভূমি হিসেবে চিহ্নিত)",
+        "displayEn": "Unquantified (documented killing field)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৮-৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370718,
+          "archiveUrl": "https://songramernotebook.com/archives/370718",
+          "evidenceSnippetBn": "চট্টগ্রামের চাঁদগাঁও-এ রয়েছে একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370718,
+          "archiveUrl": "https://songramernotebook.com/archives/370718",
+          "evidenceSnippetBn": "চট্টগ্রামের চাঁদগাঁও-এ রয়েছে একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370718,
+          "archiveUrl": "https://songramernotebook.com/archives/370718",
+          "evidenceSnippetBn": "চট্টগ্রামের চাঁদগাঁও-এ রয়েছে একটি বধ্যভূমি।"
+        }
+      ]
+    },
+    "chattogram-sitakunda-hill": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে পাকিস্তানি হানাদার বাহিনী সীতাকুণ্ড পাহাড়ে হাজার হাজার নিরস্ত্র বাঙালিকে হত্যা করে। স্থানীয় জনসাধারণের ধারণামতে, কেবল মীরসরাই ও সীতাকুণ্ডের বধ্যভূমিগুলোতে সম্মিলিতভাবে ১৫ থেকে ২৫ হাজার মানুষকে হত্যা করা হয়েছে।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani occupation forces murdered thousands of unarmed Bengalis in the hills of Sitakunda. According to local residents' estimates cited in post-liberation press and historical records, between 15,000 and 25,000 people were killed across the killing fields of Mirsarai and Sitakunda combined.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 2000,
+        "max": null,
+        "displayBn": "হাজার হাজার (মীরসরাই ও সীতাকুণ্ড মিলে স্থানীয়দের ধারণামতে ১৫–২৫ হাজার)",
+        "displayEn": "Thousands (15,000–25,000 locally estimated across Mirsarai & Sitakunda combined)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Thousands (15,000–25,000 across Mirsarai & Sitakunda combined)",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 59, 235–236"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "Thousands (15,000–25,000 combined)",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan p. 382"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370736,
+          "archiveUrl": "https://songramernotebook.com/archives/370736",
+          "evidenceSnippetBn": "পাকবাহিনী সীতাকুণ্ড পাহাড়ে হাজার হাজার বাঙালিকে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370736,
+          "archiveUrl": "https://songramernotebook.com/archives/370736",
+          "evidenceSnippetBn": "স্থানীয় জনসাধারনের ধারণা-শুধু মিরশ্বরাই ও সীতাকুণ্ডের বধ্যভূমিগুলোতে ১৫ থেকে ২৫ হাজার লোককে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370736,
+          "archiveUrl": "https://songramernotebook.com/archives/370736",
+          "evidenceSnippetBn": "পাকবাহিনী সীতাকুণ্ড পাহাড়ে হাজার হাজার বাঙালিকে হত্যা করেছে।"
+        }
+      ]
+    },
+    "chattogram-jhautola-killing-field": {
+      "summaryBn": "১৯৭১ সালে পাকিস্তান সেনাবাহিনী বাঙালি নিধনের লক্ষ্যে চট্টগ্রামে সদর দপ্তর স্থাপন করে গোপনে সিভিল পাইওনিয়ার ফোর্স গড়ে তোলে এবং পাহাড়তলী ও সার্কিট হাউজ এলাকায় তাদের প্রশিক্ষণ দেয়। পাকিস্তানি বাহিনীর সহায়তায় এই বাহিনীর সদস্যরা অসংখ্য নিরস্ত্র মানুষকে ধরে এনে ঝাউতলা ও নাসিরাবাদের পাহাড়ি এলাকায় হত্যা করে। স্বাধীনতার পর ১৯৭২ সালে দৈনিক পূর্বদেশের প্রতিনিধি ঝাউতলা এলাকার বিভিন্ন সেপটিক ট্যাঙ্ক ও পাহাড়ি ঝোপঝাড়ের মধ্যে বহু নরকঙ্কাল প্রত্যক্ষ করেন।",
+      "summaryEn": "During 1971, the Pakistan Army covertly organized the Civil Pioneer Force—headquartered in Chattogram with branches at Saidpur, Santahar, and other railway hubs, and trained at Pahartali and Circuit House—specifically to murder Bengalis. Backed by Pakistani troops, Civil Pioneer Force cadres abducted countless civilians and executed them in the hilly terrain of Jhautola and Nasirabad. After liberation in 1972, a Daily Purbodesh correspondent observed numerous human skeletons inside septic tanks and hillside thickets across Jhautola.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য বাঙালি (সেপটিক ট্যাঙ্ক ও পাহাড়ি ঝোপঝাড়ে বহু নরকঙ্কাল উদ্ধার)",
+        "displayEn": "Countless Bengalis (many human skeletons found in septic tanks & hill bushes)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless victims (many skeletons in septic tanks & bushes)",
+            "note": "Dilruba Begum entry covering Civil Pioneer Force executions in Jhautola & Nasirabad hills"
+          },
+          {
+            "sourceId": "daily-purbodesh-1972-02-13",
+            "estimate": "Many human skeletons observed",
+            "note": "1972 Daily Purbodesh correspondent's eyewitness report cited in Biswas (2000) & Hasan (2001)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Civil Pioneer Force (Chattogram HQ)",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484657,
+          "archiveUrl": "https://songramernotebook.com/archives/484657",
+          "evidenceSnippetBn": "স্বাধীনতার পর ঝাউতলা এলাকার বিভিন্ন সেপটিক ট্যাঙ্ক ও পাহাড়ি ঝোপঝাড়ের মধ্যে অনেকগুলো নরকঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370737,
+          "archiveUrl": "https://songramernotebook.com/archives/370737",
+          "evidenceSnippetBn": "১৯৭২-এ ‘পূর্বদেশ’-এর প্রতিনিধি ঝাউতলা এলাকার বিভিন্ন সেফটি ট্যাঙ্ক ও পাহাড়ি ঝোপঝাড়ের মধ্যে অনেকগুলো কঙ্কাল দেখতে পেয়েছেন উল্লেখ করে লেখেন “চট্টগ্রাম শহরের ঝাউতলায় বহু নরকঙ্কাল অস্তিত্ব পাওয়া যাবে”।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370737,
+          "archiveUrl": "https://songramernotebook.com/archives/370737",
+          "evidenceSnippetBn": "১৯৭২-এ ‘পূর্বদেশ’-এর প্রতিনিধি ঝাউতলা এলাকার বিভিন্ন সেফটি ট্যাঙ্ক ও পাহাড়ি ঝোপঝাড়ের মধ্যে অনেকগুলো কঙ্কাল দেখতে পেয়েছেন উল্লেখ করে লেখেন “চট্টগ্রাম শহরের ঝাউতলায় বহু নরকঙ্কাল অস্তিত্ব পাওয়া যাবে”।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370737,
+          "archiveUrl": "https://songramernotebook.com/archives/370737",
+          "evidenceSnippetBn": "১৯৭২-এ ‘পূর্বদেশ’-এর প্রতিনিধি ঝাউতলা এলাকার বিভিন্ন সেফটি ট্যাঙ্ক ও পাহাড়ি ঝোপঝাড়ের মধ্যে অনেকগুলো কঙ্কাল দেখতে পেয়েছেন উল্লেখ করে লেখেন “চট্টগ্রাম শহরের ঝাউতলায় বহু নরকঙ্কাল অস্তিত্ব পাওয়া যাবে”।"
+        }
+      ]
+    },
+    "chattogram-nasirabad-killing-field": {
+      "summaryBn": "১৯৭১ সালে পাকিস্তানি সেনাবাহিনীর সহায়তায় চট্টগ্রামে সদর দপ্তর স্থাপনকারী সিভিল পাইওনিয়ার ফোর্সের সদস্যরা অসংখ্য নিরস্ত্র বাঙালিকে ধরে এনে নাসিরাবাদের পাহাড়ি এলাকায় হত্যা করে। ১৯৭২ সালের ১৩ ফেব্রুয়ারি দৈনিক পূর্বদেশের প্রতিনিধি তাঁর প্রতিবেদনে উল্লেখ করেন যে নাসিরাবাদের পাহাড়ি এলাকাগুলোতে বহু নরকঙ্কালের অস্তিত্ব পাওয়া যেতে পারে।",
+      "summaryEn": "With Pakistan Army support in 1971, members of the Chattogram-headquartered Civil Pioneer Force abducted countless unarmed Bengalis and executed them across the hilly areas of Nasirabad. In a 13 February 1972 report, a Daily Purbodesh correspondent noted that numerous human skeletons could be found throughout the hills of Nasirabad.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য বাঙালি (পাহাড়ি এলাকায় বহু নরকঙ্কালের অস্তিত্ব নথিবদ্ধ)",
+        "displayEn": "Countless Bengalis (numerous human skeletons reported in hilly areas)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless victims",
+            "note": "Dilruba Begum entry recording Civil Pioneer Force killings in Jhautola and Nasirabad hills"
+          },
+          {
+            "sourceId": "daily-purbodesh-1972-02-13",
+            "estimate": "Many human skeletons in Nasirabad hills",
+            "note": "1972 Daily Purbodesh report cited in Biswas (2000) p. 59 and Hasan (2001) p. 382"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Civil Pioneer Force (Chattogram HQ)",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484657,
+          "archiveUrl": "https://songramernotebook.com/archives/484657",
+          "evidenceSnippetBn": "পাকবাহিনীর সহায়তায় এই সিভিল পাইওনিয়ার ফোর্সের সদস্যরাই অসংখ্য মানুষকে ধরে এনে ঝাউতলা ও নাছিরাবাদের পাহাড়ি এলাকায় হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370738,
+          "archiveUrl": "https://songramernotebook.com/archives/370738",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের নাসিরাবাদ এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370738,
+          "archiveUrl": "https://songramernotebook.com/archives/370738",
+          "evidenceSnippetBn": "১৯৭২-এ ‘পূর্বদেশ’ প্রতিনিধি তার প্রতিবেদনে উল্লেখ করেন, ‘নাসিরাবাদের পাহাড়ি এলাকাগুলোতে বহু নরকঙ্কালের অস্তিত্ব পাওয়া যেতে পারে’।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370738,
+          "archiveUrl": "https://songramernotebook.com/archives/370738",
+          "evidenceSnippetBn": "১৯৭২-এ ‘পূর্বদেশ’ প্রতিনিধি তার প্রতিবেদনে উল্লেখ করেন, ‘নাসিরাবাদের পাহাড়ি এলাকাগুলোতে বহু নরকঙ্কালের অস্তিত্ব পাওয়া যেতে পারে’।"
+        }
+      ]
+    },
+    "chattogram-west-hinguli": {
+      "summaryBn": "চট্টগ্রাম জেলার মীরসরাই উপজেলার ফেনী নদীর রেলসেতু সংলগ্ন পশ্চিম হিঙ্গুলী গ্রামে জঙ্গলঘেরা একটি অন্ধকার পুকুরকে একাত্তরে পাকিস্তানি হানাদার বাহিনী বধ্যভূমি হিসেবে ব্যবহার করে। নিরীহ মানুষদের হত্যা করার পর সেনারা তাঁদের মরদেহ এই পুকুরে ফেলে যেত। স্বাধীনতার পর ১৯৭২ সালের ৩ মে পুকুরটি থেকে ৮৩টি নরকঙ্কাল উদ্ধার করা হয়।",
+      "summaryEn": "During 1971, Pakistani occupation forces used a dark, jungle-surrounded pond in West Hinguli village near the Feni River railway bridge in Mirsarai Upazila as a disposal ground for murdered civilians. Soldiers dumped victims' bodies into this pond after executing them. Following liberation, on 3 May 1972, 83 human skeletons were recovered from the pond.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৩ মে ১৯৭২-এ ৮৩টি নরকঙ্কাল উদ্ধার)",
+        "displayEn": "1971 (83 skeletons recovered on 3 May 1972)"
+      },
+      "casualties": {
+        "min": 83,
+        "max": 83,
+        "displayBn": "৮৩ জন (৮৩টি নরকঙ্কাল উদ্ধার)",
+        "displayEn": "83 (83 human skeletons recovered)",
+        "perSource": [
+          {
+            "sourceId": "regional-history-bd-vol3",
+            "estimate": "83 skeletons",
+            "note": "Liberation War Museum compilation citing Regional History Vol. 3 p. 114"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "83 skeletons",
+            "note": "Liberation War Museum compilation citing Biswas (2000) p. 59"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "83 skeletons",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan p. 380"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "83 skeletons",
+            "note": "Gopal Dutta entry (post #485403) and p. 342 citation in post #370742"
+          },
+          {
+            "sourceId": "daily-bangla-1972-05-05",
+            "estimate": "83 skeletons recovered on 3 May 1972",
+            "note": "Dainik Bangla report of 5 May 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১১৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370742,
+          "archiveUrl": "https://songramernotebook.com/archives/370742",
+          "evidenceSnippetBn": "স্বাধীনতার পর ১৯৭২ সালের ৩ মে চট্টগ্রাম জেলার মিরশ্বরাই থানার পশ্চিম হিঙ্গুলী গ্রামের একটি পুকুর থেকে ৮৩ টি নরকঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370742,
+          "archiveUrl": "https://songramernotebook.com/archives/370742",
+          "evidenceSnippetBn": "হত্যার পর পাকবাহিনী এই পুকুরে হতভাগ্যদের ফেলে যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370742,
+          "archiveUrl": "https://songramernotebook.com/archives/370742",
+          "evidenceSnippetBn": "জঙ্গল ঘেরা অন্ধকার এলাকায় পুকুরটি ছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৪২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370742,
+          "archiveUrl": "https://songramernotebook.com/archives/370742",
+          "evidenceSnippetBn": "এই গ্রামটির অবস্থান ফেনী নদীর রেলসেতুর কাছেই।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-05-05",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370742,
+          "archiveUrl": "https://songramernotebook.com/archives/370742",
+          "evidenceSnippetBn": "স্বাধীনতার পর ১৯৭২ সালের ৩ মে চট্টগ্রাম জেলার মিরশ্বরাই থানার পশ্চিম হিঙ্গুলী গ্রামের একটি পুকুর থেকে ৮৩ টি নরকঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485403,
+          "archiveUrl": "https://songramernotebook.com/archives/485403",
+          "evidenceSnippetBn": "স্বাধীনতার পর মিরসরাই পশ্চিম হিঙ্গুলী গ্রামে জঙ্গলে ঘেরা একটি অন্ধকার পুকুরে ৮৩টি নরকঙ্কাল পাওয়া যায়।"
+        }
+      ]
+    },
+    "chattogram-kamantila-killing-field": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে সিভিল এভিয়েশন অফিসে কর্মরত এক বিহারি পরিবারের তিন ছেলের সহায়তায় পাকিস্তানি সেনাবাহিনী পতেঙ্গা, হালিশহর, চৌধুরী পাড়া, শীলপাড়া ও জেলেপাড়াসহ আশপাশের এলাকা থেকে নিরপরাধ বাঙালিদের ধরে এনে পতেঙ্গার কামানটিলায় রাতের আঁধারে গুলি করে হত্যা করত। এখানে শীল সম্প্রদায়ের ৩৮ জন নিরীহ মানুষকে ধরে এনে হত্যা করে মাটিচাপা দেওয়া হয় এবং অন্যান্য এলাকায় নিহতদের মরদেহও এখানে পুঁতে রাখা হতো। স্বাধীনতার পরপরই মাটি খুঁড়ে হাড়, খুলি, চশমা ও পরিচয়পত্র পাওয়া যায় এবং ১৯৯৯ সালের ৫ ডিসেম্বর পতেঙ্গা নতুন আন্তর্জাতিক বিমানবন্দরের রানওয়ে নির্মাণের খননকালে এর উত্তর-পূর্ব পাশে বধ্যভূমিটি পুনরাবিষ্কৃত হয়ে ৬–৭ ডিসেম্বর খননে আরও কঙ্কাল ও কাপড়চোপড় উদ্ধার হয়।",
+      "summaryEn": "During 1971, aided by three sons of a Bihari family employed at the Civil Aviation office who also abducted women from nearby villages, Pakistani soldiers rounded up innocent Bengalis from Patenga, Halishahar, Chowdhury Para, Shilpara, and Jelepara and shot them dead at night at Kamantila near Patenga aerodrome. Among the victims, 38 innocent members of the Shil community were executed and buried here alongside bodies brought from other areas. Human bones, skulls, clothing, spectacles, and ID cards were uncovered three to four feet underground shortly after liberation, and the site was rediscovered on 5 December 1999 during runway excavation northeast of the new Patenga international airport, yielding further skulls, bones, and garments on 6–7 December.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৫–৭ ডিসেম্বর ১৯৯৯ বিমানবন্দর সম্প্রসারণকালে পুনরাবিষ্কৃত)",
+        "displayEn": "1971 (rediscovered & excavated 5–7 December 1999)"
+      },
+      "casualties": {
+        "min": 38,
+        "max": null,
+        "displayBn": "৩৮+ জন (শীল সম্প্রদায়ের ৩৮ জনসহ আশপাশের বহু নিরপরাধ বাঙালি)",
+        "displayEn": "38+ (38 members of the Shil community plus additional victims buried here)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "38 from Shil community + bodies from other areas",
+            "note": "Dr. M. A. Hasan entry (post #484315) and p. 27 citation in post #370756"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "38 from Shil community + additional victims",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan p. 379"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Three sons of a Bihari family employed at the Civil Aviation office"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Rediscovered on 5 December 1999 during Patenga new international airport runway expansion and excavated on 6–7 December 1999.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484315,
+          "archiveUrl": "https://songramernotebook.com/archives/484315",
+          "evidenceSnippetBn": "৬ ও ৭ ডিসেম্বর এটি খনন করে উদ্ধার করা হয় শহীদদের মাথার খুলি, হাড়গোড় ও কাপর চোপড়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370756,
+          "archiveUrl": "https://songramernotebook.com/archives/370756",
+          "evidenceSnippetBn": "৫ ডিসেম্বর ১৯৯৯ সালে পতেঙ্গায় নতুন আন্তর্জাতিক বিমান বন্দরের রানওয়ে নির্মাণের জন্য মাটি খননকালে এর উত্তর-পূর্ব পাশে আবিষ্কৃত হয় একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "২৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370756,
+          "archiveUrl": "https://songramernotebook.com/archives/370756",
+          "evidenceSnippetBn": "এদের সহয়তায় পাকবাহিনী একাত্তরে শীল সম্প্রদায়ের ৩৮ জন নিরীহ মানুষকে ধরে এনে এখানে হত্যা করে মাটিচাপা দেওয়া হতো।"
+        }
+      ]
+    },
+    "chattogram-borpukurpara-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১৯ মে পাকিস্তানি হানাদার বাহিনী চট্টগ্রামের বাঁশখালী থানায় প্রবেশ করে গ্রামের পর গ্রাম জ্বালিয়ে দেয় এবং নির্বিচার গণহত্যা শুরু করে। প্রথম দিনেই তারা বাণীগ্রামের বিভূতিরঞ্জন চৌধুরী, আশুতোষ এবং দুই সহোদর সুধাংশু দে ও সুশান্ত দেসহ মোট ১৮ জনকে বড়পুকুর ঘাটে ধরে এনে গুলি করে হত্যা করে। সেনারা চলে যাওয়ার পর গ্রামবাসীরা নিহত ১৮ জন শহীদকে বড়পুকুরপাড়ে গণকবরে সমাহিত করেন।",
+      "summaryEn": "On 19 May 1971, Pakistani occupation forces entered Banshkhali Thana in Chattogram, torching village after village and launching an indiscriminate massacre. On the very first day, soldiers brought 18 residents of Banigram—including Bibhutiranjan Chowdhury, Ashutosh, and brothers Sudhangshu Dey and Sushanta Dey—to Borpukur Ghat and shot them dead. After the troops departed, local villagers buried all 18 martyrs together in a mass grave along Borpukurpara.",
+      "date": {
+        "iso": "1971-05-19",
+        "displayBn": "১৯ মে ১৯৭১",
+        "displayEn": "19 May 1971"
+      },
+      "casualties": {
+        "min": 18,
+        "max": 18,
+        "displayBn": "১৮ জন",
+        "displayEn": "18",
+        "perSource": [
+          {
+            "sourceId": "regional-history-bd-vol3",
+            "estimate": "18",
+            "note": "Liberation War Museum compilation citing Regional History Vol. 3 pp. 121–122"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "বিভূতিরঞ্জন চৌধুরী",
+        "আশুতোষ",
+        "সুধাংশু দে",
+        "সুশান্ত দে"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১২১-১২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370754,
+          "archiveUrl": "https://songramernotebook.com/archives/370754",
+          "evidenceSnippetBn": "প্রথম দিনেই তারা বাঁশখালির বাণী গ্রামের বিভূতিরঞ্জন চৌধুরী, আশুতোষ, দুই সহোদর সুধাংশু দে ও সুশান্ত দেসহ মোট ১৮ জনকে বড়পুকুর ঘাটে এনে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "chattogram-shakpura-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২০ এপ্রিল খুব ভোরে গ্রামবাসীর ঘুম ভাঙার আগেই পাকিস্তানি সেনাবাহিনী ও তাদের দোসররা চট্টগ্রামের বোয়ালখালী উপজেলার শাকপুরা গ্রামটি চারদিক থেকে ঘিরে ফেলে। ঘাতকেরা ঘরবাড়িতে অগ্নিসংযোগ ও লুটপাট চালায়, অসংখ্য নারীর সম্ভ্রমহানি করে এবং পালাতে চেষ্টা করা নিরস্ত্র মানুষদের ওপর নির্বিচার গুলিবর্ষণ করে। এই নৃশংস গণহত্যায় শাকপুরা গ্রামের ১৫০ জন মানুষ শহীদ হন এবং তাঁদের মরদেহ কোনো রকমে গণকবরে মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "At dawn on 20 April 1971, before residents had awakened, Pakistani troops and local collaborators surrounded Shakpura village in Boalkhali Upazila, Chattogram. The attackers set homes ablaze, looted property, sexually assaulted numerous women, and opened relentless gunfire on unarmed villagers attempting to flee. In this massacre, 150 residents of Shakpura were killed and hastily buried in mass graves.",
+      "date": {
+        "iso": "1971-04-20",
+        "displayBn": "২০ এপ্রিল ১৯৭১",
+        "displayEn": "20 April 1971"
+      },
+      "casualties": {
+        "min": 150,
+        "max": 150,
+        "displayBn": "১৫০ জন",
+        "displayEn": "150",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "150",
+            "note": "Sukumar Biswas entry documenting 150 villagers killed on 20 April 1971"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "150",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 57–58"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "150",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan p. 381"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol4",
+            "estimate": "150",
+            "note": "Liberation War Museum compilation citing Muktijuddho Kosh Vol. 4 p. 102"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485580,
+          "archiveUrl": "https://songramernotebook.com/archives/485580",
+          "evidenceSnippetBn": "গ্রামের ১৫০ জন মানুষ প্রাণ দিল।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৭-৫৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370757,
+          "archiveUrl": "https://songramernotebook.com/archives/370757",
+          "evidenceSnippetBn": "চট্টগ্রামের বোয়ালখালি থানার শাকপুরা গ্রামেও রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370757,
+          "archiveUrl": "https://songramernotebook.com/archives/370757",
+          "evidenceSnippetBn": "একাত্তরের ২০ এপ্রিল পাকবাহিনী ও তাঁদের দোসররা খুব ভোরে গ্রামটি ঘিরে ফেলে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১০২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370757,
+          "archiveUrl": "https://songramernotebook.com/archives/370757",
+          "evidenceSnippetBn": "অসংখ্য নারী তাঁদের সম্ভ্রম হারান, ১৫০ জন হারাম তাঁদের প্রান।"
+        }
+      ]
+    },
+    "chattogram-bhattacharya-bari-killing-field": {
+      "summaryBn": "বাংলা ১৩৭৮ সনের ৩ জ্যৈষ্ঠ (মে ১৯৭১) পটিয়া উপজেলার ছনহরা ও আলমদার পাড়া এলাকায় স্থানীয় রাজাকার ও আলবদর সদস্যরা পাকিস্তানি বাহিনীকে পথ দেখিয়ে নিয়ে আসে। সন্দেহভাজন ব্যক্তিদের ধরে স্থানীয় জমিদার বাড়ি ভট্টাচার্য বাড়ির সামনের পুকুরপাড়ে এনে গুলি করে হত্যা করা হয়। এই হত্যাকাণ্ডে অ্যাডভোকেট বৌদেন্দ্র বিকাশ ভট্টাচার্য ও ডা. প্রণবেশ ভট্টাচার্যসহ মোট ৮ জন শহীদ হন।",
+      "summaryEn": "On 3 Joishtho 1378 BS (mid-May 1971), local Razakars and Al-Badr collaborators guided Pakistani soldiers into Chhanhara and Alamdar Para in Patiya Upazila. Detaining villagers they suspected of supporting liberation, the perpetrators marched them to the pond bank in front of the local Bhattacharya Bari zamindar house and executed them by gunfire. Eight people were martyred in this massacre, notably including Advocate Boudendra Bikash Bhattacharya and Dr. Pranabesh Bhattacharya.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "৩ জ্যৈষ্ঠ ১৩৭৮ বঙ্গাব্দ (মে ১৯৭১)",
+        "displayEn": "3 Joishtho 1378 BS (mid-May 1971)"
+      },
+      "casualties": {
+        "min": 8,
+        "max": 8,
+        "displayBn": "৮ জন",
+        "displayEn": "8",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "8",
+            "note": "Abu Mohammad Delwar Hossain entry documenting 8 martyrs executed at Bhattacharya Bari pond bank"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local Razakars & Al-Badr"
+      ],
+      "namedMartyrs": [
+        "অ্যাডভোকেট বৌদেন্দ্র বিকাশ ভট্টাচার্য",
+        "ডা. প্রণবেশ ভট্টাচার্য"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবু মোহাম্মদ দেলোয়ার হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485304,
+          "archiveUrl": "https://songramernotebook.com/archives/485304",
+          "evidenceSnippetBn": "তাদের চোখে সন্দেহভাজন লোকজনদের ধরে স্থানীয় জমিদার বাড়ি ভট্টাচার্য বাড়ির সামনের পুকুর পাড়ে নিয়ে এসে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "chattogram-banigram-hill-killing-field": {
+      "summaryBn": "বাঁশখালীর মুক্তিযোদ্ধা ও শিক্ষক স্বপনকুমার ভট্টাচার্যের বিবরণ অনুযায়ী, ১৯৭১ সালের ডিসেম্বর মাসে পাকিস্তানি হানাদার বাহিনী বাঁশখালীর কৃতী সন্তানদের হত্যা করে বাণীগ্রাম পাহাড়ে মাটিচাপা দেয়, যেখানে ১৮ থেকে ২২ জন শহীদ সমাহিত রয়েছেন। এছাড়া মুক্তিযোদ্ধারা বিমানবাহিনীর শহীদ সার্জেন্ট মহিউর আলমকেও বাণীগ্রাম পাহাড়ে দাফন করেছিলেন।",
+      "summaryEn": "According to Banshkhali freedom fighter and schoolteacher Swapan Kumar Bhattacharya, Pakistani occupation forces murdered prominent residents of Banshkhali in December 1971 and buried 18 to 22 martyrs in the hills of Banigram. Freedom fighters also interred martyred Air Force Sergeant Mohiur Alam on Banigram Hill.",
+      "date": {
+        "iso": "1971-12",
+        "displayBn": "ডিসেম্বর ১৯৭১",
+        "displayEn": "December 1971"
+      },
+      "casualties": {
+        "min": 18,
+        "max": 22,
+        "displayBn": "১৮–২২ জন (বিমানবাহিনীর সার্জেন্ট মহিউর আলমসহ)",
+        "displayEn": "18–22 (plus Air Force Sgt. Mohiur Alam buried here)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "18–22",
+            "note": "S. M. Rana entry citing FF Swapan Kumar Bhattacharya on 18–22 martyrs and Sgt. Mohiur Alam buried at Banigram Hill"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "সার্জেন্ট মহিউর আলম (বিমানবাহিনী)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "এস এম রানা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485254,
+          "archiveUrl": "https://songramernotebook.com/archives/485254",
+          "evidenceSnippetBn": "বিমানবাহিনীর সার্জেন্ট মহিউর আলমকে বাণীগ্রাম পাহাড়ে দাফন করেছিলেন মুক্তিযোদ্ধারা।"
+        }
+      ]
+    },
+    "chattogram-pomra-mass-grave": {
+      "summaryBn": "মুক্তিযোদ্ধারা মধুরাম তালুকদার পাড়ার গ্রামবাসীর সহায়তায় ৩৩ হাজার ভোল্টের একটি বিদ্যুৎ টাওয়ার ধ্বংস করে পুরো রাঙ্গুনিয়া অন্ধকার করে দেওয়ায় প্রতিশোধ নিতে রাজাকারদের ইঙ্গিতে ১৯৭১ সালের ১৪ সেপ্টেম্বর ৫০–৬০ জন পাকিস্তানি সেনা রাঙ্গুনিয়ার পোমরা শান্তির হাটের উত্তর দিকে হিন্দু পল্লী মধুরাম তালুকদার পাড়ায় হানা দেয়। সাত দিনের কন্যাশিশুকে দোলনা থেকে ফেলে দিয়ে দোলনার রশি দিয়ে ১৮ জন পুরুষকে বেঁধে চোখ বাঁধা অবস্থায় পিটিয়ে পোমরা বনবিটে নিয়ে যাওয়া হয়; বয়োবৃদ্ধ ৫ জনকে আধমরা করে ছেড়ে দিয়ে বাকি ১৩ জনকে দিয়েই বিশাল গর্ত খুঁড়িয়ে হাত-পা বেঁধে জীবন্ত মাটিচাপা দেওয়া হয়। এই ১৩ শহীদের মধ্যে মন্টু আইচ, গান্ধী দাশ, রমণী দাশ, হরিপদ দাশ, জগৎ চন্দ্র দাশ, বাবুল দাশ, দুলাল দাশ ও শচীন দাশের নাম নথিবদ্ধ রয়েছে।",
+      "summaryEn": "Two days after freedom fighters—assisted by residents of Madhuram Talukdar Para—destroyed a 33,000-volt power tower plunging Rangunia into darkness, 50 to 60 Pakistani soldiers guided by local Razakars raided the Hindu neighborhood north of Pomra Shantir Hat on 14 September 1971 in retaliation. Soldiers threw a seven-day-old baby girl from her cradle to use its rope, binding and blindfolding 18 men whom they beat and dragged to their post at Pomra Forest Beat; after releasing five elderly men half-dead, they forced the remaining 13 captives to dig a massive pit behind the Forest Beat and buried all 13 alive. Eight of the 13 victims—Montu Aich, Gandhi Das, Ramani Das, Haripada Das, Jagat Chandra Das, Babul Das, Dulal Das, and Sachin Das—are named in archival records; when villagers opened the pit days later after Pomra was liberated, decomposition prevented removing the bodies for cremation.",
+      "date": {
+        "iso": "1971-09-14",
+        "displayBn": "১৪ সেপ্টেম্বর ১৯৭১",
+        "displayEn": "14 September 1971"
+      },
+      "casualties": {
+        "min": 13,
+        "max": 13,
+        "displayBn": "১৩ জন (জীবন্ত মাটিচাপা)",
+        "displayEn": "13 (buried alive)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "13 buried alive",
+            "note": "M. A. Qureshi Shelu entry recording 18 abducted, 5 elderly released severely beaten, and 13 buried alive behind Pomra Forest Beat (8 named)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (50–60 troops)",
+        "Local Razakars"
+      ],
+      "namedMartyrs": [
+        "মন্টু আইচ",
+        "গান্ধী দাশ",
+        "রমণী দাশ",
+        "হরিপদ দাশ",
+        "জগৎ চন্দ্র দাশ",
+        "বাবুল দাশ",
+        "দুলাল দাশ",
+        "শচীন দাশ"
+      ],
+      "memorialStatus": "Remains could not be removed for cremation due to decomposition when villagers opened the mass grave shortly after Pomra was liberated.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "এম. এ. কোরেশী শেলু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485057,
+          "archiveUrl": "https://songramernotebook.com/archives/485057",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৪ সেপ্টেম্বর পাকিস্তানি হানাদাররা এখানে ১৩ জনকে জীবন্ত কবর দেয়।"
+        }
+      ]
+    },
+    "chattogram-dampara-police-lines-mass-grave": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে চট্টগ্রাম শহরের দামপাড়া পুলিশ লাইন প্রাঙ্গণে একটি বধ্যভূমি ও গণকবর গড়ে ওঠে, যেখানে বিভিন্ন স্থান থেকে ধরে আনা বাঙালিদের হত্যা করে মাটিচাপা দিয়ে রাখা হতো। মুক্তিযুদ্ধ কোষের তথ্য অনুযায়ী, মুক্তিযুদ্ধে চট্টগ্রাম জেলার দুজন পুলিশ সুপারিনটেনডেন্ট, তিনজন ইন্সপেক্টর, চারজন সাব-ইন্সপেক্টর ও চারজন হেড কনস্টেবলসহ ৭৩ জন পুলিশ কর্মী শহীদ এবং আরও ২৪ জন পুলিশ সদস্য নিখোঁজ হন।",
+      "summaryEn": "During the 1971 Liberation War, a killing ground and mass grave existed inside Dampara Police Lines in Chattogram city, where captives abducted from various localities were executed and buried. According to Muktijuddho Kosh, across Chattogram district 73 police personnel—including two Superintendents of Police, three Inspectors, four Sub-Inspectors, and four Head Constables—were martyred during the war, with 24 additional policemen reported missing.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য বন্দি ও শহীদ পুলিশ সদস্য (চট্টগ্রাম জেলায় ৭৩ পুলিশ সদস্য শহীদ ও ২৪ জন নিখোঁজ)",
+        "displayEn": "Numerous captives & police martyrs (73 police martyred & 24 missing across Chattogram district)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Numerous captives buried at Police Lines; 73 police martyred & 24 missing across Chattogram district",
+            "note": "Sukumar Biswas entry documenting Dampara Police Lines mass grave and district police toll"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485064,
+          "archiveUrl": "https://songramernotebook.com/archives/485064",
+          "evidenceSnippetBn": "বিভিন্ন স্থান থেকে ধরে এনে এই পুলিশ লাইনের বধ্যভূমিতে হত্যা করে মাটি চাপা দিয়ে রাখা হতো।"
+        }
+      ]
+    },
+    "chattogram-cantonment-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৫ মার্চ রাতে ২০ বেলুচ রেজিমেন্টের পাকিস্তানি সৈন্যরা চট্টগ্রাম সেনানিবাসের ইস্ট বেঙ্গল রেজিমেন্টাল সেন্টারে (ইবিআরসি) অবস্থানরত প্রায় ২,৫০০ নিরস্ত্র প্রশিক্ষণার্থী বাঙালি সৈনিকের ওপর অতর্কিত হামলা চালায়। বিক্ষিপ্ত প্রতিরোধ সত্ত্বেও ব্যাপক আক্রমণের মুখে অধিকাংশ বাঙালি সৈনিক নির্দয়ভাবে শহীদ হন। এছাড়া পুরো মুক্তিযুদ্ধকালে সেনানিবাসের আশপাশের বিভিন্ন স্থান থেকে অসংখ্য নিরস্ত্র মানুষকে ধরে এনে এখানে হত্যা করে একাধিক গণকবরে মাটিচাপা দেওয়া হয়, যেগুলোতে শায়িত শহীদের সঠিক সংখ্যা আজও অজ্ঞাত।",
+      "summaryEn": "On the night of 25 March 1971, Pakistani soldiers of the 20 Baloch Regiment launched a sudden assault on roughly 2,500 unarmed Bengali recruits undergoing training at the East Bengal Regimental Centre (EBRC) inside Chattogram Cantonment, mercilessly slaughtering the majority despite scattered resistance. Throughout the remainder of the war, occupation forces also abducted countless civilians from surrounding areas, executing and burying them in multiple mass graves inside the cantonment whose exact total number of martyrs remains unknown.",
+      "date": {
+        "iso": "1971-03-25",
+        "displayBn": "২৫ মার্চ ১৯৭১ ও মুক্তিযুদ্ধকালব্যাপী",
+        "displayEn": "25 March 1971 & throughout the Liberation War"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ২,৫০০ নিরস্ত্র বাঙালি সৈনিকের অধিকাংশ ও আশপাশের অসংখ্য মানুষ (মোট সংখ্যা অজ্ঞাত)",
+        "displayEn": "Majority of ~2,500 unarmed Bengali EBRC recruits plus countless civilians (exact total unknown)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Majority of ~2,500 EBRC trainees + countless civilians (exact toll unknown)",
+            "note": "Dr. M. A. Hasan entry (post #484530) and p. 105 citation in post #370733"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Majority of ~2,500 EBRC trainees + countless civilians",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 58–59"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "Majority of ~2,500 EBRC trainees + countless civilians",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan p. 381"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (20 Baloch Regiment)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484530,
+          "archiveUrl": "https://songramernotebook.com/archives/484530",
+          "evidenceSnippetBn": "২৫ মার্চ রাতে ২০ বেলুচ রেজিমেন্টের সৈন্যরা চট্টগ্রাম সেনানিবাসের ইস্টবেঙ্গল রেজিমেন্টাল সেন্টারে প্রশিক্ষণার্থী প্রায় ২৫০০ নিরস্ত্র বাঙালি সৈনিকদের ওপর হামলা চালায়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৮-৫৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370733,
+          "archiveUrl": "https://songramernotebook.com/archives/370733",
+          "evidenceSnippetBn": "চট্টগ্রাম সেনানিবাসের অভ্যন্তরে বেশ কিছু গণকবর ও বধ্যভূমি রয়েছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370733,
+          "archiveUrl": "https://songramernotebook.com/archives/370733",
+          "evidenceSnippetBn": "তাঁদের অধিকাংশকেই নির্দয়ভাবে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "১০৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370733,
+          "archiveUrl": "https://songramernotebook.com/archives/370733",
+          "evidenceSnippetBn": "এছাড়া সেনানিবাসের আশপাশে বিভিন্ন জায়গা থেকেও অসংখ্য মানুষকে ধরে এনে এখানে হত্যা করে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370733,
+          "archiveUrl": "https://songramernotebook.com/archives/370733",
+          "evidenceSnippetBn": "এসব গণকবরে কত সংখ্যক শহীদ শায়িত আছেন তা জানা যায়নি।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-05-14",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370733,
+          "archiveUrl": "https://songramernotebook.com/archives/370733",
+          "evidenceSnippetBn": "চট্টগ্রাম সেনানিবাসের অভ্যন্তরে বেশ কিছু গণকবর ও বধ্যভূমি রয়েছে।"
+        }
+      ]
+    },
+    "chattogram-chhuti-khan-dighi-mass-grave": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে চট্টগ্রামের মীরসরাই উপজেলার ঐতিহাসিক ছুটি খাঁ দিঘির পাড়ে পাকিস্তানি বাহিনী ও তাদের এদেশীয় সহযোগীরা নিরপরাধ মানুষদের হত্যা করে গণকবর সৃষ্টি করে। মুক্তিযুদ্ধের আঞ্চলিক ইতিহাস (তৃতীয় খণ্ড) ও মুক্তিযুদ্ধ কোষের (দ্বিতীয় খণ্ড) বিবরণে ছুটি খাঁ দিঘির পাড়ের এই গণকবরটি নথিবদ্ধ রয়েছে।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani occupation forces and local collaborators executed innocent civilians and buried them in a mass grave along the bank of Chhuti Khan Dighi in Mirsarai Upazila, Chattogram. The mass grave is documented in both Regional History of Bangladesh Liberation War (Vol. 3) and Muktijuddho Kosh (Vol. 2).",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (এপ্রিল পরবর্তী মুক্তিযুদ্ধকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নিরীহ মানুষ (নির্দিষ্ট সংখ্যা অজ্ঞাত)",
+        "displayEn": "Numerous civilians (exact toll unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Mirsarai Razakars, Peace Committee & local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "regional-history-bd-vol3",
+          "entryAuthorBn": null,
+          "page": "১২১-১২২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370755,
+          "archiveUrl": "https://songramernotebook.com/archives/370755",
+          "evidenceSnippetBn": "চট্টগ্রামের মিরশ্বরাইয়ে ছুটি খাঁ দীঘির পাড়ে গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "গোপাল দত্ত",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485403,
+          "archiveUrl": "https://songramernotebook.com/archives/485403",
+          "evidenceSnippetBn": "ছুটি খাঁ দিঘির পাড়ে গণকবরের সৃষ্টি করা হয়।"
+        }
+      ]
+    },
+    "chattogram-port-colony-killing-field": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে চট্টগ্রাম শহরের পোর্ট কলোনি এলাকায় একটি বধ্যভূমি গড়ে ওঠে, যেখানে প্রায় ১৫০ জন বাঙালি নর-নারীকে হত্যা করা হয়। স্বাধীনতার পর ১৯৭২ সালের ১৩ ফেব্রুয়ারি দৈনিক পূর্বদেশের প্রতিবেদন এবং ড. সুকুমার বিশ্বাস ও ডা. এম. এ. হাসানের প্রামাণ্য গ্রন্থে এই গণহত্যার বিবরণ নথিবদ্ধ হয়েছে।",
+      "summaryEn": "During the 1971 Liberation War, a killing field operated in the Port Colony area of Chattogram city, where roughly 150 Bengali men and women were murdered. The massacre is documented in the 13 February 1972 report of Daily Purbodesh as well as in the reference works of Dr. Sukumar Biswas and Dr. M. A. Hasan.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 150,
+        "max": 150,
+        "displayBn": "প্রায় ১৫০ জন বাঙালি নর-নারী",
+        "displayEn": "~150 Bengali men & women",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "~150",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 58–59, 235–236"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "~150",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan pp. 381, 382"
+          },
+          {
+            "sourceId": "daily-purbodesh-1972-02-13",
+            "estimate": "~150",
+            "note": "Daily Purbodesh report of 13 February 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৮-৫৯, ২৩৫-২৩৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370722,
+          "archiveUrl": "https://songramernotebook.com/archives/370722",
+          "evidenceSnippetBn": "চট্টগ্রাম শহরের পোর্ট কলোনি এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮১, ৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370722,
+          "archiveUrl": "https://songramernotebook.com/archives/370722",
+          "evidenceSnippetBn": "এই এলাকায় প্রায় ১৫০ জন বাঙালি নর-নারীকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-13",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370722,
+          "archiveUrl": "https://songramernotebook.com/archives/370722",
+          "evidenceSnippetBn": "এই এলাকায় প্রায় ১৫০ জন বাঙালি নর-নারীকে হত্যা করা হয়।"
+        }
+      ]
+    }
+  }
+}

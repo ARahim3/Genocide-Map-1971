@@ -241,6 +241,13 @@
       "precision": "exact",
       "source": "osm-photon",
       "label": "Bogura Railway Station & adjacent SDO Bungalow / Railway Colony, Seujgari"
+    },
+    "chapainababganj-rohanpur-stationpara": {
+      "lat": 24.820454,
+      "lng": 88.319461,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "Rohanpur Railway Station / Stationpara, Gomastapur, Chapainababganj"
     }
   }
 }

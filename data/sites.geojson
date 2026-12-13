@@ -5,23 +5,23 @@
     "schemaVersion": "1.0.0",
     "adminBoundarySource": "UN OCHA HDX COD-AB (Bangladesh Bureau of Statistics / BBS)",
     "datasetSlug": "cod-ab-bgd",
-    "totalSites": 416,
+    "totalSites": 460,
     "precisionLevels": {
       "exact": "Verified specific landmark, memorial, building, bridge, ghat, or institution",
       "locality": "Verified village, union, neighborhood, bazar, or town locality",
       "upazila": "Upazila or City Corporation headquarters/centroid (sub-location approximate)"
     },
-    "enrichedSites": 97
+    "enrichedSites": 185
   },
   "features": [
     {
       "type": "Feature",
       "properties": {
         "id": "coxs-bazar-rest-house-killing-field",
-        "name": "Rest House Killing Field",
-        "nameBn": "রেস্ট হাউসের পেছনের বধ্যভূমি",
-        "location": "Behind the old rest house ground, currently 17 ECB office",
-        "locationBn": "শহরের পুরনো রেস্টহাউস ময়দান, বর্তমানে ১৭ ইসিবির অফিস",
+        "name": "Rest House (Baharchhara) Torture Camp & Killing Field",
+        "nameBn": "রেস্ট হাউস (বাহারছড়া) নির্যাতনকেন্দ্র ও বধ্যভূমি",
+        "location": "Old Sea Beach Rest House ground (now 17 ECB compound), Baharchhara & beachfront (Kolatoli, Motel 1–2), Cox's Bazar Sadar",
+        "locationBn": "পুরনো সি বিচ রেস্ট হাউস ময়দান (বর্তমানে ১৭ ইসিবি সংরক্ষিত এলাকা), বাহারছড়া ও সমুদ্রতীর (কলাতলী, মোটেল ১–২), কক্সবাজার সদর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -34,9 +34,20 @@
         "adm3Type": "upazila",
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "torture_and_killing_site",
+        "casualties": 500,
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "daily-bangla-1972-02-19",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (আট মাসব্যাপী দখলদারিত্বকালে)",
+        "dateDisplayEn": "1971 (during 8-month occupation)",
+        "casualtiesDisplayBn": "৫০০+ জন (কলাতলী, বাহারছড়া ও রেস্ট হাউস গণকবর; কূপে ১১ ও স্টোররুমে ৭ লাশ)",
+        "casualtiesDisplayEn": "500+ (3 beachfront mass graves; plus 11 skeletons in well & 7 bodies in storeroom)"
       },
       "geometry": {
         "type": "Point",
@@ -50,10 +61,10 @@
       "type": "Feature",
       "properties": {
         "id": "coxs-bazar-teknaf-killing-field",
-        "name": "Teknaf Killing Field",
-        "nameBn": "টেকনাফ বধ্যভূমি",
-        "location": "Naitong Hill and Jalil Well in Teknaf",
-        "locationBn": "টেকনাফের নাইটং পাহাড় ও জলিল কূয়া",
+        "name": "Teknaf (Pallanpara, Naitong Hill & Cantonment) Killing Field",
+        "nameBn": "টেকনাফ (পল্লানপাড়া, নাইট্যং পাহাড় ও সেনা ক্যাম্প) বধ্যভূমি ও গণকবর",
+        "location": "Pallanpara at the foot of Naitong Hill (behind Teknaf Upazila Health Complex / west of Upazila Parishad), Jalil Well & Teknaf Army Camp area, Teknaf",
+        "locationBn": "পল্লানপাড়া, নাইট্যং পাহাড়ের পাদদেশ (টেকনাফ উপজেলা স্বাস্থ্য কমপ্লেক্সের পেছনে ও উপজেলা পরিষদের পশ্চিমে), জলিল কূয়া ও টেকনাফ সেনা ক্যাম্প এলাকা, টেকনাফ",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -64,18 +75,31 @@
         "upazila": "Teknaf",
         "upazilaBn": "টেকনাফ",
         "adm3Type": "upazila",
-        "precision": "locality",
-        "geocodeSource": "osm-photon",
-        "geocodeQuery": "Teknaf Killing Field, Cox's Bazar, Bangladesh -> টেকনাফ সড়ক",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 28,
+        "date": "1971",
+        "sources": [
+          "gyankosh-vol5",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-bangla-1972-02-19",
+          "songramernotebook",
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 6,
+        "dateDisplayBn": "১৯৭১ (১৮ ডিসেম্বর ১৯৭১-এ পল্লানপাড়া বধ্যভূমি আবিষ্কৃত)",
+        "dateDisplayEn": "1971 (Pallanpara killing field discovered 18 December 1971)",
+        "casualtiesDisplayBn": "২৮–১১৫+ জন (পল্লানপাড়ায় ২৮ লাশ; সেনানিবাসের সামনে ৭৭–১১৫ নরকঙ্কাল)",
+        "casualtiesDisplayEn": "28–115+ (28 bodies at Pallanpara; 77–115 skeletons near Teknaf camp)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          92.294925,
-          20.869858
+          92.29875,
+          20.86846
         ]
       }
     },
@@ -83,10 +107,10 @@
       "type": "Feature",
       "properties": {
         "id": "coxs-bazar-maheshkhali-killing-field",
-        "name": "Maheshkhali Killing Field",
-        "nameBn": "মহেশখালী বধ্যভূমি",
-        "location": "3 locations near Adinath Temple hill",
-        "locationBn": "আদিনাথ মন্দির সংলগ্ন পাহাড়ের ৩টি স্থান",
+        "name": "Maheshkhali Adinath Hill Killing Fields",
+        "nameBn": "মহেশখালী আদিনাথ পাহাড় বধ্যভূমি",
+        "location": "Three spots on Adinath Temple Hill (Moijjar Ghona, Mahanta Ghona & Motghona), Maheshkhali",
+        "locationBn": "আদিনাথ মন্দির সংলগ্ন পাহাড়ের ৩টি স্থান (মইজ্ঞার ঘোনা, মহন্ত ঘোনা ও মোতঘোনা), মহেশখালী",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -101,8 +125,16 @@
         "geocodeSource": "wikipedia",
         "geocodeQuery": "Adinath Temple Hill, Maheshkhali (21°31'41\"N 91°58'29\"E)",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অগণিত নারী-পুরুষ",
+        "casualtiesDisplayEn": "Uncounted civilians (men & women)"
       },
       "geometry": {
         "type": "Point",
@@ -116,10 +148,10 @@
       "type": "Feature",
       "properties": {
         "id": "coxs-bazar-moddhom-nuniachhara",
-        "name": "Moddhom Nuniachhara",
-        "nameBn": "মধ্যম নুনিয়াছড়া",
-        "location": "Fishery Ghat area, Cox's Bazar town",
-        "locationBn": "ফিশারি ঘাট এলাকা, কক্সবাজার শহর",
+        "name": "Moddhom Nuniachhara (Fishery Ghat) & Adjacent Killing Fields",
+        "nameBn": "মধ্যম নুনিয়াছড়া (ফিশারি ঘাট) ও পার্শ্ববর্তী বধ্যভূমি",
+        "location": "Moddhom Nuniachhara Fishery Ghat (plus nearby Fadnar Deil in Kutubdia Para & Golar Jura at the edge of Uttar Nuniachhara), Cox's Bazar Sadar",
+        "locationBn": "মধ্যম নুনিয়াছড়া ফিশারি ঘাট (এবং শহরতলির কুতুবদিয়া পাড়ার ফদনার ডেইল ও উত্তর নুনিয়াছড়ার শেষ সীমানা গোলার জুড়া), কক্সবাজার সদর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -133,8 +165,17 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 6,
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অন্তত ৬ জন মুক্তিযোদ্ধা (মধ্যম নুনিয়াছড়া ফিশারি ঘাটে ৬ জনসহ পার্শ্ববর্তী স্থানে আরও কয়েকজন)",
+        "casualtiesDisplayEn": "At least 6 freedom fighters (6 at Moddhom Nuniachhara Fishery Ghat plus others nearby)"
       },
       "geometry": {
         "type": "Point",
@@ -2361,8 +2402,8 @@
         "id": "chattogram-pahartali-killing-field",
         "name": "Pahartali Killing Field",
         "nameBn": "পাহাড়তলী বধ্যভূমি",
-        "location": "Wireless Colony and Punjabi Line",
-        "locationBn": "ওয়্যারলেস কলোনি ও পাঞ্জাবি লাইন",
+        "location": "Opposite BTV Chattogram Centre & USTC (Foy's Lake/Khulshi), Wireless Colony & Punjabi Lane (Shaheed Lane), Pahartali",
+        "locationBn": "বিটিভি চট্টগ্রাম কেন্দ্র ও ইউএসটিসি-র বিপরীতে (ফয়জ লেক/খুলশী), ওয়্যারলেস কলোনি ও পাঞ্জাবী লেন (শহীদ লেন), পাহাড়তলী",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2376,9 +2417,22 @@
         "precision": "locality",
         "geocodeSource": "osm-photon",
         "geocodeQuery": "পাহাড়তলী বধ্যভূমি, চট্টগ্রাম -> উত্তর পাহাড়তলী",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "torture_and_killing_site",
+        "casualties": 11000,
+        "date": "1971-03-03",
+        "sources": [
+          "gyankosh-vol5",
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 7,
+        "dateDisplayBn": "৩ মার্চ – ডিসেম্বর ১৯৭১ (৫ এপ্রিল ও ১০ নভেম্বর ভয়াবহ গণহত্যা)",
+        "dateDisplayEn": "3 March – December 1971 (major massacres on 5 April & 10 November)",
+        "casualtiesDisplayBn": "১১,০০০+ (একটি গর্ত থেকেই প্রায় ১১,০০০ মাথার খুলি উদ্ধার)",
+        "casualtiesDisplayEn": "11,000+ (~11,000 skulls recovered from a single pit)"
       },
       "geometry": {
         "type": "Point",
@@ -2392,10 +2446,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-ambagan-killing-field",
-        "name": "Ambagan Killing Field",
-        "nameBn": "আমবাগান বধ্যভূমি",
-        "location": "Pahartali",
-        "locationBn": "পাহাড়তলী",
+        "name": "Ambagan Killing Field & Mass Grave",
+        "nameBn": "আমবাগান বধ্যভূমি ও গণকবর",
+        "location": "Chattogram Railway Workshop, Shahjahan Field & railside water tank, Ambagan, Pahartali",
+        "locationBn": "চট্টগ্রাম রেলওয়ে ওয়ার্কশপ, শাহজাহান মাঠ ও রেললাইনের পাশের পানির ট্যাংক, আমবাগান, পাহাড়তলী",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2408,16 +2462,27 @@
         "adm3Type": "city_corporation",
         "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "Ambagan Killing Field, Chattogram, Bangladesh -> Shahid Sahjahan Field, Ambagan Road, Chattogram",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "geocodeQuery": "Ambagan &, Chattogram, Bangladesh -> Bangladesh Railway Museum, Bangladesh Railway Museum, Ambagan Road, Chattogram",
+        "category": "torture_and_killing_site",
+        "date": "1971-04",
+        "sources": [
+          "gyankosh-vol1",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "এপ্রিল – নভেম্বর ১৯৭১",
+        "dateDisplayEn": "April – November 1971",
+        "casualtiesDisplayBn": "অসংখ্য নিরস্ত্র বাঙালি (পানির ট্যাংক থেকে অসংখ্য দেহাবশেষ উদ্ধার)",
+        "casualtiesDisplayEn": "Countless civilians (numerous remains recovered from railside water tank)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.799773,
-          22.355335
+          91.801386,
+          22.354328
         ]
       }
     },
@@ -2427,8 +2492,8 @@
         "id": "chattogram-foys-lake-killing-field",
         "name": "Foy's Lake Killing Field",
         "nameBn": "ফয়জ লেক বধ্যভূমি",
-        "location": "Remote areas of Foy's Lake",
-        "locationBn": "ফয়জ লেকের নির্জন এলাকা",
+        "location": "Foy's Lake (adjacent to Punjabi Lane), Pahartali, Chattogram City",
+        "locationBn": "ফয়জ লেক (তৎকালীন পাঞ্জাবি লেনের পাশে), পাহাড়তলী, চট্টগ্রাম মহানগর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2443,8 +2508,20 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "Foy's Lake Killing Field, Chattogram, Bangladesh -> Foy's Lake",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 2000,
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 5,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "হাজার হাজার নারী-পুরুষ (দেশের অন্যতম বৃহত্তম বধ্যভূমি)",
+        "casualtiesDisplayEn": "Thousands of men & women (one of Bangladesh's largest killing fields)"
       },
       "geometry": {
         "type": "Point",
@@ -2458,10 +2535,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-shershah-colony",
-        "name": "Shershah Colony",
-        "nameBn": "শেরশাহ কলোনি",
-        "location": "Bayezid Bostami area",
-        "locationBn": "বায়েজিদ বোস্তামী এলাকা",
+        "name": "Shershah Colony Killing Field",
+        "nameBn": "শেরশাহ কলোনি বধ্যভূমি",
+        "location": "Shershah Colony, Bayezid Bostami area, Chattogram City",
+        "locationBn": "শেরশাহ কলোনি, বায়েজিদ বোস্তামী এলাকা, চট্টগ্রাম মহানগর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2476,8 +2553,18 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "Shershah Colony, Chattogram, Bangladesh -> Shershah Colony Playground",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "অনির্ধারিত (প্রামাণ্য গ্রন্থে বধ্যভূমি হিসেবে চিহ্নিত)",
+        "casualtiesDisplayEn": "Unquantified (documented killing field)"
       },
       "geometry": {
         "type": "Point",
@@ -2492,9 +2579,9 @@
       "properties": {
         "id": "chattogram-chandgaon-killing-field",
         "name": "Chandgaon Killing Field",
-        "nameBn": "চাঁদগাও বধ্যভূমি",
-        "location": "Chandgaon area",
-        "locationBn": "চাঁদগাও এলাকা",
+        "nameBn": "চাঁদগাঁও বধ্যভূমি",
+        "location": "Chandgaon area, Chattogram City",
+        "locationBn": "চাঁদগাঁও এলাকা, চট্টগ্রাম মহানগর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2509,8 +2596,18 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "Chandgaon, Chattogram, Bangladesh -> Chandgaon Residential Area",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "অনির্ধারিত (প্রামাণ্য গ্রন্থে বধ্যভূমি হিসেবে চিহ্নিত)",
+        "casualtiesDisplayEn": "Unquantified (documented killing field)"
       },
       "geometry": {
         "type": "Point",
@@ -2524,10 +2621,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-lalkhan-bazar",
-        "name": "Lalkhan Bazar",
-        "nameBn": "লালখান বাজার",
-        "location": "Lalkhan Bazar area",
-        "locationBn": "লালখান বাজার এলাকা",
+        "name": "Lalkhan Bazar Killing Field & Mass Grave",
+        "nameBn": "লালখান বাজার বধ্যভূমি ও গণকবর",
+        "location": "Lalkhan Bazar, High Level Road, Ispahani Mor & western hill area, Chattogram",
+        "locationBn": "লালখান বাজার, হাই লেভেল রোড, ইস্পাহানি মোড় ও পশ্চিম পাহাড় এলাকা, চট্টগ্রাম",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2540,10 +2637,22 @@
         "adm3Type": "city_corporation",
         "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "Lalkhan Bazar, Chattogram, Bangladesh -> Hotel Sea Palace Ltd., High Level Road, 3rd Floor, WASA Circle, East Lalkhan Bazar, Chattogram",
+        "geocodeQuery": "Lalkhan Bazar &, Chattogram, Bangladesh -> Hotel Sea Palace Ltd., High Level Road, 3rd Floor, WASA Circle, East Lalkhan Bazar, Chattogram",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 2000,
+        "date": "1971-03-30",
+        "sources": [
+          "gyankosh-vol9",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "৩০ মার্চ – ডিসেম্বর ১৯৭১ (৩০ মার্চ গণহত্যা শুরু)",
+        "dateDisplayEn": "30 March – December 1971 (massacre began 30 March)",
+        "casualtiesDisplayBn": "কয়েক হাজার",
+        "casualtiesDisplayEn": "Several thousand"
       },
       "geometry": {
         "type": "Point",
@@ -2557,10 +2666,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-halishahar-killing-field",
-        "name": "Halishahar Killing Field",
-        "nameBn": "হালিশহর বধ্যভূমি",
-        "location": "Nathpara, Halishahar",
-        "locationBn": "নাথপাড়া, হালিশহর",
+        "name": "Halishahar Killing Field & Mass Grave",
+        "nameBn": "হালিশহর বধ্যভূমি ও গণকবর",
+        "location": "B-Block Trade School, Jan Mohammad Dighi, Railway Line & Madhyam Nathpara, Halishahar",
+        "locationBn": "বি-ব্লক ট্রেড স্কুল, জান মোহাম্মদ দিঘি, রেললাইন ও মধ্যম নাথপাড়া, হালিশহর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2573,16 +2682,28 @@
         "adm3Type": "city_corporation",
         "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "হালিশহর বধ্যভূমি, চট্টগ্রাম -> হালিশহর",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "geocodeQuery": "Halishahar &, Chattogram, Bangladesh -> Bangladesh Power Development Board, Rampura Circle, Halishahar, Chattogram",
+        "category": "torture_and_killing_site",
+        "casualties": 79,
+        "date": "1971-03-30",
+        "sources": [
+          "gyankosh-vol10",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "৩০ মার্চ – ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "30 March – December 1971",
+        "casualtiesDisplayBn": "৭৯ জন (৪০ জন ইপিআর সদস্যসহ)",
+        "casualtiesDisplayEn": "79 (including 40 EPR personnel)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.782474,
-          22.337635
+          91.78916,
+          22.33531
         ]
       }
     },
@@ -2590,10 +2711,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-kalurghat-killing-field",
-        "name": "Kalurghat Killing Field",
-        "nameBn": "কালুরঘাট বধ্যভূমি",
-        "location": "Kalurghat Bridge and surroundings",
-        "locationBn": "কালুরঘাট সেতু ও আশপাশ",
+        "name": "Kalurghat Railway Bridge Killing Field",
+        "nameBn": "কালুরঘাট রেলসেতু বধ্যভূমি",
+        "location": "Kalurghat Rail-cum-Road Bridge over Karnaphuli River (Chandgaon–Boalkhali crossing)",
+        "locationBn": "কালুরঘাট রেল ও সড়ক সেতু, কর্ণফুলী নদী (চাঁদগাঁও–বোয়ালখালী সংযোগস্থল)",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2608,8 +2729,19 @@
         "geocodeSource": "osm-nominatim",
         "geocodeQuery": "Kalurghat Bridge west bank, Chandgaon, Chattogram",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "gyankosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "বহু সাধারণ মানুষ (হিন্দু ধর্মাবলম্বী ও মুক্তিযুদ্ধের সমর্থক)",
+        "casualtiesDisplayEn": "Numerous civilians (targeted Hindus & pro-liberation travelers)"
       },
       "geometry": {
         "type": "Point",
@@ -2623,10 +2755,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-circuit-house-killing-field",
-        "name": "Circuit House Killing Field",
-        "nameBn": "সার্কিট হাউজ বধ্যভূমি",
-        "location": "Chattogram Circuit House",
-        "locationBn": "চট্টগ্রাম সার্কিট হাউজ",
+        "name": "Chattogram Circuit House Torture Center & Killing Field",
+        "nameBn": "চট্টগ্রাম সার্কিট হাউজ নির্যাতনকেন্দ্র ও বধ্যভূমি",
+        "location": "Chattogram Circuit House, Kazir Dewri, Chattogram City",
+        "locationBn": "চট্টগ্রাম সার্কিট হাউজ, কাজীর দেউড়ি, চট্টগ্রাম মহানগর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2639,16 +2771,28 @@
         "adm3Type": "city_corporation",
         "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "Circuit House, Chattogram, Bangladesh -> Circuit House",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "geocodeQuery": "Kazir Dewri, Chattogram, Bangladesh -> Kazir Dewri Bus Stop, Kazir Dewri Cir, Chattogram",
+        "category": "torture_and_killing_site",
+        "date": "1971-05",
+        "sources": [
+          "gyankosh-vol3",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13",
+          "daily-janakantha-1999-12-12"
+        ],
+        "hasDetails": true,
+        "citationCount": 5,
+        "dateDisplayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (মে–জুন থেকে তিনটি শাখায় নির্যাতনকেন্দ্র)",
+        "dateDisplayEn": "April – December 1971 (three torture wings operating from May–June)",
+        "casualtiesDisplayBn": "অসংখ্য নিরস্ত্র বাঙালি (সংলগ্ন গর্তে অসংখ্য মাথার খুলি উদ্ধার)",
+        "casualtiesDisplayEn": "Countless civilians (numerous skulls found in adjacent pits)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.824632,
-          22.348617
+          91.825689,
+          22.347257
         ]
       }
     },
@@ -2656,10 +2800,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-mirsarai-killing-field",
-        "name": "Mirsarai Killing Field",
-        "nameBn": "মিরশরাই বধ্যভূমি",
-        "location": "Various locations in Mirsarai",
-        "locationBn": "মিরশরাইয়ের বিভিন্ন স্থান",
+        "name": "Mirsarai Killing Fields & Mass Graves",
+        "nameBn": "মীরসরাই থানা সংলগ্ন বধ্যভূমি",
+        "location": "Loharpul, Hinguli Bridge, Tachhi Miar Pul, Karerhat–Feni River banks & Feni Rail Bridge south end, Mirsarai",
+        "locationBn": "লোহারপুল, হিঙ্গুলী ব্রিজ, তছি মিয়ার পুল, করেরহাট–ফেনী নদীর পাড় ও ফেনী রেলসেতুর দক্ষিণ অংশ, মীরসরাই",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2670,17 +2814,32 @@
         "upazila": "Mirsarai",
         "upazilaBn": "মীরসরাই",
         "adm3Type": "upazila",
-        "precision": "upazila",
-        "geocodeSource": "hdx-adm3-hq",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Hinguli Bridge, Mirsarai, Chattogram, Bangladesh -> Purba Hinguli Man Bi Bi Government Primary School",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 200,
+        "date": "1971-04",
+        "sources": [
+          "gyankosh-vol8",
+          "muktijuddho-kosh-vol2",
+          "regional-history-bd-vol3",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 7,
+        "dateDisplayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "April – December 1971",
+        "casualtiesDisplayBn": "শত শত মুক্তিযোদ্ধা ও সাধারণ মানুষ",
+        "casualtiesDisplayEn": "Hundreds of freedom fighters & civilians"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.53447,
-          22.89367
+          91.548131,
+          22.918985
         ]
       }
     },
@@ -2688,10 +2847,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-sitakunda-hill",
-        "name": "Sitakunda Hill",
-        "nameBn": "সীতাকুণ্ড পাহাড়",
-        "location": "Chandranath Hill area",
-        "locationBn": "চন্দ্রনাথ পাহাড় এলাকা",
+        "name": "Sitakunda Hill Killing Field",
+        "nameBn": "সীতাকুণ্ড পাহাড় বধ্যভূমি",
+        "location": "Sitakunda Hill (Chandranath Hill area), Sitakunda",
+        "locationBn": "সীতাকুণ্ড পাহাড় (চন্দ্রনাথ পাহাড় এলাকা), সীতাকুণ্ড",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2706,8 +2865,19 @@
         "geocodeSource": "wikipedia",
         "geocodeQuery": "Chandranath Hill / Sitakunda Eco Park trailhead, Sitakunda",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 2000,
+        "date": "1971",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "হাজার হাজার (মীরসরাই ও সীতাকুণ্ড মিলে স্থানীয়দের ধারণামতে ১৫–২৫ হাজার)",
+        "casualtiesDisplayEn": "Thousands (15,000–25,000 locally estimated across Mirsarai & Sitakunda combined)"
       },
       "geometry": {
         "type": "Point",
@@ -2723,8 +2893,8 @@
         "id": "chattogram-jhautola-killing-field",
         "name": "Jhautola Killing Field",
         "nameBn": "ঝাউতলা বধ্যভূমি",
-        "location": "Chattogram city",
-        "locationBn": "চট্টগ্রাম শহর",
+        "location": "Jhautola hilly area & septic tanks, Pahartali–Khulshi, Chattogram City",
+        "locationBn": "ঝাউতলা পাহাড়ি এলাকা ও সেপটিক ট্যাঙ্ক, চট্টগ্রাম মহানগর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2739,8 +2909,19 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "ঝাউতলা বধ্যভূমি, চট্টগ্রাম -> ঝাউতলা-পলিটেকনিক রোড",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "অসংখ্য বাঙালি (সেপটিক ট্যাঙ্ক ও পাহাড়ি ঝোপঝাড়ে বহু নরকঙ্কাল উদ্ধার)",
+        "casualtiesDisplayEn": "Countless Bengalis (many human skeletons found in septic tanks & hill bushes)"
       },
       "geometry": {
         "type": "Point",
@@ -2756,8 +2937,8 @@
         "id": "chattogram-nasirabad-killing-field",
         "name": "Nasirabad Killing Field",
         "nameBn": "নাছিরাবাদ বধ্যভূমি",
-        "location": "Nasirabad Housing Society",
-        "locationBn": "নাছিরাবাদ হাউজিং সোসাইটি",
+        "location": "Nasirabad hilly area, Chattogram City",
+        "locationBn": "নাসিরাবাদ পাহাড়ি এলাকা, চট্টগ্রাম মহানগর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2770,16 +2951,27 @@
         "adm3Type": "city_corporation",
         "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "Nasirabad, Chattogram, Bangladesh -> Bangladesh Police Welfare Trust Convention Centre, East Nasirabad, 2 No. Gate, Chattogram",
+        "geocodeQuery": "নাছিরাবাদ বধ্যভূমি, চট্টগ্রাম -> পূর্ব নাসিরাবাদ জামে মসজিদ",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "অসংখ্য বাঙালি (পাহাড়ি এলাকায় বহু নরকঙ্কালের অস্তিত্ব নথিবদ্ধ)",
+        "casualtiesDisplayEn": "Countless Bengalis (numerous human skeletons reported in hilly areas)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.824192,
-          22.365478
+          91.815322,
+          22.372639
         ]
       }
     },
@@ -2787,10 +2979,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-shibnath-hill",
-        "name": "Shibnath Hill",
-        "nameBn": "শিবনাথ পাহাড়",
-        "location": "Sitakunda",
-        "locationBn": "সীতাকুণ্ড",
+        "name": "Shibnath Hill Killing Field",
+        "nameBn": "শিবনাথ পাহাড় বধ্যভূমি",
+        "location": "Shibnath Hill area, Sitakunda",
+        "locationBn": "শিবনাথ পাহাড় এলাকা, সীতাকুণ্ড",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2804,8 +2996,19 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 2000,
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "কয়েক হাজার বাঙালি",
+        "casualtiesDisplayEn": "Several thousand Bengalis"
       },
       "geometry": {
         "type": "Point",
@@ -2821,8 +3024,8 @@
         "id": "chattogram-jorarganj-killing-field",
         "name": "Jorarganj Killing Field",
         "nameBn": "জোরারগঞ্জ বধ্যভূমি",
-        "location": "Mirsarai",
-        "locationBn": "মিরশরাই",
+        "location": "Jorarganj & Wireless area, Mirsarai",
+        "locationBn": "জোরারগঞ্জ ও ওয়্যারলেস এলাকা, মীরসরাই",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2833,17 +3036,28 @@
         "upazila": "Mirsarai",
         "upazilaBn": "মীরসরাই",
         "adm3Type": "upazila",
-        "precision": "upazila",
-        "geocodeSource": "hdx-adm3-hq",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Jorarganj & Wireless, Mirsarai, Chattogram, Bangladesh -> Baitus Subhan Jame Mosque, Wireless, North Talbaria, Mirsharai, Chittagong",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "হাজার হাজার (প্রতিদিন ৫০–১০০ জনকে হত্যা)",
+        "casualtiesDisplayEn": "Thousands (50–100 executed daily)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.53447,
-          22.89367
+          91.564332,
+          22.792152
         ]
       }
     },
@@ -2851,10 +3065,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-west-hinguli",
-        "name": "West Hinguli",
-        "nameBn": "পশ্চিম হিঙ্গুলী",
-        "location": "Mirsarai",
-        "locationBn": "মিরশরাই",
+        "name": "West Hinguli Killing Field",
+        "nameBn": "পশ্চিম হিঙ্গুলী বধ্যভূমি",
+        "location": "Dark jungle-surrounded pond in West Hinguli (near Feni River rail bridge), Mirsarai",
+        "locationBn": "পশ্চিম হিঙ্গুলী গ্রামের জঙ্গলঘেরা পুকুর (ফেনী নদীর রেলসেতু সংলগ্ন), মীরসরাই",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2865,18 +3079,31 @@
         "upazila": "Mirsarai",
         "upazilaBn": "মীরসরাই",
         "adm3Type": "upazila",
-        "precision": "exact",
+        "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "West Hinguli, Chattogram, Bangladesh -> Purba Hinguli Man Bi Bi Government Primary School",
+        "geocodeQuery": "পশ্চিম হিঙ্গুলী বধ্যভূমি, চট্টগ্রাম -> পশ্চিম হিঙ্গুলী সড়ক",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 83,
+        "date": "1971",
+        "sources": [
+          "regional-history-bd-vol3",
+          "biswas-2000",
+          "hasan-2001",
+          "muktijuddho-kosh-vol2",
+          "daily-bangla-1972-05-05"
+        ],
+        "hasDetails": true,
+        "citationCount": 6,
+        "dateDisplayBn": "১৯৭১ (৩ মে ১৯৭২-এ ৮৩টি নরকঙ্কাল উদ্ধার)",
+        "dateDisplayEn": "1971 (83 skeletons recovered on 3 May 1972)",
+        "casualtiesDisplayBn": "৮৩ জন (৮৩টি নরকঙ্কাল উদ্ধার)",
+        "casualtiesDisplayEn": "83 (83 human skeletons recovered)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.548131,
-          22.918985
+          91.532869,
+          22.9011
         ]
       }
     },
@@ -2884,43 +3111,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-dampara-killing-field",
-        "name": "Dampara Killing Field",
-        "nameBn": "দামপাড়া বধ্যভূমি",
-        "location": "Near Garibullah Shah Mazar",
-        "locationBn": "গরিবুল্লাহ শাহ মাজারের পাশে",
-        "adm1Pcode": "BGD.002",
-        "division": "Chattogram",
-        "divisionBn": "চট্টগ্রাম",
-        "adm2Pcode": "BGD.002.004",
-        "district": "Chattogram",
-        "districtBn": "চট্টগ্রাম",
-        "adm3Pcode": "BGD.002.004.016",
-        "upazila": "Chattogram City Corporation",
-        "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
-        "adm3Type": "city_corporation",
-        "precision": "exact",
-        "geocodeSource": "osm-photon",
-        "geocodeQuery": "Dampara, Chattogram, Bangladesh -> Dampara Masjid Pond, Dampara Road, Chattogram",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          91.822839,
-          22.35224
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "chattogram-panchlaish-killing-field",
-        "name": "Panchlaish Killing Field",
-        "nameBn": "পাঁচলাইশ বধ্যভূমি",
-        "location": "Near Dumping Depot",
-        "locationBn": "ডাম্পিং ডিপোর কাছে",
+        "name": "Dampara (Garibullah Shah Mazar) Killing Field & Mass Grave",
+        "nameBn": "দামপাড়া (গরীবউল্লাহ্ শাহ্ মাজার) বধ্যভূমি ও গণকবর",
+        "location": "Beside Garibullah Shah Mazar, Zakir Hossain Road (1 km north of Dampara Police Outpost), Chattogram City",
+        "locationBn": "গরীবউল্লাহ্ শাহ্ মাজার সংলগ্ন, জাকির হোসেন রোড (দামপাড়া পুলিশ ফাঁড়ির ১ কিমি উত্তরে), চট্টগ্রাম মহানগর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2933,16 +3127,75 @@
         "adm3Type": "city_corporation",
         "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "পাঁচলাইশ বধ্যভূমি, চট্টগ্রাম -> পাঁচলাইশ",
+        "geocodeQuery": "Dampara (Garibullah Shah Mazar) &, Chattogram, Bangladesh -> Unique Paribahan (Dampara Counter), Zakir Hossain Rd, Chattogram",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 40000,
+        "date": "1971-03-30",
+        "sources": [
+          "gyankosh-vol3",
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-bangla-1972-02-03"
+        ],
+        "hasDetails": true,
+        "citationCount": 7,
+        "dateDisplayBn": "৩০ মার্চ – ডিসেম্বরের প্রথম সপ্তাহ ১৯৭১",
+        "dateDisplayEn": "30 March – early December 1971",
+        "casualtiesDisplayBn": "প্রায় ৪০,০০০ বাঙালি",
+        "casualtiesDisplayEn": "~40,000 Bengalis"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.834356,
-          22.362535
+          91.821407,
+          22.356289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-panchlaish-killing-field",
+        "name": "Panchlaish Thana Dumping Depot Mass Grave",
+        "nameBn": "পাঁচলাইশ থানা ডাম্পিং ডিপো গণকবর",
+        "location": "Near Panchlaish Thana (present-day Sugandha Residential Area), Chattogram City",
+        "locationBn": "পাঁচলাইশ থানার সন্নিকটে (বর্তমান সুগন্ধা আবাসিক এলাকা), চট্টগ্রাম মহানগর",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.016",
+        "upazila": "Chattogram City Corporation",
+        "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Panchlaish, Chattogram, Bangladesh -> Monir Hotel & Jhal Bitan, Katalganj, Hathazari Road, Panchlaish, Chattogram",
+        "category": "killing_field",
+        "casualties": 500,
+        "date": "1971",
+        "sources": [
+          "gyankosh-vol5",
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-bangla-1972-02-07"
+        ],
+        "hasDetails": true,
+        "citationCount": 6,
+        "dateDisplayBn": "১৯৭১ (স্বাধীনতার পরপরই আবিষ্কৃত)",
+        "dateDisplayEn": "1971 (discovered immediately after liberation)",
+        "casualtiesDisplayBn": "৫০০+ জন (পাঁচ শতাধিক; শত শত নরকঙ্কাল উদ্ধার)",
+        "casualtiesDisplayEn": "500+ (hundreds of skeletons & skulls recovered)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.835239,
+          22.36316
         ]
       }
     },
@@ -2952,8 +3205,8 @@
         "id": "chattogram-kamantila-killing-field",
         "name": "Kamantila Killing Field",
         "nameBn": "কামানটিলা বধ্যভূমি",
-        "location": "Patenga Airport area",
-        "locationBn": "পতেঙ্গা বিমানবন্দর এলাকা",
+        "location": "Kamantila (northeast side of Patenga International Airport runway, near Shilpara), Patenga, Chattogram City",
+        "locationBn": "কামানটিলা (পতেঙ্গা আন্তর্জাতিক বিমানবন্দর রানওয়ের উত্তর-পূর্ব পাশে, শীলপাড়া সংলগ্ন), পতেঙ্গা, চট্টগ্রাম মহানগর",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2966,16 +3219,26 @@
         "adm3Type": "city_corporation",
         "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "Patenga Airport, Chattogram, Bangladesh -> Shah Amanat Engineering Workshop, Bijoy Nagar, Airport Road, Patenga, Chattogram",
+        "geocodeQuery": "Patenga, Chattogram, Bangladesh -> Success Foundation, Wasi Gali, Joutho Abashik Colony Road, North Patenga, Chattogram",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 38,
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (৫–৭ ডিসেম্বর ১৯৯৯ বিমানবন্দর সম্প্রসারণকালে পুনরাবিষ্কৃত)",
+        "dateDisplayEn": "1971 (rediscovered & excavated 5–7 December 1999)",
+        "casualtiesDisplayBn": "৩৮+ জন (শীল সম্প্রদায়ের ৩৮ জনসহ আশপাশের বহু নিরপরাধ বাঙালি)",
+        "casualtiesDisplayEn": "38+ (38 members of the Shil community plus additional victims buried here)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.825232,
-          22.249649
+          91.784021,
+          22.272682
         ]
       }
     },
@@ -2985,8 +3248,8 @@
         "id": "chattogram-borpukurpara-mass-grave",
         "name": "Borpukurpara Mass Grave",
         "nameBn": "বড়পুকুরপাড় গণকবর",
-        "location": "Banshkhali",
-        "locationBn": "বাঁশখালী",
+        "location": "Borpukur Ghat & Borpukurpara, Banigram, Banshkhali",
+        "locationBn": "বড়পুকুর ঘাট ও বড়পুকুরপাড়, বাণীগ্রাম, বাঁশখালী",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -2997,17 +3260,27 @@
         "upazila": "Banshkhali",
         "upazilaBn": "বাঁশখালী",
         "adm3Type": "upazila",
-        "precision": "upazila",
-        "geocodeSource": "hdx-adm3-hq",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Banigram, Banshkhali, Chattogram, Bangladesh -> Banigram Sadhanpur High School",
         "category": "mass_grave",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 18,
+        "date": "1971-05-19",
+        "sources": [
+          "regional-history-bd-vol3"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯ মে ১৯৭১",
+        "dateDisplayEn": "19 May 1971",
+        "casualtiesDisplayBn": "১৮ জন",
+        "casualtiesDisplayEn": "18"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          91.94783,
-          22.00849
+          91.920198,
+          22.124625
         ]
       }
     },
@@ -3047,10 +3320,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-shakpura-killing-field",
-        "name": "Shakpura Killing Field",
-        "nameBn": "শাকপুরা বধ্যভূমি",
-        "location": "Boalkhali",
-        "locationBn": "বোয়ালখালী",
+        "name": "Shakpura Village Killing Field & Mass Grave",
+        "nameBn": "শাকপুরা গ্রাম বধ্যভূমি ও গণকবর",
+        "location": "Shakpura village, Boalkhali",
+        "locationBn": "শাকপুরা গ্রাম, বোয়ালখালী",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -3063,10 +3336,22 @@
         "adm3Type": "upazila",
         "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "Shakpura, Boalkhali, Chattogram, Bangladesh -> Shakpura Chowmohani Bus Stop",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "geocodeQuery": "Shakpura Village &, Boalkhali, Chattogram, Bangladesh -> Shakpura Chowmohani Bus Stop",
+        "category": "massacre",
+        "casualties": 150,
+        "date": "1971-04-20",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "muktijuddho-kosh-vol4"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "২০ এপ্রিল ১৯৭১",
+        "dateDisplayEn": "20 April 1971",
+        "casualtiesDisplayBn": "১৫০ জন",
+        "casualtiesDisplayEn": "150"
       },
       "geometry": {
         "type": "Point",
@@ -3080,10 +3365,10 @@
       "type": "Feature",
       "properties": {
         "id": "chattogram-unoshottoor-para",
-        "name": "Unoshottoor Para",
-        "nameBn": "ঊনসত্তর পাড়া",
-        "location": "Raozan",
-        "locationBn": "রাউজান",
+        "name": "Unoshottoor Para Killing Field & Mass Grave",
+        "nameBn": "ঊনসত্তর পাড়া বধ্যভূমি ও গণকবর",
+        "location": "Satish Mahajan's pond bank, Unoshottoor Para, Pahartali Union, Raozan",
+        "locationBn": "সতীশ মহাজনের পুকুরপাড়, ঊনসত্তর পাড়া, পাহাড়তলী ইউনিয়ন, রাউজান",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -3096,9 +3381,19 @@
         "adm3Type": "upazila",
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "massacre",
+        "casualties": 70,
+        "date": "1971-04-13",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৩ এপ্রিল ১৯৭১",
+        "dateDisplayEn": "13 April 1971",
+        "casualtiesDisplayBn": "৭০+ জন",
+        "casualtiesDisplayEn": "70+"
       },
       "geometry": {
         "type": "Point",
@@ -3136,10 +3431,11 @@
           "muktijuddho-kosh-vol2",
           "biswas-2000",
           "hasan-2001",
-          "daily-purbodesh-1972-02-13"
+          "daily-purbodesh-1972-02-13",
+          "gyankosh-vol6"
         ],
         "hasDetails": true,
-        "citationCount": 6,
+        "citationCount": 7,
         "dateDisplayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (১০ এপ্রিল সান্ধ্য আইন ও গণহত্যা শুরু)",
         "dateDisplayEn": "April – December 1971 (curfew & massacres from 10 April)",
         "casualtiesDisplayBn": "প্রায় ৫,০০০ (চাঁদপুর শহর ও বড়স্টেশন বধ্যভূমিতে)",
@@ -3363,8 +3659,8 @@
         "id": "chapainababganj-shamshanghat-killing-field",
         "name": "Shamshanghat Killing Field",
         "nameBn": "শ্মশানঘাট বধ্যভূমি",
-        "location": "Banks of Mahananda River",
-        "locationBn": "মহানন্দা নদীর তীরে",
+        "location": "NW edge of Chapainawabganj town, banks of Mahananda River, Chapainawabganj Sadar",
+        "locationBn": "চাঁপাইনবাবগঞ্জ শহরের উত্তর-পশ্চিম প্রান্তে মহানন্দা নদীর তীরে, চাঁপাইনবাবগঞ্জ সদর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3375,17 +3671,30 @@
         "upazila": "Chapainawabganj Sadar",
         "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
         "adm3Type": "upazila",
-        "precision": "upazila",
-        "geocodeSource": "hdx-adm3-centroid",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Mahananda River, Chapainawabganj, Chapainababganj, Bangladesh -> Baroghoria Field,Mahananda Bridge, Mohananda Bridge, Moharajpur",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 200,
+        "date": "1971-04-19",
+        "sources": [
+          "gyankosh-vol10",
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "১৯ এপ্রিল – আগস্ট ১৯৭১ (১৬–১৮ জুন ও ৪–৫ আগস্টের গণহত্যাসহ)",
+        "dateDisplayEn": "19 April – August 1971 (incl. 16–18 June & 4–5 August massacres)",
+        "casualtiesDisplayBn": "শত শত (নির্দিষ্ট তিন ঘটনায় ৭৫+ সহ)",
+        "casualtiesDisplayEn": "Hundreds (incl. 75+ in dated executions)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          88.24639,
-          24.51496
+          88.253697,
+          24.6017
         ]
       }
     },
@@ -3393,10 +3702,10 @@
       "type": "Feature",
       "properties": {
         "id": "chapainababganj-rehaichar-killing-field",
-        "name": "Rehaichar Killing Field",
-        "nameBn": "রেহাইচর বধ্যভূমি",
-        "location": "Near the town",
-        "locationBn": "শহরের কাছে",
+        "name": "Rehaichar Killing Field & Mass Grave",
+        "nameBn": "রেহাইচর বধ্যভূমি ও গণকবর",
+        "location": "Rehaichar, banks of Mahananda River (1 km from Shamshanghat), Chapainawabganj Sadar",
+        "locationBn": "রেহাইচর, মহানন্দা নদীর তীর (শ্মশানঘাট থেকে ১ কিমি দূরে), চাঁপাইনবাবগঞ্জ সদর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3407,18 +3716,24 @@
         "upazila": "Chapainawabganj Sadar",
         "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
         "adm3Type": "upazila",
-        "precision": "exact",
+        "precision": "locality",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "রেহাইচর বধ্যভূমি, চাঁপাইনবাবগঞ্জ -> রেহাইচর ঈদগাহ ময়দান",
+        "geocodeQuery": "Rehaichar &, Chapainawabganj, Chapainababganj, Bangladesh -> Rehaichar Mosque রেহাইচর মসজিদ",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "sources": [
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "casualtiesDisplayBn": "অসংখ্য সাধারণ মানুষ ও মুক্তিযোদ্ধা",
+        "casualtiesDisplayEn": "Countless civilians & freedom fighters"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          88.257961,
-          24.597308
+          88.257575,
+          24.596512
         ]
       }
     },
@@ -3428,8 +3743,8 @@
         "id": "chapainababganj-barogharia-mass-grave",
         "name": "Barogharia Mass Grave",
         "nameBn": "বারোঘরিয়া গণকবর",
-        "location": "Sadar Thana",
-        "locationBn": "সদর থানা",
+        "location": "In front of Zamindar Kachari Bari (near Barogharia UP), Barogharia, Chapainawabganj Sadar",
+        "locationBn": "বারোঘরিয়া ইউনিয়ন পরিষদ সংলগ্ন জমিদার কাচারী বাড়ির সামনে, চাঁপাইনবাবগঞ্জ সদর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3440,12 +3755,22 @@
         "upazila": "Chapainawabganj Sadar",
         "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
         "adm3Type": "upazila",
-        "precision": "exact",
+        "precision": "locality",
         "geocodeSource": "osm-photon",
         "geocodeQuery": "বারোঘরিয়া গণকবর, চাঁপাইনবাবগঞ্জ -> বারোঘরিয়া দৃষ্টিনন্দন পার্ক",
         "category": "mass_grave",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971-04-19",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯ এপ্রিল ১৯৭১ থেকে (মুক্তিযুদ্ধ চলাকালে)",
+        "dateDisplayEn": "From 19 April 1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "অগণিত মানুষ (প্রায় এক বিঘা আয়তনের গণকবরে)",
+        "casualtiesDisplayEn": "Countless victims (in ~1-bigha mass grave)"
       },
       "geometry": {
         "type": "Point",
@@ -3459,42 +3784,10 @@
       "type": "Feature",
       "properties": {
         "id": "chapainababganj-rohanpur-ab-school",
-        "name": "Rohanpur AB School",
-        "nameBn": "রহনপুর এবি স্কুল",
-        "location": "Gomastapur",
-        "locationBn": "গোমস্তাপুর",
-        "adm1Pcode": "BGD.006",
-        "division": "Rajshahi",
-        "divisionBn": "রাজশাহী",
-        "adm2Pcode": "BGD.006.005",
-        "district": "Chapainababganj",
-        "districtBn": "চাঁপাইনবাবগঞ্জ",
-        "adm3Pcode": "BGD.006.005.002",
-        "upazila": "Gomastapur",
-        "upazilaBn": "গোমস্তাপুর",
-        "adm3Type": "upazila",
-        "precision": "upazila",
-        "geocodeSource": "hdx-adm3-hq",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          88.3242,
-          24.81965
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "chapainababganj-rohanpur-stationpara",
-        "name": "Rohanpur Stationpara",
-        "nameBn": "রহনপুর স্টেশনপাড়া",
-        "location": "Gomastapur",
-        "locationBn": "গোমস্তাপুর",
+        "name": "Rohanpur A.B. High School Killing Field & Mass Grave",
+        "nameBn": "রহনপুর এবি উচ্চ বিদ্যালয় বধ্যভূমি ও গণকবর",
+        "location": "Rohanpur A.B. High School grounds & Punarbhaba riverbank behind the school, Gomastapur",
+        "locationBn": "রহনপুর এবি উচ্চ বিদ্যালয় প্রাঙ্গণ ও পেছনে পুনর্ভবা নদীর তীর, গোমস্তাপুর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3507,10 +3800,62 @@
         "adm3Type": "upazila",
         "precision": "exact",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "রহনপুর স্টেশনপাড়া, গোমস্তাপুর, চাঁপাইনবাবগঞ্জ -> রহনপুর রেলওয়ে ষ্টেশন",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "geocodeQuery": "Rohanpur A.B. High School &, Gomastapur, Chapainababganj, Bangladesh -> Enayetpur High School, Rohanpur",
+        "category": "torture_and_killing_site",
+        "casualties": 250,
+        "sources": [
+          "gyankosh-vol9",
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "casualtiesDisplayBn": "২৫০+ জন (একদিনেই ২৫০ জন, ১৩৩ জনের নাম জানা)",
+        "casualtiesDisplayEn": "250+ (250 killed in a single day; 133 identified)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.399338,
+          24.844729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-rohanpur-stationpara",
+        "name": "Rohanpur Railway Stationpara Killing Field & Mass Grave",
+        "nameBn": "রহনপুর রেলস্টেশনপাড়া বধ্যভূমি ও গণকবর",
+        "location": "Adjacent to Rohanpur Railway Station on the banks of Punarbhaba River, Gomastapur",
+        "locationBn": "পুনর্ভবা নদীর তীরে রহনপুর রেলস্টেশন সংলগ্ন এলাকা, গোমস্তাপুর",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.002",
+        "upazila": "Gomastapur",
+        "upazilaBn": "গোমস্তাপুর",
+        "adm3Type": "upazila",
+        "precision": "exact",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Rohanpur Railway Station / Stationpara, Gomastapur, Chapainababganj",
+        "category": "torture_and_killing_site",
+        "casualties": 200,
+        "date": "1971-04",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "এপ্রিল ১৯৭১ থেকে (মুক্তিযুদ্ধ চলাকালে)",
+        "dateDisplayEn": "From April 1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "শত শত (জেলার অন্যতম বৃহৎ বধ্যভূমি)",
+        "casualtiesDisplayEn": "Hundreds (described as the district's largest killing field)"
       },
       "geometry": {
         "type": "Point",
@@ -3524,10 +3869,10 @@
       "type": "Feature",
       "properties": {
         "id": "chapainababganj-tikarampur",
-        "name": "Tikarampur",
-        "nameBn": "টিকারামপুর",
-        "location": "Gomastapur",
-        "locationBn": "গোমস্তাপুর",
+        "name": "Tikarampur Village Killing Field",
+        "nameBn": "টিকরামপুর গ্রাম বধ্যভূমি",
+        "location": "Tikarampur village, Parbatipur Union, Gomastapur",
+        "locationBn": "টিকরামপুর গ্রাম, পার্বতীপুর ইউনিয়ন, গোমস্তাপুর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3538,17 +3883,23 @@
         "upazila": "Gomastapur",
         "upazilaBn": "গোমস্তাপুর",
         "adm3Type": "upazila",
-        "precision": "upazila",
-        "geocodeSource": "hdx-adm3-hq",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Parbatipur Union, Gomastapur, Chapainababganj, Bangladesh -> Parbotipur Union Council পার্বতীপুর ইউনিয়ন পরিষদ",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "casualtiesDisplayBn": "অজ্ঞাতসংখ্যক গ্রামবাসী",
+        "casualtiesDisplayEn": "Unknown number of villagers"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          88.3242,
-          24.81965
+          88.452317,
+          24.876084
         ]
       }
     },
@@ -3558,8 +3909,8 @@
         "id": "chapainababganj-jinarpur-mass-grave",
         "name": "Jinarpur Mass Grave",
         "nameBn": "জিনারপুর গণকবর",
-        "location": "Gomastapur",
-        "locationBn": "গোমস্তাপুর",
+        "location": "Jinarpur village, Gomastapur",
+        "locationBn": "জিনারপুর গ্রাম, গোমস্তাপুর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3573,8 +3924,13 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "mass_grave",
-        "hasDetails": false,
-        "citationCount": 0
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "casualtiesDisplayBn": "অজ্ঞাতসংখ্যক ওঁরাও সম্প্রদায়ের মানুষ",
+        "casualtiesDisplayEn": "Unknown number of indigenous Oraon villagers"
       },
       "geometry": {
         "type": "Point",
@@ -3590,8 +3946,8 @@
         "id": "chapainababganj-enayetpur-mass-grave",
         "name": "Enayetpur Mass Grave",
         "nameBn": "এনায়েতপুর গণকবর",
-        "location": "Gomastapur",
-        "locationBn": "গোমস্তাপুর",
+        "location": "Enayetpur village, Gomastapur",
+        "locationBn": "এনায়েতপুর গ্রাম, গোমস্তাপুর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3606,8 +3962,13 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "এনায়েতপুর গণকবর, চাঁপাইনবাবগঞ্জ -> এনায়েতপুর",
         "category": "mass_grave",
-        "hasDetails": false,
-        "citationCount": 0
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "casualtiesDisplayBn": "অজ্ঞাতসংখ্যক গ্রামবাসী",
+        "casualtiesDisplayEn": "Unknown number of villagers"
       },
       "geometry": {
         "type": "Point",
@@ -3623,8 +3984,8 @@
         "id": "chapainababganj-boalia-mass-grave",
         "name": "Boalia Mass Grave",
         "nameBn": "বোয়ালিয়া গণকবর",
-        "location": "Gomastapur",
-        "locationBn": "গোমস্তাপুর",
+        "location": "Boalia Union (Boalia, Gouripur, Darbarpur, Ghatnagar & adjacent villages), Gomastapur",
+        "locationBn": "বোয়ালিয়া ইউনিয়ন (বোয়ালিয়া, গৌরীপুর, দরবারপুর, ঘাটনগর ও পার্শ্ববর্তী গ্রামসমূহ), গোমস্তাপুর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3639,8 +4000,18 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "Boalia, Gomastapur, Chapainababganj, Bangladesh -> Chowdala-Boalia RD",
         "category": "mass_grave",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 152,
+        "date": "1971-09-19",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯ সেপ্টেম্বর ১৯৭১",
+        "dateDisplayEn": "19 September 1971",
+        "casualtiesDisplayBn": "১৫২ জন নর-নারী",
+        "casualtiesDisplayEn": "152 men & women"
       },
       "geometry": {
         "type": "Point",
@@ -3656,8 +4027,8 @@
         "id": "chapainababganj-kasimpur-killing-field",
         "name": "Kasimpur Killing Field",
         "nameBn": "কাসিমপুর বধ্যভূমি",
-        "location": "Shibganj",
-        "locationBn": "শিবগঞ্জ",
+        "location": "Kasimpur, Shibganj",
+        "locationBn": "কাশিমপুর, শিবগঞ্জ",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3671,8 +4042,14 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "sources": [
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "casualtiesDisplayBn": "অসংখ্য নিরস্ত্র মানুষ",
+        "casualtiesDisplayEn": "Countless civilians"
       },
       "geometry": {
         "type": "Point",
@@ -3688,8 +4065,8 @@
         "id": "chapainababganj-sonamasjid-mass-grave",
         "name": "Sonamasjid Mass Grave",
         "nameBn": "সোনামসজিদ গণকবর",
-        "location": "Shibganj",
-        "locationBn": "শিবগঞ্জ",
+        "location": "Between Chhoto Sona Masjid and Dakhil Darwaza border, Gaur, Shibganj",
+        "locationBn": "গৌড়ের ছোট সোনা মসজিদ ও দাখিল দরওয়াজা সীমান্তের মধ্যবর্তী স্থান, শিবগঞ্জ",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -3704,8 +4081,13 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "সোনামসজিদ গণকবর, চাঁপাইনবাবগঞ্জ -> সোনামসজিদ",
         "category": "mass_grave",
-        "hasDetails": false,
-        "citationCount": 0
+        "sources": [
+          "biswas-2000"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "casualtiesDisplayBn": "অসংখ্য মানুষ",
+        "casualtiesDisplayEn": "Countless victims"
       },
       "geometry": {
         "type": "Point",
@@ -3719,10 +4101,10 @@
       "type": "Feature",
       "properties": {
         "id": "chuadanga-alamdanga-killing-field",
-        "name": "Alamdanga Killing Field",
-        "nameBn": "আলমডাঙ্গা বধ্যভূমি",
-        "location": "Under Lal Bridge",
-        "locationBn": "লালব্রিজের নিচে",
+        "name": "Alamdanga Lal Bridge Killing Field",
+        "nameBn": "আলমডাঙ্গা লালব্রিজ বধ্যভূমি",
+        "location": "Beside Lal Bridge, 0.5 km from Alamdanga Railway Station, Alamdanga",
+        "locationBn": "লালব্রিজ সংলগ্ন (আলমডাঙ্গা রেলওয়ে স্টেশন থেকে আধা কিলোমিটার দূরে), আলমডাঙ্গা",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -3735,9 +4117,18 @@
         "adm3Type": "upazila",
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "torture_and_killing_site",
+        "casualties": 2000,
+        "date": "1971-06",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "জুন – ৭ ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "June – 7 December 1971",
+        "casualtiesDisplayBn": "প্রায় ২,০০০ জন",
+        "casualtiesDisplayEn": "~2,000"
       },
       "geometry": {
         "type": "Point",
@@ -3751,10 +4142,10 @@
       "type": "Feature",
       "properties": {
         "id": "chuadanga-wapda-guard-quarter",
-        "name": "WAPDA Guard Quarter",
-        "nameBn": "ওয়াপদা গার্ড কোয়ার্টার",
-        "location": "Alamdanga",
-        "locationBn": "আলমডাঙ্গা",
+        "name": "Alamdanga WAPDA Guard Quarter & Bungalow Torture Camp",
+        "nameBn": "আলমডাঙ্গা ওয়াপদা গার্ড কোয়ার্টার বধ্যভূমি",
+        "location": "WAPDA Guard Quarter & Division Bungalow near Lal Bridge, Alamdanga",
+        "locationBn": "ওয়াপদা গার্ড কোয়ার্টার ও ডিভিশন বাংলো (লালব্রিজ সংলগ্ন), আলমডাঙ্গা",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -3767,9 +4158,19 @@
         "adm3Type": "upazila",
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "torture_and_killing_site",
+        "casualties": 1000,
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "সহস্রাধিক নারী-পুরুষ",
+        "casualtiesDisplayEn": "1,000+ men and women"
       },
       "geometry": {
         "type": "Point",
@@ -3783,43 +4184,10 @@
       "type": "Feature",
       "properties": {
         "id": "chuadanga-chuadanga-sadar-hospital",
-        "name": "Chuadanga Sadar Hospital",
-        "nameBn": "চুয়াডাঙ্গা সদর হাসপাতাল",
-        "location": "Behind the hospital",
-        "locationBn": "হাসপাতালের পেছনে",
-        "adm1Pcode": "BGD.004",
-        "division": "Khulna",
-        "divisionBn": "খুলনা",
-        "adm2Pcode": "BGD.004.002",
-        "district": "Chuadanga",
-        "districtBn": "চুয়াডাঙ্গা",
-        "adm3Pcode": "BGD.004.002.002",
-        "upazila": "Chuadanga Sadar",
-        "upazilaBn": "চুয়াডাঙ্গা সদর",
-        "adm3Type": "upazila",
-        "precision": "locality",
-        "geocodeSource": "osm-photon",
-        "geocodeQuery": "Chuadanga Sadar Hospital, Chuadanga, Bangladesh -> Chuadanga Sadar Hospital",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          88.847362,
-          23.635151
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "chuadanga-south-hospital-para",
-        "name": "South Hospital Para",
-        "nameBn": "দক্ষিণ হাসপাতাল পাড়া",
-        "location": "Sadar",
-        "locationBn": "সদর",
+        "name": "Chuadanga Sadar (Adhunik) Hospital Killing Field & Torture Cell",
+        "nameBn": "চুয়াডাঙ্গা সদর (আধুনিক) হাসপাতাল বধ্যভূমি ও গণকবর",
+        "location": "Behind and beside Chuadanga Sadar (Adhunik) Hospital, Chuadanga Sadar",
+        "locationBn": "চুয়াডাঙ্গা সদর (আধুনিক) হাসপাতালের পেছনে ও পাশে, চুয়াডাঙ্গা সদর",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -3832,9 +4200,18 @@
         "adm3Type": "upazila",
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "torture_and_killing_site",
+        "date": "1971-04-15",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৫ এপ্রিল – ৭ ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "15 April – 7 December 1971",
+        "casualtiesDisplayBn": "শত শত থেকে হাজার হাজার মানুষ (সূত্রভেদে)",
+        "casualtiesDisplayEn": "Hundreds to thousands (varies by source)"
       },
       "geometry": {
         "type": "Point",
@@ -3847,11 +4224,52 @@
     {
       "type": "Feature",
       "properties": {
+        "id": "chuadanga-south-hospital-para",
+        "name": "South Hospital Para Mass Grave",
+        "nameBn": "দক্ষিণ হাসপাতাল পাড়া বধ্যভূমি ও গণকবর",
+        "location": "South Hospital Para, south of Chuadanga Sadar Hospital, Chuadanga Sadar",
+        "locationBn": "দক্ষিণ হাসপাতাল পাড়া (চুয়াডাঙ্গা সদর হাসপাতালের দক্ষিণ দিকে), চুয়াডাঙ্গা সদর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.002",
+        "upazila": "Chuadanga Sadar",
+        "upazilaBn": "চুয়াডাঙ্গা সদর",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "south of Chuadanga Sadar Hospital, Chuadanga, Bangladesh -> Chuadanga Sadar Hospital",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "বহু নিরস্ত্র বাঙালি (একাধিক গণকবর)",
+        "casualtiesDisplayEn": "Numerous civilians (multiple mass graves)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.847362,
+          23.635151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "id": "chuadanga-thana-council-para",
-        "name": "Thana Council Para",
-        "nameBn": "থানা কাউন্সিল পাড়া",
-        "location": "Sadar",
-        "locationBn": "সদর",
+        "name": "Thana Council Para Killing Field & Mass Grave",
+        "nameBn": "থানা কাউন্সিল পাড়া বধ্যভূমি ও গণকবর",
+        "location": "Southeast of Thana Council, beside the canal near the railway line, Chuadanga Sadar",
+        "locationBn": "থানা কাউন্সিল পাড়া (থানা কাউন্সিলের দক্ষিণ-পূর্বদিকে রেললাইনের কাছে খালের পাশে), চুয়াডাঙ্গা সদর",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -3865,8 +4283,17 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 100,
+        "date": "1971",
+        "sources": [
+          "ahmed-chuadanga-muktijuddher-itihas"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "শতাধিক",
+        "casualtiesDisplayEn": "100+"
       },
       "geometry": {
         "type": "Point",
@@ -3880,10 +4307,10 @@
       "type": "Feature",
       "properties": {
         "id": "chuadanga-natudah-killing-field",
-        "name": "Natudah Killing Field",
-        "nameBn": "নাটুদহ বধ্যভূমি",
-        "location": "Damurhuda",
-        "locationBn": "দামুড়হুদা",
+        "name": "Natudah High School (Hazar Duari) Torture Camp & Mass Grave",
+        "nameBn": "নাটুদহ মাধ্যমিক বিদ্যালয় (হাজার দুয়ারী স্কুল) নির্যাতন কেন্দ্র ও গণকবর",
+        "location": "Behind Natudah High School (Hazar Duari School), Natudah Union, Damurhuda",
+        "locationBn": "নাটুদহ মাধ্যমিক বিদ্যালয় (হাজার দুয়ারী স্কুল) ও বিদ্যালয়ের পেছনে, নাটুদহ, দামুড়হুদা",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -3896,9 +4323,19 @@
         "adm3Type": "upazila",
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "torture_and_killing_site",
+        "casualties": 200,
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "দুই শতাধিক",
+        "casualtiesDisplayEn": "200+"
       },
       "geometry": {
         "type": "Point",
@@ -3914,8 +4351,8 @@
         "id": "chuadanga-dashmile-killing-field",
         "name": "Dashmile Killing Field",
         "nameBn": "দশমাইল বধ্যভূমি",
-        "location": "Chuadanga-Jhenaidah road",
-        "locationBn": "চুয়াডাঙ্গা-ঝিনাইদহ সড়ক",
+        "location": "Dashmile, Chuadanga–Jhenaidah Highway, Chuadanga Sadar",
+        "locationBn": "দশমাইল, চুয়াডাঙ্গা–ঝিনাইদহ সড়ক, চুয়াডাঙ্গা সদর",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -3930,8 +4367,17 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "Dashmile, Chuadanga, Bangladesh -> ঝিনাইদাহ-চুয়াডাঙ্গা সড়ক",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971-04-15",
+        "sources": [
+          "hasan-2001",
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৫–১৬ এপ্রিল ১৯৭১",
+        "dateDisplayEn": "15–16 April 1971",
+        "casualtiesDisplayBn": "অসংখ্য বাঙালি (সড়কজুড়ে ২০০+ নিহত)",
+        "casualtiesDisplayEn": "Numerous civilians (200+ along the corridor)"
       },
       "geometry": {
         "type": "Point",
@@ -14424,6 +14870,1828 @@
         "coordinates": [
           90.95034,
           23.22903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-epr-camp-killing-field",
+        "name": "EPR Camp (6th Wing HQ) Killing Field & Mass Grave",
+        "nameBn": "ইপিআর ক্যাম্প বধ্যভূমি ও গণকবর",
+        "location": "Khalghat (former 6th Wing EPR HQ / current BGB Battalion HQ), banks of Mahananda River, Chapainawabganj Sadar",
+        "locationBn": "খালঘাট (তৎকালীন ইপিআর ৬ নং উইং সদর / বর্তমান বিজিবি ব্যাটালিয়ন সদর), মহানন্দা নদীর তীর, চাঁপাইনবাবগঞ্জ সদর",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.004",
+        "upazila": "Chapainawabganj Sadar",
+        "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Mahananda River, Chapainawabganj, Chapainababganj, Bangladesh -> Baroghoria Field,Mahananda Bridge, Mohananda Bridge, Moharajpur",
+        "category": "torture_and_killing_site",
+        "date": "1971-04-21",
+        "sources": [
+          "gyankosh-vol1",
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "২১ এপ্রিল – ডিসেম্বর ১৯৭১ (প্রায় ৮ মাসজুড়ে)",
+        "dateDisplayEn": "21 April – December 1971 (~8 months)",
+        "casualtiesDisplayBn": "বহু ইপিআর সদস্য ও অসংখ্য নিরীহ মানুষ",
+        "casualtiesDisplayEn": "EPR personnel & countless civilians"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.253697,
+          24.6017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-kt-chattar-killing-field",
+        "name": "KT Chattar (Punjab Police Barracks & PWD Dakbangla) Killing Field",
+        "nameBn": "কেটিচত্বর বধ্যভূমি",
+        "location": "KT Chattar, Punjab Police Barracks & nearby PWD Dakbangla, Chapainawabganj town, Chapainawabganj Sadar",
+        "locationBn": "কেটিচত্বর, পাঞ্জাব পুলিশের ব্যারাক ও নিকটবর্তী গণপূর্ত ডাকবাংলো, চাঁপাইনবাবগঞ্জ শহর, চাঁপাইনবাবগঞ্জ সদর",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.004",
+        "upazila": "Chapainawabganj Sadar",
+        "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "torture_and_killing_site",
+        "date": "1971-04-19",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯ এপ্রিল ১৯৭১ থেকে (মুক্তিযুদ্ধ চলাকালে)",
+        "dateDisplayEn": "From 19 April 1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "অসংখ্য স্বাধীনতাকামী মানুষ, নারী ও যুবক",
+        "casualtiesDisplayEn": "Countless pro-liberation civilians, women & youths"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.24639,
+          24.51496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-poragram-dashrashia-mass-grave",
+        "name": "Poragram (Poragaon), Dashrashia & Terorashia Mass Graves",
+        "nameBn": "পোড়াগ্রাম (পোড়াগাঁ), দশরশিয়া ও তেররশিয়া গণকবর",
+        "location": "Poragram (Poragaon), Dashrashia & Terorashia villages, Islampur Union, Chapainawabganj Sadar",
+        "locationBn": "পোড়াগ্রাম (পোড়াগাঁ), দশরশিয়া ও তেররশিয়া গ্রাম, ইসলামপুর ইউনিয়ন, চাঁপাইনবাবগঞ্জ সদর",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.004",
+        "upazila": "Chapainawabganj Sadar",
+        "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "mass_grave",
+        "casualties": 200,
+        "date": "1971-11",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "মধ্য নভেম্বর ১৯৭১",
+        "dateDisplayEn": "Mid-November 1971",
+        "casualtiesDisplayBn": "প্রায় ২০০ থেকে দুই শতাধিক মানুষ",
+        "casualtiesDisplayEn": "~200–200+ villagers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.24639,
+          24.51496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-gomastapur-thana-mass-grave",
+        "name": "Gomastapur Thana & Smriti Mandir (Hindupara) Mass Grave",
+        "nameBn": "গোমস্তাপুর থানা সংলগ্ন ও স্মৃতি মন্দির গণকবর",
+        "location": "Canal bank & Hindupara adjacent to Gomastapur Thana, Gomastapur",
+        "locationBn": "গোমস্তাপুর থানা সংলগ্ন খালের পাড় ও হিন্দুপাড়া, গোমস্তাপুর",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.002",
+        "upazila": "Gomastapur",
+        "upazilaBn": "গোমস্তাপুর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "mass_grave",
+        "casualties": 25,
+        "date": "1971-04-23",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "২৩ এপ্রিল ১৯৭১",
+        "dateDisplayEn": "23 April 1971",
+        "casualtiesDisplayBn": "২৫–৩৫+ জন (২৩ এপ্রিল ৩৫ জনসহ আরও বহু)",
+        "casualtiesDisplayEn": "25–35+ (incl. 35 on 23 April)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3242,
+          24.81965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-shahpur-garh-mass-grave",
+        "name": "Shahpur Garh Mass Grave",
+        "nameBn": "শাহপুর গড়ের গণকবর",
+        "location": "Shahpur Garh, Bholahat",
+        "locationBn": "শাহপুর গড়, ভোলাহাট",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.001",
+        "upazila": "Bholahat",
+        "upazilaBn": "ভোলাহাট",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "mass_grave",
+        "casualties": 14,
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "casualtiesDisplayBn": "১৪ জন মুক্তিযোদ্ধা",
+        "casualtiesDisplayEn": "14 freedom fighters"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.21856,
+          24.94345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-baliadighi-mass-grave",
+        "name": "Baliadighi Mass Grave",
+        "nameBn": "বালিয়াদিঘি গণকবর",
+        "location": "Western bank of Baliadighi, near Sonamasjid Land Port, Shibganj",
+        "locationBn": "বালিয়াদিঘির পশ্চিম পাড়, সোনামসজিদ স্থলবন্দরের অদূরে, শিবগঞ্জ",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.005",
+        "upazila": "Shibganj",
+        "upazilaBn": "শিবগঞ্জ",
+        "adm3Type": "upazila",
+        "precision": "exact",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Baliadighi Mass Grave, Chapainababganj, Bangladesh -> Baliadighi Mass Graveyeard",
+        "category": "mass_grave",
+        "casualties": 12,
+        "sources": [
+          "gyankosh-vol7",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "casualtiesDisplayBn": "১২+ জন (স্মৃতিফলকে ১২ শহীদ মুক্তিযোদ্ধার নাম)",
+        "casualtiesDisplayEn": "12+ (12 martyred freedom fighters named on plaque)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.141284,
+          24.83801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-pakistani-bagan-mass-grave",
+        "name": "Pakistani Bagan Mass Grave",
+        "nameBn": "পাকিস্তানি বাগান গণকবর",
+        "location": "Pakistani Bagan near Shibganj Mohila College, banks of Pagla River, Shibganj",
+        "locationBn": "শিবগঞ্জ মহিলা কলেজের কাছে পাগলা নদীর তীরে পাকিস্তানি বাগান, শিবগঞ্জ",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.005",
+        "upazila": "Shibganj",
+        "upazilaBn": "শিবগঞ্জ",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Pagla River, Shibganj, Chapainababganj, Bangladesh -> পাগলা নদী",
+        "category": "mass_grave",
+        "date": "1971-07",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "জুলাই–আগস্ট ১৯৭১",
+        "dateDisplayEn": "July–August 1971",
+        "casualtiesDisplayBn": "অসংখ্য সাধারণ মানুষ ও মুক্তিযোদ্ধা",
+        "casualtiesDisplayEn": "Countless civilians & freedom fighters"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.115319,
+          24.780784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-dorshia-killing-field",
+        "name": "Dorshia (Dobshia) Village Killing Field",
+        "nameBn": "দোরশিয়া (দোবশিয়া) গ্রাম বধ্যভূমি",
+        "location": "Dorshia village, Chhatrajitpur Union, Shibganj",
+        "locationBn": "দোরশিয়া গ্রাম, ছত্রাজিতপুর ইউনিয়ন, শিবগঞ্জ",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.005",
+        "upazila": "Shibganj",
+        "upazilaBn": "শিবগঞ্জ",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "casualties": 38,
+        "date": "1971-10-10",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১০ অক্টোবর ১৯৭১",
+        "dateDisplayEn": "10 October 1971",
+        "casualtiesDisplayBn": "৩৮+ জন (১০ অক্টোবর ৩৮ জনসহ আরও বহু)",
+        "casualtiesDisplayEn": "38+ (incl. 38 on 10 October)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.1583,
+          24.68139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chapainababganj-kalupur-killing-field",
+        "name": "Kalupur Killing Field",
+        "nameBn": "কালুপুর বধ্যভূমি",
+        "location": "Kalupur, Shibganj",
+        "locationBn": "কালুপুর, শিবগঞ্জ",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.005",
+        "district": "Chapainababganj",
+        "districtBn": "চাঁপাইনবাবগঞ্জ",
+        "adm3Pcode": "BGD.006.005.005",
+        "upazila": "Shibganj",
+        "upazilaBn": "শিবগঞ্জ",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "কালুপুর বধ্যভূমি, চাঁপাইনবাবগঞ্জ -> কালুপুর মধ্যপাড়া আহলে হাদিস জামে মসজিদ.",
+        "category": "killing_field",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "casualtiesDisplayBn": "অসংখ্য মানুষ",
+        "casualtiesDisplayEn": "Countless civilians"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.149823,
+          24.687402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-shankha-river-char-killing-field",
+        "name": "Shankha River Char Killing Field",
+        "nameBn": "শঙ্খনদীর চর বধ্যভূমি",
+        "location": "Shankha River char south of Dohazari Bridge, Dohazari, Chandanaish",
+        "locationBn": "দোহাজারী ব্রিজের দক্ষিণাংশের পূর্ব ও পশ্চিম দিকের শঙ্খনদীর চর, দোহাজারী, চন্দনাইশ",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.004",
+        "upazila": "Chandanaish",
+        "upazilaBn": "চন্দনাইশ",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Dohazari, Chandanaish, Chattogram, Bangladesh -> Dohazari 31 Beded Hospital",
+        "category": "killing_field",
+        "casualties": 500,
+        "date": "1971-04-22",
+        "sources": [
+          "gyankosh-vol9"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "২২ এপ্রিল – ডিসেম্বরের দ্বিতীয় সপ্তাহ ১৯৭১",
+        "dateDisplayEn": "22 April – mid-December 1971",
+        "casualtiesDisplayBn": "পাঁচ শতাধিক",
+        "casualtiesDisplayEn": "500+"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.062125,
+          22.163917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-dohazari-bridge-killing-field",
+        "name": "Dohazari Bridge (Shankha River) Killing Field",
+        "nameBn": "দোহাজারী ব্রিজ (শঙ্খ সেতু) বধ্যভূমি",
+        "location": "Dohazari Bridge over Shankha River on Chattogram–Cox's Bazar (Arakan) Road, Dohazari, Chandanaish",
+        "locationBn": "দোহাজারী ব্রিজ, শঙ্খ নদী (চট্টগ্রাম–কক্সবাজার আরাকান সড়ক), দোহাজারী, চন্দনাইশ",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.004",
+        "upazila": "Chandanaish",
+        "upazilaBn": "চন্দনাইশ",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Dohazari, Chandanaish, Chattogram, Bangladesh -> Dohazari 31 Beded Hospital",
+        "category": "killing_field",
+        "casualties": 100,
+        "date": "1971-04-22",
+        "sources": [
+          "gyankosh-vol9",
+          "gyankosh-vol4"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "২২ এপ্রিল – ডিসেম্বরের প্রথম সপ্তাহ ১৯৭১",
+        "dateDisplayEn": "22 April – early December 1971",
+        "casualtiesDisplayBn": "শতাধিক",
+        "casualtiesDisplayEn": "100+"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.062125,
+          22.163917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-rangunia-college-dighi-killing-field",
+        "name": "Rangunia College Dighir Par Killing Field & Mass Grave",
+        "nameBn": "রাঙ্গুনিয়া কলেজ দিঘির পাড় বধ্যভূমি ও গণকবর",
+        "location": "Rangunia College campus & adjacent pond bank, Rangunia",
+        "locationBn": "রাঙ্গুনিয়া কলেজ প্রাঙ্গণ ও কলেজের দিঘির পাড়, রাঙ্গুনিয়া",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.011",
+        "upazila": "Rangunia",
+        "upazilaBn": "রাঙ্গুনিয়া",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "torture_and_killing_site",
+        "date": "1971-04-14",
+        "sources": [
+          "gyankosh-vol9"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৪ এপ্রিল – ডিসেম্বর ১৯৭১ (১৫ এপ্রিল ও ১৪ জুন ব্যাপক গণহত্যা)",
+        "dateDisplayEn": "14 April – December 1971 (major raids on 15 April & 14 June)",
+        "casualtiesDisplayBn": "বহু নিরস্ত্র নারী-পুরুষ (স্বাধীনতার পর অগণিত হাড়গোড় ও মাথার খুলি উদ্ধার)",
+        "casualtiesDisplayEn": "Numerous civilians & women (countless skulls and bones discovered after liberation)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.05624,
+          22.46934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-roisyar-mar-ghat-killing-field",
+        "name": "Roisyar Mar Ghat Killing Field",
+        "nameBn": "রইস্যার মা-র ঘাট বধ্যভূমি",
+        "location": "Roisyar Mar Ghat on Raikhali Khal near Gomdandi (Upazila Sadar), Boalkhali",
+        "locationBn": "রইস্যার মা-র ঘাট, রাইখালী খাল, গোমদণ্ডী (উপজেলা সদর সংলগ্ন), বোয়ালখালী",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.003",
+        "upazila": "Boalkhali",
+        "upazilaBn": "বোয়ালখালী",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "gyankosh-vol9"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "বহু সাধারণ মানুষ (প্রতিদিন ২০–৩০ জন হত্যা; স্বাধীনতার পর অগণিত খুলি ও হাড়গোড় উদ্ধার)",
+        "casualtiesDisplayEn": "Numerous civilians (20–30 reportedly killed daily; countless skulls and bones found after liberation)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.9095,
+          22.37174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-banshkhali-degree-college-mass-grave",
+        "name": "Banshkhali Degree College Mass Grave",
+        "nameBn": "বাঁশখালী ডিগ্রি কলেজ গণকবর",
+        "location": "Hillside adjacent to Banshkhali Degree College, Banshkhali",
+        "locationBn": "বাঁশখালী ডিগ্রি কলেজ সংলগ্ন পাহাড়, বাঁশখালী",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.002",
+        "upazila": "Banshkhali",
+        "upazilaBn": "বাঁশখালী",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "mass_grave",
+        "casualties": 15,
+        "date": "1971-10",
+        "sources": [
+          "gyankosh-vol6",
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "অক্টোবর ১৯৭১ (অক্টোবরের মাঝামাঝি)",
+        "dateDisplayEn": "Mid-October 1971",
+        "casualtiesDisplayBn": "৩০–৩৫ জন অপহৃত ও নিহত (১৫ জন এই গণকবরে সমাহিত ও চিহ্নিত)",
+        "casualtiesDisplayEn": "30–35 abducted & shot (15 identified martyrs buried in this mass grave)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.94783,
+          22.00849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-patiya-pti-killing-field",
+        "name": "Patiya PTI Killing Field & Mass Grave",
+        "nameBn": "পটিয়া পিটিআই বধ্যভূমি ও গণকবর",
+        "location": "Patiya Primary Teachers Training Institute (PTI) compound, Patiya",
+        "locationBn": "পটিয়া প্রাইমারি টিচার্স ট্রেনিং ইনস্টিটিউট (পিটিআই) প্রাঙ্গণ, পটিয়া",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.010",
+        "upazila": "Patiya",
+        "upazilaBn": "পটিয়া",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "torture_and_killing_site",
+        "casualties": 15,
+        "date": "1971-08-22",
+        "sources": [
+          "gyankosh-vol5"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (২২ আগস্ট ১৫ জনকে হত্যা)",
+        "dateDisplayEn": "April – December 1971 (mass execution of 15 on 22 August)",
+        "casualtiesDisplayBn": "বহু নিরস্ত্র বাঙালি (২২ আগস্ট ১৫ জনকে পিটিআই প্রাঙ্গণে হত্যা)",
+        "casualtiesDisplayEn": "Numerous civilians (15 executed on PTI grounds on 22 August among many killed secretly)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.97765,
+          22.29906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-patiya-college-killing-field",
+        "name": "Patiya College Killing Field",
+        "nameBn": "পটিয়া কলেজ বধ্যভূমি",
+        "location": "Science Building (southeast of main building), Patiya College, Patiya",
+        "locationBn": "পটিয়া কলেজের মূল ভবনের দক্ষিণ-পূর্বে বিজ্ঞান ভবন, পটিয়া",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.010",
+        "upazila": "Patiya",
+        "upazilaBn": "পটিয়া",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "পটিয়া কলেজ বধ্যভূমি, চট্টগ্রাম -> Patiya Government College Jame Mosque পটিয়া সরকারি কলেজ জামে মসজিদ",
+        "category": "torture_and_killing_site",
+        "casualties": 4,
+        "date": "1971-09",
+        "sources": [
+          "gyankosh-vol5"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১ (সেপ্টেম্বরের শেষ সপ্তাহে অন্তত ৪ জন বন্দিকে হত্যা)",
+        "dateDisplayEn": "1971 (at least 4 detainees executed in late September)",
+        "casualtiesDisplayBn": "বহু নিরস্ত্র বাঙালি (সেপ্টেম্বরের শেষ সপ্তাহে ৪ জন বন্দিসহ)",
+        "casualtiesDisplayEn": "Many civilians (including 4 detainees shot in late September)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.981668,
+          22.293388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-dohazari-cnb-office",
+        "name": "Dohazari C&B Office Killing Field",
+        "nameBn": "দোহাজারী সিএন্ডবি অফিস বধ্যভূমি",
+        "location": "Dohazari C&B (PWD) Office compound, Dohazari, Chandanaish",
+        "locationBn": "দোহাজারী সিএন্ডবি অফিস প্রাঙ্গণ, দোহাজারী, চন্দনাইশ",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.004",
+        "upazila": "Chandanaish",
+        "upazilaBn": "চন্দনাইশ",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Dohazari C&B Office compound, Chandanaish, Chattogram, Bangladesh -> Dohazari 31 Beded Hospital",
+        "category": "torture_and_killing_site",
+        "casualties": 300,
+        "date": "1971-04-22",
+        "sources": [
+          "gyankosh-vol4"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "২২ এপ্রিল – ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "22 April – December 1971",
+        "casualtiesDisplayBn": "৩০০+ জন (তিন শতাধিক)",
+        "casualtiesDisplayEn": "300+ (over three hundred)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.062125,
+          22.163917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-tulatali-mass-grave",
+        "name": "Tulatali Killing Field & Mass Grave",
+        "nameBn": "তুলাতলী বধ্যভূমি ও গণকবর",
+        "location": "Tulatali (just south of C&B Office godown), Dohazari Union, Chandanaish",
+        "locationBn": "তুলাতলী (সিএন্ডবি অফিসের গোডাউনের দক্ষিণে), দোহাজারী ইউনিয়ন, চন্দনাইশ",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.004",
+        "upazila": "Chandanaish",
+        "upazilaBn": "চন্দনাইশ",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Dohazari Union, Chandanaish, Chattogram, Bangladesh -> Dohazari 31 Beded Hospital",
+        "category": "mass_grave",
+        "casualties": 100,
+        "date": "1971-04",
+        "sources": [
+          "gyankosh-vol4"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "April – December 1971",
+        "casualtiesDisplayBn": "১০০+ জন (শতাধিক; প্রত্যক্ষদর্শী ২৬ জনকে নিজ চোখে দেখেন)",
+        "casualtiesDisplayEn": "100+ (over a hundred; eyewitness Ali Akbar personally saw 26 killed)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.062125,
+          22.163917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-marine-academy-killing-field",
+        "name": "Chattogram Marine Academy & Bandar Village Killing Field",
+        "nameBn": "চট্টগ্রাম মেরিন একাডেমি বধ্যভূমি",
+        "location": "Bangladesh Marine Academy & adjacent Bandar village, foot of Deang Hill, Karnaphuli estuary, Anwara",
+        "locationBn": "চট্টগ্রাম মেরিন একাডেমি ও সংলগ্ন বন্দর গ্রাম, দেয়াঙ পাহাড়ের পাদদেশ, কর্ণফুলী মোহনা, আনোয়ারা",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.001",
+        "upazila": "Anwara",
+        "upazilaBn": "আনোয়ারা",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "casualties": 212,
+        "date": "1971-05-20",
+        "sources": [
+          "gyankosh-vol3"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "২০ মে ১৯৭১ (বন্দর গ্রামে ২১২ জন নিহত) ও মুক্তিযুদ্ধকালব্যাপী",
+        "dateDisplayEn": "20 May 1971 (212 killed in Bandar village) & throughout 1971",
+        "casualtiesDisplayBn": "২১২+ জন (২০ মে বন্দর গ্রামে ২১২ জনসহ ঘাটে অগণিত মানুষ)",
+        "casualtiesDisplayEn": "212+ (212 killed in Bandar village on 20 May, plus countless at the ghat)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.90222,
+          22.22515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-apollo-pharmacy-mass-grave",
+        "name": "Behind Apollo Pharmacy Killing Field & Mass Grave",
+        "nameBn": "এ্যাপোলো ঔষধের দোকানের পেছনের বধ্যভূমি ও গণকবর",
+        "location": "Behind Apollo Pharmacy, opposite Chittagong Medical College, Panchlaish, Chattogram City",
+        "locationBn": "চট্টগ্রাম মেডিকেল কলেজের সামনে এ্যাপোলো ঔষধের দোকানের পেছনে, পাঁচলাইশ, চট্টগ্রাম মহানগর",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.016",
+        "upazila": "Chattogram City Corporation",
+        "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "opposite Chittagong Medical College, Chattogram, Bangladesh -> Chittagong Medical College",
+        "category": "mass_grave",
+        "casualties": 35,
+        "date": "1971-04",
+        "sources": [
+          "gyankosh-vol1"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "এপ্রিল ১৯৭১",
+        "dateDisplayEn": "April 1971",
+        "casualtiesDisplayBn": "৩৫+ জন (এপ্রিল মাসে ৩৫ জনকে হত্যা ও দাফন)",
+        "casualtiesDisplayEn": "35+ (35 executed and buried in April 1971)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.831285,
+          22.359352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-sholashahar-cda-market-killing-field",
+        "name": "Sholashahar CDA Market Killing Field",
+        "nameBn": "ষোলশহর সিডিএ মার্কেটের পাশের বধ্যভূমি",
+        "location": "Beside CDA Market, Sholashahar, Chattogram City",
+        "locationBn": "ষোলশহর সিডিএ মার্কেটের পাশে, চট্টগ্রাম মহানগর",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.016",
+        "upazila": "Chattogram City Corporation",
+        "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "killing_field",
+        "casualties": 200,
+        "date": "1971-12",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১ (অনেকেই ডিসেম্বরের প্রথম দিকে নিহত)",
+        "dateDisplayEn": "1971 (many believed killed in early December)",
+        "casualtiesDisplayBn": "শত শত (শত শত নরকঙ্কাল ও মাথার খুলি উদ্ধার)",
+        "casualtiesDisplayEn": "Hundreds (hundreds of skeletons and skulls discovered)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.82552,
+          22.36248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-bhattacharya-bari-killing-field",
+        "name": "Bhattacharya Bari Killing Field",
+        "nameBn": "ভট্টাচার্য বাড়ি বধ্যভূমি",
+        "location": "Pond bank in front of Bhattacharya Bari (zamindar house), Chhanhara & Alamdar Para, Patiya",
+        "locationBn": "ভট্টাচার্য বাড়ির (জমিদার বাড়ি) সামনের পুকুরপাড়, ছনহরা ও আলমদার পাড়া, পটিয়া",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.010",
+        "upazila": "Patiya",
+        "upazilaBn": "পটিয়া",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "casualties": 8,
+        "date": "1971-05",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "৩ জ্যৈষ্ঠ ১৩৭৮ বঙ্গাব্দ (মে ১৯৭১)",
+        "dateDisplayEn": "3 Joishtho 1378 BS (mid-May 1971)",
+        "casualtiesDisplayBn": "৮ জন",
+        "casualtiesDisplayEn": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.97765,
+          22.29906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-banigram-hill-killing-field",
+        "name": "Banigram Hill Killing Field & Mass Grave",
+        "nameBn": "বাণীগ্রাম পাহাড় বধ্যভূমি ও গণকবর",
+        "location": "Banigram Hill, Banshkhali",
+        "locationBn": "বাণীগ্রাম পাহাড়, বাঁশখালী",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.002",
+        "upazila": "Banshkhali",
+        "upazilaBn": "বাঁশখালী",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Banigram Hill &, Banshkhali, Chattogram, Bangladesh -> Banigram Sadhanpur High School",
+        "category": "killing_field",
+        "casualties": 18,
+        "date": "1971-12",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "December 1971",
+        "casualtiesDisplayBn": "১৮–২২ জন (বিমানবাহিনীর সার্জেন্ট মহিউর আলমসহ)",
+        "casualtiesDisplayEn": "18–22 (plus Air Force Sgt. Mohiur Alam buried here)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.920198,
+          22.124625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-pomra-mass-grave",
+        "name": "Pomra Mass Grave",
+        "nameBn": "পোমরা গণকবর",
+        "location": "Behind Pomra Forest Beat (victims abducted from Madhuram Talukdar Para, north of Shantir Hat), Pomra Union, Rangunia",
+        "locationBn": "পোমরা বনবিটের পেছনে (শান্তির হাটের উত্তরে মধুরাম তালুকদার পাড়া সংলগ্ন), পোমরা ইউনিয়ন, রাঙ্গুনিয়া",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.011",
+        "upazila": "Rangunia",
+        "upazilaBn": "রাঙ্গুনিয়া",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "পোমরা গণকবর, চট্টগ্রাম -> Pomara High School পোমরা উচ্চ বিদ্যালয়",
+        "category": "mass_grave",
+        "casualties": 13,
+        "date": "1971-09-14",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৪ সেপ্টেম্বর ১৯৭১",
+        "dateDisplayEn": "14 September 1971",
+        "casualtiesDisplayBn": "১৩ জন (জীবন্ত মাটিচাপা)",
+        "casualtiesDisplayEn": "13 (buried alive)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.018989,
+          22.453964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-dampara-police-lines-mass-grave",
+        "name": "Dampara Police Lines Mass Grave",
+        "nameBn": "দামপাড়া পুলিশ লাইন গণকবর",
+        "location": "Dampara Police Lines, Dampara, Chattogram City",
+        "locationBn": "দামপাড়া পুলিশ লাইন, দামপাড়া, চট্টগ্রাম মহানগর",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.016",
+        "upazila": "Chattogram City Corporation",
+        "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Dampara, Chattogram, Bangladesh -> Dampara Masjid Pond, Dampara Road, Chattogram",
+        "category": "mass_grave",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "অসংখ্য বন্দি ও শহীদ পুলিশ সদস্য (চট্টগ্রাম জেলায় ৭৩ পুলিশ সদস্য শহীদ ও ২৪ জন নিখোঁজ)",
+        "casualtiesDisplayEn": "Numerous captives & police martyrs (73 police martyred & 24 missing across Chattogram district)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.822839,
+          22.35224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-cantonment-killing-field",
+        "name": "Chattogram Cantonment Mass Graves & Killing Fields",
+        "nameBn": "চট্টগ্রাম সেনানিবাস বধ্যভূমি ও গণকবর",
+        "location": "East Bengal Regimental Centre (EBRC) & Chattogram Cantonment compound, Bayezid, Chattogram City",
+        "locationBn": "ইস্ট বেঙ্গল রেজিমেন্টাল সেন্টার (ইবিআরসি) ও চট্টগ্রাম সেনানিবাস অভ্যন্তর, বায়েজিদ, চট্টগ্রাম মহানগর",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.016",
+        "upazila": "Chattogram City Corporation",
+        "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Bayezid, Chattogram, Bangladesh -> Maa-Marium Foundation Office, Bayezid Link Rd, Chattogram",
+        "category": "killing_field",
+        "date": "1971-03-25",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13",
+          "daily-bangla-1972-05-14"
+        ],
+        "hasDetails": true,
+        "citationCount": 6,
+        "dateDisplayBn": "২৫ মার্চ ১৯৭১ ও মুক্তিযুদ্ধকালব্যাপী",
+        "dateDisplayEn": "25 March 1971 & throughout the Liberation War",
+        "casualtiesDisplayBn": "প্রায় ২,৫০০ নিরস্ত্র বাঙালি সৈনিকের অধিকাংশ ও আশপাশের অসংখ্য মানুষ (মোট সংখ্যা অজ্ঞাত)",
+        "casualtiesDisplayEn": "Majority of ~2,500 unarmed Bengali EBRC recruits plus countless civilians (exact total unknown)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.807416,
+          22.386137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-chhuti-khan-dighi-mass-grave",
+        "name": "Chhuti Khan Dighi Mass Grave",
+        "nameBn": "ছুটি খাঁ দিঘি গণকবর",
+        "location": "Bank of Chhuti Khan Dighi, Mirsarai",
+        "locationBn": "ছুটি খাঁ দিঘির পাড়, মীরসরাই",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.009",
+        "upazila": "Mirsarai",
+        "upazilaBn": "মীরসরাই",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "mass_grave",
+        "date": "1971",
+        "sources": [
+          "regional-history-bd-vol3",
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১ (এপ্রিল পরবর্তী মুক্তিযুদ্ধকালে)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "বহু নিরীহ মানুষ (নির্দিষ্ট সংখ্যা অজ্ঞাত)",
+        "casualtiesDisplayEn": "Numerous civilians (exact toll unknown)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.53447,
+          22.89367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chattogram-port-colony-killing-field",
+        "name": "Port Colony Killing Field",
+        "nameBn": "পোর্ট কলোনি বধ্যভূমি",
+        "location": "Port Colony area, Bandar, Chattogram City",
+        "locationBn": "পোর্ট কলোনি এলাকা, বন্দর, চট্টগ্রাম মহানগর",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.004",
+        "district": "Chattogram",
+        "districtBn": "চট্টগ্রাম",
+        "adm3Pcode": "BGD.002.004.016",
+        "upazila": "Chattogram City Corporation",
+        "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Port Colony, Chattogram, Bangladesh -> Bangladesh Railway Training Academy, Port Colony, Bandar., Port Colony Rd, Chattogram",
+        "category": "killing_field",
+        "casualties": 150,
+        "date": "1971",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-02-13"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "প্রায় ১৫০ জন বাঙালি নর-নারী",
+        "casualtiesDisplayEn": "~150 Bengali men & women"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.786683,
+          22.321701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-hatboalia-bridge-killing-field",
+        "name": "Hatboalia Bridge Massacre Site",
+        "nameBn": "হাটবোয়ালিয়া ব্রিজ গণহত্যা ও বধ্যভূমি",
+        "location": "Near Hatboalia Bridge, Hatboalia, Alamdanga",
+        "locationBn": "হাটবোয়ালিয়া ব্রিজ সংলগ্ন, হাটবোয়ালিয়া, আলমডাঙ্গা",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.001",
+        "upazila": "Alamdanga",
+        "upazilaBn": "আলমডাঙ্গা",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Hatboalia Bridge, Alamdanga, Chuadanga, Bangladesh -> বামুন্দি-হাটবোয়ালিয়া-আলমডাঙ্গা সড়ক",
+        "category": "massacre",
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "কয়েকজন নিরস্ত্র বাঙালি",
+        "casualtiesDisplayEn": "Several civilians"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.943043,
+          23.767986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-shantipara-babla-bagan-killing-field",
+        "name": "Shantipara Babla Bagan (Bodu Mia's Mango Orchard) Killing Field",
+        "nameBn": "শান্তিপাড়ার বাবলা বাগান (বদু মিয়ার আম বাগান) বধ্যভূমি",
+        "location": "Shantipara (behind Bodu Mia's orchard, Palashpara, southwest of Sadar Hospital), Chuadanga Sadar",
+        "locationBn": "শান্তিপাড়া (পলাশপাড়ার বদু মিয়ার বাগানের পেছনে, সদর হাসপাতালের দক্ষিণ-পশ্চিম দিকে), চুয়াডাঙ্গা সদর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.002",
+        "upazila": "Chuadanga Sadar",
+        "upazilaBn": "চুয়াডাঙ্গা সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "killing_field",
+        "casualties": 100,
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "April – December 1971",
+        "casualtiesDisplayBn": "শতাধিক",
+        "casualtiesDisplayEn": "100+"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.88462,
+          23.57441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-railway-station-south-signal-mass-grave",
+        "name": "Chuadanga Railway Station South Signal Mass Grave",
+        "nameBn": "চুয়াডাঙ্গা রেল স্টেশনের দক্ষিণের সিগন্যালের পার্শ্ববর্তী গণকবর",
+        "location": "Beside the south signal of Chuadanga Railway Station, Chuadanga Sadar",
+        "locationBn": "চুয়াডাঙ্গা রেল স্টেশনের দক্ষিণ দিকের সিগন্যালের পাশে, চুয়াডাঙ্গা সদর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.002",
+        "upazila": "Chuadanga Sadar",
+        "upazilaBn": "চুয়াডাঙ্গা সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "mass_grave",
+        "date": "1971-12",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "ডিসেম্বর ১৯৭১ (প্রথম সপ্তাহে আবিষ্কৃত)",
+        "dateDisplayEn": "December 1971 (discovered in first week)",
+        "casualtiesDisplayBn": "বেশ কিছু লাশ (২ জন শনাক্ত)",
+        "casualtiesDisplayEn": "Several bodies (2 identified)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.88462,
+          23.57441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-upazila-parishad-killing-field",
+        "name": "Chuadanga Sadar Upazila Parishad Mass Grave",
+        "nameBn": "চুয়াডাঙ্গা সদর উপজেলা পরিষদ বধ্যভূমি ও গণকবর",
+        "location": "Inside Chuadanga Sadar Upazila Parishad grounds, Chuadanga Sadar",
+        "locationBn": "চুয়াডাঙ্গা সদর উপজেলা পরিষদের ভেতরের মাঠ, চুয়াডাঙ্গা সদর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.002",
+        "upazila": "Chuadanga Sadar",
+        "upazilaBn": "চুয়াডাঙ্গা সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "mass_grave",
+        "casualties": 3,
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অনেক নিরস্ত্র বাঙালি (৩ জন চিহ্নিত)",
+        "casualtiesDisplayEn": "Numerous civilians (3 identified)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.88462,
+          23.57441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-mathabhanga-river-mass-grave",
+        "name": "Mathabhanga Riverbank Mass Graves",
+        "nameBn": "মাথাভাঙা নদী গণকবর",
+        "location": "Banks of the Mathabhanga River, Chuadanga town, Chuadanga Sadar",
+        "locationBn": "মাথাভাঙা নদীর তীর ও আশেপাশের এলাকা, চুয়াডাঙ্গা শহর, চুয়াডাঙ্গা সদর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.002",
+        "upazila": "Chuadanga Sadar",
+        "upazilaBn": "চুয়াডাঙ্গা সদর",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "মাথাভাঙা নদী, চুয়াডাঙ্গা সদর, চুয়াডাঙ্গা -> মাথাভাঙ্গা সেতু",
+        "category": "mass_grave",
+        "date": "1971",
+        "sources": [
+          "hasan-2001",
+          "muktijuddho-kosh-vol3"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অসংখ্য মৃতদেহ (একাধিক গণকবর)",
+        "casualtiesDisplayEn": "Countless bodies (multiple mass graves)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.84411,
+          23.646476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-sarojganj-massacre",
+        "name": "Sarojganj Bazar Massacre Site",
+        "nameBn": "সরোজগঞ্জ বাজার গণহত্যা",
+        "location": "Sarojganj Bazar, Chuadanga–Jhenaidah Highway, Chuadanga Sadar",
+        "locationBn": "সরোজগঞ্জ বাজার, চুয়াডাঙ্গা–ঝিনাইদহ সড়ক, চুয়াডাঙ্গা সদর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.002",
+        "upazila": "Chuadanga Sadar",
+        "upazilaBn": "চুয়াডাঙ্গা সদর",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Chuadanga–Jhenaidah Highway, Chuadanga, Bangladesh -> ঝিনাইদাহ-চুয়াডাঙ্গা সড়ক",
+        "category": "massacre",
+        "casualties": 60,
+        "date": "1971-04-15",
+        "sources": [
+          "songramernotebook",
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৫–১৬ এপ্রিল ১৯৭১ (২ বৈশাখ ১৩৭৮)",
+        "dateDisplayEn": "15–16 April 1971 (2 Baishakh 1378)",
+        "casualtiesDisplayBn": "৬০–৭০ জন (সরোজগঞ্জ হাটে)",
+        "casualtiesDisplayEn": "60–70 (at Sarojganj Bazar)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.858191,
+          23.641583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-jagannathpur-atkobor",
+        "name": "Jagannathpur Atkobor (Eight Martyrs' Mass Grave)",
+        "nameBn": "জগন্নাথপুর আট কবর (আট শহীদের গণকবর)",
+        "location": "Jagannathpur village (near Bagoan border), Damurhuda",
+        "locationBn": "জগন্নাথপুর গ্রাম (বাগোয়ান সীমান্ত সংলগ্ন), দামুড়হুদা",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.003",
+        "upazila": "Damurhuda",
+        "upazilaBn": "দামুড়হুদা",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "mass_grave",
+        "casualties": 8,
+        "date": "1971-08-05",
+        "sources": [
+          "gyankosh-vol4",
+          "muktijuddho-kosh-vol2",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "৫ আগস্ট ১৯৭১",
+        "dateDisplayEn": "5 August 1971",
+        "casualtiesDisplayBn": "৮ জন (শহীদ মুক্তিযোদ্ধা)",
+        "casualtiesDisplayEn": "8 (martyred freedom fighters)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.80023,
+          23.53107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-uthali-akandabaria-killing-field",
+        "name": "Uthali–Akandabaria & Rail Yard Brick Kiln Killing Field",
+        "nameBn": "উথলী-আকন্দবাড়িয়া ও রেল ইয়ার্ড ইটভাটা বধ্যভূমি",
+        "location": "Uthali–Akandabaria (Guchchhagram) & brick kiln beside Uthali Rail Yard, Jibannagar",
+        "locationBn": "উথলী-আকন্দবাড়িয়া (গুচ্ছগ্রাম) ও উথলী রেল ইয়ার্ড সংলগ্ন ইটভাটা, জীবননগর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.004",
+        "upazila": "Jibannagar",
+        "upazilaBn": "জীবননগর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "সর্বাধিকসংখ্যক অজ্ঞাত শহীদ (এলাকাভিত্তিক)",
+        "casualtiesDisplayEn": "Large number of unidentified victims"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.8213,
+          23.42241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-jibannagar-kalabagan-killing-field",
+        "name": "Jibannagar Kalabagan & Daulatganj Killing Field",
+        "nameBn": "জীবননগর কলাবাগান ও দৌলৎগঞ্জ বধ্যভূমি",
+        "location": "Beside Officers' Club (south of Jibannagar Fish Hatchery) & adjacent Daulatganj, Jibannagar",
+        "locationBn": "অফিসার্স ক্লাব সংলগ্ন কলাবাগান (মৎস্য হ্যাচারির দক্ষিণে) ও দৌলৎগঞ্জ, জীবননগর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.004",
+        "upazila": "Jibannagar",
+        "upazilaBn": "জীবননগর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "casualties": 14,
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "১৪–১৬ জন (কলাবাগানে ৮–১০ ও দৌলৎগঞ্জে ৬)",
+        "casualtiesDisplayEn": "14–16 (8–10 at Kalabagan & 6 at Daulatganj)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.8213,
+          23.42241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-jibannagar-stadium-mor-killing-field",
+        "name": "Jibannagar Stadium Mor (Jhautala) Mass Grave",
+        "nameBn": "জীবননগর স্টেডিয়াম মোড় (ঝাউতলা) বধ্যভূমি ও গণকবর",
+        "location": "Near Jhautala, beside Jibannagar Stadium Mor, Jibannagar",
+        "locationBn": "ঝাউতলা সংলগ্ন, জীবননগর স্টেডিয়াম মোড়ের পাশে, জীবননগর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.004",
+        "upazila": "Jibannagar",
+        "upazilaBn": "জীবননগর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "mass_grave",
+        "casualties": 30,
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "৩০–৩৫ জন",
+        "casualtiesDisplayEn": "30–35"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.8213,
+          23.42241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "chuadanga-jibannagar-thana-killing-field",
+        "name": "Jibannagar Police Station (Thana) Torture Cell & Killing Field",
+        "nameBn": "জীবননগর থানার পেছনের টর্চার সেল ও বধ্যভূমি",
+        "location": "Behind Jibannagar Police Station (Thana) building, Jibannagar",
+        "locationBn": "জীবননগর থানা ভবনের পেছনে, জীবননগর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.002",
+        "district": "Chuadanga",
+        "districtBn": "চুয়াডাঙ্গা",
+        "adm3Pcode": "BGD.004.002.004",
+        "upazila": "Jibannagar",
+        "upazilaBn": "জীবননগর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "torture_and_killing_site",
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "বহু নিরীহ ও মুক্তিকামী মানুষ",
+        "casualtiesDisplayEn": "Numerous civilians"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.8213,
+          23.42241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "coxs-bazar-scout-bhaban-killing-field",
+        "name": "Bangladesh Scout Bhaban Killing Field & Mass Grave",
+        "nameBn": "বাংলাদেশ স্কাউট ভবন বধ্যভূমি ও গণকবর",
+        "location": "AKM Mozammel Haque Road near Cox's Bazar Airport (former 1971 EPR HQ, now Muktijoddha Complex), Cox's Bazar Sadar",
+        "locationBn": "এ কে এম মোজাম্মেল হক সড়ক, কক্সবাজার বিমানবন্দরের নিকটবর্তী (১৯৭১-এর ইপিআর সদর দপ্তর, বর্তমানে মুক্তিযোদ্ধা কমপ্লেক্স), কক্সবাজার সদর",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.006",
+        "district": "Cox's Bazar",
+        "districtBn": "কক্সবাজার",
+        "adm3Pcode": "BGD.002.006.002",
+        "upazila": "Coxs Bazar Sadar",
+        "upazilaBn": "কক্সবাজার সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "torture_and_killing_site",
+        "date": "1971",
+        "sources": [
+          "gyankosh-vol6"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "বহু মুক্তিযোদ্ধা ও প্রগতিশীল মানুষ",
+        "casualtiesDisplayEn": "Multiple freedom fighters & progressive civilians"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.01249,
+          21.45564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "coxs-bazar-dakshin-baharchhara-radar-station",
+        "name": "Dakshin Baharchhara Radar Station Killing Field",
+        "nameBn": "দক্ষিণ বাহারছড়া রাডার স্টেশন সংলগ্ন বধ্যভূমি",
+        "location": "Foot of Dakshin Baharchhara Radar Station, Cox's Bazar Sadar",
+        "locationBn": "দক্ষিণ বাহারছড়া রাডার স্টেশনের পাদদেশ, কক্সবাজার সদর",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.006",
+        "district": "Cox's Bazar",
+        "districtBn": "কক্সবাজার",
+        "adm3Pcode": "BGD.002.006.002",
+        "upazila": "Coxs Bazar Sadar",
+        "upazilaBn": "কক্সবাজার সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "killing_field",
+        "casualties": 50,
+        "date": "1971-05-06",
+        "sources": [
+          "gyankosh-vol4"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "৬ মে – ৬ ডিসেম্বর ১৯৭১-এর পূর্ব পর্যন্ত",
+        "dateDisplayEn": "6 May – before 6 December 1971",
+        "casualtiesDisplayBn": "অর্ধশতাধিক মানুষ (পরিচয় অজ্ঞাত)",
+        "casualtiesDisplayEn": "Over 50 (unidentified)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.01249,
+          21.45564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "coxs-bazar-uttar-nuniachhara-mosque-mass-grave",
+        "name": "Uttar Nuniachhara Mosque Mass Grave",
+        "nameBn": "উত্তর নুনিয়ারছড়া মসজিদ গণকবর",
+        "location": "Mosque cemetery adjacent to Baharchhara killing field & CCDB office area, Uttar Nuniachhara (near Bankkhali estuary), Cox's Bazar Sadar",
+        "locationBn": "উত্তর নুনিয়ারছড়া মসজিদের কবরস্থান ও বর্তমান সিসিডিবি কার্যালয় সংলগ্ন এলাকা (বাঁকখালী নদীর মোহনা), কক্সবাজার সদর",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.006",
+        "district": "Cox's Bazar",
+        "districtBn": "কক্সবাজার",
+        "adm3Pcode": "BGD.002.006.002",
+        "upazila": "Coxs Bazar Sadar",
+        "upazilaBn": "কক্সবাজার সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "mass_grave",
+        "casualties": 9,
+        "date": "1971-05-05",
+        "sources": [
+          "gyankosh-vol1"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "৫ মে ১৯৭১ ও তৎপরবর্তী",
+        "dateDisplayEn": "5 May 1971 and aftermath",
+        "casualtiesDisplayBn": "অসংখ্য (ইপিআর সদস্য ও ছাত্রনেতাসহ অন্তত ৯ শহীদের নাম জানা)",
+        "casualtiesDisplayEn": "Multiple (at least 9 named martyrs including EPR personnel & students)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.01249,
+          21.45564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "coxs-bazar-teknaf-health-complex-killing-field",
+        "name": "Teknaf Health Complex Adjacent Killing Field & Mass Grave",
+        "nameBn": "টেকনাফ স্বাস্থ্য কমপ্লেক্স সংলগ্ন বধ্যভূমি ও গণকবর",
+        "location": "In front of old Teknaf hospital / Teknaf Thana (presently Eidgah Maidan), Teknaf",
+        "locationBn": "পুরাতন হাসপাতালের সামনে (থানার সামনে), বর্তমান ঈদগাহ ময়দান, টেকনাফ",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.006",
+        "district": "Cox's Bazar",
+        "districtBn": "কক্সবাজার",
+        "adm3Pcode": "BGD.002.006.008",
+        "upazila": "Teknaf",
+        "upazilaBn": "টেকনাফ",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "casualties": 7,
+        "date": "1971",
+        "sources": [
+          "gyankosh-vol4"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১ (২৫ ফেব্রুয়ারি ১৯৭২-এ হাড়গোড় ও কঙ্কাল সংগ্রহ ও দাফন)",
+        "dateDisplayEn": "1971 (remains collected and buried 25 February 1972)",
+        "casualtiesDisplayBn": "৭ জনের অধিক মুক্তিযোদ্ধা ও নিরীহ মানুষ",
+        "casualtiesDisplayEn": "Over 7 freedom fighters & civilians"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.29875,
+          20.86846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "coxs-bazar-gorokghata-bazar-killing-field",
+        "name": "Gorokghata Bazar Killing Field",
+        "nameBn": "গোরকঘাটা বাজার বধ্যভূমি",
+        "location": "Beside the small tidal canal inside Gorokghata Bazar (later converted into a fish market), Maheshkhali",
+        "locationBn": "গোরকঘাটা বাজারের ভেতরের ছোট জোয়ার-ভাটার খালের পাড় (পরবর্তীতে মাছ বাজার), মহেশখালী",
+        "adm1Pcode": "BGD.002",
+        "division": "Chattogram",
+        "divisionBn": "চট্টগ্রাম",
+        "adm2Pcode": "BGD.002.006",
+        "district": "Cox's Bazar",
+        "districtBn": "কক্সবাজার",
+        "adm3Pcode": "BGD.002.006.005",
+        "upazila": "Maheshkhali",
+        "upazilaBn": "মহেশখালী",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Gorokghata Bazar Killing Field, Cox's Bazar, Bangladesh -> গোরকঘাটা-জনতাবাজার সড়ক",
+        "category": "killing_field",
+        "casualties": 8,
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অন্তত ৮ জন হিন্দু সওদাগর ও তাঁদের কর্মচারী",
+        "casualtiesDisplayEn": "At least 8 Hindu merchants & their employees"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.930641,
+          21.549519
         ]
       }
     }

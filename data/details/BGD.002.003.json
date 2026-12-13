@@ -93,6 +93,15 @@
           "archivePostId": 370774,
           "archiveUrl": "https://songramernotebook.com/archives/370774",
           "evidenceSnippetBn": "অসংখ্য বাঙালির লাশ এ বধ্যভূমিতে পড়ে থাকতে দেখা যায়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501056,
+          "archiveUrl": "https://songramernotebook.com/archives/501056",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে এ বধ্যভূমিতে পাকিস্তানি হানাদার বাহিনী ৫ হাজারের বেশি মানুষকে হত্যা করে।"
         }
       ]
     },
@@ -111,8 +120,12 @@
         "displayEn": "Freedom fighter Mukbol Patwari & other victims",
         "perSource": []
       },
-      "perpetrators": ["Pakistan Army"],
-      "namedMartyrs": ["মুকবল পাটওয়ারী"],
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মুকবল পাটওয়ারী"
+      ],
       "memorialStatus": null,
       "citations": [
         {
@@ -147,7 +160,9 @@
           }
         ]
       },
-      "perpetrators": ["Pakistan Army"],
+      "perpetrators": [
+        "Pakistan Army"
+      ],
       "namedMartyrs": [],
       "memorialStatus": null,
       "citations": [
@@ -192,7 +207,9 @@
           }
         ]
       },
-      "perpetrators": ["Pakistan Army"],
+      "perpetrators": [
+        "Pakistan Army"
+      ],
       "namedMartyrs": [
         "এম. এ. মতিন",
         "জয়নাল আবেদীন",
@@ -238,7 +255,10 @@
           }
         ]
       },
-      "perpetrators": ["Pakistan Army", "Razakars"],
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
       "namedMartyrs": [],
       "memorialStatus": null,
       "citations": [
@@ -274,7 +294,9 @@
           }
         ]
       },
-      "perpetrators": ["Pakistan Army"],
+      "perpetrators": [
+        "Pakistan Army"
+      ],
       "namedMartyrs": [
         "সিরাজুল হক",
         "আবদুল আউয়াল",
@@ -315,7 +337,9 @@
           }
         ]
       },
-      "perpetrators": ["Pakistan Army"],
+      "perpetrators": [
+        "Pakistan Army"
+      ],
       "namedMartyrs": [
         "মো. নাজিম আলী",
         "মো. মোজাপ্পর আলী",
@@ -360,7 +384,9 @@
           }
         ]
       },
-      "perpetrators": ["Pakistan Army"],
+      "perpetrators": [
+        "Pakistan Army"
+      ],
       "namedMartyrs": [
         "টুকু গাজী",
         "হাছান আহমেদ",
@@ -407,7 +433,10 @@
           }
         ]
       },
-      "perpetrators": ["Pakistan Army", "Local collaborators"],
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
       "namedMartyrs": [],
       "memorialStatus": null,
       "citations": [

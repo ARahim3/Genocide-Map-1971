@@ -1,0 +1,823 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.002",
+    "district": "Chuadanga",
+    "districtBn": "চুয়াডাঙ্গা",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "chuadanga-alamdanga-killing-field": {
+      "summaryBn": "আলমডাঙ্গা রেলওয়ে স্টেশন থেকে প্রায় আধা কিলোমিটার দূরে লালব্রিজের পাশে ১৯৭১ সালে পাকিস্তানি হানাদার বাহিনী একটি ভয়াবহ বধ্যভূমি ও নির্যাতন কেন্দ্র গড়ে তোলে। ব্রিজের ওপর ট্রেন থামিয়ে তল্লাশি চালিয়ে যুবক ও নারীদের নামিয়ে এনে তাঁদের ওপর অমানুষিক নির্যাতন ও নারীদের সম্ভ্রমহানি করা হতো এবং পরে হত্যা করে পাশের ফাঁকা জমিতে মাটিচাপা দেওয়া হতো। আলমডাঙ্গা পৌরসভার সাবেক চেয়ারম্যান ও মুক্তিযোদ্ধা এম সবেদ আলীর সাক্ষ্য অনুযায়ী, ১৯৭১ সালের জুন থেকে ৭ ডিসেম্বর পর্যন্ত এই বধ্যভূমিতে প্রায় দুই হাজার মানুষকে হত্যা করে মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "Located about half a kilometer from Alamdanga Railway Station beside the Lal Bridge, this site became one of the deadliest killing fields in Chuadanga during 1971. Pakistani troops routinely halted passing trains on the bridge to pull off young men and women, subjecting victims to brutal torture and sexual violence before executing and burying them in the adjacent open ground. According to former Alamdanga Pourashava chairman and freedom fighter M. Sabed Ali, roughly 2,000 people were killed and buried here between June and 7 December 1971.",
+      "date": {
+        "iso": "1971-06",
+        "displayBn": "জুন – ৭ ডিসেম্বর ১৯৭১",
+        "displayEn": "June – 7 December 1971"
+      },
+      "casualties": {
+        "min": 2000,
+        "max": null,
+        "displayBn": "প্রায় ২,০০০ জন",
+        "displayEn": "~2,000",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "~2,000",
+            "note": "Testimony of former Alamdanga Pourashava Chairman FF M. Sabed Ali (June–7 December 1971)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370937,
+          "archiveUrl": "https://songramernotebook.com/archives/370937",
+          "evidenceSnippetBn": "একাত্তরের জুন থেকে ৭ ডিসেম্বর পর্যন্ত এই স্থানে প্রায় ২ হাজার মানুষ হত্যা করে মাটিচাপা দেওয়া হয়"
+        }
+      ]
+    },
+    "chuadanga-wapda-guard-quarter": {
+      "summaryBn": "মুক্তিযুদ্ধকালে আলমডাঙ্গা রেলস্টেশন সংলগ্ন লালব্রিজে ক্যাম্প স্থাপন করে পাকিস্তানি সেনারা গোয়ালন্দ, সিরাজগঞ্জ, পার্বতীপুর, সৈয়দপুর, রাজশাহী ও ঈশ্বরদী থেকে দর্শনা ও খুলনাগামী ট্রেনগুলোতে তল্লাশি চালিয়ে বাঙালি যাত্রীদের নামিয়ে নিত। আটক পুরুষদের ওয়াপদা গার্ড কোয়ার্টারে এবং নারীদের প্রথমে ওয়াপদা ডিভিশন বাংলোয় অফিসারদের ক্যাম্পে ও পরে লালব্রিজ সংলগ্ন নির্যাতন কেন্দ্রে নিয়ে দিনের পর দিন শারীরিক ও পাশবিক নির্যাতন শেষে হত্যা করে সংলগ্ন জমিতে পুঁতে রাখা হতো। স্বাধীনতার পর এখান থেকে বিপুলসংখ্যক মানুষের কঙ্কাল উদ্ধার করা হয় এবং মুক্তিযুদ্ধ কোষের বিবরণ অনুযায়ী সহস্রাধিক বাঙালি নারী-পুরুষকে এখানে হত্যা করা হয়েছিল বলে ধারণা করা হয়।",
+      "summaryEn": "Operating alongside their camp at Alamdanga's Lal Bridge, Pakistani soldiers searched Darshana- and Khulna-bound trains arriving from Goalanda, Sirajganj, Parbatipur, Saidpur, Rajshahi, and Ishwardi to abduct Bengali men and young women. Detainees were taken to the WAPDA Guard Quarter and the officers' camp in the WAPDA Division Bungalow, where victims—especially abducted women—suffered prolonged torture and sexual abuse before being murdered and buried in the surrounding grounds. Numerous skeletons were recovered after liberation, and Muktijuddho Kosh estimates that over a thousand Bengali men and women were killed at this site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "সহস্রাধিক নারী-পুরুষ",
+        "displayEn": "1,000+ men and women",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "1,000+",
+            "note": "Rafiqul Akbar entry estimates over 1,000 Bengali men and women killed and buried around the WAPDA Guard Quarter"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "numerous skeletons recovered",
+            "note": "Eyewitness FF M. Sabed Ali testimony on WAPDA Division Bungalow & adjacent torture center"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Site identified after liberation with numerous human skeletons exhumed.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484259,
+          "archiveUrl": "https://songramernotebook.com/archives/484259",
+          "evidenceSnippetBn": "তাঁদের ওয়াপদা গার্ড কোয়ার্টারে নিয়ে নির্যাতন করে হত্যা করত এবং কোয়ার্টার সংলগ্ন জমিতে লাশ পুঁতে রাখত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370928,
+          "archiveUrl": "https://songramernotebook.com/archives/370928",
+          "evidenceSnippetBn": "আলমডাঙ্গা ওয়াবদা ডিভিশনের বাংলোতে পাক সেনা অফিসারদের ক্যাম্প ছিল।"
+        }
+      ]
+    },
+    "chuadanga-chuadanga-sadar-hospital": {
+      "summaryBn": "স্বাধীন বাংলার প্রথম অস্থায়ী রাজধানী ও মুক্তিযোদ্ধাদের সাউথ ওয়েস্ট কমান্ডের সদর দপ্তর চুয়াডাঙ্গায় ১৫–১৬ এপ্রিল ১৯৭১-এ প্রবেশ করে পাকিস্তানি বাহিনী ও তাদের সহযোগী বিহারি, জামায়াত ও মুসলিম লীগের রাজাকাররা ব্যাপক অগ্নিসংযোগ, লুটপাট ও হত্যাযজ্ঞ শুরু করে। ৭ ডিসেম্বর মুক্ত হওয়ার আগ পর্যন্ত চুয়াডাঙ্গা সদর (আধুনিক) হাসপাতালে টর্চার সেল স্থাপন করে নারী-পুরুষ ও ছাত্র-যুবকদের ধরে এনে নির্যাতন চালিয়ে গুলি ও বেয়নেট দিয়ে হত্যা করে হাসপাতালের পাশে ও পেছনের গণকবরে মাটিচাপা দেওয়া হতো। স্বাধীনতার পর এখানকার ছড়িয়ে-ছিটিয়ে থাকা গণকবর থেকে শত শত থেকে হাজার হাজার মানুষের লাশ ও কঙ্কাল উদ্ধার করা হয়।",
+      "summaryEn": "After entering Chuadanga—the Southwest Command headquarters and early provisional capital—on 15–16 April 1971, Pakistani troops along with Bihari, Jamaat-e-Islami, and Muslim League collaborators unleashed widespread arson, looting, and killings until the district's liberation on 7 December. Detained civilians, students, and women were interrogated in a torture cell inside Chuadanga Sadar (Adhunik) Hospital and then shot or bayoneted to death and buried behind and beside the hospital grounds. Following independence, hundreds to thousands of corpses and human skeletons were uncovered from scattered mass graves around the hospital.",
+      "date": {
+        "iso": "1971-04-15",
+        "displayBn": "১৫ এপ্রিল – ৭ ডিসেম্বর ১৯৭১",
+        "displayEn": "15 April – 7 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত থেকে হাজার হাজার মানুষ (সূত্রভেদে)",
+        "displayEn": "Hundreds to thousands (varies by source)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "thousands of bodies and skeletons",
+            "note": "Both Sukumar Biswas and Dr. M. A. Hasan entries report thousands of bodies and skeletons discovered beside Chuadanga Adhunik Hospital after liberation"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "hundreds of skeletons",
+            "note": "Wounded FF Ebadat Ali testifies hundreds of skeletons were recovered from scattered mass graves behind Sadar Hospital"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Bihari, Jamaat-e-Islami & Muslim League collaborators)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484178,
+          "archiveUrl": "https://songramernotebook.com/archives/484178",
+          "evidenceSnippetBn": "এই সমস্ত লাশ পুঁতে রাখা হতো চুয়াডাঙ্গা আধুনিক হাসপাতালের পাশে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484554,
+          "archiveUrl": "https://songramernotebook.com/archives/484554",
+          "evidenceSnippetBn": "এ সমস্ত লাশ পুঁতে রাখা হতো চুয়াডাঙ্গা আধুনিক হাসপাতালের পাশে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370929,
+          "archiveUrl": "https://songramernotebook.com/archives/370929",
+          "evidenceSnippetBn": "সদর হাসপাতালের টর্চার সেলে নারী পুরুষদের ধরে এনে নির্যাতন করা হতো।"
+        }
+      ]
+    },
+    "chuadanga-south-hospital-para": {
+      "summaryBn": "১৯৭১ সালে পাকিস্তানি সেনাবাহিনীর আর্টিলারি রেজিমেন্ট চুয়াডাঙ্গা সদর হাসপাতাল ভবনে তাদের প্রধান ঘাঁটি স্থাপন করে এবং এর একটি কক্ষে আটক বাঙালিদের ওপর নির্মম নির্যাতন চালাত। মুক্তিযোদ্ধা হাফিজুর রহমান বাবুর ভাষ্য অনুযায়ী, অনেক সময় বন্দিদের প্রকাশ্যে গাছে ঝুলিয়েও প্রহার ও হত্যা করা হতো এবং হত্যার পর লাশগুলো সদর হাসপাতালের দক্ষিণ দিকে দক্ষিণ হাসপাতাল পাড়ার একাধিক গণকবরে মাটিচাপা দিয়ে রাখা হতো।",
+      "summaryEn": "During the 1971 war, a Pakistan Army artillery regiment established its primary base inside the Chuadanga Sadar Hospital building, using one of its rooms to torture detained civilians. According to freedom fighter Hafizur Rahman Babu, detainees were also publicly hung from trees and beaten to death, after which their bodies were buried in several mass graves in South Hospital Para just south of the hospital.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নিরস্ত্র বাঙালি (একাধিক গণকবর)",
+        "displayEn": "Numerous civilians (multiple mass graves)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army (Artillery Regiment)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370930,
+          "archiveUrl": "https://songramernotebook.com/archives/370930",
+          "evidenceSnippetBn": "হত্যার পর হানাদার বাহিনী দক্ষিণ হাসপাতাল পাড়ার গণকবরে তাঁদের মাটিচাপা দিয়ে রাখতো।"
+        }
+      ]
+    },
+    "chuadanga-thana-council-para": {
+      "summaryBn": "মুক্তিযুদ্ধের নয় মাসে চুয়াডাঙ্গা শহরের থানা কাউন্সিল পাড়া ও সংলগ্ন রেললাইন এলাকায় অসংখ্য মানুষকে হত্যা করে গণকবরে মাটিচাপা দেওয়া হয়। রাজিব আহমেদ রচিত ‘চুয়াডাঙ্গা জেলার মুক্তিযুদ্ধের ইতিহাস’ গ্রন্থের তথ্য অনুযায়ী, স্বাধীনতার পরপরই থানা কাউন্সিলের দক্ষিণ-পূর্বদিকে রেললাইনের কাছে খালের পাশের গণকবর থেকে শতাধিক মানুষের লাশ উদ্ধার করা হয়। পাশাপাশি বর্তমান রেলস্টেশনের দক্ষিণ-পূর্বদিকের খাদেও বেশ কয়েকজনকে হত্যা করা হয়েছিল।",
+      "summaryEn": "Throughout the nine months of the 1971 Liberation War, Pakistani forces buried numerous executed civilians around Thana Council Para and the adjoining railway tracks in Chuadanga town. As documented in Rajib Ahmed's Chuadanga Jelar Muktijuddher Itihas, more than a hundred bodies were exhumed immediately after liberation from a mass grave beside a canal near the rail line southeast of Thana Council, while several others were killed in a ditch southeast of the railway station.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক",
+        "displayEn": "100+",
+        "perSource": [
+          {
+            "sourceId": "ahmed-chuadanga-muktijuddher-itihas",
+            "estimate": "100+",
+            "note": "Over 100 bodies exhumed beside the canal near the railway line southeast of Thana Council, plus additional victims in the station ditch"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unmarked at the time of documentation (many adjacent Shantipara mass graves remained unmarked).",
+      "citations": [
+        {
+          "sourceId": "ahmed-chuadanga-muktijuddher-itihas",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370932,
+          "archiveUrl": "https://songramernotebook.com/archives/370932",
+          "evidenceSnippetBn": "স্বাধীনতার পরপরই থানা কাউন্সিলের দক্ষিণ-পূর্বদিকে রেললাইনের কাছে খালের পাশে গণকবর থেকে শতাধিক লাশ উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "chuadanga-natudah-killing-field": {
+      "summaryBn": "চুয়াডাঙ্গার অন্যতম প্রাচীন শিক্ষাপ্রতিষ্ঠান দামুড়হুদা উপজেলার নাটুদহ মাধ্যমিক বিদ্যালয় (স্থানীয়ভাবে ‘হাজার দুয়ারী স্কুল’ নামে পরিচিত) ১৯৭১ সালে পাকিস্তানি সেনাবাহিনীর ক্যাম্প ও ভয়াবহ নির্যাতন কেন্দ্র ছিল। আশপাশের এলাকা থেকে শত শত নিরস্ত্র ও স্বাধীনতাকামী মানুষকে ধরে এনে বিদ্যালয়ের বিভিন্ন কক্ষে নির্যাতন চালানোর পর পেছনে নিয়ে গুলি করে হত্যা করা হতো। স্বাধীনতার পরপরই বিদ্যালয়ের পেছনে আবিষ্কৃত বিশাল গণকবরে দুই শতাধিক শহীদের দেহাবশেষ মাটিচাপা অবস্থায় পাওয়া যায়।",
+      "summaryEn": "Natudah Secondary School—one of Chuadanga's oldest schools, locally known as Hazar Duari School—served as a Pakistan Army garrison and brutal torture center in Damurhuda during 1971. Hundreds of pro-independence civilians abducted from surrounding villages were tortured inside the school's rooms—every classroom bore signs of torture—before being taken behind the building and shot dead. Immediately after liberation, a massive grave discovered behind the school revealed the remains of over 200 victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "দুই শতাধিক",
+        "displayEn": "200+",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "200+",
+            "note": "Sukumar Biswas entry records over 200 pro-independence civilians buried in the mass grave behind Natudah Secondary School"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "hundreds",
+            "note": "Wounded FF Atiar Rahman testifies hundreds were tortured at Hazar Duari School and shot behind it"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484922,
+          "archiveUrl": "https://songramernotebook.com/archives/484922",
+          "evidenceSnippetBn": "স্বাধীনতার পর পরই আবিষ্কৃত এ গণকবরটিতে দুই শতাধিক স্বাধীনতাকামী মানুষকে হত্যা করে মাটিচাপা দিয়ে রাখা হয় বলে জানা যায়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370966,
+          "archiveUrl": "https://songramernotebook.com/archives/370966",
+          "evidenceSnippetBn": "এলাকার শত শত মানুষকে এখানে ধরে এনে নির্যাতন করে স্কুলের পেছনে নিয়ে গুলি করে হত্যা করা হতো"
+        }
+      ]
+    },
+    "chuadanga-dashmile-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৫ ও ১৬ এপ্রিল পাকিস্তানি সেনাবাহিনী ঝিনাইদহ দিক থেকে চুয়াডাঙ্গায় প্রবেশের সময় চুয়াডাঙ্গা–ঝিনাইদহ সড়কের দশমাইল এলাকায় ব্যাপক হত্যাযজ্ঞ, লুটতরাজ ও অগ্নিসংযোগ চালায়। ডা. এম. এ. হাসানের নথিপত্র অনুযায়ী দশমাইলে অসংখ্য নিরস্ত্র বাঙালিকে হত্যা করা হয়। সুকুমার বিশ্বাসের বিবরণে উল্লেখ রয়েছে যে, ওই দুই দিনে দশমাইল, সরোজগঞ্জ, ডিঙ্গেদহ ও চুয়াডাঙ্গা শহরে সব মিলিয়ে প্রায় দুই শতাধিক মানুষকে গুলি করে হত্যা করা হয়েছিল।",
+      "summaryEn": "During their 15–16 April 1971 military advance into Chuadanga along the Chuadanga–Jhenaidah highway, Pakistani troops launched widespread killings, looting, and arson at Dashmile. Dr. M. A. Hasan documents the slaughter of numerous unarmed Bengalis at Dashmile, while Sukumar Biswas records that across those two days alone more than 200 people were shot dead along the corridor encompassing Dashmile, Sarojganj, Dingedaha, and Chuadanga town.",
+      "date": {
+        "iso": "1971-04-15",
+        "displayBn": "১৫–১৬ এপ্রিল ১৯৭১",
+        "displayEn": "15–16 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য বাঙালি (সড়কজুড়ে ২০০+ নিহত)",
+        "displayEn": "Numerous civilians (200+ along the corridor)",
+        "perSource": [
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "numerous Bengalis",
+            "note": "Records killings at Dashmile during 15–16 April 1971 advance (pp. 223, 401)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~200+ (combined across Dashmile, Sarojganj, Dingedaha & Chuadanga town)",
+            "note": "Sukumar Biswas entry on the 15–16 April highway offensive"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "২২৩, ৪০১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370960,
+          "archiveUrl": "https://songramernotebook.com/archives/370960",
+          "evidenceSnippetBn": "তারা দশমাইলে আসে এবং এখানে অসংখ্য বাঙালিকে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484178,
+          "archiveUrl": "https://songramernotebook.com/archives/484178",
+          "evidenceSnippetBn": "শুধু ১৫ ও ১৬ এপ্রিল চুয়াডাঙ্গা-ঝিনাইদহ সড়কের দশমাইল, শরতগঞ্জ, ডিঙ্গেদহ ও চুয়াডাঙ্গা শহরে প্রায় দুই শতাধিক ব্যক্তিকে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "chuadanga-hatboalia-bridge-killing-field": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে পাকিস্তানি হানাদার বাহিনী আলমডাঙ্গা থেকে বেশ কয়েকজন নিরীহ বাঙালিকে ধরে এনে হাটবোয়ালিয়া ব্রিজের কাছে নিয়ে যায়। সেখানে ব্রিজের নিকটে দাঁড় করিয়ে তাঁদের নির্মমভাবে গুলি করে হত্যা করা হয় বলে হাটবোয়ালিয়া গ্রামের মুক্তিযোদ্ধা আবুল কাশেম মাস্টার সাক্ষ্য দিয়েছেন।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani occupation forces abducted several unarmed Bengalis from Alamdanga and brought them to Hatboalia Bridge. According to freedom fighter Abul Kashem Master of Hatboalia village, the captives were summarily shot dead near the bridge.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকজন নিরস্ত্র বাঙালি",
+        "displayEn": "Several civilians",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370958,
+          "archiveUrl": "https://songramernotebook.com/archives/370958",
+          "evidenceSnippetBn": "হানাদার বাহিনী আলমডাঙ্গা থেকে কয়েকজনকে ধরে এনে হাটবোয়ালিয়া ব্রিজের কাছে গুলি করে হত্যা করে"
+        }
+      ]
+    },
+    "chuadanga-shantipara-babla-bagan-killing-field": {
+      "summaryBn": "চুয়াডাঙ্গা শহরের পলাশপাড়ার বদু মিয়ার আমবাগানের পেছনে এবং সদর হাসপাতালের দক্ষিণ-পশ্চিম দিকে বর্তমান শান্তিপাড়ার বাবলা বাগান ছিল শহরের বৃহত্তম বধ্যভূমি। মুক্তিযুদ্ধের নয় মাসে প্রায় রাতেই আটক মুক্তিকামী বাঙালিদের ধরে এনে স্বীকারোক্তি আদায়ের চেষ্টা শেষে এখানে ৫ থেকে ৭ ফুট গভীর গর্ত খুঁড়িয়ে তার পাশে দাঁড় করিয়ে গুলি করে মাটিচাপা দেওয়া হতো। ডা. এম. এ. হাসানের তথ্য অনুযায়ী এই বধ্যভূমিতে শতাধিক নিরীহ মানুষকে হত্যা করা হয়।",
+      "summaryEn": "Situated behind Bodu Mia's orchard in Palashpara—southwest of Chuadanga Sadar Hospital in present-day Shantipara—the Babla Bagan open ground was the largest killing field in Chuadanga town. Almost every night during the nine-month occupation, captives marked for execution were interrogated, forced to dig five-to-seven-foot-deep pits, lined up at the edge, shot, and buried. Both Dr. M. A. Hasan and wounded freedom fighter Hafizur Rahman Babu document the site, with Dr. Hasan recording over a hundred unarmed Bengalis killed here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "April – December 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক",
+        "displayEn": "100+",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "100+",
+            "note": "Dr. M. A. Hasan entry records over 100 unarmed Bengalis executed over nine months"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "many civilians executed almost nightly",
+            "note": "Wounded FF Hafizur Rahman Babu eyewitness account"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485157,
+          "archiveUrl": "https://songramernotebook.com/archives/485157",
+          "evidenceSnippetBn": "চুয়াডাঙ্গা শহরের পলাশপাড়ার বদুমিয়ার বাগানের পেছনে (বর্তমান শান্তিপাড়া) বাবলাবাগান শহরের সবচেয়ে বড় বধ্যভূমি।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370931,
+          "archiveUrl": "https://songramernotebook.com/archives/370931",
+          "evidenceSnippetBn": "তারপর তাঁদের বাবলা বাগানে নিয়ে গুলি করে হত্যা করে মাটিচাপা দেওয়া হতো।"
+        }
+      ]
+    },
+    "chuadanga-railway-station-south-signal-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ডিসেম্বরের প্রথম সপ্তাহে চুয়াডাঙ্গা রেলওয়ে স্টেশনের দক্ষিণ দিকের সিগন্যালের পাশের একটি গর্তে বেশ কয়েকটি মৃতদেহ আবিষ্কৃত হয়। ডা. এম. এ. হাসানের বিবরণ অনুযায়ী, উদ্ধারকৃত লাশগুলোর মধ্য থেকে কেবল দুজনকে শনাক্ত করা সম্ভব হয়েছিল—মহকুমা প্রশাসকের কার্যালয়ে কর্মরত আজিজুল হক এবং একজন পুলিশ কর্মকর্তা।",
+      "summaryEn": "In the first week of December 1971, several corpses were discovered in a pit beside the southern signal of Chuadanga Railway Station. According to Dr. M. A. Hasan's record in Muktijuddho Kosh, only two of the victims could be identified: Azizul Haque, an employee of the Subdivisional Officer's (SDO) office, and a police officer.",
+      "date": {
+        "iso": "1971-12",
+        "displayBn": "ডিসেম্বর ১৯৭১ (প্রথম সপ্তাহে আবিষ্কৃত)",
+        "displayEn": "December 1971 (discovered in first week)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বেশ কিছু লাশ (২ জন শনাক্ত)",
+        "displayEn": "Several bodies (2 identified)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "several bodies (2 identified)",
+            "note": "Dr. M. A. Hasan entry identifies SDO office staffer Azizul Haque and a police officer"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আজিজুল হক"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485544,
+          "archiveUrl": "https://songramernotebook.com/archives/485544",
+          "evidenceSnippetBn": "ডিসেম্বরের প্রথম সপ্তাহে চুয়াডাঙ্গা রেল স্টেশনের দক্ষিণ দিকের সিগন্যালের পাশের একটি গর্তে পাওয়া যায় বেশ কিছু লাশ।"
+        }
+      ]
+    },
+    "chuadanga-upazila-parishad-killing-field": {
+      "summaryBn": "বর্তমান চুয়াডাঙ্গা সদর উপজেলা পরিষদের ভেতরের মাঠে ১৯৭১ সালে পাকিস্তানি হানাদার বাহিনীর একটি গণকবর ছিল। যুদ্ধাহত মুক্তিযোদ্ধা হাফিজুর রহমান বাবুর সাক্ষ্য অনুযায়ী, স্বাধীনতার পর এই গণকবর থেকে আদালতের পেশকার আজিজুল হক মল্লিক, পেশকার দাউদ হোসেন ও সাংবাদিক আবুল কাশেমসহ আরও অনেকের লাশ উদ্ধার করা হয়।",
+      "summaryEn": "The inner field of the present-day Chuadanga Sadar Upazila Parishad complex served as a 1971 mass grave for victims executed by occupation forces. According to wounded freedom fighter Hafizur Rahman Babu, the bodies of court clerks Azizul Haque Mallik and Daud Hossain, journalist Abul Kashem, and numerous other victims were exhumed from this ground.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 3,
+        "max": null,
+        "displayBn": "অনেক নিরস্ত্র বাঙালি (৩ জন চিহ্নিত)",
+        "displayEn": "Numerous civilians (3 identified)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3 named plus many others",
+            "note": "Wounded FF Hafizur Rahman Babu names court clerks Azizul Haque Mallik & Daud Hossain and journalist Abul Kashem"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আজিজুল হক মল্লিক",
+        "দাউদ হোসেন",
+        "আবুল কাশেম"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370933,
+          "archiveUrl": "https://songramernotebook.com/archives/370933",
+          "evidenceSnippetBn": "এখান থেকে আদালতের পেশকার আজিজুল হক মল্লিক, পেশকার দাউদ হোসেন, সাংবাদিক আবুল কাশেমসহ আরো অনেকের লাশ উদ্ধার করা হয়"
+        }
+      ]
+    },
+    "chuadanga-mathabhanga-river-mass-grave": {
+      "summaryBn": "চুয়াডাঙ্গা শহরের ওপর দিয়ে বয়ে যাওয়া মাথাভাঙা নদীর তীর এবং এর আশেপাশের এলাকাগুলোতে মুক্তিযুদ্ধকালীন অসংখ্য গণকবর গড়ে উঠেছিল। স্বাধীনতার পর এসব গণকবর খনন করে অগণিত মৃতদেহের পাশাপাশি বহু শাড়ি ও ব্লাউজের ছিন্ন অংশ উদ্ধার করা হয়, যা নারী নির্যাতন ও হত্যার ভয়াবহ প্রমাণ বহন করে।",
+      "summaryEn": "Along the banks and surrounding stretches of the Mathabhanga River running through Chuadanga town, Pakistani forces left numerous mass graves during the 1971 Liberation War. Excavations after liberation uncovered countless corpses alongside torn fragments of saris and blouses, attesting to the execution of both men and abducted women.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মৃতদেহ (একাধিক গণকবর)",
+        "displayEn": "Countless bodies (multiple mass graves)",
+        "perSource": [
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "countless bodies & women's garments",
+            "note": "Liberation War Museum archive citing pp. 223, 401"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol3",
+            "estimate": "countless bodies",
+            "note": "Liberation War Museum archive citing p. 265"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "২২৩, ৪০১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370962,
+          "archiveUrl": "https://songramernotebook.com/archives/370962",
+          "evidenceSnippetBn": "স্বাধীনতার পর এসব গণকবরে পাওয়া গেছে অসংখ্য মৃতদেহ ও বহু শাড়ি-ব্লাউজের ছিন্ন অংশ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "২৬৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370962,
+          "archiveUrl": "https://songramernotebook.com/archives/370962",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ কোষ, তৃতীয় খণ্ড – মুনতাসীর মামুন সম্পাদিত, পৃ.-২৬৫"
+        }
+      ]
+    },
+    "chuadanga-sarojganj-massacre": {
+      "summaryBn": "১৯৭১ সালের ১৫–১৬ এপ্রিল (২ বৈশাখ ১৩৭৮) বিকেলে পাকিস্তানি হানাদার বাহিনী ঝিনাইদহ থেকে চুয়াডাঙ্গা শহরের দিকে অগ্রসর হওয়ার পথে সরোজগঞ্জ বাজারে অতর্কিত হামলা চালিয়ে হাটে আসা নিরস্ত্র মানুষদের ওপর নির্বিচারে গুলিবর্ষণ করে। ওই ঘটনায় গুলিবিদ্ধ হয়ে আহত শাহাপুর গ্রামের প্রত্যক্ষদর্শী আজগর আলীর ভাষ্য অনুযায়ী, সেদিন ৬০ থেকে ৭০ জন মানুষকে হত্যা করা হয় এবং অনেকের লাশ হাটের পাশের মাঠে অরক্ষিত অবস্থায় পড়ে থেকে শিয়াল-কুকুরের শিকারে পরিণত হয়।",
+      "summaryEn": "On the afternoon of 2 Baishakh 1378 (15–16 April 1971), Pakistani troops advancing from Jhenaidah toward Chuadanga town opened indiscriminate fire on unarmed civilians gathered at Sarojganj Bazar. According to survivor Azgar Ali of Shahapur village, who was wounded by gunfire that day, 60 to 70 marketgoers were shot dead; while some families retrieved their dead, many unidentified corpses remained strewn across the adjoining field.",
+      "date": {
+        "iso": "1971-04-15",
+        "displayBn": "১৫–১৬ এপ্রিল ১৯৭১ (২ বৈশাখ ১৩৭৮)",
+        "displayEn": "15–16 April 1971 (2 Baishakh 1378)"
+      },
+      "casualties": {
+        "min": 60,
+        "max": 70,
+        "displayBn": "৬০–৭০ জন (সরোজগঞ্জ হাটে)",
+        "displayEn": "60–70 (at Sarojganj Bazar)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "60-70",
+            "note": "Wounded survivor Azgar Ali of Shahapur village estimates 60–70 shot dead at Sarojganj Bazar"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~200+ (combined across Dashmile, Sarojganj, Dingedaha & Chuadanga town)",
+            "note": "Sukumar Biswas entry corroborating 15–16 April killings along the highway"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370959,
+          "archiveUrl": "https://songramernotebook.com/archives/370959",
+          "evidenceSnippetBn": "তিনি জানান, হানাদার বাহিনী ওইদিন ৬০/৭০ জন মানুষকে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484178,
+          "archiveUrl": "https://songramernotebook.com/archives/484178",
+          "evidenceSnippetBn": "শুধু ১৫ ও ১৬ এপ্রিল চুয়াডাঙ্গা-ঝিনাইদহ সড়কের দশমাইল, শরতগঞ্জ, ডিঙ্গেদহ ও চুয়াডাঙ্গা শহরে প্রায় দুই শতাধিক ব্যক্তিকে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "chuadanga-jagannathpur-atkobor": {
+      "summaryBn": "১৯৭১ সালের ৫ আগস্ট মুসলিম লীগ নেতা ও পাকিস্তানি বাহিনীর দালাল কুবাদ খাঁ-র ষড়যন্ত্রে ফাঁদে পড়ে হাসান জামানের নেতৃত্বে একদল মুক্তিযোদ্ধা বাগোয়ান গ্রামের মাঠে নাটুদহ ক্যাম্পের পাকসেনাদের অতর্কিত অ্যাম্বুশের শিকার হন। দুই থেকে আড়াই ঘণ্টার সম্মুখযুদ্ধে ৮ জন তরুণ মুক্তিযোদ্ধা শাহাদাতবরণ করেন এবং কয়েকজন পাকসেনা হতাহত হয়। পরে মসজিদের ইমাম ও গ্রামবাসীদের অনুরোধের পর পাকবাহিনীর ক্যাপ্টেনের নির্দেশে রাজাকাররা পাশের জগন্নাথপুর গ্রামে দুটি গর্তে চারজন করে আটজন শহীদের মরদেহ সমাহিত করে, যা ‘আট কবর’ নামে পরিচিত; পরবর্তীকালে এখানে স্মৃতিসৌধ, মুক্তমঞ্চ, মুক্তিযুদ্ধ সংগ্রহশালা ও নামফলক নির্মিত হয়েছে।",
+      "summaryEn": "On 5 August 1971, lured into a trap orchestrated by Muslim League collaborator Kubad Khan, a Mukti Bahini squad led by Hasan Zaman walked into a pre-planned Pakistan Army ambush from the Natudah camp in the sugarcane and jute fields of Bagoan village. Eight young freedom fighters were martyred during a fierce two-and-a-half-hour firefight before Razakars—following villagers' and the local imam's plea under a Pakistani captain's orders—buried them four apiece in two adjacent pits in neighboring Jagannathpur village. Known as Atkobor (Eight Graves), the site now features cemented graves, a memorial monument, an open-air stage, a Liberation War museum, and a plaque inscribing all eight martyrs' names.",
+      "date": {
+        "iso": "1971-08-05",
+        "displayBn": "৫ আগস্ট ১৯৭১",
+        "displayEn": "5 August 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": 8,
+        "displayBn": "৮ জন (শহীদ মুক্তিযোদ্ধা)",
+        "displayEn": "8 (martyred freedom fighters)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "8",
+            "note": "Moniruzzaman Shahin entry listing full biographical details of all 8 martyred freedom fighters"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "8",
+            "note": "Dr. M. A. Hasan entry naming all 8 freedom fighters buried four each in two pits"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "8",
+            "note": "Wounded FF Atiar Rahman testimony confirming 8 martyrs and memorial monument"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Natudah Camp)",
+        "Razakars & Muslim League collaborator Kubad Khan"
+      ],
+      "namedMartyrs": [
+        "হাসান জামান",
+        "খালেদ সাইফুদ্দিন তারেক",
+        "রওশন আলম",
+        "আলাউল ইসলাম খোকন",
+        "আবুল কাশেম",
+        "রবিউল ইসলাম",
+        "কিয়াম উদ্দিন",
+        "আফাজ উদ্দিন"
+      ],
+      "memorialStatus": "Cemented graves with memorial monument, open-air stage (Muktamancha), Liberation War museum, and plaque inscribing all 8 martyrs.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499194,
+          "archiveUrl": "https://songramernotebook.com/archives/499194",
+          "evidenceSnippetBn": "পরে পাকবাহিনীর ক্যাপ্টেনের নির্দেশে রাজাকাররা পার্শ্ববর্তী জগন্নাথপুর গ্রামে পাশাপাশি ২টি গর্ত খুঁড়ে মুক্তিযোদ্ধাদের কবর দেয়, যা আট কবর নামে পরিচিত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484584,
+          "archiveUrl": "https://songramernotebook.com/archives/484584",
+          "evidenceSnippetBn": "বাগোয়ান গ্রামের কুখ্যাত পাকিস্তানের দালাল কুবাত খানের ষড়যন্ত্রে ৫ আগস্ট পাকসেনাদের সাথে সম্মুখযুদ্ধে এই আটজন তরুণ মুক্তিযোদ্ধা শহীদ হন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370956,
+          "archiveUrl": "https://songramernotebook.com/archives/370956",
+          "evidenceSnippetBn": "দামুড়হুদার জগন্নাথপুরে আছে আট শহীদের কবর।"
+        }
+      ]
+    },
+    "chuadanga-uthali-akandabaria-killing-field": {
+      "summaryBn": "মুক্তিযোদ্ধা নিজাম উদ্দীনের সাক্ষ্য অনুযায়ী, ১৯৭১ সালে জীবননগর অঞ্চলে সর্বাধিকসংখ্যক মৃতদেহ পাওয়া গিয়েছিল উথলী-আকন্দবাড়িয়া (বর্তমানে গুচ্ছগ্রাম) ও রেললাইন সংলগ্ন ইটভাটায়। পাকিস্তানি বাহিনী বিভিন্ন এলাকা থেকে বাঙালিদের ধরে দর্শনায় জড়ো করত এবং বিশেষ ট্রেনে উথলী রেল ইয়ার্ডে এনে কসাইখানা খুলে জবাই করে হত্যা করত। হত্যার পর লাশগুলো ইটভাটার পাশে ফেলে রাখা হতো এবং অনেক মরদেহ পুড়িয়ে নিশ্চিহ্ন করা হয়েছিল।",
+      "summaryEn": "According to freedom fighter Nizam Uddin, the largest concentration of corpses in the Jibannagar area was found at Uthali–Akandabaria (present-day Guchchhagram) and the brick kiln beside the railway line. Pakistani forces rounded up detainees from various localities at Darshana and transported them by special train to Uthali Rail Yard, where they operated a slaughterhouse to kill captives before dumping or incinerating the bodies beside the brick kiln.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সর্বাধিকসংখ্যক অজ্ঞাত শহীদ (এলাকাভিত্তিক)",
+        "displayEn": "Large number of unidentified victims",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370955,
+          "archiveUrl": "https://songramernotebook.com/archives/370955",
+          "evidenceSnippetBn": "বিশেষ ট্রেন যোগে উথলী রেল ইয়ার্ডে লোক জড়ো করে কসাইখানা খুলে জবাই করতো।"
+        }
+      ]
+    },
+    "chuadanga-jibannagar-kalabagan-killing-field": {
+      "summaryBn": "১৯৭১ সালে জীবননগর মৎস্য হ্যাচারির দক্ষিণে এবং বর্তমান অফিসার্স ক্লাবের পাশে অবস্থিত এক বিস্তীর্ণ কলাবাগানে পাকিস্তানি হানাদার বাহিনী নিরস্ত্র বাঙালিদের হত্যা করে ফেলে রাখত। মুক্তিযোদ্ধা মীর মাহতাব উদ্দীনের বিবরণ অনুযায়ী, এই কলাবাগান থেকে ৮ থেকে ১০ জনের লাশ এবং পার্শ্ববর্তী দৌলৎগঞ্জে শাহদত মোল্লার বাড়ির পাশ থেকে আরও ৬টি লাশের সন্ধান পাওয়া যায়।",
+      "summaryEn": "During the 1971 war, Pakistani troops used a large banana grove south of the Jibannagar Fish Hatchery—beside the present Officers' Club—as a killing and burial ground. Freedom fighter Mir Mahtab Uddin testifies that eight to ten bodies were discovered in this Kalabagan site, while another six corpses were found nearby beside Shahadat Molla's house in Daulatganj.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 14,
+        "max": 16,
+        "displayBn": "১৪–১৬ জন (কলাবাগানে ৮–১০ ও দৌলৎগঞ্জে ৬)",
+        "displayEn": "14–16 (8–10 at Kalabagan & 6 at Daulatganj)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "14-16 (8-10 at Kalabagan + 6 at Daulatganj)",
+            "note": "Eyewitness FF Mir Mahtab Uddin testimony"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370936,
+          "archiveUrl": "https://songramernotebook.com/archives/370936",
+          "evidenceSnippetBn": "জীবননগর মৎস্য হ্যাচারীর দক্ষিণে বর্তমানে অফিসার্স ক্লাবের পাশে ঐ সময় বিশাল এক কলাবাগান ছিল।"
+        }
+      ]
+    },
+    "chuadanga-jibannagar-stadium-mor-killing-field": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে জীবননগরের তৎকালীন ঝাউতলার কাছে (বর্তমান জীবননগর স্টেডিয়াম মোড়ের পাশে) একটি বড় গর্তে পাকিস্তানি হানাদার বাহিনী বহু নিরস্ত্র বাঙালিকে হত্যা করে মাটিচাপা দেয়। মুক্তিযোদ্ধা নিজাম উদ্দীনের সাক্ষ্য অনুযায়ী, এই গণকবর থেকে ৩০ থেকে ৩৫ জন শহীদের মরদেহ উদ্ধার করা হয়েছিল।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani forces executed and buried dozens of civilians in a large pit near Jhautala, adjacent to present-day Jibannagar Stadium Mor. According to freedom fighter Nizam Uddin, the remains of 30 to 35 victims were recovered from this mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 30,
+        "max": 35,
+        "displayBn": "৩০–৩৫ জন",
+        "displayEn": "30–35",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "30-35",
+            "note": "Eyewitness FF Nizam Uddin testimony"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370935,
+          "archiveUrl": "https://songramernotebook.com/archives/370935",
+          "evidenceSnippetBn": "তৎকালীন সময়ের জীবননগরের ঝাউতলার নিকট একটি বড় গর্তে (বর্তমানে জিবননগর স্টেডিয়াম মোড়ের পাশে) ৩০ থেকে ৩৫ জনের লাশ পাওয়া যায়।"
+        }
+      ]
+    },
+    "chuadanga-jibannagar-thana-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধকালে জীবননগর থানা ভবনকে পাকিস্তানি সেনাবাহিনী তাদের স্থানীয় টর্চার সেল হিসেবে ব্যবহার করত। মুক্তিযোদ্ধা নিজাম উদ্দীনের ভাষ্য অনুযায়ী, নিরীহ ও মুক্তিকামী মানুষদের ধরে এনে এখানে অমানুষিক নির্যাতন চালিয়ে হত্যা করা হতো এবং থানা ভবনের পেছনে লাশগুলো মাটিচাপা দিয়ে রাখা হতো; পরবর্তীকালে ওই স্থানটি কবরস্থানে পরিণত হয়েছে।",
+      "summaryEn": "During 1971, the Jibannagar Police Station (Thana) building functioned as a Pakistan Army torture center. According to freedom fighter Nizam Uddin, innocent and pro-independence civilians were abducted, tortured to death inside the station, and buried in the ground behind the building, which later became a graveyard.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নিরীহ ও মুক্তিকামী মানুষ",
+        "displayEn": "Numerous civilians",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "The burial ground behind Jibannagar Police Station later became a graveyard.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370934,
+          "archiveUrl": "https://songramernotebook.com/archives/370934",
+          "evidenceSnippetBn": "জীবননগর থানা ভবন ছিল পাক বাহিনীর টর্চার সেল।"
+        }
+      ]
+    }
+  }
+}

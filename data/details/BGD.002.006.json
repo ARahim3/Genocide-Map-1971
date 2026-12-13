@@ -1,0 +1,450 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.002.006",
+    "district": "Cox's Bazar",
+    "districtBn": "কক্সবাজার",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "coxs-bazar-rest-house-killing-field": {
+      "summaryBn": "১৯৭১ সালে মুক্তিযুদ্ধকালীন আট মাসের দখলদারিত্বে কক্সবাজার শহরের পুরনো সি বিচ রেস্ট হাউস (বর্তমান ১৭ ইসিবি সংরক্ষিত এলাকা, যা বাহারছড়া বধ্যভূমি নামেও পরিচিত) ছিল পাকিস্তানি বাহিনীর কেন্দ্রীয় নির্যাতনকেন্দ্র ও প্রধান বধ্যভূমি। স্থানীয় দোসরদের সহযোগিতায় এখানে শত শত নারী-পুরুষ ও মুক্তিযোদ্ধাকে ধরে এনে নির্যাতন, ধর্ষণ ও বেয়নেট চার্জের পর গুলি করে হত্যা করা হয়; মুক্তিযুদ্ধ শেষে কলাতলী, বাহারছড়া ও রেস্ট হাউসের সামনের তিনটি গণকবর থেকে পাঁচ শতাধিক লাশ এবং ১ ও ২ নম্বর মোটেলের সামনে থেকে আরও নরকঙ্কাল উদ্ধার করা হয়। উদ্ধারকৃত অধিকাংশ কঙ্কালই ছিল নারীদের—যাঁদের খুলিতে লম্বা চুল ও কাপড় জড়ানো ছিল—আর ১৯৭২ সালের দৈনিক বাংলার প্রতিবেদন অনুযায়ী রেস্ট হাউসের স্টোররুমে রক্তাক্ত মেঝেতে সাতটি লাশ (দুটি গলাকাটা) ও সামনের কূপে এগারোটি নরকঙ্কাল পাওয়া যায়।",
+      "summaryEn": "During the eight-month Pakistani occupation of Cox's Bazar in 1971, the old Sea Beach Rest House ground (now within Bangladesh Army's 17 ECB restricted compound and also known locally as the Baharchhara Killing Field) operated as the central torture camp and primary execution site. Aided by local collaborators, Pakistani troops abducted hundreds of civilians, freedom fighters, and women—subjecting women to rape and bayoneting before shooting captives—and after liberation over 500 bodies were recovered from three beachfront mass graves at Kolatoli, Baharchhara, and in front of the Rest House, alongside additional graves near Motels 1 and 2. At least half of the exhumed skeletons belonged to women whose skulls retained long hair and garments, while a February 1972 Dainik Bangla report also documented seven corpses (two with slit throats) on the bloodstained storeroom floor and eleven human skeletons inside the well in front of the Rest House.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (আট মাসব্যাপী দখলদারিত্বকালে)",
+        "displayEn": "1971 (during 8-month occupation)"
+      },
+      "casualties": {
+        "min": 500,
+        "max": null,
+        "displayBn": "৫০০+ জন (কলাতলী, বাহারছড়া ও রেস্ট হাউস গণকবর; কূপে ১১ ও স্টোররুমে ৭ লাশ)",
+        "displayEn": "500+ (3 beachfront mass graves; plus 11 skeletons in well & 7 bodies in storeroom)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "500+ from 3 mass graves (Kolatoli, Baharchhara & Rest House), plus 7 corpses in storeroom & 11 skeletons in well",
+            "note": "Sukumar Biswas entry citing 1972 Dainik Bangla and 1993 Sangbad (Priyatosh Pintu)"
+          },
+          {
+            "sourceId": "daily-bangla-1972-02-19",
+            "estimate": "7 dried corpses in Rest House storeroom (2 with slit throats) & 11 skeletons in well in front of Rest House",
+            "note": "Liberation War Museum compilation citing Dainik Bangla (19 Feb 1972)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Located inside the restricted compound of Bangladesh Army's 17 ECB (Engineering Construction Battalion), where a memorial monument stands near the execution spot.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484254,
+          "archiveUrl": "https://songramernotebook.com/archives/484254",
+          "evidenceSnippetBn": "কক্সবাজার সমুদ্রতীর কলাতলী, বাহারছড়া এবং কক্সবাজার রেস্ট হাউসের সামনে তিনটি গণকবর থেকে পাঁচ শ’র বেশি লাশ উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370282,
+          "archiveUrl": "https://songramernotebook.com/archives/370282",
+          "evidenceSnippetBn": "রেস্ট হাউজের স্টোর রুমে সাতটি শুকিয়ে যাওয়া লাশ পাওয়া গেছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370282,
+          "archiveUrl": "https://songramernotebook.com/archives/370282",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের পর এই বধ্যভূমি থেকে উদ্ধার হওয়া অধিকাংশ কঙ্কালই ছিল নারীর।"
+        }
+      ]
+    },
+    "coxs-bazar-teknaf-killing-field": {
+      "summaryBn": "টেকনাফ উপজেলা স্বাস্থ্য কমপ্লেক্সের পেছনে ও উপজেলা পরিষদের পশ্চিমে নাইট্যং পাহাড়ের পাদদেশে পল্লানপাড়া এলাকা এবং সংলগ্ন পাকিস্তানি সেনা ক্যাম্প চত্বর ১৯৭১ সালে টেকনাফের বৃহত্তম বধ্যভূমি ও গণকবর ছিল। পাকিস্তানি হানাদার বাহিনী কক্সবাজার, উখিয়া, রামু ও চকরিয়াসহ বিভিন্ন এলাকা থেকে মুক্তিযোদ্ধা ও অসংখ্য নারী-পুরুষকে ধরে এনে এখানে নির্যাতন ও ধর্ষণের পর হত্যা করে গণকবর দিত। ১৮ ডিসেম্বর ১৯৭১ মিত্রবাহিনীর ক্যাপ্টেন বিজয় সিং, টেকনাফ থানা সংগ্রাম কমিটির সদস্য-সচিব মাস্টার আবদুস শুক্কুর, থানার সার্কেল অফিসার ও মুক্তিযোদ্ধা ইসমাইল হোসেন বাঙালির নেতৃত্বে পল্লানপাড়া বধ্যভূমি থেকে হাত-চোখ বাঁধা ২৮টি মরদেহ উদ্ধার করা হয়, এবং এর আগের দিন চকরিয়ার কাকারার শহীদ মুক্তিযোদ্ধা আব্দুল হামিদের মরদেহ তাঁর ভাই শনাক্ত করে নিয়ে যান। এছাড়া মুক্তিযুদ্ধ শেষে টেকনাফ সেনানিবাস ও ক্যাম্পসংলগ্ন গণকবর থেকে বিভিন্ন সূত্রে ৭৭ থেকে কমপক্ষে ১১৫ জন মানুষের মাথার খুলি ও নরকঙ্কাল উদ্ধার করা হয়।",
+      "summaryEn": "Situated at Pallanpara at the foot of Naitong Hill (behind the Teknaf Upazila Health Complex and west of the Upazila Parishad) and adjoining the Teknaf Pakistani Army camp, this complex served as Teknaf's largest killing field and mass grave in 1971. Pakistani soldiers brought freedom fighters and countless men and women abducted from Cox's Bazar, Ukhia, Ramu, and Chakaria to the hill, subjecting them to torture, rape, and execution before dumping them in pits. On 18 December 1971, a team led by Allied Forces Captain Bijoy Singh, Teknaf Thana Sangram Committee member-secretary Master Abdus Shukkur, the Circle Officer, and freedom fighter Ismail Hossain Bangali discovered 28 bodies—many with bound hands or blindfolds—at Pallanpara, one day after the brother of martyred freedom fighter Abdul Hamid of Kakara (Chakaria) recovered his remains. Post-liberation exhumations near the Teknaf army camp and cantonment further recovered between 77 (per Dainik Bangla, Sukumar Biswas, and Dr. M. A. Hasan) and at least 115 human skulls and skeletons (per Prof. Mahbubul Haque).",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১৮ ডিসেম্বর ১৯৭১-এ পল্লানপাড়া বধ্যভূমি আবিষ্কৃত)",
+        "displayEn": "1971 (Pallanpara killing field discovered 18 December 1971)"
+      },
+      "casualties": {
+        "min": 28,
+        "max": 115,
+        "displayBn": "২৮–১১৫+ জন (পল্লানপাড়ায় ২৮ লাশ; সেনানিবাসের সামনে ৭৭–১১৫ নরকঙ্কাল)",
+        "displayEn": "28–115+ (28 bodies at Pallanpara; 77–115 skeletons near Teknaf camp)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "28 corpses found at Pallanpara on 18 Dec 1971 (plus Abdul Hamid retrieved 17 Dec)",
+            "note": "Jagannath Barua entry documenting Pallanpara killing field at foot of Naitong Hill"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "77 human skeletons in mass grave in front of Teknaf cantonment",
+            "note": "Liberation War Museum compilation citing Biswas (2000) pp. 59–60"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "77 human skeletons in mass grave in front of Teknaf cantonment",
+            "note": "Liberation War Museum compilation citing Dr. M. A. Hasan p. 382"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "77 human skeletons in mass grave in front of Teknaf cantonment",
+            "note": "Sukumar Biswas entry in Muktijuddho Kosh Vol. 2"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "At least 115 human skulls and bones recovered near Teknaf army camp",
+            "note": "Testimony of Prof. Mahbubul Haque recorded in archive post #370283"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আব্দুল হামিদ"
+      ],
+      "memorialStatus": "Local freedom fighters reburied the Pallanpara bodies in an adjacent mass grave after 18 December 1971; according to veteran politician Anwar Mia, no visible trace remains of the western hill killing field.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "জগন্নাথ বড়ুয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500484,
+          "archiveUrl": "https://songramernotebook.com/archives/500484",
+          "evidenceSnippetBn": "পল্লানপাড়া বধ্যভূমি ও গণকবর (টেকনাফ, কক্সবাজার) টেকনাফ উপজেলা স্বাস্থ্য কমপ্লেক্সের পেছনের নাইট্যং পাহাড়ের পাদদেশে অবস্থিত।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৫৯–৬০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370283,
+          "archiveUrl": "https://songramernotebook.com/archives/370283",
+          "evidenceSnippetBn": "কক্সবাজারের টেকনাফে সেনানিবাসের সামনের কবর থেকে ৭৭টি নরকংকাল পাওয়া গেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370283,
+          "archiveUrl": "https://songramernotebook.com/archives/370283",
+          "evidenceSnippetBn": "কক্সবাজারে উখিয়া, রামু, চকরিয়াসহ বিভিন্ন স্থানের মানুষজনকে ধরে এনে পাকিস্তানি হানাদাররা এ হত্যাযজ্ঞ চালায়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370283,
+          "archiveUrl": "https://songramernotebook.com/archives/370283",
+          "evidenceSnippetBn": "অন্যসূত্রে বলা হয়েছে–কক্সবাজারের টেকনাফে সেনানিবাসের সামনের কবর থেকে ৭৭টি নরকংকাল পাওয়া গেছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370283,
+          "archiveUrl": "https://songramernotebook.com/archives/370283",
+          "evidenceSnippetBn": "যুদ্ধ শেষে এই বধ্যভূমি থেকেই কমপক্ষে ১১৫ জন মানুষের হাড় ও মাথার খুলি উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484254,
+          "archiveUrl": "https://songramernotebook.com/archives/484254",
+          "evidenceSnippetBn": "টেকনাফের সেনানিবাসের সামনের কবরে ৭৭টি নরকঙ্কাল পাওয়া গেছে।"
+        }
+      ]
+    },
+    "coxs-bazar-maheshkhali-killing-field": {
+      "summaryBn": "১৯৭১ সালে মুক্তিযুদ্ধের সময় কক্সবাজারের মহেশখালী উপজেলার আদিনাথ মন্দির সংলগ্ন পাহাড়ের তিনটি স্থানে—মইজ্ঞার ঘোনা, মহন্ত ঘোনা ও মোতঘোনায়—পাকিস্তানি হানাদার বাহিনী বধ্যভূমি গড়ে তোলে। কক্সবাজার জেলা সিপিবির সভাপতি কমরেড দিলীপ দাশের বিবরণ অনুযায়ী, দখলদার সেনারা নিরীহ নারী ও পুরুষদের ধরে এই পাহাড়ি ঘোনাগুলোতে নিয়ে এসে নির্মমভাবে হত্যা করত।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani forces operated three killing grounds on the hills adjacent to Adinath Temple in Maheshkhali Upazila, specifically at Moijjar Ghona, Mahanta Ghona, and Motghona. According to Cox's Bazar district Communist Party president Comrade Dilip Dash, occupation troops abducted civilian men and women and marched them into these hillside hollows for brutal execution.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অগণিত নারী-পুরুষ",
+        "displayEn": "Uncounted civilians (men & women)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370284,
+          "archiveUrl": "https://songramernotebook.com/archives/370284",
+          "evidenceSnippetBn": "কক্সবাজার জেলা সিপিবি’র সভাপতি কমরেড দিলীপ দাশ জানান, আদিনাথ পাহাড়ের মইজ্ঞার ঘোনা, মহন্ত ঘোনা ও মোতঘোনায় পাক বাহিনী হত্যাকান্ড চালায়।"
+        }
+      ]
+    },
+    "coxs-bazar-moddhom-nuniachhara": {
+      "summaryBn": "১৯৭১ সালে পাকিস্তানি হানাদার বাহিনী কক্সবাজার শহরের মধ্যম নুনিয়াছড়া ফিশারি ঘাট এলাকায় শহীদ মুক্তিযোদ্ধা ফরহাদসহ ছয়জন মুক্তিযোদ্ধাকে গুলি করে হত্যা করে। মুক্তিযুদ্ধবিষয়ক গবেষক অধ্যাপক মাহবুবুল হকের তথ্যমতে, পার্শ্ববর্তী শহরতলির কুতুবদিয়া পাড়ার ফদনার ডেইল এবং উত্তর নুনিয়াছড়ার শেষ সীমানা গোলার জুড়া এলাকাতেও কয়েকজন মুক্তিযোদ্ধাকে গুলি করে হত্যা করা হয়, যদিও বর্তমানে এসব স্থানে কোনো স্মৃতিচিহ্ন অবশিষ্ট নেই।",
+      "summaryEn": "In 1971, Pakistani forces shot dead Shaheed freedom fighter Farhad along with five fellow freedom fighters at the Moddhom Nuniachhara Fishery Ghat area in Cox's Bazar town. According to Liberation War researcher and local resident Prof. Mahbubul Haque, additional freedom fighters were also executed nearby at Fadnar Deil in suburban Kutubdia Para and Golar Jura at the outer edge of Uttar Nuniachhara, though no memorial markers remain at any of these sites.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": null,
+        "displayBn": "অন্তত ৬ জন মুক্তিযোদ্ধা (মধ্যম নুনিয়াছড়া ফিশারি ঘাটে ৬ জনসহ পার্শ্ববর্তী স্থানে আরও কয়েকজন)",
+        "displayEn": "At least 6 freedom fighters (6 at Moddhom Nuniachhara Fishery Ghat plus others nearby)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "6 freedom fighters at Moddhom Nuniachhara Fishery Ghat (including Farhad), plus several more at Fadnar Deil and Golar Jura",
+            "note": "Account of Liberation War researcher Prof. Mahbubul Haque"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ফরহাদ"
+      ],
+      "memorialStatus": "No memorial markers or physical traces remain at the sites.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370285,
+          "archiveUrl": "https://songramernotebook.com/archives/370285",
+          "evidenceSnippetBn": "তিনি বলেন, “মধ্যম নুনিয়াছড়া ফিসারি ঘাট এলাকায় শহীদ মুক্তিযোদ্ধা ফরহাদসহ ৬জন মুক্তিযোদ্ধাকে হত্যা করা হয়”।"
+        }
+      ]
+    },
+    "coxs-bazar-scout-bhaban-killing-field": {
+      "summaryBn": "কক্সবাজার বিমানবন্দরের নিকটবর্তী এ কে এম মোজাম্মেল হক সড়কে অবস্থিত বাংলাদেশ স্কাউট ভবনে ১৯৭১ সালে ইপিআরের সদর দপ্তর ছিল, যা দখলের পর পাকিস্তানি হানাদার বাহিনী সামরিক ক্যাম্প ও বধ্যভূমিতে পরিণত করে। এখানে মুক্তিযোদ্ধা ও প্রগতিশীল মানুষদের ধরে এনে নির্যাতন ও গুলি করে হত্যা করা হতো এবং ফায়ার ব্রিগেডের এক চালকের কন্যাসহ বহু নারীকে পাকিস্তানি সেনা ও রাজাকাররা ধরে এনে পাশবিক নির্যাতন চালায়। কক্সবাজার শহরে সশস্ত্র মুক্তিযুদ্ধের সর্বপ্রথম অভিযানস্থল হিসেবে পরিচিত এই বধ্যভূমি ও গণকবরের স্মৃতি রক্ষায় পরবর্তীকালে সরকারের উদ্যোগে এখানে মুক্তিযোদ্ধা কমপ্লেক্স নির্মিত হয়েছে।",
+      "summaryEn": "Located on AKM Mozammel Haque Road near Cox's Bazar Airport, the Bangladesh Scout Bhaban housed the EPR headquarters in 1971 until Pakistani forces occupied it and turned the compound into a military camp, killing field, and mass grave. Soldiers and local Razakars brought freedom fighters and progressive citizens here for torture and execution by gunfire, and subjected numerous abducted women—including a Fire Brigade driver's daughter—to brutal abuse. Also notable as the site of the first armed Liberation War operation in Cox's Bazar town, the compound now houses a government-built Muktijoddha Complex preserving the memory of the martyrs.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মুক্তিযোদ্ধা ও প্রগতিশীল মানুষ",
+        "displayEn": "Multiple freedom fighters & progressive civilians",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A Muktijoddha Complex has been built at the site by the government to preserve the memory of the Liberation War and freedom fighters.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "জগন্নাথ বড়ুয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501247,
+          "archiveUrl": "https://songramernotebook.com/archives/501247",
+          "evidenceSnippetBn": "সৈকত সংলগ্ন রেস্ট হাউজ তাদের প্রধান নির্যাতনকেন্দ্র হলেও স্কাউট ভবনকে তারা বধ্যভূমিতে পরিণত করে।"
+        }
+      ]
+    },
+    "coxs-bazar-dakshin-baharchhara-radar-station": {
+      "summaryBn": "১৯৭১ সালের ৫ মে পাকিস্তানি হানাদার বাহিনী কক্সবাজারে প্রবেশের পর ৬ মে থেকে ভারতীয় মিত্রবাহিনীর কক্সবাজার বিমানবন্দরে বোমা হামলার (৬ ডিসেম্বর) পূর্ব পর্যন্ত কক্সবাজার সদর উপজেলার দক্ষিণ বাহারছড়া রাডার স্টেশনের পাদদেশকে বধ্যভূমি হিসেবে ব্যবহার করে। বাড়িঘর থেকে মুক্তিকামী মানুষদের তুলে এনে এখানে একাধিক গণহত্যা চালিয়ে অর্ধশতাধিক নিরস্ত্র মানুষকে হত্যা করা হয়। নিহতদের অধিকাংশই দূর-দূরান্তের মানুষ হওয়ায় কারও পরিচয় শনাক্ত করা সম্ভব হয়নি এবং হত্যার পর বহু মরদেহ এখানেই গণকবরে মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "Following their arrival in Cox's Bazar on 5 May 1971, Pakistani forces used the foot of the Dakshin Baharchhara Radar Station in Cox's Bazar Sadar as an execution ground from 6 May until just prior to the Indian Allied Forces bombing of Cox's Bazar Airport on 6 December. Soldiers carried out multiple massacres here against pro-liberation civilians abducted from their homes, killing more than fifty people. Because the victims were brought from distant areas, none of their identities could be established, and many of the corpses were buried in a mass grave on site.",
+      "date": {
+        "iso": "1971-05-06",
+        "displayBn": "৬ মে – ৬ ডিসেম্বর ১৯৭১-এর পূর্ব পর্যন্ত",
+        "displayEn": "6 May – before 6 December 1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": null,
+        "displayBn": "অর্ধশতাধিক মানুষ (পরিচয় অজ্ঞাত)",
+        "displayEn": "Over 50 (unidentified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "50+ unidentified victims",
+            "note": "Jagannath Barua entry covering executions from 6 May until before 6 December 1971"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "জগন্নাথ বড়ুয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499726,
+          "archiveUrl": "https://songramernotebook.com/archives/499726",
+          "evidenceSnippetBn": "৬ই মে থেকে ৬ই ডিসেম্বরের পূর্ব পর্যন্ত পাকবাহিনী এখানে অর্ধশতাধিক মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "coxs-bazar-uttar-nuniachhara-mosque-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ৫ মে কক্সবাজার দখলের পর পাকিস্তানি হানাদার বাহিনী ইপিআর ব্যারাকসহ শহরের কয়েকটি স্থানে ক্যাম্প স্থাপন করে বাঙালি ইপিআর সদস্যদের নিরস্ত্র করে ব্রাশফায়ারে হত্যা করে এবং বাঁকখালী নদীর মোহনা ও তীরে একাধিক গণহত্যা চালায়। রাজাকার ও শান্তি কমিটির সহযোগিতায় সিপাহি আবুল হোসেনসহ আরও কয়েকজনকে ধরে এনে উত্তর নুনিয়ারছড়ায় বর্তমান সিসিডিবি কার্যালয় সংলগ্ন এলাকায় ব্রাশফায়ারে হত্যা করা হয়; এসব গণহত্যায় হাবিলদার এজাহার, ল্যান্স নায়েক আবদুল লতিফ, সিপাহি আক্তার আহমদ, মেছের আলী, নায়েক জোনাব আলী, সিগন্যাল সিপাহি নূরুল আলম, ছাত্রনেতা সুভাষ দে এবং চট্টগ্রাম বিশ্ববিদ্যালয়ের ইউওটিসি ক্যাডেট ফরহাদসহ বহু মানুষ শহীদ হন। গণহত্যার পর স্থানীয় বাসিন্দারা শহীদদের মরদেহ উদ্ধার করে উত্তর নুনিয়ারছড়ার বাহারছড়া বধ্যভূমি সংলগ্ন মসজিদের কবরস্থানে একত্রে সমাহিত করেন।",
+      "summaryEn": "After occupying Cox's Bazar on 5 May 1971 and establishing camps at Saikat Girls' High School, Cox's Bazar Govt. Women's College, and the EPR barracks, Pakistani troops disarmed Bengali EPR personnel and shot them by brushfire before carrying out further massacres along the Bankkhali River estuary and riverbank. Aided by local Razakars and Peace Committee members, soldiers also abducted Sepoy Abul Hossain and others and executed them near the present CCDB office in Uttar Nuniachhara; martyrs included EPR personnel Havildar Ejahar, Lance Naik Abdul Latif, Sepoy Aktar Ahmad, Sepoy Mechher Ali, Naik Jonab Ali, and Signal Sepoy Nurul Alam, alongside progressive student leader Subhash Dey and Chittagong University UOTC Cadet Farhad. Local residents recovered the bodies and buried the martyrs together in a mass grave at the mosque cemetery in Uttar Nuniachhara.",
+      "date": {
+        "iso": "1971-05-05",
+        "displayBn": "৫ মে ১৯৭১ ও তৎপরবর্তী",
+        "displayEn": "5 May 1971 and aftermath"
+      },
+      "casualties": {
+        "min": 9,
+        "max": null,
+        "displayBn": "অসংখ্য (ইপিআর সদস্য ও ছাত্রনেতাসহ অন্তত ৯ শহীদের নাম জানা)",
+        "displayEn": "Multiple (at least 9 named martyrs including EPR personnel & students)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "9+ named (many buried together in mass grave)",
+            "note": "Jagannath Barua entry naming 7 EPR personnel, student leader Subhash Dey, CU UOTC Cadet Farhad, and others"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local Razakars & Peace Committee"
+      ],
+      "namedMartyrs": [
+        "হাবিলদার এজাহার",
+        "ল্যান্স নায়েক আবদুল লতিফ",
+        "সিপাহি আক্তার আহমদ",
+        "সিপাহি মেছের আলী",
+        "নায়েক জোনাব আলী",
+        "সিগন্যাল সিপাহি নূরুল আলম",
+        "সিপাহি আবুল হোসেন",
+        "সুভাষ দে",
+        "ফরহাদ"
+      ],
+      "memorialStatus": "Martyrs' bodies were interred together in the mosque cemetery in Uttar Nuniachhara adjacent to the Baharchhara killing field.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "জগন্নাথ বড়ুয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497457,
+          "archiveUrl": "https://songramernotebook.com/archives/497457",
+          "evidenceSnippetBn": "গণহত্যার পর স্থানীয় জনগণ শহীদদের লাশগুলাে উদ্ধার করে উত্তর নুনিয়ারছড়ার বাহারছড়ার বধ্যভূমি সংলগ্ন মসজিদের কবরস্থানে সমাহিত করে।"
+        }
+      ]
+    },
+    "coxs-bazar-teknaf-health-complex-killing-field": {
+      "summaryBn": "১৯৭১ সালে মুক্তিযুদ্ধের সময় পাকিস্তানি হানাদার বাহিনী টেকনাফের সাতজনের অধিক মুক্তিযোদ্ধা ও নিরীহ সাধারণ মানুষকে ধরে এনে টেকনাফ স্বাস্থ্য কমপ্লেক্স সংলগ্ন বধ্যভূমিতে নির্মমভাবে হত্যা করে। রাজাকারদের প্ররোচনায় হানাদাররা মুক্তিযোদ্ধা আমিনুল ইসলামকে আটক করে মরিচ্যা সড়ক ও আমিন সড়ক হয়ে হেচ্ছা খালে নিয়ে হত্যা করার পর অন্যান্য বহু শহীদের সঙ্গে হাসপাতাল সংলগ্ন এই গণকবরে সমাহিত করে। ১৯৭২ সালের ২৫ ফেব্রুয়ারি এম আবদুস শুক্কুর, প্রফেসর মোহাম্মদ ইউছুপ, আমিনুজ্জামান ও ওমর ছিদ্দিক মেম্বারসহ স্থানীয়রা এখান থেকে বহু শহীদের হাড়গোড় ও কঙ্কাল সংগ্রহ করে দাফন করেন এবং পরে পুরাতন হাসপাতালের (থানার) সামনে একটি স্মৃতিস্তম্ভ নির্মিত হয়, যা বর্তমানে পরিত্যক্ত অবস্থায় রয়েছে ও মাঠটি ঈদগাহ ময়দান হিসেবে ব্যবহৃত হচ্ছে।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani forces abducted and murdered more than seven freedom fighters of Teknaf along with innocent civilians at this killing field and mass grave adjoining the old Teknaf Health Complex. Instigated by Razakars, troops captured freedom fighter Aminul Islam, led him via Maricha Road and Amin Road to Hechha Khal where he was killed, and buried him alongside numerous other martyred freedom fighters in the hospital-adjacent mass grave. On 25 February 1972, M. Abdus Shukkur, Prof. Mohammad Yusuf, Aminuzzaman, Omar Siddiq Member, and others exhumed and properly buried the martyrs' bones and skeletons; a monument later built in front of the old hospital (opposite Teknaf Thana) now stands abandoned while the ground serves as an Eidgah field.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (২৫ ফেব্রুয়ারি ১৯৭২-এ হাড়গোড় ও কঙ্কাল সংগ্রহ ও দাফন)",
+        "displayEn": "1971 (remains collected and buried 25 February 1972)"
+      },
+      "casualties": {
+        "min": 7,
+        "max": null,
+        "displayBn": "৭ জনের অধিক মুক্তিযোদ্ধা ও নিরীহ মানুষ",
+        "displayEn": "Over 7 freedom fighters & civilians",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "7+ freedom fighters and civilians",
+            "note": "Jagannath Barua entry noting over 7 Teknaf freedom fighters killed and many buried in the hospital-adjacent mass grave"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "আমিনুল ইসলাম"
+      ],
+      "memorialStatus": "A memorial plaque and monument were built beside the cemetery in front of the old hospital (opposite Teknaf Thana), though the monument now stands abandoned and the ground is used as an Eidgah Maidan.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "জগন্নাথ বড়ুয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499422,
+          "archiveUrl": "https://songramernotebook.com/archives/499422",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনী এ বধ্যভূমিতে বিভিন্ন সময়ে টেকনাফের ৭ জনের অধিক মুক্তিযোদ্ধাকে ধরে এনে নির্মমভাবে হত্যা করে।"
+        }
+      ]
+    },
+    "coxs-bazar-gorokghata-bazar-killing-field": {
+      "summaryBn": "মহেশখালী উপজেলার গোরকঘাটা বাজারকে স্থানীয় ইতিহাসে এ উপজেলার প্রথম বধ্যভূমি হিসেবে চিহ্নিত করা হয়। ১৯৭১ সালে কক্সবাজার থেকে ট্রলারে আসা পাকিস্তানি সেনারা গোরকঘাটা বাজারে রাজাকারদের সঙ্গে মিলিত হয়ে বাজারের হিন্দু ও মুসলিম সওদাগরদের ধরে নিয়ে যায় এবং বাজারের ভেতরের ছোট জোয়ার-ভাটার খালের পাড়ে আটজন হিন্দু সওদাগর ও তাঁদের কর্মচারীদের হাত-পা বেঁধে গুলি করে হত্যা করে রাতের জোয়ারে লাশ ভাসিয়ে দেয়। এক মুসলিম বন্দি মরহুম মীর আহামদ খলীফা স্থানীয় মুসলিম লীগ নেতার মধ্যস্থতায় ছাড়া পেলেও, ১৯৭৫-পরবর্তী সময়ে বধ্যভূমির ওই স্থানটি মাছ বাজারে রূপান্তরিত হয়ে তার ঐতিহাসিক চিহ্ন হারিয়েছে।",
+      "summaryEn": "Gorokghata Bazar is remembered in local Liberation War accounts as the first killing field in Maheshkhali Upazila. After arriving by trawler from Cox's Bazar and joining local Razakars at Gorokghata Bazar, Pakistani troops rounded up prominent Hindu and Muslim merchants, bound eight Hindu merchants and their employees beside a small tidal canal inside the market, shot them dead with rifle fire, and cast their bodies into the night tide. Although one Muslim captive, Mir Ahamad Khalifa, was released after intervention by a local Muslim League chairman, the execution site was later converted into a fish market after 1975, erasing its physical character.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": null,
+        "displayBn": "অন্তত ৮ জন হিন্দু সওদাগর ও তাঁদের কর্মচারী",
+        "displayEn": "At least 8 Hindu merchants & their employees",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "8 Hindu merchants plus their employees",
+            "note": "Informant Hasan Sorwar Kajol citing verified manuscript preserved by Maheshkhali freedom fighters Saleh Ahamad and Dr. Firoz Khan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; converted into a fish market after 1975.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 77715,
+          "archiveUrl": "https://songramernotebook.com/archives/77715",
+          "evidenceSnippetBn": "বাজারের ভিতরে চোট্ট একটা জোয়ার ভাটার খাল ছিল এই খালের পাশেই ৮ জন হিন্দু সওদাগর ও তাদের কর্মচারীদের হাত পা বেধে পেলে প্রতি দুইজনকে একটি একটি রাইফেলের ফায়ার করে তাদের মৃত্যু নিশ্চিত করে।"
+        }
+      ]
+    }
+  }
+}

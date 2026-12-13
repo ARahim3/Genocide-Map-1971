@@ -191,6 +191,81 @@
       "titleBn": "সংগ্রামের নোটবুক ডিজিটাল আর্কাইভ",
       "url": "https://songramernotebook.com",
       "type": "digital_archive"
+    },
+    "gyankosh-vol8": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 8)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (৮ম খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "8",
+      "type": "encyclopedia"
+    },
+    "gyankosh-vol4": {
+      "title": "Encyclopedia of Bangladesh Liberation War (Vol. 4)",
+      "titleBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ (৪র্থ খণ্ড)",
+      "publisher": "Asiatic Society of Bangladesh",
+      "publisherBn": "বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "volume": "4",
+      "type": "encyclopedia"
+    },
+    "muktijuddho-kosh-vol4": {
+      "title": "Muktijuddho Kosh (Vol. 4)",
+      "titleBn": "মুক্তিযুদ্ধ কোষ (চতুর্থ খণ্ড)",
+      "editor": "Prof. Muntasir Mamoon",
+      "editorBn": "অধ্যাপক মুনতাসীর মামুন",
+      "volume": "4",
+      "type": "book"
+    },
+    "regional-history-bd-vol3": {
+      "title": "Regional History of Bangladesh Liberation War (Vol. 3)",
+      "titleBn": "মুক্তিযুদ্ধের আঞ্চলিক ইতিহাস (তৃতীয় খণ্ড)",
+      "author": "Abu Mohammad Delwar Hossain",
+      "authorBn": "আবু মোহাম্মদ দেলোয়ার হোসেন",
+      "volume": "3",
+      "type": "book"
+    },
+    "daily-bangla-1972-02-03": {
+      "title": "Dainik Bangla (3 February 1972)",
+      "titleBn": "দৈনিক বাংলা (৩ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-02-07": {
+      "title": "Dainik Bangla (7 February 1972)",
+      "titleBn": "দৈনিক বাংলা (৭ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-05-05": {
+      "title": "Dainik Bangla (5 May 1972)",
+      "titleBn": "দৈনিক বাংলা (৫ মে ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-05-14": {
+      "title": "Dainik Bangla (14 May 1972)",
+      "titleBn": "দৈনিক বাংলা (১৪ মে ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-janakantha-1999-12-12": {
+      "title": "Daily Janakantha (12 December 1999)",
+      "titleBn": "দৈনিক জনকণ্ঠ (১২ ডিসেম্বর ১৯৯৯)",
+      "year": 1999,
+      "type": "newspaper"
+    },
+    "ahmed-chuadanga-muktijuddher-itihas": {
+      "title": "Chuadanga Jelar Muktijuddher Itihas",
+      "titleBn": "চুয়াডাঙ্গা জেলার মুক্তিযুদ্ধের ইতিহাস",
+      "author": "Rajib Ahmed",
+      "authorBn": "রাজিব আহমেদ",
+      "type": "book"
+    },
+    "daily-bangla-1972-02-19": {
+      "title": "Dainik Bangla (19 February 1972)",
+      "titleBn": "দৈনিক বাংলা (১৯ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
     }
   }
 }

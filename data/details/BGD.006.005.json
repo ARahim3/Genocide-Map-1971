@@ -1,0 +1,1008 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.006.005",
+    "district": "Chapainababganj",
+    "districtBn": "চাঁপাইনবাবগঞ্জ",
+    "lastUpdated": "2026-12-13"
+  },
+  "sites": {
+    "chapainababganj-shamshanghat-killing-field": {
+      "summaryBn": "চাঁপাইনবাবগঞ্জ শহরের উত্তর-পশ্চিম প্রান্তে মহানন্দা নদীর তীরে অবস্থিত শ্মশানঘাট ছিল ১৯৭১ সালে পাকিস্তানি হানাদার বাহিনী ও তাদের সহযোগীদের অন্যতম প্রধান বধ্যভূমি। ১৯ এপ্রিলের হামলা থেকে শুরু করে ১৬–১৮ জুন তিন দিনে প্রায় অর্ধশত, ৪ আগস্ট আটক ১৫ জন এবং ৫ আগস্ট আরও ১০–১২ জনসহ শত শত স্বাধীনতাকামী বাঙালিকে মেজর শেরওয়ানি, মেজর ইউনুস, সুবেদার ফিরোজ আহম্মেদ ও লতিফ মিনিস্টারদের নির্দেশে এখানে গুলি করে ও বুলেট বাঁচাতে জবাই করে হত্যা করা হয়। হত্যার পর কিছু লাশ মাটিতে পুঁতে ফেলা হলেও অধিকাংশ মৃতদেহ মহানন্দা নদীতে ভাসিয়ে দেওয়া হতো; ৫ আগস্ট গুলিবিদ্ধ আবদুর রহমান মন্টু নদীতে ভেসে অপর পাড়ে পৌঁছালেও সেবা-শুশ্রূষার কিছুক্ষণ পর শহীদ হন। এ বধ্যভূমিতে কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি; বর্তমানে এর একটি অংশে ঘরবাড়ি উঠেছে এবং অনেকটা মহানন্দা নদীতে বিলীন হয়ে গেছে।",
+      "summaryEn": "Located on the banks of the Mahananda River at the northwestern edge of Chapainawabganj town, the Shamshanghat served throughout 1971 as a major killing field of the Pakistan Army and local collaborators. Beginning with the 19 April assault, soldiers under officers including Major Sherwani, Major Sajid, Major Yunus, Captain Cheema, and Major Iqbal executed hundreds of civilians—including roughly fifty over three days from 16 June, fifteen detained on 4 August, and ten to twelve more on 5 August—shooting captives or slaughtering them with knives to conserve ammunition before burying bodies or casting them into the Mahananda. Wounded detainee Abdur Rahman Mantu floated alive to the opposite bank on 5 August before succumbing shortly afterward; no memorial stands at the site, much of which has been built over or lost to river erosion.",
+      "date": {
+        "iso": "1971-04-19",
+        "displayBn": "১৯ এপ্রিল – আগস্ট ১৯৭১ (১৬–১৮ জুন ও ৪–৫ আগস্টের গণহত্যাসহ)",
+        "displayEn": "19 April – August 1971 (incl. 16–18 June & 4–5 August massacres)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "শত শত (নির্দিষ্ট তিন ঘটনায় ৭৫+ সহ)",
+        "displayEn": "Hundreds (incl. 75+ in dated executions)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "75+ in three dated executions (~50 on 16–18 June, 15 on 4–5 August, 10–12 on 5 August) plus many others",
+            "note": "Mazharul Islam Toru entry detailing lists prepared with collaborators and executions by shooting and slaughtering"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Hundreds",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Sherwani, Major Sajid, Major Yunus, Captain Cheema, Major Iqbal, Subedar Firoz Ahmed, Naik Modod Khan)",
+        "Latif Minister & Razakars / local collaborators"
+      ],
+      "namedMartyrs": [
+        "আবদুর রহমান মন্টু"
+      ],
+      "memorialStatus": "No memorial monument; houses have been built on part of the site and much of the riverbank area has eroded into the Mahananda River.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মাযহারুল ইসলাম তরু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503669,
+          "archiveUrl": "https://songramernotebook.com/archives/503669",
+          "evidenceSnippetBn": "চাঁপাইনবাবগঞ্জ শহরের উত্তর-পশ্চিম প্রান্তে মহানন্দা নদীর তীরে অবস্থিত নবাবগঞ্জ শ্মশানঘাটটিকে পাকহানাদার বাহিনী ও তাদের দোসররা বধ্যভূমি হিসেবে ব্যবহার করত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485665,
+          "archiveUrl": "https://songramernotebook.com/archives/485665",
+          "evidenceSnippetBn": "এ সমস্ত লাশ তৎকালীন সময়ে শহরের শ্মশানঘাটে ফেলা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370776,
+          "archiveUrl": "https://songramernotebook.com/archives/370776",
+          "evidenceSnippetBn": "চাঁপাইনবাবগঞ্জ শহরের শ্মশান ঘাটের কাছে পাকিস্তানি সেনারা শত শত মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370776,
+          "archiveUrl": "https://songramernotebook.com/archives/370776",
+          "evidenceSnippetBn": "বুলেটের খরচ বাঁচাতে বহু মানুষকে জবাই করেও হত্যা করা হয়।"
+        }
+      ]
+    },
+    "chapainababganj-rehaichar-killing-field": {
+      "summaryBn": "চাঁপাইনবাবগঞ্জ শহরের শ্মশানঘাট গণকবর থেকে প্রায় এক কিলোমিটার দূরে মহানন্দা নদীর তীরে রেহাইচর এলাকায় মুক্তিযুদ্ধকালে পাকিস্তানি সেনাবাহিনী অসংখ্য সাধারণ মানুষ, মুক্তিযুদ্ধের সমর্থক ও মুক্তিযোদ্ধাকে গুলি করে হত্যা করে। হত্যার পর লাশগুলো গর্ত করে মাটিতে পুঁতে রাখা হতো এবং স্বাধীনতা-পরবর্তী সময়ে গণকবরটি আবিষ্কৃত হয়। এ বধ্যভূমি ও গণকবরে কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি এবং নদীভাঙনে এর বড় একটি অংশ বিলীন হয়ে গেছে।",
+      "summaryEn": "Situated along the Mahananda River at Rehaichar, about one kilometer from Chapainawabganj town's Shamshanghat mass grave, this killing field and mass grave was used by Pakistani troops to execute countless civilians, pro-liberation residents, and freedom fighters. Victims were shot dead and buried in pits that were discovered after independence. No monument has been constructed at the site, and much of it has been washed away by river erosion.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য সাধারণ মানুষ ও মুক্তিযোদ্ধা",
+        "displayEn": "Countless civilians & freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless civilians and freedom fighters",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial monument; much of the site has been lost to Mahananda River erosion.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370775,
+          "archiveUrl": "https://songramernotebook.com/archives/370775",
+          "evidenceSnippetBn": "চাঁপাইনবাবগঞ্জ শহরের শ্মশান ঘাট গণকবর থেকে মাত্র এক কিলোমিটার দূরে রেহাইচর এলাকায় মহানন্দা নদীর তীরে অসংখ্যা সাধারণ মানুষ ও মুক্তিযোদ্ধাকে হত্যা করে পাকিস্তান সেনা বাহিনী।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370775,
+          "archiveUrl": "https://songramernotebook.com/archives/370775",
+          "evidenceSnippetBn": "গুলি করে হত্যা করার পর লাশগুলো গর্ত করে পুঁতে ফেলা হতো।"
+        }
+      ]
+    },
+    "chapainababganj-barogharia-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১৯ এপ্রিল পাকিস্তানি সেনারা বারোঘরিয়া এলাকায় অতর্কিত আক্রমণ চালিয়ে ঘরবাড়ি ও দোকানপাট পুড়িয়ে দেয় এবং সামনে পাওয়া নিরস্ত্র জনগণকে গুলি করে হত্যা করে ৫, ১০ বা তারও বেশি জনকে একত্রে গণকবর দেয়। পুরো মুক্তিযুদ্ধকালে নবাবগঞ্জ সদর থানার বারোঘরিয়া ইউনিয়ন পরিষদ সংলগ্ন প্রাচীন জমিদার কাচারী বাড়ির সামনের বটগাছের নিচে পাকসেনা ও রাজাকাররা অগণিত মানুষকে হত্যা করে বটগাছের পাশে প্রায় এক বিঘা আয়তনের গর্তে মাটিচাপা দিত। মেজর শেরওয়ানী, মেজর সাজিদ, মেজর ইউনুস, ক্যাপ্টেন চীমা ও মেজর ইকবাল এ অঞ্চলের হত্যাযজ্ঞ ও ধ্বংসযজ্ঞের সঙ্গে জড়িত ছিল; বর্তমানে গণকবরটির স্থানে বাড়িঘর নির্মিত হয়েছে।",
+      "summaryEn": "On 19 April 1971, Pakistani soldiers launched a surprise raid on Barogharia, torching homes and shops, shooting civilians on sight, and burying victims in groups of five, ten, or more. Throughout the war, Pakistani troops and Razakars executed countless victims beneath a banyan tree in front of the historic Zamindar Kachari Bari adjacent to Barogharia Union Parishad, interring bodies in a pit spanning roughly one bigha. Officers including Major Sherwani, Major Sajid, Major Yunus, Captain Cheema, and Major Iqbal were implicated in the atrocities; residential houses now occupy the site.",
+      "date": {
+        "iso": "1971-04-19",
+        "displayBn": "১৯ এপ্রিল ১৯৭১ থেকে (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "From 19 April 1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অগণিত মানুষ (প্রায় এক বিঘা আয়তনের গণকবরে)",
+        "displayEn": "Countless victims (in ~1-bigha mass grave)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Groups of 5, 10, or more buried together",
+            "note": "Dilruba Begum entry recording mass burials from 19 April 1971 onward"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless victims in a ~1-bigha pit",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Sherwani, Major Sajid, Major Yunus, Captain Cheema, Major Iqbal)",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unpreserved; residential houses have been built over the mass grave site.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485665,
+          "archiveUrl": "https://songramernotebook.com/archives/485665",
+          "evidenceSnippetBn": "তাছাড়া বারোঘরিয়া এলাকায় ৫ জন, ১০ জন বা তারও বেশি মানুষকে একত্রে গণকবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370777,
+          "archiveUrl": "https://songramernotebook.com/archives/370777",
+          "evidenceSnippetBn": "নবাবগঞ্জ সদর থানার বারোঘরিয়া ইউনিয়ন পরিষদ সংলগ্ন প্রাচীন জমিদার কাচারী বাড়ির সামনের বটগাছের নিচে পাক হান্দার বাহিনী ও রাজাকাররা মুক্তিযুদ্ধের সময় অগণিত মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370777,
+          "archiveUrl": "https://songramernotebook.com/archives/370777",
+          "evidenceSnippetBn": "নিহতদের বটগাছের পাশে গর্তে (আয়তনে প্রায় এক বিঘা) ফেলে মাটিচাপা দিত তারা।"
+        }
+      ]
+    },
+    "chapainababganj-rohanpur-ab-school": {
+      "summaryBn": "গোমস্তাপুর উপজেলার রহনপুর এবি উচ্চ বিদ্যালয়ে মুক্তিযুদ্ধকালে পাকিস্তানি সেনাবাহিনী ক্যাম্প ও নির্যাতনকেন্দ্র স্থাপন করে এবং স্কুলের পেছনে পুনর্ভবা নদীর তীর ও সংলগ্ন খোলা জায়গাকে বধ্যভূমি ও গণকবরে পরিণত করে। স্থানীয় দালালদের সহায়তায় বিভিন্ন গ্রাম থেকে নিরীহ মানুষদের ধরে এনে শ্রেণিকক্ষে আটকে অকথ্য নির্যাতনের পর গুলি, ব্রাশফায়ার, বেয়নেট বা জবাই করে হত্যা করা হতো এবং অনেক জীবন্ত বা আধমরা মানুষকেও মাটিচাপা দেওয়া হয়েছিল। এক দিনেই বোয়ালিয়া ইউনিয়নের ঘাটনগর, গৌরীপুর, দরবারপুর, লক্ষ্মীনারায়ণপুর, গৌড়তলা, কাঞ্চনতলা ও নওদাপাড়া গ্রাম থেকে ২৫০ জনকে ধরে এনে এখানে হত্যা করা হয়, যাঁদের মধ্যে ১৩৩ জনের নাম জানা গেছে; বর্তমানে এ বধ্যভূমি ও গণকবরে একটি স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani occupation forces turned Rohanpur A.B. High School in Gomastapur into a military camp and torture center, using adjacent open ground and the Punarbhaba riverbank behind the school as a killing field and mass grave. Captives rounded up from surrounding villages with local collaborators' help were tortured inside classrooms and killed by gunfire, bayonets, or slaughtering, with some victims even buried alive or half-dead. On a single day, 250 villagers from seven villages of Boalia Union were brought here and massacred—133 of whom have been identified; a memorial monument now stands at the site.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 250,
+        "max": null,
+        "displayBn": "২৫০+ জন (একদিনেই ২৫০ জন, ১৩৩ জনের নাম জানা)",
+        "displayEn": "250+ (250 killed in a single day; 133 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Many civilians tortured, shot, bayoneted, or buried alive",
+            "note": "Mazharul Islam Toru entry on Rohanpur A.B. High School camp and killing field"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "250 killed in a single day from 7 Boalia Union villages (133 named) plus countless others",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial monument has been erected at the killing field and mass grave.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "মাযহারুল ইসলাম তরু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502999,
+          "archiveUrl": "https://songramernotebook.com/archives/502999",
+          "evidenceSnippetBn": "রহনপুর উচ্চ বিদ্যালয় বধ্যভূমিতে লাইনে দাঁড় করিয়ে ব্রাশ ফায়ার করে অনেককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370779,
+          "archiveUrl": "https://songramernotebook.com/archives/370779",
+          "evidenceSnippetBn": "এর মধ্যে উপজেলার বোয়ালিয়া ইউনিয়নের ঘাট নগর, গৌরিপুর, দরবারপুর, লক্ষীনারায়নপুর, গৌড়তলা, কাঞ্চনতলা ও নওদাপাড়ার একই দিনে ২৫০ জনকে ধরে এনে এই স্থানে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370779,
+          "archiveUrl": "https://songramernotebook.com/archives/370779",
+          "evidenceSnippetBn": "অন্যত্র বর্ণনা রয়েছে – চাঁপাইনবাবগঞ্জের গোমস্তাপুর থানার রহনপুর হাই স্কুলের পেছনে পুনর্ভবা নদীন তীর ছিল পাক হানাদার বাহিনীর অন্যতম বধ্যভূমি।"
+        }
+      ]
+    },
+    "chapainababganj-rohanpur-stationpara": {
+      "summaryBn": "চাঁপাইনবাবগঞ্জ জেলা সদর থেকে প্রায় ৩৫ কিলোমিটার দূরে গোমস্তাপুর উপজেলার পুনর্ভবা নদীর তীরে রহনপুর রেলস্টেশন সংলগ্ন বধ্যভূমিটি জেলার অন্যতম বৃহৎ বধ্যভূমি হিসেবে পরিচিত। ১৯৭১ সালের এপ্রিল মাস থেকে রহনপুরে সেনাছাউনি গড়ে তুলে পাকিস্তানি বাহিনী ও তাদের দেশীয় দোসররা আশপাশের বিভিন্ন এলাকা থেকে নিরীহ বাঙালিদের ধরে এনে বন্দি রাখত এবং স্টেশনপাড়া এলাকায় নির্যাতন ও গুলি করে শত শত মানুষকে হত্যা করে মাটিচাপা দিত। আশপাশে নিহতদের লাশও এনে এখানে গণকবর দেওয়া হতো; বর্তমানে শহীদদের স্মরণে এখানে একটি স্মৃতিস্তম্ভ নির্মিত রয়েছে।",
+      "summaryEn": "Located adjacent to Rohanpur Railway Station along the Punarbhaba River in Gomastapur, about 35 kilometers from Chapainawabganj town, this site is recorded as the largest killing field in the district. Beginning in April 1971, Pakistani forces based at their Rohanpur garrison and local collaborators detained civilians from surrounding areas, torturing and shooting hundreds at Stationpara and burying them alongside bodies brought from nearby killings. A memorial monument now marks the mass grave.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ থেকে (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "From April 1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "শত শত (জেলার অন্যতম বৃহৎ বধ্যভূমি)",
+        "displayEn": "Hundreds (described as the district's largest killing field)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "District's largest killing field & mass grave",
+            "note": "Roya Muntasir entry documenting killings and mass burials from April 1971"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Hundreds of unnamed martyrs",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial monument stands at the Stationpara mass grave.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রয়া মুনতাসীর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485883,
+          "archiveUrl": "https://songramernotebook.com/archives/485883",
+          "evidenceSnippetBn": "১৯৭১ সালের এপ্রিল মাসে পাকিস্তানি সেনারা রহনপুর ও আশেপাশের এলাকা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করত।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370778,
+          "archiveUrl": "https://songramernotebook.com/archives/370778",
+          "evidenceSnippetBn": "১৯৭১ সালে পাকিস্তানি সেনাবাহিনী এ দেশীয় দোসরদের সহায়তায় গোমস্তাপুর উপজেলার রহনপুর রেলস্টেশন পাড়ায় শত শত মানুষকে হত্যা করে মাটি চাপা দেয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370778,
+          "archiveUrl": "https://songramernotebook.com/archives/370778",
+          "evidenceSnippetBn": "এখানে তারা বিভিন্ন এলাকা থেকে নিরীহ মানুষদের ধরে এনে বন্দী করে রাখতো এবং তাঁদের রহনপুর স্টেশন সংলগ্ন এলাকায় নিয়ে নির্যাতন ও গুলি করে হত্যা করতো।"
+        }
+      ]
+    },
+    "chapainababganj-tikarampur": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে পাকিস্তানি সেনাবাহিনী বিভিন্ন সময়ে আশপাশের গ্রামের নিরীহ মানুষদের ধরে নিয়ে এসে গোমস্তাপুর উপজেলার পার্বতীপুর ইউনিয়নের টিকরামপুর গ্রামের বধ্যভূমিতে নির্মমভাবে হত্যা করে। স্থানটিতে এখন পর্যন্ত কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি।",
+      "summaryEn": "At various times during the 1971 Liberation War, Pakistani soldiers brought abducted villagers to Tikarampur village in Parbatipur Union, Gomastapur Upazila, and executed them at this killing field. No memorial monument has been erected at the site.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক গ্রামবাসী",
+        "displayEn": "Unknown number of villagers",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial monument.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370781,
+          "archiveUrl": "https://songramernotebook.com/archives/370781",
+          "evidenceSnippetBn": "বিভিন্ন সময় পাকিস্তানি সেনাবাহিনী গ্রামের মানুষকে ধরে নিয়ে এসে গোমস্তাপুরের পারবতীপুর ইউনিয়নের টিকরামপুর গ্রামের বধ্যভূমিতে হত্যা করে।"
+        }
+      ]
+    },
+    "chapainababganj-jinarpur-mass-grave": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে পাকিস্তান সেনাবাহিনী গোমস্তাপুর উপজেলার জিনারপুর গ্রামে ক্ষুদ্র নৃগোষ্ঠী ওঁরাও সম্প্রদায়ের নিরীহ মানুষদের নির্মমভাবে হত্যা করে এবং সেখানে গণকবর সৃষ্টি হয়। শহীদদের স্মরণে জিনারপুরের এই গণকবরে কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি।",
+      "summaryEn": "During the 1971 Liberation War, the Pakistan Army massacred members of the indigenous Oraon community at Jinarpur village in Gomastapur Upazila, leaving a mass grave in the village. No memorial monument has been constructed at the site.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক ওঁরাও সম্প্রদায়ের মানুষ",
+        "displayEn": "Unknown number of indigenous Oraon villagers",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial monument.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370782,
+          "archiveUrl": "https://songramernotebook.com/archives/370782",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ চলাকালীন গোমস্তাপুর উপজেলার জিনারপুর গ্রামে ক্ষুদ্র নৃগোষ্টী ওঁরাও সম্প্রদায়ের মানুষদের হত্যা করে পাকিস্তান সেনাবাহিনী।"
+        }
+      ]
+    },
+    "chapainababganj-enayetpur-mass-grave": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালীন পাকিস্তানি সেনাবাহিনী গোমস্তাপুর উপজেলার এনায়েতপুর গ্রামের নিরস্ত্র মানুষদের এ স্থানে হত্যা করে এবং সেখানে গণকবর গড়ে ওঠে। এনায়েতপুরের এই গণকবরে কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani soldiers killed unarmed residents of Enayetpur village in Gomastapur Upazila at this mass grave site. No memorial monument exists at the location.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক গ্রামবাসী",
+        "displayEn": "Unknown number of villagers",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial monument.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370792,
+          "archiveUrl": "https://songramernotebook.com/archives/370792",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ চলাকালীন সময়ে গোমস্তাপুর উপজেলার এনায়েতপুর গ্রামের মানুষদের এ স্থানে হত্যা করে পাকিস্তানি সেনারা।"
+        }
+      ]
+    },
+    "chapainababganj-boalia-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১৯ সেপ্টেম্বর পাকিস্তানি হানাদার বাহিনী ও তাদের স্থানীয় সমর্থকরা গোমস্তাপুর থানার বোয়ালিয়া ইউনিয়নের গৌরীপুর, দরবারপুর, ঘাটনগর, লক্ষ্মীনারায়ণপুর, নওদাপাড়া, বৌরতলী, কাঞ্চনতলা, বঙ্গেশ্বরপুর, চকমজুমদার, নরশিয়া, পলাশবনি, সাহাপুর, আলমপুর ও বোয়ালিয়া গ্রামে সমন্বিত হামলা চালায়। এই নৃশংস গণহত্যায় ১৫২ জন নিরস্ত্র নর-নারী শহীদ হন এবং ইউনিয়নের বিভিন্ন স্থানে তাঁদের লাশ মাটিচাপা দেওয়ায় পুরো বোয়ালিয়া অঞ্চল একটি গণকবরে পরিণত হয়।",
+      "summaryEn": "On 19 September 1971, Pakistani occupation forces and local collaborators launched a sweeping raid across fourteen villages of Boalia Union in Gomastapur—including Gouripur, Darbarpur, Ghatnagar, Lakshminarayanpur, Naodapara, Baurtoli, Kanchantala, Bangeshwarpur, Chakmajumdar, Narshia, Palashbani, Sahapur, Alampur, and Boalia. The massacre claimed the lives of 152 unarmed men and women whose bodies were buried across multiple sites in the union, turning the entire Boalia area into a mass grave.",
+      "date": {
+        "iso": "1971-09-19",
+        "displayBn": "১৯ সেপ্টেম্বর ১৯৭১",
+        "displayEn": "19 September 1971"
+      },
+      "casualties": {
+        "min": 152,
+        "max": 152,
+        "displayBn": "১৫২ জন নর-নারী",
+        "displayEn": "152 men & women",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "152",
+            "note": "152 men and women killed across 14 villages of Boalia Union on 19 September 1971 (pp. 69, 271–274)"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "152",
+            "note": "Cited alongside Sukumar Biswas on p. 408"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370795,
+          "archiveUrl": "https://songramernotebook.com/archives/370795",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৯ সেপ্টেম্বর পাক হানাদার বাহিনী ও তাঁদের সমর্থকরা গোমস্তাপুর থানার বোয়ালিয়া ইউনিয়নের গৌরীপুর, দরবারপুর, ঘাটনগর, লক্ষ্মীনারায়ণপুর, নওদাপাড়া, বৌরতলী, কাঞ্চনতলা, বঙ্গেশ্বরপুর, চকমজুমদার, নরশিয়া, পলাশবনি, সাহাপুর, আলমপুর ও বোয়ালিয়া গ্রামে আক্রমণ চালিয়ে ১৫২ জন নরনারীকে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370795,
+          "archiveUrl": "https://songramernotebook.com/archives/370795",
+          "evidenceSnippetBn": "এই হত্যাকাণ্ডের পর ইউনিয়নের বিভিন্ন স্থানে লাশগুলো পুঁতে ফেলা হয়।"
+        }
+      ]
+    },
+    "chapainababganj-kasimpur-killing-field": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধকালে চাঁপাইনবাবগঞ্জের শিবগঞ্জ উপজেলার কাশিমপুর এলাকাটি পাকিস্তানি হানাদার বাহিনীর একটি বধ্যভূমি হিসেবে ব্যবহৃত হতো। বিভিন্ন স্থান থেকে নিরস্ত্র মানুষদের ধরে এনে হানাদার সেনারা এখানে নির্মমভাবে হত্যা করে।",
+      "summaryEn": "During the 1971 Liberation War, Kasimpur in Shibganj Upazila of Chapainababganj was used by Pakistani occupation forces as a killing field. Soldiers brought civilians abducted from surrounding localities and executed them here.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য নিরস্ত্র মানুষ",
+        "displayEn": "Countless civilians",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless victims",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370797,
+          "archiveUrl": "https://songramernotebook.com/archives/370797",
+          "evidenceSnippetBn": "চাঁপাইনবাবগঞ্জের কাশিম্পুর ছিল পাক হানাদার বাহিনীর আরেকটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370797,
+          "archiveUrl": "https://songramernotebook.com/archives/370797",
+          "evidenceSnippetBn": "এখানে তারা বিভিন্ন স্থান থেকে অসংখ্য লোককে ধরে এনে হত্যা করে।"
+        }
+      ]
+    },
+    "chapainababganj-sonamasjid-mass-grave": {
+      "summaryBn": "শিবগঞ্জ উপজেলার গৌড়ের ঐতিহ্যবাহী ছোট সোনা মসজিদ ও দাখিল দরওয়াজা সীমান্তের মধ্যবর্তী স্থানে মুক্তিযুদ্ধকালে পাকিস্তানি হানাদার বাহিনীর হাতে অসংখ্য মানুষ নিহত হন। হত্যার পর শহীদদের সেখানেই গর্ত খুঁড়ে মাটিচাপা দেওয়া হয়েছিল; স্বাধীনতা-পরবর্তী সময়ে এই গণকবরটি আবিষ্কৃত হয়।",
+      "summaryEn": "Between the historic Chhoto Sona Masjid of Gaur and the Dakhil Darwaza border in Shibganj Upazila, countless people were killed by Pakistani occupation forces during 1971. Victims were buried in pits dug on the spot, and the mass grave was discovered after independence.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless victims",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless victims",
+            "note": "Sukumar Biswas, p. 273"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Discovered after independence.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "২৭৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370800,
+          "archiveUrl": "https://songramernotebook.com/archives/370800",
+          "evidenceSnippetBn": "শিবগঞ্জ থানার গৌড়ের ঐতিহ্যবাহী ছোট সোনা মসজিদ ও দাখিল দরওয়াজা সীমান্তের মধ্যবর্তী স্থানে পাক হানাদার বাহিনীর হাতে অসংখ্য মানুষ নিহত হয়।"
+        }
+      ]
+    },
+    "chapainababganj-epr-camp-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২১ এপ্রিল চাঁপাইনবাবগঞ্জ শহরে পূর্ণ নিয়ন্ত্রণ প্রতিষ্ঠার পর পাকিস্তানি হানাদার বাহিনী ও তাদের স্থানীয় সহযোগীরা সদর উপজেলার খালঘাট এলাকায় মহানন্দা নদীর তীরে তৎকালীন ইপিআর ৬ নং উইং হেডকোয়ার্টারকে (বর্তমান বিজিবি ব্যাটালিয়ন সদর) প্রায় আট মাস ধরে নির্যাতনকেন্দ্র ও বধ্যভূমি হিসেবে ব্যবহার করে। নিউমার্কেট, ট্রেজারি ও হিসাবরক্ষণ অফিসে বন্দিদের অমানুষিক নির্যাতন এবং ক্যাম্পে বিভিন্ন গ্রাম থেকে ধরে আনা নারীদের ওপর পাশবিক অত্যাচারের পর ইপিআর ক্যাম্পের পেছনে লাইনে দাঁড় করিয়ে অসংখ্য নিরীহ মানুষ ও ইপিআর সদস্যকে গুলি করে হত্যা করা হয়; নারীদের লাশ মাটিতে পুঁতে ফেলা হতো এবং পুরুষদের লাশ মহানন্দা নদীতে নিক্ষেপ করা হতো। মূল বধ্যভূমিটি নদীভাঙনে বিলীন হয়ে গেছে এবং গণকবরটি যথাযথভাবে সংরক্ষিত হয়নি, তবে বর্তমান বিজিবি ব্যাটালিয়ন সদরের সামনে শহীদ ইপিআর সদস্যদের নামসংবলিত একটি স্মারক স্তম্ভ রয়েছে।",
+      "summaryEn": "After seizing full control of Chapainawabganj town on 21 April 1971, Pakistani forces and local collaborators turned the 6th Wing EPR Headquarters at Khalghat on the Mahananda riverbank (now BGB Battalion HQ) into a torture center and killing field for nearly eight months. Civilians tortured at New Market, the Treasury, and the Accounts Office, along with abducted village women and EPR personnel, were lined up behind the camp and shot dead; women's bodies were buried in mass pits while men's bodies were thrown into the Mahananda River. Although river erosion claimed the execution ground and the mass grave remains unpreserved, a memorial pillar bearing the names of martyred EPR personnel stands in front of the BGB Battalion headquarters.",
+      "date": {
+        "iso": "1971-04-21",
+        "displayBn": "২১ এপ্রিল – ডিসেম্বর ১৯৭১ (প্রায় ৮ মাসজুড়ে)",
+        "displayEn": "21 April – December 1971 (~8 months)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু ইপিআর সদস্য ও অসংখ্য নিরীহ মানুষ",
+        "displayEn": "EPR personnel & countless civilians",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "Exact number unknown; killings continued for ~8 months",
+            "note": "Mazharul Islam Toru entry detailing systematic torture and executions behind the EPR camp"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "EPR personnel and countless civilians",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local Muslim League, Jamaat-e-Islami, Islami Chhatra Sangha & collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Original riverbank killing ground lost to river erosion and mass grave unpreserved; a memorial pillar listing martyred EPR personnel stands in front of BGB Battalion HQ.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "মাযহারুল ইসলাম তরু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497352,
+          "archiveUrl": "https://songramernotebook.com/archives/497352",
+          "evidenceSnippetBn": "তারপর ইপিআর ক্যাম্পের পেছনের দিকে নিয়ে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370794,
+          "archiveUrl": "https://songramernotebook.com/archives/370794",
+          "evidenceSnippetBn": "তৎকালীন ইপিআর ক্যাম্পে বর্তমানে বিজিবি ব্যাটালিয়ান সদরে মহানন্দ নদীর তীরে ইপিআর সদস্য ও অসংখ্য নিরীহ মানুষকে এ স্থানে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370794,
+          "archiveUrl": "https://songramernotebook.com/archives/370794",
+          "evidenceSnippetBn": "অন্যসূত্রে – চাঁপাইনবাবগঞ্জের তৎকালীন ইপিআর বাহিনীর ৬ নং উইং হেডকোয়ার্টারের পেছনের দিকে মহানন্দ নদীর তীরে বধ্যভূমির সন্ধান পাওয়া গেছে।"
+        }
+      ]
+    },
+    "chapainababganj-kt-chattar-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৯ এপ্রিল চাঁপাইনবাবগঞ্জ শহর দখলের পর পাকিস্তানি সেনারা শহরের কেটিচত্বর সংলগ্ন পাঞ্জাব পুলিশের ব্যারাকে অবস্থান নেয়। পাঞ্জাব পুলিশ অফিসারদের সহায়তায় মেজর শেরওয়ানী, ক্যাপ্টেন ইজাজ আহমেদ চীমা, মেজর সাজিদ, মেজর ইউনুস ও মেজর ইকবাল মুক্তিযুদ্ধের পক্ষের মানুষদের ধরে এনে অমানুষিক নির্যাতন ও হত্যা করে অধিকাংশ লাশ ব্যারাকের পেছনের সেপটিক ট্যাংকে ফেলে দিত। অদূরে গণপূর্ত বিভাগের ডাকবাংলোতে আশপাশের গ্রাম থেকে ধরে আনা নারীদের দিনের পর দিন ধর্ষণ ও নির্যাতনের পর হত্যা করা হতো এবং যুবকদের আমগাছে ঝুলিয়ে কেরোসিন ঢেলে পুড়িয়ে মারা হতো।",
+      "summaryEn": "After occupying Chapainawabganj town on 19 April 1971, Pakistani soldiers garrisoned themselves in the Punjab Police Barracks at KT Chattar. Aided by Punjab Police officers, Major Sherwani, Captain Ejaz Ahmed Cheema, Major Sajid, Major Yunus, and Major Iqbal abducted, tortured, and murdered pro-liberation civilians, dumping most bodies into the septic tank behind the barracks. At the nearby PWD Dakbangla, village women were subjected to prolonged sexual violence before being killed, and youths were suspended from mango trees, doused with kerosene, and burned alive.",
+      "date": {
+        "iso": "1971-04-19",
+        "displayBn": "১৯ এপ্রিল ১৯৭১ থেকে (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "From 19 April 1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য স্বাধীনতাকামী মানুষ, নারী ও যুবক",
+        "displayEn": "Countless pro-liberation civilians, women & youths",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Numerous captives dumped in barracks septic tank plus women and youths killed at PWD Dakbangla",
+            "note": "Dr. M. A. Hasan entry documenting KT Chattar barracks and PWD Dakbangla atrocities"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Sherwani, Captain Ejaz Ahmed Cheema, Major Sajid, Major Yunus, Major Iqbal)",
+        "Punjab Police officers"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484373,
+          "archiveUrl": "https://songramernotebook.com/archives/484373",
+          "evidenceSnippetBn": "লাশগুলো অধিকাংশ সময় ফেলা হতো ব্যারাকের পেছনের সেপটিক ট্যাংকে।"
+        }
+      ]
+    },
+    "chapainababganj-poragram-dashrashia-mass-grave": {
+      "summaryBn": "১৯৭১ সালের মধ্য নভেম্বরে পাকিস্তানি সেনাবাহিনী চাঁপাইনবাবগঞ্জ সদর উপজেলার ইসলামপুর ইউনিয়নের পোড়াগ্রাম (পোড়াগাঁ), দশরশিয়া ও তেররশিয়া গ্রামে আকস্মিক হামলা চালায়। এই নৃশংস গণহত্যায় প্রায় দুই শতাধিক নিরস্ত্র গ্রামবাসী শহীদ হন এবং নিহতদের ওই গ্রামগুলোতে মাটিচাপা দিয়ে গণকবর দেওয়া হয়। স্বাধীনতার পরও এই তিনটি গ্রামের গণকবরে কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি।",
+      "summaryEn": "In mid-November 1971, Pakistani forces launched a sudden raid on Poragram (Poragaon), Dashrashia, and Terorashia villages in Islampur Union of Chapainawabganj Sadar Upazila. Roughly 200 or more unarmed villagers were massacred and buried in mass graves across the villages. No memorial monument has been erected at any of the three village graves.",
+      "date": {
+        "iso": "1971-11",
+        "displayBn": "মধ্য নভেম্বর ১৯৭১",
+        "displayEn": "Mid-November 1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "প্রায় ২০০ থেকে দুই শতাধিক মানুষ",
+        "displayEn": "~200–200+ villagers",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "200+",
+            "note": "Over 200 villagers killed in mid-November 1971 raid on Poragram & Dashrashia (pp. 69, 271–274)"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "200+",
+            "note": "Cited alongside Sukumar Biswas on p. 408"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "~200",
+            "note": "Archive post #370812 noting mass graves in Poragaon, Dashrashia, and Terorashia"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial monument in any of the three villages.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370796,
+          "archiveUrl": "https://songramernotebook.com/archives/370796",
+          "evidenceSnippetBn": "১৯৭১ সালের মধ্য নভেম্বরে পাকবাহিনী ঐ গ্রামে আক্রমণ চালায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370796,
+          "archiveUrl": "https://songramernotebook.com/archives/370796",
+          "evidenceSnippetBn": "এ হামলায় গ্রামের দুই শতাধিক মানুষ নিহত হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370812,
+          "archiveUrl": "https://songramernotebook.com/archives/370812",
+          "evidenceSnippetBn": "এই গ্রাম গুলোতে প্রায় ২০০ জনকে হত্যা করে মাটি চাপা দেওয়া হয়।"
+        }
+      ]
+    },
+    "chapainababganj-gomastapur-thana-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ২৩ এপ্রিল দুপুর একটায় পাকিস্তানি হানাদার বাহিনী ও তাদের দেশীয় দোসররা গোমস্তাপুর থানা সংলগ্ন হিন্দুপাড়ায় অতর্কিত হামলা চালিয়ে সমস্ত ঘরবাড়ি আগুনে পুড়িয়ে দেয়। বাড়ি থেকে ধরে আনা ৩৫ জন (অন্য ভাষ্যমতে ২৫–৩০ জন) নিরীহ মানুষকে থানা সংলগ্ন খালের পাড়ে সারিবদ্ধভাবে দাঁড় করিয়ে ব্রাশফায়ারে হত্যা করে মাটিচাপা দেওয়া হয় এবং মুক্তিযুদ্ধের বিভিন্ন সময়েও এখানে আরও বহু মানুষকে হত্যা করা হয়েছিল। পরবর্তীকালে স্থানীয় হিন্দু সম্প্রদায়ের উদ্যোগে শহীদদের স্মরণে হিন্দুপাড়ায় একটি স্মৃতি মন্দির নির্মিত হলেও থানা সংলগ্ন গণকবরটিতে কোনো সরকারি স্মৃতিস্তম্ভ নেই।",
+      "summaryEn": "At 1:00 PM on 23 April 1971, Pakistani soldiers and local collaborators launched a sudden attack on Hindupara adjacent to Gomastapur Thana, burning every home to the ground. Thirty-five local residents (25–30 in another account) dragged from their houses were lined up along the canal beside the police station, killed by bursts of gunfire, and buried in a mass grave where additional executions also took place during the war. While members of the local Hindu community later erected a Smriti Mandir (memorial temple) in honor of the victims, no official memorial monument stands at the thana mass grave itself.",
+      "date": {
+        "iso": "1971-04-23",
+        "displayBn": "২৩ এপ্রিল ১৯৭১",
+        "displayEn": "23 April 1971"
+      },
+      "casualties": {
+        "min": 25,
+        "max": 35,
+        "displayBn": "২৫–৩৫+ জন (২৩ এপ্রিল ৩৫ জনসহ আরও বহু)",
+        "displayEn": "25–35+ (incl. 35 on 23 April)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "25–30 in Hindupara; 35 shot by brushfire on 23 April plus countless others at the thana canal",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "35",
+            "note": "Archive post #370780 documenting 35 local residents killed on 23 April 1971"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Local Hindu community built a Smriti Mandir (memorial temple) at Hindupara; no official monument at the thana canal mass grave.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370793,
+          "archiveUrl": "https://songramernotebook.com/archives/370793",
+          "evidenceSnippetBn": "সেদিন দুপুর একটায় হানাদার বাহিনী থানা সংলগ্ন হিন্দু পাড়ায় অতর্কিত আক্রমণ চালিয়ে সমস্ত ঘরবাড়ি আগুন দিয়ে পুড়িয়ে দেয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370793,
+          "archiveUrl": "https://songramernotebook.com/archives/370793",
+          "evidenceSnippetBn": "৩৫ জনকে ধরে নিয়ে এখানে লাইন করে দার করিয়ে ব্রাশফায়ারে করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370780,
+          "archiveUrl": "https://songramernotebook.com/archives/370780",
+          "evidenceSnippetBn": "গোমস্তাপুর উপজেলার থানা সংলগ্ন গণকবর ১৯৭১ সালের ২৩ এপ্রিল পাকিস্তান সেনাবাহিনী এ দেশীয় দোসরদের সহায়তায় স্থানীয় ৩৫ জনকে বাড়ি থেকে ধরে নিয়ে গিয়ে গোমস্তাপুর থানা সংলগ্ন এলাকায় হত্যা করে মাটি চাপা দেয়।"
+        }
+      ]
+    },
+    "chapainababganj-shahpur-garh-mass-grave": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালীন পাকিস্তানি সেনাবাহিনী চাঁপাইনবাবগঞ্জের ভোলাহাট উপজেলার শাহপুর গড়ে ১৪ জন মুক্তিযোদ্ধাকে হত্যা করে গণকবর দেয়। শহীদ এই মুক্তিযোদ্ধাদের স্মরণে শাহপুর গড়ের গণকবরে কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি।",
+      "summaryEn": "During the 1971 Liberation War, Pakistani soldiers killed 14 freedom fighters at Shahpur Garh in Bholahat Upazila and buried them in a mass grave. No memorial monument has been erected at the site.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 14,
+        "max": 14,
+        "displayBn": "১৪ জন মুক্তিযোদ্ধা",
+        "displayEn": "14 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "14 freedom fighters",
+            "note": "Archive post #370814"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial monument.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370814,
+          "archiveUrl": "https://songramernotebook.com/archives/370814",
+          "evidenceSnippetBn": "ভোলাহাট উপজেলার শাহপুর গড়ের গণকবরে যুদ্ধকালীন পাকিস্তানি সেনাবাহিনী ১৪ জন মুক্তিযোদ্ধাকে হত্যা করে গণ মবর দেয়।"
+        }
+      ]
+    },
+    "chapainababganj-baliadighi-mass-grave": {
+      "summaryBn": "শিবগঞ্জ উপজেলার সীমান্ত অঞ্চলে সোনামসজিদ স্থলবন্দরের অদূরে বীরশ্রেষ্ঠ ক্যাপ্টেন মহিউদ্দিন জাহাঙ্গীরের মেহেদিপুর সাব-সেক্টর দফতরের পশ্চিম পাশে বালিয়াদিঘির পাড়ে এই গণকবরটির অবস্থান। বর্ষাকালে আশপাশের এলাকা জলমগ্ন থাকায় যুদ্ধে শহীদ মুক্তিযোদ্ধাদের এই দিঘির উঁচু পাড়ে সমাহিত করা হয় এবং অন্য সূত্রে মুক্তিযুদ্ধের বিভিন্ন সময়ে এখানে অসংখ্য মানুষকে হত্যার কথাও উল্লেখ আছে; স্মৃতিফলকে ১২ জন শহীদ মুক্তিযোদ্ধার নাম লিপিবদ্ধ রয়েছে। ১৯৯৫ সালে বিডিআরের ২৬ ব্যাটালিয়নের অধিনায়ক লে. কর্নেল শহীদ মাহমুদের উদ্যোগে ও স্থানীয় অর্থায়নে ১৯৯৬ সালে গণকবরটির প্রাচীর, শহীদ মিনার ও স্মৃতিফলক নির্মিত হয় এবং ২০১২ সালে চাঁপাইনবাবগঞ্জ জেলা পরিষদ তা সংস্কার করে।",
+      "summaryEn": "Situated in the borderlands of Shibganj near Sonamasjid Land Port, directly west of the Mehedipur Sub-sector headquarters established by Bir Sreshtho Captain Mohiuddin Jahangir on the banks of Baliadighi, this mass grave holds freedom fighters killed in combat during the monsoon when surrounding terrain was flooded (with another archive account also noting numerous wartime killings at the site). A commemorative plaque inscribes the names of 12 martyred freedom fighters. Following a 1995 initiative by 26 BDR Battalion commander Lt. Col. Shahid Mahmud, a boundary wall, Shaheed Minar, and plaque were built with locally raised funds in 1996 and renovated by Chapainawabganj Zila Parishad in 2012.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (বর্ষাকাল ও মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (monsoon & during the Liberation War)"
+      },
+      "casualties": {
+        "min": 12,
+        "max": null,
+        "displayBn": "১২+ জন (স্মৃতিফলকে ১২ শহীদ মুক্তিযোদ্ধার নাম)",
+        "displayEn": "12+ (12 martyred freedom fighters named on plaque)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "12 martyred freedom fighters inscribed on plaque (incl. two entries named Abdul Mannan)",
+            "note": "Tamiz Uddin entry documenting monsoon burials west of Mehedipur Sub-sector HQ"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Numerous victims killed during the war",
+            "note": "Archive post #370801 noting boundary wall and monument"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আব্দুল মান্নান",
+        "আব্দুস সালাম",
+        "মতিউর রহমান",
+        "আব্দুস সাত্তার",
+        "ইয়াসিন আলী",
+        "আব্দুল করিম",
+        "মো. মোজাম্মেল হক",
+        "আইনাল হক",
+        "মো. আব্দুল লতিফ",
+        "মো. নেফারুল হক",
+        "নূরুজ্জামান"
+      ],
+      "memorialStatus": "Preserved with boundary wall, Shaheed Minar, and 12-name commemorative plaque (built 1996 via 26 BDR Battalion & local funds; renovated 2012 by Chapainawabganj Zila Parishad).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "তামিজ উদ্দীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501476,
+          "archiveUrl": "https://songramernotebook.com/archives/501476",
+          "evidenceSnippetBn": "বর্ষাকালে যখন ঐ এলাকা জলমগ্ন ছিল, তখন যুদ্ধে শহীদ বেশ কয়েকজন মুক্তিযোদ্ধার লাশ এই দিঘির পাড়ে উঁচু জায়গায় কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370801,
+          "archiveUrl": "https://songramernotebook.com/archives/370801",
+          "evidenceSnippetBn": "চাঁপাইনবাবগঞ্জের শিবগঞ্জ উপজেলার সোনামসজিদ স্থল বন্দরের অদূরে বালিয়া দীঘি গণকবর রয়েছে।"
+        }
+      ]
+    },
+    "chapainababganj-pakistani-bagan-mass-grave": {
+      "summaryBn": "১৯৭১ সালের জুলাই-আগস্ট মাসে শিবগঞ্জ মহিলা কলেজের কাছে পাগলা নদীর তীরে ‘পাকিস্তানি বাগান’ নামক স্থানে পাকিস্তানি সেনাবাহিনী অসংখ্য সাধারণ মানুষ ও মুক্তিযোদ্ধাকে হত্যা করে এবং সেখানে গণকবর গড়ে ওঠে। বর্তমানে এই ঐতিহাসিক বধ্যভূমি ও গণকবরটি পাগলা নদীর গর্ভে বিলীন হয়ে গেছে।",
+      "summaryEn": "During July–August 1971, Pakistani forces killed countless civilians and freedom fighters at a location known as 'Pakistani Bagan' on the bank of the Pagla River near Shibganj Mohila College. The mass grave site has since been completely swallowed by the Pagla River.",
+      "date": {
+        "iso": "1971-07",
+        "displayBn": "জুলাই–আগস্ট ১৯৭১",
+        "displayEn": "July–August 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য সাধারণ মানুষ ও মুক্তিযোদ্ধা",
+        "displayEn": "Countless civilians & freedom fighters",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Completely lost to erosion into the Pagla River.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370813,
+          "archiveUrl": "https://songramernotebook.com/archives/370813",
+          "evidenceSnippetBn": "শিবগঞ্জের মহিলা কলেজের কাছে পাগলা নদীর তীরে ‘পাকিস্তানি বাগান’ নামক স্থানে ১৯৭১ সালের জুলাই-অগাস্টে অসংখ্য সাধারণ মানুষ ও মুক্তিযোদ্ধাকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "chapainababganj-dorshia-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১০ অক্টোবর শিবগঞ্জ উপজেলার দোরশিয়া (অন্য সূত্রে দোবশিয়া) গ্রামের বধ্যভূমিতে পাকিস্তানি হানাদার বাহিনী ৩৮ জন নিরস্ত্র মানুষকে হত্যা করে। এছাড়া মুক্তিযুদ্ধ চলাকালে বিভিন্ন স্থান থেকে আরও অসংখ্য মানুষকে ধরে এনে এই গ্রামে নির্মমভাবে হত্যা করা হয়েছিল; বর্তমানে নদীভাঙনের কারণে বধ্যভূমিটির চিহ্ন বিলীন হয়ে গেছে।",
+      "summaryEn": "On 10 October 1971, Pakistani occupation forces executed 38 people at the killing field in Dorshia (also recorded as Dobshia) village in Shibganj Upazila. Throughout the war, soldiers also brought numerous captives from surrounding localities and murdered them here; the site has since vanished due to river erosion.",
+      "date": {
+        "iso": "1971-10-10",
+        "displayBn": "১০ অক্টোবর ১৯৭১",
+        "displayEn": "10 October 1971"
+      },
+      "casualties": {
+        "min": 38,
+        "max": null,
+        "displayBn": "৩৮+ জন (১০ অক্টোবর ৩৮ জনসহ আরও বহু)",
+        "displayEn": "38+ (incl. 38 on 10 October)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "38 on 10 October plus countless others brought from elsewhere",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Lost to river erosion.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370798,
+          "archiveUrl": "https://songramernotebook.com/archives/370798",
+          "evidenceSnippetBn": "শিবগঞ্জ উপজেলার দোরশিয়া গ্রামের এ বধ্যভূমিতে যুদ্ধকালীন ১০ অক্টোবর ৩৮ জনকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370798,
+          "archiveUrl": "https://songramernotebook.com/archives/370798",
+          "evidenceSnippetBn": "অন্য সূত্রে জানা যায়, চাঁপাইনবাবগঞ্জের ‘দোবশিয়া গ্রামে’ পাক হানাদার বাহিনী বিভিন্ন স্থান থেকে অসংখ্য লোককে ধরে এনে নির্মমভাবে হত্যা করে।"
+        }
+      ]
+    },
+    "chapainababganj-kalupur-killing-field": {
+      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে চাঁপাইনবাবগঞ্জের শিবগঞ্জ উপজেলার কালুপুর এলাকাটি পাকিস্তানি হানাদার বাহিনীর একটি বধ্যভূমি হিসেবে ব্যবহৃত হতো। হানাদার সেনারা এখানে অসংখ্য নিরীহ মানুষকে ধরে এনে নির্মমভাবে হত্যা করে।",
+      "summaryEn": "During the 1971 Liberation War, Kalupur in Shibganj Upazila of Chapainababganj served as a killing field of the Pakistani occupation forces. Soldiers brought countless civilians here and executed them.",
+      "date": {
+        "iso": null,
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধ চলাকালে)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless civilians",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless victims",
+            "note": "Documented on pp. 69, 271–274 alongside Dr. M. A. Hasan (p. 408)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯, ২৭১-২৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370799,
+          "archiveUrl": "https://songramernotebook.com/archives/370799",
+          "evidenceSnippetBn": "চাঁপাইনবাবগঞ্জের কালুপুর ছিল পাক হানাদার বাহিনীর আরেকটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370799,
+          "archiveUrl": "https://songramernotebook.com/archives/370799",
+          "evidenceSnippetBn": "এখানে তারা অসংখ্য লোককে ধরে এনে হত্যা করে।"
+        }
+      ]
+    }
+  }
+}
