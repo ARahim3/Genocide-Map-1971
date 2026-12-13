@@ -49,6 +49,1605 @@
           "evidenceSnippetBn": "২৫ মার্চ রাতে তৎকালীন এমপিএ ডা. জিকরুল হক, ডা. সামশুল হক, ডা. বদিউজ্জামান, ডা. স্বাধীনতাকামী মানুষকে ধরে নিয়ে যাওয়া হয় সৈয়দপুর ক্যান্টনমেন্টে। ১২ এপ্রিল রংপুর ক্যান্টনমেন্ট সংলগ্ন বালাখানা নামক স্থানে গুলি করে তাঁদের হত্যা করা হয়।"
         }
       ]
+    },
+    "rangpur-lahirirhat-killing-field": {
+      "summaryBn": "রংপুর-বদরগঞ্জ সড়কের পাশে চন্দন পাট ইউনিয়নের লাহিড়ীর হাট সংলগ্ন পুকুর পাড়ে পাকবাহিনী ও রাজাকাররা মুক্তিযুদ্ধজুড়ে বহুবার মানুষ ধরে এনে হত্যা করে। ৭ মে জুমার নামাজের সময় বিভিন্ন স্থান থেকে ধরে আনা ৩২ জনকে এখানে গুলি করে হত্যা করা হয়; তাঁদের বেশিরভাগ রাধাবল্লভ, সাতগাড়া, দামোদরপুর, ন্যাকারটারি ও দেওডোবা গ্রামের বাসিন্দা, যাঁদের ২৭ জনের পরিচয় জানা গেছে। এক সপ্তাহের মধ্যে প্রায় ৩০০ গজ পশ্চিমে হল্লাইপাড়ে আরও ১৫-২০ জনকে হত্যা করে একটি বড় গর্তে ফেলা হয়।",
+      "summaryEn": "At a pond beside Lahirir Hat in Chandanpat Union, near the Rangpur–Badarganj road, the Pakistan Army and Razakars repeatedly brought people and killed them throughout the war. On 7 May, during Friday prayers, 32 people seized from various places were shot here; most came from villages such as Radhaballav, Satgara, Damodarpur, Nyakartari and Deodoba, and 27 of them have been identified. Within a week another 15–20 people were killed at Hollaipar, about 300 yards to the west, and thrown into a large pit.",
+      "date": {
+        "iso": "1971-05-07",
+        "displayBn": "৭ মে ১৯৭১ (শুক্রবার); এ ছাড়া বিভিন্ন সময়ে",
+        "displayEn": "7 May 1971 (Friday); also on other occasions"
+      },
+      "casualties": {
+        "min": 32,
+        "max": null,
+        "displayBn": "৭ মে একদিনেই ৩২ জন; এ ছাড়া বহুবার হত্যাকাণ্ড (নিকটবর্তী হল্লাইপাড়ে আরও ১৫-২০ জন)",
+        "displayEn": "32 on 7 May alone; many more on other occasions (another 15–20 at nearby Hollaipar)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "32 shot on 7 May; 15–20 more at Hollaipar within a week",
+            "note": "Entry by Gitimoy Roy; 27 of the 7 May victims identified"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "মনোয়ার হোসেন বেনু",
+        "নওয়াব আলী বাপাত",
+        "আব্দুল করিম",
+        "আজগার আলী",
+        "সেকেন্দার আলী",
+        "মন্টু মিয়া",
+        "শাহ্ মো. নূরল আনাম",
+        "আজাহার আলী",
+        "আব্দুস সাত্তার",
+        "মোফাজ্জল হোসেন",
+        "নবান মিয়া",
+        "আব্দুল আজিজ",
+        "এশরাত উল্লাহ",
+        "আব্দুস সোবহান",
+        "ইয়াছিন আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "গীতিময় রায়",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503338,
+          "archiveUrl": "https://songramernotebook.com/archives/503338",
+          "evidenceSnippetBn": "রংপুর সদর উপজেলার চন্দন পাট ইউনিয়নের লাহিড়ীর হাট সংলগ্ন পুকুর পাড়ের বধ্যভূমিতে পাকবাহিনী ও রাজাকাররা পর্যায়ক্রমে বহু লোককে হত্যা করে। এখানে একদিনে হানাদার পাকসেনারা ৩২ জনকে গুলি করে হত্যা করে। রংপুর শহর থেকে প্রায় ১২ কিলোমিটার দূরে রংপুর- বদরগঞ্জ সড়কের ১০০ গজ দক্ষিণে এ পুকুরের অবস্থান।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "লাহিড়ীরহাট গণহত্যা\nকোতয়ালী\nসদর, রংপুর"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485337,
+          "archiveUrl": "https://songramernotebook.com/archives/485337",
+          "evidenceSnippetBn": "এছাড়া রংপুর শহরে আরও দশটি গণকবর ও বধ্যভূমি রয়েছে। এগুলো হলো (১) নবির হাট, (২) জাফরগঞ্জ পুল, (৩) শ্মশানঘাট, মহিগঞ্জ, (৪) সাহেবগঞ্জ, (৫) দেবীপুর, (৬) টাউন হলের পেছনে, (৭) সেনানিবাস, (৮) লাহিড়ীর হাট পুকুর, (৯) শিবগঞ্জ ও (১০) শ্যামপুর।"
+        }
+      ]
+    },
+    "rangpur-pirganj-laldighi-mass-grave": {
+      "summaryBn": "রংপুর-বগুড়া মহাসড়কের গুরুত্বপূর্ণ স্থান লালদিঘী নিয়ে পাকবাহিনী ও মুক্তিবাহিনীর মধ্যে বারবার দখল-প্রতিদখল চলে; ৭ ডিসেম্বরের যুদ্ধে স্থানটি যৌথবাহিনীর দখলে আসে এবং বহু যোদ্ধা শহীদ হন। মুক্তিবাহিনী ও মিত্রবাহিনীর শহীদদের লাশ স্থানীয়দের সহায়তায় লালদিঘী বড়দরগা এলাকায় গণকবর দেওয়া হয়। এলাকাবাসী সরে যাওয়ায় এবং ভাষাগত পার্থক্যের কারণে শহীদদের নাম-পরিচয় জানা যায়নি।",
+      "summaryEn": "Laldighi, a strategic point on the Rangpur–Bogura highway, changed hands repeatedly between the Pakistan Army and the freedom fighters; in the battle of 7 December it was finally taken by the joint Mukti Bahini–Indian forces, and many of their fighters were killed. Local people helped bury the fallen freedom fighters and allied soldiers in a mass grave in the Laldighi Boro Dorga area. Because residents had fled and because of the language barrier with the allied troops, the dead could not be identified.",
+      "date": {
+        "iso": "1971-12-07",
+        "displayBn": "৭ ডিসেম্বর ১৯৭১ (যুদ্ধের দিন)",
+        "displayEn": "7 December 1971 (day of the battle)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক (মুক্তিবাহিনী ও মিত্রবাহিনীর শহীদ; সংখ্যা ও পরিচয় অজ্ঞাত)",
+        "displayEn": "Many (fallen freedom fighters and allied soldiers; number and identities unknown)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Many fighters of the joint forces killed; buried in a mass grave",
+            "note": "Entry by Lutfar Rahman Saju; identities unknown"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "লুৎফর রহমান সাজু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503297,
+          "archiveUrl": "https://songramernotebook.com/archives/503297",
+          "evidenceSnippetBn": "শেষ পর্যন্ত ৭ই ডিসেম্বর সংঘটিত যুদ্ধে স্থানটি স্থায়ীভাবে মুক্তিবাহিনী ও মিত্রবাহিনীর দখলে আসে। এ-যুদ্ধে যৌথবাহিনীর বহু যোদ্ধা শহীদ হন। ব্যাপক সংখ্যক পাকসেনা নিহত হলেও পিছু হটার সময় তারা ৩২ বালুচ অধিনায়ক কর্নেল সুলতানের লাশসহ নিহত সৈনিকদের লাশ নিয়ে যায়। আর মিত্রবাহিনী ও মুক্তিবাহিনীর শহীদ যোদ্ধাদের লাশ স্থানীয়দের সহায়তায় লালদিঘী বড়দরগা এলাকায় গণকবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "লালদিঘি পুকুর পাড় মিত্রবাহিনীর গণকবর\nফতেপুর\nপীরগঞ্জ, রংপুর"
+        }
+      ]
+    },
+    "rangpur-town-hall-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় পাকিস্তানি বাহিনী রংপুরের ঐতিহ্যবাহী টাউন হল এবং এর ক্যাম্পাসের রঙ্গপুর সাহিত্য পরিষদ ভবন ও পাবলিক লাইব্রেরির পাঠকক্ষকে নির্যাতন কেন্দ্র ও বধ্যভূমিতে পরিণত করে। এটি ছিল নারী নির্যাতনের প্রধান কেন্দ্র; বন্দি নারীদের নির্যাতনের পর হত্যা করে পাশের গর্তে ফেলা হতো, আর বহু মুক্তিকামী বাঙালির লাশ টাউন হলের পেছনের কৃষি খামার ও উত্তর পাশের জঙ্গলে পুঁতে বা ফেলে রাখা হতো। ১৬ ডিসেম্বরের পর এখান থেকে প্রায় ৫০ জন নির্যাতিত নারীকে উদ্ধার করা হয়।",
+      "summaryEn": "During the war the Pakistan Army turned Rangpur's historic Town Hall, together with the Rangpur Sahitya Parishad building and the public library reading room on its campus, into a torture centre and killing site. It was the main centre for the abuse of women: detained women were killed after torture and thrown into a nearby pit, and the bodies of many pro-independence Bengalis were buried in the farm behind the hall or dumped in the jungle to its north. About 50 abused women were rescued from here after 16 December.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালজুড়ে)",
+        "displayEn": "1971 (throughout the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (বহু নারী ও মুক্তিকামী বাঙালি); ১৬ ডিসেম্বরের পর প্রায় ৫০ জন নির্যাতিত নারী উদ্ধার",
+        "displayEn": "Countless (many women and pro-independence Bengalis); about 50 abused women rescued after 16 December",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Countless women killed; ~50 women rescued after 16 December",
+            "note": "Entry by Gitimoy Roy"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "Most killings in Rangpur town took place here; countless bodies buried behind the hall",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial titled 'Ekattorer Badhyabhumi' (Killing Field of '71) has recently been erected by the Sector Commanders Forum, Rangpur.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "গীতিময় রায়",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502917,
+          "archiveUrl": "https://songramernotebook.com/archives/502917",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় রংপুরের ঐতিহ্যবাহী টাউন হলকে পাকিস্তানি হানাদার বাহিনী নির্যাতন কেন্দ্র ও বধ্যভূমি হিসেবে ব্যবহার করে। টাউন হলের অভ্যন্তরে নারীদের বন্দি করে রাখা হতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372163,
+          "archiveUrl": "https://songramernotebook.com/archives/372163",
+          "evidenceSnippetBn": "রংপুর শহরের টাউন হলে পাকিস্তানি বাহিনী ও তাঁদের দোসররা সবচেয়ে বেশি হত্যাকাণ্ড ঘটে। এটি পাকসেনাদের নারী নির্যাতনের প্রধান কেন্দ্র ছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "২১০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372163,
+          "archiveUrl": "https://songramernotebook.com/archives/372163",
+          "evidenceSnippetBn": "এসব লাশসহ অসংখ্য মুক্তিকামী বাঙালির লাশ টাউন হলের পিছনের কৃষি খামারের মধ্যে পুঁতে রাখা হতো।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "টাউনহল গণহত্যা ও বধ্যভূমি\nকোতয়ালী\nসদর, রংপুর"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485337,
+          "archiveUrl": "https://songramernotebook.com/archives/485337",
+          "evidenceSnippetBn": "এছাড়া রংপুর শহরে আরও দশটি গণকবর ও বধ্যভূমি রয়েছে। এগুলো হলো (১) নবির হাট, (২) জাফরগঞ্জ পুল, (৩) শ্মশানঘাট, মহিগঞ্জ, (৪) সাহেবগঞ্জ, (৫) দেবীপুর, (৬) টাউন হলের পেছনে, (৭) সেনানিবাস, (৮) লাহিড়ীর হাট পুকুর, (৯) শিবগঞ্জ ও (১০) শ্যামপুর।"
+        }
+      ]
+    },
+    "rangpur-taraganj-barati-bridge-killing-field": {
+      "summaryBn": "রংপুর ও সৈয়দপুর ক্যান্টনমেন্টের সংযোগকারী মহাসড়কে যমুনেশ্বরী নদীর ওপর বরাতী ব্রিজ পাহারায় পাকবাহিনী স্থানীয় রাজাকারদের সহায়তায় চৌকি বসায়। ইকরচালী ইউনিয়ন শান্তি কমিটির নেতা আবুল হোসেনের নির্দেশে স্বাধীনতাকামী মানুষদের ধরে এনে পুরো নয় মাস এখানে হত্যা করে লাশ নদীতে ফেলে দেওয়া হতো। দূর-দূরান্ত থেকে আনা নিহতদের অধিকাংশের পরিচয় জানা যায়নি; স্থানীয় আব্দুল মামুদ ও তছির এখানে নিহত হন।",
+      "summaryEn": "The Pakistan Army, aided by local Razakars, set up a guard post at Barati Bridge over the Jamuneshwari River, on the highway linking the Rangpur and Saidpur cantonments. On the orders of Abul Hossain, Peace Committee leader of Ikarchali Union, pro-independence people were brought here and killed throughout the nine months, their bodies thrown into the river. Most victims came from distant places and were never identified; two locals, Abdul Mamud and Tachhir, were among those killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাসজুড়ে)",
+        "displayEn": "1971 (throughout the nine months of war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সংখ্যা উল্লেখ নেই; অধিকাংশের পরিচয় অজ্ঞাত)",
+        "displayEn": "Countless (number not stated; most unidentified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Countless people killed over nine months",
+            "note": "Entry by Gitimoy Roy; 2 local victims named"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Peace Committee",
+        "Abul Hossain (Ikarchali Union Peace Committee leader)"
+      ],
+      "namedMartyrs": [
+        "আব্দুল মামুদ",
+        "তছির"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "গীতিময় রায়",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501164,
+          "archiveUrl": "https://songramernotebook.com/archives/501164",
+          "evidenceSnippetBn": "বরাতী ব্রিজ রক্ষার জন্য স্থানীয় রাজাকারদের সহায়তায় পাকবাহিনী প্রহরা চৌকি বসিয়েছিল। ব্রিজ সংলগ্ন চৌকিতে পাকসেনা ও রাজাকাররা অসংখ্য মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "rangpur-domdoma-killing-field": {
+      "summaryBn": "কারমাইকেল কলেজের দক্ষিণ-পূর্বে জাতীয় মহাসড়কে ঘাঘট নদীর ওপর দমদমা ব্রিজের কাছে পাকবাহিনী ও রাজাকাররা মুক্তিযুদ্ধজুড়ে প্রায়ই মানুষ হত্যা করত। স্থানীয় বাঙালি ও অবাঙালি স্বাধীনতাবিরোধীদের সহায়তায় কারমাইকেল কলেজের শিক্ষক আবাসন থেকে চারজন শিক্ষক ও একজন শিক্ষকের স্ত্রীকে ধরে এনে নির্যাতনের পর ব্রিজের উত্তরে নদীর তীরে হত্যা করা হয় (জ্ঞানকোষ মতে ৩০ মে, মুক্তিযুদ্ধ জাদুঘরের সংকলন মতে ৩০ এপ্রিল)। ৭ জুন ব্রিজের দক্ষিণ পাড়ে তিনটি ট্রাকে আনা অনেক অজ্ঞাতপরিচয় মানুষকে হত্যা করা হয়।",
+      "summaryEn": "Near Domdoma Bridge over the Ghaghat River on the national highway, south-east of Carmichael College, the Pakistan Army and Razakars regularly killed people during the war. With the help of local Bengali and non-Bengali collaborators, four Carmichael College teachers and one teacher's wife were seized from the staff quarters, tortured and killed on the river bank north of the bridge (30 May according to the Gyankosh entry; 30 April according to the Liberation War Museum compilation). On 7 June many unidentified people brought in three trucks were killed on the south side of the bridge.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৩০ এপ্রিল বা ৩০ মে ১৯৭১ (সূত্রভেদে); ৭ জুন ১৯৭১; এ ছাড়া প্রায় প্রতিদিন",
+        "displayEn": "30 April or 30 May 1971 (sources differ); 7 June 1971; and almost daily"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ: কারমাইকেল কলেজের ৪ শিক্ষক ও একজনের স্ত্রী; ৭ জুন তিন ট্রাকে আনা অনেকে",
+        "displayEn": "Many: 4 Carmichael College teachers and one teacher's wife; many brought in three trucks on 7 June",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "5 (4 teachers and a wife) on 30 May; many more on 7 June",
+            "note": "Entry by Gitimoy Roy"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Teachers and many others on 30 April; killings almost daily",
+            "note": "Liberation War Museum compilation (also Hasan pp. 415–416, Dainik Bangla 26 Apr & 19 Jan 1972)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "সুনীলবরণ চক্রবর্তী",
+        "রামকৃষ্ণ অধিকারী",
+        "চিত্তরঞ্জন রায়",
+        "কালাচাঁদ রায়",
+        "মঞ্জুশ্রী রায়"
+      ],
+      "memorialStatus": "A memorial plaque titled '71-er Badhyabhumi' (Killing Field of '71) has been installed at the site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "গীতিময় রায়",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499746,
+          "archiveUrl": "https://songramernotebook.com/archives/499746",
+          "evidenceSnippetBn": "৩০মে মধ্যরাতে স্থানীয় কিছু বাঙালি ও অবাঙালি স্বাধীনতাবিরোধীদের সঙ্গে নিয়ে পাকসেনাদের একটি দল কারমাইকেল কলেজের শিক্ষক আবাসন এলাকা থেকে ৪ জন শিক্ষক ও একজন শিক্ষকের স্ত্রীকে আটক করে। আটককৃতদের ওপর শারীরিক নির্যাতন চালায়। এরপর তাঁদের দমদমা ব্রিজের কাছে নেয়া হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৪-৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372134,
+          "archiveUrl": "https://songramernotebook.com/archives/372134",
+          "evidenceSnippetBn": "রংপুর কারমাইকেল কলেজ থেকে দুই মাইল দক্ষিণ-পূর্বে দমদমা সেতুর নিচে রয়েছে একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372134,
+          "archiveUrl": "https://songramernotebook.com/archives/372134",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে ৩০ এপ্রিল কারমাইকেল কলেজের শিক্ষক রামকৃষ্ণ অধিকারী, কালাচাঁদ রায়, সুনীলবরণ চক্রবর্তী, চিত্তরঞ্জন রায়সহ আরও অনেককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372134,
+          "archiveUrl": "https://songramernotebook.com/archives/372134",
+          "evidenceSnippetBn": "প্রায় প্রতিদিন এখানে বাঙালিদের হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372134,
+          "archiveUrl": "https://songramernotebook.com/archives/372134",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে ৩০ এপ্রিল কারমাইকেল কলেজের শিক্ষক রামকৃষ্ণ অধিকারী, কালাচাঁদ রায়, সুনীলবরণ চক্রবর্তী, চিত্তরঞ্জন রায়সহ আরও অনেককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "দমদমা গণহত্যা ও বধ্যভূমি\nদমদমা\nমিঠাপুকুর, রংপুর"
+        }
+      ]
+    },
+    "rangpur-jafarganj-bridge-killing-field": {
+      "summaryBn": "রংপুর শহর থেকে প্রায় ৪ কিলোমিটার পশ্চিমে রংপুর-সৈয়দপুর মহাসড়কের জাফরগঞ্জ ব্রিজ (পুল) ও তার আশপাশ ছিল পাকবাহিনীর একটি বধ্যভূমি। রংপুর বেতার ও ওরিয়েন্টাল সিনেমা হলের সামনে মুক্তিযোদ্ধাদের গ্রেনেড হামলার পর শহর থেকে ধরে আনা লোকদের ক্যান্টনমেন্টে নির্যাতনের পর ১০ জুন মধ্যরাতে ২৪ জনকে এখানে গুলি করে হত্যা করা হয়। ১৯৭২ সালে সেতুর কাছের বাসিন্দা মেহের উদ্দিন ও তাঁর ছেলে জানান, পুলের ওপর দুই দিনে ১০ জনকে হত্যা করা হয়।",
+      "summaryEn": "Jafarganj Bridge on the Rangpur–Saidpur highway, about 4 km west of Rangpur town, and its surroundings served as a Pakistan Army killing field. After freedom fighters threw grenades at Rangpur radio station and the Oriental Cinema Hall, people rounded up in the town were tortured in the cantonment, and at midnight on 10 June 24 of them were shot here. In 1972 Meher Uddin, who lived near the bridge, and his son reported that 10 people were killed on the bridge over two days.",
+      "date": {
+        "iso": "1971-06-10",
+        "displayBn": "১০ জুন ১৯৭১ (মধ্যরাত); এ ছাড়া বিভিন্ন সময়ে",
+        "displayEn": "10 June 1971 (midnight); also on other occasions"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; ১০ জুন রাতে ২৪ জন (অন্য বিবরণে পুলের ওপর দুই দিনে ১০ জন)",
+        "displayEn": "Countless; 24 on the night of 10 June (another account: 10 on the bridge over two days)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "24 shot on 10 June; countless overall",
+            "note": "Entry by Gitimoy Roy"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "10 killed on the bridge over two days",
+            "note": "Eyewitness account of Meher Uddin and his son (1972), via Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "রেনু বালা ঘোষ",
+        "অশ্বিনী কুমার ঘোষ",
+        "রবি",
+        "সাবের মিয়া",
+        "নুর মোহাম্মদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "গীতিময় রায়",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499294,
+          "archiveUrl": "https://songramernotebook.com/archives/499294",
+          "evidenceSnippetBn": "১০ই জুন মধ্যরাতে তারা ২৪ জনকে জাফরগঞ্জ বধ্যভূমিতে নিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372130,
+          "archiveUrl": "https://songramernotebook.com/archives/372130",
+          "evidenceSnippetBn": "এই পুলের ওপর দুই দিনে ১০ জনকে হত্যা করা হয়। সেতুর কাছে বসবাসকারী মেহের উদ্দিন ও তার ছেলে এহসান উদ্দিন ১৯৭২ সালে এই তথ্য জানান।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372130,
+          "archiveUrl": "https://songramernotebook.com/archives/372130",
+          "evidenceSnippetBn": "রংপুরের জাফরগঞ্জের পুল ছিল পাক হানাদার বাহিনীর একটি বধ্যভূমি। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372130,
+          "archiveUrl": "https://songramernotebook.com/archives/372130",
+          "evidenceSnippetBn": "এই পুলের ওপর দুই দিনে ১০ জনকে হত্যা করা হয়। সেতুর কাছে বসবাসকারী মেহের উদ্দিন ও তার ছেলে এহসান উদ্দিন ১৯৭২ সালে এই তথ্য জানান।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372130,
+          "archiveUrl": "https://songramernotebook.com/archives/372130",
+          "evidenceSnippetBn": "রংপুরের জাফরগঞ্জের পুল ছিল পাক হানাদার বাহিনীর একটি বধ্যভূমি। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "জাফরগঞ্জ ব্রিজ গণহত্যা ও বধ্যভূমি\nকোতয়ালী\nসদর, রংপুর"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485337,
+          "archiveUrl": "https://songramernotebook.com/archives/485337",
+          "evidenceSnippetBn": "এছাড়া রংপুর শহরে আরও দশটি গণকবর ও বধ্যভূমি রয়েছে। এগুলো হলো (১) নবির হাট, (২) জাফরগঞ্জ পুল, (৩) শ্মশানঘাট, মহিগঞ্জ, (৪) সাহেবগঞ্জ, (৫) দেবীপুর, (৬) টাউন হলের পেছনে, (৭) সেনানিবাস, (৮) লাহিড়ীর হাট পুকুর, (৯) শিবগঞ্জ ও (১০) শ্যামপুর।"
+        }
+      ]
+    },
+    "rangpur-dokhiganj-crematorium": {
+      "summaryBn": "তিস্তা ব্রিজে প্রতিরোধে এক পাকিস্তানি সেনা কর্মকর্তা নিহত হওয়ার প্রতিশোধ হিসেবে পাকবাহিনী ২৭ মার্চ রংপুরে গ্রেফতারকৃত ন্যাপ নেতা এডভোকেট মাহফুজ আলী জররেজসহ ১১ জন বন্দিকে ৩ এপ্রিল দখিগঞ্জ (মহিগঞ্জ) শ্মশানঘাটে নিয়ে গুলি করে হত্যা করে। বন্দিদের রংপুর সেনানিবাসের দুটি মেস থেকে আনা হয়েছিল; মন্টু ডাক্তার নামে একজন আহত অবস্থায় বেঁচে যান। নিহতদের মধ্যে কয়েকজন হিন্দু সম্প্রদায়ের সদস্যের নাম জানা যায়।",
+      "summaryEn": "In reprisal for the death of a Pakistani officer during resistance at the Tista Bridge, on 3 April the Pakistan Army took 11 prisoners, among them NAP leader Advocate Mahfuz Ali Jarrej who had been arrested in Rangpur on 27 March, from two messes in Rangpur Cantonment to the Dokhiganj (Mahiganj) cremation ground and shot them. One of them, known as Montu Daktar, survived his wounds. Several members of Hindu families are named among the victims.",
+      "date": {
+        "iso": "1971-04-03",
+        "displayBn": "৩ এপ্রিল ১৯৭১",
+        "displayEn": "3 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১১ জন বন্দিকে গুলি (একজন—মন্টু—বেঁচে যান)",
+        "displayEn": "11 prisoners shot (one, Montu, survived)",
+        "perSource": [
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "11 prisoners shot on 3 April; Montu survived",
+            "note": "Partial list of 4 Hindu victims"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "11 taken from two cantonment messes; Montu Daktar survived",
+            "note": "Entry by Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "এডভোকেট মাহফুজ আলী জররেজ",
+        "উত্তম কুমার অধিকারী",
+        "গোপাল চন্দ্র",
+        "দূর্গাদাস অধিকারী",
+        "ক্ষিতিশ হাওলদার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488406,
+          "archiveUrl": "https://songramernotebook.com/archives/488406",
+          "evidenceSnippetBn": "পাকবাহিনী প্রতিশোধের নেশায় ২৭ মার্চ রংপুরে গ্রেফতারকৃত ন্যাপ নেতা এডভোকেট মাহফুজ আলী জররেজ সহ ১১ জন বন্দিকে ৩ এপ্রিল দখিগঞ্জ শ্মশানে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "দখিগঞ্জ শ্মশান বধ্যভূমি\nকোতয়ালী\nসদর, রংপুর"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485337,
+          "archiveUrl": "https://songramernotebook.com/archives/485337",
+          "evidenceSnippetBn": "মহিগঞ্জ রংপুর শ্মশানঘাটের বধ্যভূমি থেকে অলৌকিকভাবে বেঁচে যান মন্টু ডাক্তার। ৩ এপ্রিল রংপুর সেনানিবাসের ২টি মেস থেকে ১১ জনকে নিয়ে যাওয়া হয় মহিগঞ্জ শ্মশানঘাট বধ্যভূমিতে। এই দলে মন্টু ডাক্তারের সাথে ছিলেন রংপুরের জনপ্রিয় ভাসানী ন্যাপ নেতা ইয়াকুব মাহফুজ আলী।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৫-৮৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372156,
+          "archiveUrl": "https://songramernotebook.com/archives/372156",
+          "evidenceSnippetBn": "৩ এপ্রিল রংপুর সেনানিবাসের দুইটি মেস থেকে ১১ জনকে নিয়ে যাওয়া হয় মহিগঞ্জ শ্মশানঘাট বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372156,
+          "archiveUrl": "https://songramernotebook.com/archives/372156",
+          "evidenceSnippetBn": "মহিগঞ্জ শ্মশানঘাটের বধ্যভূমি থেকে সৌভাগ্যবশত বেঁচে যান মণ্টু ডাক্তার।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "২৪৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372156,
+          "archiveUrl": "https://songramernotebook.com/archives/372156",
+          "evidenceSnippetBn": "৩ এপ্রিল রংপুর সেনানিবাসের দুইটি মেস থেকে ১১ জনকে নিয়ে যাওয়া হয় মহিগঞ্জ শ্মশানঘাট বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372156,
+          "archiveUrl": "https://songramernotebook.com/archives/372156",
+          "evidenceSnippetBn": "মহিগঞ্জ শ্মশানঘাটের বধ্যভূমি থেকে সৌভাগ্যবশত বেঁচে যান মণ্টু ডাক্তার।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372156,
+          "archiveUrl": "https://songramernotebook.com/archives/372156",
+          "evidenceSnippetBn": "৩ এপ্রিল রংপুর সেনানিবাসের দুইটি মেস থেকে ১১ জনকে নিয়ে যাওয়া হয় মহিগঞ্জ শ্মশানঘাট বধ্যভূমি।"
+        }
+      ]
+    },
+    "rangpur-modern-cinema-hall-mass-grave": {
+      "summaryBn": "১ মে রাত বারোটার দিকে রংপুর সেনানিবাস থেকে ১৯ জন বাঙালি সেনা কর্মকর্তা ও সৈনিককে বের করে এনে সাহেবগঞ্জে মডার্ন সিনেমা হলের পেছনের বধ্যভূমিতে হত্যা করে মাটিচাপা দেওয়া হয়। এক রিকশাচালক এখান থেকে বেঁচে যান; ৮ নভেম্বর পাকসেনাদের দালাল জব্বার তাঁকে আবার ধরে সিনেমা হলে আটক করে, যেখানে তখন প্রায় ৩৪০ জন বন্দি ছিলেন। তেরো দিন নির্যাতনের পর বন্দিদের হলের পেছনে নিয়ে একে একে জবাই করা হয়; সেই সুযোগে তিনি পালিয়ে যান।",
+      "summaryEn": "Around midnight on 1 May, 19 Bengali army officers and soldiers were taken out of Rangpur Cantonment and killed at the killing ground behind the Modern Cinema Hall in Sahebganj, and buried there. A rickshaw puller survived; on 8 November a collaborator named Jabbar seized him again and held him in the cinema hall, where about 340 people were then detained. After thirteen days of torture the detainees were taken behind the hall and killed one by one, and he escaped during the killings.",
+      "date": {
+        "iso": "1971-05-01",
+        "displayBn": "১ মে ১৯৭১ (রাত); নভেম্বর ১৯৭১-এ আরেক দফা",
+        "displayEn": "Night of 1 May 1971; another round in November 1971"
+      },
+      "casualties": {
+        "min": 19,
+        "max": null,
+        "displayBn": "১ মে ১৯ জন বাঙালি সেনা; নভেম্বরে আটক প্রায় ৩৪০ জন বন্দিকে জবাইয়ের বিবরণ (বেঁচে যাওয়া রিকশাচালকের ভাষ্য)",
+        "displayEn": "19 Bengali soldiers on 1 May; account of the killing of detainees from about 340 held in November (survivor rickshaw puller's testimony)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "19 Bengali soldiers on 1 May; ~340 detained in November, killed behind the hall",
+            "note": "Entry by Dr. M. A. Hasan; survivor testimony"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "19 Bengali officers and soldiers",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Jabbar (collaborator)"
+      ],
+      "namedMartyrs": [
+        "জিনকি",
+        "মালেক",
+        "আলী হোসেন",
+        "ফারুক হোসেন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485316,
+          "archiveUrl": "https://songramernotebook.com/archives/485316",
+          "evidenceSnippetBn": "১ মে, ১৯ জন বাঙালি সেনা অফিসার ও সৈনিককে সেনানিবাস থেকে বের করে এনে রাত বারোটার দিকে সাহেবগঞ্জের (রংপুর) এই সিনেমা হলের পেছনে বধ্যভূমিতে হত্যা করে মাটিচাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৪-৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372160,
+          "archiveUrl": "https://songramernotebook.com/archives/372160",
+          "evidenceSnippetBn": "মডার্ন সিনেমা হলের পিছনের বধ্যভূমিতে ১৯ জন বাঙালি সেনা কর্মকর্তা ও সৈনিককে সেনানিবাস থেকে বের করে এনে রাত ১২টার দিকে সাহেবগঞ্জে হত্যা করে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372160,
+          "archiveUrl": "https://songramernotebook.com/archives/372160",
+          "evidenceSnippetBn": "সেখানে জিনকি, মালেক, আলী হোসেন, ফারুক হোসেনসহ সবাইকে জবাই করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "২২৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372160,
+          "archiveUrl": "https://songramernotebook.com/archives/372160",
+          "evidenceSnippetBn": "মডার্ন সিনেমা হলের পিছনের বধ্যভূমিতে ১৯ জন বাঙালি সেনা কর্মকর্তা ও সৈনিককে সেনানিবাস থেকে বের করে এনে রাত ১২টার দিকে সাহেবগঞ্জে হত্যা করে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372160,
+          "archiveUrl": "https://songramernotebook.com/archives/372160",
+          "evidenceSnippetBn": "সেখানে জিনকি, মালেক, আলী হোসেন, ফারুক হোসেনসহ সবাইকে জবাই করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372160,
+          "archiveUrl": "https://songramernotebook.com/archives/372160",
+          "evidenceSnippetBn": "মডার্ন সিনেমা হলের পিছনের বধ্যভূমিতে ১৯ জন বাঙালি সেনা কর্মকর্তা ও সৈনিককে সেনানিবাস থেকে বের করে এনে রাত ১২টার দিকে সাহেবগঞ্জে হত্যা করে মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "মডার্ণ সিনেমা হলের পিছনের গণকবর ও হত্যা\nকোতয়ালী\nসদর, রংপুর"
+        }
+      ]
+    },
+    "rangpur-nisbetganj-killing-field": {
+      "summaryBn": "রংপুর ক্যান্টনমেন্ট সংলগ্ন নিসবেতগঞ্জ হাট ও সেতু এলাকা ছিল পাকবাহিনীর একটি বড় বধ্যভূমি; স্বাধীনতার পর এখানে সর্বত্র মানুষের খুলি ও কঙ্কাল পড়ে থাকতে দেখা যায়। এক প্রত্যক্ষদর্শীর মতে ১ এপ্রিল রাতে এখানে ১২ জনকে হত্যা করা হয়। ২৩ মে রাতে রাজাকারদের সহায়তায় লিচুবাগান এলাকা থেকে আইনজীবী পূর্ণচন্দ্র সরকার, ব্যবসায়ী শঙ্কর বণিক ও শৈলেন দত্তকে ধরে নেওয়া হয়; পরদিন নিসবেতগঞ্জ হাটে গুলিতে নিহত চল্লিশ-পঞ্চাশ জনের লাশের মধ্যে প্রথম দুজনের লাশ পাওয়া যায়। ২৫ মে রাতে বুদ্ধিজীবী বিজয় চন্দ্র মৈত্র (পাখিদা)-কেও এখানে এনে হত্যা করা হয়।",
+      "summaryEn": "The Nisbetganj Hat and bridge area beside Rangpur Cantonment was a major Pakistan Army killing ground; after liberation human skulls and skeletons lay scattered all over it. According to an eyewitness, 12 people were killed here on the night of 1 April. On the night of 23 May, guided by Razakars, troops seized lawyer Purnachandra Sarkar, trader Shankar Banik and Shoilen Dutta from the Lichubagan area; the next day the bodies of the first two were found among 40–50 people shot at Nisbetganj Hat. On the night of 25 May the intellectual Bijoy Chandra Moitra (Pakhida) was also brought here and killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১ এপ্রিল, ২৩ মে ও ২৫ মে-সহ বিভিন্ন সময়)",
+        "displayEn": "1971 (including 1 April, 23 May and 25 May)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; ১ এপ্রিল রাতে ১২ জন ও ২৩ মে রাতে চল্লিশ-পঞ্চাশ জন নিহত হওয়ার বিবরণ",
+        "displayEn": "Countless; accounts of 12 killed on the night of 1 April and 40–50 on the night of 23 May",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "40–50 shot on the night of 23 May (as reported next morning)",
+            "note": "Entry by Mukul Mostafiz"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless; 12 killed on 1 April",
+            "note": "Eyewitness tahsildar Ahmad Ali of Pirganj, via Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "পূর্ণচন্দ্র সরকার",
+        "শঙ্কর বণিক",
+        "শ্রী বিজয় চন্দ্র মৈত্র"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মুকুল মোস্তাফিজ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484958,
+          "archiveUrl": "https://songramernotebook.com/archives/484958",
+          "evidenceSnippetBn": "খবর পাওয়া গেল রংপুর ক্যান্টনমেন্ট সংলগ্ন নিসবেতগঞ্জ হাটে গত রাতে চল্লিশ-পঞ্চাশ জনকে গুলি করে মেরেছে পাকিস্তানিরা। অনেকেই দেখে এসেছে সে লাশগুলো। আইনজীবী পূর্ণচন্দ্র সরকার, শঙ্কর বণিকের লাশ সেখানে ছিল।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৪-৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372132,
+          "archiveUrl": "https://songramernotebook.com/archives/372132",
+          "evidenceSnippetBn": "স্বাধীনতার পর রংপুরের নিশবেতগঞ্জ সেতু এলাকার সর্বত্র মানুষের খুলি ও কঙ্কাল পড়ে থাকতে দেখা যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372132,
+          "archiveUrl": "https://songramernotebook.com/archives/372132",
+          "evidenceSnippetBn": "পীরগঞ্জের তহশিলদার আহমদ আলী এখানে অসংখ্য মানুষকে হত্যা করতে দেখেছেন। ১ এপ্রিল রাত ১১টায় এখানে একে একে ১২ জনকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372132,
+          "archiveUrl": "https://songramernotebook.com/archives/372132",
+          "evidenceSnippetBn": "স্বাধীনতার পর রংপুরের নিশবেতগঞ্জ সেতু এলাকার সর্বত্র মানুষের খুলি ও কঙ্কাল পড়ে থাকতে দেখা যায়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372132,
+          "archiveUrl": "https://songramernotebook.com/archives/372132",
+          "evidenceSnippetBn": "পীরগঞ্জের তহশিলদার আহমদ আলী এখানে অসংখ্য মানুষকে হত্যা করতে দেখেছেন। ১ এপ্রিল রাত ১১টায় এখানে একে একে ১২ জনকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372132,
+          "archiveUrl": "https://songramernotebook.com/archives/372132",
+          "evidenceSnippetBn": "স্বাধীনতার পর রংপুরের নিশবেতগঞ্জ সেতু এলাকার সর্বত্র মানুষের খুলি ও কঙ্কাল পড়ে থাকতে দেখা যায়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "নিসবেতগঞ্জ গণহত্যা ও বধ্যভূমি\nকোতয়ালী\nসদর, রংপুর"
+        }
+      ]
+    },
+    "rangpur-nabdiganj-mass-grave": {
+      "summaryBn": "১৩ এপ্রিল রাতে পাকিস্তানি বাহিনী ঠাকুরগাঁও থেকে আনা ইপিআরের ১১ জন বাঙালি সদস্যকে রংপুর শহর থেকে ৭ কিলোমিটার দূরে রংপুর-কুড়িগ্রাম সড়কের পাশে নব্দীগঞ্জে হত্যা করে। পরদিন স্থানীয় লোকজন জানাজা শেষে ১১ জনকে একই স্থানে কবর দেন।",
+      "summaryEn": "On the night of 13 April the Pakistan Army killed 11 Bengali EPR members, brought from Thakurgaon, at Nabdiganj beside the Rangpur–Kurigram road, 7 km from Rangpur town. The next day local people held a funeral prayer and buried all 11 at the same spot.",
+      "date": {
+        "iso": "1971-04-13",
+        "displayBn": "১৩ এপ্রিল ১৯৭১ (মঙ্গলবার, রাত)",
+        "displayEn": "Night of 13 April 1971 (Tuesday)"
+      },
+      "casualties": {
+        "min": 11,
+        "max": 11,
+        "displayBn": "১১ জন ইপিআর সদস্য",
+        "displayEn": "11 EPR members",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "11 EPR members",
+            "note": "Entry by Shah Abdur Razzak"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "শাহ আব্দুর রাজ্জাক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484872,
+          "archiveUrl": "https://songramernotebook.com/archives/484872",
+          "evidenceSnippetBn": "রংপুর শহর থেকে ৭ কিলোমিটার দূরে রংপুর-কুড়িগ্রাম সড়কের পাশে নব্দীগঞ্জে পাকিস্তানি হানাদার বাহিনী ইপিআরের ১১ জন বীর বাঙালি সদস্যকে হত্যা করল নির্মমভাবে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "নব্দীগঞ্জ গণহত্যা\nকোতয়ালী\nসদর, রংপুর"
+        }
+      ]
+    },
+    "rangpur-joyram-anowar-mass-grave": {
+      "summaryBn": "২২ এপ্রিল মধ্যরাতে পাকিস্তানি বাহিনী পাঁচটি ট্রাকে করে এসে বেগম রোকেয়ার জন্মস্থান পায়রাবন্দ ইউনিয়নের জয়রাম আনোয়ার মৌজায় হাইওয়ের দুই পাশে ২৬ জন মানুষকে গুলি করে হত্যা করে। পরদিন ভোরে গ্রামবাসী রাস্তার পূর্ব পাশে ১১টি ও পশ্চিম পাশে ১৫টি হাত-বাঁধা লাশ পেয়ে ভয়ে ভয়ে গর্ত করে মাটিচাপা দেন। নিহতদের পরিচয় জানা যায়নি।",
+      "summaryEn": "Around midnight on 22 April the Pakistan Army arrived in five trucks and shot 26 people on both sides of the highway in Joyram Anowar mauza of Payrabanda Union, the birthplace of Begum Rokeya. At dawn villagers found 11 bodies east of the road and 15 to the west, all with hands tied, and fearfully buried them in pits. The victims were never identified.",
+      "date": {
+        "iso": "1971-04-22",
+        "displayBn": "২২ এপ্রিল ১৯৭১ (বৃহস্পতিবার, মধ্যরাত)",
+        "displayEn": "Midnight of 22 April 1971 (Thursday)"
+      },
+      "casualties": {
+        "min": 26,
+        "max": 26,
+        "displayBn": "২৬ জন (অজ্ঞাতপরিচয়)",
+        "displayEn": "26 (unidentified)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "26 (11 east and 15 west of the road)",
+            "note": "Entry by Shah Abdur Razzak"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "শাহ আব্দুর রাজ্জাক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484624,
+          "archiveUrl": "https://songramernotebook.com/archives/484624",
+          "evidenceSnippetBn": "পাকিস্তানি দখলদার বাহিনী রংপুর জেলার পায়রাবন্দ ইউনিয়নে গুলি করে হত্যা করে ২৬ জন মানুষকে। এক নামে সারাদেশের মানুষ চেনে পায়রাবন্দকে। বাংলার নারী আন্দোলনের পথিকৃৎ বেগম রোকেয়ার জন্মস্থান। পায়রাবন্দ ইউনিয়নের জয়রাম আনোয়ার মৌজার দুটি স্থানে এ হত্যাকাণ্ড চালানো হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "জয়রাম আনোয়ার গণহত্যা ও গণকবর\nপায়রাবন্দ\nসদর, রংপুর"
+        }
+      ]
+    },
+    "rangpur-ghaghat-river-bank-killing-field": {
+      "summaryBn": "২৩ মার্চ এক অবাঙালি পাকিস্তানি সেনা কর্মকর্তার মৃত্যুকে কেন্দ্র করে রংপুরে উত্তেজনা ছড়িয়ে পড়ে। ২৮ মার্চ হাজার হাজার বিক্ষুব্ধ গ্রামবাসী তীর-ধনুক, বল্লম, লাঠি ও দা-কুড়াল হাতে রংপুর সেনানিবাস ঘেরাওয়ের উদ্দেশ্যে নিসবেতগঞ্জ হাট ও ঘাঘট নদীর তীরে জমায়েত হলে সেনানিবাস থেকে পাকবাহিনী নির্বিচারে গুলি চালায়। বহু মানুষ নিহত হন এবং ঘাঘট নদীর তীর একটি বৃহৎ বধ্যভূমিতে পরিণত হয়।",
+      "summaryEn": "Tension spread in Rangpur after the death of a non-Bengali Pakistani officer on 23 March. On 28 March thousands of angry villagers armed with bows and arrows, spears, sticks and machetes gathered at Nisbetganj Hat and along the bank of the Ghaghat River to besiege Rangpur Cantonment, and Pakistani troops opened indiscriminate fire on them from the cantonment. Large numbers were killed, turning the Ghaghat river bank into a major killing ground.",
+      "date": {
+        "iso": "1971-03-28",
+        "displayBn": "২৮ মার্চ ১৯৭১",
+        "displayEn": "28 March 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (উৎসে \"হাজারো শহীদ\" বলে বর্ণিত; সঠিক সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Very many (described in sources as \"thousands of martyrs\"; no exact figure)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Described as thousands of martyrs",
+            "note": "Entry by Dr. M. A. Hasan; rhetorical figure"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Described as thousands of martyrs",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484533,
+          "archiveUrl": "https://songramernotebook.com/archives/484533",
+          "evidenceSnippetBn": "২৮ মার্চ হাজার হাজার বিক্ষুব্ধ মানুষ তীর-ধনুক-বল্লম-লাঠি-দা-কুড়াল এবং বাঁশের লাঠি হাতে ক্যান্টনমেন্টের দক্ষিণ-পশ্চিম দিকে নিসবেতগঞ্জ হাট ও তার আশপাশের এলাকাসহ ঘাঘট নদীর তীরে ঘেঁষে জমায়েত হতে থাকে। এমন সময় ক্যান্টনমেন্ট থেকে গর্জে ওঠে পাকবাহিনীর আগ্নেয়াস্ত্রের ঝাঁক ঝাঁক গুলি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৩-৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372133,
+          "archiveUrl": "https://songramernotebook.com/archives/372133",
+          "evidenceSnippetBn": "২৮ মার্চ হাজার হাজার বিক্ষুব্ধ মানুষ তীর-ধনুক-বল্লম-লাঠি-দা-কুড়াল ও বাঁশের লাঠি হাতে রংপুর সেনানিবাস আক্রমণের উদ্দেশ্যে ঘাঘট নদীর তীর ঘেঁষে জমায়েত হতে থাকে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372133,
+          "archiveUrl": "https://songramernotebook.com/archives/372133",
+          "evidenceSnippetBn": "এসময় সেনানিবাস থেকে পাকবাহিনী প্রচণ্ড গুলি বর্ষণ করে। ঘাঘট নদীর পানি হাজারো শহীদের রক্তে লাল হয়ে যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "১০০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372133,
+          "archiveUrl": "https://songramernotebook.com/archives/372133",
+          "evidenceSnippetBn": "২৮ মার্চ হাজার হাজার বিক্ষুব্ধ মানুষ তীর-ধনুক-বল্লম-লাঠি-দা-কুড়াল ও বাঁশের লাঠি হাতে রংপুর সেনানিবাস আক্রমণের উদ্দেশ্যে ঘাঘট নদীর তীর ঘেঁষে জমায়েত হতে থাকে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372133,
+          "archiveUrl": "https://songramernotebook.com/archives/372133",
+          "evidenceSnippetBn": "এসময় সেনানিবাস থেকে পাকবাহিনী প্রচণ্ড গুলি বর্ষণ করে। ঘাঘট নদীর পানি হাজারো শহীদের রক্তে লাল হয়ে যায়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372133,
+          "archiveUrl": "https://songramernotebook.com/archives/372133",
+          "evidenceSnippetBn": "২৮ মার্চ হাজার হাজার বিক্ষুব্ধ মানুষ তীর-ধনুক-বল্লম-লাঠি-দা-কুড়াল ও বাঁশের লাঠি হাতে রংপুর সেনানিবাস আক্রমণের উদ্দেশ্যে ঘাঘট নদীর তীর ঘেঁষে জমায়েত হতে থাকে।"
+        }
+      ]
+    },
+    "rangpur-cantonment-mass-grave": {
+      "summaryBn": "রংপুর সেনানিবাসের পাশের একটি গণকবরে পাকবাহিনী বেঙ্গল রেজিমেন্ট ও ইপিআরের বাঙালি সদস্যসহ প্রায় দুইশ ব্যক্তির লাশ পুঁতে রাখে। ১২ এপ্রিল সৈয়দপুর থেকে বহু মাড়োয়ারিকে ধরে এনে হত্যা করে এখানে পুঁতে রাখা হয়। এক প্রত্যক্ষদর্শীর বিবরণ অনুযায়ী, স্বাধীনতার পর এখান থেকে প্রায় ১০ হাজার শহীদের লাশ উদ্ধার করা হয়।",
+      "summaryEn": "In a mass grave beside Rangpur Cantonment the Pakistan Army buried the bodies of about 200 people, including Bengali members of the Bengal Regiment and the EPR. On 12 April many Marwaris seized in Saidpur were brought here, killed and buried. According to one eyewitness account, the remains of about 10,000 martyrs were recovered here after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১২ এপ্রিল-সহ)",
+        "displayEn": "1971 (including 12 April)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ২০০ জন (প্রত্যক্ষদর্শীর মতে স্বাধীনতার পর প্রায় ১০ হাজার লাশ উদ্ধার)",
+        "displayEn": "About 200 (an eyewitness says about 10,000 bodies were recovered after liberation)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "About 200 buried; an eyewitness quoted as saying ~10,000 bodies were recovered after liberation",
+            "note": "Liberation War Museum compilation (also Hasan p. 415, Dainik Bangla 23 Mar & 26 Feb 1972); the 10,000 figure is a single eyewitness claim"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৩-৮৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372135,
+          "archiveUrl": "https://songramernotebook.com/archives/372135",
+          "evidenceSnippetBn": "রংপুর সেনানিবাসের পাশেই রয়েছে একটি গণকবর। এই গণকবরটিতে পাকবাহিনী বেঙ্গল রেজিমেন্ট এবং বাঙালি ইপিআর সদস্যসহ প্রায় ২শ’ ব্যক্তির লাশ পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372135,
+          "archiveUrl": "https://songramernotebook.com/archives/372135",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শীর বিবরণ অনুযায়ী, ‘স্বাধীনতার পর এখান থেকে প্রায় ১০ হাজার শহীদের লাশ উদ্ধার করা হয়’। ১২ এপ্রিল হানাদাররা সৈয়দপুর থেকে বহুসংখ্যক মাড়োয়ারিকে ধরে এনে হত্যা করে এখানে পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-03-23",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372135,
+          "archiveUrl": "https://songramernotebook.com/archives/372135",
+          "evidenceSnippetBn": "রংপুর সেনানিবাসের পাশেই রয়েছে একটি গণকবর। এই গণকবরটিতে পাকবাহিনী বেঙ্গল রেজিমেন্ট এবং বাঙালি ইপিআর সদস্যসহ প্রায় ২শ’ ব্যক্তির লাশ পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372135,
+          "archiveUrl": "https://songramernotebook.com/archives/372135",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শীর বিবরণ অনুযায়ী, ‘স্বাধীনতার পর এখান থেকে প্রায় ১০ হাজার শহীদের লাশ উদ্ধার করা হয়’। ১২ এপ্রিল হানাদাররা সৈয়দপুর থেকে বহুসংখ্যক মাড়োয়ারিকে ধরে এনে হত্যা করে এখানে পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "সেনানিবাস গণহত্যা\nকোতয়ালী\nসদর, রংপুর"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485337,
+          "archiveUrl": "https://songramernotebook.com/archives/485337",
+          "evidenceSnippetBn": "এছাড়া রংপুর শহরে আরও দশটি গণকবর ও বধ্যভূমি রয়েছে। এগুলো হলো (১) নবির হাট, (২) জাফরগঞ্জ পুল, (৩) শ্মশানঘাট, মহিগঞ্জ, (৪) সাহেবগঞ্জ, (৫) দেবীপুর, (৬) টাউন হলের পেছনে, (৭) সেনানিবাস, (৮) লাহিড়ীর হাট পুকুর, (৯) শিবগঞ্জ ও (১০) শ্যামপুর।"
+        }
+      ]
+    },
+    "rangpur-sahebganj-killing-field": {
+      "summaryBn": "পাকসেনারা রংপুর জেলখানা থেকে ১১ জন বন্দি ইপিআর সদস্যকে বের করে এনে হত্যা করে। হারাগাছ রোড ও সাহেবগঞ্জের মাঝামাঝি একটি স্থানে তাঁদের গণকবর রয়েছে। তথ্যটি জানান রংপুরের আলহাজ্ব আমির উদ্দিন।",
+      "summaryEn": "Pakistani troops took 11 detained EPR members out of Rangpur jail and killed them. Their mass grave lies at a spot between Haragachh Road and Sahebganj. The account was given by Alhaj Amir Uddin of Rangpur.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 11,
+        "max": 11,
+        "displayBn": "১১ জন বন্দি ইপিআর সদস্য",
+        "displayEn": "11 detained EPR members",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "11 EPR prisoners",
+            "note": "Liberation War Museum compilation; informant Alhaj Amir Uddin"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372157,
+          "archiveUrl": "https://songramernotebook.com/archives/372157",
+          "evidenceSnippetBn": "পাক সেনারা রংপুর জেলখানা থেকে ১১ জন বন্দি ইপিআর সদস্যকে ধরে এনে হত্যা করে। হারাগাছ রোড ও সাহেবগঞ্জের মাঝামাঝি একটি স্থানে এই শহীদদের গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372157,
+          "archiveUrl": "https://songramernotebook.com/archives/372157",
+          "evidenceSnippetBn": "পাক সেনারা রংপুর জেলখানা থেকে ১১ জন বন্দি ইপিআর সদস্যকে ধরে এনে হত্যা করে। হারাগাছ রোড ও সাহেবগঞ্জের মাঝামাঝি একটি স্থানে এই শহীদদের গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "২৪৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372157,
+          "archiveUrl": "https://songramernotebook.com/archives/372157",
+          "evidenceSnippetBn": "পাক সেনারা রংপুর জেলখানা থেকে ১১ জন বন্দি ইপিআর সদস্যকে ধরে এনে হত্যা করে। হারাগাছ রোড ও সাহেবগঞ্জের মাঝামাঝি একটি স্থানে এই শহীদদের গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372157,
+          "archiveUrl": "https://songramernotebook.com/archives/372157",
+          "evidenceSnippetBn": "পাক সেনারা রংপুর জেলখানা থেকে ১১ জন বন্দি ইপিআর সদস্যকে ধরে এনে হত্যা করে। হারাগাছ রোড ও সাহেবগঞ্জের মাঝামাঝি একটি স্থানে এই শহীদদের গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372157,
+          "archiveUrl": "https://songramernotebook.com/archives/372157",
+          "evidenceSnippetBn": "পাক সেনারা রংপুর জেলখানা থেকে ১১ জন বন্দি ইপিআর সদস্যকে ধরে এনে হত্যা করে। হারাগাছ রোড ও সাহেবগঞ্জের মাঝামাঝি একটি স্থানে এই শহীদদের গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "সাহেবগঞ্জ গণহত্যা\nকোতয়ালী\nসদর, রংপুর"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485337,
+          "archiveUrl": "https://songramernotebook.com/archives/485337",
+          "evidenceSnippetBn": "এছাড়া রংপুর শহরে আরও দশটি গণকবর ও বধ্যভূমি রয়েছে। এগুলো হলো (১) নবির হাট, (২) জাফরগঞ্জ পুল, (৩) শ্মশানঘাট, মহিগঞ্জ, (৪) সাহেবগঞ্জ, (৫) দেবীপুর, (৬) টাউন হলের পেছনে, (৭) সেনানিবাস, (৮) লাহিড়ীর হাট পুকুর, (৯) শিবগঞ্জ ও (১০) শ্যামপুর।"
+        }
+      ]
+    },
+    "rangpur-shibganj-killing-field": {
+      "summaryBn": "রংপুরের শিবগঞ্জ এলাকা ছিল পাকিস্তানি হানাদার বাহিনীর একটি বধ্যভূমি, যেখানে অনেক মানুষকে হত্যা করা হয়। মুক্তিযুদ্ধ জাদুঘরের সংকলন ও এসএম আব্রাহামের তালিকায় এটি রংপুরের বধ্যভূমি হিসেবে উল্লেখিত।",
+      "summaryEn": "The Shibganj area of Rangpur was a Pakistan Army killing field where many people were killed. It is recorded as a Rangpur killing field in the Liberation War Museum compilation and in S. M. Abraham's list.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many killed (no figure)",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372158,
+          "archiveUrl": "https://songramernotebook.com/archives/372158",
+          "evidenceSnippetBn": "রংপুরের শিবগঞ্জ এলাকা ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372158,
+          "archiveUrl": "https://songramernotebook.com/archives/372158",
+          "evidenceSnippetBn": "রংপুরের শিবগঞ্জ এলাকা ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372158,
+          "archiveUrl": "https://songramernotebook.com/archives/372158",
+          "evidenceSnippetBn": "রংপুরের শিবগঞ্জ এলাকা ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372158,
+          "archiveUrl": "https://songramernotebook.com/archives/372158",
+          "evidenceSnippetBn": "রংপুরের শিবগঞ্জ এলাকা ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "শিবগঞ্জ বধ্যভূমি\nকোতয়ালী\nসদর, রংপুর"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485337,
+          "archiveUrl": "https://songramernotebook.com/archives/485337",
+          "evidenceSnippetBn": "এছাড়া রংপুর শহরে আরও দশটি গণকবর ও বধ্যভূমি রয়েছে। এগুলো হলো (১) নবির হাট, (২) জাফরগঞ্জ পুল, (৩) শ্মশানঘাট, মহিগঞ্জ, (৪) সাহেবগঞ্জ, (৫) দেবীপুর, (৬) টাউন হলের পেছনে, (৭) সেনানিবাস, (৮) লাহিড়ীর হাট পুকুর, (৯) শিবগঞ্জ ও (১০) শ্যামপুর।"
+        }
+      ]
+    },
+    "rangpur-debipur-mass-grave": {
+      "summaryBn": "রংপুরের দেবীপুর ছিল পাকিস্তানি হানাদার বাহিনীর একটি বধ্যভূমি, যেখানে অনেক মানুষকে হত্যা করা হয়। এসএম আব্রাহামের তালিকায় স্থানটি দেবীপুর গণকবর হিসেবে উল্লেখিত।",
+      "summaryEn": "Debipur in Rangpur was a Pakistan Army killing field where many people were killed. S. M. Abraham's list records the site as the Debipur mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many killed (no figure)",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372162,
+          "archiveUrl": "https://songramernotebook.com/archives/372162",
+          "evidenceSnippetBn": "রংপুরের দেবীপুর ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372162,
+          "archiveUrl": "https://songramernotebook.com/archives/372162",
+          "evidenceSnippetBn": "রংপুরের দেবীপুর ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372162,
+          "archiveUrl": "https://songramernotebook.com/archives/372162",
+          "evidenceSnippetBn": "রংপুরের দেবীপুর ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372162,
+          "archiveUrl": "https://songramernotebook.com/archives/372162",
+          "evidenceSnippetBn": "রংপুরের দেবীপুর ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "দেবীপুর গণকবর\nকোতয়ালী\nসদর, রংপুর"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485337,
+          "archiveUrl": "https://songramernotebook.com/archives/485337",
+          "evidenceSnippetBn": "এছাড়া রংপুর শহরে আরও দশটি গণকবর ও বধ্যভূমি রয়েছে। এগুলো হলো (১) নবির হাট, (২) জাফরগঞ্জ পুল, (৩) শ্মশানঘাট, মহিগঞ্জ, (৪) সাহেবগঞ্জ, (৫) দেবীপুর, (৬) টাউন হলের পেছনে, (৭) সেনানিবাস, (৮) লাহিড়ীর হাট পুকুর, (৯) শিবগঞ্জ ও (১০) শ্যামপুর।"
+        }
+      ]
+    },
+    "rangpur-kukrun-beel-killing-field": {
+      "summaryBn": "রংপুর শহরের উপকণ্ঠে কুকুরুনের বিলে পাকিস্তানি বাহিনী বহু মানুষকে হত্যা করে। এসএম আব্রাহামের তালিকাতেও এটি রংপুরের একটি বধ্যভূমি হিসেবে উল্লেখিত।",
+      "summaryEn": "Many people were killed by Pakistani forces at Kukrun Beel (wetland) on the outskirts of Rangpur town. S. M. Abraham's list also records it as a Rangpur killing field.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many killed (no figure)",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372159,
+          "archiveUrl": "https://songramernotebook.com/archives/372159",
+          "evidenceSnippetBn": "রংপুর শহরের উপকণ্ঠে কুকুরুনের বিলে বহু মানুষকে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372159,
+          "archiveUrl": "https://songramernotebook.com/archives/372159",
+          "evidenceSnippetBn": "রংপুর শহরের উপকণ্ঠে কুকুরুনের বিলে বহু মানুষকে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372159,
+          "archiveUrl": "https://songramernotebook.com/archives/372159",
+          "evidenceSnippetBn": "রংপুর শহরের উপকণ্ঠে কুকুরুনের বিলে বহু মানুষকে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372159,
+          "archiveUrl": "https://songramernotebook.com/archives/372159",
+          "evidenceSnippetBn": "রংপুর শহরের উপকণ্ঠে কুকুরুনের বিলে বহু মানুষকে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "কুকরুন বিল বধ্যভূমি\nকোতয়ালী\nসদর, রংপুর"
+        }
+      ]
+    },
+    "rangpur-baldipukur-killing-field": {
+      "summaryBn": "রংপুরের বলদিপুকুরে পাকিস্তানি হানাদার বাহিনীর আরেকটি বধ্যভূমি ছিল, যেখানে অনেক মানুষকে হত্যা করা হয়। এসএম আব্রাহামের তালিকাতেও স্থানটি বধ্যভূমি হিসেবে উল্লেখিত।",
+      "summaryEn": "Baldipukur in Rangpur was another Pakistan Army killing field where many people were killed. S. M. Abraham's list also records it as a killing field.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many killed (no figure)",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372138,
+          "archiveUrl": "https://songramernotebook.com/archives/372138",
+          "evidenceSnippetBn": "রংপুরের বলদিপুকুরে পাক হানাদার বাহিনীর আরেকটি বধ্যভূমি ছিল। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372138,
+          "archiveUrl": "https://songramernotebook.com/archives/372138",
+          "evidenceSnippetBn": "রংপুরের বলদিপুকুরে পাক হানাদার বাহিনীর আরেকটি বধ্যভূমি ছিল। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372138,
+          "archiveUrl": "https://songramernotebook.com/archives/372138",
+          "evidenceSnippetBn": "রংপুরের বলদিপুকুরে পাক হানাদার বাহিনীর আরেকটি বধ্যভূমি ছিল। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372138,
+          "archiveUrl": "https://songramernotebook.com/archives/372138",
+          "evidenceSnippetBn": "রংপুরের বলদিপুকুরে পাক হানাদার বাহিনীর আরেকটি বধ্যভূমি ছিল। এখানে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "বলদিপুকুর বধ্যভূমি\nকোতয়ালী\nসদর, রংপুর"
+        }
+      ]
+    },
+    "rangpur-bairagiganj-killing-field": {
+      "summaryBn": "রংপুরের বৈরাগীগঞ্জে পাকিস্তানি বাহিনীর একটি বধ্যভূমি ছিল, যেখানে বহু মানুষকে হত্যা করা হয়। এসএম আব্রাহামের তালিকাতেও এটি রংপুরের বধ্যভূমি হিসেবে উল্লেখিত।",
+      "summaryEn": "Bairagiganj in Rangpur was a Pakistan Army killing field where many people were killed. S. M. Abraham's list also records it as a Rangpur killing field.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many killed (no figure)",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372136,
+          "archiveUrl": "https://songramernotebook.com/archives/372136",
+          "evidenceSnippetBn": "রংপুরের বৈরাগীগঞ্জে পাকবাহিনীর একটি বধ্যভূমি ছিল। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372136,
+          "archiveUrl": "https://songramernotebook.com/archives/372136",
+          "evidenceSnippetBn": "রংপুরের বৈরাগীগঞ্জে পাকবাহিনীর একটি বধ্যভূমি ছিল। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372136,
+          "archiveUrl": "https://songramernotebook.com/archives/372136",
+          "evidenceSnippetBn": "রংপুরের বৈরাগীগঞ্জে পাকবাহিনীর একটি বধ্যভূমি ছিল। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372136,
+          "archiveUrl": "https://songramernotebook.com/archives/372136",
+          "evidenceSnippetBn": "রংপুরের বৈরাগীগঞ্জে পাকবাহিনীর একটি বধ্যভূমি ছিল। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "বৈরাগীগঞ্জ বধ্যভূমি\nকোতয়ালী\nসদর, রংপুর"
+        }
+      ]
+    },
+    "rangpur-nabirhat-killing-field": {
+      "summaryBn": "নাবিরহাট রংপুরের প্রধান বধ্যভূমিগুলোর একটি, যেখানে পাকিস্তানি বাহিনী বহু মানুষকে হত্যা করে। মুক্তিযুদ্ধ কোষ ও এসএম আব্রাহামের তালিকাতেও স্থানটি রংপুরের বধ্যভূমি ও গণহত্যাস্থল হিসেবে উল্লেখিত।",
+      "summaryEn": "Nabirhat was one of the principal killing fields of Rangpur, where Pakistani forces killed many people. The Muktijuddho Kosh and S. M. Abraham's list also record it among Rangpur's killing and mass-grave sites.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many killed (no figure)",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372137,
+          "archiveUrl": "https://songramernotebook.com/archives/372137",
+          "evidenceSnippetBn": "রংপুরের বধ্যভূমিগুলোর মধ্যে নাবিরহাট বধ্যভূমি অন্যতম। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৫-৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372137,
+          "archiveUrl": "https://songramernotebook.com/archives/372137",
+          "evidenceSnippetBn": "রংপুরের বধ্যভূমিগুলোর মধ্যে নাবিরহাট বধ্যভূমি অন্যতম। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৩০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372137,
+          "archiveUrl": "https://songramernotebook.com/archives/372137",
+          "evidenceSnippetBn": "রংপুরের বধ্যভূমিগুলোর মধ্যে নাবিরহাট বধ্যভূমি অন্যতম। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372137,
+          "archiveUrl": "https://songramernotebook.com/archives/372137",
+          "evidenceSnippetBn": "রংপুরের বধ্যভূমিগুলোর মধ্যে নাবিরহাট বধ্যভূমি অন্যতম। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-19",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372137,
+          "archiveUrl": "https://songramernotebook.com/archives/372137",
+          "evidenceSnippetBn": "রংপুরের বধ্যভূমিগুলোর মধ্যে নাবিরহাট বধ্যভূমি অন্যতম। এখানে বহু মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488374,
+          "archiveUrl": "https://songramernotebook.com/archives/488374",
+          "evidenceSnippetBn": "নাবিরহাট গণহত্যা\nকোতয়ালী\nসদর, রংপুর"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485337,
+          "archiveUrl": "https://songramernotebook.com/archives/485337",
+          "evidenceSnippetBn": "এছাড়া রংপুর শহরে আরও দশটি গণকবর ও বধ্যভূমি রয়েছে। এগুলো হলো (১) নবির হাট, (২) জাফরগঞ্জ পুল, (৩) শ্মশানঘাট, মহিগঞ্জ, (৪) সাহেবগঞ্জ, (৫) দেবীপুর, (৬) টাউন হলের পেছনে, (৭) সেনানিবাস, (৮) লাহিড়ীর হাট পুকুর, (৯) শিবগঞ্জ ও (১০) শ্যামপুর।"
+        }
+      ]
     }
   }
 }

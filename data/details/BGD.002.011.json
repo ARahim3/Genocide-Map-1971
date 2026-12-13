@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.002.011",
+    "district": "Rangamati",
+    "districtBn": "রাঙ্গামাটি",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "rangamati-manikchhari-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৫ মে রাতে পাকিস্তানি সেনারা রাঙামাটির তবলছড়ির একটি বাড়ি থেকে দে পরিবারের চারজনকে ক্যাম্পে ধরে নিয়ে যায় এবং পরে শহরের অদূরে মানিকছড়ি এলাকার একটি পাহাড়ে গুলি করে হত্যা করে। মুক্তিযোদ্ধাদের রসদ ও অন্যান্য সহায়তা দেওয়ার কারণে তাঁদের লক্ষ্যবস্তু করা হয়। শহীদ মনোরঞ্জন দে'র ছেলে সাংবাদিক শৈলেন দে'র ভাষ্যমতে, শান্তি কমিটির তালিকা ও স্থানীয় এক রাজাকারের দেওয়া তথ্য ধরে এই অভিযান চালানো হয়।",
+      "summaryEn": "On the night of 15 May 1971, Pakistani troops seized four members of the Dey family from a house in Tabalchhari, Rangamati, took them to their camp and later shot them dead on a hill in the Manikchhari area near Rangamati town. They were targeted for supplying and assisting freedom fighters. According to journalist Shoilen Dey, son of martyr Monoranjan Dey, the raid followed a Peace Committee list and information supplied by a locally known Razakar.",
+      "date": {
+        "iso": "1971-05-15",
+        "displayBn": "১৫ মে ১৯৭১ (রাত)",
+        "displayEn": "15 May 1971 (night)"
+      },
+      "casualties": {
+        "min": 4,
+        "max": 4,
+        "displayBn": "একই পরিবারের ৪ জন",
+        "displayEn": "4 members of one family",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "4",
+            "note": "Unsourced archive post; account of victim's son, journalist Shoilen Dey"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee",
+        "Razakars",
+        "Syed Tofazzal Hossain (H.T. Hossain)"
+      ],
+      "namedMartyrs": [
+        "মনোরঞ্জন দে",
+        "ডা. প্রিয় রঞ্জন দে",
+        "অতিন্দ্র লাল দে",
+        "নৃপেন্দ্র লাল দে"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372161,
+          "archiveUrl": "https://songramernotebook.com/archives/372161",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৫ মে রাতের অন্ধকারে পাক হানাদার বাহিনী রাঙামাটিতে মানিকছড়ির একটি পাহাড়ে এক বাকপ্রতিবন্ধীসহ একই পরিবারের ৪ জনকে নৃশংসভাবে গুলি করে হত্যা করে। মুক্তিযোদ্ধাদের সহযোগিতা ও মুক্তিযুদ্ধে স্বপক্ষে কাজ করার “অপরাধে’ তাঁদের হত্যা করা হয়। নিহতরা হলেন, শহীদ মনোরঞ্জন দে, ডা. প্রিয় রঞ্জন দে, অতিন্দ্র লাল দে ও বাকপ্রতিবন্ধী নৃপেন্দ্র লাল দে।"
+        }
+      ]
+    }
+  }
+}

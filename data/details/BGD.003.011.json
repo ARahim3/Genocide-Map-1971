@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.011",
+    "district": "Rajbari",
+    "districtBn": "রাজবাড়ী",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "rajbari-ramdia-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ৩ মে পাকিস্তানি সেনারা রামদিয়া রেল স্টেশনে নেমে বাজারে আগুন দেয় এবং স্থানীয় বিহারি ও রাজাকারদের সহায়তায় সাহা পাড়ার একাধিক বাড়িতে গণহত্যা চালায়। কুষ্টিয়া, পাবনা ও অন্যান্য এলাকা থেকে আশ্রয় নেওয়া শরণার্থীরাও নিহত হন; একটি বড় বাড়িতে আগুন দিয়ে বহু মানুষকে হত্যা করা হয় বলে একটি সূত্রে উল্লেখ আছে। নিহতদের অবিনাশ সাহা, চণ্ডীচরণ সাহা, সুকুমার সাহা ও নিবারণ সাহার বাড়ির উঠানে এবং রামদিয়া স্কুলের পেছনে বিভিন্ন গর্তে মাটিচাপা দেওয়া হয়। শহীদ অবিনাশ চন্দ্র সাহার স্ত্রী ননীবালা সাহা ও পুত্রবধূ জঙ্গলে লুকিয়ে হত্যাকাণ্ড প্রত্যক্ষ করেন।",
+      "summaryEn": "On 3 May 1971 the Pakistan Army got off at Ramdia railway station, set the bazar on fire and, aided by local Bihari collaborators and Razakars, carried out killings at several homes in the Saha Para. Refugees who had sheltered here from Kushtia, Pabna and elsewhere were also killed; one source says a large house was set ablaze with many people inside. The dead were buried in pits in the courtyards of the homes of Abinash Saha, Chandicharan Saha, Sukumar Saha and Nibaran Saha and behind Ramdia School. Nanibala Saha, widow of martyr Abinash Chandra Saha, and her daughter-in-law witnessed the killings while hiding in a jungle.",
+      "date": {
+        "iso": "1971-05-03",
+        "displayBn": "৩ মে ১৯৭১",
+        "displayEn": "3 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (জ্ঞানকোষে প্রায় ৩০ জনের নাম; অন্য সূত্রমতে বড় বাড়িতে আগুনে শতাধিক নিহত)",
+        "displayEn": "Many people (about 30 named in the Encyclopedia; another source says over a hundred died when a large house was set on fire)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Many killed; about 30 identified by name",
+            "note": "M Ikramul Haque entry; not all victims could be identified"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Over a hundred (শতাধিক) burned to death in a large house",
+            "note": "Unattributed archive posts #372271 and #372270"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "অবিনাশ চন্দ্র সাহা",
+        "মলয় সাহা",
+        "মণীন্দ্র সাহা",
+        "বিনয় ভূষণ দত্ত",
+        "নিত্য লাল সাহা",
+        "বিজয় লাল সাহা",
+        "রাধা বণিক দত্ত",
+        "নির্ণয় দত্ত",
+        "মঙ্গল সাহা",
+        "বিশ্বনাথ শীল",
+        "দেব্রতী সাহা",
+        "হরিদাসী সাহা",
+        "হৃদয় নাথ সাহা",
+        "সন্তোষ রায়",
+        "নিবারণ সাহা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "এম ইকরামুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503123,
+          "archiveUrl": "https://songramernotebook.com/archives/503123",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় এখানে স্থানীয় বিহারি ও রাজাকারদের সহায়তায় পাকবাহিনী গণহত্যা চালায় এবং মৃতদের গণকবর দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "এম ইকরামুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503123,
+          "archiveUrl": "https://songramernotebook.com/archives/503123",
+          "evidenceSnippetBn": "পাবনা ও সূর্যনগর থেকে আগত কয়েকজন একটি বাড়িতে আশ্রয় নিয়েছিল। তাদেরকে একটি ঘরে আটকে রেখে গুলি চালানো হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372271,
+          "archiveUrl": "https://songramernotebook.com/archives/372271",
+          "evidenceSnippetBn": "রামদিয়া এলাকা নিরাপদ ভেবে আশ্রয় নিয়েছিল কুষ্টিয়া, পাবনাসহ অন্যান্য জেলার শত শত মানুষ। পাক হানাদার বাহিনীর হিংস্র ছোবলে পুড়ে কয়লা হয়েছে তাঁদের অনেকেই। এখানকার বড় বাড়িতে আগুন ধরিয়ে মারা হয় শতাধিক বাঙালিকে। তাঁদেরকে রামদিয়া স্কুলের পিছনে পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372270,
+          "archiveUrl": "https://songramernotebook.com/archives/372270",
+          "evidenceSnippetBn": "১৯৭১ সালের ৩ মে সকালে পাকবাহিনী বালিয়াকান্দির ইসলামপুর ইউনিয়নের রামদিয়া রেল স্টেশনে নেমে রামদিয়া বাজারে অগ্নিসংযোগ করে। এরপর তারা সাহা পাড়ায় অবিনাশ সাহার বাড়ির উঠানে অবিনাশ সাহা, মলয় সাহা, মনিন্দ্রনাথ সাহা, বিনয় দত্তকে গুলি করে হত্যার পর একই গর্তে পুঁতে রাখে।"
+        }
+      ]
+    },
+    "rajbari-thakur-naopara-killing-field": {
+      "summaryBn": "রামদিয়ায় হত্যাযজ্ঞের পর পাকিস্তানি হানাদার বাহিনী ঠাকুর নওপাড়া গ্রামে হানা দেয়। সেখানে মুক্তিযোদ্ধা নিতাই চন্দ্র সরকার ও সুরেন্দ্র নাথ চক্রবর্তীকে গুলি করে হত্যা করা হয়। মহেন্দ্রনাথ সরকারের পুকুর পাড়ে আরও তিনজনকে হত্যা করে একটি গর্তে পুঁতে রাখা হয়।",
+      "summaryEn": "After the killings at Ramdia, the Pakistan Army raided Thakur Naopara village, where freedom fighters Nitai Chandra Sarkar and Surendra Nath Chakraborty were shot dead. Three more people were killed on the bank of Mahendranath Sarkar's pond and buried together in a single pit.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (রামদিয়া হত্যাকাণ্ডের পর)",
+        "displayEn": "1971 (after the Ramdia killings)"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 5,
+        "displayBn": "৫ জন (দুজন মুক্তিযোদ্ধা ও তিনজন)",
+        "displayEn": "5 (two freedom fighters and three others)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5 named",
+            "note": "Unattributed archive post #372271"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "নিতাই চন্দ্র সরকার",
+        "সুরেন্দ্র নাথ চক্রবর্তী",
+        "কালু দাস",
+        "বীরেন্দ্রনাথ দাস",
+        "ভোজরাম চক্রবর্তী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372271,
+          "archiveUrl": "https://songramernotebook.com/archives/372271",
+          "evidenceSnippetBn": "এরপর তারা ঠাকুর নওপাড়া গ্রামে হানা দিয়ে মুক্তিযোদ্ধা নিতাই চন্দ্র সরকার ও মুক্তিযোদ্ধা সুরেন্দ্র নাথ চক্রবর্তীকে গুলি করে হত্যা করে। মহেন্দ্রনাথ সরকারের পুকুর পাড়ে কালু দাস, বীরেন্দ্রনাথ দাস ও ভোজরাম চক্রবর্তীকে হত্যার পর একই গর্তে পুঁতে রাখে।"
+        }
+      ]
+    },
+    "rajbari-narayanpur-mass-grave": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় পাকিস্তানি হানাদার বাহিনী ও তাদের দোসররা বালিয়াকান্দির নারায়ণপুর গ্রামের ১১ জন হিন্দু বাসিন্দাকে এক বিকেলে সারি করে দাঁড় করিয়ে গুলি করে হত্যা করে। নিহতদের একটি গর্তে ফেলে গণকবর দেওয়া হয়। সেই স্থানে বর্তমানে নারায়ণপুর সার্বজনীন পূজা মন্দির রয়েছে।",
+      "summaryEn": "During the war, the Pakistan Army and its collaborators lined up 11 Hindu residents of Narayanpur village in Baliakandi one afternoon and shot them dead. The bodies were left in a single pit, forming a mass grave; the Narayanpur Sarbojanin Puja Mandir now stands at the spot.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (এক বিকেলে; তারিখ সূত্রে উল্লেখ নেই)",
+        "displayEn": "1971 (one afternoon; date not stated in sources)"
+      },
+      "casualties": {
+        "min": 11,
+        "max": 11,
+        "displayBn": "১১ জন",
+        "displayEn": "11",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "11 Hindu villagers, all named",
+            "note": "M Ikramul Haque entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Same victims listed by name",
+            "note": "Unattributed archive post #372272"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "নেপাল বিশ্বাস",
+        "দেবেন্দ্র নাথ বিশ্বাস",
+        "নগেন্দ্র নাথ বিশ্বাস",
+        "রবীন্দ্রনাথ চক্রবর্তী",
+        "লালন প্রামাণিক",
+        "অধর বিশ্বাস",
+        "রায় চরণ",
+        "নগেন্দ্র নাথ রায়",
+        "কিশোর লাল বিশ্বাস",
+        "আনন্দ রাহা",
+        "ব্রজেন্দ্র সরকার"
+      ],
+      "memorialStatus": "Narayanpur Sarbojanin Puja Mandir now stands at the site of the grave.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "এম ইকরামুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500285,
+          "archiveUrl": "https://songramernotebook.com/archives/500285",
+          "evidenceSnippetBn": "হানাদার বাহিনী ও তাদের দোসররা এ গ্রামের ১১ জন হিন্দুকে হত্যা করে গণকবর দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "এম ইকরামুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500285,
+          "archiveUrl": "https://songramernotebook.com/archives/500285",
+          "evidenceSnippetBn": "এদের সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে একই গর্তে ফেলে রাখা হয়। বর্তমানে সেখানে নারায়ণপুর সার্বজনীন পূজা মন্দির অবস্থিত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372272,
+          "archiveUrl": "https://songramernotebook.com/archives/372272",
+          "evidenceSnippetBn": "গর্তের কাছে বর্তমানে নারায়ণপুর সার্বজনীন মন্দির অবস্থিত।"
+        }
+      ]
+    },
+    "rajbari-jamalpur-mass-grave": {
+      "summaryBn": "বালিয়াকান্দির জামালপুর সরকারি প্রাথমিক বিদ্যালয়ের পেছনে একটি গণকবর রয়েছে। মুক্তিযোদ্ধাদের তথ্য দিয়ে সহায়তা করার অভিযোগে পাকিস্তানি সেনা ও রাজাকাররা আক্তার মোল্যা, আব্দুর রশীদ, আব্দুল খালেক এবং দুই ভাই মধু ও যদুকে হত্যা করে একই গর্তে পুঁতে রাখে; প্রথম তিনজনকে স্থানীয় ইসলাম সর্দ্দারের বাড়ি থেকে ধরে আনা হয়েছিল। উপজেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্যে এলাকার আরও অনেক জায়গায় লাশ মাটিচাপা দেওয়া আছে।",
+      "summaryEn": "A mass grave lies behind Jamalpur Government Primary School in Baliakandi. Accusing them of aiding freedom fighters with information, the Pakistan Army and Razakars killed five men — Aktar Molla, Abdur Rashid, Abdul Khaleque and the brothers Madhu and Jadu — and buried them in one pit; the first three had been seized from the house of a local man, Islam Sarder. According to the upazila freedom fighters' commander, bodies are buried at many other spots in the area as well.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 5,
+        "displayBn": "৫ জন",
+        "displayEn": "5",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "5 named",
+            "note": "M Ikramul Haque entry; gives Jadu and Madhu as from Garakola, Madhukhali"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5, including brothers Madhu and Jadu of the Jamalpur bazar area",
+            "note": "Unattributed archive post #372273; cites the upazila freedom fighters' commander that more bodies lie buried elsewhere in the area"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "আক্তার মোল্যা",
+        "আব্দুর রশীদ",
+        "আব্দুল খালেক",
+        "যদু",
+        "মধু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "এম ইকরামুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499289,
+          "archiveUrl": "https://songramernotebook.com/archives/499289",
+          "evidenceSnippetBn": "পাকসেনা ও রাজকার-রা আক্তার মোল্যা (বান্ধুলী, খালকুলা), আব্দুর রশীদ, আব্দুল খালেক, যদু (গাঁড়াকোলা, মধুখালি) ও মধু (ঐ) নামক পাঁচজনকে হত্যা করে এখানে কবর দেয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372273,
+          "archiveUrl": "https://songramernotebook.com/archives/372273",
+          "evidenceSnippetBn": "মুক্তিযোদ্ধাদের সহযোগিতা করার অপরাধে জামালপুর বাজার এলাকার দু’সহোদর মধু-যদু ও আক্তার সহ ৫ জনকে হত্যার পর জামালপুর প্রাথমিক বিদ্যালয়ের পিছনে একই গর্তে মাটি চাপা দেয়।"
+        }
+      ]
+    }
+  }
+}

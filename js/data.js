@@ -7,13 +7,13 @@ const genocideData = {
     "schemaVersion": "1.0.0",
     "adminBoundarySource": "UN OCHA HDX COD-AB (Bangladesh Bureau of Statistics / BBS)",
     "datasetSlug": "cod-ab-bgd",
-    "totalSites": 1026,
+    "totalSites": 1060,
     "precisionLevels": {
       "exact": "Verified specific landmark, memorial, building, bridge, ghat, or institution",
       "locality": "Verified village, union, neighborhood, bazar, or town locality",
       "upazila": "Upazila or City Corporation headquarters/centroid (sub-location approximate)"
     },
-    "enrichedSites": 964
+    "enrichedSites": 1010
   },
   "intro": {
     "title": "Scars of a Nation: Mapping the 1971 Killing Fields of Bangladesh",
@@ -23,13 +23,13 @@ const genocideData = {
   },
   "stats": {
     "totalDistricts": 64,
-    "documentedSites": 1026,
-    "enrichedSites": 964,
-    "mappedUpazilas": 305,
+    "documentedSites": 1060,
+    "enrichedSites": 1010,
+    "mappedUpazilas": 312,
     "precisionBreakdown": {
-      "exact": 76,
-      "locality": 282,
-      "upazila": 668
+      "exact": 77,
+      "locality": 292,
+      "upazila": 691
     },
     "estimatedCasualties": "1.5M+",
     "coverage": "100% of Bangladesh"
@@ -25164,15 +25164,15 @@ const genocideData = {
         "lng": 89.25195,
         "lat": 25.67287
       },
-      "siteCount": 7,
-      "enrichedCount": 1,
+      "siteCount": 21,
+      "enrichedCount": 21,
       "sites": [
         {
           "id": "rangpur-town-hall-killing-field",
-          "name": "Town Hall Killing Field",
-          "nameBn": "টাউন হল বধ্যভূমি",
-          "location": "Rangpur town",
-          "locationBn": "রংপুর শহর",
+          "name": "Town Hall Torture Centre and Killing Field",
+          "nameBn": "টাউন হল নির্যাতন কেন্দ্র ও বধ্যভূমি",
+          "location": "Rangpur Town Hall and its campus (Rangpur Sahitya Parishad building, public library reading room), Rangpur town",
+          "locationBn": "রংপুর টাউন হল ও এর ক্যাম্পাস (রঙ্গপুর সাহিত্য পরিষদ ভবন, পাবলিক লাইব্রেরির পাঠকক্ষ), রংপুর শহর",
           "adm3Pcode": "BGD.007.007.009",
           "upazila": "Rangpur City Corporation",
           "upazilaBn": "রংপুর সিটি কর্পোরেশন",
@@ -25182,16 +25182,27 @@ const genocideData = {
             "lng": 89.251015
           },
           "precision": "exact",
-          "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "category": "torture_and_killing_site",
+          "hasDetails": true,
+          "citationCount": 5,
+          "casualtiesDisplayBn": "অসংখ্য (বহু নারী ও মুক্তিকামী বাঙালি); ১৬ ডিসেম্বরের পর প্রায় ৫০ জন নির্যাতিত নারী উদ্ধার",
+          "casualtiesDisplayEn": "Countless (many women and pro-independence Bengalis); about 50 abused women rescued after 16 December",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালজুড়ে)",
+          "dateDisplayEn": "1971 (throughout the war)",
+          "sources": [
+            "gyankosh-vol9",
+            "hasan-2001",
+            "muktijuddho-kosh-vol2",
+            "abraham-uttar-ranangane"
+          ]
         },
         {
           "id": "rangpur-nisbetganj-killing-field",
           "name": "Nisbetganj Killing Field",
           "nameBn": "নিসবেতগঞ্জ বধ্যভূমি",
-          "location": "Near Rangpur Cantonment",
-          "locationBn": "রংপুর সেনানিবাসের কাছে",
+          "location": "Nisbetganj Hat and bridge area, adjoining Rangpur Cantonment",
+          "locationBn": "রংপুর ক্যান্টনমেন্ট সংলগ্ন নিসবেতগঞ্জ হাট ও সেতু এলাকা",
           "adm3Pcode": "BGD.007.007.009",
           "upazila": "Rangpur City Corporation",
           "upazilaBn": "রংপুর সিটি কর্পোরেশন",
@@ -25202,15 +25213,28 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 7,
+          "casualtiesDisplayBn": "অসংখ্য; ১ এপ্রিল রাতে ১২ জন ও ২৩ মে রাতে চল্লিশ-পঞ্চাশ জন নিহত হওয়ার বিবরণ",
+          "casualtiesDisplayEn": "Countless; accounts of 12 killed on the night of 1 April and 40–50 on the night of 23 May",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (১ এপ্রিল, ২৩ মে ও ২৫ মে-সহ বিভিন্ন সময়)",
+          "dateDisplayEn": "1971 (including 1 April, 23 May and 25 May)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane"
+          ]
         },
         {
           "id": "rangpur-domdoma-killing-field",
-          "name": "Domdoma Killing Field",
-          "nameBn": "দমদমা বধ্যভূমি",
-          "location": "Domdoma Bridge",
-          "locationBn": "দমদমা ব্রিজ",
+          "name": "Domdoma Bridge Killing Field",
+          "nameBn": "দমদমা ব্রিজ বধ্যভূমি",
+          "location": "Beside Domdoma Bridge over the Ghaghat River on the national highway, south-east of Carmichael College",
+          "locationBn": "কারমাইকেল কলেজের দক্ষিণ-পূর্বে জাতীয় মহাসড়কে ঘাঘট নদীর ওপর দমদমা ব্রিজ সংলগ্ন স্থান",
           "adm3Pcode": "BGD.007.007.005",
           "upazila": "Mithapukur",
           "upazilaBn": "মিঠাপুকুর",
@@ -25221,15 +25245,28 @@ const genocideData = {
           },
           "precision": "exact",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 6,
+          "casualtiesDisplayBn": "বহু মানুষ: কারমাইকেল কলেজের ৪ শিক্ষক ও একজনের স্ত্রী; ৭ জুন তিন ট্রাকে আনা অনেকে",
+          "casualtiesDisplayEn": "Many: 4 Carmichael College teachers and one teacher's wife; many brought in three trucks on 7 June",
+          "date": "1971",
+          "dateDisplayBn": "৩০ এপ্রিল বা ৩০ মে ১৯৭১ (সূত্রভেদে); ৭ জুন ১৯৭১; এ ছাড়া প্রায় প্রতিদিন",
+          "dateDisplayEn": "30 April or 30 May 1971 (sources differ); 7 June 1971; and almost daily",
+          "sources": [
+            "gyankosh-vol4",
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane"
+          ]
         },
         {
           "id": "rangpur-dokhiganj-crematorium",
-          "name": "Dokhiganj Crematorium",
-          "nameBn": "দখিগঞ্জ শ্মশান",
-          "location": "Rangpur town",
-          "locationBn": "রংপুর শহর",
+          "name": "Dokhiganj Crematorium (Mahiganj Shmashan Ghat) Killing Field",
+          "nameBn": "দখিগঞ্জ শ্মশান (মহিগঞ্জ শ্মশানঘাট) বধ্যভূমি",
+          "location": "Dokhiganj cremation ground (Mahiganj Shmashan Ghat), Rangpur town",
+          "locationBn": "দখিগঞ্জ শ্মশান (মহিগঞ্জ শ্মশানঘাট), রংপুর শহর",
           "adm3Pcode": "BGD.007.007.009",
           "upazila": "Rangpur City Corporation",
           "upazilaBn": "রংপুর সিটি কর্পোরেশন",
@@ -25240,15 +25277,29 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 8,
+          "casualtiesDisplayBn": "১১ জন বন্দিকে গুলি (একজন—মন্টু—বেঁচে যান)",
+          "casualtiesDisplayEn": "11 prisoners shot (one, Montu, survived)",
+          "date": "1971-04-03",
+          "dateDisplayBn": "৩ এপ্রিল ১৯৭১",
+          "dateDisplayEn": "3 April 1971",
+          "sources": [
+            "abraham-uttar-ranangane",
+            "muktijuddho-kosh-vol2",
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddho-kosh-vol3",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19"
+          ]
         },
         {
           "id": "rangpur-sahebganj-killing-field",
           "name": "Sahebganj Killing Field",
           "nameBn": "সাহেবগঞ্জ বধ্যভূমি",
-          "location": "Haragachh Road",
-          "locationBn": "হারাগাছ রোড",
+          "location": "Between Haragachh Road and Sahebganj, Rangpur",
+          "locationBn": "হারাগাছ রোড ও সাহেবগঞ্জের মাঝামাঝি, রংপুর",
           "adm3Pcode": "BGD.007.007.009",
           "upazila": "Rangpur City Corporation",
           "upazilaBn": "রংপুর সিটি কর্পোরেশন",
@@ -25259,15 +25310,30 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 7,
+          "casualties": 11,
+          "casualtiesDisplayBn": "১১ জন বন্দি ইপিআর সদস্য",
+          "casualtiesDisplayEn": "11 detained EPR members",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddho-kosh-vol3",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane",
+            "muktijuddho-kosh-vol2"
+          ]
         },
         {
           "id": "rangpur-lahirirhat-killing-field",
-          "name": "Lahirirhat Killing Field",
-          "nameBn": "লাহিড়ীরহাট বধ্যভূমি",
-          "location": "Sadar upazila",
-          "locationBn": "সদর উপজেলা",
+          "name": "Lahirirhat (Lahirir Hat Pond) Killing Field",
+          "nameBn": "লাহিড়ীরহাট (লাহিড়ীর হাট পুকুর পাড়) বধ্যভূমি",
+          "location": "Pond bank beside Lahirir Hat, Chandanpat Union, about 12 km from Rangpur town and 100 yards south of the Rangpur–Badarganj road, Rangpur Sadar",
+          "locationBn": "রংপুর সদর উপজেলার চন্দন পাট ইউনিয়নের লাহিড়ীর হাট সংলগ্ন পুকুর পাড়, রংপুর-বদরগঞ্জ সড়কের ১০০ গজ দক্ষিণে",
           "adm3Pcode": "BGD.007.007.004",
           "upazila": "Rangpur Sadar",
           "upazilaBn": "রংপুর সদর",
@@ -25278,8 +25344,19 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualties": 32,
+          "casualtiesDisplayBn": "৭ মে একদিনেই ৩২ জন; এ ছাড়া বহুবার হত্যাকাণ্ড (নিকটবর্তী হল্লাইপাড়ে আরও ১৫-২০ জন)",
+          "casualtiesDisplayEn": "32 on 7 May alone; many more on other occasions (another 15–20 at nearby Hollaipar)",
+          "date": "1971-05-07",
+          "dateDisplayBn": "৭ মে ১৯৭১ (শুক্রবার); এ ছাড়া বিভিন্ন সময়ে",
+          "dateDisplayEn": "7 May 1971 (Friday); also on other occasions",
+          "sources": [
+            "gyankosh-vol9",
+            "abraham-uttar-ranangane",
+            "muktijuddho-kosh-vol2"
+          ]
         },
         {
           "id": "rangpur-balakhana-killing-field",
@@ -25307,6 +25384,439 @@ const genocideData = {
           "sources": [
             "songramernotebook"
           ]
+        },
+        {
+          "id": "rangpur-pirganj-laldighi-mass-grave",
+          "name": "Laldighi Boro Dorga Mass Grave",
+          "nameBn": "লালদিঘী বড়দরগা গণকবর",
+          "location": "Laldighi Boro Dorga area on the Rangpur–Bogura highway (Fatehpur per S. M. Abraham's list), Pirganj",
+          "locationBn": "রংপুর-বগুড়া মহাসড়কের লালদিঘী, বড়দরগা এলাকা (ফতেপুর), পীরগঞ্জ",
+          "adm3Pcode": "BGD.007.007.007",
+          "upazila": "Pirganj",
+          "upazilaBn": "পীরগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.441977,
+            "lng": 89.300469
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualtiesDisplayBn": "অনেক (মুক্তিবাহিনী ও মিত্রবাহিনীর শহীদ; সংখ্যা ও পরিচয় অজ্ঞাত)",
+          "casualtiesDisplayEn": "Many (fallen freedom fighters and allied soldiers; number and identities unknown)",
+          "date": "1971-12-07",
+          "dateDisplayBn": "৭ ডিসেম্বর ১৯৭১ (যুদ্ধের দিন)",
+          "dateDisplayEn": "7 December 1971 (day of the battle)",
+          "sources": [
+            "gyankosh-vol9",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "rangpur-taraganj-barati-bridge-killing-field",
+          "name": "Barati Bridge Killing Field",
+          "nameBn": "বরাতী ব্রিজ বধ্যভূমি",
+          "location": "Barati Bridge over the Jamuneshwari River on the national highway, Ikarchali Union, Taraganj",
+          "locationBn": "তারাগঞ্জ উপজেলার ইকরচালী ইউনিয়নের বরাতী, যমুনেশ্বরী নদীর ওপর জাতীয় মহাসড়কের ব্রিজ",
+          "adm3Pcode": "BGD.007.007.008",
+          "upazila": "Taraganj",
+          "upazilaBn": "তারাগঞ্জ",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.811448,
+            "lng": 89.042211
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অসংখ্য (সংখ্যা উল্লেখ নেই; অধিকাংশের পরিচয় অজ্ঞাত)",
+          "casualtiesDisplayEn": "Countless (number not stated; most unidentified)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাসজুড়ে)",
+          "dateDisplayEn": "1971 (throughout the nine months of war)",
+          "sources": [
+            "gyankosh-vol6"
+          ]
+        },
+        {
+          "id": "rangpur-jafarganj-bridge-killing-field",
+          "name": "Jafarganj Bridge Killing Field",
+          "nameBn": "জাফরগঞ্জ ব্রিজ (পুল) বধ্যভূমি",
+          "location": "Under and near Jafarganj Bridge on the Rangpur–Saidpur highway, about 4 km west of Rangpur town, Rangpur Sadar",
+          "locationBn": "রংপুর শহর থেকে ৪ কিমি পশ্চিমে রংপুর-সৈয়দপুর মহাসড়কে জাফরগঞ্জ ব্রিজের নিচে ও সন্নিকটে, রংপুর সদর",
+          "adm3Pcode": "BGD.007.007.004",
+          "upazila": "Rangpur Sadar",
+          "upazilaBn": "রংপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.74263,
+            "lng": 89.1421
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 7,
+          "casualtiesDisplayBn": "অসংখ্য; ১০ জুন রাতে ২৪ জন (অন্য বিবরণে পুলের ওপর দুই দিনে ১০ জন)",
+          "casualtiesDisplayEn": "Countless; 24 on the night of 10 June (another account: 10 on the bridge over two days)",
+          "date": "1971-06-10",
+          "dateDisplayBn": "১০ জুন ১৯৭১ (মধ্যরাত); এ ছাড়া বিভিন্ন সময়ে",
+          "dateDisplayEn": "10 June 1971 (midnight); also on other occasions",
+          "sources": [
+            "gyankosh-vol4",
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rangpur-modern-cinema-hall-mass-grave",
+          "name": "Modern Cinema Hall Mass Grave",
+          "nameBn": "মডার্ন সিনেমা হল গণকবর ও বধ্যভূমি",
+          "location": "Behind Modern Cinema Hall, Sahebganj, Rangpur (upazila not stated in source)",
+          "locationBn": "মডার্ন সিনেমা হলের পেছনে, সাহেবগঞ্জ, রংপুর",
+          "adm3Pcode": "BGD.007.007.009",
+          "upazila": "Rangpur City Corporation",
+          "upazilaBn": "রংপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 25.75881,
+            "lng": 89.23951
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 7,
+          "casualties": 19,
+          "casualtiesDisplayBn": "১ মে ১৯ জন বাঙালি সেনা; নভেম্বরে আটক প্রায় ৩৪০ জন বন্দিকে জবাইয়ের বিবরণ (বেঁচে যাওয়া রিকশাচালকের ভাষ্য)",
+          "casualtiesDisplayEn": "19 Bengali soldiers on 1 May; account of the killing of detainees from about 340 held in November (survivor rickshaw puller's testimony)",
+          "date": "1971-05-01",
+          "dateDisplayBn": "১ মে ১৯৭১ (রাত); নভেম্বর ১৯৭১-এ আরেক দফা",
+          "dateDisplayEn": "Night of 1 May 1971; another round in November 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddho-kosh-vol3",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "rangpur-nabdiganj-mass-grave",
+          "name": "Nabdiganj Mass Grave",
+          "nameBn": "নব্দীগঞ্জ গণহত্যা ও গণকবর",
+          "location": "Beside the Rangpur–Kurigram road at Nabdiganj, about 7 km from Rangpur town (1971 Kotwali thana, Sadar per S. M. Abraham's list)",
+          "locationBn": "রংপুর শহর থেকে ৭ কিলোমিটার দূরে রংপুর-কুড়িগ্রাম সড়কের পাশে নব্দীগঞ্জ",
+          "adm3Pcode": "BGD.007.007.004",
+          "upazila": "Rangpur Sadar",
+          "upazilaBn": "রংপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.74263,
+            "lng": 89.1421
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 11,
+          "casualtiesDisplayBn": "১১ জন ইপিআর সদস্য",
+          "casualtiesDisplayEn": "11 EPR members",
+          "date": "1971-04-13",
+          "dateDisplayBn": "১৩ এপ্রিল ১৯৭১ (মঙ্গলবার, রাত)",
+          "dateDisplayEn": "Night of 13 April 1971 (Tuesday)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "rangpur-joyram-anowar-mass-grave",
+          "name": "Joyram Anowar Mauza Mass Grave",
+          "nameBn": "জয়রাম আনোয়ার মৌজা গণহত্যা ও গণকবর",
+          "location": "Two spots on either side of the highway in Joyram Anowar mauza, about 1 km south of Payrabanda, Payrabanda union (listed under Kotwali/Sadar; Payrabanda is now in Mithapukur upazila)",
+          "locationBn": "পায়রাবন্দ ইউনিয়নের জয়রাম আনোয়ার মৌজা, পায়রাবন্দ থেকে হাইওয়ে ধরে ১ কিলোমিটার দক্ষিণে (তালিকায় কোতয়ালী/সদর; পায়রাবন্দ বর্তমানে মিঠাপুকুর উপজেলায়)",
+          "adm3Pcode": "BGD.007.007.005",
+          "upazila": "Mithapukur",
+          "upazilaBn": "মিঠাপুকুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.66179,
+            "lng": 89.27409
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 26,
+          "casualtiesDisplayBn": "২৬ জন (অজ্ঞাতপরিচয়)",
+          "casualtiesDisplayEn": "26 (unidentified)",
+          "date": "1971-04-22",
+          "dateDisplayBn": "২২ এপ্রিল ১৯৭১ (বৃহস্পতিবার, মধ্যরাত)",
+          "dateDisplayEn": "Midnight of 22 April 1971 (Thursday)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "rangpur-ghaghat-river-bank-killing-field",
+          "name": "Ghaghat River Bank Killing Field",
+          "nameBn": "ঘাঘট নদীর তীর বধ্যভূমি",
+          "location": "Bank of the Ghaghat River by Nisbetganj Hat, south-west of Rangpur Cantonment (upazila not stated in source)",
+          "locationBn": "রংপুর সেনানিবাসের দক্ষিণ-পশ্চিমে নিসবেতগঞ্জ হাট সংলগ্ন ঘাঘট নদীর তীর",
+          "adm3Pcode": "BGD.007.007.009",
+          "upazila": "Rangpur City Corporation",
+          "upazilaBn": "রংপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 25.75881,
+            "lng": 89.23951
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 6,
+          "casualtiesDisplayBn": "অসংখ্য (উৎসে \"হাজারো শহীদ\" বলে বর্ণিত; সঠিক সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "Very many (described in sources as \"thousands of martyrs\"; no exact figure)",
+          "date": "1971-03-28",
+          "dateDisplayBn": "২৮ মার্চ ১৯৭১",
+          "dateDisplayEn": "28 March 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19"
+          ]
+        },
+        {
+          "id": "rangpur-cantonment-mass-grave",
+          "name": "Rangpur Cantonment Mass Grave",
+          "nameBn": "রংপুর সেনানিবাস গণকবর",
+          "location": "Beside Rangpur Cantonment (listed among Rangpur town sites; upazila not stated in source)",
+          "locationBn": "রংপুর সেনানিবাসের পাশে",
+          "adm3Pcode": "BGD.007.007.009",
+          "upazila": "Rangpur City Corporation",
+          "upazilaBn": "রংপুর সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 25.760649,
+            "lng": 89.231052
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 6,
+          "casualtiesDisplayBn": "প্রায় ২০০ জন (প্রত্যক্ষদর্শীর মতে স্বাধীনতার পর প্রায় ১০ হাজার লাশ উদ্ধার)",
+          "casualtiesDisplayEn": "About 200 (an eyewitness says about 10,000 bodies were recovered after liberation)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (১২ এপ্রিল-সহ)",
+          "dateDisplayEn": "1971 (including 12 April)",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-03-23",
+            "daily-bangla-1972-02-26",
+            "abraham-uttar-ranangane",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rangpur-shibganj-killing-field",
+          "name": "Shibganj Killing Field",
+          "nameBn": "শিবগঞ্জ বধ্যভূমি",
+          "location": "Shibganj area, Rangpur (1971 Kotwali thana, Sadar per S. M. Abraham's list; upazila not stated in the entry)",
+          "locationBn": "শিবগঞ্জ এলাকা, রংপুর",
+          "adm3Pcode": "BGD.007.007.004",
+          "upazila": "Rangpur Sadar",
+          "upazilaBn": "রংপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.74263,
+            "lng": 89.1421
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 6,
+          "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "Many people (number not stated)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rangpur-debipur-mass-grave",
+          "name": "Debipur Killing Field and Mass Grave",
+          "nameBn": "দেবীপুর বধ্যভূমি ও গণকবর",
+          "location": "Debipur, Rangpur (1971 Kotwali thana, Sadar per S. M. Abraham's list; upazila not stated in the entry)",
+          "locationBn": "দেবীপুর, রংপুর",
+          "adm3Pcode": "BGD.007.007.004",
+          "upazila": "Rangpur Sadar",
+          "upazilaBn": "রংপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.74263,
+            "lng": 89.1421
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 6,
+          "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "Many people (number not stated)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rangpur-kukrun-beel-killing-field",
+          "name": "Kukrun Beel Killing Field",
+          "nameBn": "কুকুরুন (কুকরুন) বিল বধ্যভূমি",
+          "location": "Kukrun Beel, on the outskirts of Rangpur town, Rangpur (1971 Kotwali thana, Sadar per S. M. Abraham's list; upazila not stated in the entry)",
+          "locationBn": "রংপুর শহরের উপকণ্ঠে কুকুরুনের বিল, রংপুর",
+          "adm3Pcode": "BGD.007.007.004",
+          "upazila": "Rangpur Sadar",
+          "upazilaBn": "রংপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.74263,
+            "lng": 89.1421
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 5,
+          "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "Many people (number not stated)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "rangpur-baldipukur-killing-field",
+          "name": "Baldipukur Killing Field",
+          "nameBn": "বলদিপুকুর বধ্যভূমি",
+          "location": "Baldipukur; listed under Kotwali/Sadar thana, now in Mithapukur upazila",
+          "locationBn": "বলদিপুকুর; তালিকায় কোতয়ালী/সদর থানার অধীনে, বর্তমানে মিঠাপুকুর উপজেলা",
+          "adm3Pcode": "BGD.007.007.005",
+          "upazila": "Mithapukur",
+          "upazilaBn": "মিঠাপুকুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.63654,
+            "lng": 89.270052
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 5,
+          "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "Many people (number not stated)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "rangpur-bairagiganj-killing-field",
+          "name": "Bairagiganj Killing Field",
+          "nameBn": "বৈরাগীগঞ্জ বধ্যভূমি",
+          "location": "Bairagiganj, Rangpur (1971 Kotwali thana, Sadar per S. M. Abraham's list; upazila not stated in the entry)",
+          "locationBn": "বৈরাগীগঞ্জ, রংপুর",
+          "adm3Pcode": "BGD.007.007.004",
+          "upazila": "Rangpur Sadar",
+          "upazilaBn": "রংপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.74263,
+            "lng": 89.1421
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 5,
+          "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "Many people (number not stated)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane"
+          ]
+        },
+        {
+          "id": "rangpur-nabirhat-killing-field",
+          "name": "Nabirhat Killing Field",
+          "nameBn": "নাবিরহাট বধ্যভূমি",
+          "location": "Nabirhat, Rangpur (1971 Kotwali thana, Sadar per S. M. Abraham's list; upazila not stated in the entry)",
+          "locationBn": "নাবিরহাট, রংপুর",
+          "adm3Pcode": "BGD.007.007.004",
+          "upazila": "Rangpur Sadar",
+          "upazilaBn": "রংপুর সদর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 25.74263,
+            "lng": 89.1421
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 7,
+          "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা উল্লেখ নেই)",
+          "casualtiesDisplayEn": "Many people (number not stated)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "dalilpatra-vol8",
+            "daily-bangla-1972-04-26",
+            "daily-bangla-1972-01-19",
+            "abraham-uttar-ranangane",
+            "muktijuddho-kosh-vol2"
+          ]
         }
       ]
     },
@@ -25324,14 +25834,14 @@ const genocideData = {
         "lat": 22.77195
       },
       "siteCount": 2,
-      "enrichedCount": 0,
+      "enrichedCount": 1,
       "sites": [
         {
           "id": "rangamati-manikchhari-killing-field",
-          "name": "Manikchhari Killing Field",
-          "nameBn": "মানিকছড়ি বধ্যভূমি",
-          "location": "Manikchhari",
-          "locationBn": "মানিকছড়ি",
+          "name": "Manikchhari Hill Killing Field",
+          "nameBn": "মানিকছড়ি পাহাড় বধ্যভূমি",
+          "location": "A hill in the Manikchhari area near Rangamati town, Rangamati Sadar (upazila not stated in source)",
+          "locationBn": "রাঙামাটি শহরের অদূরে মানিকছড়ি এলাকার একটি পাহাড়, রাঙ্গামাটি সদর (উৎসে উপজেলা উল্লেখ নেই)",
           "adm3Pcode": "BGD.002.011.010",
           "upazila": "Rangamati Sadar",
           "upazilaBn": "রাঙ্গামাটি সদর",
@@ -25342,8 +25852,17 @@ const genocideData = {
           },
           "precision": "upazila",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 4,
+          "casualtiesDisplayBn": "একই পরিবারের ৪ জন",
+          "casualtiesDisplayEn": "4 members of one family",
+          "date": "1971-05-15",
+          "dateDisplayBn": "১৫ মে ১৯৭১ (রাত)",
+          "dateDisplayEn": "15 May 1971 (night)",
+          "sources": [
+            "songramernotebook"
+          ]
         },
         {
           "id": "rangamati-notun-court-killing-field",
@@ -25379,8 +25898,8 @@ const genocideData = {
         "lng": 89.548,
         "lat": 23.70748
       },
-      "siteCount": 3,
-      "enrichedCount": 0,
+      "siteCount": 7,
+      "enrichedCount": 4,
       "sites": [
         {
           "id": "rajbari-goalanda-killing-field",
@@ -25438,6 +25957,120 @@ const genocideData = {
           "category": "killing_field",
           "hasDetails": false,
           "citationCount": 0
+        },
+        {
+          "id": "rajbari-ramdia-mass-grave",
+          "name": "Ramdia Massacre & Mass Graves",
+          "nameBn": "রামদিয়া গণহত্যা ও গণকবর",
+          "location": "Ramdia (Ramdia railway station, bazar & Saha Para; behind Ramdia School), Islampur Union, Baliakandi",
+          "locationBn": "রামদিয়া (রামদিয়া রেল স্টেশন, বাজার ও সাহা পাড়া; রামদিয়া স্কুলের পেছনে), ইসলামপুর ইউনিয়ন, বালিয়াকান্দি",
+          "adm3Pcode": "BGD.003.011.001",
+          "upazila": "Baliakandi",
+          "upazilaBn": "বালিয়াকান্দি",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.707275,
+            "lng": 89.524492
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualtiesDisplayBn": "বহু মানুষ (জ্ঞানকোষে প্রায় ৩০ জনের নাম; অন্য সূত্রমতে বড় বাড়িতে আগুনে শতাধিক নিহত)",
+          "casualtiesDisplayEn": "Many people (about 30 named in the Encyclopedia; another source says over a hundred died when a large house was set on fire)",
+          "date": "1971-05-03",
+          "dateDisplayBn": "৩ মে ১৯৭১",
+          "dateDisplayEn": "3 May 1971",
+          "sources": [
+            "gyankosh-vol9",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "rajbari-thakur-naopara-killing-field",
+          "name": "Thakur Naopara Killing Field",
+          "nameBn": "ঠাকুর নওপাড়া বধ্যভূমি",
+          "location": "Thakur Naopara village (pond bank of Mahendranath Sarkar), Baliakandi (upazila not stated in source)",
+          "locationBn": "ঠাকুর নওপাড়া গ্রাম (মহেন্দ্রনাথ সরকারের পুকুর পাড়), বালিয়াকান্দি (সূত্রে উপজেলা উল্লেখ নেই)",
+          "adm3Pcode": "BGD.003.011.001",
+          "upazila": "Baliakandi",
+          "upazilaBn": "বালিয়াকান্দি",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.63519,
+            "lng": 89.5485
+          },
+          "precision": "upazila",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 5,
+          "casualtiesDisplayBn": "৫ জন (দুজন মুক্তিযোদ্ধা ও তিনজন)",
+          "casualtiesDisplayEn": "5 (two freedom fighters and three others)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (রামদিয়া হত্যাকাণ্ডের পর)",
+          "dateDisplayEn": "1971 (after the Ramdia killings)",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "rajbari-narayanpur-mass-grave",
+          "name": "Narayanpur Mass Grave",
+          "nameBn": "নারায়ণপুর গণকবর",
+          "location": "Narayanpur village (site of Narayanpur Sarbojanin Puja Mandir), Baliakandi",
+          "locationBn": "নারায়ণপুর গ্রাম (নারায়ণপুর সার্বজনীন পূজা মন্দিরের স্থান), বালিয়াকান্দি",
+          "adm3Pcode": "BGD.003.011.001",
+          "upazila": "Baliakandi",
+          "upazilaBn": "বালিয়াকান্দি",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.63519,
+            "lng": 89.5485
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualties": 11,
+          "casualtiesDisplayBn": "১১ জন",
+          "casualtiesDisplayEn": "11",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (এক বিকেলে; তারিখ সূত্রে উল্লেখ নেই)",
+          "dateDisplayEn": "1971 (one afternoon; date not stated in sources)",
+          "sources": [
+            "gyankosh-vol5",
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "rajbari-jamalpur-mass-grave",
+          "name": "Jamalpur Primary School Mass Grave",
+          "nameBn": "জামালপুর প্রাথমিক বিদ্যালয় গণকবর",
+          "location": "Behind Jamalpur Government Primary School, Jamalpur, Baliakandi",
+          "locationBn": "জামালপুর সরকারি প্রাথমিক বিদ্যালয়ের পেছনে, জামালপুর, বালিয়াকান্দি",
+          "adm3Pcode": "BGD.003.011.001",
+          "upazila": "Baliakandi",
+          "upazilaBn": "বালিয়াকান্দি",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 23.63519,
+            "lng": 89.5485
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 5,
+          "casualtiesDisplayBn": "৫ জন",
+          "casualtiesDisplayEn": "5",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "gyankosh-vol4",
+            "songramernotebook"
+          ]
         }
       ]
     },
@@ -25454,15 +26087,15 @@ const genocideData = {
         "lng": 88.72893,
         "lat": 24.47268
       },
-      "siteCount": 5,
-      "enrichedCount": 0,
+      "siteCount": 21,
+      "enrichedCount": 21,
       "sites": [
         {
           "id": "rajshahi-joha-hall-killing-field",
-          "name": "Joha Hall Killing Field",
-          "nameBn": "জোহা হল বধ্যভূমি",
-          "location": "Rajshahi University",
-          "locationBn": "রাজশাহী বিশ্ববিদ্যালয়",
+          "name": "Joha Hall Killing Field & Mass Grave (Rajshahi University)",
+          "nameBn": "জোহা হল বধ্যভূমি ও গণকবর (রাজশাহী বিশ্ববিদ্যালয়)",
+          "location": "Behind Shaheed Shamsuzzoha Hall (Pakistan Army's main camp and torture centre), Rajshahi University; a mass grave about half a mile east of the hall",
+          "locationBn": "শহীদ শামসুজ্জোহা হলের পেছনে (পাকিস্তানি বাহিনীর মূল ঘাঁটি ও নির্যাতনকেন্দ্র), রাজশাহী বিশ্ববিদ্যালয়; হলের আধ মাইল পূর্বে গণকবর",
           "adm3Pcode": "BGD.006.007.010",
           "upazila": "Rajshahi City Corporation",
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
@@ -25473,15 +26106,32 @@ const genocideData = {
           },
           "precision": "exact",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 11,
+          "casualtiesDisplayBn": "কয়েক হাজার (পিওন আবুল বাশারের ভাষ্যে অন্তত ৩,০০০ লাশ); ১৯৭২-এর গণকবর থেকে ২১টি মাথার খুলি উদ্ধার",
+          "casualtiesDisplayEn": "Several thousand (at least 3,000 bodies by the account of peon Abul Bashar); 21 skulls recovered from the 1972 mass grave",
+          "date": "1971",
+          "dateDisplayBn": "১৩ এপ্রিল – ডিসেম্বর ১৯৭১ (১৯৭২ সালের ২৩ এপ্রিল গণকবর আবিষ্কৃত)",
+          "dateDisplayEn": "13 April – December 1971 (mass grave uncovered 23 April 1972)",
+          "sources": [
+            "gyankosh-vol4",
+            "muktijuddho-kosh-vol2",
+            "songramernotebook",
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddho-kosh-vol4",
+            "daily-bangla-1972-01-17",
+            "daily-purbodesh-1972-05-10",
+            "daily-bangla-1972-05-16",
+            "daily-purbodesh-1972-05"
+          ]
         },
         {
           "id": "rajshahi-bablabon-killing-field",
-          "name": "Bablabon Killing Field",
-          "nameBn": "বাবলাবন বধ্যভূমি",
-          "location": "Banks of Padma River",
-          "locationBn": "পদ্মার তীর",
+          "name": "Bablabon Killing Field & Mass Grave (Sreerampur, Padma bank)",
+          "nameBn": "বাবলাবন বধ্যভূমি ও গণকবর (শ্রীরামপুর, পদ্মার তীর)",
+          "location": "Babla grove on the Padma bank at Sreerampur, beside the T-Badh at the south-east corner of the Central Park (Kendriyo Udyan), near Boalia Club, Rajshahi city",
+          "locationBn": "শ্রীরামপুর পদ্মার তীরের বাবলা বন, কেন্দ্রীয় উদ্যানের দক্ষিণ-পূর্ব কোণে টি-বাঁধ সংলগ্ন, বোয়ালিয়া ক্লাবের পাশে, রাজশাহী মহানগর",
           "adm3Pcode": "BGD.006.007.010",
           "upazila": "Rajshahi City Corporation",
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
@@ -25492,15 +26142,25 @@ const genocideData = {
           },
           "precision": "locality",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 17,
+          "casualtiesDisplayBn": "অন্তত ১৭ জন (১৯ জানুয়ারি ১৯৭২ রশিতে বাঁধা ১৭টি লাশ উদ্ধার; ১১ জন শনাক্ত)",
+          "casualtiesDisplayEn": "At least 17 (17 rope-bound bodies recovered on 19 January 1972; 11 identified)",
+          "date": "1971-11-25",
+          "dateDisplayBn": "২৫ নভেম্বর ১৯৭১ ও ডিসেম্বরের প্রথম দুই সপ্তাহ (লাশ উদ্ধার: ৩০ ডিসেম্বর ১৯৭১ / ১৯ জানুয়ারি ১৯৭২)",
+          "dateDisplayEn": "25 November 1971 and the first two weeks of December (bodies recovered 30 December 1971 / 19 January 1972)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "songramernotebook"
+          ]
         },
         {
           "id": "rajshahi-upashahar-killing-field",
-          "name": "Upashahar Killing Field",
-          "nameBn": "উপশহর বধ্যভূমি",
-          "location": "Satellite Town",
-          "locationBn": "স্যাটেলাইট টাউন",
+          "name": "Upashahar (Sapura Colony) Killing Field",
+          "nameBn": "উপশহর (সপুরা কলোনি) বধ্যভূমি",
+          "location": "Sapura Colony, Rajshahi Upashahar (Satellite Town), site of a Pakistan Army mini-cantonment",
+          "locationBn": "সপুরা কলোনি, রাজশাহী উপশহর (পাকিস্তানি সেনাবাহিনীর মিনি ক্যান্টনমেন্ট এলাকা)",
           "adm3Pcode": "BGD.006.007.010",
           "upazila": "Rajshahi City Corporation",
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
@@ -25511,15 +26171,27 @@ const genocideData = {
           },
           "precision": "locality",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 5,
+          "casualtiesDisplayBn": "১০০টি গণকবর থেকে প্রায় ১০,০০০ মানুষের কঙ্কাল উদ্ধারের বিবরণ",
+          "casualtiesDisplayEn": "Reported recovery of about 10,000 skeletons from 100 mass graves",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (স্বাধীনতার পর খননে ১০০টি গণকবর আবিষ্কৃত)",
+          "dateDisplayEn": "1971 (100 mass graves uncovered by excavation after liberation)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-05-22",
+            "daily-sangbad-1994-03-21"
+          ]
         },
         {
           "id": "rajshahi-gogonbaria",
-          "name": "Gogonbaria",
-          "nameBn": "গগনবাড়িয়া",
-          "location": "Paba upazila",
-          "locationBn": "পবা উপজেলা",
+          "name": "Gogonbaria Mass Grave & Killing Field",
+          "nameBn": "গগনবাড়িয়া গণকবর ও বধ্যভূমি",
+          "location": "Gogonbaria village, Paba (upazila not stated in source; existing Paba assignment kept)",
+          "locationBn": "গগনবাড়িয়া গ্রাম, পবা",
           "adm3Pcode": "BGD.006.007.007",
           "upazila": "Paba",
           "upazilaBn": "পবা",
@@ -25529,16 +26201,27 @@ const genocideData = {
             "lng": 88.61429
           },
           "precision": "upazila",
-          "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 5,
+          "casualtiesDisplayBn": "প্রায় ৫০০ জন (একজন প্রত্যক্ষদর্শীর ভাষ্য)",
+          "casualtiesDisplayEn": "About 500 (by one eyewitness's account)",
+          "date": "1971",
+          "dateDisplayBn": "রমজান মাসের প্রথম সপ্তাহের এক রাত, ১৯৭১",
+          "dateDisplayEn": "A night in the first week of Ramadan, 1971",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-05-22"
+          ]
         },
         {
           "id": "rajshahi-raninagar-killing-field",
-          "name": "Raninagar Killing Field",
-          "nameBn": "রানীনগর বধ্যভূমি",
-          "location": "Rajshahi town",
-          "locationBn": "রাজশাহী শহর",
+          "name": "Raninagar Killing Field & Mass Grave",
+          "nameBn": "রাণীনগর বধ্যভূমি ও গণকবর",
+          "location": "Union Council board house beside the Raninagar veterinary hospital, behind Talaimari, Rajshahi town",
+          "locationBn": "রাণীনগর পশু হাসপাতালের পাশে ইউনিয়ন কাউন্সিলের বোর্ড ঘর, তালাইমারির পেছনে, রাজশাহী শহর",
           "adm3Pcode": "BGD.006.007.010",
           "upazila": "Rajshahi City Corporation",
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
@@ -25548,9 +26231,471 @@ const genocideData = {
             "lng": 88.619256
           },
           "precision": "locality",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 8,
+          "casualtiesDisplayBn": "৮–৯ জন (জামাল উদ্দিন শেখের পরিবারের ৭/৮ জন ও আলমগীর হোসেন)",
+          "casualtiesDisplayEn": "8–9 (7 or 8 members of Jamal Uddin Sheikh's family and Alamgir Hossain)",
+          "date": "1971-04-13",
+          "dateDisplayBn": "১৩ এপ্রিল ১৯৭১ (রাত)",
+          "dateDisplayEn": "Night of 13 April 1971",
+          "sources": [
+            "songramernotebook",
+            "gyankosh-vol4"
+          ]
+        },
+        {
+          "id": "rajshahi-horticulture-north-killing-field",
+          "name": "Horticulture North Killing Field (Joha Hall camp burial ground)",
+          "nameBn": "হর্টিকালচারের উত্তরের বধ্যভূমি",
+          "location": "North of the Horticulture (centre), Rajshahi; burial ground for victims of the Joha Hall camp (upazila not stated in source; city corporation assigned provisionally)",
+          "locationBn": "হর্টিকালচারের উত্তরে, রাজশাহী; জোহা হল ক্যাম্পের নিহতদের মাটিচাপা দেওয়ার স্থান",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.37196,
+            "lng": 88.63986
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "প্রায় এক হাজার নাম না জানা শহীদের কঙ্কাল",
+          "casualtiesDisplayEn": "Skeletons of nearly a thousand unidentified martyrs",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (স্বাধীনতার পর গণকবর আবিষ্কৃত)",
+          "dateDisplayEn": "1971 (mass grave uncovered after independence)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rajshahi-railway-station-south-killing-field",
+          "name": "Rajshahi Railway Station South Killing Field",
+          "nameBn": "রাজশাহী স্টেশনের দক্ষিণ পাশের বধ্যভূমি",
+          "location": "South side of the railway station, beneath a babla tree beside the station, Rajshahi (upazila not stated in source; city corporation assigned provisionally)",
+          "locationBn": "রেলওয়ে স্টেশনের দক্ষিণ পাশে, স্টেশনের পাশের বাবলা গাছের নিচে, রাজশাহী",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.375014,
+            "lng": 88.608529
+          },
+          "precision": "locality",
           "category": "killing_field",
-          "hasDetails": false,
-          "citationCount": 0
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "নরকঙ্কালভর্তি বহু গর্ত; ৫ জুলাই ১৫ জনের একটি দলকে মাটিচাপা দেওয়া হয় (২ জন পালিয়ে বাঁচেন)",
+          "casualtiesDisplayEn": "Many pits full of skeletons; a group of 15 was buried on 5 July (2 escaped)",
+          "date": "1971-07-05",
+          "dateDisplayBn": "৫ জুলাই ১৯৭১ (সাংবাদিক আবু সাঈদসহ ১৫ জনের দলকে হত্যা)",
+          "dateDisplayEn": "5 July 1971 (killing of journalist Abu Sayeed's group of 15)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rajshahi-padma-char-killing-field",
+          "name": "Padma Char Killing Field & Mass Grave",
+          "nameBn": "পদ্মার চর বধ্যভূমি ও গণকবর",
+          "location": "Padma char (sandbank) by Rajshahi town, facing Katlamari and Shekhpara across the river in India, Rajshahi Sadar (1971 thana)",
+          "locationBn": "রাজশাহী শহর সংলগ্ন পদ্মার চর (নদীর ওপারে ভারতের কাতলামারী ও শেখপাড়া), রাজশাহী সদর",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.37196,
+            "lng": 88.63986
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "বহু মানুষ (নাম-পরিচয় অজ্ঞাত)",
+          "casualtiesDisplayEn": "Many people (identities unknown)",
+          "date": "1971-04-16",
+          "dateDisplayBn": "১৬ এপ্রিল ১৯৭১ (ভোর)",
+          "dateDisplayEn": "16 April 1971 (dawn)",
+          "sources": [
+            "gyankosh-vol5"
+          ]
+        },
+        {
+          "id": "rajshahi-talaimari-badurtola-mass-grave",
+          "name": "Talaimari (Badurtola) Killing Field & Mass Grave",
+          "nameBn": "তালাইমারী (বাদুড়তলা) বধ্যভূমি ও গণকবর",
+          "location": "Talaimari mahalla at the Dhaka-road entrance to Rajshahi town; mass grave on the Padma bank at Badurtola, now known as the Talaimari Badurtola children's graveyard, Rajshahi city",
+          "locationBn": "রাজশাহী শহরের প্রবেশমুখে তালাইমারী মহল্লা; পদ্মার পাড়ে বাদুড়তলার গণকবর (বর্তমানে তালাইমারি বাদুড়তলা শিশু কবরস্থান), রাজশাহী মহানগর",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.359766,
+            "lng": 88.623385
+          },
+          "precision": "exact",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 3,
+          "casualties": 100,
+          "casualtiesDisplayBn": "শতাধিক (জ্ঞানকোষ; ২৮ জন শনাক্ত); মুক্তিযোদ্ধা ডা. মো. আব্দুল মান্নানের ভাষ্যে পদ্মার পাড়ে প্রায় ১৬০ জন",
+          "casualtiesDisplayEn": "More than 100 (encyclopedia; 28 identified); about 160 on the Padma bank by the account of freedom fighter Dr. Md. Abdul Mannan",
+          "date": "1971-04-13",
+          "dateDisplayBn": "১৩ এপ্রিল ১৯৭১ (সন্ধ্যা) ও পরবর্তী দিনগুলো",
+          "dateDisplayEn": "13 April 1971 (evening) and the following days",
+          "sources": [
+            "gyankosh-vol4",
+            "songramernotebook",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rajshahi-mttc-sapura-mass-grave",
+          "name": "Women's Technical Training Centre (MTTC) Mass Grave, Sapura",
+          "nameBn": "মহিলা কারিগরী প্রশিক্ষণ কেন্দ্র গণকবর (সপুরা)",
+          "location": "North-east corner of the Rajshahi Women's Technical Training Centre (MTTC), Sapura area, Rajshahi city",
+          "locationBn": "রাজশাহী মহিলা কারিগরী প্রশিক্ষণ কেন্দ্রের (এমটিটিসি) পূর্ব-উত্তর কর্ণার, সপুরা এলাকা, রাজশাহী নগরী",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.37196,
+            "lng": 88.63986
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "বহু মানুষ",
+          "casualtiesDisplayEn": "Many people",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১",
+          "dateDisplayEn": "1971",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rajshahi-boalia-thana-killing-field",
+          "name": "Boalia Thana Killing Field (behind contractor Muslim Shah's house)",
+          "nameBn": "বোয়ালিয়া থানা সংলগ্ন বধ্যভূমি",
+          "location": "Walled thicket behind contractor Muslim Shah's two-storey house, 25 yards east of Boalia Thana, central Rajshahi city (spelled 'Boaldia' in one source)",
+          "locationBn": "বোয়ালিয়া থানার ২৫ গজ পূর্বে ঠিকাদার মুসলিম শাহের দ্বিতল বাড়ির পেছনে দেয়ালঘেরা জঙ্গল, রাজশাহী মহানগরীর প্রাণকেন্দ্র",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.37196,
+            "lng": 88.63986
+          },
+          "precision": "upazila",
+          "category": "torture_and_killing_site",
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualtiesDisplayBn": "কয়েকশ’ নারী-পুরুষ (হাড়-কঙ্কাল উদ্ধার)",
+          "casualtiesDisplayEn": "Several hundred men and women (remains recovered)",
+          "date": "1971",
+          "dateDisplayBn": "মুক্তিযুদ্ধের নয় মাস (ডিসেম্বর ১৯৭১-এর তৃতীয় সপ্তাহে কঙ্কাল উদ্ধার)",
+          "dateDisplayEn": "Throughout the nine months of the war (remains recovered in the third week of December 1971)",
+          "sources": [
+            "muktijuddho-kosh-vol2",
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddho-kosh-vol4"
+          ]
+        },
+        {
+          "id": "rajshahi-boalia-killing-field",
+          "name": "Boalia (Boaldia) Killing Field",
+          "nameBn": "বোয়ালদিয়া (বোয়ালিয়া) বধ্যভূমি",
+          "location": "Boalia, Rajshahi city (spelled 'Boaldia' in the source; exact spot not stated)",
+          "locationBn": "বোয়ালিয়া, রাজশাহী (সূত্রে 'বোয়ালদিয়া' বানানে; নির্দিষ্ট স্থান উল্লেখ নেই)",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.364471,
+            "lng": 88.571407
+          },
+          "precision": "locality",
+          "category": "killing_field",
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualties": 6,
+          "casualtiesDisplayBn": "অন্তত ৬ জন ছাত্র (শওকত রেজাসহ)",
+          "casualtiesDisplayEn": "At least 6 students (including Shawkat Reza)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (১৪ জানুয়ারি ১৯৭২ আবিষ্কৃত)",
+          "dateDisplayEn": "1971 (uncovered 14 January 1972)",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "daily-bangla-1972-01-12",
+            "daily-purbodesh-1972-01-20"
+          ]
+        },
+        {
+          "id": "rajshahi-kazla-ghoshpara-mass-grave",
+          "name": "Kazla Ghoshpara Mass Grave",
+          "nameBn": "কাজলার ঘোষপাড়া গণকবর",
+          "location": "Ghoshpara, Kazla, beside the Rajshahi–Natore road at the southern boundary of Rajshahi University (upazila not stated in source; city corporation assigned by proximity to the university)",
+          "locationBn": "কাজলার ঘোষপাড়া, রাজশাহী বিশ্ববিদ্যালয়ের দক্ষিণ সীমানায় রাজশাহী-নাটোর সড়কের পাশে",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.362658,
+            "lng": 88.633281
+          },
+          "precision": "locality",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 100,
+          "casualtiesDisplayBn": "শতাধিক শহীদের খুলি, হাড় ও কঙ্কাল",
+          "casualtiesDisplayEn": "Skulls, bones and skeletons of more than 100 martyrs",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (স্বাধীনতার পর গণকবর আবিষ্কৃত)",
+          "dateDisplayEn": "1971 (mass grave uncovered after liberation)",
+          "sources": [
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rajshahi-jogishwar-mass-grave",
+          "name": "Jogishwar Village Mass Grave",
+          "nameBn": "জগিশ্বর গ্রাম গণকবর",
+          "location": "Jogishwar village, Rajshahi (upazila not stated in source; Paba assigned provisionally)",
+          "locationBn": "জগিশ্বর গ্রাম, রাজশাহী",
+          "adm3Pcode": "BGD.006.007.007",
+          "upazila": "Paba",
+          "upazilaBn": "পবা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.45694,
+            "lng": 88.61429
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 4,
+          "casualties": 27,
+          "casualtiesDisplayBn": "২৭ জন গ্রামবাসী নিহত; ৫৫ জন নারী নির্যাতিত",
+          "casualtiesDisplayEn": "27 villagers killed; 55 women assaulted",
+          "date": "1971-05",
+          "dateDisplayBn": "মে ১৯৭১",
+          "dateDisplayEn": "May 1971",
+          "sources": [
+            "biswas-2000",
+            "hasan-2001",
+            "muktijuddho-kosh-vol2",
+            "daily-bangla-1972-05-22"
+          ]
+        },
+        {
+          "id": "rajshahi-shiroil-mass-grave",
+          "name": "Shiroil Mass Grave (doctor's house camp)",
+          "nameBn": "শিরোইল গণকবর",
+          "location": "Courtyard of the 'doctor's house' army camp and the nearby pond bank, near Shiroil Central Jame Mosque, Rajshahi city",
+          "locationBn": "শিরোইল কেন্দ্রীয় জামে মসজিদের কাছে ‘ডাক্তারের বাড়ি’ ক্যাম্পের উঠান ও পুকুরপাড়, রাজশাহী",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.37196,
+            "lng": 88.63986
+          },
+          "precision": "upazila",
+          "category": "torture_and_killing_site",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "প্রায় ৫০/৬০টি লাশ উদ্ধার (শহীদ পরিবারের সদস্যের ভাষ্য)",
+          "casualtiesDisplayEn": "About 50–60 bodies recovered (per a martyr's family member)",
+          "date": "1971-04",
+          "dateDisplayBn": "এপ্রিলের মাঝামাঝি – ডিসেম্বর ১৯৭১ (১৬ ডিসেম্বরের পর লাশ উদ্ধার)",
+          "dateDisplayEn": "Mid-April – December 1971 (bodies recovered after 16 December)",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "rajshahi-basri-brick-kiln-mass-grave",
+          "name": "Basri Brick Kiln Mass Grave",
+          "nameBn": "বসরি ইটভাটা গণকবর",
+          "location": "Basri brick-kiln field, west of the Adhar Math west of Rajshahi Court; army camp at Bulanpur (upazila not stated in source; city corporation assigned provisionally)",
+          "locationBn": "রাজশাহী কোর্টের পশ্চিমে আধার মাঠ, তার পশ্চিমে বসরি ইটভাটা মাঠ; সেনা ক্যাম্প বুলনপুরে",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.37196,
+            "lng": 88.63986
+          },
+          "precision": "upazila",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অসংখ্য নারী-পুরুষ ও শিশু (মাঠে লাশের স্তূপ); বুলনপুর ক্যাম্পে আরও ৩ জন",
+          "casualtiesDisplayEn": "Many men, women and children (heaps of bodies on the field); 3 more killed at the Bulanpur camp",
+          "date": "1971",
+          "dateDisplayBn": "২৮ রমজান, ১৯৭১ (দুপুর)",
+          "dateDisplayEn": "28th of Ramadan, 1971 (midday)",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "rajshahi-sardah-police-academy-mass-grave",
+          "name": "Sardah Police Academy Padma Bank Mass Grave",
+          "nameBn": "সরদহ গণকবর (পুলিশ একাডেমীর পেছনে পদ্মার তীর)",
+          "location": "Padma riverbank behind the Sardah Police Academy, Rajshahi (upazila not stated in source; Charghat assigned provisionally)",
+          "locationBn": "সরদহ পুলিশ একাডেমীর পিছনে পদ্মা নদীর তীর, রাজশাহী",
+          "adm3Pcode": "BGD.006.007.003",
+          "upazila": "Charghat",
+          "upazilaBn": "চারঘাট",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.291317,
+            "lng": 88.737665
+          },
+          "precision": "locality",
+          "category": "massacre",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualtiesDisplayBn": "অসংখ্য মানুষ",
+          "casualtiesDisplayEn": "Countless people",
+          "date": "1971-04-13",
+          "dateDisplayBn": "১৩ এপ্রিল ১৯৭১ ও পরবর্তী মাসগুলো",
+          "dateDisplayEn": "13 April 1971 and the following months",
+          "sources": [
+            "songramernotebook"
+          ]
+        },
+        {
+          "id": "rajshahi-police-lines-mass-grave",
+          "name": "Rajshahi Police Lines Mass Grave",
+          "nameBn": "রাজশাহী পুলিশ লাইন গণকবর",
+          "location": "Rajshahi Police Lines (near the Police Lines mosque), Rajshahi city",
+          "locationBn": "রাজশাহী পুলিশ লাইন (পুলিশ লাইন মসজিদ সংলগ্ন), রাজশাহী",
+          "adm3Pcode": "BGD.006.007.010",
+          "upazila": "Rajshahi City Corporation",
+          "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
+          "coordinates": {
+            "lat": 24.37196,
+            "lng": 88.63986
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 2,
+          "casualties": 14,
+          "casualtiesDisplayBn": "অন্তত ১৪ জন নামজানা পুলিশ সদস্য ও আরও অনেকে",
+          "casualtiesDisplayEn": "At least 14 named policemen and many others",
+          "date": "1971-03-28",
+          "dateDisplayBn": "২৮ মার্চ ১৯৭১ (রবিবার)",
+          "dateDisplayEn": "28 March 1971 (Sunday)",
+          "sources": [
+            "songramernotebook",
+            "muktijuddho-kosh-vol2"
+          ]
+        },
+        {
+          "id": "rajshahi-shakoa-razakar-camp-killing-field",
+          "name": "Shakoa Razakar Camp Killing Field",
+          "nameBn": "শাকোয়া রাজাকার ক্যাম্প বধ্যভূমি",
+          "location": "Razakar camp at Shakoa and Bakshail Kamil Madrasa; bodies buried in a bunker north of the camp, Mohanpur",
+          "locationBn": "শাকোয়া ও বাকশৈইল কামিল মাদ্রাসার রাজাকার ক্যাম্প; ক্যাম্পের উত্তর দিকের বাংকার, মোহনপুর",
+          "adm3Pcode": "BGD.006.007.006",
+          "upazila": "Mohanpur",
+          "upazilaBn": "মোহনপুর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.54746,
+            "lng": 88.64756
+          },
+          "precision": "upazila",
+          "category": "torture_and_killing_site",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 42,
+          "casualtiesDisplayBn": "৪২ জন (মুক্তিযোদ্ধাসহ)",
+          "casualtiesDisplayEn": "42 (including freedom fighters)",
+          "date": "1971",
+          "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধের বিভিন্ন সময়)",
+          "dateDisplayEn": "1971 (at various times during the war)",
+          "sources": [
+            "gyankosh-vol9"
+          ]
+        },
+        {
+          "id": "rajshahi-tantia-kuri-mass-grave",
+          "name": "Tantia Kuri Mass Grave",
+          "nameBn": "তাঁতিয়া কুড়ি গণকবর",
+          "location": "Tantia Kuri (small pond 'Kuri'), Talondo village, 4 km north of Tanore Thana; near the Talondo Rajbari Razakar camp, Tanore",
+          "locationBn": "তাঁতিয়া কুড়ি (‘কুড়ি’ পুকুর), তালোন্দো গ্রাম, তানোর থানা থেকে ৪ কিমি উত্তরে; তালোন্দো রাজবাড়ি রাজাকার ক্যাম্পের কাছে, তানোর",
+          "adm3Pcode": "BGD.006.007.009",
+          "upazila": "Tanore",
+          "upazilaBn": "তানোর",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.58915,
+            "lng": 88.57613
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 10,
+          "casualtiesDisplayBn": "অন্তত ১০ জন শনাক্ত শহীদ",
+          "casualtiesDisplayEn": "At least 10 identified martyrs",
+          "date": "1971",
+          "dateDisplayBn": "জুলাই–ডিসেম্বর ১৯৭১ (রাজাকার ক্যাম্প জুলাইয়ে স্থাপিত)",
+          "dateDisplayEn": "July–December 1971 (Razakar camp set up in July)",
+          "sources": [
+            "gyankosh-vol4"
+          ]
+        },
+        {
+          "id": "rajshahi-sultanpur-graveyard-mass-grave",
+          "name": "Sultanpur Graveyard Mass Grave",
+          "nameBn": "সুলতানপুর গোরস্তান গণকবর",
+          "location": "South-east corner of Sultanpur graveyard (beside the madrasa at the east end of the village), Garghari union, Bagha (Charghat thana in 1971); part of the graveyard lies in Naopara village, Lalpur, Natore",
+          "locationBn": "সুলতানপুর কবরস্থানের পূর্ব-দক্ষিণ কোণ (গ্রামের পূর্ব প্রান্তের মাদ্রাসা সংলগ্ন), গড়গড়ি ইউনিয়ন, বাঘা (১৯৭১-এ চারঘাট থানা)",
+          "adm3Pcode": "BGD.006.007.001",
+          "upazila": "Bagha",
+          "upazilaBn": "বাঘা",
+          "adm3Type": "upazila",
+          "coordinates": {
+            "lat": 24.19191,
+            "lng": 88.83609
+          },
+          "precision": "upazila",
+          "category": "mass_grave",
+          "hasDetails": true,
+          "citationCount": 1,
+          "casualties": 4,
+          "casualtiesDisplayBn": "৪ জন অজ্ঞাতপরিচয় মুক্তিযোদ্ধা",
+          "casualtiesDisplayEn": "4 unidentified freedom fighters",
+          "date": "1971-10",
+          "dateDisplayBn": "অক্টোবর ১৯৭১",
+          "dateDisplayEn": "October 1971",
+          "sources": [
+            "gyankosh-vol10"
+          ]
         }
       ]
     },

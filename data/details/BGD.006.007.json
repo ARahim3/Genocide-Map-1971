@@ -1,0 +1,1245 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.006.007",
+    "district": "Rajshahi",
+    "districtBn": "রাজশাহী",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "rajshahi-joha-hall-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের নয় মাস রাজশাহী বিশ্ববিদ্যালয়ের শহীদ শামসুজ্জোহা হল ছিল পাকিস্তানি সেনাবাহিনীর রাজশাহী অঞ্চলের মূল ঘাঁটি ও নির্যাতনকেন্দ্র; ১৩ এপ্রিল ১৯৭১ বিশ্ববিদ্যালয় দখলের পর হলের পেছনের প্রায় এক বর্গমাইল এলাকা বধ্যভূমিতে পরিণত হয়। জেলার নানা গ্রাম থেকে ধরে আনা নারী-পুরুষ এবং বিশ্ববিদ্যালয়ের শিক্ষক, ছাত্র ও কর্মচারীদের এখানে নির্যাতনের পর হত্যা করা হয়; কবর খুঁড়তে বাধ্য হওয়া পিওন আবুল বাশারের ভাষ্যে হলের কাছে অন্তত তিন হাজার লাশ পোঁতা হয়েছিল। ১৯৭২ সালের ২৩ এপ্রিল হলের আধ মাইল পূর্বে একটি গণকবর আবিষ্কৃত হয়, যেখানে একুশটি মাথার খুলি ও বহু কঙ্কাল মেলে। স্বাধীনতার পর এখানে স্মৃতিস্তম্ভ নির্মাণ করা হয়েছে।",
+      "summaryEn": "For the nine months of the war, Shaheed Shamsuzzoha Hall at Rajshahi University was the Pakistan Army's main base and torture centre in the Rajshahi area; after the army seized the campus on 13 April 1971, roughly a square mile behind the hall became a killing field. Men and women seized from villages across the district, as well as university teachers, students and staff, were tortured and killed here; university peon Abul Bashar, who was forced to dig graves, said at least 3,000 bodies were buried near the hall. On 23 April 1972 a mass grave about half a mile east of the hall was uncovered, yielding 21 skulls and many skeletons. A memorial was built at the site after independence.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৩ এপ্রিল – ডিসেম্বর ১৯৭১ (১৯৭২ সালের ২৩ এপ্রিল গণকবর আবিষ্কৃত)",
+        "displayEn": "13 April – December 1971 (mass grave uncovered 23 April 1972)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েক হাজার (পিওন আবুল বাশারের ভাষ্যে অন্তত ৩,০০০ লাশ); ১৯৭২-এর গণকবর থেকে ২১টি মাথার খুলি উদ্ধার",
+        "displayEn": "Several thousand (at least 3,000 bodies by the account of peon Abul Bashar); 21 skulls recovered from the 1972 mass grave",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "Several thousand; at least 3,000 bodies buried near the hall",
+            "note": "Per university peon Abul Bashar, who was forced to dig graves"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Thousands of men and women",
+            "note": "Entry citing Dr. M.A. Hasan"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "21 skulls and numerous skeletons recovered (23 April 1972)",
+            "note": "Liberation War Museum compilation citing Biswas pp. 71–72, Hasan p. 406, Kosh Vol. 4 p. 128, Dainik Bangla 17 Jan & 16 May 1972, Purbodesh 10 May 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Peace Committee",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "মীর রহমত আলী ওরফে তেতু মিয়া",
+        "আব্দুর রাজ্জাক",
+        "সুখরঞ্জন সমাদ্দার",
+        "ড. হাবিবুর রহমান",
+        "এস এস সাইফুল ইসলাম",
+        "নূরু মিয়া",
+        "মোহনলাল",
+        "আবুল আলী",
+        "শফিকুর রহমান",
+        "মোহম্মদ ইউসুফ",
+        "আফজাল মৃধা",
+        "ওয়াহাব আলী",
+        "আবুল মালেক",
+        "কোরবান আলী"
+      ],
+      "memorialStatus": "A memorial (smritistambha) was built at the killing field after independence.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499388,
+          "archiveUrl": "https://songramernotebook.com/archives/499388",
+          "evidenceSnippetBn": "বিশ্ববিদ্যালয়ের পিওন আবুল বাশার জোহা হলের নিকট বাস করত। তাকে কবর খননে বাধ্য করা হতো। তার ভাষ্য অনুযায়ী জোহা হলের নিকট ন্যূনপক্ষে তিন হাজার লাশ কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485579,
+          "archiveUrl": "https://songramernotebook.com/archives/485579",
+          "evidenceSnippetBn": "এই ছাত্রাবাস থেকে আধ মাইল দূরে পূর্ব কোণে ১৯৭২ সালের ২৩ এপ্রিল আবিষ্কৃত হয় একটি গণকবর। এ সময় পার্শ্ববর্তী মোহনপুর গ্রামের জনগণ জানান, ১৯৭১-এর ৫ ও ৬ মে হানাদাররা ট্রাক ও জিপে করে এসব হতভাগ্য নারী-পুরুষকে এখানে এনে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485475,
+          "archiveUrl": "https://songramernotebook.com/archives/485475",
+          "evidenceSnippetBn": "তবে জোহা হলকেই তারা মূল ঘাঁটি হিসেবে ব্যবহার করে। পাকবাহিনী বিশ্ববিদ্যালয় এলাকায় ব্যাপক গণহত্যা চালায়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372278,
+          "archiveUrl": "https://songramernotebook.com/archives/372278",
+          "evidenceSnippetBn": "অতিরিক্ত শক্তি নিয়ে তারা এবার শক্ত ঘাঁটি গড়ে তোলে রাজশাহী বিশ্ববিদ্যালয়ে। শহীদ শামসুজ্জোহা হলকে বানায় নির্যাতন কেন্দ্র। বিশ্ববিদ্যালয়ের শিক্ষক, বুদ্ধিজীবী, ছাত্র-কর্মচারীদের হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৭১-৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372278,
+          "archiveUrl": "https://songramernotebook.com/archives/372278",
+          "evidenceSnippetBn": "১৯৭২ সালের ২৩ এপ্রিল এই হলের পূর্ব কোণে আধ-মাইল দূরে আবিষ্কৃত হয় একটি গণকবর। এখান থেকে একুশটি মাথার খুলি, অসংখ্য নরকঙ্কাল ও অন্যান্য জিনিসপত্র উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372278,
+          "archiveUrl": "https://songramernotebook.com/archives/372278",
+          "evidenceSnippetBn": "অন্যান্য সূত্রে জানা যায়, রাজশাহী বিশ্ববিদ্যালয়ের শহীদ শামসুজ্জোহা হলের পেছনে দীর্ঘ এক বর্গমাইল এলাকা জুড়ে রয়েছে এই বধ্যভূমি। এই বধ্যভূমিতে বহু নারী-পুরুষকে পাক হানাদার বাহিনী হত্যা করেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১২৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372278,
+          "archiveUrl": "https://songramernotebook.com/archives/372278",
+          "evidenceSnippetBn": "স্থানীয় জনগন জানান, পাকসেনারা জোহা হলের এই বধ্যভূমিতে প্রতিদিন অগণিত নারী-পুরুষকে হাত বাঁধা অবস্থায় হত্যা করতো।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-17",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372278,
+          "archiveUrl": "https://songramernotebook.com/archives/372278",
+          "evidenceSnippetBn": "এই বধ্যভূমিতে বহু নারী-পুরুষকে পাক হানাদার বাহিনী হত্যা করেছে।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-05-10",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372278,
+          "archiveUrl": "https://songramernotebook.com/archives/372278",
+          "evidenceSnippetBn": "১৯৭২ সালের ২৩ এপ্রিল এই হলের পূর্ব কোণে আধ-মাইল দূরে আবিষ্কৃত হয় একটি গণকবর। এখান থেকে একুশটি মাথার খুলি, অসংখ্য নরকঙ্কাল ও অন্যান্য জিনিসপত্র উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-05-16",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372278,
+          "archiveUrl": "https://songramernotebook.com/archives/372278",
+          "evidenceSnippetBn": "এখান থেকে একুশটি মাথার খুলি, অসংখ্য নরকঙ্কাল ও অন্যান্য জিনিসপত্র উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-05",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 126529,
+          "archiveUrl": "https://songramernotebook.com/archives/126529",
+          "evidenceSnippetBn": "রাজশাহী বিশ্ববিদ্যালয়ে গণসমাধি আবিষ্কৃত"
+        }
+      ]
+    },
+    "rajshahi-horticulture-north-killing-field": {
+      "summaryBn": "রাজশাহী বিশ্ববিদ্যালয়ের জোহা হল ক্যাম্পে ধরে এনে নির্যাতনের পর যাঁদের হত্যা করা হতো, তাঁদের লাশ কোনোরকমে মাটিচাপা দেওয়া হতো হর্টিকালচারের উত্তরের এই বধ্যভূমিতে। স্বাধীনতার পর এখানে খনন করে নাম না জানা প্রায় এক হাজার শহীদের কঙ্কাল পাওয়া যায়; সূত্রটি একে দেশের সবচেয়ে বড় গণকবর বলে উল্লেখ করেছে।",
+      "summaryEn": "Victims tortured and killed at the Pakistan Army's Joha Hall camp at Rajshahi University were hastily buried at this killing field north of the Horticulture centre. Excavation after independence uncovered the skeletons of nearly a thousand unidentified martyrs; the source describes it as the largest mass grave found in Bangladesh.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর গণকবর আবিষ্কৃত)",
+        "displayEn": "1971 (mass grave uncovered after independence)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় এক হাজার নাম না জানা শহীদের কঙ্কাল",
+        "displayEn": "Skeletons of nearly a thousand unidentified martyrs",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Nearly 1,000 skeletons",
+            "note": "Entry citing Dr. M.A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485783,
+          "archiveUrl": "https://songramernotebook.com/archives/485783",
+          "evidenceSnippetBn": "জোহা হল (রাজশাহী) ক্যাম্পে ধরে এনে নির্যাতনের পর যাঁদের হত্যা করা হয় তাঁদের কোনো রকমে মাটিচাপা দিয়ে রাখা হয়েছিল হর্টিকালচারের উত্তরের বধ্যভূমিতে। এখানেই আবিষ্কৃত হয় বাংলাদেশের সব থেকে বড় গণকবর। এখানে মাটি খোঁড়ার পর উঠে আসে নাম না জানা প্রায় এক সহস্র শহীদের নরকঙ্কাল।"
+        }
+      ]
+    },
+    "rajshahi-railway-station-south-killing-field": {
+      "summaryBn": "রাজশাহী রেলস্টেশনের দক্ষিণ পাশের এই বধ্যভূমিতে নরকঙ্কালে ভরা বহু গর্ত পাওয়া যায়। ‘দৈনিক আজাদ’-এর প্রতিনিধি ও জেলা সাংবাদিক ইউনিয়নের সাধারণ সম্পাদক মোহাম্মদ আবু সাঈদকে ২৮ জুন দালালরা তুলে নেয়; সার্কিট হাউস ও পরে এক অধ্যাপকের বাড়িতে আটকে নির্যাতনের পর ৫ জুলাই তাঁকেসহ ১৫ জনকে জোহা হল থেকে স্টেশনের পাশে এনে গর্তে ফেলে বেয়নেটবিদ্ধ করে মাটিচাপা দেওয়া হয়। এ দলের পিওন আবদুল কাদের ও শ্যামপুরের রূপভান মিয়া পালিয়ে প্রাণে বাঁচেন; পরে সাঈদের লাশ এখানকার একটি গর্ত থেকে উদ্ধার হয়।",
+      "summaryEn": "Many pits filled with human skeletons were found at this killing field on the south side of Rajshahi railway station. Journalist Mohammad Abu Sayeed, Dainik Azad correspondent and general secretary of the Rajshahi District Journalists' Union, was abducted by collaborators on 28 June and held and tortured at the Circuit House and a university teacher's house; on 5 July he and 14 others were taken from Joha Hall to beside the station, pushed into a pit, bayoneted and buried. Two of the group—peon Abdul Kader and Rupbhan Mia of Shyampur—escaped; Sayeed's body was later recovered from one of the pits here.",
+      "date": {
+        "iso": "1971-07-05",
+        "displayBn": "৫ জুলাই ১৯৭১ (সাংবাদিক আবু সাঈদসহ ১৫ জনের দলকে হত্যা)",
+        "displayEn": "5 July 1971 (killing of journalist Abu Sayeed's group of 15)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "নরকঙ্কালভর্তি বহু গর্ত; ৫ জুলাই ১৫ জনের একটি দলকে মাটিচাপা দেওয়া হয় (২ জন পালিয়ে বাঁচেন)",
+        "displayEn": "Many pits full of skeletons; a group of 15 was buried on 5 July (2 escaped)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many pits of skeletons; group of 15 buried, 2 escaped",
+            "note": "Entry citing Dr. M.A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "মোহাম্মদ আবু সাঈদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485504,
+          "archiveUrl": "https://songramernotebook.com/archives/485504",
+          "evidenceSnippetBn": "স্টেশনের দক্ষিণ পাশের বধ্যভূমিতে নরকঙ্কালভর্তি বহু গর্তের সন্ধান পাওয়া গেছে। ‘দৈনিক আজাদ’ প্রতিনিধি ও রাজশাহী জেলা সাংবাদিক ইউনিয়নের জেনারেল সেক্রেটারি মোহাম্মদ আবু সাঈদের লাশও এখানকার একটি গর্ত থেকে উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "rajshahi-bablabon-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের শেষ দিকে ২৫ নভেম্বর ১৯৭১ রাতে পাকিস্তানি সেনারা রাজাকার, আলবদর, আলশামস, শান্তি কমিটি ও অবাঙালি দোসরদের সহায়তায় রাজশাহীর শিক্ষক, আইনজীবী, ব্যবসায়ী ও সংগঠকসহ বিশিষ্ট ব্যক্তিদের বাড়ি থেকে তুলে আনে এবং শ্রীরামপুরে পদ্মাতীরের বাবলা বনে হাত-পা-চোখ বেঁধে বালিতে জীবন্ত পুঁতে হত্যা করে। ডিসেম্বরের প্রথম দুই সপ্তাহেও এখানে বেশ কয়েকজন বুদ্ধিজীবীকে হত্যা করা হয়; অনেক লাশ পদ্মায় ভাসিয়ে দেওয়া হয়। স্বাধীনতার পর এখান থেকে রশিতে বাঁধা বহু গলিত লাশ উদ্ধার হয়, যার মধ্যে রাজশাহী বিশ্ববিদ্যালয়ের মনোবিজ্ঞানের প্রভাষক মীর আবদুল কাইয়ুমও ছিলেন। ১৯৯৫ সালে রাজশাহী সিটি কর্পোরেশন এখানে একটি স্মৃতিফলক স্থাপন করে।",
+      "summaryEn": "Near the end of the war, on the night of 25 November 1971, Pakistani troops—aided by Razakars, Al-Badr, Al-Shams, the Peace Committee and non-Bengali collaborators—seized prominent Rajshahi teachers, lawyers, businessmen and organisers from their homes and buried them alive, bound and blindfolded, in the sand of the babla grove on the Padma bank at Sreerampur. More intellectuals were killed here in the first two weeks of December, and many bodies were thrown into the Padma. After liberation, numerous decomposed bodies tied together with rope were recovered, among them Rajshahi University psychology lecturer Mir Abdul Kaiyum. Rajshahi City Corporation installed a memorial plaque here in 1995.",
+      "date": {
+        "iso": "1971-11-25",
+        "displayBn": "২৫ নভেম্বর ১৯৭১ ও ডিসেম্বরের প্রথম দুই সপ্তাহ (লাশ উদ্ধার: ৩০ ডিসেম্বর ১৯৭১ / ১৯ জানুয়ারি ১৯৭২)",
+        "displayEn": "25 November 1971 and the first two weeks of December (bodies recovered 30 December 1971 / 19 January 1972)"
+      },
+      "casualties": {
+        "min": 17,
+        "max": null,
+        "displayBn": "অন্তত ১৭ জন (১৯ জানুয়ারি ১৯৭২ রশিতে বাঁধা ১৭টি লাশ উদ্ধার; ১১ জন শনাক্ত)",
+        "displayEn": "At least 17 (17 rope-bound bodies recovered on 19 January 1972; 11 identified)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "17 bodies recovered (11 identified, 6 unidentified)",
+            "note": "Account of Waliur Rahman Babu, Liberation War information collector"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many decomposed bodies; 12 found tied by one rope at the neck (30 December 1971)",
+            "note": "Entry citing Sukumar Biswas; quotes Masuma Khanam and Malay Bhowmik"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Al-Shams",
+        "Peace Committee",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "আজিজুল হক চৌধুরী",
+        "মকবুল হোসেন চৌধুরী",
+        "আলতাফ হোসেন",
+        "মীর আব্দুল কাইউম",
+        "তসলিম উদ্দিন",
+        "আবুল হোসেন",
+        "আলাউদ্দিন (চেয়ারম্যান)",
+        "তৈয়ব আলী",
+        "নওরোজদৌলা খান",
+        "মীর্জা সুলতান",
+        "আমিনুল হক চৌধুরী"
+      ],
+      "memorialStatus": "Memorial plaque installed by Rajshahi City Corporation on 25 November 1995 beside the T-Badh south of the Central Park; Muktijuddho Kosh describes the grave as neglected and fenced with bamboo.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485217,
+          "archiveUrl": "https://songramernotebook.com/archives/485217",
+          "evidenceSnippetBn": "রাজশাহী মহানগর বোয়ালিয়া ক্লাবের পাশে পদ্মাতীরের বাবলা বনে রয়েছে একটি গণকবর।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372279,
+          "archiveUrl": "https://songramernotebook.com/archives/372279",
+          "evidenceSnippetBn": "৭২ এর ১৯ জানুয়ারি শ্রীরামপুরে পদ্মার তীরে একটি দড়িতে বাঁধা গলিত-বিকৃত ১৭টি লাশ উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "rajshahi-padma-char-killing-field": {
+      "summaryBn": "১৩ এপ্রিল ১৯৭১ পাকিস্তানি বাহিনী রাজশাহী শহর দখলের পর বাজার ও বসতিতে আগুন দিয়ে নির্বিচারে মানুষ হত্যা শুরু করলে আতঙ্কিত শহরবাসী ভারতে আশ্রয় নিতে প্রায় এক কিলোমিটার বিস্তৃত পদ্মার চরে জড়ো হয়। ১৬ এপ্রিল ভোরে সেনারা চরে সমবেত হাজারো মানুষের ওপর একটানা গুলি চালায়; বহু মানুষ নিহত হন। অধিকাংশ লাশ নদীতে ভাসিয়ে দেওয়া হয়, বাকিদের চরেই গণকবর দেওয়া হয়। নিহতদের বেশিরভাগ ভাড়াটে চাকরিজীবী, ব্যবসায়ী ও বস্তিবাসী হওয়ায় তাঁদের নাম-পরিচয় সংগ্রহ করা যায়নি।",
+      "summaryEn": "After the Pakistan Army took Rajshahi town on 13 April 1971 and began burning markets and homes and shooting residents, terrified townspeople gathered on the roughly one-kilometre-wide Padma char hoping to cross into India. At dawn on 16 April, troops opened sustained fire on the thousands assembled there, killing many. Most bodies were thrown into the river and the rest buried in mass graves on the char. Because most victims were tenants, workers, traders and slum dwellers, their names could not be recorded.",
+      "date": {
+        "iso": "1971-04-16",
+        "displayBn": "১৬ এপ্রিল ১৯৭১ (ভোর)",
+        "displayEn": "16 April 1971 (dawn)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (নাম-পরিচয় অজ্ঞাত)",
+        "displayEn": "Many people (identities unknown)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Many killed and wounded",
+            "note": "Most bodies cast into the Padma; the rest buried on the char"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500468,
+          "archiveUrl": "https://songramernotebook.com/archives/500468",
+          "evidenceSnippetBn": "১৬ই এপ্রিল ভোরে পাকিস্তানি সেনারা পদ্মার চরে সমবেত হওয়া হাজার- হাজার মানুষের ওপর অবিরাম গুলিবর্ষণ শুরু করে। এতে বহু মানুষ হতাহত হয়। নিহতদের অধিকাংশের লাশ পাকিস্তানি সেনারা পদ্মা নদীতে ভাসিয়ে দেয়। বাকিগুলো চরে গণকবর দেয়া হয়।"
+        }
+      ]
+    },
+    "rajshahi-talaimari-badurtola-mass-grave": {
+      "summaryBn": "১৩ এপ্রিল ১৯৭১ সন্ধ্যায় ঢাকা থেকে আসা পাকিস্তানি বাহিনী তালাইমারীতে জেবের মিয়ার কাঠের মিলের সামনে মুক্তিযোদ্ধা, ইপিআর ও পুলিশের প্রতিরোধ ভেঙে শহরের প্রবেশমুখের এই মহল্লায় গণহত্যা শুরু করে। প্রাণভয়ে পদ্মার দিকে ছুটে যাওয়া নারী-পুরুষ ও শিশুদের নদীর পাড়ে ব্রাশফায়ারে হত্যা করে বালিতে পুঁতে রাখা হয়; জ্ঞানকোষ অনুযায়ী প্রথম দু-এক দিনে তালাইমারী ও আশপাশের পাড়ায় শতাধিক মানুষ নিহত হন, যাঁদের ২৮ জনের পরিচয় জানা গেছে। পরে নাটোর রোডের পাশের দখল করা বাড়িতে ক্যাম্প বসিয়ে সন্দেহভাজনদের ধরে এনে হত্যা করে এখানেই পুঁতে রাখা হতো। গণকবরটি এখন বাদুড়তলা শিশু কবরস্থান নামে পরিচিত; পদ্মার পাড়ে ২৮ শহীদের নামসংবলিত একটি স্মৃতিস্তম্ভ রয়েছে।",
+      "summaryEn": "On the evening of 13 April 1971, Pakistani troops advancing from Dhaka broke the resistance of freedom fighters, EPR and police in front of Zeber Mia's timber mill at Talaimari and began massacring residents of this neighbourhood at the town's entrance. Men, women and children fleeing toward the Padma were machine-gunned on the riverbank and buried in the sand; according to the encyclopedia, more than a hundred people were killed in Talaimari and nearby mahallas within the first day or two, 28 of whom have been identified. The army later set up a camp in seized houses beside the Natore road and buried further victims here. The grave is now known as the Badurtola children's graveyard, and a memorial bearing 28 names stands on the Padma bank.",
+      "date": {
+        "iso": "1971-04-13",
+        "displayBn": "১৩ এপ্রিল ১৯৭১ (সন্ধ্যা) ও পরবর্তী দিনগুলো",
+        "displayEn": "13 April 1971 (evening) and the following days"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক (জ্ঞানকোষ; ২৮ জন শনাক্ত); মুক্তিযোদ্ধা ডা. মো. আব্দুল মান্নানের ভাষ্যে পদ্মার পাড়ে প্রায় ১৬০ জন",
+        "displayEn": "More than 100 (encyclopedia; 28 identified); about 160 on the Padma bank by the account of freedom fighter Dr. Md. Abdul Mannan",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "More than 100 in Talaimari and adjacent mahallas; 28 identified",
+            "note": "Killed within the first day or two of the army's entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "About 160 killed on the Padma bank on 13 April",
+            "note": "Account of freedom fighter Dr. Md. Abdul Mannan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মো. আলাউদ্দিন",
+        "মো. আনিসুর রহমান",
+        "মিসেস ঘরেশ শেখ",
+        "মো. নাঈমুদ্দিন",
+        "মো. মাসুম",
+        "মো. নসিমুদ্দিন মিস্ত্রী",
+        "মো. মেঘু",
+        "আজাহার আলি",
+        "একরাম আলি",
+        "রঘুনাথ সাহা",
+        "মো. জামাল উদ্দিন",
+        "মো. নাজিম উদ্দিন",
+        "মো. আমলগীর",
+        "কিরণবালা সরকার",
+        "কিয়ামত আলি"
+      ],
+      "memorialStatus": "A memorial on the Padma bank at Talaimari bears the names of 28 martyrs; the Badurtola mass grave is now known as a children's graveyard (shishu kabarsthan).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499608,
+          "archiveUrl": "https://songramernotebook.com/archives/499608",
+          "evidenceSnippetBn": "শহরে প্রবেশের প্রথম দু-এক দিনের মধ্যেই পাকিস্তানি সৈন্যরা তালাইমারী ও তৎসংলগ্ন পাড়াগুলোতে শতাধিক মানুষকে হত্যা করে। তাদের মধ্যে ২৮ জনের নাম-পরিচয় জানা গেছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372277,
+          "archiveUrl": "https://songramernotebook.com/archives/372277",
+          "evidenceSnippetBn": "প্রায় ১৬০ জনকে সেদিন পদ্মার পাড়ে হত্যা করে বালিতে পুঁতে রাখে তারা। এই গণকবর এখন তালাইমারি বাদুড়তলা শিশু কবরস্থান বলে পরিচিত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485783,
+          "archiveUrl": "https://songramernotebook.com/archives/485783",
+          "evidenceSnippetBn": "এছাড়া রাজশাহীতে বিনোদপুর বাজার, বিহারিপাড়া, প্রেমতলী, পুলিশ লাইন, তালাইমারী এবং জেবের মিয়ার ইটের ভাটায় বধ্যভূমি ও গণকবর রয়েছে।"
+        }
+      ]
+    },
+    "rajshahi-raninagar-killing-field": {
+      "summaryBn": "১৩ এপ্রিল ১৯৭১ সন্ধ্যায় তালাইমারির বাদুড়তলায় গণহত্যার পর রাতে পাকিস্তানি সেনারা আশপাশের বাড়িতে ঢুকে হত্যাযজ্ঞ চালায়। তালাইমারির পেছনে রাণীনগর পশু হাসপাতালের পাশে ইউনিয়ন কাউন্সিলের বোর্ড ঘরে সপরিবারে থাকা জামাল উদ্দিন শেখের পরিবারের ৭-৮ জনকে দরজা ভেঙে ঢুকে গুলি করে হত্যা করা হয়; পালাতে গিয়ে পাশের আলমগীর হোসেনও গুলিতে নিহত হন। সবাইকে একই গণকবরে পুঁতে রাখা হয়। জ্ঞানকোষেও তালাইমারীর পার্শ্ববর্তী রাণীনগর মহল্লায় গণহত্যার উল্লেখ রয়েছে।",
+      "summaryEn": "On the night of 13 April 1971, after the massacre at Badurtola in Talaimari, Pakistani troops went house to house in the surrounding area. At the Union Council board house beside the Raninagar veterinary hospital, behind Talaimari, they broke in and shot dead 7–8 members of Jamal Uddin Sheikh's family; neighbour Alamgir Hossain was shot from behind as he tried to flee. All were buried in a single mass grave. The encyclopedia also records killings in the Raninagar mahalla adjoining Talaimari.",
+      "date": {
+        "iso": "1971-04-13",
+        "displayBn": "১৩ এপ্রিল ১৯৭১ (রাত)",
+        "displayEn": "Night of 13 April 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": 9,
+        "displayBn": "৮–৯ জন (জামাল উদ্দিন শেখের পরিবারের ৭/৮ জন ও আলমগীর হোসেন)",
+        "displayEn": "8–9 (7 or 8 members of Jamal Uddin Sheikh's family and Alamgir Hossain)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7/8 family members plus Alamgir Hossain",
+            "note": "Account of freedom fighter Dr. Md. Abdul Mannan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "জামাল উদ্দিন শেখ",
+        "আলমগীর হোসেন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372292,
+          "archiveUrl": "https://songramernotebook.com/archives/372292",
+          "evidenceSnippetBn": "তালাইমারির পিছনে রাণীনগর পশু হাসপাতালের পাশে ছিল ইউনিয়ন কাউন্সিলের বোর্ড ঘর। সেখানে সপরিবারে বসবাস করতেন বশীর উদ্দিন শেখের ছেলে জামাল উদ্দিন শেখ। পাকিস্তানি সেনারা বাড়ির দরজা ভেঙে ভেতরে প্রবেশ করেই গুলি চালাতে থাকে। ওই পরিবারের ৭/৮ জনকেই হত্যা করে পাক হানাদাররা।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499608,
+          "archiveUrl": "https://songramernotebook.com/archives/499608",
+          "evidenceSnippetBn": "তালাইমারীর পার্শ্ববর্তী হাদীরমোড়, রাণীনগর, সাধুরমোড়, মুনাফের মোড় প্রভৃতি মহল্লাতেও গণহত্যা, নির্যাতন ও অগ্নিসংযোগের ঘটনা ঘটে।"
+        }
+      ]
+    },
+    "rajshahi-upashahar-killing-field": {
+      "summaryBn": "রাজশাহী উপশহরের সপুরা কলোনি এলাকায় মুক্তিযুদ্ধকালে পাকিস্তানি সেনাবাহিনীর একটি সুরক্ষিত মিনি ক্যান্টনমেন্ট ছিল। স্বাধীনতার পর রাজশাহী সদরের এসডিও, পবা থানা আওয়ামী লীগ স্বেচ্ছাসেবক দল ও অন্যরা মিলে পুরো ক্যান্টনমেন্ট এলাকায় খনন চালিয়ে একশটি গণকবরের সন্ধান পান, যেখান থেকে প্রায় দশ হাজার মানুষের কঙ্কাল উদ্ধারের কথা সূত্রগুলোতে বলা হয়েছে। এ খবরে শোকার্ত মানুষের ঢল নামে গণকবরগুলোর দিকে।",
+      "summaryEn": "During the war the Sapura Colony area of Rajshahi Upashahar (Satellite Town) housed a well-fortified Pakistan Army mini-cantonment. After liberation, the Rajshahi Sadar SDO, the Paba Thana Awami League volunteer corps and others excavated the former cantonment area and found 100 mass graves, from which the sources report that the skeletons of about ten thousand people were recovered. Crowds of grieving people streamed to the graves when the news spread.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর খননে ১০০টি গণকবর আবিষ্কৃত)",
+        "displayEn": "1971 (100 mass graves uncovered by excavation after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১০০টি গণকবর থেকে প্রায় ১০,০০০ মানুষের কঙ্কাল উদ্ধারের বিবরণ",
+        "displayEn": "Reported recovery of about 10,000 skeletons from 100 mass graves",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Skeletons of 10,000 people from 100 mass graves",
+            "note": "Entry citing Sukumar Biswas"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "About 10,000 skeletons from 100 mass graves",
+            "note": "Liberation War Museum compilation citing Biswas p. 61, Hasan p. 404, Dainik Bangla 22 May 1972, Daily Sangbad 21 March 1994"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485647,
+          "archiveUrl": "https://songramernotebook.com/archives/485647",
+          "evidenceSnippetBn": "রাজশাহী সদরের এসডিও পবা থানার আওয়ামী লীগ স্বেচ্ছাসেবক দল ও অন্যরা মিলে গোটা ক্যান্টনমেন্টে এলাকায় খননকাজ চালিয়ে একশটি গণকবরের সন্ধান পান তারা। এই একশটি গণকবর থেকে দশ হাজার মানুষের কঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372302,
+          "archiveUrl": "https://songramernotebook.com/archives/372302",
+          "evidenceSnippetBn": "এই একশটি গণকবর থেকে প্রায় দশ হাজার মানুষের কঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372302,
+          "archiveUrl": "https://songramernotebook.com/archives/372302",
+          "evidenceSnippetBn": "রাজশাহী উপশহরে অবস্থিত সপুরা কলোনি। এই এলাকায় ছিল পাকিস্তান সেনা বাহিনীর মিনি ক্যান্টনমেন্ট।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-05-22",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372302,
+          "archiveUrl": "https://songramernotebook.com/archives/372302",
+          "evidenceSnippetBn": "রাজশাহী সদরের এসিডও, পবা থানার আওয়ামী স্বেচ্ছাসেবক দল ও অন্যান্যরা মিলে খনন কাক চালিয়ে ক্যান্টনমেন্ট এলাকায় একশ’টি গণকবরের সন্ধান পান। এই একশটি গণকবর থেকে প্রায় দশ হাজার মানুষের কঙ্কাল উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1994-03-21",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372302,
+          "archiveUrl": "https://songramernotebook.com/archives/372302",
+          "evidenceSnippetBn": "এই এলাকায় ছিল পাকিস্তান সেনা বাহিনীর মিনি ক্যান্টনমেন্ট।"
+        }
+      ]
+    },
+    "rajshahi-mttc-sapura-mass-grave": {
+      "summaryBn": "রাজশাহী নগরীর সপুরা এলাকায় মহিলা কারিগরী প্রশিক্ষণ কেন্দ্রের (এমটিটিসি) পূর্ব-উত্তর কোণে মুক্তিযুদ্ধকালের একটি গণকবর পাওয়া যায়। পাকিস্তানি বাহিনীর গুলিতে এবং অবাঙালি বিহারিদের ধারালো অস্ত্রের আঘাতে নির্যাতনের পর নিহত বহু মানুষকে এখানে কবর দেওয়া হয়েছিল।",
+      "summaryEn": "A wartime mass grave was found at the north-east corner of the Rajshahi Women's Technical Training Centre (MTTC) in the city's Sapura area. Many people who were tortured and then shot by the Pakistan Army or hacked to death by non-Bengali (Bihari) collaborators were buried here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ",
+        "displayEn": "Many people",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many people",
+            "note": "Entry citing Hasina Ahmed"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485886,
+          "archiveUrl": "https://songramernotebook.com/archives/485886",
+          "evidenceSnippetBn": "রাজশাহী নগরীতে মুক্তিযুদ্ধকালীন সময় পাক বাহিনী ও বিহারীদের হাতে নির্যাতনে নিহত শহীদদের একটি গণকবর নগরীর সপুরা এলাকায় রাজশাহী মহিলা কারিগরী প্রশিক্ষণ কেন্দ্রের (এমটিটিসি) পূর্ব-উত্তর কর্ণারে পাওয়া যায়। পাক বাহিনীর গুলি ও বিহারীদের ধারালো অস্ত্রের আঘাতে নিহত বহু মানুষের গণকবর এখানে রয়েছে।"
+        }
+      ]
+    },
+    "rajshahi-boalia-thana-killing-field": {
+      "summaryBn": "রাজশাহী মহানগরীর প্রাণকেন্দ্রে বোয়ালিয়া থানার ২৫ গজ পূর্বে ঠিকাদার মুসলিম শাহের দোতলা বাড়িতে পাকিস্তানি বাহিনীর সহযোগী আলবদর ও রাজাকারদের একটি ক্যাম্প ছিল। নয় মাস ধরে রাজশাহী ও আশপাশ থেকে নারী-পুরুষদের ধরে এনে এখানে নির্যাতন চালানো হয়; বহু নারী ধর্ষণের শিকার হন। এরপর তাঁদের বাড়ির পেছনের দেয়ালঘেরা জঙ্গলে হত্যা করে মাটিচাপা দেওয়া হতো। বিজয়ের পর ডিসেম্বরের তৃতীয় সপ্তাহে এখান থেকে কয়েকশ’ নারী-পুরুষের হাড় ও কঙ্কাল উদ্ধার করা হয়।",
+      "summaryEn": "In the heart of Rajshahi city, 25 yards east of Boalia Thana, Al-Badr and Razakar collaborators of the Pakistan Army ran a camp in contractor Muslim Shah's two-storey house. Throughout the nine months, men and women seized from Rajshahi and its surroundings were tortured here and many women were raped; victims were then killed and buried in the walled thicket behind the house. In the third week of December, after victory, the bones and skeletons of several hundred men and women were recovered from the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মুক্তিযুদ্ধের নয় মাস (ডিসেম্বর ১৯৭১-এর তৃতীয় সপ্তাহে কঙ্কাল উদ্ধার)",
+        "displayEn": "Throughout the nine months of the war (remains recovered in the third week of December 1971)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকশ’ নারী-পুরুষ (হাড়-কঙ্কাল উদ্ধার)",
+        "displayEn": "Several hundred men and women (remains recovered)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Bones and skeletons of several hundred men and women",
+            "note": "Liberation War Museum compilation citing Biswas p. 69, Hasan p. 403, Kosh Vol. 4 p. 41"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless women raped and killed",
+            "note": "Entry citing Dr. M.A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Al-Badr",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485505,
+          "archiveUrl": "https://songramernotebook.com/archives/485505",
+          "evidenceSnippetBn": "বোয়ালিয়া থানার ২৫ গজ পূর্বে ঠিকাদার মুসলিম শাহ্-এর দ্বিতল বাড়ির পেছনে এই বধ্যভূমিটির অবস্থান। এই বধ্যভূমি পাকবাহিনীর প্রত্যক্ষ সহযোগী আলবদর ও রাজাকারদের সৃষ্টি। অসংখ্য মা-বোন ও গৃহবধূকে আলবদররা ধর্ষণ করে এই ক্যাম্পে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372297,
+          "archiveUrl": "https://songramernotebook.com/archives/372297",
+          "evidenceSnippetBn": "বিজয়ের পর ডিসেম্বর তৃতীয় সপ্তাহে এই বধ্যভূমি থেকে উদ্ধার করা হয় কয়েকশ’ নারী পুরুষের হাড় কঙ্কাল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372297,
+          "archiveUrl": "https://songramernotebook.com/archives/372297",
+          "evidenceSnippetBn": "বোয়ালদিয়া থানার ২৫ গজ পূর্বে ঠিকাদার মুসলিম শাহের দ্বিতল বাড়ির পিছনে অবস্থিত এই বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "৪১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372297,
+          "archiveUrl": "https://songramernotebook.com/archives/372297",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের নয় মাসে রাজশাহী ও তার আশেপাশের এলাকা থেকে অসংখ্য নারী-পুরুষকে আলবদররা ধরে এনে নির্যাতন চালায় এবং এই এখানে দেয়াল ঘেরা জঙ্গলে হত্যা করে মাটিচাপা দেয়।"
+        }
+      ]
+    },
+    "rajshahi-boalia-killing-field": {
+      "summaryBn": "রাজশাহীর বোয়ালিয়ায় (সূত্রে ‘বোয়ালদিয়া’) মুক্তিযুদ্ধকালের একটি বধ্যভূমি ১৯৭২ সালের ১৪ জানুয়ারি ঢাকার সিআইডি ইন্সপেক্টর আবুল হোসেনের নেতৃত্বে আবিষ্কৃত হয়। অনুসন্ধানে এখান থেকে প্রকৌশল বিশ্ববিদ্যালয়ের ছাত্র শওকত রেজাসহ বিভিন্ন বিশ্ববিদ্যালয়ের মোট ৬ জন ছাত্রের লাশ উদ্ধার করা হয়। একই সংকলন বোয়ালিয়া থানা সংলগ্ন বধ্যভূমিকেও ‘বোয়ালদিয়া’ বানানে উল্লেখ করেছে।",
+      "summaryEn": "A wartime killing field at Boalia in Rajshahi (spelled 'Boaldia' in the source) was uncovered on 14 January 1972 by a team led by Dhaka CID police inspector Abul Hossain. The bodies of six university students, including engineering university student Shawkat Reza, were recovered there. The same compilation also uses the spelling 'Boaldia' for the killing field beside Boalia Thana.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১৪ জানুয়ারি ১৯৭২ আবিষ্কৃত)",
+        "displayEn": "1971 (uncovered 14 January 1972)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": null,
+        "displayBn": "অন্তত ৬ জন ছাত্র (শওকত রেজাসহ)",
+        "displayEn": "At least 6 students (including Shawkat Reza)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Bodies of Shawkat Reza and 5 other students recovered",
+            "note": "Liberation War Museum compilation citing Biswas pp. 70–71, Hasan p. 403, Dainik Bangla 12 Jan 1972, Purbodesh 20 Jan 1972"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "শওকত রেজা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৭০-৭১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372296,
+          "archiveUrl": "https://songramernotebook.com/archives/372296",
+          "evidenceSnippetBn": "এই বধ্যভূমিটি অনুসন্ধানের পর এখানে প্রকৌশল বিশ্ববিদ্যালয়ের ছাত্র শওকত রেজার লাশসহ অন্যান্য বিশ্ববিদ্যালয়ের আরও ৫ জন ছাত্রের লাশ উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372296,
+          "archiveUrl": "https://songramernotebook.com/archives/372296",
+          "evidenceSnippetBn": "রাজশাহীর বোয়ালদিয়া ছিল একটি বধ্যভূমি। ১৯৭২ সালের ১৪ জানুয়ারি ঢাকাস্থ সিআইডি ইন্সপেক্টর অব পুলিশ আবুল হোসেনের নেতৃত্বে এই বধ্যভূমিটি আবিষ্কৃত হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372296,
+          "archiveUrl": "https://songramernotebook.com/archives/372296",
+          "evidenceSnippetBn": "রাজশাহীর বোয়ালদিয়া ছিল একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-01-20",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372296,
+          "archiveUrl": "https://songramernotebook.com/archives/372296",
+          "evidenceSnippetBn": "১৯৭২ সালের ১৪ জানুয়ারি ঢাকাস্থ সিআইডি ইন্সপেক্টর অব পুলিশ আবুল হোসেনের নেতৃত্বে এই বধ্যভূমিটি আবিষ্কৃত হয়। এই বধ্যভূমিটি অনুসন্ধানের পর এখানে প্রকৌশল বিশ্ববিদ্যালয়ের ছাত্র শওকত রেজার লাশসহ অন্যান্য বিশ্ববিদ্যালয়ের আরও ৫ জন ছাত্রের লাশ উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "rajshahi-gogonbaria": {
+      "summaryBn": "রাজশাহীর গগনবাড়িয়া গ্রামের গণকবর ও বধ্যভূমিটি বিস্তীর্ণ এলাকা জুড়ে ছড়ানো। একজন প্রত্যক্ষদর্শীর বিবরণ অনুযায়ী, ১৯৭১ সালের রমজান মাসের প্রথম সপ্তাহে এক অন্ধকার রাতে পাকিস্তানি হানাদার বাহিনী গ্রামের প্রায় ৫০০ বাসিন্দাকে ধরে এনে সারি করে দাঁড় করিয়ে গুলি করে হত্যা করে।",
+      "summaryEn": "The mass grave and killing field of Gogonbaria village in Rajshahi spreads over a wide area. According to an eyewitness, on a dark night in the first week of Ramadan in 1971, Pakistani troops rounded up about 500 villagers of Gogonbaria, lined them up and shot them dead.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "রমজান মাসের প্রথম সপ্তাহের এক রাত, ১৯৭১",
+        "displayEn": "A night in the first week of Ramadan, 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ৫০০ জন (একজন প্রত্যক্ষদর্শীর ভাষ্য)",
+        "displayEn": "About 500 (by one eyewitness's account)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "About 500 villagers (eyewitness)",
+            "note": "Entry citing Dr. M.A. Hasan"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "About 500 villagers (eyewitness)",
+            "note": "Liberation War Museum compilation citing Biswas pp. 60–61, Hasan p. 403, Kosh Vol. 2 p. 66, Dainik Bangla 22 May 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা এম এ হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484439,
+          "archiveUrl": "https://songramernotebook.com/archives/484439",
+          "evidenceSnippetBn": "একজন প্রত্যক্ষদর্শী জানান, রমজানের প্রথম সপ্তাহে এক অন্ধকার রাতে গগনবাড়িয়ায় প্রায় ৫০০ জন অধিবাসী কে ধরে এনে গুলি করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬০-৬১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372294,
+          "archiveUrl": "https://songramernotebook.com/archives/372294",
+          "evidenceSnippetBn": "একজন প্রত্যক্ষদর্শী জানান, রমজানের প্রথম সপ্তাহের এক রাতে গগনবাড়িয়ার প্রায় ৫শ’ অধিবাসীকে ধরে এনে সারিবদ্ধভাবে দাঁড় করিয়ে হত্যা করে পাক হানাদার বাহিনী।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372294,
+          "archiveUrl": "https://songramernotebook.com/archives/372294",
+          "evidenceSnippetBn": "রাজশাহীর গগনবাড়িয়া গ্রামের গণকবর ও বধ্যভূমিটি ব্যাপক এলাকা জুড়ে বিস্তৃত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৬৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372294,
+          "archiveUrl": "https://songramernotebook.com/archives/372294",
+          "evidenceSnippetBn": "রাজশাহীর গগনবাড়িয়া গ্রামের গণকবর ও বধ্যভূমিটি ব্যাপক এলাকা জুড়ে বিস্তৃত। একজন প্রত্যক্ষদর্শী জানান, রমজানের প্রথম সপ্তাহের এক রাতে গগনবাড়িয়ার প্রায় ৫শ’ অধিবাসীকে ধরে এনে সারিবদ্ধভাবে দাঁড় করিয়ে হত্যা করে পাক হানাদার বাহিনী।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-05-22",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372294,
+          "archiveUrl": "https://songramernotebook.com/archives/372294",
+          "evidenceSnippetBn": "একজন প্রত্যক্ষদর্শী জানান, রমজানের প্রথম সপ্তাহের এক রাতে গগনবাড়িয়ার প্রায় ৫শ’ অধিবাসীকে ধরে এনে সারিবদ্ধভাবে দাঁড় করিয়ে হত্যা করে পাক হানাদার বাহিনী।"
+        }
+      ]
+    },
+    "rajshahi-kazla-ghoshpara-mass-grave": {
+      "summaryBn": "মুক্তিযুদ্ধকালে আলবদর ও রাজাকাররা বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে রাজশাহীর কাজলার ঘোষপাড়া এলাকায় হত্যা করত; স্বাধীনতার পর কাজলার বিস্তীর্ণ এলাকায় মানুষের কঙ্কাল ও মাথার খুলি ছড়িয়ে ছিল। রাজশাহী বিশ্ববিদ্যালয়ের দক্ষিণ সীমানায় রাজশাহী-নাটোর সড়কের পাশে কাজলায় আরেকটি গণকবর আবিষ্কৃত হয়, যেখানে শতাধিক শহীদের খুলি, হাড় ও কঙ্কাল পাওয়া যায়। রাজশাহী কোর্ট এলাকার গৃহবধূ নয়ন বানু একটি কঙ্কালের হাতে বাঁধা ঘড়ি দেখে নিখোঁজ স্বামীকে শনাক্ত করেন।",
+      "summaryEn": "During the war, Al-Badr and Razakar collaborators brought Bengalis seized from various places to the Ghoshpara area of Kazla, Rajshahi, and killed them there; after liberation, skeletons and skulls lay scattered across a wide area of Kazla. Another mass grave was uncovered at Kazla beside the Rajshahi–Natore road on the southern boundary of Rajshahi University, containing the skulls, bones and skeletons of more than a hundred martyrs. Nayan Banu, a housewife from Rajshahi's court area, identified her missing husband by the watch on one skeleton's wrist.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর গণকবর আবিষ্কৃত)",
+        "displayEn": "1971 (mass grave uncovered after liberation)"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক শহীদের খুলি, হাড় ও কঙ্কাল",
+        "displayEn": "Skulls, bones and skeletons of more than 100 martyrs",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "More than 100",
+            "note": "Entry citing Dr. M.A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Al-Badr",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484283,
+          "archiveUrl": "https://songramernotebook.com/archives/484283",
+          "evidenceSnippetBn": "রাজশাহী বিশ্ববিদ্যালয়ের দক্ষিণ সীমানায় রাজশাহী-নাটোর সড়কের পাশে কাজলায় আবিষ্কৃত হয় অন্য একটি গণকবর। এখানে পাওয়া যায় শতাধিক শহীদের মাথার খুলি, হাড়, কঙ্কাল।"
+        }
+      ]
+    },
+    "rajshahi-jogishwar-mass-grave": {
+      "summaryBn": "১৯৭১ সালের মে মাসে পাকিস্তানি সেনারা শান্তি কমিটি গঠনের কথা বলে জগিশ্বর গ্রামের সবাইকে হাজির হওয়ার নির্দেশ দেয়। যে ২৭ জন গ্রামবাসী উপস্থিত হন, তাঁদের হাত পেছনে রেখে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে হত্যা করা হয়। এরপর গ্রামজুড়ে নির্যাতন ও ধ্বংসযজ্ঞ চালানো হয় এবং ৫৫ জন নারী পাকিস্তানি সেনাদের হাতে নির্যাতিত হন।",
+      "summaryEn": "In May 1971 Pakistani troops ordered all residents of Jogishwar village to assemble, claiming a Peace Committee was to be formed. The 27 villagers who came were lined up with their hands behind their backs and shot dead. The troops then tortured residents and destroyed property across the village, and 55 women were sexually assaulted.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১",
+        "displayEn": "May 1971"
+      },
+      "casualties": {
+        "min": 27,
+        "max": 27,
+        "displayBn": "২৭ জন গ্রামবাসী নিহত; ৫৫ জন নারী নির্যাতিত",
+        "displayEn": "27 villagers killed; 55 women assaulted",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "27 killed; 55 women assaulted",
+            "note": "Liberation War Museum compilation citing Biswas pp. 60–61, Hasan p. 403, Kosh Vol. 2 p. 139, Dainik Bangla 22 May 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬০-৬১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372295,
+          "archiveUrl": "https://songramernotebook.com/archives/372295",
+          "evidenceSnippetBn": "২৭ জন গ্রামবাসী হাজির হলো। আর কাউকে আসতে না দেখে পাকসেনারা ২৭ জনকেই হাত পেছনে রেখে সারিবদ্ধভাবে দাঁড়াতে বলল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372295,
+          "archiveUrl": "https://songramernotebook.com/archives/372295",
+          "evidenceSnippetBn": "১৯৭১ সালের মে মাসে পাকবাহিনী জগিশ্বর গ্রামে এসে শান্তি কমিটি গঠনের ফরমান জারি করা হবে। তাই গ্রামের সবাইকে আসতে হবে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "১৩৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372295,
+          "archiveUrl": "https://songramernotebook.com/archives/372295",
+          "evidenceSnippetBn": "এরপর গ্রাম জুড়ে চালানো হয় নির্যাতন ও ধ্বংস। ৫৫ জন মহিলা নির্যাতিত হলেন পাক দস্যুদের হাতে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-05-22",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372295,
+          "archiveUrl": "https://songramernotebook.com/archives/372295",
+          "evidenceSnippetBn": "২৭ জন গ্রামবাসী হাজির হলো। আর কাউকে আসতে না দেখে পাকসেনারা ২৭ জনকেই হাত পেছনে রেখে সারিবদ্ধভাবে দাঁড়াতে বলল।"
+        }
+      ]
+    },
+    "rajshahi-shiroil-mass-grave": {
+      "summaryBn": "এপ্রিলের মাঝামাঝি থেকে রাজশাহীর শিরোইল কেন্দ্রীয় জামে মসজিদ এলাকায় নিউ ডিগ্রি কলেজের অধ্যক্ষ বেলায়েত আলী ও ‘ডাক্তার’ নামে পরিচিত এক ব্যক্তির বাড়িতে পাকিস্তানি সেনারা ক্যাম্প ও নির্যাতনকেন্দ্র স্থাপন করে। অবাঙালি বিহারিদের সহায়তায় আশপাশ থেকে সন্দেহভাজনদের ধরে এনে নির্যাতনের পর হত্যা করে ডাক্তারের বাড়ির উঠান ও পুকুরপাড়ের গর্তে পুঁতে রাখা হতো; টিএন্ডটি অপারেটর কাজী মেসবাউল আলমকেও এখানে ধরে এনে হত্যা করা হয়। ১৬ ডিসেম্বরের পর এলাকাবাসী সেখান থেকে প্রায় ৫০-৬০টি গলিত লাশ উদ্ধার করেন; শনাক্ত না হওয়া দেহাবশেষ পরে রাজশাহী মুক্তিযোদ্ধা সংসদ টিকাপাড়া গোরস্থানে দাফন করে।",
+      "summaryEn": "From mid-April 1971, Pakistani troops set up a camp and torture centre in the houses of New Degree College principal Belayet Ali and a man known locally as 'the doctor' near Shiroil Central Jame Mosque in Rajshahi. With the help of non-Bengali (Bihari) collaborators, suspects from the surrounding area were seized, tortured and killed, and buried in the doctor's courtyard and around a nearby pond; T&T operator Kazi Mesbaul Alam, who passed information to freedom fighters, was among those taken there and killed. After 16 December residents recovered some 50–60 decomposed bodies; unidentified remains were later reburied at Tikapara graveyard by the Rajshahi Muktijoddha Sangsad.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিলের মাঝামাঝি – ডিসেম্বর ১৯৭১ (১৬ ডিসেম্বরের পর লাশ উদ্ধার)",
+        "displayEn": "Mid-April – December 1971 (bodies recovered after 16 December)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ৫০/৬০টি লাশ উদ্ধার (শহীদ পরিবারের সদস্যের ভাষ্য)",
+        "displayEn": "About 50–60 bodies recovered (per a martyr's family member)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "About 50/60 decomposed bodies recovered",
+            "note": "Account of Kazi Mostafizul Alam, brother of martyr Kazi Mesbaul Alam"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "কাজী মেসবাউল আলম"
+      ],
+      "memorialStatus": "No memorial; unidentified remains were reburied at Tikapara graveyard, and the grave site is now the courtyard of a private house.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372293,
+          "archiveUrl": "https://songramernotebook.com/archives/372293",
+          "evidenceSnippetBn": "১৬ ডিসেম্বরের পরে ডাক্তার বাড়ির উঠান সংলগ্ন ট্রেঞ্চ এবং পুকুরের পাড় থেকে এলাকাবাসী প্রায় ৫০/৬০টি পচা গলিত লাশ উদ্ধার করে।"
+        }
+      ]
+    },
+    "rajshahi-basri-brick-kiln-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ২৮ রমজান দুপুরে পাকিস্তানি সেনারা রাজশাহী কোর্টের পশ্চিমের বসরি গ্রাম ঘিরে ফেলে চারদিক থেকে গুলি চালায় ও ঘরবাড়িতে আগুন দেয়। প্রাণ বাঁচাতে গ্রামবাসীরা বসরি ইটভাটার মাঠে আশ্রয় নিলে সেখানেও নারী, পুরুষ ও শিশুদের নির্বিচারে গুলি করে হত্যা করা হয়। বেঁচে যাওয়া রাজশাহী মেডিকেল কলেজের কর্মচারী আব্দুল মজিদকে ধরে বুলনপুর ক্যাম্পে নেওয়া হয়, যেখানে তিনি ১৯ জন বন্দিকে দেখেন এবং আধারকোঠা খ্রিষ্টান মিশন থেকে ধরে আনা তিনজনকে নির্যাতনের পর হত্যা করা হয়। পরে তাঁর বাবা মাঠে লাশের স্তূপ দেখতে পান।",
+      "summaryEn": "At midday on the 28th of Ramadan 1971, Pakistani troops surrounded Basri village west of Rajshahi Court, firing from all sides and setting homes alight. Villagers who fled to the Basri brick-kiln field were shot indiscriminately—men, women and children. Survivor Abdul Majid, a Rajshahi Medical College employee, was seized and taken to the army camp at Bulanpur, where he saw 19 prisoners and where three people brought from the Adharkotha Christian mission were tortured and killed. His father later found heaps of bodies on the field.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৮ রমজান, ১৯৭১ (দুপুর)",
+        "displayEn": "28th of Ramadan, 1971 (midday)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য নারী-পুরুষ ও শিশু (মাঠে লাশের স্তূপ); বুলনপুর ক্যাম্পে আরও ৩ জন",
+        "displayEn": "Many men, women and children (heaps of bodies on the field); 3 more killed at the Bulanpur camp",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Heaps of bodies; 3 from the Christian mission killed at Bulanpur camp",
+            "note": "Survivor Abdul Majid's account, via Waliur Rahman Babu, Liberation War information collector"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372275,
+          "archiveUrl": "https://songramernotebook.com/archives/372275",
+          "evidenceSnippetBn": "লোকজন পালিয়ে বসরি ইট ভাটা মাঠে আশ্রয় নিচ্ছে। সেখানে গিয়েও পাক হানাদাররা নির্বিচারে গুলি করে হত্যা করে নারী, পুরুষ ও শিশুদের।"
+        }
+      ]
+    },
+    "rajshahi-sardah-police-academy-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১৩ এপ্রিল পাকিস্তানি সৈন্যরা সরদহ আক্রমণ করে মুক্তিসেনাদের সামান্য প্রতিরোধ ভেঙে দেয় এবং এলাকার পুরুষদের তাড়িয়ে পুলিশ একাডেমীর পেছনে পদ্মার তীরে জড়ো করে। সেখানে ব্রাশফায়ার ও বেয়নেটে বহু মানুষকে হত্যা করা হয়; যাঁরা তখনো বেঁচে ছিলেন, তাঁদের গায়ে পেট্রোল ঢেলে আগুন ধরিয়ে দেওয়া হয় এবং পড়ে থাকা লাশও পোড়ানো হয়। এরপর পাকিস্তানি সেনা, রাজাকার ও আলবদররা বিভিন্ন এলাকা থেকে মানুষ ধরে এনে এই নদীতীরে হত্যা করে পুঁতে রাখত। প্রত্যক্ষদর্শী ইউসুফপুর কারিগরপাড়ার গোলাম মোস্তফার বর্ণনায় এ ঘটনা জানা যায়।",
+      "summaryEn": "On 13 April 1971 Pakistani troops attacked Sardah, overwhelmed the small resistance of freedom fighters and herded local men to the Padma bank behind the Police Academy. Many were killed there by machine-gun fire and bayonets; those still alive were doused with petrol and set on fire, and the bodies were burned. Afterwards Pakistani troops, Razakars and Al-Badr regularly brought people from other areas to this riverbank, killed them and buried them there. The account comes from eyewitness Golam Mostafa of Yusufpur Karigarpara.",
+      "date": {
+        "iso": "1971-04-13",
+        "displayBn": "১৩ এপ্রিল ১৯৭১ ও পরবর্তী মাসগুলো",
+        "displayEn": "13 April 1971 and the following months"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless people",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Countless people",
+            "note": "Eyewitness Golam Mostafa, via Waliur Rahman Babu, Liberation War information collector"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372280,
+          "archiveUrl": "https://songramernotebook.com/archives/372280",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৩ এপ্রিল রাজশাহী পুলিশ একাডেমীর পিছনে পদ্মা নদীর তীরে নারকীয় হত্যাকাণ্ড ঘটিয়েছিল পাকিস্তানি সৈন্যরা। সেদিন তারা এখানে অসংখ্য মানুষকে ধরে এনে হত্যা করে।"
+        }
+      ]
+    },
+    "rajshahi-police-lines-mass-grave": {
+      "summaryBn": "২৮ মার্চ ১৯৭১ সকালে পাকিস্তানি বাহিনী রাজশাহী পুলিশ লাইনে আক্রমণ চালায়; গোলাবর্ষণে ওয়্যারলেস টাওয়ার ধ্বংস হয় এবং গমক্ষেতের ভেতর দিয়ে এগিয়ে এসে সেনারা পুলিশের বাংকারগুলোতে হামলা করে। অস্ত্রাগার থেকে অস্ত্র নিয়ে পুলিশ সদস্যরা প্রতিরোধ গড়লেও ভারী অস্ত্রের সামনে টিকতে পারেননি এবং বহু পুলিশ সদস্য শহীদ হন। পুলিশ লাইন মসজিদের তৎকালীন ইমামের বর্ণনা অনুযায়ী, তাঁদের মধ্যে অন্তত ১৪ জন পুলিশ লাইনের গণকবরে শায়িত আছেন; আরও অনেকের নাম জানা যায়নি।",
+      "summaryEn": "On the morning of 28 March 1971 the Pakistan Army attacked the Rajshahi Police Lines, destroying the wireless tower with shellfire and crawling through a wheat field to reach the police bunkers. The police took weapons from the armoury and resisted, but could not hold out against heavy weapons, and many were killed. According to the Police Lines mosque's imam at the time, at least 14 of them lie in the mass grave at the Police Lines; many others killed that day remain unnamed.",
+      "date": {
+        "iso": "1971-03-28",
+        "displayBn": "২৮ মার্চ ১৯৭১ (রবিবার)",
+        "displayEn": "28 March 1971 (Sunday)"
+      },
+      "casualties": {
+        "min": 14,
+        "max": null,
+        "displayBn": "অন্তত ১৪ জন নামজানা পুলিশ সদস্য ও আরও অনেকে",
+        "displayEn": "At least 14 named policemen and many others",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "14 named; many more unnamed",
+            "note": "Account of Hafez Md. Delwar Hossain, imam of the Police Lines mosque"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "এনায়েত খান (পাঞ্জাবী)",
+        "আব্দুর রহমান",
+        "আলিমুদ্দিন",
+        "ওসমান খান",
+        "আব্দুল আজিজ",
+        "সাদেকুল ইসলাম",
+        "আব্দুল হামিদ",
+        "আক্কাস আলী",
+        "রিছ উদ্দীন",
+        "জয়নাল আবেদীন",
+        "আলাউদ্দীন",
+        "আব্দুর রাজ্জাক",
+        "অপু",
+        "ইলিয়াছ"
+      ],
+      "memorialStatus": "The policemen are buried in a mass grave at the Rajshahi Police Lines.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372276,
+          "archiveUrl": "https://songramernotebook.com/archives/372276",
+          "evidenceSnippetBn": "প্রতিটি পুলিশ সদস্য সেদিন নির্ভিকভাবে লড়াই করে জীবন দেন। তাঁদের মধ্যে পুলিশ লাইন গণকবরে শায়িত আছেন এনায়েত খান (পাঞ্জাবী), আব্দুর রহমান, আলিমুদ্দিন, ওসমান খান, আব্দুল আজিজ, সাদেকুল ইসলাম, আব্দুল হামিদ, আক্কাস আলী, রিছ উদ্দীন, জয়নাল আবেদীন, আলাউদ্দীন, আব্দুর রাজ্জাক, অপু ও ইলিয়াছ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485783,
+          "archiveUrl": "https://songramernotebook.com/archives/485783",
+          "evidenceSnippetBn": "এছাড়া রাজশাহীতে বিনোদপুর বাজার, বিহারিপাড়া, প্রেমতলী, পুলিশ লাইন, তালাইমারী এবং জেবের মিয়ার ইটের ভাটায় বধ্যভূমি ও গণকবর রয়েছে।"
+        }
+      ]
+    },
+    "rajshahi-shakoa-razakar-camp-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধকালে মোহনপুরের শাকোয়া ও বাকশৈইল কামিল মাদ্রাসায় রাজাকারদের একটি বড় ক্যাম্প ছিল, যার প্রধান আবুল মহসিন মোহাম্মদ মুয়াহিদ পাকিস্তানি সেনাদের সহযোগিতা করত; স্থানীয় শান্তি কমিটির চেয়ারম্যান খন্দকার রওশন আলীও এদের সঙ্গে যুক্ত ছিল। বিভিন্ন সময়ে মুক্তিযোদ্ধাসহ মোট ৪২ জন নিরীহ বাঙালিকে এখানে ধরে এনে নির্যাতনের পর হত্যা করে ক্যাম্পের উত্তর দিকের একটি বাংকারে পুঁতে রাখা হয়। মুক্তিযোদ্ধা মো. ছোলাইমান আলী মৃধাকে এখানে হত্যা করা হয়, আর তাঁর দুই সহযোদ্ধাকে রাজশাহী বিশ্ববিদ্যালয়ের জোহা হল ক্যাম্পে পাকিস্তানি সেনাদের হাতে তুলে দেওয়া হয়।",
+      "summaryEn": "During the war a large Razakar camp operated at Shakoa and the Bakshail Kamil Madrasa in Mohanpur, headed by Abul Mohsin Mohammad Muyahid, who collaborated with the Pakistan Army; the local Peace Committee chairman Khandakar Roushan Ali was also involved. Over time, 42 unarmed Bengalis, including freedom fighters, were brought here, tortured and killed, and their bodies buried in a bunker north of the camp. Freedom fighter Md. Solaiman Ali Mridha was killed here, while two of his comrades were handed over to the Pakistan Army at the Joha Hall camp of Rajshahi University.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধের বিভিন্ন সময়)",
+        "displayEn": "1971 (at various times during the war)"
+      },
+      "casualties": {
+        "min": 42,
+        "max": 42,
+        "displayBn": "৪২ জন (মুক্তিযোদ্ধাসহ)",
+        "displayEn": "42 (including freedom fighters)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "42 killed, all named",
+            "note": "Entry by Akhtaruzzahan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars (camp chief Abul Mohsin Mohammad Muyahid)",
+        "Al-Badr",
+        "Peace Committee (chairman Khandakar Roushan Ali)",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মো. মফিজ উদ্দিন (সেন্দুরী)",
+        "লোকমান শেখ (সইপাড়া)",
+        "নরেশ চন্দ্র সাহা",
+        "মো. বুনাউল্লা স্বর্ণকার",
+        "মো. ছোলাইমান আলী মৃধা (পাথালিয়া)",
+        "মো. ফায়েজ উদ্দিন মৃধা",
+        "মো. তমিজ উদ্দিন মীরমালত (কৃষ্ণপুর)",
+        "মো. নাদের আলী মণ্ডল (খাঁড়ইল)",
+        "গুরুপদ সরকার (বরইকুড়ি)",
+        "আব্দুল মন্ডল (ইলামতপুর খাঁড়ইল)",
+        "জালাল (ইলামতপুর)",
+        "জগন্নাথ প্রামাণিক (বিদ্যাধরপুর)",
+        "যাদব চন্দ্র সরকার (বিদ্যাধরপুর)",
+        "মো.আমজাদ (মৌপাড়া)",
+        "মো. আয়উব আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আখতারুজ্জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503464,
+          "archiveUrl": "https://songramernotebook.com/archives/503464",
+          "evidenceSnippetBn": "শাকোয়া বধ্যভূমিতে বিভিন্ন সময়ে মুক্তিযোদ্ধাসহ মোট ৪২ জন নিরীহ বাঙালিকে অমানবিক নির্যাতনের পর হত্যা করে লাশগুলো ক্যাম্পের উত্তর দিকে একটি বাংকারে পুঁতে রাখা হয়।"
+        }
+      ]
+    },
+    "rajshahi-tantia-kuri-mass-grave": {
+      "summaryBn": "তানোর থানা থেকে ৪ কিলোমিটার উত্তরে তালোন্দো গ্রামের নির্জন, ঝোপঝাড়ে ঢাকা তাঁতিয়া কুড়ি এলাকায় জুলাইয়ে স্থাপিত তালোন্দো রাজবাড়ি রাজাকার ক্যাম্পের রাজাকাররা কমান্ডার সামসুদ্দিনের নেতৃত্বে ও পাকিস্তানি বাহিনীর সহায়তায় রাতের আঁধারে মুক্তিযোদ্ধাদের ধরে এনে নির্যাতনের পর গুলি করে হত্যা করত। লাশগুলো ‘কুড়ি’ নামের ছোট পুকুরে ফেলে দেওয়া হতো; দীর্ঘদিন ধরে এ হত্যাকাণ্ড চলে। স্বাধীনতার পর এখানে নিহত ১০ জন শহীদের পরিচয় পাওয়া যায়।",
+      "summaryEn": "At the secluded, scrub-covered spot called Tantia Kuri in Talondo village, 4 km north of Tanore Thana, Razakars of the Talondo Rajbari camp (set up in July), led by commander Samsuddin and aided by the Pakistan Army, brought captured freedom fighters at night, tortured them and shot them dead. The bodies were thrown into a small pond called 'Kuri'; the killings went on for a long period. After independence, 10 of the martyrs killed here were identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "জুলাই–ডিসেম্বর ১৯৭১ (রাজাকার ক্যাম্প জুলাইয়ে স্থাপিত)",
+        "displayEn": "July–December 1971 (Razakar camp set up in July)"
+      },
+      "casualties": {
+        "min": 10,
+        "max": null,
+        "displayBn": "অন্তত ১০ জন শনাক্ত শহীদ",
+        "displayEn": "At least 10 identified martyrs",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "10 identified martyrs",
+            "note": "Entry by Akhtaruzzahan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars (commander Samsuddin)",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "খয়বর রহমান",
+        "আশরাফ আলী খান",
+        "এমাজউদ্দিন",
+        "কসিমুদ্দিন",
+        "সরদার মো. ফয়েজ উদ্দীন আহম্মেদ",
+        "মো. খায়রুল ইসলাম",
+        "মহেশ্বর টুটু",
+        "মো. মোজাম্মেল হক",
+        "মো. আ. হামিদ মণ্ডল",
+        "মো. হাবিবুল্লাহ সরকার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "আখতারুজ্জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499548,
+          "archiveUrl": "https://songramernotebook.com/archives/499548",
+          "evidenceSnippetBn": "এরপর তাঁদের কুড়ি নামক পুকুরে ফেলে দিত। দীর্ঘদিন ধরে তারা এ কাজ করেছিল। দেশ স্বাধীন হওয়ার পর এভাবে এখানে হত্যার শিকার ১০ জন শহীদের পরিচয় পাওয়া যায়।"
+        }
+      ]
+    },
+    "rajshahi-sultanpur-graveyard-mass-grave": {
+      "summaryBn": "১৯৭১ সালে চারঘাট থানার প্রত্যন্ত গ্রাম সুলতানপুর বর্তমানে বাঘা উপজেলার গড়গড়ি ইউনিয়নে পড়েছে। মুক্তিযুদ্ধের শেষ দিকে পার্শ্ববর্তী নওপাড়া সরকারি প্রাথমিক বিদ্যালয়ে পাকিস্তানি বাহিনী ও রাজাকারদের ক্যাম্প স্থাপিত হয়। অক্টোবরের এক দিন ক্যাম্পের দক্ষিণের বিলে নৌকায় থাকা ৪ জন তরুণ মুক্তিযোদ্ধাকে আটক করে নির্যাতনের পর হত্যা করা হয় এবং সুলতানপুর কবরস্থানের পূর্ব-দক্ষিণ কোণে একটি উঁচু জায়গায় পুঁতে রাখা হয়। শহীদরা স্থানীয় না হওয়ায় তাঁদের পরিচয় জানা যায়নি।",
+      "summaryEn": "Sultanpur, a remote village of Charghat thana in 1971, now lies in Garghari union of Bagha upazila. Late in the war the Pakistan Army and Razakars set up a camp at the nearby Naopara Government Primary School. One day in October they captured four young freedom fighters from a boat in the marsh south of the camp, tortured and killed them, and buried them on raised ground at the south-east corner of Sultanpur graveyard. As they were not from the area, the martyrs remain unidentified.",
+      "date": {
+        "iso": "1971-10",
+        "displayBn": "অক্টোবর ১৯৭১",
+        "displayEn": "October 1971"
+      },
+      "casualties": {
+        "min": 4,
+        "max": 4,
+        "displayBn": "৪ জন অজ্ঞাতপরিচয় মুক্তিযোদ্ধা",
+        "displayEn": "4 unidentified freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "4 unidentified freedom fighters",
+            "note": "Entry by Md. Mostafa Kamal"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মো. মোস্তফা কামাল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504093,
+          "archiveUrl": "https://songramernotebook.com/archives/504093",
+          "evidenceSnippetBn": "হানাদাররা তাঁদের ওপর আক্রমণ চালায় এবং নৌকা থেকে ৪ জন মুক্তিযোদ্ধাকে আটক করে। পাকিস্তানি বাহিনী তাঁদের অমানুষিক নির্যাতনের পর হত্যা করে সুলতানপুর কবরস্থানের পূর্ব-দক্ষিণ কোণায় রাস্তার ওপর একটি উঁচু স্থানে পুঁতে রাখে।"
+        }
+      ]
+    }
+  }
+}

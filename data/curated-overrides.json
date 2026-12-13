@@ -920,6 +920,55 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Shahi Eidgah area, Sylhet city (pin at the Shahi Eidgah; the meteorological office is not mapped)"
+    },
+    "rajshahi-railway-station-south-killing-field": {
+      "lat": 24.375014,
+      "lng": 88.608529,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "South of Rajshahi railway station (pin at the station; the killing ground itself is not mapped)"
+    },
+    "rangpur-cantonment-mass-grave": {
+      "lat": 25.760649,
+      "lng": 89.231052,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Beside Rangpur Cantonment (pin at the cantonment; the grave itself is not mapped)"
+    },
+    "rangpur-ghaghat-river-bank-killing-field": {
+      "lat": 25.75881,
+      "lng": 89.23951,
+      "precision": "upazila",
+      "source": "hdx-adm3-centroid",
+      "label": "Ghaghat riverbank near Nisbetganj Hat; neither is mapped precisely (automated match was a point on the river line), kept at the city corporation HQ"
+    },
+    "rangpur-taraganj-barati-bridge-killing-field": {
+      "lat": 25.811448,
+      "lng": 89.042211,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Barati village, Ikarchali union (pin at Barati mosque; the highway bridge over the Jamuneshwari is not mapped)"
+    },
+    "rangpur-baldipukur-killing-field": {
+      "lat": 25.63654,
+      "lng": 89.270052,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Baldipukur, now in Mithapukur upazila (the district list files it under Kotwali/Sadar); pin at Baldipukur bus stand bazar"
+    },
+    "rangpur-joyram-anowar-mass-grave": {
+      "lat": 25.66179,
+      "lng": 89.27409,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Payrabanda union, now in Mithapukur upazila (the district list files it under Kotwali/Sadar); Joyram Anowar mauza itself is not mapped"
+    },
+    "rajshahi-sardah-police-academy-mass-grave": {
+      "lat": 24.291317,
+      "lng": 88.737665,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Bangladesh Police Academy, Sardah, Charghat (the mass grave on the Padma bank is not mapped separately)"
     }
   }
 }
