@@ -857,6 +857,20 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Noakhali town centre, Maijdee (the General/Sadar Hospital and its pond are not mapped)"
+    },
+    "narayanganj-aliganj-stone-depot-killing-field": {
+      "lat": 23.65442,
+      "lng": 90.46292,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Aliganj on the Dhaka–Narayanganj road, Fatulla (pin at Aliganj High School; the stone depot is not mapped)"
+    },
+    "narayanganj-nabiganj-bazar-massacre": {
+      "lat": 23.63167,
+      "lng": 90.52311,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Nabiganj, now in Narayanganj City Corporation (pin at Nabiganj Central Eid-Gah; the bazar is not mapped)"
     }
   }
 }

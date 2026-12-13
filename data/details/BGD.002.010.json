@@ -997,8 +997,8 @@
       ]
     },
     "noakhali-sadar-hospital-killing-field": {
-      "summaryBn": "মুক্তিযুদ্ধ কোষে সদর হাসপাতালের উত্তর-পূর্ব পাশে একটি বধ্যভূমির উল্লেখ আছে, বেগমগঞ্জের গোপালপুর থেকে আলাদাভাবে; মুক্তিযুদ্ধ জাদুঘরের একটি সংকলনে একই তথ্য আছে, তবে সেখানে হাসপাতালটিকে বেগমগঞ্জের বলা হয়েছে। সূত্রগুলোতে তারিখ, নিহতের সংখ্যা বা আর কোনো বিবরণ নেই।",
-      "summaryEn": "The Muktijuddho Kosh lists a killing site on the north-east side of the Sadar Hospital, separately from Gopalpur in Begumganj; a Liberation War Museum record repeats it but describes the hospital as being in Begumganj. The sources give no date, death toll or further detail.",
+      "summaryBn": "মাইজদীতে প্রবেশের পর পাকিস্তানি বাহিনী তৎকালীন নির্মাণাধীন মাইজদী জেনারেল হাসপাতালে তাদের অন্যতম ঘাঁটি স্থাপন করে এবং হাসপাতালের উত্তরের দিঘির পূর্বপাড়কে বধ্যভূমি হিসেবে ব্যবহার করে। ৭ ডিসেম্বর পর্যন্ত এখানে অসংখ্য মানুষকে হত্যা করা হয়; এক প্রত্যক্ষদর্শী একদিনে হাত-পা বাঁধা প্রায় ৫০ জনকে দিয়ে গর্ত খুঁড়িয়ে তাঁদের হত্যা করে সেখানেই মাটিচাপা দিতে দেখেছেন। আইনজীবী নরেন্দ্র কুমার শূর এবং ২১ সেপ্টেম্বর বেগমগঞ্জ-রাজগঞ্জ যুদ্ধে ধরা পড়া ৬ জন মুক্তিযোদ্ধাকেও এখানে হত্যা করা হয়।",
+      "summaryEn": "After entering Maijdee, the Pakistan Army made the then-unfinished Maijdee General Hospital one of its main bases and used the east bank of the large pond north of the hospital as a killing field. Countless people were killed here until 7 December; one eyewitness saw about 50 people, bound hand and foot, forced to dig a pit on a single day and then killed and buried in it. Lawyer Narendra Kumar Shur and six freedom fighters captured in the Begumganj–Rajganj battle on 21 September were also killed here.",
       "date": {
         "iso": "1971",
         "displayBn": "১৯৭১",
@@ -1009,12 +1009,27 @@
         "max": null,
         "displayBn": "অজ্ঞাত",
         "displayEn": "Unknown",
-        "perSource": []
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "Countless, including 6 freedom fighters; ~50 on one day per eyewitness Delowar Hossain Mintu",
+            "note": "Md. Fakhrul Islam entry"
+          }
+        ]
       },
       "perpetrators": [
-        "Pakistan Army"
+        "Pakistan Army",
+        "Peace Committee",
+        "Major Imtiaz (Pakistan Army)",
+        "Khoka Mia, Khondokar Ataur Rahman and Monir Ahammad (Peace Committee)"
       ],
-      "namedMartyrs": [],
+      "namedMartyrs": [
+        "নরেন্দ্র কুমার শূর",
+        "সবুজ",
+        "রবি",
+        "রফিকুর রহমান",
+        "গোলাম হায়দার"
+      ],
       "memorialStatus": null,
       "citations": [
         {
@@ -1052,6 +1067,15 @@
           "archivePostId": 484347,
           "archiveUrl": "https://songramernotebook.com/archives/484347",
           "evidenceSnippetBn": "এ ছাড়া সদর হাসপাতালের উত্তর পূর্ব পাশ ও বেগমগঞ্জের গোপাল্পুরে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502131,
+          "archiveUrl": "https://songramernotebook.com/archives/502131",
+          "evidenceSnippetBn": "বাড়ির আঙ্গিনা থেকে তিনি দেখেছেন হানাদার বাহিনী কয়েকটি জিপে করে হাত-পা বাঁধা ৫০ জনের মতো মানুষ ধরে এনে তাদের দিয়ে গর্ত খোঁড়ায় এবং পরে তাদের হত্যা করে ঐ গর্তেই মাটিচাপা দেয়। এটি ছিল একদিনের ঘটনা।"
         }
       ]
     },

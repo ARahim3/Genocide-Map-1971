@@ -1,0 +1,337 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.009",
+    "district": "Narail",
+    "districtBn": "নড়াইল",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "narail-launch-ghat-killing-field": {
+      "summaryBn": "নড়াইল শহরে জজ আদালতের পূর্বপাশে চিত্রা নদীর লঞ্চঘাটের পন্টুন ছিল একাত্তরে নড়াইলের প্রধান বধ্যভূমি। মহকুমা শান্তি কমিটির চেয়ারম্যান মাওলানা সোলাইমান মোল্যার নির্দেশে ডাকবাংলোসহ বিভিন্ন ক্যাম্পে আটক শরণার্থী, মুক্তিযোদ্ধা, আওয়ামী লীগ সমর্থক ও হিন্দু সম্প্রদায়ের মানুষকে রাতে এখানে এনে জবাই ও গুলি করে হত্যার পর নদীতে ভাসিয়ে দেওয়া হতো। বন্দিতালিকায় তাদের নামের পাশে লাল কালিতে \"রিলিজ ফর ইভার\" লেখা থাকত। লঞ্চঘাটটি এখন আর নেই; পাশে নদীর পাড়ে একটি স্মৃতিস্তম্ভ নির্মিত হয়েছে।",
+      "summaryEn": "The launch-ghat pontoon on the Chitra River, just east of the Judge Court in Narail town, was the main killing site in Narail in 1971. On the orders of Maulana Solaiman Molla, chairman of the subdivisional Peace Committee, refugees, freedom fighters, Awami League supporters and Hindus held in camps such as the Dakbangla were brought here at night, slaughtered or shot, and thrown into the river. Prisoners marked for death had \"release for ever\" written beside their names in red ink. The ghat no longer exists; a memorial has been built nearby on the riverbank.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালজুড়ে)",
+        "displayEn": "1971 (throughout the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; জ্ঞানকোষ অনুযায়ী প্রায় ৩ হাজার, স্থানীয় সূত্রমতে সহস্রাধিক বলে জানা যায়",
+        "displayEn": "Countless; about 3,000 according to the Encyclopedia, over a thousand according to local accounts",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "about 3,000 (প্রায় ৩ হাজার)",
+            "note": "Entry by Shamimul Islam; only a few victims identified by name"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "over a thousand (সহস্রাধিক), \"according to several sources\"",
+            "note": "Local account (Sharif Humayun Kabir, Saifur Rahman), post 371286"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars",
+        "Peace Committee",
+        "Maulana Solaiman Molla (Narail subdivision Peace Committee chairman)"
+      ],
+      "namedMartyrs": [
+        "মকলেস ফকির",
+        "কাজী বেলায়েত হোসেন",
+        "শামছুসজালাল বাবুল",
+        "ইবরার শেখ",
+        "নায়েব আলী সরদার",
+        "সোবহান সরদার",
+        "লাল মিয়া শেখ",
+        "ছব্দুল শেখ"
+      ],
+      "memorialStatus": "The launch ghat no longer exists; a memorial pillar was later built beside the site on the Chitra riverbank.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "শামীমূল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500124,
+          "archiveUrl": "https://songramernotebook.com/archives/500124",
+          "evidenceSnippetBn": "নড়াইল লঞ্চঘাট বধ্যভূমি (নড়াইল সদর) নড়াইল জেলা সদরের জজ আদালতের লাগোয়া পূর্বপাশে চিত্রা নদীর তীরে অবস্থিত ছিল। মুক্তিযুদ্ধের সময় রাজাকাররা এ লঞ্চঘাটের পন্টুনের ওপর প্রায় ৩ হাজার লোককে জবাই ও গুলি করে হত্যার পর নদীতে ভাসিয়ে দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "শামীমূল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500124,
+          "archiveUrl": "https://songramernotebook.com/archives/500124",
+          "evidenceSnippetBn": "নড়াইল লঞ্চঘাট বধ্যভূমিতে অসংখ্য লোককে হত্যা করা হলেও তাদের মাত্র কয়েকজনের নাম পাওয়া গেছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371286,
+          "archiveUrl": "https://songramernotebook.com/archives/371286",
+          "evidenceSnippetBn": "মাওলানা সোলায়মান যাদের নামের পাশে লাল কালি দিয়ে “রিলিজ ফর এভার” লিখে দিতো তাঁদের স্কর্ট পার্টি ও জল্লাদরা গভীর রাতে নড়াইল শহরের লঞ্চঘাটের পাল্টুনের ওপর নিয়ে জবাই করে হত্যা করে চিত্রা নদীতে ভাসিয়ে দিতো। এভাবে চেনা অচেনা সহস্রাধিক মানুষকে জবাই করে হত্যা করে বলে একাধিক সূত্রে জানা যায়।"
+        }
+      ]
+    },
+    "narail-dakbangla-killing-field": {
+      "summaryBn": "নড়াইল শান্তি কমিটির চেয়ারম্যান মাওলানা সোলাইমান মোল্যার উদ্যোগে নড়াইল ডাকবাংলোয় (বর্তমান জেলা পরিষদ ডাকবাংলো) রাজাকার ও নির্যাতন ক্যাম্প স্থাপন করা হয়। শান্তি বাহিনী শত শত মানুষকে ধরে এনে এখানে আটকে রেখে নির্যাতন করত ও তাদের নাম তালিকাভুক্ত করত। যাদের নামের পাশে \"রিলিজ ফর এভার\" লেখা হতো, তাদের রাতে লঞ্চঘাটে নিয়ে জবাই করে চিত্রা নদীতে ভাসিয়ে দেওয়া হতো।",
+      "summaryEn": "At the initiative of Maulana Solaiman Molla, chairman of the Narail Peace Committee, a Razakar and torture camp was set up at the Narail Dakbangla (now the Zila Parishad Dakbangla). Peace Committee forces brought hundreds of people here, held and tortured them and recorded their names. Those marked \"release for ever\" were taken at night to the launch ghat, slaughtered and thrown into the Chitra River.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালজুড়ে)",
+        "displayEn": "1971 (throughout the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত মানুষকে এখানে আটক ও নির্যাতন করা হয়; হত্যা করা হতো লঞ্চঘাটে",
+        "displayEn": "Hundreds detained and tortured here; killings were carried out at the launch ghat",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars",
+        "Peace Committee",
+        "Maulana Solaiman Molla (Narail subdivision Peace Committee chairman)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "শামীমূল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500124,
+          "archiveUrl": "https://songramernotebook.com/archives/500124",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় তার উদ্যোগে নড়াইল ডাকবাংলো (বর্তমান নড়াইল জেলা পরিষদ ডাকবাংলো)-সহ বিভিন্ন স্থানে রাজাকার ও নির্যাতনক্যাম্প প্রতিষ্ঠিত হয়। এরপর নড়াইলের সবচেয়ে ঘৃণিত এই ব্যক্তির নির্দেশে নড়াইল, ফরিদপুর, গোপালগঞ্জসহ বিভিন্ন এলাকা থেকে আসা ভারতগামী শরণার্থী, নিরীহ বাঙালি, মুক্তিযোদ্ধা, আওয়ামী লীগ সমর্থক ও হিন্দু সম্প্রদায়ের লোকজনদের ধরে এনে এসব ক্যাম্পে নির্যাতন করা হতো।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "শামীমূল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500124,
+          "archiveUrl": "https://songramernotebook.com/archives/500124",
+          "evidenceSnippetBn": "এদের সবাইকে নড়াইল ডাকবাংলোয় ধরে এনে নির্যাতনের পর লঞ্চঘাটের পন্টুনের ওপর নিয়ে জবাই করে চিত্রা নদীতে ভাসিয়ে দেয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371286,
+          "archiveUrl": "https://songramernotebook.com/archives/371286",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধকালীন শত শত দেশপ্রেমিক মুক্তিকামী মানুষকে ধরে এনে নড়াইল ডাকবাংলোয় আটকে রেখে তাঁদের নাম তালিকাভূক্ত করত শান্তি বাহিনীর সদস্যরা।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371285,
+          "archiveUrl": "https://songramernotebook.com/archives/371285",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় নড়াইলের জামায়াত নেতা সদর উপজেলার তুলারামপুর গ্রামের মাওলানা সোলায়মানের নেতৃত্বে শান্তি বাহিনী গঠিত হয়। এ বাহিনী শত শত মানুষকে ধরে এনে নড়াইল ডাকবাংলোয় আটকে রাখতো।"
+        }
+      ]
+    },
+    "narail-water-development-board": {
+      "summaryBn": "মুক্তিযোদ্ধাদের আশ্রয় ও সহায়তা দেওয়ার অভিযোগে সদর উপজেলার তুলারামপুর গ্রামের তরফদার পরিবারসহ গ্রামবাসীদের ধরে আনা হয়; খবরটি হানাদারদের কাছে পৌঁছে দেয় শান্তি কমিটির চেয়ারম্যান মাওলানা সোলায়মান মোল্যা। বন্দিদের নির্যাতনের পর তাঁদের দিয়েই শহরের পানি উন্নয়ন বোর্ড (ওয়াপদা ডাকবাংলো) প্রাঙ্গণে কবর খোঁড়ানো হয় এবং হাত-পা বেঁধে গুলি করে জীবন্ত মাটিচাপা দেওয়া হয়। মুক্তিযুদ্ধ কোষ অনুযায়ী এখানে ২৮ জনকে নিয়ে যাওয়া হয়েছিল। তারিখ নিয়ে সূত্রভেদ আছে।",
+      "summaryEn": "Members of the Tarafdar family and other villagers of Tularampur, Sadar upazila, accused of sheltering and aiding freedom fighters, were seized after Peace Committee chairman Maulana Solaiman Molla informed the Pakistani forces. After torture, the captives were made to dig a pit on the Water Development Board (WAPDA Dakbangla) grounds in Narail town, then bound, shot and buried alive. Muktijuddho Kosh records 28 people taken there. Sources differ on the date.",
+      "date": {
+        "iso": "1971-07-17",
+        "displayBn": "১৭ জুলাই ১৯৭১ (মুক্তিযুদ্ধ কোষ; অন্য সূত্রে ২০ জুলাই ১৯৭১; ডা. এম.এ. হাসানের ভুক্তিতে বৈশাখের ১২–১৫ তারিখ)",
+        "displayEn": "17 July 1971 (Muktijuddho Kosh; another account gives 20 July 1971; Dr. M.A. Hasan's entry gives 12–15 Baishakh)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "২৮ জনকে ধরে নিয়ে গিয়ে গুলি ও জীবন্ত মাটিচাপা দেওয়া হয় বলে মুক্তিযুদ্ধ কোষে উল্লেখ; বিভিন্ন সূত্রে ৯ জনের নাম পাওয়া যায়",
+        "displayEn": "Muktijuddho Kosh says 28 people were taken there, shot and buried alive; 9 victims are named across sources",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "28 seized and taken to the site; 7 named as buried alive",
+            "note": "Entry by Amit Kumar Biswas (post 484975)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "8 named \"and others\" (প্রমুখ)",
+            "note": "Entry by Dr. M.A. Hasan (post 484258), titled WAPDA Dakbangla mass grave"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "8 named \"and many others\" (সহ অনেককে)",
+            "note": "Local account by Tarafdar Kamrul Islam, son of a victim (post 371285)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee",
+        "Razakars",
+        "Maulana Solaiman Molla (Narail Peace Committee chairman)"
+      ],
+      "namedMartyrs": [
+        "তরফদার আতিয়ার রহমান",
+        "তরফদার রফিকুল ইসলাম",
+        "তরফদার মাহতাব উদ্দীন",
+        "তরফদার আলতাফ হোসেন",
+        "তরফদার আব্দুস সালাম",
+        "কাইজার হোসেন মোল্লা",
+        "মোকাম মোল্লা",
+        "মকবুল হোসেন শিকদার",
+        "ফয়জুর রহমান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "অমিত কুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484975,
+          "archiveUrl": "https://songramernotebook.com/archives/484975",
+          "evidenceSnippetBn": "তারা তরফদার বাড়ি থেকে ও গ্রামের অন্যান্য বাড়ি থেকে মোট ২৮ জনকে চোখ বেঁধে টেনেহিঁচড়ে পানি উন্নয়ন বোর্ডের উত্তর-পশ্চিম কোণে নিয়ে যায়। সেখানে তাদের দিয়ে কবর খোঁড়ায় এবং এরপর তাদের হাত-পা বেঁধে কবরে নামিয়ে গুলি করে জীবিত অবস্থায় মাটিচাপা দেয় নরপশুরা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা.এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484258,
+          "archiveUrl": "https://songramernotebook.com/archives/484258",
+          "evidenceSnippetBn": "জানা যায়, ১৫ বৈশাখ বন্দিদের দিয়ে ডাকবাংলো প্রাঙ্গনেই একটি কবর খোড়ানো হয়। এরপর তাঁদের সেই কবরে জীবন্ত মাটিচাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা.এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484258,
+          "archiveUrl": "https://songramernotebook.com/archives/484258",
+          "evidenceSnippetBn": "নড়াইল ওয়াপদা ডাকবাংলো প্রাঙ্গণে রয়েছে গণকবর।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371285,
+          "archiveUrl": "https://songramernotebook.com/archives/371285",
+          "evidenceSnippetBn": "মাওলানা সোলায়মানের নির্দেশে তার দলের সদস্যরা তুলারামপুর গ্রামের ভিসি স্কুলের শিক্ষক আতিয়ার রহমান তরফদার, আ. সালাম তরফদার, রফিকুল ইসলাম তরফদার, মাহতাব তরফদার, মোকাম মোল্যা, কাইজার মোল্যা, মকবুল হোসেন সিকদার ও চাচড়া গ্রামের ফয়জুর রহমানসহ অনেককে ধরে এনে শহরের পানি উন্নয়ন বোর্ড এলাকায় রাখেন। ১৯৭১ সালের ২০ জুলাই আটককৃতদের দিয়ে কবর খুঁড়িয়ে সেখানেই তাঁদের হত্যা করে পুঁতে রাখে সোলায়মান ও তার সহযোগীরা।"
+        }
+      ]
+    },
+    "narail-itna-massacre": {
+      "summaryBn": "১৯৭১ সালের ২৩ মে মধুমতির ওপারে ভাটিয়াপাড়া ক্যাম্প থেকে পাকিস্তানি সেনারা লোহাগড়ার ইতনা গ্রামে ঢুকে বাড়িঘর জ্বালিয়ে দেয় এবং নির্বিচারে গুলি চালিয়ে নারী-শিশুসহ গ্রামবাসীদের হত্যা করে। আগের দিন চরভাটপাড়ায় এক গ্রামবাসী সেনাদের একটি রাইফেল কেড়ে নিয়ে ইতনায় আশ্রয় নেওয়ার প্রতিশোধ হিসেবে এ হামলা চালানো হয়। স্থানীয় সূত্রে ৩৯ জন, অন্য সূত্রে ৭৫ জন মতান্তরে ৫৮ জন নিহত ও দেড় শতাধিক আহত হন; প্রতিটি কবরে ৫–৭ জনকে মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "On 23 May 1971 Pakistani troops from the Bhatiapara camp across the Madhumati River entered Itna village in Lohagara, set houses on fire and shot villagers indiscriminately, including women and children. The attack was reprisal after a man who had seized a soldier's rifle at Charbhatpara the previous day took refuge in Itna. Local accounts put the dead at 39; other sources give 75 or 58 killed and over 150 wounded, with 5–7 bodies buried in each grave.",
+      "date": {
+        "iso": "1971-05-23",
+        "displayBn": "২৩ মে ১৯৭১",
+        "displayEn": "23 May 1971"
+      },
+      "casualties": {
+        "min": 39,
+        "max": 75,
+        "displayBn": "৩৯ জন (স্থানীয় সূত্র); অন্য সূত্রে ৭৫ জন মতান্তরে ৫৮ জন; আহত দেড় শতাধিক",
+        "displayEn": "39 (local account); other sources 75 or 58; over 150 wounded",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "39 killed (37 named)",
+            "note": "Local account of Sharif Humayun Kabir, Narail Sadar upazila chairman and freedom fighter"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "75 or 58 killed; over 150 wounded",
+            "note": "Via Liberation War Museum compilation, pp. 132-133"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "75 or 58 killed; over 150 wounded",
+            "note": "Via Liberation War Museum compilation, p. 398"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol1",
+            "estimate": "75 or 58 killed; over 150 wounded",
+            "note": "Via Liberation War Museum compilation, pp. 269-270"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "শেখ হাফিজুল হক হিরু মিয়া",
+        "সৈয়দ শওকত আলী",
+        "সৈয়দ কাওছার আলী",
+        "শেখ তবিবর রহমান তবি",
+        "সিকদার ওয়ালিয়ার রহমান",
+        "সিকদার হাবিবুর রহমান",
+        "মোল্যা মকলেসুর রহমান",
+        "মো. রাশেদ গাজি",
+        "মো. বাদল শেখ",
+        "বানছারাম মন্ডল",
+        "মো. হারেজ ফকির",
+        "মো. তরু মিনা",
+        "মো. হেমায়েত হোসেন",
+        "মো. রবি মোল্যা",
+        "আব্দুস সামাদ মোল্যা চুন্নু"
+      ],
+      "memorialStatus": "Martyrs' graves in the village; an eyewitness (Syed Lutfar Ali) said the government had not paved the graves.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371287,
+          "archiveUrl": "https://songramernotebook.com/archives/371287",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৩ মে নড়াইলের ইতিহাসে একটি ভয়াল দিন। এই দিনে হানাদার বাহিনী নড়াইলের লোহাগড়া উপজেলার ইতনা গ্রামে ঢুকে একের পর এক বাড়িঘর জ্বালিয়ে দেয়। নির্বিচারে গুলি করে হত্যা করে শিশুসহ ৩৯ জন নারী-পুরুষকে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371287,
+          "archiveUrl": "https://songramernotebook.com/archives/371287",
+          "evidenceSnippetBn": "ক্ষিপ্ত হয়ে পরদিন ২৩ মে পাক হানাদার বাহিনী ইতনা গ্রামে ঢুকে নিরীহ গ্রামবাসীকে উপর ঝাঁপিয়ে পড়ে নির্বিচারে গুলি চালিয়ে গ্রামের নিরীহ ৩৯ জন মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৩২-১৩৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371287,
+          "archiveUrl": "https://songramernotebook.com/archives/371287",
+          "evidenceSnippetBn": "অন্যসূত্রে বলা হয়েছে, ২৩ মে ভোরে ভাটিয়াপাড়া ক্যাম্প থেকে দুটি গানবোট ইতনা গ্রামে আসে। এই দিন গ্রামটির ৭৫ জন মতান্তরে ৫৮ জনকে গুলি করে হত্যা করে পাকহানাদাররা। আহত হন দেড় শতাধিক। এখানকার প্রত্যেক কবরে ৫-৭ জন মরে মাটি চাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371287,
+          "archiveUrl": "https://songramernotebook.com/archives/371287",
+          "evidenceSnippetBn": "অন্যসূত্রে বলা হয়েছে, ২৩ মে ভোরে ভাটিয়াপাড়া ক্যাম্প থেকে দুটি গানবোট ইতনা গ্রামে আসে। এই দিন গ্রামটির ৭৫ জন মতান্তরে ৫৮ জনকে গুলি করে হত্যা করে পাকহানাদাররা। আহত হন দেড় শতাধিক। এখানকার প্রত্যেক কবরে ৫-৭ জন মরে মাটি চাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol1",
+          "entryAuthorBn": null,
+          "page": "২৬৯-২৭০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371287,
+          "archiveUrl": "https://songramernotebook.com/archives/371287",
+          "evidenceSnippetBn": "অন্যসূত্রে বলা হয়েছে, ২৩ মে ভোরে ভাটিয়াপাড়া ক্যাম্প থেকে দুটি গানবোট ইতনা গ্রামে আসে। এই দিন গ্রামটির ৭৫ জন মতান্তরে ৫৮ জনকে গুলি করে হত্যা করে পাকহানাদাররা। আহত হন দেড় শতাধিক। এখানকার প্রত্যেক কবরে ৫-৭ জন মরে মাটি চাপা দেওয়া হয়।"
+        }
+      ]
+    }
+  }
+}

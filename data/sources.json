@@ -885,6 +885,24 @@
       "author": "Zobaida Nasreen",
       "authorBn": "জোবাইদা নাসরীন",
       "type": "regional-history"
+    },
+    "daily-purbodesh-1972-02-15": {
+      "title": "Daily Purbodesh (15 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (১৫ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-04-04": {
+      "title": "Dainik Bangla (4 April 1972)",
+      "titleBn": "দৈনিক বাংলা (৪ এপ্রিল ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1972-02-03": {
+      "title": "Daily Sangbad (3 February 1972)",
+      "titleBn": "দৈনিক সংবাদ (৩ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
     }
   }
 }

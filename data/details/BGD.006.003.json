@@ -1,0 +1,1573 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.006.003",
+    "district": "Naogaon",
+    "districtBn": "নওগাঁ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "naogaon-pakuria-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৮ আগস্ট ভোরে পাকিস্তানি সেনারা স্থানীয় রাজাকার ও দোসরদের সহায়তায় মান্দার পাকুড়িয়া গ্রাম ঘিরে ফেলে লুটপাট, অগ্নিসংযোগ ও নারীনির্যাতন চালায়। এরপর গ্রামবাসীদের স্থানীয় হাই স্কুলের মাঠে জড়ো করে মেশিনগান ও স্টেনগানে গুলি চালালে ১২৮ জন শহীদ হন; জ্ঞানকোষ অনুযায়ী মোট ১৪৫ জনের মধ্যে গুলিবিদ্ধ অবস্থায় ১৭ জন বেঁচে যান। শহীদদের এখানেই গণকবর দেওয়া হয় এবং ৩৫ জনের পরিচয় জানা গেছে।",
+      "summaryEn": "At dawn on 28 August 1971 Pakistani troops, aided by local Razakars and collaborators, surrounded Pakuria village in Manda, looting, burning homes and assaulting women. Villagers were then gathered on the local high school ground and fired on with machine guns and sten guns, killing 128; according to the Gyankosh, 17 of the 145 people lined up survived with bullet wounds. The dead were buried here in a mass grave, and 35 of them have been identified by name.",
+      "date": {
+        "iso": "1971-08-28",
+        "displayBn": "২৮ আগস্ট ১৯৭১",
+        "displayEn": "28 August 1971"
+      },
+      "casualties": {
+        "min": 128,
+        "max": 128,
+        "displayBn": "১২৮ জন গ্রামবাসী",
+        "displayEn": "128 villagers",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "128",
+            "note": "145 lined up and shot; 17 survived wounded; 35 identified"
+          },
+          {
+            "sourceId": "daily-bangla-1972-04-04",
+            "estimate": "128",
+            "note": "As compiled by the Liberation War Museum (with Biswas, Hasan and Muktijuddho Kosh Vol. 2)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "মো. ইমাজ উদ্দিন (গৌরাঙ্গপুর)",
+        "মো. শাহাব উদ্দিন (পাকুড়িয়া)",
+        "মো. সাখাওয়াত হোসেন (কিশোরপুর)",
+        "মো. আবুল কালাম আজাদ (আলাইপুর)",
+        "মো. কলিম উদ্দিন (পাকুড়িয়া)",
+        "মো. জয়নাল আবেদীন (কিশোরপুর)",
+        "সজিব উদ্দিন (গৌরাঙ্গপুর)",
+        "এছহাক আলী (পাকুড়িয়া)",
+        "আবদুল কুদ্দুস (কিশোরপুর)",
+        "মো. আ. কাদের (পাকুড়িয়া)",
+        "মো. তফিকুল ইসলাম (পাকুড়িয়া)",
+        "আহম্মদ আলী (কলিগ্রাম)",
+        "লাল মোহাম্মদ (কিশোরপুর)",
+        "আনিছুর রহমান (কিশোরপুর)",
+        "মো. আলী আশরাফ (গৌরাঙ্গপুর)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "আখতারুজ্জাহান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500568,
+          "archiveUrl": "https://songramernotebook.com/archives/500568",
+          "evidenceSnippetBn": "এরপর তারা ১৪৫ জন গ্রামবাসীকে স্থানীয় ইউনাইটেড হাইস্কুল মাঠে এনে লাইন করে দাঁড় করিয়ে মেশিনগান ও স্টেনগান দিয়ে গুলি করে। এতে ১২৮ জন সাধারণ মানুষ শহীদ হন। ভাগ্যক্রমে গুলিবিদ্ধ অবস্থায় ১৭ জন বেঁচে যান।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-04-04",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371265,
+          "archiveUrl": "https://songramernotebook.com/archives/371265",
+          "evidenceSnippetBn": "মান্দা থানার পাকুরিয়া গ্রামে ১৯৭১ সালের ২৮ অগাস্ট সংঘটিত হয় এক বর্বর গণহত্যা।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৭-৬৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371265,
+          "archiveUrl": "https://songramernotebook.com/archives/371265",
+          "evidenceSnippetBn": "ঐ দিন ১২৮ জন নিরীহ গ্রামবাসীকে স্কুল মাঠে বসিয়ে মেশিনগানের গুলিতে ঝাঁঝরা করে দেওয়া হয়। এই হত্যাকাণ্ডে পাকুরিয়া হাই স্কুল মাঠ পরিণত হয় এক বৃহৎ বধ্যভূমিতে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৭-৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371265,
+          "archiveUrl": "https://songramernotebook.com/archives/371265",
+          "evidenceSnippetBn": "গ্রামের লোকজনকে জোর করে স্থানীয় হাই স্কুলে মাঠে জড়ো করে তারা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৫২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371265,
+          "archiveUrl": "https://songramernotebook.com/archives/371265",
+          "evidenceSnippetBn": "ঐ দিন ভোরের দিকে পাকসেনা ও তাঁদের এ দেশীয় দোসররা পাকুরিয়া গ্রামে প্রবেশ করে শান্তি কমিটি গঠনের ঘোষণা দেয়।"
+        }
+      ]
+    },
+    "naogaon-taj-cinema-hall": {
+      "summaryBn": "নওগাঁ শহরের যমুনা নদীর পুরনো সেতুর পাশে বিধ্বস্ত তাজ সিনেমা হলের দক্ষিণে স্বাধীনতার পর অসংখ্য বাঙালির বিকৃত মৃতদেহ স্তূপ হয়ে পড়ে থাকতে দেখা যায়। ১৯৭২ সালে দৈনিক পূর্বদেশের প্রতিনিধির বর্ণনায় কাছের একটি পুরনো পাকা কূপ লাশে ভরা ছিল, আর পাশের দুটি টিনের ঘরে ঝুলন্ত দড়ি, ছড়ানো পোশাক ও মেঝেতে জমাট রক্ত ছিল হত্যাযজ্ঞের প্রমাণ।",
+      "summaryEn": "After liberation, mutilated bodies of countless Bengalis were found heaped south of the wrecked Taj Cinema Hall beside the old bridge over the Jamuna river in Naogaon town. A 1972 Purbodesh correspondent, quoted in Muktijuddho Kosh, described a nearby old masonry well filled with decomposed bodies and two tin sheds with hanging ropes, scattered clothing and caked blood on the floor.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর ১৯৭২-এ প্রত্যক্ষ বিবরণ)",
+        "displayEn": "1971 (described by an eyewitness reporter in 1972)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য বাঙালি (শত শত মানুষের পোশাক পাওয়া যায়)",
+        "displayEn": "Countless Bengalis (clothing of hundreds found)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "countless",
+            "note": "Quoting a 1972 Purbodesh report"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484785,
+          "archiveUrl": "https://songramernotebook.com/archives/484785",
+          "evidenceSnippetBn": "যে কেউ নওগাঁ শহরে ঢুকলেই দেখতে পাবেন, শহরের মধ্যবর্তী যমুনা নদীর ওপর নির্মিত পুরনো অথচ অতি সুন্দর সেতুটির পাশেই বিধ্বস্ত তাজ সিনেমা হলটি। এর দক্ষিণে দেখা যাবে অসংখ্য বাঙালির বিকৃত মৃতদেহ স্তূপাকৃতি অবস্থায় পড়ে আছে। গণহত্যার এত বড় নিদর্শন দক্ষিণ ভিয়েতনামের মাইলাই গ্রামেও ঘটেনি।\nএরই আর মাত্র সামান্য দূরে একটি পুরনো পাকা কূপ। কূপটির তিন হাত নিচ থেকে শেষ পর্যন্ত কেবল গলিত ও বিকৃত লাশ আর লাশই দেখা যাচ্ছে।"
+        }
+      ]
+    },
+    "naogaon-balihar-killing-field": {
+      "summaryBn": "নওগাঁর বিভিন্ন স্থানের বধ্যভূমির মধ্যে বলিহার ইউনিয়নের বধ্যভূমিকে সুকুমার বিশ্বাস ও ডা. এম এ হাসানের গ্রন্থে উল্লেখযোগ্য হিসেবে চিহ্নিত করা হয়েছে। সূত্রে এখানে নিহতদের সংখ্যা, তারিখ বা ঘটনার বিস্তারিত বিবরণ নেই।",
+      "summaryEn": "Works by Sukumar Biswas and Dr. M. A. Hasan single out the killing field of Balihar Union as a notable one among Naogaon's many killing fields. The sources give no death toll, date or further details of the killings here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সূত্রে সংখ্যা উল্লেখ নেই",
+        "displayEn": "Not stated in source",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371291,
+          "archiveUrl": "https://songramernotebook.com/archives/371291",
+          "evidenceSnippetBn": "নওগাঁর বিভিন্ন স্থানে রয়েছে বধ্যভূমি। এর মধ্যে বলিহার ইউনিয়নের বধ্যভূমি উল্লেখ্যযোগ্য।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371291,
+          "archiveUrl": "https://songramernotebook.com/archives/371291",
+          "evidenceSnippetBn": "নওগাঁর বিভিন্ন স্থানে রয়েছে বধ্যভূমি। এর মধ্যে বলিহার ইউনিয়নের বধ্যভূমি উল্লেখ্যযোগ্য।"
+        }
+      ]
+    },
+    "naogaon-dogachi-killing-field": {
+      "summaryBn": "নওগাঁর দোগাছি গ্রামের দক্ষিণ পাড়া ছিল পাকিস্তানি সেনাদের একটি বধ্যভূমি। পিরোজপুর, খিদিরপুর, চণ্ডিপুর, রানীনগর থানার ত্রিমোহনী এবং নওগাঁ থানার বলিরঘাট, শিমুলদিয়া, ইলিশবাড়ি ও সুলতানপুরসহ বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হতো। মুক্তিযুদ্ধ জাদুঘর সংকলিত তথ্যে এখানে ৬৭ জন নিহত হওয়ার কথা বলা হয়েছে।",
+      "summaryEn": "The southern neighbourhood (Dakshinpara) of Dogachi village in Naogaon was a Pakistan Army killing field. Bengalis seized from places such as Pirojpur, Khidirpur, Chandipur, Trimohoni in Raninagar thana, and Balirghat, Shimuldia, Ilishbari and Sultanpur in Naogaon thana were brought here and killed. The Liberation War Museum compilation puts the toll at 67.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 67,
+        "max": null,
+        "displayBn": "৬৭ জন (মুক্তিযুদ্ধ কোষে 'অসংখ্য')",
+        "displayEn": "67 (Muktijuddho Kosh: 'countless')",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "67",
+            "note": "As compiled by the Liberation War Museum"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "67",
+            "note": "As compiled by the Liberation War Museum"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "countless",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484854,
+          "archiveUrl": "https://songramernotebook.com/archives/484854",
+          "evidenceSnippetBn": "নওগাঁ দোগাছি গ্রামের দক্ষিণ পাড়ায় ছিল বধ্যভূমি। পিরোজপুর, খিদিরপুর, চণ্ডিপুর, রানীনগর থানার ত্রিমোহনী, নওগাঁ থানার বরিরঘাট, শিমুলিয়া, ইলিশবাড়ি এবং সুলতানপুর থেকে পাকসেনারা অসংখ্য বাঙালিকে ধরে এনে দোগাছি দক্ষিণ পাড়ায় নৃশংসভাবে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371282,
+          "archiveUrl": "https://songramernotebook.com/archives/371282",
+          "evidenceSnippetBn": "পিরোজপুর, খিদিরপুর, চন্ডিপুর, রানীনগর থানার ত্রিমোহনী, নওগাঁ থানার বলিরঘাট, শিমুলদিয়া, ইলিশবাড়ি এবং সুলতানপুর থেকে পাক সেনারা অসংখ্য বাঙালিকে ধরে এনে দোগাছি গ্রামের দক্ষিন পাড়ায় নৃশংসভাবে হত্যা করে। এখানে ৬৭ জন নিহত হন।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371282,
+          "archiveUrl": "https://songramernotebook.com/archives/371282",
+          "evidenceSnippetBn": "পিরোজপুর, খিদিরপুর, চন্ডিপুর, রানীনগর থানার ত্রিমোহনী, নওগাঁ থানার বলিরঘাট, শিমুলদিয়া, ইলিশবাড়ি এবং সুলতানপুর থেকে পাক সেনারা অসংখ্য বাঙালিকে ধরে এনে দোগাছি গ্রামের দক্ষিন পাড়ায় নৃশংসভাবে হত্যা করে। এখানে ৬৭ জন নিহত হন।"
+        }
+      ]
+    },
+    "naogaon-ataikula-mass-grave": {
+      "summaryBn": "রাণীনগরের হিন্দু-অধ্যুষিত আতাইকুলা গ্রামে ১৯৭১ সালের ২৫ এপ্রিল পাকিস্তানি সেনারা রাজাকার ও বিহারি দোসরদের সহায়তায় পালপাড়া ঘিরে লুটপাট, অগ্নিসংযোগ ও নারীনির্যাতন চালায় এবং যোগেন্দ্রনাথ পালের বাড়ির আঙিনায় আটক পুরুষদের সারিবদ্ধ করে ব্রাশফায়ার করে; সেদিন ৫২ জন নিহত হন। পরদিন ভবেশ্বর পালের নেতৃত্বে বেঁচে যাওয়া গ্রামবাসীরা ওই বাড়ির পশ্চিমে একটি গর্তে ৫২ জনকে গণকবর দেন। জুন মাসে এবং ২৬ জুলাই রাতে আরও দুই দফা হামলায় আশপাশের গ্রামসহ বহু মানুষ নিহত হন; ২৬ জুলাই রাতে গ্রাম পাহারারত ২৭ জন প্রাণ হারান।",
+      "summaryEn": "On 25 April 1971 Pakistani troops, aided by Razakars and Bihari collaborators, surrounded the Hindu Palpara of Ataikula village in Raninagar, looting, burning homes and assaulting women, then lined up the men they had seized in the courtyard of Jogendranath Pal's house and raked them with gunfire; 52 people were killed that day. The next day survivors led by Bhabeshwar Pal buried the 52 in a pit west of that house. Two further raids, in June and on the night of 26 July, killed many more from Ataikula and nearby villages, including 27 men guarding the village on 26 July.",
+      "date": {
+        "iso": "1971-04-25",
+        "displayBn": "২৫ এপ্রিল ১৯৭১ (এছাড়া জুন ও ২৬ জুলাই ১৯৭১)",
+        "displayEn": "25 April 1971 (further raids in June and on 26 July 1971)"
+      },
+      "casualties": {
+        "min": 52,
+        "max": null,
+        "displayBn": "২৫ এপ্রিল ৫২ জন; তিন দফায় শতাধিক",
+        "displayEn": "52 on 25 April; over 100 across three raids",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "52 on 25 April; 100+ in total",
+            "note": "Three raids (April, June, 26 July); 27 killed on 26 July"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "52",
+            "note": "80 men shot in two rounds, 28 survived"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "52",
+            "note": "80 shot, 28 survived (Liberation War Museum compilation)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "যোগেন্দ্র পাল",
+        "সতীশ চন্দ্র পাল",
+        "সুরেশ্বর পাল",
+        "লস্কর পাল",
+        "বলরাম পাল",
+        "শ্রীদাম পাল",
+        "গোবিন্দ চরণ পাল",
+        "সুশান্ত কুমার পাল",
+        "প্রশান্ত কুমার পাল",
+        "বিদুৎ কুমার পাল",
+        "সুধীর চন্দ্র পাল",
+        "বীরেন্দ্র নাথ পাল",
+        "উত্তম কুমার পাল (বেতারশিল্পী)",
+        "শঙ্কর পাল",
+        "প্রফুল কুমার পাল"
+      ],
+      "memorialStatus": "Mass grave preserved; foundation stone of the martyrs' memorial laid on 1 October 1997 and the memorial inaugurated on 26 March 2009 (per Gyankosh Vol. 1).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "চিত্তরঞ্জন মিশ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496825,
+          "archiveUrl": "https://songramernotebook.com/archives/496825",
+          "evidenceSnippetBn": "২৬শে এপ্রিল ভবেশ্বর পালের নেতৃত্বে গােলক প্রামাণিক এবং আরাে কয়েকজনের সহযােগিতায় আতাইকুলা গ্রামের যােগেন পালের বাড়ির পশ্চিমদিকে একটি বড় গর্ত খুঁড়ে ২৫শে এপ্রিল নিহত হওয়া ৫২ জনকে গণকবর দেয়া হয়। এ গণকবর সংরক্ষিত রয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ফরিদুল আলম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484173,
+          "archiveUrl": "https://songramernotebook.com/archives/484173",
+          "evidenceSnippetBn": "দুপুরের দিকে পাকসেনারা দু দফায় ৮০ জন ব্যক্তির ওপর ব্রাশফায়ার করে। গুলির আঘাতে লুটিয়ে পড়া দেহের রক্তে ভেসে যায় যোগেন্দ্রনাথ পালের বিশাল প্রাঙ্গণ। এত কিছুর পরও ভাগ্যক্রমে বেঁচে যান ৮০ জনের মধ্যে ২৮ জন।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371283,
+          "archiveUrl": "https://songramernotebook.com/archives/371283",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৫ এপ্রিল রোববার পাক হানাদার বাহিনী নওগাঁর রানীনগর উপজেলার আতাইকুলা গ্রামে এসে গ্রামটিকে ঘিরে ফেলে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol1",
+          "entryAuthorBn": null,
+          "page": "৮৭-৮৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371283,
+          "archiveUrl": "https://songramernotebook.com/archives/371283",
+          "evidenceSnippetBn": "ঐ ঘটনার পর ২৬ এপ্রিল ভবেশ্বর পাল ও আরো কয়েকজন মিলে যোগেন্দ্র পালের বাড়ির পশ্চিমদিকে একটি গর্ত খুঁড়ে ঐ ৫২ জন শহীদকে গণকবর দেন।"
+        }
+      ]
+    },
+    "naogaon-paharpur-killing-field": {
+      "summaryBn": "বদলগাছী উপজেলায় সন্ধান পাওয়া সাতটি গণকবরের একটি পাহাড়পুর বৌদ্ধবিহার গণকবর। এখানে আত্রাই ও রানীনগর উপজেলার ৫ জন শহীদ মুক্তিযোদ্ধাকে সমাহিত করা হয়েছে। এটি ডাঙ্গিসাড়া ও খামার আক্কেলপুরের গণকবরের সঙ্গে মিলে 'বদলগাছী গণকবর' নামে পরিচিত।",
+      "summaryEn": "The Paharpur Buddhist Vihara mass grave is one of seven mass graves found in Badalgachhi upazila. Five martyred freedom fighters from Atrai and Raninagar upazilas are buried here. Together with the graves at Dangisara and Khamar Akkelpur it is known as the Badalgachhi mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 5,
+        "displayBn": "৫ জন শহীদ মুক্তিযোদ্ধা",
+        "displayEn": "5 martyred freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "5",
+            "note": "Freedom fighters from Atrai and Raninagar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. আবু সাইদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501125,
+          "archiveUrl": "https://songramernotebook.com/archives/501125",
+          "evidenceSnippetBn": "পাহাড়পুর বৌদ্ধবিহার গণকবরে আত্রাই ও রানীনগর উপজেলার ৫ জন মুক্তিযোদ্ধার কবর রয়েছে।"
+        }
+      ]
+    },
+    "naogaon-shisha-mass-grave": {
+      "summaryBn": "পোরশা ও পত্নীতলা উপজেলার সীমানায় মার্টিনন্দর ব্রিজের পশ্চিম পাশে শিশা গণকবর অবস্থিত। ১৯৭১ সালের এপ্রিলে পাকিস্তানি সেনারা শিশাহাট এলাকার গণপতিপুর, খরপা ও শরিয়ালা গ্রামের ৫ জন নিরীহ মানুষকে হত্যা করে এখানে গণকবর দেয়। জেলা মুক্তিযোদ্ধা কমান্ডারের এক তালিকায় পোরশার গণপতিপুর মাটিন্দর গ্রামে ৭ জনকে হত্যা করে পুঁতে রাখার কথা বলা হয়েছে, যা সম্ভবত একই স্থান।",
+      "summaryEn": "The Shisha mass grave lies west of Martinandar bridge on the boundary of Porsha and Patnitala upazilas. In April 1971 Pakistani troops killed five unarmed men from Ganapatipur, Kharpa and Shariala villages of the Shishahat area and buried them here. A list by the district freedom fighters' commander mentions 7 people killed and buried at Ganapatipur Matindar village in Porsha, probably the same site.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১",
+        "displayEn": "April 1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 7,
+        "displayBn": "৫ জন (অন্য বিবরণে ৭ জন)",
+        "displayEn": "5 (another account: 7)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "5",
+            "note": "All five named"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited); 'Ganapatipur Matindar village'"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ইমামুদ্দিন (গণপতিপুর, শিশাহাট, পোরশা)",
+        "গস মোহাম্মদ (খরপা, শিশাহাট)",
+        "ছহির মণ্ডল (খরপা, শিশাহাট)",
+        "বছির আমিন (খরপা, শিশাহাট)",
+        "আকরাম দফাদার (শরিয়ালা, শিশাহাট)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "এম রইচ উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503578,
+          "archiveUrl": "https://songramernotebook.com/archives/503578",
+          "evidenceSnippetBn": "শিশা গণকবর (পোরশা, নওগাঁ) পোরশা ও পত্নীতলা উপজেলার শেষ সীমানার মধ্যবর্তী মার্টিনন্দর ব্রিজের পশ্চিম পাশে অবস্থিত। এপ্রিল মাসে পাকসেনারা ৫ জন নিরীহ মানুষকে হত্যা করে এখানে গণকবর দেয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "পোরশা উপজেলার গণপতিপুর মাটিন্দর গ্রামে ৭জনকে হত্যা করে লাশ মাটিতে পুঁতে রাখে হানাদার বাহিনী।"
+        }
+      ]
+    },
+    "naogaon-dangisara-mass-grave": {
+      "summaryBn": "বদলগাছী উপজেলা সদর সংলগ্ন ডাঙ্গিসাড়া গ্রামের গণকবরে মান্দা উপজেলার শহীদ মুক্তিযোদ্ধাদের সমাহিত করা হয়েছে; জ্ঞানকোষে দুর্গাপুর, গোবিন্দপুর ও দক্ষিণ শ্রীরামপুরের ৬ জনের নাম পাওয়া যায়। এটি পাহাড়পুর ও খামার আক্কেলপুরের গণকবরের সঙ্গে 'বদলগাছী গণকবর' নামে পরিচিত।",
+      "summaryEn": "The mass grave at Dangisara village, adjoining the Badalgachhi upazila headquarters, holds martyred freedom fighters from Manda upazila; the Gyankosh names six of them, from Durgapur, Gobindapur and Dakshin Srirampur villages. Together with the Paharpur and Khamar Akkelpur graves it is known as the Badalgachhi mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": null,
+        "displayBn": "সংখ্যা সূত্রে অস্পষ্ট; ৬ জনের নাম উল্লিখিত",
+        "displayEn": "Number unclear in source; 6 named",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "6 named",
+            "note": "Text omits the total ('… জন শহীদ মুক্তিযোদ্ধা')"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "কাদের বক্স (দুর্গাপুর)",
+        "শাকায়েত মণ্ডল (দুর্গাপুর)",
+        "ইয়াজ উদ্দীন আকন্দ (দুর্গাপুর)",
+        "মোহাম্মদ আলী (গোবিন্দপুর)",
+        "লুৎফর রহমান (দুর্গাপুর)",
+        "বিরাজ উদ্দীন (দক্ষিণ শ্রীরামপুর)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. আবু সাইদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501125,
+          "archiveUrl": "https://songramernotebook.com/archives/501125",
+          "evidenceSnippetBn": "উপজেলা সদর সংলগ্ন ডাঙ্গিসাড়া গ্রাম গণকবরে মান্দা উপজেলার জন শহীদ মুক্তিযোদ্ধার কবর রয়েছে। এখানে যাঁদের কবর দেয়া হয়েছে, তাঁরা হলেন- কাদের বক্স (পিতা করিম বক্স, দুর্গাপুর), শাকায়েত মণ্ডল (পিতা কওছর আলী মণ্ডল, দুর্গাপুর), ইয়াজ উদ্দীন আকন্দ (পিতা মকা আকন্দ, দুর্গাপুর); মোহাম্মদ আলী (পিতা শশি মণ্ডল, গোবিন্দপুর), লুৎফর রহমান (পিতা লইম উদ্দীন, দুর্গাপুর) এবং বিরাজ উদ্দীন (পিতা মাদার উদ্দীন, দক্ষিণ শ্রীরামপুর)।"
+        }
+      ]
+    },
+    "naogaon-khamar-akkelpur-mass-grave": {
+      "summaryBn": "বদলগাছী উপজেলার খামার আক্কেলপুর গ্রামের গণকবরে রানীনগর উপজেলার ৭ জন শহীদ মুক্তিযোদ্ধাকে সমাহিত করা হয়েছে। এটি বদলগাছীর তিনটি মুক্তিযোদ্ধা-গণকবরের একটি, যেগুলো একত্রে 'বদলগাছী গণকবর' নামে পরিচিত।",
+      "summaryEn": "The mass grave at Khamar Akkelpur village in Badalgachhi upazila holds seven martyred freedom fighters, all from Raninagar upazila. It is one of three freedom-fighter graves in Badalgachhi known collectively as the Badalgachhi mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন শহীদ মুক্তিযোদ্ধা",
+        "displayEn": "7 martyred freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "7",
+            "note": "All from Raninagar upazila"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. আবু সাইদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501125,
+          "archiveUrl": "https://songramernotebook.com/archives/501125",
+          "evidenceSnippetBn": "খামার আক্কেলপুর গ্রামে অবস্থিত গণকবরে যে ৭ জন শহীদ মুক্তিযোদ্ধার কবর রয়েছে, তাঁরা সবাই রানীনগর উপজেলার।"
+        }
+      ]
+    },
+    "naogaon-labanya-prova-girls-school-well-mass-grave": {
+      "summaryBn": "বদলগাছী উপজেলা সদরে লাবণ্য প্রভা বালিকা উচ্চ বিদ্যালয়ের ভেতরের একটি কূপ সাধারণ মানুষের গণকবর হিসেবে জ্ঞানকোষে চিহ্নিত। নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডারের এক তালিকায় বদলগাছীর সরকারি গার্লস হাই স্কুলে হানাদারদের হাতে ৪০০ জন নিহত হওয়ার কথা বলা হয়েছে, যা সম্ভবত একই স্থান।",
+      "summaryEn": "A well inside Labanya Prova Girls' High School at the Badalgachhi upazila headquarters is listed in the Gyankosh as a mass grave of civilians. A list by the Naogaon district freedom fighters' commander says Pakistani forces killed 400 people at the government girls' high school in Badalgachhi, probably the same site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": 400,
+        "displayBn": "জেলা কমান্ডারের ভাষ্যে ৪০০ জন",
+        "displayEn": "400 according to the district commander",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "400",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited); 'government girls' high school'"
+          },
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "not stated",
+            "note": "Listed as a civilian mass grave (a well)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. আবু সাইদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501125,
+          "archiveUrl": "https://songramernotebook.com/archives/501125",
+          "evidenceSnippetBn": "অন্য ৪টি গণকবর হলো— সেনপাড়া, গয়েশপুর, কোলা গ্রাম ও উপজেলা সদরে লাবণ্য প্রভা বালিকা উচ্চ বিদ্যালয়ের ভেতরের একটি কূপ।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "বদলগাছী উপজেলার সরকারী গার্লস হাই স্কুলে হানাদাররা ৪০০ জনকে হত্যা করে।"
+        }
+      ]
+    },
+    "naogaon-senpara-mass-grave": {
+      "summaryBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ অনুযায়ী বদলগাছী উপজেলায় সন্ধান পাওয়া সাতটি গণকবরের মধ্যে সেনপাড়া গণকবর সাধারণ মানুষের চারটি গণকবরের একটি। সূত্রে এখানে নিহতদের সংখ্যা, তারিখ বা পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to the Encyclopedia of the Bangladesh Liberation War, the Senpara mass grave is one of four civilian mass graves among the seven found in Badalgachhi upazila. The source gives no death toll, date or names for this grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সূত্রে সংখ্যা উল্লেখ নেই",
+        "displayEn": "Not stated in source",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. আবু সাইদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501125,
+          "archiveUrl": "https://songramernotebook.com/archives/501125",
+          "evidenceSnippetBn": "অন্য ৪টি গণকবর হলো— সেনপাড়া, গয়েশপুর, কোলা গ্রাম ও উপজেলা সদরে লাবণ্য প্রভা বালিকা উচ্চ বিদ্যালয়ের ভেতরের একটি কূপ।"
+        }
+      ]
+    },
+    "naogaon-goyeshpur-mass-grave": {
+      "summaryBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ অনুযায়ী বদলগাছী উপজেলায় সন্ধান পাওয়া সাতটি গণকবরের মধ্যে গয়েশপুর গণকবর সাধারণ মানুষের চারটি গণকবরের একটি। সূত্রে এখানে নিহতদের সংখ্যা, তারিখ বা পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to the Encyclopedia of the Bangladesh Liberation War, the Goyeshpur mass grave is one of four civilian mass graves among the seven found in Badalgachhi upazila. The source gives no death toll, date or names for this grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সূত্রে সংখ্যা উল্লেখ নেই",
+        "displayEn": "Not stated in source",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. আবু সাইদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501125,
+          "archiveUrl": "https://songramernotebook.com/archives/501125",
+          "evidenceSnippetBn": "অন্য ৪টি গণকবর হলো— সেনপাড়া, গয়েশপুর, কোলা গ্রাম ও উপজেলা সদরে লাবণ্য প্রভা বালিকা উচ্চ বিদ্যালয়ের ভেতরের একটি কূপ।"
+        }
+      ]
+    },
+    "naogaon-kola-mass-grave": {
+      "summaryBn": "বাংলাদেশ মুক্তিযুদ্ধ জ্ঞানকোষ অনুযায়ী বদলগাছী উপজেলায় সন্ধান পাওয়া সাতটি গণকবরের মধ্যে কোলা গ্রাম গণকবর সাধারণ মানুষের চারটি গণকবরের একটি। সূত্রে এখানে নিহতদের সংখ্যা, তারিখ বা পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to the Encyclopedia of the Bangladesh Liberation War, the Kola Village mass grave is one of four civilian mass graves among the seven found in Badalgachhi upazila. The source gives no death toll, date or names for this grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সূত্রে সংখ্যা উল্লেখ নেই",
+        "displayEn": "Not stated in source",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. আবু সাইদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501125,
+          "archiveUrl": "https://songramernotebook.com/archives/501125",
+          "evidenceSnippetBn": "অন্য ৪টি গণকবর হলো— সেনপাড়া, গয়েশপুর, কোলা গ্রাম ও উপজেলা সদরে লাবণ্য প্রভা বালিকা উচ্চ বিদ্যালয়ের ভেতরের একটি কূপ।"
+        }
+      ]
+    },
+    "naogaon-parboalia-parnaogaon-purbapara-killing-field": {
+      "summaryBn": "নওগাঁ সদরের পারবোয়ালিয়া ও পারনওগাঁ পূর্বপাড়ায় মুক্তিযুদ্ধকালে বহু মানুষকে হত্যা করা হয়। ৩০ এপ্রিল তিন অবাঙালি বোয়ালিয়ার মির্জা দীন মোহাম্মাদকে ধরে এনে পারনওগাঁ মধ্যপাড়ায় জবাই করে। ৭ নভেম্বর পাকিস্তানি সেনা, অবাঙালি রাজাকার ও মিলিশিয়ারা নওগাঁ ও সান্তাহার থেকে জয়বাংলা হাট ও পারবোয়ালিয়ায় হামলা চালিয়ে বহু গ্রামবাসীকে হত্যা করে; মুক্তিযোদ্ধাদের প্রতিরোধে পিছু হটার সময় ধরে নেওয়া লোকদের বোয়ালিয়ার জয়বাংলা মাঠে হত্যা করে লাশ পারনওগাঁ পূর্বপাড়ার বধ্যভূমিতে ফেলা হয়।",
+      "summaryEn": "Many people were killed at Parboalia and Par Naogaon Purbapara in Naogaon Sadar during the war. On 30 April three non-Bengalis seized Mirza Din Mohammad of Boalia and slaughtered him at Par Naogaon Madhyapara. On 7 November Pakistani troops with non-Bengali Razakars and militia attacked Joy Bangla Hat and Parboalia from Naogaon and Santahar, killing many villagers; while retreating under resistance from freedom fighters they killed people they had seized at Boalia's Joy Bangla field and dumped bodies at the Par Naogaon Purbapara killing field.",
+      "date": {
+        "iso": "1971-11-07",
+        "displayBn": "৩০ এপ্রিল ও ৭ নভেম্বর ১৯৭১",
+        "displayEn": "30 April and 7 November 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ; অন্তত ২০ জনের নাম উল্লিখিত",
+        "displayEn": "Many; at least 20 named",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "many",
+            "note": "Named victims of 30 April and 7 November"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "EPCAF / Militia",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "মির্জা দীন মোহাম্মাদ (বোয়ালিয়া)",
+        "জগদেব প্রসাদ",
+        "ঝাড়ু মণ্ডল",
+        "দিলবর রহমান দিলু",
+        "মেহের শাহ",
+        "আজিবর রহমান",
+        "আজবুল সরদার",
+        "সামসুল হাটু",
+        "কাদির সরদার",
+        "আসাদুল",
+        "সজীব সাহা",
+        "করিম উদ্দিন",
+        "দিবর সরদার",
+        "ইশরদ মণ্ডল",
+        "মেহের আলী সাহা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "আইয়ুব হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500647,
+          "archiveUrl": "https://songramernotebook.com/archives/500647",
+          "evidenceSnippetBn": "হানাদার বাহিনী পিছু হটাকালে কিছুসংখ্যক সাধারণ মানুষকে ধরে নিয়ে যায়। ধৃতদের বোয়ালিয়ার জয়বাংলা মাঠে নিয়ে হত্যা করে। বোয়ালিয়া গ্রামের রিয়াজ উদ্দিন মোল্লা ও নীলচাঁদ প্রামাণিকের স্ত্রী ময়না বিবিকে তারা নির্মমভাবে হত্যা করে। পারনওগাঁ পূর্বপাড়ার মকবুল হোসেন, ওসমান আলী সরদার, আশরাফ আলী, আলাউদ্দিন মণ্ডল ও মজিবর রহমান মণ্ডলকে তারা হত্যা করে। হত্যার পর তাদের লাশ হানাদার বাহিনী পারনওগাঁ পূর্বপাড়ার বধ্যভূমিতে ফেলে দেয়।"
+        }
+      ]
+    },
+    "naogaon-dibar-dighi-mass-grave": {
+      "summaryBn": "১৯৭১ সালের অক্টোবরের প্রথম সপ্তাহে মুক্তিযোদ্ধারা সাপাহার থানা সদরের পাকিস্তানি ক্যাম্পে আক্রমণ চালালে পাল্টা হামলায় কয়েকজন মুক্তিযোদ্ধা ধরা পড়েন এবং মধইল ক্যাম্পে নির্যাতনে তাঁদের মৃত্যু হয়। পরে দিবর দিঘির পশ্চিম পাশের মাঠে ৬ জন মুক্তিযোদ্ধার লাশ পাওয়া যায়, যাঁদের একজন আদিবাসী; স্থানীয় কাবলী গ্রামবাসীদের সহায়তায় একটি খেজুর গাছের নিচে তাঁদের গণকবর দেন। জ্ঞানকোষে উপজেলার শিহাড়া বাজার, মধইল ঈদগাহ, আমন্ত (পরানপুর) ও গগনপুরের আরও কয়েকটি কবর ও গণকবরের কথাও উল্লেখ আছে।",
+      "summaryEn": "In the first week of October 1971 freedom fighters attacked the Pakistani camp at Sapahar thana headquarters; in the counter-attack several were captured and died under torture at the Madhail camp. The bodies of six freedom fighters, one of them Adivasi, were later found in the field west of Dibar Dighi, and a local man named Kabli buried them with villagers' help beneath a date palm. The Gyankosh also notes other graves in the upazila at Shihara bazar, Madhail Eidgah, Amanta (Paranpur) and Gaganpur.",
+      "date": {
+        "iso": "1971-10",
+        "displayBn": "অক্টোবর ১৯৭১ (প্রথম সপ্তাহ)",
+        "displayEn": "October 1971 (first week)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন শহীদ মুক্তিযোদ্ধা",
+        "displayEn": "6 martyred freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "6",
+            "note": "One of the six was Adivasi"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Grave site marked by local people; no permanent memorial built yet, annual commemorations held (per Gyankosh Vol. 4).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "বুলবুল চৌধুরী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499829,
+          "archiveUrl": "https://songramernotebook.com/archives/499829",
+          "evidenceSnippetBn": "এ-যুদ্ধের পর সাপাহার থেকে দুই কিলোমিটার পূর্বদিকে অবস্থিত দিবর দিঘির পশ্চিম পাশের মাঠে ৬ জন মুক্তিযোদ্ধার মৃতদেহ পাওয়া যায়। দিবর গ্রামের স্বাধীনতার পক্ষের জনৈক কাবলী তার জমিতে পড়ে থাকা মৃতদেহগুলো গ্রামবাসীদের সহায়তায় পার্শ্ববর্তী একটি খেজুর গাছের নিচে গর্ত খুঁড়ে গণকবর দেন।"
+        }
+      ]
+    },
+    "naogaon-atrai-ghat-old-railway-station-killing-field": {
+      "summaryBn": "আত্রাইঘাটের পুরানো রেলস্টেশনে পাকিস্তানি সেনাদের একটি স্থায়ী ক্যাম্প ছিল। পাকসেনা ও বিহারিরা আত্রাই এবং রাজশাহী, নাটোর, সান্তাহার, পার্বতীপুর থেকে প্রতিদিন বাঙালিদের ধরে এনে এখানে গুলি ও জবাই করে হত্যা করত এবং লাশ আশপাশের বিলে ফেলত; স্টেশনের উত্তরে রেললাইনের পাশে প্রায় এক কিলোমিটার জুড়ে অসংখ্য কবর রয়েছে। এখানে মুক্তিযোদ্ধা চয়েন উদ্দিন, রাণীনগরের কৃষ্ণপুর গ্রামে ১১ জুলাই আটক মহাদিঘীর দুই সহোদর মুক্তিযোদ্ধা আলমগীর ও ফিরোজ এবং স্টেশন মাস্টার আব্দুল ওহাবকে নির্যাতন করে হত্যা করা হয়।",
+      "summaryEn": "The old railway station at Atrai Ghat housed a permanent Pakistan Army camp. Soldiers and Biharis brought Bengalis daily from Atrai and from Rajshahi, Natore, Santahar and Parbatipur, shot or slaughtered them here and threw bodies into the surrounding beels; countless graves line the railway for about a kilometre north of the station. Victims included freedom fighter Choyen Uddin, the brothers Alamgir and Firoz of Mahadighi (seized on 11 July during a raid on Krishnapur village in Raninagar) and station master Abdul Wahab.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালজুড়ে; ১১ জুলাই কৃষ্ণপুর থেকে আটক দুই ভাইসহ)",
+        "displayEn": "1971 (throughout the war; incl. two brothers seized on 11 July)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "অগণিত; জেলা কমান্ডারের ভাষ্যে ২০০ জন",
+        "displayEn": "Countless; 200 according to the district commander",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "countless (14–15 people brought daily)",
+            "note": ""
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "200",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited); 'old railway station' listed under Atrai"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators",
+        "মোজাফ্ফর হোসেন (Razakar commander)"
+      ],
+      "namedMartyrs": [
+        "চয়েন উদ্দিন (পাঁচপাকিয়া)",
+        "আলমগীর (মহাদিঘী)",
+        "ফিরোজ (মহাদিঘী)",
+        "আব্দুল ওহাব (স্টেশন মাস্টার)"
+      ],
+      "memorialStatus": "The old station buildings still stand (per Gyankosh Vol. 1).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "ফরিদুল আলম পিন্টু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496821,
+          "archiveUrl": "https://songramernotebook.com/archives/496821",
+          "evidenceSnippetBn": "এ রেলস্টেশনে পাকবাহিনীর একটি স্থায়ী ক্যাম্প ছিল। পাকসেনা এবং বিহারিরা আত্রাইয়ের বিভিন্ন এলাকা এমনকি রাজশাহী, নাটোর, শান্তাহার, পার্বতীপুর থেকে প্রতিদিন ১৪-১৫ জন নিরীহ বাঙালিদের ধরে এনে এখানে গুলি ও জবাই করে হত্যা করত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "আত্রাই উপজেলার বান্দাইখারার সিংরায় ৩১ জন এবং আহসানগঞ্জে ২৯ জনকে হত্যা করে লাশ পুঁতে রাখা হয়।\nএছাড়া পুরাতন রেল স্টেশনে ২০০, তারাটিয়া গ্রামে ৯ জন, ভবানীপুর গ্রামে ১২ জনকে হত্যা করে লাশ পুঁতে ফেলা হয়।"
+        }
+      ]
+    },
+    "naogaon-par-naogaon-pathshala-school-killing-field": {
+      "summaryBn": "নওগাঁ সদরের পার নওগাঁর পাঠশালা স্কুল ছিল পাকিস্তানি সেনাদের একটি নির্যাতন ও হত্যাকেন্দ্র। নারী ও কিশোরীদের ধরে এনে স্কুলের কুয়োর পাশের একটি ঘরে দিনের পর দিন নির্যাতনের পর হত্যা করে কুয়োয় ফেলা হতো। ১৯৭১ সালের ১৮ ডিসেম্বর নওগাঁবাসী বধ্যভূমিটি আবিষ্কার করে; সেখানে কোনো পুরুষের লাশ ছিল না, ছিল ১৪ থেকে ৩৫ বছর বয়সী অগণিত নারীর লাশ।",
+      "summaryEn": "The Pathshala School at Par Naogaon in Naogaon Sadar was a Pakistan Army torture and killing site. Women and girls were brought to a room beside the school's large well, abused over several days and then killed and thrown into the well. Residents discovered the site on 18 December 1971; it held no male bodies, only the bodies of countless women aged about 14 to 35.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১৮ ডিসেম্বর ১৯৭১ বধ্যভূমিটি আবিষ্কৃত)",
+        "displayEn": "1971 (site discovered on 18 December 1971)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অগণিত নারী (১৪–৩৫ বছর বয়সী)",
+        "displayEn": "Countless women (aged 14–35)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "countless women",
+            "note": ""
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবু মোহাম্মদ দেলোয়ার হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484950,
+          "archiveUrl": "https://songramernotebook.com/archives/484950",
+          "evidenceSnippetBn": "ডিসেম্বরের ১৮ তারিখেই যে বধ্যভূমিটি নওগাঁবাসী আবিষ্কার করেছিল সেখানে কোনো পুরুষের লাশ পাওয়া যায়নি। এখানে শুধু ১৪ বৎসর থেকে ৩০-৩৫ বছরের অগণিত মহিলার লাশ পাওয়া গেছে। পরানগাঁওর পাঠশালা স্কুলই ছিল এই বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484785,
+          "archiveUrl": "https://songramernotebook.com/archives/484785",
+          "evidenceSnippetBn": "ডিসেম্বরের ১৮ তারিখে যে বধ্যভূমিটি নওগাঁবাসী আবিষ্কার করেছিল, সেখানে কোনো পুরুষের লাশ পাওয়া যায়নি। এখানে শুধু ১৪ বছরসর থেকে ৩০- ৩৫ বছরের অগণিত মহিলার লাশ পাওয়া গেছে। পার নওগাঁর পাঠশালা স্কুলই ছিল এই বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371267,
+          "archiveUrl": "https://songramernotebook.com/archives/371267",
+          "evidenceSnippetBn": "একাত্তরের ১৮ ডিসেম্বর যে বধ্যভূমিটি নওগাঁবাসী আবিষ্কার করে, সেখানে কোন পুরুষের লাশ পাওয়া যায়নি। ১৪ থেকে ৩৫ বছর বয়সী অগণিত লাশ পাওয়া যায় সেখানে। নওগাঁ সদরের পাড় নওগাঁ পাঠশালা স্কুলে ছিল এই বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371267,
+          "archiveUrl": "https://songramernotebook.com/archives/371267",
+          "evidenceSnippetBn": "একাত্তরের ১৮ ডিসেম্বর যে বধ্যভূমিটি নওগাঁবাসী আবিষ্কার করে, সেখানে কোন পুরুষের লাশ পাওয়া যায়নি। ১৪ থেকে ৩৫ বছর বয়সী অগণিত লাশ পাওয়া যায় সেখানে। নওগাঁ সদরের পাড় নওগাঁ পাঠশালা স্কুলে ছিল এই বধ্যভূমি।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol1",
+          "entryAuthorBn": null,
+          "page": "১২০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371267,
+          "archiveUrl": "https://songramernotebook.com/archives/371267",
+          "evidenceSnippetBn": "একাত্তরের ১৮ ডিসেম্বর যে বধ্যভূমিটি নওগাঁবাসী আবিষ্কার করে, সেখানে কোন পুরুষের লাশ পাওয়া যায়নি। ১৪ থেকে ৩৫ বছর বয়সী অগণিত লাশ পাওয়া যায় সেখানে। নওগাঁ সদরের পাড় নওগাঁ পাঠশালা স্কুলে ছিল এই বধ্যভূমি।"
+        }
+      ]
+    },
+    "naogaon-dr-hasan-ali-house-killing-field": {
+      "summaryBn": "পার নওগাঁয় ডাক্তার হাসান আলীর বাড়ির পূর্ব-দক্ষিণ কোণের পরিত্যক্ত জমি নওগাঁয় আবিষ্কৃত বধ্যভূমিগুলোর একটি। স্বাধীনতার পর এখানে অজস্র লাশ পাওয়া যায়। জায়গাটিতে এখন জনবসতি গড়ে উঠেছে।",
+      "summaryEn": "The abandoned land at the south-east corner of Dr. Hasan Ali's house in Par Naogaon is one of the killing fields discovered in Naogaon. Numerous bodies were found here after liberation. The site has since been built over with housing.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর লাশ উদ্ধার)",
+        "displayEn": "1971 (bodies found after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজস্র লাশ",
+        "displayEn": "Numerous bodies",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Site now built over by housing (per sources).",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371281,
+          "archiveUrl": "https://songramernotebook.com/archives/371281",
+          "evidenceSnippetBn": "নওগাঁ আবিষ্কৃত বধ্যভূমিগুলোর মধ্যে পার নওগাঁ সদরের ডাক্তার হাসান আলীর বাড়ির পূর্ব-দক্ষিণ কোণে অবস্থিত পরিত্যক্ত জমিতে স্বাধীনতা যুদ্ধের পর অজস্র লাশ পাওয়া যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371281,
+          "archiveUrl": "https://songramernotebook.com/archives/371281",
+          "evidenceSnippetBn": "নওগাঁ আবিষ্কৃত বধ্যভূমিগুলোর মধ্যে পার নওগাঁ সদরের ডাক্তার হাসান আলীর বাড়ির পূর্ব-দক্ষিণ কোণে অবস্থিত পরিত্যক্ত জমিতে স্বাধীনতা যুদ্ধের পর অজস্র লাশ পাওয়া যায়।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol1",
+          "entryAuthorBn": null,
+          "page": "১২০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371281,
+          "archiveUrl": "https://songramernotebook.com/archives/371281",
+          "evidenceSnippetBn": "নওগাঁ আবিষ্কৃত বধ্যভূমিগুলোর মধ্যে পার নওগাঁ সদরের ডাক্তার হাসান আলীর বাড়ির পূর্ব-দক্ষিণ কোণে অবস্থিত পরিত্যক্ত জমিতে স্বাধীনতা যুদ্ধের পর অজস্র লাশ পাওয়া যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবু মোহাম্মদ দেলোয়ার হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484950,
+          "archiveUrl": "https://songramernotebook.com/archives/484950",
+          "evidenceSnippetBn": "এসবের মধ্যে মরদুলা উচ্চ বালিকা বিদ্যালয়ের পূর্বদিকে রউফ মিয়ার বাগানের ও পরানগাঁওর ডাক্তার হাসান আলীর বাড়ির পূর্ব-দক্ষিণ কোণে অবস্থিত পরিত্যক্ত জমিতে অজস্র লাশ পাওয়া গিয়েছিল।"
+        }
+      ]
+    },
+    "naogaon-rauf-mia-garden-killing-field": {
+      "summaryBn": "পার নওগাঁয় আবিষ্কৃত বধ্যভূমিগুলোর একটি মরদুলা উচ্চ বালিকা বিদ্যালয়ের পূর্বদিকে রউফ মিয়ার বাগান। স্বাধীনতার পর এখানে অজস্র লাশ পাওয়া যায়; জায়গাটিতে এখন জনবসতি গড়ে উঠেছে।",
+      "summaryEn": "Rauf Mia's garden, east of Mardula Girls' High School, is one of the killing fields discovered in Par Naogaon. Numerous bodies were found here after liberation; the site has since been built over with housing.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর লাশ উদ্ধার)",
+        "displayEn": "1971 (bodies found after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজস্র লাশ",
+        "displayEn": "Numerous bodies",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Site now built over by housing (per sources).",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবু মোহাম্মদ দেলোয়ার হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484950,
+          "archiveUrl": "https://songramernotebook.com/archives/484950",
+          "evidenceSnippetBn": "এসবের মধ্যে মরদুলা উচ্চ বালিকা বিদ্যালয়ের পূর্বদিকে রউফ মিয়ার বাগানের ও পরানগাঁওর ডাক্তার হাসান আলীর বাড়ির পূর্ব-দক্ষিণ কোণে অবস্থিত পরিত্যক্ত জমিতে অজস্র লাশ পাওয়া গিয়েছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484785,
+          "archiveUrl": "https://songramernotebook.com/archives/484785",
+          "evidenceSnippetBn": "এসবের মধ্যে মরদুলা উচ্চ বালিকা বিদ্যালয়ের পূর্বদিকে রউফ মিয়ার বাগানে ও পার নওগাঁর ডাক্তার হাসান আলীর বাড়ির পূর্ব-দক্ষিণ কোণে অবস্থিত পরিত্যক্ত জমিতে অজস্র লাশ পাওয়া গিয়েছিল।"
+        }
+      ]
+    },
+    "naogaon-old-janata-bank-well-killing-field": {
+      "summaryBn": "নওগাঁ শহরের পুরাতন জনতা ব্যাংকের পশ্চিম পাশে পাঠশালা স্কুলের মতোই একটি কুয়ো আবিষ্কৃত হয়, যেখানে হত্যার পর লাশ ফেলা হয়েছিল। সূত্রে নিহতদের সংখ্যা বা পরিচয় উল্লেখ নেই।",
+      "summaryEn": "A well similar to the one at the Pathshala School was discovered on the west side of the old Janata Bank in Naogaon town, used for dumping the bodies of people killed. The sources give no toll or names.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর আবিষ্কৃত)",
+        "displayEn": "1971 (discovered after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সূত্রে সংখ্যা উল্লেখ নেই",
+        "displayEn": "Not stated in source",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবু মোহাম্মদ দেলোয়ার হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484950,
+          "archiveUrl": "https://songramernotebook.com/archives/484950",
+          "evidenceSnippetBn": "ঠিক এই রকমেরই আরেকটি কুয়ো নওগাঁর পুরাতন জনতা ব্যাংকের পশ্চিম পাশে আবিষ্কার করা হয়েছিল। তবে তার রূপ এতটা বীভৎস ছিল না।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484785,
+          "archiveUrl": "https://songramernotebook.com/archives/484785",
+          "evidenceSnippetBn": "ঠিক এই রকমেরই আরেকটি কুয়ো নওগাঁর পুরাতন জনতা ব্যাংকের পশ্চিম পাশে আবিষ্কার করা হয়েছিল।"
+        }
+      ]
+    },
+    "naogaon-idris-bihari-house-killing-field": {
+      "summaryBn": "নওগাঁ সদরে তাজ সিনেমা হলের কাছে পুরনো পশু হাসপাতাল পেরিয়ে উত্তরে একটি ছোট মসজিদের পাশে ছিল বিহারি ব্যবসায়ী ইদ্রিসের দালানবাড়ি। পাকিস্তানি সেনাদের সহযোগিতায় সে বাঙালিদের ধরে এনে এখানে জবাই করত; স্বাধীনতার পর বাড়ির দুটি ঘরে ঝুলন্ত দড়ি ও রক্তের ছাপ পাওয়া যায় এবং ভেতরের মাটি-ভরাট কাঁচা কূপে অজ্ঞাত বাঙালিদের লাশ চাপা ছিল।",
+      "summaryEn": "North of the old veterinary hospital near Taj Cinema Hall in Naogaon Sadar, beside a small mosque, stood the house of a Bihari trader named Idris. With the help of Pakistani troops he brought Bengalis here and slaughtered them; after liberation hanging ropes and bloodstains were found in two rooms, and the bodies of unidentified Bengalis lay buried in an earthen well inside the compound that had been filled in.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১৯৭২-এ দৈনিক পূর্বদেশে প্রতিবেদন)",
+        "displayEn": "1971 (reported in Daily Purbodesh, 1972)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য বাঙালি",
+        "displayEn": "Countless Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators",
+        "Pakistan Army",
+        "ইদ্রিস (Bihari trader)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484785,
+          "archiveUrl": "https://songramernotebook.com/archives/484785",
+          "evidenceSnippetBn": "তাজ সিনেমার নিকটবর্তী পুরনো পশু হাসপাতালটি অতিক্রম করে উত্তর দিকে কিছু দূর গেলেই দেখা যাবে, বাঁয়ে ছোট একটি মসজিদ। তার পাশেই রয়েছে একটি দালানবাড়ি। বসবাস করত তথাকথিত কামিজ বিহারি ব্যবসায়ী। নাম ইদ্রিস। প্রতি বছর খাজা বাবার নামে তিন দিন ধরে এ বাড়িতে উৎসব চলত। কিন্তু তার বাসার ভেতর যেতেই যে কেউ চমকে উঠবেন। দেখতে পাবেন দুই ঘরের ভেতরে নির্মম হত্যার প্রমাণ চিহ্ন।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-15",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371266,
+          "archiveUrl": "https://songramernotebook.com/archives/371266",
+          "evidenceSnippetBn": "সেখানে বসবাস করতো এক বিহারি ব্যবসায়ী, নাম ইদ্রিস। তার বাসার ভিতর যেতেই যে কেউ চমকে উঠবেন। দেখতে পাবেন দুই ঘরের ভিতরে নির্মম হত্যার প্রমাণ চিহ্ন।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৬৮-৬৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371266,
+          "archiveUrl": "https://songramernotebook.com/archives/371266",
+          "evidenceSnippetBn": "বিহারি ব্যবসায়ীরা খান সেনাদের সহযোগিতায় যেসব বাঙালিদের ধরে এনে জবাই করত, তাঁদের রক্তে তার হাত রঞ্জিত করত। এরপর সে রক্ত দিয়ে ঘরের জানালা রাঙ্গিয়ে নিতো, যেন আলতা দিয়ে সাজানো হয়েছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪০৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371266,
+          "archiveUrl": "https://songramernotebook.com/archives/371266",
+          "evidenceSnippetBn": "ইদ্রিসের বাড়ির ভিতর কাঁচা কূপটি মাটি দিয়ে ভরাট করা হয়েছে। এখনও সে কূপের ভেতরে দড়ি দেখা যায়। কুপটিতে অজ্ঞাত বাঙালির লাশ চাপা রয়েছে।"
+        }
+      ]
+    },
+    "naogaon-karalipara-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, নিয়ামতপুর উপজেলার কারালিপাড়া গ্রামে পাকিস্তানি সেনা ও তাদের দোসররা ৭ জনকে হত্যা করে লাশ মাটিতে পুঁতে রাখে। কমান্ডারের ভাষ্যে জেলার এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, Pakistani troops and their collaborators killed 7 people at Karalipara village in Niamatpur upazila and buried the bodies there. The commander dates these killings across the district to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন",
+        "displayEn": "7",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "নিয়ামতপুর উপজেলার কারালিপাড়া গ্রামের বধ্যভূমি। এখানে পাক বাহিনী ও তাঁদের দোসররা ৭ জনকে হত্যা করে লাশ মাটিতে পুঁতে রাখে।"
+        }
+      ]
+    },
+    "naogaon-sapahar-zero-point-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, সাপাহার উপজেলা সদরের জিরো পয়েন্টে ৩৫০ জনকে হত্যা করে লাশ পুঁতে রাখা হয়। সম্প্রতি স্থানটিতে একটি স্মৃতিফলক স্থাপন করা হয়েছে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, 350 people were killed and buried at the Zero Point of Sapahar upazila headquarters. A memorial plaque has recently been installed at the spot. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 350,
+        "max": 350,
+        "displayBn": "৩৫০ জন",
+        "displayEn": "350",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "350",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial plaque recently installed (per the district commander's account).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "সাপাহার উপজেলা সদরের জিরো পয়েন্টে ৩৫০ জনকে হত্যা করে লাশ পুঁতে রাখা হয়। ঐ স্থানে সম্প্রতি স্মৃতিফলক স্থাপন করা হয়েছে।"
+        }
+      ]
+    },
+    "naogaon-fulfatepur-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, ধামইরহাট উপজেলার ফুলফতেপুর গ্রামে ১৭ জন নিরীহ মানুষকে হত্যা করে লাশ 'ইজারায়' ফেলে দেওয়া হয়। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, 17 unarmed people were killed at Fulfatepur village in Dhamoirhat upazila and their bodies dumped in the 'ijara' (as the source calls it). The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 17,
+        "max": 17,
+        "displayBn": "১৭ জন",
+        "displayEn": "17",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "17",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "ধামইরহাট উপজেলার ফুলফতেপুর গ্রামে ১৭জন এবং ফার্সি পাড়া গ্রামে ৪০০ শতাধিক নিরীহ মানুষকে হত্যা করে ইজারায় লাশ ফেলা হয়।"
+        }
+      ]
+    },
+    "naogaon-farsipara-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, ধামইরহাট উপজেলার ফার্সি পাড়া গ্রামে চার শতাধিক নিরীহ মানুষকে হত্যা করে লাশ 'ইজারায়' ফেলে দেওয়া হয়। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, more than 400 unarmed people were killed at Farsipara village in Dhamoirhat upazila and their bodies dumped in the 'ijara' (as the source calls it). The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "'৪০০ শতাধিক' (সূত্রের ভাষায়; জেলা কমান্ডারের ভাষ্য)",
+        "displayEn": "'400-plus' as worded in the source (district commander's account)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "400+",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "ধামইরহাট উপজেলার ফুলফতেপুর গ্রামে ১৭জন এবং ফার্সি পাড়া গ্রামে ৪০০ শতাধিক নিরীহ মানুষকে হত্যা করে ইজারায় লাশ ফেলা হয়।"
+        }
+      ]
+    },
+    "naogaon-patnitala-durgapur-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, পত্নীতলা উপজেলার দূর্গাপুরে ৫ জনকে হত্যা করে লাশ ফেলে দেওয়া হয়। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, 5 people were killed at Durgapur in Patnitala upazila and their bodies dumped. The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 5,
+        "displayBn": "৫ জন",
+        "displayEn": "5",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "পত্নীতলা উপজেলার দূর্গাপুর ৫ জনকে এবং মোবারকপুর গ্রামে ৬ জনকে হত্যা করে লাশ ফেলে দেওয়া হয়।"
+        }
+      ]
+    },
+    "naogaon-mobarakpur-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, পত্নীতলা উপজেলার মোবারকপুর গ্রামে ৬ জনকে হত্যা করে লাশ ফেলে দেওয়া হয়। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, 6 people were killed at Mobarakpur village in Patnitala upazila and their bodies dumped. The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন",
+        "displayEn": "6",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "6",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "পত্নীতলা উপজেলার দূর্গাপুর ৫ জনকে এবং মোবারকপুর গ্রামে ৬ জনকে হত্যা করে লাশ ফেলে দেওয়া হয়।"
+        }
+      ]
+    },
+    "naogaon-manoharpur-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, মান্দা উপজেলার মনোহরপুরে ১৭ জনকে হত্যা করে লাশ পুঁতে রাখা হয়। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, 17 people were killed at Manoharpur in Manda upazila and buried there. The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 17,
+        "max": 17,
+        "displayBn": "১৭ জন",
+        "displayEn": "17",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "17",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "মান্দা উপজেলার মনোহরপুরে ১৭ জনকে হত্যা করে লাশ পুঁতে রাখে,"
+        }
+      ]
+    },
+    "naogaon-singra-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, আত্রাই উপজেলার বান্দাইখারার সিংরায় ৩১ জনকে হত্যা করে লাশ পুঁতে রাখা হয়। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, 31 people were killed at Singra in Bandaikhara, Atrai upazila, and buried there. The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 31,
+        "max": 31,
+        "displayBn": "৩১ জন",
+        "displayEn": "31",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "31",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "আত্রাই উপজেলার বান্দাইখারার সিংরায় ৩১ জন এবং আহসানগঞ্জে ২৯ জনকে হত্যা করে লাশ পুঁতে রাখা হয়।"
+        }
+      ]
+    },
+    "naogaon-ahsanganj-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, আত্রাই উপজেলার আহসানগঞ্জে ২৯ জনকে হত্যা করে লাশ পুঁতে রাখা হয়। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, 29 people were killed at Ahsanganj in Atrai upazila and buried there. The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 29,
+        "max": 29,
+        "displayBn": "২৯ জন",
+        "displayEn": "29",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "29",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "আত্রাই উপজেলার বান্দাইখারার সিংরায় ৩১ জন এবং আহসানগঞ্জে ২৯ জনকে হত্যা করে লাশ পুঁতে রাখা হয়।"
+        }
+      ]
+    },
+    "naogaon-taratia-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, তারাটিয়া গ্রামে ৯ জনকে হত্যা করে লাশ পুঁতে ফেলা হয়; তালিকায় স্থানটি আত্রাই উপজেলার স্থানগুলোর সঙ্গে উল্লিখিত। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, 9 people were killed and buried at Taratia village; the list places it with its Atrai upazila entries. The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 9,
+        "max": 9,
+        "displayBn": "৯ জন",
+        "displayEn": "9",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "9",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "আত্রাই উপজেলার বান্দাইখারার সিংরায় ৩১ জন এবং আহসানগঞ্জে ২৯ জনকে হত্যা করে লাশ পুঁতে রাখা হয়।\nএছাড়া পুরাতন রেল স্টেশনে ২০০, তারাটিয়া গ্রামে ৯ জন, ভবানীপুর গ্রামে ১২ জনকে হত্যা করে লাশ পুঁতে ফেলা হয়।"
+        }
+      ]
+    },
+    "naogaon-bhabanipur-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, ভবানীপুর গ্রামে ১২ জনকে হত্যা করে লাশ পুঁতে ফেলা হয়; তালিকায় স্থানটি আত্রাই উপজেলার স্থানগুলোর সঙ্গে উল্লিখিত। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, 12 people were killed and buried at Bhabanipur village; the list places it with its Atrai upazila entries. The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 12,
+        "max": 12,
+        "displayBn": "১২ জন",
+        "displayEn": "12",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "12",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "আত্রাই উপজেলার বান্দাইখারার সিংরায় ৩১ জন এবং আহসানগঞ্জে ২৯ জনকে হত্যা করে লাশ পুঁতে রাখা হয়।\nএছাড়া পুরাতন রেল স্টেশনে ২০০, তারাটিয়া গ্রামে ৯ জন, ভবানীপুর গ্রামে ১২ জনকে হত্যা করে লাশ পুঁতে ফেলা হয়।"
+        }
+      ]
+    },
+    "naogaon-borobaria-killing-field": {
+      "summaryBn": "নওগাঁ জেলা মুক্তিযোদ্ধা কমান্ডার হারুন-অল-রশিদের দেওয়া তালিকা অনুযায়ী, রাণীনগর উপজেলার বড়বরিয়া গ্রামে পাকিস্তানি হানাদাররা ৭ জনকে হত্যা করে লাশ ফেলে দেয়। কমান্ডারের ভাষ্যে এসব হত্যাকাণ্ড অক্টোবর থেকে ডিসেম্বর ১৯৭১-এর মধ্যে ঘটে। সূত্রে নিহতদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "According to a list given by Naogaon district freedom fighters' commander Harun-al-Rashid, Pakistani forces killed 7 people at Borobaria village in Raninagar upazila and dumped the bodies. The commander dates these killings to October–December 1971. The source does not name the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "অক্টোবর–ডিসেম্বর ১৯৭১ (জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্য)",
+        "displayEn": "October–December 1971 (per the district freedom fighters' commander)"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন",
+        "displayEn": "7",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7",
+            "note": "Figure reported by Naogaon district freedom fighters' commander Harun-al-Rashid (no published source cited)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371284,
+          "archiveUrl": "https://songramernotebook.com/archives/371284",
+          "evidenceSnippetBn": "রাণীনগর উপজেলার বড়বরিয়া গ্রামে ৭ জনকে হত্যা করে লাশ ফেলে দেয় হানাদাররা।"
+        }
+      ]
+    }
+  }
+}

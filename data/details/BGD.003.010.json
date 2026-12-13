@@ -1,0 +1,852 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.010",
+    "district": "Narsingdi",
+    "districtBn": "নরসিংদী",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "narsingdi-telephone-exchange": {
+      "summaryBn": "নরসিংদী শহরের টেলিফোন এক্সচেঞ্জে পাকিস্তানি বাহিনী একটি ক্যাম্প স্থাপন করেছিল, যা ছিল তাদের অন্যতম নির্যাতন কেন্দ্র ও বধ্যভূমি। দালালদের সহায়তায় রাতে গ্রাম থেকে নারী-পুরুষদের ধরে এনে এখানে নির্যাতন করা হতো; বহু নারী এখানে যৌন নির্যাতনের শিকার হয়ে নিহত হন। এখানে নির্যাতিতদের অনেককে পরে খাটারা পুলে নিয়ে হত্যা করে মাটিচাপা দেওয়া হতো।",
+      "summaryEn": "The Pakistani forces set up a camp at the Narsingdi town telephone exchange, which became one of their main torture centres and killing sites. With the help of collaborators they raided villages at night and brought in men and women; many women were sexually abused and killed here. Many of those tortured here were later taken to the Khatara bridge, killed and buried.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনির্দিষ্ট (বহু নারীকে নির্যাতনের পর হত্যা)",
+        "displayEn": "Unknown (many women tortured and killed)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many women abused and killed",
+            "note": "Liberation War Museum compilation citing Daily Sangbad (3 Feb 1972), Hasan p. 367, Biswas p. 24"
+          },
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Not stated",
+            "note": "Camp victims were taken to Khatara bridge, killed and buried"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-sangbad-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371326,
+          "archiveUrl": "https://songramernotebook.com/archives/371326",
+          "evidenceSnippetBn": "নরসিংদী শহরের টেলিফোন এক্সচেঞ্জটি ছিল পাকবাহিনীর অন্যতম নির্যাতন কেন্দ্র ও বধ্যভূমি। তারা এখানে অনেক মহিলাকে ধরে এনে শারীরিক ও পাশবিক নির্যাতন চালাতো এবং পরে তাঁদের হত্যা করতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371326,
+          "archiveUrl": "https://songramernotebook.com/archives/371326",
+          "evidenceSnippetBn": "নরসিংদী শহরের টেলিফোন এক্সচেঞ্জটি ছিল পাকবাহিনীর অন্যতম নির্যাতন কেন্দ্র ও বধ্যভূমি। তারা এখানে অনেক মহিলাকে ধরে এনে শারীরিক ও পাশবিক নির্যাতন চালাতো এবং পরে তাঁদের হত্যা করতো।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371326,
+          "archiveUrl": "https://songramernotebook.com/archives/371326",
+          "evidenceSnippetBn": "নরসিংদী শহরের টেলিফোন এক্সচেঞ্জটি ছিল পাকবাহিনীর অন্যতম নির্যাতন কেন্দ্র ও বধ্যভূমি। তারা এখানে অনেক মহিলাকে ধরে এনে শারীরিক ও পাশবিক নির্যাতন চালাতো এবং পরে তাঁদের হত্যা করতো।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মুহম্মদ ইমাম উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498394,
+          "archiveUrl": "https://songramernotebook.com/archives/498394",
+          "evidenceSnippetBn": "নরসিংদী টেলিফোন এক্সচেঞ্জে নরপশুরা একটি ক্যাম্প খুলেছিল। এখান থেকে তারা দালালদের সাহায্যে রাতে গ্রামে হানা দিয়ে বাঙালি নর-নারীদের ধরে আনত। তারপর তাদের ওপর চালাত বর্বর নির্যাতন। নির্যাতন শেষে তাদের এই খাটারা পুলের কাছে এনে হত্যা করে পুলের নিচে মাটিচাপা দিত।"
+        }
+      ]
+    },
+    "narsingdi-panchdona-bridge": {
+      "summaryBn": "পাঁচদোনা ব্রিজে পাকিস্তানি বাহিনীর একটি শক্ত ঘাঁটি ছিল এবং এর দখল নিয়ে মুক্তিযোদ্ধাদের সঙ্গে কয়েকবার যুদ্ধ হয়। সেতু দিয়ে চলাচলকারী যানবাহনে তল্লাশি চালিয়ে সন্দেহভাজনদের ধরে হত্যা করে সেতুর নিচে কবর দেওয়া হতো; নরসিংদীর হেডকোয়ার্টার্সে নির্যাতিতদেরও এখানে এনে সেতুর ওপর দাঁড় করিয়ে গুলি করা হতো। নরসিংদী কলেজের দুই শিক্ষক সরোজ কুমার নাথ অধিকারী ও রাধা গোবিন্দ সাহাকে এখানে হত্যা করা হয়।",
+      "summaryEn": "The Pakistani forces held a strong base at Panchdona bridge, which freedom fighters contested in several battles. Soldiers searched vehicles crossing the bridge, killed anyone they suspected and buried them beneath it; people tortured at their Narsingdi headquarters were also brought here and shot while standing on the bridge. Two Narsingdi College teachers, Saroj Kumar Nath Adhikari and Radha Gobinda Saha, were killed and buried here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা অনির্দিষ্ট)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Not stated; two named college teachers among the victims",
+            "note": null
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many people",
+            "note": null
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many people",
+            "note": "Liberation War Museum compilation citing Daily Sangbad (3 Feb 1972), Hasan p. 367, Biswas p. 24"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "সরোজ কুমার নাথ অধিকারী",
+        "রাধা গোবিন্দ সাহা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মুহম্মদ ইমাম উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500523,
+          "archiveUrl": "https://songramernotebook.com/archives/500523",
+          "evidenceSnippetBn": "তারা প্রায়ই ব্রিজের ওপর দিয়ে যাতায়াতকারী যানবাহনে তল্লাশি চালাত, যাকে সন্দেহ হতো তাকে ধরে নিয়ে হত্যা করে ব্রিজের নিচে কবর দিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মুহম্মদ ইমাম উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500523,
+          "archiveUrl": "https://songramernotebook.com/archives/500523",
+          "evidenceSnippetBn": "জল্লাদ বাহিনী এমনিভাবে নরসিংদী কলেজের দুজন শিক্ষক সরোজ কুমার নাথ অধিকারী ও রাধা গোবিন্দ সাহাকে ধরে এনে পাঁচদোনা ব্রিজে হত্যা করে কবর দেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484928,
+          "archiveUrl": "https://songramernotebook.com/archives/484928",
+          "evidenceSnippetBn": "পাঁচদোনা সেতু ‘৭১-এর আরেকটি বধ্যভূমি। বহু মানুষকে ধরে এনে এই সেতুর ওপর দাঁড় করিয়ে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371333,
+          "archiveUrl": "https://songramernotebook.com/archives/371333",
+          "evidenceSnippetBn": "নরসিংদী জেলার পাচদোনা সেতু একাত্তরের আরেকটি বধ্যভূমি। পাকবাহিনী বহু মানুষকে ধরে এনে এই সেতুর উপর দাঁড় করিয়ে গুলি করে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371333,
+          "archiveUrl": "https://songramernotebook.com/archives/371333",
+          "evidenceSnippetBn": "নরসিংদী জেলার পাচদোনা সেতু একাত্তরের আরেকটি বধ্যভূমি। পাকবাহিনী বহু মানুষকে ধরে এনে এই সেতুর উপর দাঁড় করিয়ে গুলি করে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371333,
+          "archiveUrl": "https://songramernotebook.com/archives/371333",
+          "evidenceSnippetBn": "নরসিংদী জেলার পাচদোনা সেতু একাত্তরের আরেকটি বধ্যভূমি। পাকবাহিনী বহু মানুষকে ধরে এনে এই সেতুর উপর দাঁড় করিয়ে গুলি করে হত্যা করেছে।"
+        }
+      ]
+    },
+    "narsingdi-khatehara-bridge": {
+      "summaryBn": "নরসিংদী শহরের অদূরে নরসিংদী-তারাবো সড়কের খাটেহারা (খাটারা) সেতু ছিল পাকিস্তানি বাহিনীর নির্যাতনকেন্দ্র, বধ্যভূমি ও গণকবর। বিভিন্ন স্থান থেকে, বিশেষত টেলিফোন এক্সচেঞ্জ ক্যাম্প থেকে, বাঙালিদের এনে সেতুর ওপর দাঁড় করিয়ে গুলি করে হত্যার পর আশপাশে মাটিচাপা দেওয়া হতো। স্বাধীনতার পর স্থানীয় সমাজকর্মী ও তরুণেরা সেতুর আশপাশ থেকে নারীদের কঙ্কালসহ অসংখ্য কঙ্কাল উদ্ধার করেন; পোশাক ও অলংকার দেখে কয়েকজনকে শনাক্ত করা যায়।",
+      "summaryEn": "Khatehara (Khatara) bridge on the Narsingdi–Tarabo road, a short distance from Narsingdi town, was a Pakistani army torture centre, killing site and mass grave. People seized from various places, notably from the telephone exchange camp, were made to stand on the bridge, shot, and buried nearby. After liberation local social workers and young people recovered numerous skeletons around the bridge, including those of women; a few victims were identified from clothing and jewellery.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর কঙ্কাল উদ্ধার)",
+        "displayEn": "1971 (skeletons recovered after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সংখ্যা অনির্দিষ্ট; বহু কঙ্কাল উদ্ধার)",
+        "displayEn": "Numerous (number not stated; many skeletons recovered)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Many skeletons and skulls, including women's",
+            "note": null
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless skeletons recovered",
+            "note": null
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless skeletons recovered",
+            "note": "Liberation War Museum compilation citing Daily Sangbad (3 Feb 1972), Hasan p. 367, Biswas pp. 23-24"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "After liberation, local social workers and young people recovered numerous skeletons from around the bridge.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মুহম্মদ ইমাম উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498394,
+          "archiveUrl": "https://songramernotebook.com/archives/498394",
+          "evidenceSnippetBn": "খাটারা পুল ছিল হানাদার বাহিনীর একটি নির্যাতনকেন্দ্র, বধ্যভূমি ও গণকবর।"
+        },
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মুহম্মদ ইমাম উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498394,
+          "archiveUrl": "https://songramernotebook.com/archives/498394",
+          "evidenceSnippetBn": "স্থানীয় সমাজকর্মীরা অনুসন্ধান চালিয়ে পুলের আশেপাশের জমি থেকে অনেক কঙ্কাল উদ্ধার করেন। সেসবের মধ্যে মহিলাদের কঙ্কালও পাওয়া যায়। কঙ্কালগুলোর আশেপাশে পাওয়া পোশাক-পরিচ্ছদ, অলঙ্কার ইত্যাদি দ্বারা নিহতদের কয়েকজনকে সনাক্ত করা সম্ভব হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484871,
+          "archiveUrl": "https://songramernotebook.com/archives/484871",
+          "evidenceSnippetBn": "শহর থেকে একটু দুরে নরসিংদী-তারাবো সড়কে সেতুটির অবস্থান। পাকিস্তানি হানাদাররা বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে এখানে নির্যাতন চালিয়ে হত্যা করত। সেতুর ওপর দাঁড় করিয়ে এদের গুলি করে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371323,
+          "archiveUrl": "https://songramernotebook.com/archives/371323",
+          "evidenceSnippetBn": "নরসিংদী শহরের অদূরে নরসিংদী-তারাবো সড়কে খাটেহারা সেতুটির অবস্থান।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371323,
+          "archiveUrl": "https://songramernotebook.com/archives/371323",
+          "evidenceSnippetBn": "এই সেতুর উপর দাঁড় করিয়ে গুলি করে হত্যা করত তারা।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "২৩, ২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371323,
+          "archiveUrl": "https://songramernotebook.com/archives/371323",
+          "evidenceSnippetBn": "স্বাধীনতার পর খাটেহারা সেতুর আশেপাশে থেকে অসংখ্য কঙ্কাল উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "narsingdi-putia-killing-field": {
+      "summaryBn": "নরসিংদীর পুটিয়া সেতু ছিল পাকিস্তানি বাহিনীর একটি বধ্যভূমি। যুদ্ধের সময় বিভিন্ন এলাকা থেকে বহু মানুষকে ধরে এনে এখানে হত্যা করা হয়।",
+      "summaryEn": "Putia bridge in Narsingdi was used by the Pakistani forces as a killing site. During the war many people seized from different areas were brought here and killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা অনির্দিষ্ট)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many people",
+            "note": "Liberation War Museum compilation citing Daily Sangbad (3 Feb 1972), Hasan p. 367, Biswas p. 24"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Not stated",
+            "note": null
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-sangbad-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371324,
+          "archiveUrl": "https://songramernotebook.com/archives/371324",
+          "evidenceSnippetBn": "যুদ্ধকালে নরসিংদীর পুটিয়া সেতু বধ্যভূমিতে পাকহানাদার বাহিনী বহু মানুষকে ধরে এনে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371324,
+          "archiveUrl": "https://songramernotebook.com/archives/371324",
+          "evidenceSnippetBn": "যুদ্ধকালে নরসিংদীর পুটিয়া সেতু বধ্যভূমিতে পাকহানাদার বাহিনী বহু মানুষকে ধরে এনে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371324,
+          "archiveUrl": "https://songramernotebook.com/archives/371324",
+          "evidenceSnippetBn": "যুদ্ধকালে নরসিংদীর পুটিয়া সেতু বধ্যভূমিতে পাকহানাদার বাহিনী বহু মানুষকে ধরে এনে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484928,
+          "archiveUrl": "https://songramernotebook.com/archives/484928",
+          "evidenceSnippetBn": "এ ছাড়া পুটিয়া সেতু, সানখোলা সেতু এবং খাসিরদিয়াতে বিভিন্ন অঞ্চল থেকে ধরে আনা বাঙালিদের হত্যা করা হতো।"
+        }
+      ]
+    },
+    "narsingdi-ghasirdia-killing-field": {
+      "summaryBn": "শিবপুর থানার ঘাসিরদিয়া গ্রামের পাশ দিয়ে যাওয়া নরসিংদী-শিবপুর রাস্তায় মুক্তিযোদ্ধাদের পোঁতা মাইনে অক্টোবর মাসে (১ রমজান) পাকিস্তানি সেনাবোঝাই একটি গাড়ি বিধ্বস্ত হয়। এর প্রতিশোধ নিতে হানাদার বাহিনী গ্রামের ২৭ জন নিরীহ মানুষকে হত্যা করে; আফহাব উদ্দিনের বাড়ির ৫ জনকে হত্যা করে গণকবর দেওয়া হয়। মুক্তিযুদ্ধ জাদুঘরের তথ্যমতে ঘাসিরদিয়া ছিল পাকবাহিনীর একটি বধ্যভূমি, যেখানে বহু বাঙালিকে ধরে এনে হত্যা করা হয়।",
+      "summaryEn": "In October 1971 (on the 1st of Ramadan), a Pakistani army vehicle was hit by a mine laid by freedom fighters on the Narsingdi–Shibpur road beside Ghasirdia village in Shibpur thana. In reprisal the soldiers killed 27 villagers; five members of Afhab Uddin's household were killed and buried in a mass grave. Liberation War Museum records describe Ghasirdia as a Pakistani army killing site where many Bengalis were brought and killed.",
+      "date": {
+        "iso": "1971-10",
+        "displayBn": "অক্টোবর ১৯৭১ (১ রমজান)",
+        "displayEn": "October 1971 (1st of Ramadan)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "২৭ জন গ্রামবাসী (স্থানীয় মুক্তিযোদ্ধাদের বর্ণনা অনুযায়ী); এছাড়া বহু বাঙালিকে এখানে হত্যা করা হয়",
+        "displayEn": "27 villagers (per local freedom fighters' accounts); many other Bengalis also killed here",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "27 villagers, incl. 5 from Afhab Uddin's house",
+            "note": "Accounts of freedom fighters Fazlur Rahman Fatik Master and Sheikh Ramiz Uddin"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many Bengalis",
+            "note": "Liberation War Museum compilation citing Daily Sangbad (3 Feb 1972), Hasan p. 367, Biswas p. 24"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371290,
+          "archiveUrl": "https://songramernotebook.com/archives/371290",
+          "evidenceSnippetBn": "এরপর হানাদাররা ঘাসিরদিয়া গ্রামের ২৭ জন নিরীহ গ্রামবাসীকে হত্যা করে। এই গ্রামের আফহাব উদ্দিনের বাড়ির ৫ জনক হত্যা করে গণকবর দেওয়া হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371290,
+          "archiveUrl": "https://songramernotebook.com/archives/371290",
+          "evidenceSnippetBn": "নরসিংদীর ঘাসিরদিয়া পাকবাহিনীর বধ্যভূমি ছিল। যুদ্ধকালে এখানে তারা বহু বাঙালিকে ধরে এনে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371290,
+          "archiveUrl": "https://songramernotebook.com/archives/371290",
+          "evidenceSnippetBn": "নরসিংদীর ঘাসিরদিয়া পাকবাহিনীর বধ্যভূমি ছিল। যুদ্ধকালে এখানে তারা বহু বাঙালিকে ধরে এনে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371290,
+          "archiveUrl": "https://songramernotebook.com/archives/371290",
+          "evidenceSnippetBn": "নরসিংদীর ঘাসিরদিয়া পাকবাহিনীর বধ্যভূমি ছিল। যুদ্ধকালে এখানে তারা বহু বাঙালিকে ধরে এনে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484928,
+          "archiveUrl": "https://songramernotebook.com/archives/484928",
+          "evidenceSnippetBn": "এ ছাড়া পুটিয়া সেতু, সানখোলা সেতু এবং খাসিরদিয়াতে বিভিন্ন অঞ্চল থেকে ধরে আনা বাঙালিদের হত্যা করা হতো।"
+        }
+      ]
+    },
+    "narsingdi-belabo-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৪ জুলাই পাকিস্তানি সেনারা নরসিংদীর বেলাব বাড়ি এলাকায় ৫ জন মুক্তিযোদ্ধাসহ বেলাব ও আশপাশের ৬৮ জন নিরীহ গ্রামবাসীকে স্বজনদের সামনে হাত-পা ও চোখ বেঁধে হত্যা করে। লাশগুলো আড়িয়াল খাঁ নদীতে ফেলে দেওয়া হয় এবং অনেককে নদীর তীরে একসঙ্গে মাটিচাপা দেওয়া হয়।",
+      "summaryEn": "On 14 July 1971 Pakistani troops killed 68 villagers of Belabo and surrounding areas, together with 5 freedom fighters, at Belab Bari in Narsingdi; the victims were bound and blindfolded and killed in front of their relatives. The bodies were thrown into the Arial Khan river, and many were buried together on its bank.",
+      "date": {
+        "iso": "1971-07-14",
+        "displayBn": "১৪ জুলাই ১৯৭১",
+        "displayEn": "14 July 1971"
+      },
+      "casualties": {
+        "min": 68,
+        "max": 73,
+        "displayBn": "৬৮ জন গ্রামবাসী ও ৫ জন মুক্তিযোদ্ধা (৫ জন ৬৮-র মধ্যে অন্তর্ভুক্ত কি না স্পষ্ট নয়)",
+        "displayEn": "68 villagers and 5 freedom fighters (unclear whether the 5 are included in the 68)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "68 villagers including/along with 5 freedom fighters",
+            "note": null
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485889,
+          "archiveUrl": "https://songramernotebook.com/archives/485889",
+          "evidenceSnippetBn": "নরসিংদীর বেলাব বাড়ি এলাকায় একাত্তরের ১৪ জুলাই পাক সেনাবাহিনী ৫ জন মুক্তিযোদ্ধাসহ বেলাব ও তার আশপাশের এলাকার ৬৮ নিরীহ গ্রামবাসীকে নির্বিচারে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485889,
+          "archiveUrl": "https://songramernotebook.com/archives/485889",
+          "evidenceSnippetBn": "অনেক লাশ একসাথে আড়িয়াল খাঁর তীরে মাটিচাপা দেয়া হয়।"
+        }
+      ]
+    },
+    "narsingdi-boribari-killing-field": {
+      "summaryBn": "বেলাব উপজেলার মুক্তিযোদ্ধা এম এ আহাদ আলীর বর্ণনা অনুযায়ী, ১৯৭১ সালের ১৪ জুলাই সকালে পাকিস্তানি বাহিনী বড়ি বাড়ী নামক স্থানে অতর্কিতে হামলা চালিয়ে ১৫-১৬ জন মুক্তিযোদ্ধাকে হত্যা করে। শহীদ মুক্তিযোদ্ধাদের বড়িবাড়ী বধ্যভূমিতে একসঙ্গে কবর দেওয়া হয়। বড়ি বাড়ির সম্মুখযুদ্ধে সুবেদার আবুল বাশারসহ অনেকে নিহত হন বলেও উল্লেখ আছে।",
+      "summaryEn": "According to Belabo guerrilla freedom fighter M A Ahad Ali, on the morning of 14 July 1971 Pakistani troops made a surprise attack at Boribari and killed 15 or 16 freedom fighters. The martyred fighters were buried together at the Boribari killing field. Another account notes that Subedar Abul Bashar and many others were killed in the Boribari engagement.",
+      "date": {
+        "iso": "1971-07-14",
+        "displayBn": "১৪ জুলাই ১৯৭১ (আনুমানিক সকাল ১০টা)",
+        "displayEn": "14 July 1971 (around 10 a.m.)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১৫/১৬ জন মুক্তিযোদ্ধা (মুক্তিযোদ্ধা এম এ আহাদ আলীর বর্ণনা অনুযায়ী)",
+        "displayEn": "15–16 freedom fighters (per freedom fighter M A Ahad Ali)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "15/16 freedom fighters",
+            "note": "Unsourced archive post 371289 (testimony of M A Ahad Ali)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "সুবেদার আবুল বাশার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371289,
+          "archiveUrl": "https://songramernotebook.com/archives/371289",
+          "evidenceSnippetBn": "নরসিংদী বেলাব উপজেলার গেরিলা মুক্তিযোদ্ধা এম এ আহাদ আলী জানান, ১৯৭১ সালের ১৪ই জুলাই আনুমানিক সকাল ১০টায় পাক হানাদার বাহিনী বড়ি বাড়ী নামক স্থানে হঠাত তাঁদের ওপর হামলা চালায়। ১৫/১৬ জন মুক্তিযোদ্ধাকে তারা মেরে ফেলে। পরে শহীদ মুক্তিযোদ্ধাদের ‘বড়িবাড়ী বধ্যভূমিতে’ এক সঙ্গে কবর দেওয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371329,
+          "archiveUrl": "https://songramernotebook.com/archives/371329",
+          "evidenceSnippetBn": "তার মধ্যে আলগী, তরুনী ভূঁইয়ার বাড়ি, পাচদোনা ব্রিজ, বেলাব উপজেলার বড়ি বাড়ির সম্মুখ যুদ্ধে সুবেদার আবুল বাশারসহ অনেকেই নিহত হয়"
+        }
+      ]
+    },
+    "narsingdi-methikanda-camp-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১০ এপ্রিল পাকিস্তানি বাহিনী রায়পুরার মেথিকান্দা রেল লাইনের পাশের কলোনিতে (থানা প্রশিক্ষণ কেন্দ্র) ক্যাম্প স্থাপন করে। এখানে মুক্তিযোদ্ধা ও সাধারণ মানুষদের ধরে এনে নির্যাতনের পর হত্যা করে গণকবর দেওয়া হতো, আর এ ক্যাম্প থেকে আশপাশের গ্রামে হানা দিয়ে ঘরবাড়ি জ্বালিয়ে দেওয়া হতো।",
+      "summaryEn": "On 10 April 1971 the Pakistani army set up a camp in the colony (thana training centre) beside the Methikanda railway line in Raipura. Freedom fighters and civilians were brought here, tortured, killed and buried in mass graves, and raids from the camp burned homes in the surrounding villages.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১০ এপ্রিল ১৯৭১ থেকে (ক্যাম্প স্থাপন)",
+        "displayEn": "From 10 April 1971 (camp established)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা অনির্দিষ্ট)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "Many people",
+            "note": null
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "মুহম্মদ ইমাম উদ্দিন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502480,
+          "archiveUrl": "https://songramernotebook.com/archives/502480",
+          "evidenceSnippetBn": "১০ই এপ্রিল পাকবাহিনী মেথিকান্দা রেল লাইনের পাশের কলোনিতে (থানা প্রশিক্ষণ কেন্দ্র) ক্যাম্প স্থাপন করে। এ ক্যাম্পে মুক্তিযোদ্ধা ও সাধারণ মানুষদের ধরে এনে তাদের ওপর নির্মম নির্যাতন চালানো হতো। নির্যাতনের পর তাদের হত্যা করে গণকবর দেয়া হতো।"
+        }
+      ]
+    },
+    "narsingdi-hatubhanga-rail-bridge-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় পাকিস্তানি হানাদার বাহিনী নরসিংদীর রায়পুরার হাটুভাঙ্গা রেলসেতুকে বধ্যভূমিতে পরিণত করে। এখানে তারা অনেক মানুষকে হত্যা করে।",
+      "summaryEn": "During the Liberation War the Pakistani forces turned the Hatubhanga railway bridge in Raipura, Narsingdi, into a killing site, where they killed many people.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ (সংখ্যা অনির্দিষ্ট)",
+        "displayEn": "Many people (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many people",
+            "note": "Liberation War Museum compilation citing Daily Sangbad (3 Feb 1972), Hasan p. 367, Biswas p. 24"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-sangbad-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371327,
+          "archiveUrl": "https://songramernotebook.com/archives/371327",
+          "evidenceSnippetBn": "একাত্তরে স্বাধীনতা যুদ্ধ চলাকালে পাক হানাদার বাহিনী নরসিংদীর রায়পুরার হাটুভাঙ্গা রেলসেতুকে এক বধ্যভূমিতে পরিণত করে এবং এখানে তারা অনেককে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371327,
+          "archiveUrl": "https://songramernotebook.com/archives/371327",
+          "evidenceSnippetBn": "একাত্তরে স্বাধীনতা যুদ্ধ চলাকালে পাক হানাদার বাহিনী নরসিংদীর রায়পুরার হাটুভাঙ্গা রেলসেতুকে এক বধ্যভূমিতে পরিণত করে এবং এখানে তারা অনেককে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371327,
+          "archiveUrl": "https://songramernotebook.com/archives/371327",
+          "evidenceSnippetBn": "একাত্তরে স্বাধীনতা যুদ্ধ চলাকালে পাক হানাদার বাহিনী নরসিংদীর রায়পুরার হাটুভাঙ্গা রেলসেতুকে এক বধ্যভূমিতে পরিণত করে এবং এখানে তারা অনেককে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484928,
+          "archiveUrl": "https://songramernotebook.com/archives/484928",
+          "evidenceSnippetBn": "এ ছাড়া রায়পুরার হাঁটুভাঙা এবং বাদুয়ার চর রেলসেতুকেও পাকসেনারা বধ্যভূমিতে পরিণত করে।"
+        }
+      ]
+    },
+    "narsingdi-baduarchar-rail-bridge-killing-field": {
+      "summaryBn": "নরসিংদীর বাদুয়ারচর রেল সেতু ছিল পাকিস্তানি বাহিনীর ব্যবহৃত একটি বধ্যভূমি। মুক্তিযুদ্ধ কোষে রায়পুরার হাঁটুভাঙা রেলসেতুর সঙ্গে এটিকেও পাকসেনাদের বধ্যভূমি হিসেবে উল্লেখ করা হয়েছে।",
+      "summaryEn": "The Baduarchar railway bridge in Narsingdi was used by the Pakistani forces as a killing site. Muktijuddho Kosh names it, together with Raipura's Hatubhanga railway bridge, among the bridges the soldiers turned into killing grounds.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনির্দিষ্ট",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Not stated",
+            "note": "Liberation War Museum compilation citing Daily Sangbad (3 Feb 1972), Hasan p. 367, Biswas p. 24"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-sangbad-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371328,
+          "archiveUrl": "https://songramernotebook.com/archives/371328",
+          "evidenceSnippetBn": "নরসিংদী বাদুয়ারচর রেল সেতু ছিল পাকবাহিনী ব্যবহৃত একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371328,
+          "archiveUrl": "https://songramernotebook.com/archives/371328",
+          "evidenceSnippetBn": "নরসিংদী বাদুয়ারচর রেল সেতু ছিল পাকবাহিনী ব্যবহৃত একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371328,
+          "archiveUrl": "https://songramernotebook.com/archives/371328",
+          "evidenceSnippetBn": "নরসিংদী বাদুয়ারচর রেল সেতু ছিল পাকবাহিনী ব্যবহৃত একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484928,
+          "archiveUrl": "https://songramernotebook.com/archives/484928",
+          "evidenceSnippetBn": "এ ছাড়া রায়পুরার হাঁটুভাঙা এবং বাদুয়ার চর রেলসেতুকেও পাকসেনারা বধ্যভূমিতে পরিণত করে।"
+        }
+      ]
+    },
+    "narsingdi-sankhola-bridge-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় পাকিস্তানি হানাদার বাহিনী নরসিংদীর সানখোলা সেতু এলাকাকে বধ্যভূমিতে পরিণত করে। বিভিন্ন জায়গা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হতো।",
+      "summaryEn": "During the Liberation War the Pakistani forces turned the area around the Sankhola bridge in Narsingdi into a killing site, bringing Bengalis seized from different places here to be killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনির্দিষ্ট",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Not stated",
+            "note": "Liberation War Museum compilation citing Daily Sangbad (3 Feb 1972), Hasan p. 367, Biswas p. 24"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-sangbad-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371325,
+          "archiveUrl": "https://songramernotebook.com/archives/371325",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধকালীন সময়ে নরসিংদীর সানখোলা সেতু এলাকাকে পাক হানাদার বাহিনী এক বধ্যভূমিতে পরিণত করেছিল। তারা বিভিন্ন জায়গা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371325,
+          "archiveUrl": "https://songramernotebook.com/archives/371325",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধকালীন সময়ে নরসিংদীর সানখোলা সেতু এলাকাকে পাক হানাদার বাহিনী এক বধ্যভূমিতে পরিণত করেছিল। তারা বিভিন্ন জায়গা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371325,
+          "archiveUrl": "https://songramernotebook.com/archives/371325",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধকালীন সময়ে নরসিংদীর সানখোলা সেতু এলাকাকে পাক হানাদার বাহিনী এক বধ্যভূমিতে পরিণত করেছিল। তারা বিভিন্ন জায়গা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484928,
+          "archiveUrl": "https://songramernotebook.com/archives/484928",
+          "evidenceSnippetBn": "এ ছাড়া পুটিয়া সেতু, সানখোলা সেতু এবং খাসিরদিয়াতে বিভিন্ন অঞ্চল থেকে ধরে আনা বাঙালিদের হত্যা করা হতো।"
+        }
+      ]
+    },
+    "narsingdi-algi-killing-site": {
+      "summaryBn": "নরসিংদী সদরের নুরালাপুর ইউনিয়নের আলগীতে মুক্তিযোদ্ধাদের একটি ক্যাম্প ছিল। ১৯৭১ সালের ১৬ অক্টোবর ভোররাতে স্থানীয় রাজাকারদের সহায়তায় পাকিস্তানি বাহিনী ক্যাম্পটি দখল করে ঘুমন্ত ৬ জন মুক্তিযোদ্ধাকে ধরে কাঁঠাল গাছে বেঁধে গুলি করে হত্যা করে এবং লাশ পুকুরে ফেলে দেয়। গ্রামবাসীদের প্রাণ বাঁচাতে নিজের পরিচয় দেওয়া মুক্তিযোদ্ধা আনোয়ারকেও গাছে বেঁধে গুলি ও বেয়োনেট চালিয়ে হত্যা করা হয়। আরেক বর্ণনায় আলগী-তরুণী ভূঁইয়ার বাড়ির সম্মুখযুদ্ধে ১১ জন মুক্তিযোদ্ধা শহীদ হওয়ার কথা বলা হয়েছে।",
+      "summaryEn": "Freedom fighters had a camp at Algi in Nuralapur union, Narsingdi Sadar. In the early hours of 16 October 1971, guided by local Razakars, Pakistani troops overran it, tied six sleeping freedom fighters to jackfruit trees, shot them and threw the bodies into a pond. A freedom fighter named Anwar, who identified himself to spare captured villagers, was also tied to a tree, shot and bayoneted. Another account states that 11 freedom fighters were martyred in the fighting at Algi and Taruni Bhuiyan's house.",
+      "date": {
+        "iso": "1971-10-16",
+        "displayBn": "১৬ অক্টোবর ১৯৭১ (ভোররাত)",
+        "displayEn": "16 October 1971 (before dawn)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৬ জন মুক্তিযোদ্ধা ও মুক্তিযোদ্ধা আনোয়ার, আরও কয়েকটি লাশ পুকুরে ফেলা হয় (স্থানীয় মুক্তিযোদ্ধাদের বর্ণনা); অন্য বর্ণনায় ১১ জন মুক্তিযোদ্ধা শহীদ",
+        "displayEn": "6 freedom fighters plus freedom fighter Anwar, with several more bodies dumped in the pond (local freedom fighters' accounts); another account gives 11 freedom fighters martyred",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "6 freedom fighters + Anwar; several more bodies in the pond",
+            "note": "Unsourced archive post 371288 (testimonies of local freedom fighters)"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "11 freedom fighters martyred",
+            "note": "Unsourced archive post 371329 (district freedom fighter commander)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "আনোয়ার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371288,
+          "archiveUrl": "https://songramernotebook.com/archives/371288",
+          "evidenceSnippetBn": "তারপর সেনারা তাকে কাঁঠাল গাছের সঙ্গে বেঁধে প্রথমে গুলি করে, পরে বেয়োনেট দিয়ে খুঁচিয়ে খুঁচিয়ে হত্যা করে পুকুরে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371288,
+          "archiveUrl": "https://songramernotebook.com/archives/371288",
+          "evidenceSnippetBn": "নরসিংদী জেলা মুক্তিযোদ্ধা কমান্দার মোতালিব পাঠান বলেন, ১৯৭১ সালের ১৬ অক্টোবর রাত আনুমানিক সাড়ে তিনটা থেকে চারটার দিকে স্থানীয় রাজাকারদের সঙ্গে নিয়ে জঙ্গলের ভেতর দিয়ে তারা আমাদের ক্যাম্প দখল করে নেয়। পাক বাহিনী ঘুমন্ত ৬ জন মুক্তিযোদ্ধাকে ধরে ফেলে এবং তাঁদের কাঁঠাল গাছের সঙ্গে বেঁধে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371329,
+          "archiveUrl": "https://songramernotebook.com/archives/371329",
+          "evidenceSnippetBn": "নরসিংদী সদর উপজেলার নুরালাপুর ইউনিয়নের আলগী, তরুণী ভূঁইয়ার বাড়িতে পাকিস্তানি বাহিনীর ক্যাম্পে মুক্তিবাহিনীর সঙ্গে সম্মুখ যুদ্ধে ১১ মুক্তিযোদ্ধা শহীদ হন।"
+        }
+      ]
+    },
+    "narsingdi-rainadi-massacre": {
+      "summaryBn": "নরসিংদী সদর উপজেলার রাইনাদী তারা পুকুর পাড়ে ১৯৭১ সালের ৪ এপ্রিল ভোরে জেলার প্রথম যুদ্ধ হয়, যাতে ২৫ জন পাকিস্তানি সেনা নিহত হয়। এর পর পাকিস্তানি সেনারা ১৭ জন গ্রামবাসীকে গুলি করে হত্যা করে।",
+      "summaryEn": "The first battle in the area took place at dawn on 4 April 1971 at Tara Pukur Par in Rainadi, Narsingdi Sadar, in which 25 Pakistani soldiers were killed. Afterwards the Pakistani troops shot dead 17 villagers.",
+      "date": {
+        "iso": "1971-04-04",
+        "displayBn": "৪ এপ্রিল ১৯৭১",
+        "displayEn": "4 April 1971"
+      },
+      "casualties": {
+        "min": 17,
+        "max": 17,
+        "displayBn": "১৭ জন গ্রামবাসী",
+        "displayEn": "17 villagers",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "17 villagers",
+            "note": "Unsourced archive post 371329"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371329,
+          "archiveUrl": "https://songramernotebook.com/archives/371329",
+          "evidenceSnippetBn": "নরসিংদী সদর উপজেলার রাইনাদী তারা পুকুর পাড়ে প্রথম যুদ্ধ হয়। ’৭১ এর ৪ এপ্রিল ভোরে এ যুদ্ধে ২৫ পাকিস্তানি সেনা নিহত হয়। এরপর পাকিস্তানি সেনারা ১৭ জন গ্রামবাসীকে গুলি করে হত্যা করে।"
+        }
+      ]
+    }
+  }
+}

@@ -8,8 +8,8 @@
   },
   "sites": {
     "narayanganj-adamjee-killing-field": {
-      "summaryBn": "১৯৭১ সালের মুক্তিযুদ্ধ চলাকালে পাকিস্তানি হানাদার বাহিনী ও তাদের স্থানীয় দোসররা বিভিন্ন স্থান থেকে বহু নিরীহ বাঙালিকে ধরে এনে নারায়ণগঞ্জের সিদ্ধিরগঞ্জ এলাকার আদমজীনগর শিমুলপাড়া ব্লকে হত্যা করে। নিহতদের মরদেহ এলাকার বিভিন্ন কল-কারখানার আঙ্গিনায় এবং রাস্তার পাশে মাটিচাপা দেওয়া হয়।",
-      "summaryEn": "During the 1971 Liberation War, Pakistani occupation forces and local collaborators abducted numerous Bengalis from surrounding areas and killed them at Adamjeenagar Shimulpara Block in Siddhirganj, Narayanganj. The victims' bodies were buried inside nearby factory compounds and along roadsides.",
+      "summaryBn": "মুক্তিযুদ্ধের সময় পাকিস্তানি বাহিনী ও তাদের দোসররা বিভিন্ন স্থান থেকে বহু নিরীহ বাঙালিকে ধরে এনে সিদ্ধিরগঞ্জের আদমজীনগর জুট মিলসের ভেতরে শিমুলপাড়া ব্লকের বিহারি কলোনিতে হত্যা করে; স্থানটি ‘যমঘর’ নামে পরিচিতি পায়। জালকুড়ি, গোদনাইল, চিটাগাং রোড, ডেমরা ও নারায়ণগঞ্জ সড়কে যানবাহন থামিয়ে যুবক ও শ্রমিকদের ধরে এনে রাজাকার ও বিহারি সহযোগীদের হাতে তুলে দেওয়া হতো, যারা ধারালো অস্ত্র ও বৈদ্যুতিক শক দিয়ে তাঁদের হত্যা করত। লাশ পাশের পুকুরে, পাম্পের মুখে বা পাঁচিলের ওপাশে ফেলা হতো, কিছু লাশ কল-কারখানার আঙ্গিনা ও রাস্তার পাশে মাটিচাপা দেওয়া হয়। স্বাধীনতার পরপরই মিলের শ্রমিকরা এখানকার একটি ডোবা থেকে বহু নরকঙ্কাল উদ্ধার করেন।",
+      "summaryEn": "During the Liberation War, Pakistani forces and their collaborators brought numerous Bengalis from different places to the Bihari colony of Shimulpara Block inside Adamjeenagar Jute Mills, Siddhirganj, and killed them there; the place became known as the \"Jamghar\" (house of death). Young men and workers seized from vehicles stopped on the Jalkuri, Godnail, Chittagong Road, Demra and Narayanganj roads were handed to Razakars and Bihari collaborators, who killed them with sharp weapons and electric shocks. Bodies were thrown into an adjoining pond, the mouth of a drainage pump or over a boundary wall, and some were buried in factory yards and beside roads; soon after liberation, mill workers recovered many skeletons from a pond here.",
       "date": {
         "iso": "1971",
         "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
@@ -25,12 +25,30 @@
             "sourceId": "gyankosh-vol4",
             "estimate": "Numerous Bengalis killed and buried inside factory yards and along roadsides",
             "note": "Documented under Adamjeenagar Shimulpara Block in the Dhaka & environs entry of Bangladesh Muktijuddho Gyankosh Vol. 4"
+          },
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Countless people killed at the Shimulpara \"Jamghar\" until 16 December",
+            "note": "Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Numerous skeletons recovered from a pond soon after liberation; many Adamjeenagar workers also killed",
+            "note": "Rozina Kader and Rita Bhowmik entries"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Human skeletons and bones recovered from the pond after liberation",
+            "note": "Account attributed to Narayanganj Sadar Upazila freedom-fighter commander Fazlul Haq"
           }
         ]
       },
       "perpetrators": [
         "Pakistan Army",
-        "Local collaborators"
+        "Local collaborators",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators",
+        "Badsha Member (Muslim League)"
       ],
       "namedMartyrs": [],
       "memorialStatus": null,
@@ -43,6 +61,1123 @@
           "archivePostId": 499526,
           "archiveUrl": "https://songramernotebook.com/archives/499526",
           "evidenceSnippetBn": "আদমজীনগর শিমুলপাড়া ব্লক: পাকিস্তানি বাহিনী ও তাদের দোসররা বিভিন্ন স্থান থেকে বহু বাঙালিদের ধরে এনে শিমুলপাড়া ব্লকে হত্যা করে। তাদের লাশ বিভিন্ন কল- কারখানার আঙ্গিনা এবং রাস্তার পাশে মাটিচাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503585,
+          "archiveUrl": "https://songramernotebook.com/archives/503585",
+          "evidenceSnippetBn": "অনেককে শিমুলপাড়া বিহারি কলোনির যমঘরে নিয়ে রাজাকাররা ধারালো ছুরি দিয়ে জবাই করত। মুসলিম লীগ-এর বাদশা মেম্বারসহ বিহারি যুবকরা ছিল নির্মম নির্যাতন ও হত্যাকাণ্ডের মূল হোতা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রোজিনা কাদের",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484175,
+          "archiveUrl": "https://songramernotebook.com/archives/484175",
+          "evidenceSnippetBn": "স্বাধীনতার অব্যবহিত পরেই এই বধ্যভুমিটির সন্ধান পাওয়া গিয়েছিল। আদমজী জুট মিলের বেশ কিছু শ্রমিক এখানকার একটি ডোবা থেকে বহুসংখ্যক নরকঙ্কাল উদ্ধার করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371382,
+          "archiveUrl": "https://songramernotebook.com/archives/371382",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ সদর উপজেলার সিদ্ধিরগঞ্জের বিলুপ্ত আদমজী জুটি মিলের বিহারি ক্যাম্প ‘জম ঘর’ হিসেবে পরিচিত ছিল। ১৯৭১ সালে পাকিস্তানি হানাদার বাহিনী জুট মিলের পাম্প হাউজের ভেতরে নিরীহ মানুষ ও মুক্তিযোদ্ধাদের ধরে এনে নির্যাতনের ও গুলি করে হত্যার পর পানির পাম্প দিয়ে লাশ ধুয়ে নদীতে ফেলে দিতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484920,
+          "archiveUrl": "https://songramernotebook.com/archives/484920",
+          "evidenceSnippetBn": "প্রতিদিন হাজার হাজার নিরপরাধ যুবক শ্রমিককে ধরে আনত শিমুলপাড়া বিহারি কলোনিতে। এখানে অবস্থিত যমঘরে পাকসেনারা চেক করে ছেড়ে দিত রাজাকারদের হাতে। মুসলিম লীগের বাদশা মেম্বার ও বিহারি যুবকরা ধারাল অস্ত্র দিতে তাদের জবাই করত। কখনো ইলেকট্রিক শক দিয়ে তাদের হত্যা করত।"
+        }
+      ]
+    },
+    "narayanganj-adamjee-jute-godown-pond-killing-field": {
+      "summaryBn": "আদমজীনগর জুট মিলসের ২নং মিলে পাকিস্তানি সেনাদের একটি ক্যাম্প ছিল। নরসিংদী, আড়াইহাজার, বরপা, তারাবো, কাঁচপুর ও গুদারাঘাট থেকে মুক্তিযোদ্ধা সন্দেহে বা যাত্রীবাহী বাস থামিয়ে ধরে আনা যুবকদের পাট গুদামের ক্যান্টিনের দক্ষিণে পুকুরপাড়ে জিজ্ঞাসাবাদ ও নির্যাতনের পর নর্দমার পাশে দাঁড় করিয়ে গুলি করে হত্যা করা হতো। লাশ নর্দমার স্রোতে পুকুরে যেত অথবা পাশের একটি গভীর কূপে ফেলা হতো। এখানে নারীদেরও ধরে এনে নির্যাতনের পর হত্যা করা হয়; ১৬ ডিসেম্বর মুমূর্ষু অবস্থায় উদ্ধার হওয়া বীণা নামে এক নারী চিকিৎসকের কাছে নেওয়ার পথে মারা যান।",
+      "summaryEn": "The Pakistan Army kept a camp at the No. 2 mill of Adamjeenagar Jute Mills. Young men seized as suspected freedom fighters from Narsingdi, Araihazar, Barpa, Tarabo, Kanchpur and Gudaraghat, or pulled off passenger buses, were interrogated and tortured at the pond south of the jute-godown canteen, then shot beside a deep drain. Bodies either washed into the pond or were thrown into a deep pit nearby. Women were also brought here, abused and killed; a woman named Bina, found near death on 16 December, died while being taken to a doctor.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মার্চ – ডিসেম্বর ১৯৭১",
+        "displayEn": "March – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য যুবক ও নারী",
+        "displayEn": "Countless young men and women",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "Countless people killed between March and December",
+            "note": "Rita Bhowmik entries (two separate entries in Vol. 1)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Captured youths interrogated and shot; bodies thrown into a pit",
+            "note": "Rita Bhowmik entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "বীণা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496846,
+          "archiveUrl": "https://songramernotebook.com/archives/496846",
+          "evidenceSnippetBn": "আদমজীনগর জুট মিলসের ২নং পাট গুদামের ক্যান্টিনের দক্ষিণ পাশে পুকুর পাড়ে পাকবাহিনী মার্চ থেকে ডিসেম্বরের মধ্যে অসংখ্য মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496820,
+          "archiveUrl": "https://songramernotebook.com/archives/496820",
+          "evidenceSnippetBn": "আদমজী জুট মিলস পুকুরপাড় বধ্যভূমি (নারায়ণগঞ্জ) নারায়ণগঞ্জ জেলার সিদ্ধিরগঞ্জ এলাকায় অবস্থিত। এখানকার মিলে অবস্থিত ক্যাম্পের পাকসেনারা নরসিংদী, আড়াইহাজার, বরপা, তারাবাে, কাঁচপুর ও গুদারাঘাট থেকে মুক্তিযােদ্ধা সন্দেহে, কখনাে বা যাত্রীবাহী বাস থামিয়ে যুবকদের ধরে ২নং মিলের পাটগুদামের ক্যান্টিনের দক্ষিণ পাশে পুকুরপাড়ে নিয়ে আসত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484920,
+          "archiveUrl": "https://songramernotebook.com/archives/484920",
+          "evidenceSnippetBn": "আড়াইহাজার, নরসিংদী, বরপা, তারাবো, কাচপুর, গুদারঘাট হতে মুক্তিযোদ্ধা সন্দেহে ধরে আনত নিরীহ যুবকদের। আদমজীর ২নং মিলের পাটগুদামের কেন্টিনের দক্ষিণ পাশে পুকুরের সামনে।"
+        }
+      ]
+    },
+    "narayanganj-adamjee-new-colony-teddygate-killing-field": {
+      "summaryBn": "আদমজীনগর জুট মিলের নিউ কলোনি টেডিগেটের খালের পাড়ে পাকিস্তানি সেনাদের একটি ক্যাম্প ছিল। সিদ্ধিরগঞ্জ, নারায়ণগঞ্জ, চিটাগাং রোড, গোদনাইল ও মিজিমিজি থেকে ধরে আনা মানুষদের এখানে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে হত্যার পর খালের পাশের একটি কূপে ফেলা হতো। ১৭ আগস্ট সাপ্তাহিক বেতনের দিন বিহারি রাজাকাররা কর্মস্থল থেকে শ্রমিকদের তুলে আনে; সেদিন মেডিক্যাল কম্পাউন্ডার কালা চান্দ ওরফে কালু মিয়াসহ ১৭-১৮ জন শ্রমিককে হত্যা করা হয়।",
+      "summaryEn": "The Pakistan Army had a camp on the canal bank at the New Colony Teddygate of Adamjeenagar Jute Mills. People seized from Siddhirganj, Narayanganj, Chittagong Road, Godnail and Mizmizi were lined up here and shot, and their bodies dumped into a well beside the canal. On 17 August, the weekly pay day, Bihari Razakars took workers from their workplaces; that day 17–18 workers, including medical compounder Kala Chand alias Kalu Mia, were killed here.",
+      "date": {
+        "iso": "1971-08-17",
+        "displayBn": "১৭ আগস্ট ১৯৭১ (এছাড়া এপ্রিল – ডিসেম্বর জুড়ে হত্যাকাণ্ড)",
+        "displayEn": "17 August 1971 (killings also continued April – December)"
+      },
+      "casualties": {
+        "min": 17,
+        "max": null,
+        "displayBn": "বহু; ১৭ আগস্ট একদিনেই ১৭-১৮ জন শ্রমিক",
+        "displayEn": "Many; 17–18 workers on 17 August alone",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "17–18 workers shot on 17 August, plus named workers killed by Bihari Razakars",
+            "note": "Rita Bhowmik entry (Dhaka Baju Teddygate)"
+          },
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "Many killed April–December; 17–18 workers on 17 August",
+            "note": "Rita Bhowmik entry (New Colony Teddygate)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "কালা চান্দ ওরফে কালু মিয়া",
+        "কুব্বত মিস্ত্রি",
+        "আব্দুল খালেক",
+        "আব্দুল লতিফ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499502,
+          "archiveUrl": "https://songramernotebook.com/archives/499502",
+          "evidenceSnippetBn": "বিহারি রাজাকাররা তাকে কর্তব্যরত অবস্থায় কর্মস্থল থেকে ঢাকা বাজু টেডিগেট খালের পাশে এনে হত্যা করে। একই দিন পাকসেনারা ১৭-১৮ জন শ্রমিককে এভাবে ধরে এনে গুলি করে হত্যা করে ঐ কূপে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496818,
+          "archiveUrl": "https://songramernotebook.com/archives/496818",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ জেলার সিদ্ধিরগঞ্জ উপজেলার আদমজীনগর জুট মিলের নিউকলােনি টেডিগেট-এর খালের পাড়ে পাকিস্তানি সেনাদের একটি ক্যাম্প ছিল। এ ক্যাম্পে এপ্রিল থেকে ডিসেম্বরের মধ্যে পাকসেনা ও রাজাকাররা অনেক মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "narayanganj-adamjee-ansar-club-killing-field": {
+      "summaryBn": "আদমজীনগর জুট মিলের ঢাকা বাজু আনসার ক্লাবে পাকিস্তানি সেনাদের একটি ক্যাম্প ছিল। অবাঙালি রাজাকাররা মিলের নিরপরাধ শ্রমিকদের টাকা-পয়সা লুট করে তাঁদের মুক্তিযোদ্ধা বলে পরিচয় দিয়ে এখানে সেনাদের হাতে তুলে দিত, এরপর তাঁদের গুলি করে হত্যা করা হতো। লাশ ফেলার জন্য ক্লাবের পাশে একটি বড় কূপ খনন করা হয়েছিল। ১নং ওয়ার্কশপের মেকানিক মুক্তিযোদ্ধা তৌফিক আহমদকে কর্মস্থল থেকে ধরে এনে এখানে হত্যা করা হয়।",
+      "summaryEn": "The Pakistan Army had a camp at the Dhaka Baju Ansar Club of Adamjeenagar Jute Mills. Non-Bengali Razakars robbed innocent mill workers, denounced them as freedom fighters and handed them to the soldiers, who shot them here. A large pit was dug beside the club to dispose of the bodies. Freedom fighter Taufiq Ahmad, a mechanic at the No. 1 workshop, was seized at work and killed here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "April – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য শ্রমিক ও সাধারণ মানুষ",
+        "displayEn": "Countless workers and civilians",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "Countless people killed April–December",
+            "note": "Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "Workers shot and dumped in a pit; one named freedom fighter",
+            "note": "Rita Bhowmik entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "তৌফিক আহমদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499503,
+          "archiveUrl": "https://songramernotebook.com/archives/499503",
+          "evidenceSnippetBn": "এই আনসার ক্লাবেই ছিল পাকসেনাদের ক্যাম্প। রাজাকাররা জুট মিলস-এ কর্মরত নিরপরাধ শ্রমিকদের ধরে এখানে নিয়ে আসত। তারপর তাদের টাকা-পয়সা লুট করে পাকসেনাদের কাছে তাদের মুক্তিযোদ্ধা বলে পরিচয় দিত। তখন পাকসেনারা তাদের গুলি করে হত্যা করত।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496819,
+          "archiveUrl": "https://songramernotebook.com/archives/496819",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ জেলার সিদ্ধিরগঞ্জের আদমজীনগর জুট মিলের ঢাকা বাজু আনসার ক্লাবে পাকিস্তানি সেনাদের একটি ক্যাম্প ছিল। এ ক্যাম্পে পাকিস্তানি সেনারা এপ্রিল থেকে ডিসেম্বর পর্যন্ত অসংখ্য মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "narayanganj-godnail-so-company-mass-grave": {
+      "summaryBn": "মার্চের শেষে পাকিস্তানি সেনারা সিদ্ধিরগঞ্জের গোদনাইলে এস ও কোম্পানিতে (বর্তমান মেঘনা অয়েল কোম্পানি) ক্যাম্প স্থাপন করে। বিভিন্ন এলাকা থেকে ধরে আনা নিরীহ মানুষ ও যুবকদের শীতলক্ষ্যা নদীর পাড়ে কোম্পানির জেটিতে হত্যা করে লাশ নদীতে ফেলা হতো। নির্মাণাধীন ৫ নং তেলের ট্যাংকের খোঁড়া গর্তটি এপ্রিলের পর থেকে লাশ ফেলার কাজে ব্যবহৃত হয়; ট্রাকে করে আনা প্রায় ৫০০-৬০০ লাশ সেখানে ফেলা হয়। স্বাধীনতার পর ডিপো থেকে মানুষের হাড়গোড় পাওয়া যায়।",
+      "summaryEn": "At the end of March the Pakistan Army set up a camp at the S.O. Company depot (now Meghna Oil) in Godnail, Siddhirganj. Civilians and young men seized from different areas were killed on the company jetty on the Shitalakshya and their bodies thrown into the river. From April onward the excavation for the unfinished No. 5 oil tank was used as a dumping pit, into which some 500–600 bodies brought by truck were thrown. Human bones were found at the depot after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মার্চের শেষ – ডিসেম্বর ১৯৭১ (ক্যাম্প স্থাপন ২৭ বা ২৯ মার্চ, সূত্রভেদে)",
+        "displayEn": "Late March – December 1971 (camp set up on 27 or 29 March, per source)"
+      },
+      "casualties": {
+        "min": 500,
+        "max": 600,
+        "displayBn": "প্রায় ৫০০-৬০০ লাশ (৫ নং ট্যাংকের গর্তে); জেটিতে ২০-৩০ জন যুবক হত্যা",
+        "displayEn": "~500–600 bodies (in the No. 5 tank pit); 20–30 young men killed on the jetty",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "20–30 young men killed on the jetty; 500–600 bodies dumped in the tank pit",
+            "note": "Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "About 500–600 bodies thrown into the pit",
+            "note": "Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Human bones found after liberation",
+            "note": "Account attributed to freedom-fighter commander Fazlul Haq"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No marker at the site, per the freedom-fighter commander quoted in the source.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497634,
+          "archiveUrl": "https://songramernotebook.com/archives/497634",
+          "evidenceSnippetBn": "কোম্পানির বর্তমান ৫নং তেলের ট্যাংকের নিচে ছিল একটি গণকবর। এখানে রয়েছে শতশত মানুষের লাশ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484920,
+          "archiveUrl": "https://songramernotebook.com/archives/484920",
+          "evidenceSnippetBn": "বর্তমান ৫ নং তেলের ট্যাংকির নিচে রয়েছে অসংখ্য মানুষের লাশ। যুদ্ধকালীন সময়ে ট্যাংকটি তৈরির জন্যে খননকাজ শুরু হয়। যুদ্ধের জন্যে কাজটি বন্ধ হয়ে যায়। পাকসেনারা এই গর্তটি লাশ ফেলার কাজে ব্যবহার করে। বিভিন্ন জায়গা থেকে ট্রাক বোঝাই প্রায় ৫০০-৬০০ লাশ এই গর্তে ফেলা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371383,
+          "archiveUrl": "https://songramernotebook.com/archives/371383",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ সদর উপজেলার সিদ্ধিরগঞ্জের গোদনাইলে বাংলাদেশ পেট্রোলিয়াম কর্পোরেশন নিয়ন্ত্রণাধীন মেঘ্না প্রেট্রোলিয়াম ডিপোতে (তৎকালীন এসও) গণকবর রয়েছে। একাত্তরের ২৯ মার্চ পাকিস্তানি হানাদার বাহিনী ক্যাম্প বসিয়ে সেখানে সাধারণ মানুষ ও মুক্তিযোদ্ধাদের ধরে এনে নির্যাতন করে হত্যা করতো।"
+        }
+      ]
+    },
+    "narayanganj-godnail-burma-eastern-padma-oil-killing-field": {
+      "summaryBn": "সিদ্ধিরগঞ্জের গোদনাইলে বার্মা ইস্টার্ন (বর্তমান পদ্মা অয়েল কোম্পানি) ডিপোতে পাকিস্তানি সেনাদের একটি বড় ঘাঁটি ছিল। প্রত্যক্ষদর্শী বিশুরাম ডোমের ভাষ্যমতে, এখানে প্রতিদিন ৮-১০ জন পুরুষকে সারিবদ্ধ করে হত্যা করা হতো, নারীদের ধরে এনে নির্যাতনের পর হত্যা করা হতো এবং লাশ শীতলক্ষ্যা নদীতে ফেলা হতো। ৮ এপ্রিল লক্ষ্মীনারায়ণ কটন মিলের শ্রমিক কোয়ার্টার ঘিরে ধরে আনা অন্তত ১৮ জন কর্মচারীকে বার্মা ইস্টার্নের জেটিতে মেশিনগানের গুলিতে হত্যা করা হয়; তিন দিন পর তাঁদের লাশ নদীতে ভেসে মিলের পাশে কূলে ভেড়ে।",
+      "summaryEn": "The Burma Eastern depot (now Padma Oil) at Godnail, Siddhirganj, was a major Pakistan Army base. According to eyewitness Bishuram Dom, eight to ten men were lined up and killed there daily, women were brought in, abused and killed, and the bodies were thrown into the Shitalakshya. On 8 April troops surrounded the worker quarters of the Lakshminarayan Cotton Mill and took at least 18 employees to the Burma Eastern jetty, where they were machine-gunned; three days later their bodies washed ashore beside the mill.",
+      "date": {
+        "iso": "1971-04-08",
+        "displayBn": "৮ এপ্রিল ১৯৭১ (লক্ষ্মীনারায়ণ কটন মিলের কর্মচারী হত্যা); মুক্তিযুদ্ধকালজুড়ে হত্যা ও নির্যাতন",
+        "displayEn": "8 April 1971 (killing of Lakshminarayan Cotton Mill employees); killings and torture throughout the war"
+      },
+      "casualties": {
+        "min": 18,
+        "max": null,
+        "displayBn": "৮ এপ্রিল অন্তত ১৮ জন (নামসহ); প্রত্যক্ষদর্শীর ভাষ্যে প্রতিদিন ৮-১০ জন পুরুষ",
+        "displayEn": "At least 18 named on 8 April; eyewitness says 8–10 men killed daily",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "18 named Lakshminarayan Cotton Mill employees on 8 April; 8–10 men daily per eyewitness Bishuram Dom",
+            "note": "Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "People brought to the jetty, tortured, killed and thrown into the river",
+            "note": "No figure given"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Sabdar Khan and Yakub Khan (guided the troops to Lakshminarayan Cotton Mill)"
+      ],
+      "namedMartyrs": [
+        "খোকা মিঞা",
+        "আব্দুল খলিল",
+        "বিশ্বনাথ পাল",
+        "রমাকান্ত দাস",
+        "অরুণ চন্দ্র আইচ",
+        "ধীনেশ দাস",
+        "দীলিপ দাস",
+        "গীরিন বসাক",
+        "যোগেশ দাস",
+        "চিন্তাহরণ দে",
+        "বঙ্কিম বিহারি রায়",
+        "গোপাল দে",
+        "কালিপদ সিং",
+        "সতীশ দে",
+        "আশা রঞ্জন শীল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371384,
+          "archiveUrl": "https://songramernotebook.com/archives/371384",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ সদর উপজেলার সিদ্ধিরগঞ্জের গোদনাইলে বাংলাদেশ পেট্রোলিয়াম কর্পোরেশনের নিয়ন্ত্রণাধীন পদ্মা পেট্রোলিয়াম ডিপোতে (বার্মা স্ট্যান্ড) জেটিতে মানুষদের ধরে এনে নির্যাতন করে হত্যা করে লাশ নদীতে ফেলে দিতো পাকিস্তানি হানাদার বাহিনী।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484920,
+          "archiveUrl": "https://songramernotebook.com/archives/484920",
+          "evidenceSnippetBn": "খোকা মিঞা, আব্দুল খলিল, বিশ্বনাথ পাল, রমাকান্ত দাস, অরুণ চন্দ্র আইচ, ধীনেশ দাস, দীলিপ দাস, গীরিন বসাক, যোগেশ দাস, চিন্তাহরণ দে, বঙ্কিম বিহারি রায়, গোপাল দে, কালিপদ সিং, সতীশ দে, আশা রঞ্জন শীল, পুণ্য চন্দ্র দত্ত, প্রাণেশ দত্ত, মো. মমতাজউদ্দীনকে বার্মা ইস্টার্নের জেটিতে মেশিনগানের গুলিতে হত্যা করে। এই লাশগুলো তিন দিন পর শীতলক্ষ্যা নদীর স্রোতে ভেসে লক্ষ্মীনারায়ণ কটন মিলের পূর্ব পাশে নদীর কিনারে ভেড়ে।"
+        }
+      ]
+    },
+    "narayanganj-godnail-bhangar-pul-killing-field": {
+      "summaryBn": "সিদ্ধিরগঞ্জের গোদনাইল গ্রামের কাছে ডিএনডি বাঁধের ওপর ‘ভাঙার পুল’ নামে পরিচিত একটি সেতু ছিল। পাকিস্তানি সেনারা স্থানীয় স্বাধীনতাবিরোধীদের সহায়তায় নারায়ণগঞ্জের বিভিন্ন স্থান থেকে নিরীহ মানুষ ধরে এনে এই পুলের ওপর হত্যা করত এবং লাশ খালে ফেলে দিত, যা নিষ্কাশন ড্রেন দিয়ে ভেসে জমিতে জমা হতো। ২৮ মার্চ থেকে ১৬ ডিসেম্বরের মধ্যে এখানে অসংখ্য মানুষকে হত্যা করা হয়।",
+      "summaryEn": "A bridge known as \"Bhangar Pul\" stood on the DND embankment near Godnail village, Siddhirganj. With the help of local anti-liberation collaborators, the Pakistan Army brought civilians from across Narayanganj and killed them on the bridge, throwing the bodies into the canal, from where they drifted through drainage outlets and piled up in the fields. Countless people were killed here between 28 March and 16 December.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৮ মার্চ – ১৬ ডিসেম্বর ১৯৭১",
+        "displayEn": "28 March – 16 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Countless people killed",
+            "note": "Rita Bhowmik entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498641,
+          "archiveUrl": "https://songramernotebook.com/archives/498641",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ জেলার সিদ্ধিরগঞ্জ উপজেলার গোদনাইল গ্রামের কাছে ডিএনডি বাঁধের ওপর একটি পুল বা সেতু ছিল। এটি ভাঙার পুল হিসেবে পরিচিত ছিল। পাকিস্তানি সেনারা স্থানীয় স্বাধীনতাবিরোধীদের সহায়তায় নারায়ণগঞ্জ জেলার বিভিন্ন স্থান থেকে নিরীহ মানুষদের ধরে এনে এ পুলের ওপর হত্যা করত। এরপর নিহতদের লাশ খালে ফেলে দিত।"
+        }
+      ]
+    },
+    "narayanganj-fatulla-killing-field": {
+      "summaryBn": "ফতুল্লার পঞ্চবটি-হরিহরপাড়ায় বুড়িগঙ্গার তীরে পাকিস্তান ন্যাশনাল অয়েল ডিপোতে (বর্তমান যমুনা অয়েল ডিপো) ২৭ মার্চ পাকিস্তানি সেনারা স্থানীয় অবাঙালি রাজাকারদের সহায়তায় ক্যাম্প স্থাপন করে এবং পুরো নয় মাস একে নির্যাতন কেন্দ্র ও বধ্যভূমি হিসেবে ব্যবহার করে। মে মাস থেকে ট্রাকে করে আনা হাত-পা বাঁধা বন্দি ইপিআর সদস্যদের রাতে জেটির অগ্রভাগে বা নদীর হাঁটুপানিতে দল বেঁধে দাঁড় করিয়ে গুলি করে লাশ নদীতে ভাসিয়ে দেওয়া হতো। ফাজেলপুরের রাস্তায় যানবাহন থামিয়ে নামানো পুরুষ যাত্রী ও আশপাশের গ্রামবাসীদেরও এখানে হত্যা করা হয়, আর ডিপোর ভেতরের একটি টিন কারখানায় নারীদের ওপর নির্যাতন চালানো হতো।",
+      "summaryEn": "On 27 March the Pakistan Army, aided by local non-Bengali Razakars, set up a camp at the Pakistan National Oil depot (now Jamuna Oil depot) on the Buriganga at Panchabati–Hariharpara, Fatulla, and used it as a torture centre and killing field for the whole nine months. From May, captured EPR personnel brought in by truck, bound hand and foot, were lined up in groups at night on the end of the jetty or in knee-deep water and shot, their bodies set adrift in the river. Male passengers pulled off vehicles on the Fazelpur road and villagers from the surrounding area were also killed here, and women were abused inside a tin factory within the depot.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৭ মার্চ – ১৪ ডিসেম্বর ১৯৭১ (মে মাস থেকে বন্দি ইপিআর সদস্যদের হত্যা)",
+        "displayEn": "27 March – 14 December 1971 (captured EPR personnel killed from May)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত (ইপিআর সদস্যসহ); সঠিক পরিসংখ্যান নেই",
+        "displayEn": "Hundreds, including EPR personnel; no exact count",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "Hundreds of people including EPR soldiers",
+            "note": "Rita Bhowmik entry (Buriganga riverbank, Fazelpur)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Truckloads of captured EPR personnel shot nightly from early May",
+            "note": "Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "No statistics on the number killed",
+            "note": "Local account"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A signboard reading \"বধ্যভূমি\" (killing field) stands on one side of the depot.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371413,
+          "archiveUrl": "https://songramernotebook.com/archives/371413",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ সদর উপজেলার ফতুল্লার পঞ্চবটিতে বাংলাদেশ পেট্রোলিয়াম কর্পোরেশনের নিয়ন্ত্রণাধীন যমুনা অয়েল ডিপো (তৎকালীন ন্যাশনাল অয়েল মিল) মুক্তিযুদ্ধের সময় পাকিস্তানি হানাদার বাহিনী সাধারণ মানুষ ও মুক্তিযোদ্ধাদের হত্যা করে। যুদ্ধকালীন পুরো ৯ মাস নির্যাতন ও বধ্যভূমি হিসেবে ব্যবহার করেছে তারা।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501591,
+          "archiveUrl": "https://songramernotebook.com/archives/501591",
+          "evidenceSnippetBn": "পাকিস্তানি সেনারা স্থানীয় অবাঙালি রাজাকারদের সহায়তায় ২৭শে মার্চ পাকিস্তান ন্যাশনাল তেলের ডিপোতে (বর্তমান যমুনা অয়েল মিল) ক্যাম্প স্থাপন করে। ২৭শে মার্চ থেকে ১৪ই ডিসেম্বর পর্যন্ত তারা এখানে অবস্থানকালে শতশত ইপিআর সৈনিককে চোখ-হাত-পা বেঁধে ট্রাকে করে এখানে নিয়ে আসত। এরপর ৮-১০ জন ইপিআর সৈনিককে একসঙ্গে বেঁধে রাতের অন্ধকারে বুড়িগঙ্গা নদীর পাড়ে ন্যাশনাল তেলের ডিপোর পুরাতন জেটির অগ্রভাগে দাঁড় করিয়ে গুলি করে হত্যা করত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485096,
+          "archiveUrl": "https://songramernotebook.com/archives/485096",
+          "evidenceSnippetBn": "হরিহর পাড়ার পাকিস্তান ন্যাশনাল অয়েল মিল ডিপোতে (বর্তমান যমুনা অয়েল মিল) পাকসেনাদের ক্যাম্প। এখানে মে মাসের ৬-৭ তারিখ থেকে ট্রাক বোঝাই বন্দি ইপিআরদের নিয়ে আসে। তাদের পরনে স্যান্ডো গেঞ্জি ও হাফ প্যান্ট। হাত-পা বাঁধা অবস্থায় এদের একটি ঘরে আটকে রাখে। সন্ধ্যার পর থেকে ভোর ৫টা পর্যন্ত চলত পাকসেনাদের হত্যাযজ্ঞ।"
+        }
+      ]
+    },
+    "narayanganj-fatulla-zamindar-bari-killing-field": {
+      "summaryBn": "২৯ মার্চ সকালে রাজাকারদের সহায়তায় পাকিস্তানি সেনারা ফতুল্লার হরিহরপাড়ার জমিদার বাড়িতে ঢোকে, যেখানে পুলিশ কর্মকর্তা বিশ্বেশর দে সপরিবারে থাকতেন। তিনি পালিয়ে যেতে পারলেও তাঁর ছাত্র পুত্র প্রণব কুমার দে ও আরেকজনকে উঠোনে গুলি করে হত্যা করা হয়। এরপর এলাকার হিন্দু পরিবারগুলোর বাড়িতে রাজাকাররা লুটপাট চালায়।",
+      "summaryEn": "On the morning of 29 March, guided by Razakars, Pakistani troops entered the zamindar house at Hariharpara, Fatulla, where police officer Bishweshar Dey lived with his family. He escaped, but his student son Pronab Kumar Dey and one other man were shot dead in the courtyard. Razakars then looted Hindu households in the area.",
+      "date": {
+        "iso": "1971-03-29",
+        "displayBn": "২৯ মার্চ ১৯৭১",
+        "displayEn": "29 March 1971"
+      },
+      "casualties": {
+        "min": 2,
+        "max": 2,
+        "displayBn": "২ জন",
+        "displayEn": "2",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Pronab Kumar Dey and Khokon Saha shot",
+            "note": "Local account"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Pronab Kumar Dey and his maternal uncle (Bishweshar Dey's brother-in-law) shot",
+            "note": "Rita Bhowmik entry; the second victim is described as a relative, not named"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "প্রণব কুমার দে",
+        "খোকন সাহা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371434,
+          "archiveUrl": "https://songramernotebook.com/archives/371434",
+          "evidenceSnippetBn": "নারায়নগঞ্জ সদর উপজেলার ফতুল্লার ধর্মগঞ্জ হরিহরপুর হাইস্কুল সংলগ্ন জমিদার বাড়িতে ২৯ মার্চ গুলি করে প্রণব কুমার দে ও খোকন সাহা নামের দু’জনকে গুলি করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485096,
+          "archiveUrl": "https://songramernotebook.com/archives/485096",
+          "evidenceSnippetBn": "রাজাকারদের সহায়তায় হানাদার সৈন্যরা হরিহরপাড়া জমিদার বাড়িতে প্রবেশ করে। এখানে দারোগা বাবু বিশ্বেশর দে তাঁর পরিবারবর্গ নিয়ে বাস করতেন। বিশ্বেশর বাবু পাকসেনাদের ভয়ে ৫-১০ মিনিট আগে পেছনের দরজা দিয়ে পালিয়ে যায়। তাঁর বড় ছেলে প্রণব কুমার দে (ছাত্র) ও শ্যালক দরজা তালা লাগিয়ে উঠোনে দাঁড়াতেই পাকিস্তানি সৈন্যদের সামনে পড়ে যায়। সাথে সাথে তাঁদের লক্ষ্য করে গুলি করে। দুজনেই এলিয়ে পড়লেন মৃত্যুর কোলে।"
+        }
+      ]
+    },
+    "narayanganj-pagla-bazar-massacre": {
+      "summaryBn": "২৬ মার্চ বিকেলে পাকিস্তানি সেনারা ফতুল্লা থানার পাগলা বাজারে এসে প্রথমে খলিল নামে এক শ্রমিককে হত্যা করে, এরপর বাজারের মসজিদের ইমাম ও মোয়াজ্জিনসহ কয়েকজনকে এক সারিতে দাঁড় করিয়ে গুলি করে। জেলে হরিদাস ও তাঁর বোনকে হত্যা করা হয় এবং একটি ভলকানাইজিং ওয়ার্কশপে লুকিয়ে থাকা কয়েকজন শ্রমিককে দোকানসহ পুড়িয়ে মারা হয়; বাজারটি জ্বালিয়ে দেওয়া হয়। সূত্রভেদে ইমাম-মোয়াজ্জিনসহ নিহতের সংখ্যা ৬ বা ৭ জন।",
+      "summaryEn": "On the afternoon of 26 March Pakistani troops reached Pagla Bazar in Fatulla thana, first killing a labourer named Khalil and then lining up and shooting several people including the imam and muezzin of the bazar mosque. The fisherman Haridas and his sister were killed, several workers hiding in a vulcanising workshop were burned to death with the shop, and the bazar was set on fire. Sources give six or seven for the group shot together with the imam and muezzin.",
+      "date": {
+        "iso": "1971-03-26",
+        "displayBn": "২৬ মার্চ ১৯৭১",
+        "displayEn": "26 March 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "খলিল; ইমাম-মোয়াজ্জিনসহ ৬-৭ জন; জেলে হরিদাস ও তাঁর বোন; ওয়ার্কশপে পুড়িয়ে মারা কয়েকজন শ্রমিক",
+        "displayEn": "Khalil; 6–7 including the mosque imam and muezzin; fisherman Haridas and his sister; several workers burned in a workshop",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Khalil, then 7 including the imam and muezzin; Haridas and his sister; workers burned in a workshop",
+            "note": "Testimony of Abdul Karim Bhuiyan in the Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "6 including the Pagla mosque imam and muezzin lined up and shot on 26 March",
+            "note": "Testimony of depot watchman Yakub Ali Howlader in the Rozina Kader entry (Aliganj stone depot)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "খলিল",
+        "হরিদাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485096,
+          "archiveUrl": "https://songramernotebook.com/archives/485096",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৫ মার্চের কালরাত্রির পর ২৬ মার্চ শুক্রবার বিকেল ৪টায় আমাদের নারায়ণগঞ্জ মহকুমার ফতুল্লা থানাধীন পাগলা বাজারে এসে হানাদার পাকবাহিনী প্রথমে খলিল নামক এক নিরীহ শ্রমিককে হত্যা করে। পরে বাজারের মসজিদের ইমাম ও মোয়াজ্জেনসহ মোট ৭ জন লোককে একত্রে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রোজিনা কাদের",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484192,
+          "archiveUrl": "https://songramernotebook.com/archives/484192",
+          "evidenceSnippetBn": "তাঁর বক্তব্য অনুযায়ী ২৬ মার্চ, শুক্রুবার পাকবাহিনী পাগলা মসজিদের ইমাম ও মোয়াজ্জেমসহ ৬ জনকে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "narayanganj-pagla-riverside-brickfield-killing-field": {
+      "summaryBn": "ঢাকা-নারায়ণগঞ্জ সড়কের পাগলায় নদীর পাশের একটি ইটখোলা এবং পাগলা তেল কল থেকে ফতুল্লা পর্যন্ত নদীর কূল পাকিস্তানি বাহিনীর বধ্যভূমিতে পরিণত হয়। প্রত্যক্ষদর্শীর ভাষ্যে প্রতি রাতে কয়েকটি ট্রাক এসে থামত এবং হাত-পা বাঁধা মানুষদের হত্যা করে নদীতে ফেলা হতো; ১১ জুলাই পাগলার বালুরঘাটের কাছে ১২২ জনের লাশ পড়ে থাকতে দেখা যায়। ২০ মে ধরা পড়া আবদুল বারী ও পুলিশের হাবিলদার আবদুল গফুরকে রাতে এখানে এনে পানিতে ফেলে গুলি ও বেয়নেট চার্জ করা হয়; গুরুতর আহত হয়েও তাঁরা বেঁচে যান, তবে বারীর সঙ্গে বাঁধা আরেকজন মারা যান।",
+      "summaryEn": "A brickfield beside the river at Pagla on the Dhaka–Narayanganj road, and the riverbank from the Pagla oil mill to Fatulla, became a Pakistan Army killing ground. An eyewitness said several trucks stopped here every night and people bound hand and foot were killed and thrown into the river; on 11 July the bodies of 122 people were seen lying near the Pagla sand ghat. Abdul Bari and police havildar Abdul Gafur, captured on 20 May, were brought here at night, kicked into the water, shot and bayoneted; both survived their wounds, but the man tied to Bari died.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন; ২০ মে বন্দিদের হত্যার চেষ্টা, ১১ জুলাই ১২২টি লাশ দেখা যায়)",
+        "displayEn": "1971 (throughout the war; 20 May attempted execution of captives, 11 July 122 bodies seen)"
+      },
+      "casualties": {
+        "min": 122,
+        "max": null,
+        "displayBn": "অসংখ্য; ১১ জুলাই একদিনে ১২২টি লাশ দেখা যায়",
+        "displayEn": "Countless; 122 bodies seen on 11 July alone",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Heaps of bodies along the riverbank; 122 bodies seen near Pagla sand ghat on 11 July",
+            "note": "Testimony of Abdul Karim Bhuiyan in the Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Used as a killing field; one man tied to survivor Abdul Bari died on 20 May",
+            "note": "Rozina Kader entry (Pagla riverside brickfield)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রোজিনা কাদের",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484989,
+          "archiveUrl": "https://songramernotebook.com/archives/484989",
+          "evidenceSnippetBn": "ঢাকা-নারায়ণগঞ্জ সড়কের পাগলাতে নদীর পার্শ্ববর্তী একটি ইটখোলাকে পাক হানাদার বাহিনী বধ্যভূমি হিসেবে ব্যবহার করত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485096,
+          "archiveUrl": "https://songramernotebook.com/archives/485096",
+          "evidenceSnippetBn": "পাগলা তেল কল হতে শুরু করে ফতুল্লা পিএনও পর্যন্ত নদীর কূল ভর্তি শুধু আদম সন্তানদের লাশের স্তূপ আর স্তূপ। এসব জায়গায় হত্যা করা হতো অসংখ্য মানুষকে। প্রত্যেক রাতে ৭-৮ খানা ট্রাক এই পাগলায় এসে থামত এবং এখানে হাত-পা বাঁধা অবস্থায় খুন করে নদীতে ফেলে দিত।"
+        }
+      ]
+    },
+    "narayanganj-aliganj-stone-depot-killing-field": {
+      "summaryBn": "২৬ মার্চ পাকিস্তানি বাহিনী আলীগঞ্জে প্রবেশ করে এবং ঢাকা-নারায়ণগঞ্জ সড়কের আলীগঞ্জ সরকারি পাথর ডিপোকে ক্যাম্প ও জল্লাদখানায় পরিণত করে। ১৪ ডিসেম্বর পর্যন্ত বিভিন্ন স্থান থেকে ধরে আনা অসংখ্য মানুষকে এখানে রাতে চোখ-মুখ বেঁধে হত্যা করা হতো; পরিচয় গোপন করতে অনেক লাশ পাথরে বেঁধে পাশের জলাশয় ও বুড়িগঙ্গায় ডুবিয়ে দেওয়া হতো, অন্যত্র নিহতদের লাশও ট্রাকে এনে এখানে ফেলা হতো। ডিপোর চৌকিদার ইয়াকুব আলী হাওলাদারের ভাষ্যে, একদিনেই এখানে ৮০ জনকে হত্যার পর ফেলে রাখা হয়েছিল।",
+      "summaryEn": "The Pakistan Army entered Aliganj on 26 March and turned the government stone depot on the Dhaka–Narayanganj road into a camp and execution ground. Until 14 December countless people brought from different places were killed here at night, blindfolded and gagged; to hide their identities many bodies were tied to large stones and sunk in nearby ponds and the Buriganga, and bodies of people killed elsewhere were also trucked here and dumped. According to the depot watchman Yakub Ali Howlader, on one day alone 80 people were killed and left at one spot.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৬ মার্চ – ১৪ ডিসেম্বর ১৯৭১",
+        "displayEn": "26 March – 14 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; চৌকিদারের ভাষ্যে একদিনেই ৮০ জন",
+        "displayEn": "Countless; the watchman recalled 80 killed on a single day",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "Countless people; exact number unknowable",
+            "note": "Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless Bengalis; 80 killed on one day per the depot watchman",
+            "note": "Rozina Kader entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497272,
+          "archiveUrl": "https://songramernotebook.com/archives/497272",
+          "evidenceSnippetBn": "২৬শে মার্চ তারা আলীগঞ্জে প্রবেশ করে। আলীগঞ্জ পাথর ডিপাে ছিল তাদের জল্লাদখানা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রোজিনা কাদের",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484192,
+          "archiveUrl": "https://songramernotebook.com/archives/484192",
+          "evidenceSnippetBn": "চৌকিদার ইয়াকুব আলী এই বধ্যভূমিতে কতজন বাঙালিকে হত্যা করা হয়েছে তা বলতে পারেননি। তবে একটি স্থান দেখিয়ে বলেন যে, একদিনেই এখানে ৮০ জনকে হত্যার পর ফেলে রাখা হয়েছিল।"
+        }
+      ]
+    },
+    "narayanganj-panchabati-shashongaon-mass-grave": {
+      "summaryBn": "নারায়ণগঞ্জ শহরের অদূরে ফতুল্লার পঞ্চবটিতে ঢাকা-নারায়ণগঞ্জ-মুন্সীগঞ্জ সড়কের পাশে শাসনগাঁও মেথর খোলায় একটি গণকবর রয়েছে। মুক্তিযুদ্ধের সময় পাকিস্তানি বাহিনী ট্রাকে করে লাশ এনে এখানে গর্ত করে মাটিচাপা দিত। স্থানটি বর্তমানে নারায়ণগঞ্জ সিটি কর্পোরেশনের ট্রাক টার্মিনাল।",
+      "summaryEn": "A mass grave lies at Shashongaon Methor Khola in Panchabati, Fatulla, beside the Dhaka–Narayanganj–Munshiganj road on the outskirts of Narayanganj town. During the war the Pakistan Army brought bodies here by truck and buried them in pits. The site is now the Narayanganj City Corporation truck terminal.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা উল্লেখ নেই",
+        "displayEn": "Number not stated",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Site now occupied by the Narayanganj City Corporation truck terminal.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রোজিনা কাদের",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484953,
+          "archiveUrl": "https://songramernotebook.com/archives/484953",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ শহরের অদূরবর্তী পঞ্চবটীতে রয়েছে গণকবর। এটি ছাড়াও এখানকার আরেকটি বধ্যভূমি ছিল নারায়ণগঞ্জ টার্মিনাল।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371415,
+          "archiveUrl": "https://songramernotebook.com/archives/371415",
+          "evidenceSnippetBn": "ঢাকা-নারায়নগঞ্জ-মুন্সীগঞ্জ সড়কের নারায়ণগঞ্জ সদর উপজেলার ফতুল্লার পঞ্চবটি শাসনগাও মেথর খোলায় (বর্তমানে নারায়ণগঞ্জ সিটি কর্পোরেশন ট্রাক টার্মিনাল) গণকবর রয়েছে। একাত্তরের মুক্তিযুদ্ধের সময় পাকিস্তানি হানাদার বাহিনী ট্রাকে করে লাশ এনে (বর্তমান ট্রাক টার্মিনালের স্থানে) মাটিতে গর্ত করে গণকবর দেওয়া হয়েছে।"
+        }
+      ]
+    },
+    "narayanganj-terminal-killing-field": {
+      "summaryBn": "২৮ মার্চ দুপুরে নারায়ণগঞ্জ শহরে প্রবেশের পর পাকিস্তানি সেনারা নারায়ণগঞ্জ টার্মিনালকে বধ্যভূমিতে পরিণত করে। দিনে বিভিন্ন স্থান থেকে নিরীহ মানুষ ধরে এনে নির্যাতন চালানো হতো এবং রাতে তাঁদের গুলি করে হত্যা করা হতো। ১৬ ডিসেম্বর পর্যন্ত এখানে অসংখ্য মানুষ নিহত হন এবং তাঁদের লাশ শীতলক্ষ্যা নদীতে ফেলে দেওয়া হতো।",
+      "summaryEn": "After entering Narayanganj town around noon on 28 March, the Pakistan Army turned the Narayanganj terminal into a killing field. Civilians seized from different places were tortured here by day and shot at night. Countless people were killed here until 16 December, and their bodies were thrown into the Shitalakshya.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৮ মার্চ – ১৬ ডিসেম্বর ১৯৭১",
+        "displayEn": "28 March – 16 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Countless people killed until 16 December",
+            "note": "Rita Bhowmik entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Bengalis from various places killed; bodies thrown into the Shitalakshya",
+            "note": "Rozina Kader entry (Panchabati)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500287,
+          "archiveUrl": "https://songramernotebook.com/archives/500287",
+          "evidenceSnippetBn": "দিনের বেলা তারা বিভিন্ন স্থান থেকে নিরীহ মানুষদের এখানে ধরে এনে অমানবিক নির্যাতন চালাত। তারপর রাতের অন্ধকারে তাদের গুলি করে হত্যা করত। ১৬ই ডিসেম্বর পর্যন্ত পাকসেনারা এখানে অসংখ্য মানুষকে হত্যা করে। হত্যার পর শহীদদের মৃতদেহগুলো তারা শীতলক্ষ্যা নদীতে ফেলে দিত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রোজিনা কাদের",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484953,
+          "archiveUrl": "https://songramernotebook.com/archives/484953",
+          "evidenceSnippetBn": "এটি ছাড়াও এখানকার আরেকটি বধ্যভূমি ছিল নারায়ণগঞ্জ টার্মিনাল। বিভিন্ন জায়গা থেকে ধরে আনা বাঙালিদের এখানে হত্যার পর তাদের লাশ শীতলক্ষ্যা নদীতে ফেলে দেয়া হতো।"
+        }
+      ]
+    },
+    "narayanganj-biwta-ghat-jetty-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় পাকিস্তানি সেনারা নারায়ণগঞ্জ শহরের বিআইডব্লিউটিএ ঘাটের জেটিতে বিভিন্ন জায়গা থেকে মানুষ ধরে এনে গুলি করে হত্যা করত। নিহতদের লাশ শীতলক্ষ্যা নদীতে ফেলে দেওয়া হতো।",
+      "summaryEn": "During the war the Pakistan Army brought people to the jetty at the BIWTA ghat in Narayanganj town and shot them there. The bodies of the victims were thrown into the Shitalakshya.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা উল্লেখ নেই",
+        "displayEn": "Number not stated",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371435,
+          "archiveUrl": "https://songramernotebook.com/archives/371435",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ শহরের বিআইডব্লিউটিএ ঘাট জেটিতে পাকিস্তানি হানাদার বাহিনী লোকজনকে ধরে এনে গুলি করে হত্যা করে লাশ শীতলক্ষ্যা নদীতে ফেলে দিতো।"
+        }
+      ]
+    },
+    "narayanganj-nitaiganj-poddar-bari-massacre": {
+      "summaryBn": "১৯৭১ সালের ৭ এপ্রিল নারায়ণগঞ্জ শহরের নিতাইগঞ্জে আর কে দাস রোডের পোদ্দার বাড়িতে পাকিস্তানি বাহিনী ১৬ জনকে গুলি করে হত্যা করে।",
+      "summaryEn": "On 7 April 1971 Pakistani forces shot dead 16 people at the Poddar Bari on R.K. Das Road in Nitaiganj, Narayanganj town.",
+      "date": {
+        "iso": "1971-04-07",
+        "displayBn": "৭ এপ্রিল ১৯৭১",
+        "displayEn": "7 April 1971"
+      },
+      "casualties": {
+        "min": 16,
+        "max": 16,
+        "displayBn": "১৬ জন",
+        "displayEn": "16",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "16 shot dead",
+            "note": "Local account"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371414,
+          "archiveUrl": "https://songramernotebook.com/archives/371414",
+          "evidenceSnippetBn": "নারায়ণগঞ্জ শহরের আর কে দাস রোড নিতাইগঞ্জে একাত্তরের ৭ এপ্রিল পোদ্দার বাড়িতে ১৬ জনকে গুলি করে হত্যা করা  হয়।"
+        }
+      ]
+    },
+    "narayanganj-masdair-massacre": {
+      "summaryBn": "মাসদাইরের হত্যাযজ্ঞের প্রত্যক্ষদর্শী শহীদ জসিমুল হকের কন্যা শেলী নিলুফারের ভাষ্যমতে, পাকিস্তানি সেনারা বাড়িঘরে আগুন দেয় এবং বন্দি লোকদের সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে; প্রাণ বাঁচাতে যাঁরা ছুটছিলেন তাঁদেরও তিন দিক থেকে ঘিরে হত্যা করা হয়। রাজাকারদের সহায়তায় লাশগুলো এক জায়গায় জড়ো করে বাঁশের বেড়া দিয়ে ঢেকে দাহ্য পাউডার ছিটিয়ে গুলি করে আগুন ধরিয়ে দেওয়া হয়।",
+      "summaryEn": "According to Sheli Nilufar, daughter of martyr Jasimul Haq and an eyewitness of the Masdair killings, Pakistani soldiers set homes on fire and lined up captives and shot them, encircling and killing those who tried to flee. With the help of Razakars the bodies were piled together, covered with bamboo fencing, sprinkled with an incendiary powder and set alight by gunfire.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ উল্লেখ নেই)",
+        "displayEn": "1971 (date not stated)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু বন্দি (সংখ্যা উল্লেখ নেই)",
+        "displayEn": "Many captives (number not stated)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Captives lined up and shot; number not given",
+            "note": "Eyewitness Sheli Nilufar in the Rita Bhowmik entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484920,
+          "archiveUrl": "https://songramernotebook.com/archives/484920",
+          "evidenceSnippetBn": "বন্দি লোকগুলোকে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে। লোকগুলো বাঁচার তাগিদে ছোটাছুটি শুরু করলে তিন দিক ঘিরে হত্যাযজ্ঞ চালায়।"
+        }
+      ]
+    },
+    "narayanganj-madanganj-killings": {
+      "summaryBn": "এপ্রিল মাসের এক রাতে পাকিস্তানি সেনাদের একটি দল মদনগঞ্জ পুলিশ ফাঁড়ির কাছে চিত্তবাবুর বাড়িতে হানা দিয়ে তাঁর স্ত্রী ও মেয়েকে নির্যাতনের পর চিত্তবাবুসহ তিনজনকেই হত্যা করে। একই সূত্রে বলা হয়েছে, ঘাড়মোড়া ও মদনগঞ্জ থেকে প্রায় পনেরো জনকে ধরে এনে গুলি করে হত্যা করা হয়।",
+      "summaryEn": "One night in April a group of Pakistani soldiers raided the house of Chitta Babu near the Madanganj police outpost, abused his wife and daughter, and killed all three. The same source states that about fifteen people from Gharmora and Madanganj were seized and shot.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ (চিত্তবাবুর পরিবার); অন্য হত্যাকাণ্ডের তারিখ উল্লেখ নেই",
+        "displayEn": "April 1971 (Chitta Babu's family); other killings undated"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "চিত্তবাবুর পরিবারের ৩ জন; ঘাড়মোড়া ও মদনগঞ্জের প্রায় ১৫ জন",
+        "displayEn": "3 of Chitta Babu's family; about 15 people from Gharmora and Madanganj",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "3 killed at Chitta Babu's house; about 15 from Gharmora and Madanganj shot",
+            "note": "Rita Bhowmik entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "চিত্তবাবু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484920,
+          "archiveUrl": "https://songramernotebook.com/archives/484920",
+          "evidenceSnippetBn": "এপ্রিল মাসের এক রাতে খানসেনাদের একটি দল মদনগঞ্জ পুলিশ ফাঁড়ির কাছে চিত্তবাবুর বাড়িতে হানা দিয়ে তার স্ত্রী ও মেয়েকে পাশবিক নির্যাতন করে চিত্তবাবুসহ তিনজনকেই হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484920,
+          "archiveUrl": "https://songramernotebook.com/archives/484920",
+          "evidenceSnippetBn": "ঘাড়মোড়া আর মদনগঞ্জের প্রায় পনেরো জন লোককে ধরে এনে গুলি করে হত্যা করে খানসেনারা।"
+        }
+      ]
+    },
+    "narayanganj-nabiganj-bazar-massacre": {
+      "summaryBn": "পাকিস্তানি বাহিনী বন্দর এলাকার নবীগঞ্জ বাজার আক্রমণ করে দোকানে দোকানে অগ্নিসংযোগ করে এবং প্রাক্তন পৌর কমিশনার দুলাল সর্দার ও তাঁর দুই ছেলেকে হত্যা করে।",
+      "summaryEn": "Pakistani forces attacked Nabiganj Bazar in the Bandar area, setting shops on fire and killing former municipal commissioner Dulal Sardar and his two sons.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ উল্লেখ নেই)",
+        "displayEn": "1971 (date not stated)"
+      },
+      "casualties": {
+        "min": 3,
+        "max": null,
+        "displayBn": "দুলাল সর্দার ও তাঁর দুই ছেলে",
+        "displayEn": "Dulal Sardar and his two sons",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Dulal Sardar and his two sons killed; bazar burned",
+            "note": "Rita Bhowmik entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "দুলাল সর্দার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484920,
+          "archiveUrl": "https://songramernotebook.com/archives/484920",
+          "evidenceSnippetBn": "পাকবাহিনী নবীগঞ্জ বাজার আক্রমণ করে অগ্নিসংযোগ করে দোকানে দোকানে। হত্যা করে প্রাক্তন পৌর কমিশনার দুলাল সর্দার ও তার দুই ছেলেকে।"
+        }
+      ]
+    },
+    "narayanganj-bandar-sirajuddaula-club-massacre": {
+      "summaryBn": "১৯৭১ সালের ৪ এপ্রিল ভোরে নৌপথে এসে পাকিস্তানি বাহিনী অতর্কিতে বন্দরে আক্রমণ চালায় এবং সিরাজদৌল্লাহ ক্লাব মাঠে ৫৪ জন নারী-পুরুষকে এক সারিতে দাঁড় করিয়ে ব্রাশফায়ারে হত্যা করে। এরপর লাশের ওপর বাঁশের বেড়া চাপিয়ে গান পাউডার দিয়ে আগুন ধরিয়ে দেওয়া হয় এবং আশপাশের বাড়িঘর পুড়িয়ে দেওয়া হয়। নিহতদের মধ্যে ২৫ জনের পরিচয় পাওয়া গেছে।",
+      "summaryEn": "At dawn on 4 April 1971 Pakistani forces arrived by river, launched a surprise attack on Bandar and lined up 54 men and women at the Sirajuddaula Club ground, killing them with automatic fire. The bodies were then covered with bamboo fencing and burned with gunpowder, and nearby homes were set ablaze. Twenty-five of the victims have been identified.",
+      "date": {
+        "iso": "1971-04-04",
+        "displayBn": "৪ এপ্রিল ১৯৭১",
+        "displayEn": "4 April 1971"
+      },
+      "casualties": {
+        "min": 54,
+        "max": 54,
+        "displayBn": "৫৪ জন নারী-পুরুষ (২৫ জনের পরিচয় জানা)",
+        "displayEn": "54 men and women (25 identified)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "54 killed; 25 identified",
+            "note": "Account of wartime Bandar freedom-fighter commander Haji Giasuddin Ahmed"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ছমিরউদ্দিন সরদার",
+        "মন্তাজ উদ্দিন মাস্টার",
+        "আলী আকবর",
+        "রেজাউল ইসলাম",
+        "বাবুল",
+        "আমির হোসেন",
+        "নায়েব আলী",
+        "আলী হোসেন",
+        "ইউসুফ আলী",
+        "সুরুজ চন্দ্র",
+        "যবুনা চন্দ্র কানু",
+        "লছমন চন্দ্র কানু",
+        "কানাই লাল কানু",
+        "গোপাল চন্দ্র",
+        "ভগবত দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371381,
+          "archiveUrl": "https://songramernotebook.com/archives/371381",
+          "evidenceSnippetBn": "১৯৭১ সালের ৪ এপ্রিল ভোরে বন্দর উপজেলার সিরাজদৌল্লাহ ক্লাব মাঠে পাকিস্তানি হানাদার বাহিনী সারিবদ্ধভাবে দাঁড় করিয়ে ৫৪ জন নারি-পুরুষকে ব্রাশফায়ারে হত্যা করে। হত্যার পর লাশগুলো গান পাউডার দিয়ে পুড়িয়ে ফেলে তারা।"
+        }
+      ]
+    },
+    "narayanganj-boktaboli-massacre": {
+      "summaryBn": "১৯৭১ সালের ২৯ নভেম্বর ভোরে নারায়ণগঞ্জ শহরের কয়েকজন রাজাকারের সহায়তায় পাকিস্তানি বাহিনী গানবোট নিয়ে ধলেশ্বরী দিয়ে এসে মুক্তিযোদ্ধাদের আশ্রয়স্থল বক্তাবলী পরগনার ২২টি গ্রাম ঘিরে ফেলে। মুক্তিযোদ্ধাদের প্রায় দুই ঘণ্টার প্রতিরোধে বহু গ্রামবাসী সরে যেতে পারলেও পরে ভারী অস্ত্র নিয়ে সেনারা গ্রামগুলোতে তাণ্ডব চালায়: ডিক্রিরচর নদীর পাড়ে ৪০ জন গ্রামবাসীকে সারিবদ্ধ করে হত্যা করা হয়, লক্ষ্মীনগরে খড়ের গাদায় আশ্রয় নেওয়াদের পুড়িয়ে মারা হয় এবং রাজাপুরের সরিষা ক্ষেতে বহু লাশ পড়ে থাকে। ঢাকা বিশ্ববিদ্যালয়ের ছাত্রসহ মোট ১৩৯ জন নিহত হন এবং ২২টি গ্রাম জ্বালিয়ে দেওয়া হয়।",
+      "summaryEn": "At dawn on 29 November 1971, guided by Razakars from Narayanganj town, the Pakistan Army came up the Dhaleshwari by gunboat and surrounded the 22 villages of Boktaboli Pargana, a refuge for freedom fighters. A two-hour resistance by freedom fighters let many villagers escape, but the troops then overran the villages with heavy weapons: 40 villagers were lined up and shot on the Dikrirchar riverbank, people sheltering in haystacks near Lakshminagar were burned alive, and bodies lay strewn across the mustard fields of Rajapur. In all 139 people, including Dhaka University students, were killed and all 22 villages were burned.",
+      "date": {
+        "iso": "1971-11-29",
+        "displayBn": "২৯ নভেম্বর ১৯৭১",
+        "displayEn": "29 November 1971"
+      },
+      "casualties": {
+        "min": 139,
+        "max": 139,
+        "displayBn": "১৩৯ জন (ডিক্রিরচর নদীর পাড়ে একসঙ্গে ৪০ জনসহ)",
+        "displayEn": "139 (including 40 shot together on the Dikrirchar riverbank)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "139 killed; 40 villagers lined up at Dikrirchar riverbank",
+            "note": "Information compiled with the help of writer Rafiur Rabbi"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "শহীদুল্লাহ",
+        "মুনীরুজ্জামান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371380,
+          "archiveUrl": "https://songramernotebook.com/archives/371380",
+          "evidenceSnippetBn": "ঢাকা বিশ্ববিদ্যালয়ের ছাত্র শহীদুল্লাহ, মুনীরুজ্জামানসহ বহু ছাত্র আর সাধারণ কৃষককে হত্যা করে তারা। বক্তাবলীতে ১৩৯ জনকে হত্যা করে পাকিস্তানি বাহিনী।"
+        }
+      ]
+    },
+    "narayanganj-murapara-massacre-mass-grave": {
+      "summaryBn": "১২ এপ্রিল স্থানীয় কয়েকজন দালালের সহায়তায় পাকিস্তানি সেনারা ডেমরা থেকে গানবোটে রূপগঞ্জের মুড়াপাড়া বাজারে এসে রাজাকারদের নিয়ে হিন্দু-অধ্যুষিত এলাকায় হামলা চালায়। মুড়াপাড়া পাইলট স্কুলের শিক্ষক পণ্ডিত রাধাবল্লভ দাস, তাঁর স্ত্রী ও তিন বছরের নাতনি মহামায়াকে হত্যা করা হয়; ৫-৬ জন হিন্দুকে মায়া সিনেমা হলের সামনে একই রশিতে বেঁধে গুলি করে প্রফুল্ল মাস্টারের বাড়ির বাঁশঝাড়ের কাছে মাটিচাপা দেওয়া হয়। কয়েকদিন পর সেনারা আবার এসে ক্ষেত্রমোহন দাস ও পালাতে না পারা ঋষিপাড়ার কয়েকজন বৃদ্ধ-বৃদ্ধাকে পুকুরপাড়ে গুলি করে হত্যা করে; সেদিন আরও অনেকে নিহত হন।",
+      "summaryEn": "On 12 April, assisted by a few local collaborators, Pakistani troops came by gunboat from Demra to Murapara Bazar in Rupganj and, with local Razakars, attacked the Hindu-majority area. Pandit Radhaballabh Das, a teacher at Murapara Pilot School, his wife and his three-year-old granddaughter Mahamaya were killed, and five or six Hindu men were tied together and shot in front of Maya Cinema Hall, then buried near the bamboo grove of Prafulla Master's house. A few days later the soldiers returned and shot Kshetramohan Das and several elderly residents of Rishipara who could not flee beside a pond; many others were killed that day.",
+      "date": {
+        "iso": "1971-04-12",
+        "displayBn": "১২ এপ্রিল ১৯৭১ (এবং কয়েকদিন পর দ্বিতীয় হামলা)",
+        "displayEn": "12 April 1971 (and a second attack a few days later)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১২ এপ্রিল রাধাবল্লভ দাসের পরিবারের ৩ জন ও আরও ৫-৬ জন; কয়েকদিন পর ক্ষেত্রমোহন দাস, ঋষিপাড়ার বৃদ্ধ-বৃদ্ধাসহ আরও বহু (নামসহ উল্লেখিত)",
+        "displayEn": "12 April: 3 of Radhaballabh Das's family and 5–6 others; a few days later Kshetramohan Das, elderly Rishipara residents and many more (named in source)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "Two attacks; at least 8–9 on 12 April and many more named victims in the second attack",
+            "note": "Rita Bhowmik entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators",
+        "Abdur Rahim (homeopath), Gul Bakhsh Bhuiyan (Murapara Jute Mills owner), Latif and Lal Mia (guided the troops)"
+      ],
+      "namedMartyrs": [
+        "রাধাবল্লভ দাস",
+        "অমত্য দাসী",
+        "মহামায়া",
+        "ক্ষেত্রমোহন দাস",
+        "সূর্যমণি দাসী",
+        "অমত্য রাণী",
+        "সরলা দাসী",
+        "সুমিত্রা দাসী",
+        "সুনিল",
+        "তাজউদ্দিন",
+        "অমেশ চন্দ্র শীল",
+        "আ. হামিদ",
+        "কুলসুম বিবি",
+        "হরমোহন",
+        "শশীমোহন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "রীতা ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502441,
+          "archiveUrl": "https://songramernotebook.com/archives/502441",
+          "evidenceSnippetBn": "নিরপরাধ ৫- ৬ জন হিন্দুকে ধরে এনে মায়া সিনেমা হলের সামনে জড়ো করে। তারপর তাদের একই রশিতে বেঁধে গুলি করে হত্যা করে এবং লাশগুলো মুড়াপাড়া নগরের প্রফুল্ল মাস্টারের বাড়ির বাঁশঝাড়ের সামনে মাটিতে পুঁতে রাখে।"
         }
       ]
     }
