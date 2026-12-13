@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.007",
+    "district": "Manikganj",
+    "districtBn": "মানিকগঞ্জ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "manikganj-saturia-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৫ আগস্ট পাকবাহিনী লঞ্চে গাজীখালী নদী দিয়ে সাটুরিয়ায় এসে স্থানীয় পাইলট উচ্চ বিদ্যালয়ে ক্যাম্প স্থাপন করে। সাটুরিয়া, ধামরাইয়ের কয়েকটি ইউনিয়ন ও নাগরপুরের পাকুটিয়া থেকে মুক্তিযোদ্ধা, তাঁদের পরিবারের সদস্য ও সাধারণ মানুষকে ধরে এনে এই ক্যাম্পে আটকে নির্যাতনের পর বিদ্যালয়ের উত্তর পাশের খালে খোঁড়া গর্তে হত্যা করে মাটিচাপা দেয়া হতো; স্থানীয় দালাল, রাজাকার, আলবদর ও আলশামস এতে সহযোগিতা করে। স্বাধীনতার পর সাটুরিয়া হাট সংলগ্ন মো. মনোয়ার হোসেনের বাড়ির ভিটা খুঁড়ে হাত-পা বাঁধা অসংখ্য লাশ উদ্ধার করা হয়।",
+      "summaryEn": "On 15 August 1971 the Pakistan Army arrived at Saturia by launch along the Gazikhali River and set up a camp at the local pilot high school. Freedom fighters, their relatives and civilians seized from Saturia, parts of Dhamrai and Pakutia (Nagarpur) were held and tortured at the camp, then killed and buried in a large pit dug in a canal on the open ground north of the school, with the help of local collaborators, Razakars, Al-Badr and Al-Shams. After liberation, numerous bound bodies were exhumed from the homestead of Md. Monowar Hossain beside Saturia Hat.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৫ আগস্ট ১৯৭১-এর পর থেকে (পাকবাহিনীর ক্যাম্প স্থাপনের পর); স্বাধীনতার পর গণকবর খনন",
+        "displayEn": "From 15 August 1971 (after the Pakistan Army camp was set up); graves excavated after liberation"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত মানুষ (মুক্তিযুদ্ধ কোষ); অসংখ্য লাশ মাটিচাপা দেয়া হয়",
+        "displayEn": "Hundreds of people (Muktijuddho Kosh); countless bodies buried",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds (শত শত) killed",
+            "note": "Entry by Dr. M. A. Hasan; numerous bodies exhumed from Monowar Hossain's homestead"
+          },
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Countless (অসংখ্য) bodies buried",
+            "note": "Pit in the canal north of Saturia Pilot High School"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Many (বহু) killed; numerous bodies exhumed",
+            "note": "Liberation War Museum compilation also citing Hasan p. 365, Dainik Bangla 16 Feb 1972, Muktijuddho Kosh Vol. 4 p. 171"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Al-Shams",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "শ্রী সমীর চন্দ্র রায়",
+        "কালী প্রসূন রায়",
+        "মিনাল কান্তি রায়",
+        "ডা. বিজয় কান্তি রায়",
+        "ফজু পোদ্দার",
+        "কানু পোদ্দার",
+        "গাজী সাধু",
+        "রবিপাল",
+        "শ্রীমতি অরূনা সাহা",
+        "পারুল সাহা",
+        "মিনহাজ উদ্দিন",
+        "ডা. পরেশ ঘোষ",
+        "আ. হালিম",
+        "কালু শেখ",
+        "ওসমান বয়াতী"
+      ],
+      "memorialStatus": "No memorial marker has been installed at the mass grave; the site is steadily shrinking for lack of maintenance (Gyankosh Vol. 10).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "সমরেন্দু সাহা লাহোর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503807,
+          "archiveUrl": "https://songramernotebook.com/archives/503807",
+          "evidenceSnippetBn": "ঐ ফাঁকা জায়গায় একটি পানিশূন্য খালের মধ্যে পাকসেনারা এক বিশাল গর্ত তৈরি করে। ক্যাম্পে বন্দিদের সেখানে এনে গুলি বা জবাই করে হত্যা করা হতো। নারীদের ধর্ষণ শেষে হত্যা করা হতো। কখনো তীব্র নির্যাতনে প্রাণ হারানোদের ঐ গর্তে ফেলা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485682,
+          "archiveUrl": "https://songramernotebook.com/archives/485682",
+          "evidenceSnippetBn": "মানিকগঞ্জ জেলার সাটুরিয়া হাটের কাছে মোহাম্মদ মনোয়ার হোসেনের বাড়ির ভিটা খনন করে অসংখ্য লাশ উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371896,
+          "archiveUrl": "https://songramernotebook.com/archives/371896",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালীন পাক হানাদার বাহিনী সাটুরিয়া আদর্শ পাইলট উচ্চ বিদ্যালয়ে স্থায়ী ক্যাম্প স্থাপন করে। স্থানীয় পাক হানাদারদের দোসর ও রাজাকাররা উপজেলার বিভিন্ন এলাকার মুক্তিযোদ্ধা ও তাঁদের পরিবারের সদস্যদের এই ক্যাম্পের পিছন দিয়ে প্রবাহিত খালের মধ্যে লাশ ফেলে দেয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371899,
+          "archiveUrl": "https://songramernotebook.com/archives/371899",
+          "evidenceSnippetBn": "স্বাধীনতা পরবর্তীকালে মানিকগঞ্জের সাটুরিয়া হাট সংলগ্ন মো. মনোয়ার হোসেনের বাড়ির ভিটা খনন করে অসংখ্য লাশ উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371899,
+          "archiveUrl": "https://songramernotebook.com/archives/371899",
+          "evidenceSnippetBn": "এখানকার প্রত্যেকটি লাশ গলাকাটা অবস্থায় পাওয়া যায়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-16",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371899,
+          "archiveUrl": "https://songramernotebook.com/archives/371899",
+          "evidenceSnippetBn": "যুদ্ধের সময় স্থানীয় দালালদের সাহায্যে পাকসেনারা এখানে বহু মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৭১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371899,
+          "archiveUrl": "https://songramernotebook.com/archives/371899",
+          "evidenceSnippetBn": "স্বাধীনতা পরবর্তীকালে মানিকগঞ্জের সাটুরিয়া হাট সংলগ্ন মো. মনোয়ার হোসেনের বাড়ির ভিটা খনন করে অসংখ্য লাশ উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "manikganj-pti-killing-field": {
+      "summaryBn": "৮ এপ্রিল ১৯৭১ মানিকগঞ্জ শহর দখলের পর পাকবাহিনী ঢাকা-আরিচা মহাসড়কের পাশে মানিকগঞ্জ বাসস্ট্যান্ডের প্রাইমারি ট্রেনিং ইন্সটিটিউটে (পিটিআই) তাদের প্রধান ক্যাম্প স্থাপন করে। জেলার বিভিন্ন এলাকা থেকে এবং বাস থেকে নামিয়ে মানুষদের এখানে আটকে নির্যাতন ও হত্যা করা হতো; রাজাকাররা ক্যাম্পের গেট পাহারা দিত। ১৩ ডিসেম্বর পাকবাহিনী পালিয়ে যাওয়ার পর পুকুরপাড়ের ভবনের কাছে সদ্য খোঁড়া একটি গণকবরে নারী-পুরুষের কমপক্ষে ১২-১৪টি লাশ পাওয়া যায়, যাদের ধারণা করা হয় ১২ ডিসেম্বর রাতে বা ১৩ ডিসেম্বর সকালে হত্যা করা হয়েছিল।",
+      "summaryEn": "After occupying Manikganj town on 8 April 1971, the Pakistan Army made the Primary Training Institute (PTI) at the Manikganj bus stand on the Dhaka–Aricha highway its main camp. People seized across the district, and passengers taken off buses, were detained, tortured and killed there, with Razakars guarding the gate. When the army fled on 13 December, a freshly dug mass grave near the pond-side building was found holding at least 12–14 bodies of men and women, believed killed on the night of 12 December or the morning of 13 December.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৮ এপ্রিল – ১৩ ডিসেম্বর ১৯৭১ (পুকুরপাড় গণকবরের নিহতদের ১২ ডিসেম্বর রাতে বা ১৩ ডিসেম্বর সকালে হত্যা করা হয় বলে ধারণা)",
+        "displayEn": "8 April – 13 December 1971 (victims in the pond-side grave believed killed on the night of 12 or morning of 13 December)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; পুকুরপাড়ের গণকবরে প্রত্যক্ষদর্শীদের মতে কমপক্ষে ১২-১৪টি লাশ",
+        "displayEn": "Countless; at least 12–14 bodies in the pond-side mass grave according to eyewitnesses",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "At least 12–14 bodies in the pond-side mass grave",
+            "note": "Eyewitness account; more such graves may exist inside the PTI building"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Countless (অসংখ্য) killed",
+            "note": "District Muktijoddha Sangsad and local veteran freedom fighters (post #371898)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. শহীদুল ইসলাম ফারুক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500703,
+          "archiveUrl": "https://songramernotebook.com/archives/500703",
+          "evidenceSnippetBn": "যারা প্রত্যক্ষ করেছেন তাদের মতে এ গণকবরে কমপক্ষে ১২-১৪টি লাশ ছিল এবং তখনো লাশগুলোতে পঁচন ধরেনি।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371898,
+          "archiveUrl": "https://songramernotebook.com/archives/371898",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধে পাকসেনাদের প্রধান ক্যাম্প ছিল মানিকগঞ্জ বাস স্ট্যাণ্ডের পশ্চিম পাশে যা বর্তমানে পিটিআই নামে পরিচিত। জেলার বিভিন্ন এলাকা থেকে মুক্তিকামী মানুষদের ধরে এনে হত্যা করে পাকসেনারা।"
+        }
+      ]
+    },
+    "manikganj-tara-ghat-killing-field": {
+      "summaryBn": "ধলেশ্বরীর শাখা নদী কালীগঙ্গার তীরের বর্ধিষ্ণু জনপদ তরাঘাট ছিল মানিকগঞ্জের অন্যতম প্রধান বধ্যভূমি। মুক্তিযুদ্ধের সময় পাকিস্তানি সেনারা প্রতিদিন বিভিন্ন স্থান থেকে ১০-১২ জন করে মানুষ ধরে এনে এখানে হত্যা করত। জেলা মুক্তিযোদ্ধাদের ভাষ্যমতে, মানিকগঞ্জ সদর ও ঘিওরের অসংখ্য নিহত মানুষের লাশ তরাঘাট এলাকায় কালীগঙ্গায় ভাসিয়ে দেয়া হতো।",
+      "summaryEn": "Tara Ghat, a thriving settlement on the bank of the Kaliganga, a branch of the Dhaleshwari, was one of Manikganj's principal killing fields. During the war Pakistani soldiers brought 10–12 people from various places every day and killed them here. According to district freedom fighters, the bodies of countless people killed from Manikganj Sadar and Ghior were thrown into the Kaliganga at Tara Ghat.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকাল জুড়ে)",
+        "displayEn": "1971 (throughout the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (প্রতিদিন ১০-১২ জন করে ধরে এনে হত্যা)",
+        "displayEn": "Countless (10–12 people brought and killed daily)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "10–12 people killed daily",
+            "note": "Entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "10–12 people killed daily",
+            "note": "Liberation War Museum compilation (also Biswas p. 35, Kosh Vol. 2 p. 243)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484787,
+          "archiveUrl": "https://songramernotebook.com/archives/484787",
+          "evidenceSnippetBn": "এখানে প্রতিদিন পাকিস্তানি সেনারা বিভিন্ন স্থান থেকে ১০-১২ জন করে লোক ধরে এনে তরাঘাটে হত্যা করত।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371895,
+          "archiveUrl": "https://songramernotebook.com/archives/371895",
+          "evidenceSnippetBn": "মানিকগঞ্জের তরাঘাট অন্যতম একটি বধ্যভূমি। মানিকগঞ্জের ওপর দিয়ে প্রবাহিত ধলেশ্বরীর শাখা নদী কালীগঙ্গার তীরের তরাঘাট ছিল একটি বর্ধিষ্ণু জনপদ।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371895,
+          "archiveUrl": "https://songramernotebook.com/archives/371895",
+          "evidenceSnippetBn": "অন্য সূত্রেও বলা হয়েছে-যুদ্ধকালে প্রতিদিন পাকসেনারা বিভিন্ন স্থান থেকে ১০/১২ জন করে মানুষ ধরে এনে তরাঘাটে হত্যা করত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "২৪৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371895,
+          "archiveUrl": "https://songramernotebook.com/archives/371895",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় পাক হানাদার বাহিনীর সদস্যরা মানিকগঞ্জ সদর ও ঘিওর উপজেলার অসংখ্য মানুষকে হত্যা করে। জেলা মুক্তিযোদ্ধা জানান, হত্যার পর লাশগুলো তরাঘাট এলাকায় ধলেশ্বরীর শাখা নদী কালীগঙ্গায় ভাসিয়ে দেওয়া হতো।"
+        }
+      ]
+    }
+  }
+}

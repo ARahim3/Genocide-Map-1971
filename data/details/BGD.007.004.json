@@ -1,0 +1,1356 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.007.004",
+    "district": "Lalmonirhat",
+    "districtBn": "লালমনিরহাট",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "lalmonirhat-railway-killing-field": {
+      "summaryBn": "রেলস্টেশনের পশ্চিমে রেলওয়ে ওভার ব্রিজের পাশের ট্রলিল্যান্ড (বর্তমান রিকশা স্ট্যান্ড) ছিল লালমনিরহাট শহরের প্রধান বধ্যভূমি। ৪ এপ্রিল মধ্যরাত থেকে ৫ এপ্রিল সন্ধ্যা পর্যন্ত পাকিস্তানি সেনারা ও বিহারি দোসররা শহরের নানা পাড়া থেকে রেলকর্মী, যাত্রীসহ বহু মানুষকে ধরে এনে ৫০-৬০ জনের দলে দাঁড় করিয়ে ওভার ব্রিজের ওপর থেকে ব্রাশফায়ারে হত্যা করে; জ্ঞানকোষ অনুযায়ী সেদিন সহস্রাধিক মানুষ নিহত হন, যাঁদের মধ্যে রেলওয়ের শতাধিক বাঙালি কর্মকর্তা-কর্মচারী ছিলেন। পুরো যুদ্ধজুড়ে স্থানটি বধ্যভূমি হিসেবে ব্যবহৃত হয়, আর ৫ এপ্রিল লালমনিরহাটে গণহত্যা দিবস হিসেবে পালিত হয়।",
+      "summaryEn": "Trolleyland, beside the railway overbridge west of the station (now the rickshaw stand), was the main killing ground of Lalmonirhat town. From midnight on 4 April to the evening of 5 April 1971, Pakistani troops and Bihari collaborators rounded up railway staff, passengers and residents from across the town, lined them up in groups of 50–60 and machine-gunned them from the overbridge; the Encyclopedia says over a thousand were killed, including more than a hundred Bengali railway officers and employees. The site was used for killings throughout the war, and 5 April is observed locally as Genocide Day.",
+      "date": {
+        "iso": "1971-04-04",
+        "displayBn": "৪–৫ এপ্রিল ১৯৭১ (পরে মুক্তিযুদ্ধজুড়ে বধ্যভূমি হিসেবে ব্যবহৃত)",
+        "displayEn": "4–5 April 1971 (used as a killing ground throughout the war)"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "সহস্রাধিক (রেলওয়ের শতাধিক কর্মকর্তা-কর্মচারীসহ)",
+        "displayEn": "Over 1,000 (including 100+ railway officers and staff)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "1,000+",
+            "note": "Over a thousand killed in several rounds on 5 April; 100+ Bengali railway officers and staff among the victims."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "many",
+            "note": "Entry by Dr. M. A. Hasan: the rickshaw stand was the town's main killing ground where many were killed."
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "many",
+            "note": "Via Liberation War Museum compilation post #372317."
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "many",
+            "note": "Via Liberation War Museum compilation post #372317."
+          },
+          {
+            "sourceId": "daily-bangla-1972-01-22",
+            "estimate": "many",
+            "note": "Via Liberation War Museum compilation post #372317."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "not stated",
+            "note": "District list entries for the 4/5 April town massacres, the railway station massacre and the railway rickshaw-stand killing field."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (a soldier named Samundar Singh is said to have fired from the rail bridge)",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "মতিউর রহমান"
+      ],
+      "memorialStatus": "Bangladesh Railway built a Shaheed memorial minar at Trolleyland with a plaque naming over a hundred martyred railway officers and staff.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503320,
+          "archiveUrl": "https://songramernotebook.com/archives/503320",
+          "evidenceSnippetBn": "পাকবাহিনী ও তাদের স্থানীয় দোসররা লালমনিরহাট সদর উপজেলায় ব্যাপক গণহত্যা চালায়। ৪ঠা এপ্রিল মধ্যরাত থেকে শুরু হয়ে ৫ই এপ্রিল সন্ধ্য্যা পর্যন্ত এ গণহত্যা সংঘটিত হয়। অধিকাংশ গণহত্যা সংঘটিত হয় রেলওয়ে ওভার ব্রিজ সংলগ্ন ট্রলিল্যান্ডে।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503320,
+          "archiveUrl": "https://songramernotebook.com/archives/503320",
+          "evidenceSnippetBn": "এভাবে সারাদিনে কয়েক দফা গণহত্যায় সহস্রাধিক লোককে হত্যা করা হয়। সাধারণ মানুষের পাশাপাশি রেলওয়ের শতাধিক বাঙালি কর্মকর্তা-কর্মচারীও এখানে গণহত্যার শিকার হন।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503321,
+          "archiveUrl": "https://songramernotebook.com/archives/503321",
+          "evidenceSnippetBn": "তাদের মধ্যে শহীদ মতিউর রহমান (পিতা মো. শামসুজ্জোহা, রেলওয়ের স্টেনোগ্রাফার)-কে বাবুপাড়ার বাড়ি থেকে ধরে ট্রলিল্যান্ড (বর্তমান রিক্সা স্ট্যান্ড)-এ নিয়ে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485543,
+          "archiveUrl": "https://songramernotebook.com/archives/485543",
+          "evidenceSnippetBn": "রেল স্টেশনের পশ্চিমে ওভারব্রিজের নিচে অবস্থিত শান বাঁধানো রিকশা স্ট্যান্ড ছিল লালমনিরহাট শহরের প্রধান বধ্যভূমি। এখানে বহু লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372317,
+          "archiveUrl": "https://songramernotebook.com/archives/372317",
+          "evidenceSnippetBn": "রেলস্টেশনের পশ্চিমে ওভারব্রিজের নিচে শান বাধানো রিকশা স্ট্যান্ড ছিল লালমনিরহাট শহরের প্রধান বধ্যভূমি। এখানে বহু লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372317,
+          "archiveUrl": "https://songramernotebook.com/archives/372317",
+          "evidenceSnippetBn": "রেলস্টেশনের পশ্চিমে ওভারব্রিজের নিচে শান বাধানো রিকশা স্ট্যান্ড ছিল লালমনিরহাট শহরের প্রধান বধ্যভূমি। এখানে বহু লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৫৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372317,
+          "archiveUrl": "https://songramernotebook.com/archives/372317",
+          "evidenceSnippetBn": "এখানে শহীদ যাদের নাম জানা গেছে সে সব মুক্তিযোদ্ধার নাম সম্বলিত একটি মিনার তৈরি করা হয়েছে এখানে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-22",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372317,
+          "archiveUrl": "https://songramernotebook.com/archives/372317",
+          "evidenceSnippetBn": "রেলস্টেশনের পশ্চিমে ওভারব্রিজের নিচে শান বাধানো রিকশা স্ট্যান্ড ছিল লালমনিরহাট শহরের প্রধান বধ্যভূমি। এখানে বহু লোককে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "লালমনিরহাট শহর গণহত্যা ৫ এপ্রিল\nলালমনিরহাট সদর\nলালমনিরহাট সদর, লালমনিরহাট"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "লালমনিরহাট রেলস্টেশন গণহত্যা\nলালমনিরহাট সদর\nলালমনিরহাট সদর, লালমনিরহাট"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "রেলওয়ে রিক্সাস্ট্যান্ড বধ্যভূমি\nলালমনিরহাট শহর\nলালমনিরহাট সদর, লালমনিরহাট"
+        }
+      ]
+    },
+    "lalmonirhat-borokhata-killing-field": {
+      "summaryBn": "হাতীবান্ধা উপজেলার বড়খাতা ছিল মুক্তিযোদ্ধাদের শক্ত প্রতিরোধের রণাঙ্গন। এসএম আব্রাহামের জেলা তালিকায় বড়খাতায় একটি গণহত্যা ও বধ্যভূমির উল্লেখ আছে, আর একটি প্রতিবেদনে বড়খাতা স্টেশনের পাশের গণকবরটি সংস্কার করা হয়েছে বলে জানানো হয়েছে। নিহতের সংখ্যা বা তারিখ সূত্রে উল্লেখ নেই।",
+      "summaryEn": "Borokhata in Hatibandha upazila was a front where freedom fighters held a strong line of resistance. S. M. Abraham's district list records a massacre and killing field at Borokhata, and a separate report notes that the mass grave beside Borokhata station has been renovated. The sources give no date or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "not stated",
+            "note": "Listed as 'Borokhata massacre and killing field', Hatibandha."
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "not stated",
+            "note": "Post #372320: mass grave beside Borokhata station, renovated."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "The mass grave beside Borokhata station has been renovated (per post #372320).",
+      "citations": [
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "বড়খাতা গণহত্যা ও বধ্যভূমি\nবড়খাতা\nহাতীবান্ধা, লালমনিরহাট"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372320,
+          "archiveUrl": "https://songramernotebook.com/archives/372320",
+          "evidenceSnippetBn": "এছাড়াও জেলার হাতিবান্ধা উপজেলার বড়খাতা স্টেশনের পাশের গণকবরটির সংস্কার করা হয়েছে।"
+        }
+      ]
+    },
+    "lalmonirhat-tista-bridge-killing-field": {
+      "summaryBn": "এসএম আব্রাহামের লালমনিরহাট জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকায় তিস্তা এলাকায় তিস্তা ব্রিজ বধ্যভূমির নাম লালমনিরহাট সদর উপজেলার অধীনে উল্লেখ করা হয়েছে। এ সূত্রে তারিখ, নিহতের সংখ্যা বা ঘটনার বিবরণ দেওয়া হয়নি।",
+      "summaryEn": "S. M. Abraham's list of massacres, mass graves and killing fields of Lalmonirhat district records a killing field at the Tista Bridge in the Tista area, under Lalmonirhat Sadar. The source gives no date, death toll or account of the killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "not stated",
+            "note": "List entry only."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "তিস্তা ব্রিজ বধ্যভূমি\nতিস্তা\nলালমনিরহাট সদর, লালমনিরহাট"
+        }
+      ]
+    },
+    "lalmonirhat-railway-wireless-colony-mass-grave": {
+      "summaryBn": "রেলস্টেশন থেকে কিছুটা দূরে ওয়ারলেস কলোনির এই গণকবর লালমনিরহাট জেলার বৃহত্তম গণকবর হিসেবে পরিচিত। ৪ ও ৫ এপ্রিল ট্রলিল্যান্ডে নিহতদের লাশ সুইপারদের দিয়ে এখানকার গভীর খালে ফেলা হয়, পরে যুদ্ধজুড়ে শহরের নানা স্থানে নিহতদের লাশও এখানে আনা হতো; অনেককে এখানে এনে গুলি বা জবাই করে হত্যা করা হয়। জ্ঞানকোষে সহস্রাধিক নিহতের কথা বলা হয়েছে, আর স্থানীয়দের মতে অন্তত পঁচিশ হাজার মানুষের লাশ এখানে রয়েছে।",
+      "summaryEn": "This mass grave at Wireless Colony, a short distance from the railway station, is known as the largest in Lalmonirhat district. Bodies of those killed at Trolleyland on 4–5 April were dumped by sweepers into a deep channel here, and throughout the war victims killed elsewhere in town were brought here; many were also shot or slaughtered on the spot. The Encyclopedia speaks of over a thousand dead, while local residents believe at least 25,000 bodies lie here.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল–ডিসেম্বর ১৯৭১ (৪–৫ এপ্রিলের গণহত্যা থেকে)",
+        "displayEn": "April–December 1971 (from the 4–5 April massacre onward)"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "সহস্রাধিক (স্থানীয়দের মতে কমপক্ষে ২৫,০০০)",
+        "displayEn": "Over 1,000 (local residents: at least 25,000)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "1,000+ (locals: 25,000+)",
+            "note": "Bodies of over a thousand dumped; local residents' estimate of at least 25,000 reported with that qualifier."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "not stated",
+            "note": "Listed as 'Lalmonirhat railway mass grave'."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "The railway-owned part is walled and preserved as a mass grave; the adjoining privately owned part, once full of bodies, has become a paddy field and is not preserved.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503319,
+          "archiveUrl": "https://songramernotebook.com/archives/503319",
+          "evidenceSnippetBn": "লালমনিরহাট রেলওয়ে গণকবর (লালমনিরহাট সদর) লালমনিরহাট সদর উপজেলার রেল স্টেশন থেকে কিছুটা দূরে ওয়ারলেস কলোনিতে অবস্থিত। এটি লালমনিরহাট জেলার বৃহত্তম গণকবর হিসেবে পরিচিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503319,
+          "archiveUrl": "https://songramernotebook.com/archives/503319",
+          "evidenceSnippetBn": "স্থানীয় অধিবাসীদের মতে, রেলওয়ে গণকবরে কমপক্ষে পঁচিশ হাজার লোকের লাশ রয়েছে, যাদের মুক্তিযুদ্ধের বিভিন্ন সময় বিভিন্ন স্থানে হত্যা করার পর লাশ এখানে এনে ফেলা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503319,
+          "archiveUrl": "https://songramernotebook.com/archives/503319",
+          "evidenceSnippetBn": "স্বাধীনতার পর বাংলাদেশ রেলওয়ের মালিকানাধীন অংশটি প্রাচীর দ্বারা ঘিরে গণকবর হিসেবে সংরক্ষণ করা হয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "লালমনিরহাট রেলওয়ে গণকবর\nলালমনিরহাট সদর\nলালমনিরহাট সদর, লালমনিরহাট"
+        }
+      ]
+    },
+    "lalmonirhat-divisional-office-wetland-killing-field": {
+      "summaryBn": "পাকিস্তানি বাহিনী লালমনিরহাট শহরের বিভিন্ন স্থান থেকে অসংখ্য লাশ এনে ডিভিশনাল অফিসের দক্ষিণের একটি জলাভূমিতে ফেলত; স্থানটি শহরের আলোরুপা মোড়ে। গুলিতে আহত রেলকর্মী আবুল মনসুর আহমদ সেখানে কমপক্ষে আড়াইশ লাশ দেখেছিলেন বলে উল্লেখ আছে। স্থানটির কোনো সংস্কার হয়নি।",
+      "summaryEn": "Pakistani forces dumped countless bodies, brought from across Lalmonirhat town, into a wetland south of the railway Divisional Office at Alorupa Mor. Abul Mansur Ahmad, a railway worker wounded by gunfire, is cited as having seen at least 250 bodies there. The site has not been preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (একজন প্রত্যক্ষদর্শী কমপক্ষে আড়াইশ লাশ দেখেছেন)",
+        "displayEn": "Countless (one eyewitness saw at least 250 bodies)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "at least 250 bodies (eyewitness)",
+            "note": "Entry by Dr. M. A. Hasan: wounded railway worker Abul Mansur Ahmad saw at least 250 bodies."
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "countless",
+            "note": "Via Liberation War Museum compilation post #372318."
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "countless",
+            "note": "Via Liberation War Museum compilation post #372318."
+          },
+          {
+            "sourceId": "daily-bangla-1972-01-22",
+            "estimate": "countless",
+            "note": "Via Liberation War Museum compilation post #372318."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not renovated or preserved.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372318,
+          "archiveUrl": "https://songramernotebook.com/archives/372318",
+          "evidenceSnippetBn": "লালমনিরহাটে পাক হানাদার বাহিনী শহরের বিভিন্ন জায়গা থেকে অসংখ্য লাশ এনে ডিভিশনাল অফিসের দক্ষিণে একটি জলাভূমিতে ফেলে দিত। এটি জেলা শহরের আলোরুপা মোড়ে অবস্থিত।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372318,
+          "archiveUrl": "https://songramernotebook.com/archives/372318",
+          "evidenceSnippetBn": "লালমনিরহাটে পাক হানাদার বাহিনী শহরের বিভিন্ন জায়গা থেকে অসংখ্য লাশ এনে ডিভিশনাল অফিসের দক্ষিণে একটি জলাভূমিতে ফেলে দিত।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-22",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372318,
+          "archiveUrl": "https://songramernotebook.com/archives/372318",
+          "evidenceSnippetBn": "লালমনিরহাটে পাক হানাদার বাহিনী শহরের বিভিন্ন জায়গা থেকে অসংখ্য লাশ এনে ডিভিশনাল অফিসের দক্ষিণে একটি জলাভূমিতে ফেলে দিত। এটি জেলা শহরের আলোরুপা মোড়ে অবস্থিত। এর কোনো সংস্কার হয়নি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485543,
+          "archiveUrl": "https://songramernotebook.com/archives/485543",
+          "evidenceSnippetBn": "ডিভিশনাল অফিসের দক্ষিণে একটি জলাভূমিতেও ফেলে দেয়া হয় অসংখ্য লাশ। গুলিতে আহত রেলকর্মী আবুল মনসুর আহমদ সেখানে কমপক্ষে আড়াইশ মানুষের লাশ দেখেছেন।"
+        }
+      ]
+    },
+    "lalmonirhat-fire-service-road-killing-field": {
+      "summaryBn": "পৌরসভা থেকে বাবুপাড়া হয়ে ফায়ার সার্ভিসের দিকে যাওয়া সড়কে ও এর আশপাশে পাকিস্তানি সেনা ও বিহারি দোসররা বহু মানুষকে হত্যা করে, যাঁদের বেশিরভাগ ছিলেন ফায়ার সার্ভিসের অজ্ঞাতপরিচয় কর্মী। প্রত্যক্ষদর্শীরা সড়কে ফায়ার সার্ভিসের পোশাক পরা ১০-১২টি লাশ, আর স্বাধীনতার পর সড়কে ও লেবু বাগান এলাকায় শতাধিক মানুষের খুলি-হাড়গোড় দেখার কথা জানিয়েছেন। সড়কের বাসিন্দা শেখ সাদেক সওদাগর ও এক মুয়াজ্জিনকেও গুলি করে হত্যা করা হয়।",
+      "summaryEn": "On and around the road running from the municipality via Babupara to the fire station, Pakistani troops and Bihari collaborators killed many people, most of them unidentified fire-service personnel. Witnesses recall 10–12 bodies in fire-service uniform lying on the road, and after liberation skulls and bones of over a hundred people on the road and in the Lebu Bagan area. Resident Sheikh Sadek Saudagar and a visiting muezzin were also shot dead.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু (প্রত্যক্ষদর্শীর মতে লেবু বাগান এলাকায় শতাধিক মানুষের খুলি-হাড়গোড়)",
+        "displayEn": "Many (a witness saw remains of over 100 people in the Lebu Bagan area)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "many",
+            "note": "Mostly unidentified fire-service staff; witness Md. Monowar Hossain saw 10–12 skulls on the road and remains of over 100 people at Lebu Bagan."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "শেখ সাদেক সওদাগর"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503321,
+          "archiveUrl": "https://songramernotebook.com/archives/503321",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় এ সড়কের ওপর এবং সড়ক সংলগ্ন এলাকায় পাকবাহিনী ও তাদের দোসর বিহারিরা বহু লোককে হত্যা করে। নিহতদের বেশিরভাগ ছিলেন ফায়ার সার্ভিসের কর্মী।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503321,
+          "archiveUrl": "https://songramernotebook.com/archives/503321",
+          "evidenceSnippetBn": "এছাড়া ফায়ার সার্ভিস রোডের বর্তমান লেবু বাগান এলাকাতেও শতাধিক মানুষের মাথার খুলি ও হাড়গোড় পড়ে থাকতে দেখেন।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503321,
+          "archiveUrl": "https://songramernotebook.com/archives/503321",
+          "evidenceSnippetBn": "ফায়ার সার্ভিস রোডের স্থায়ী বাসিন্দা শেখ সাদেক সওদাগর (পিতা হাজী শেখ তাহের) এবং সাদেক নওয়াজের বাড়িতে বেড়াতে আসা মসজিদের এক মুয়াজ্জিনকে পাকিস্তানি সেনারা গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "ফায়ার ব্রিগেড গণহত্যা\nলালমনিরহাট সদর\nলালমনিরহাট সদর, লালমনিরহাট"
+        }
+      ]
+    },
+    "lalmonirhat-church-killing-field": {
+      "summaryBn": "ব্রিটিশ আমলে লালমনিরহাট স্টেশনের পাশে নির্মিত একটি ছোট গির্জা দেশভাগের পর পরিত্যক্ত পড়ে ছিল। ১৯৭১ সালে পাকিস্তানি সেনারা শত শত বাঙালিকে এই গির্জার বেদীর সামনে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে। এই গির্জাঘরেই বহু নারী পাকিস্তানি সেনাদের হাতে নির্যাতনের শিকার হন।",
+      "summaryEn": "A small church built by British railway staff beside Lalmonirhat station had stood abandoned since Partition. In 1971 Pakistani troops shot hundreds of Bengalis inside it, lined up at the altar. Many women were also subjected to sexual violence by Pakistani soldiers in the disused church.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত",
+        "displayEn": "Hundreds",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "hundreds",
+            "note": "Entry by Mithushilak Murmu."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মিথুশিলাক মুরম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485881,
+          "archiveUrl": "https://songramernotebook.com/archives/485881",
+          "evidenceSnippetBn": "কর্মসূত্রেই আসা ব্রিটিশ নাগরিকরা লালমনিরহাট শহরের স্টেশনের পার্শ্বে ছোট্ট একটি গির্জা গড়ে তোলে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মিথুশিলাক মুরম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485881,
+          "archiveUrl": "https://songramernotebook.com/archives/485881",
+          "evidenceSnippetBn": "১৯৭১ খ্রি. স্বাধীনতা যুদ্ধে পাকসেনারা শত শত বাঙ্গালি লোককে এ গির্জার মধ্যে গুলি করে হত্যা করেছে। আর তাও করেছে পবিত্র বেদীর উপরে লাইনে দাঁড় করিয়ে। এ অব্যবহৃত গির্জা ঘরেই পাক সেনাদের দ্বারা অনেক মা- বোন তাদের সর্বস্ব হারিয়ে নির্যাতিত হয়েছেন।"
+        }
+      ]
+    },
+    "lalmonirhat-aerodrome-torture-and-killing-site": {
+      "summaryBn": "লালমনিরহাট এরোড্রাম ও লালমনিরহাট কলেজ ছিল পাকিস্তানি বাহিনীর মূল ঘাঁটি; এই বিমানঘাঁটির মাধ্যমে দিনাজপুর-রংপুর থেকে বগুড়া পর্যন্ত সেনা ও রসদ সরবরাহ চলত। মুক্তিযুদ্ধ কোষ অনুযায়ী এ দুটি স্থান নারী নির্যাতনের কেন্দ্র হিসেবে ব্যবহৃত হতো, আর এসএম আব্রাহামের তালিকায় বিমানবন্দরে গণহত্যা ও বধ্যভূমির উল্লেখ আছে। নিহতের সংখ্যা সূত্রে নেই।",
+      "summaryEn": "Lalmonirhat aerodrome and Lalmonirhat College were the main bases of the Pakistani forces; the airbase supplied troops and materiel across Dinajpur, Rangpur and as far as Bogura. According to Muktijuddho Kosh both places were used as centres for the rape of women, and S. M. Abraham's list records a massacre and killing field at the airport. No death toll is given.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "not stated",
+            "note": "Entry by Muhammad Moniruzzaman: main army base and centre of sexual violence."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "not stated",
+            "note": "Listed as 'airport massacre and killing field'."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মুহাম্মদ মনিরুজ্জামান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485558,
+          "archiveUrl": "https://songramernotebook.com/archives/485558",
+          "evidenceSnippetBn": "লালমনিরহাট এরোড্রাম এবং লালমনিরহাট কলেজ ছিল পাকবাহিনীর মূল ঘাঁটি। সমগ্র দিনাজপুর-রংপুর এমনকি বগুড়া জেলাতেও সেনা ও রসদ সরবরাহ বজায় ছিল এ বিমান ঘাঁটির মাধ্যমে। উপরোক্ত জায়গা দুটি নারী ধর্ষণের কেন্দ্রস্থল হিসেবে ব্যবহৃত হতো।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "বিমানবন্দর গণহত্যা ও বধ্যভূমি\nবিমানবন্দর\nলালমনিরহাট সদর, লালমনিরহাট"
+        }
+      ]
+    },
+    "lalmonirhat-sahebpara-mass-grave": {
+      "summaryBn": "লালমনিরহাট শহরের সাহেবপাড়া এলাকার বিভিন্ন স্থানে কয়েকটি গণকবর রয়েছে, যেখানে বিচ্ছিন্নভাবে ৫০ জন শহীদকে সমাহিত করা হয়। সাহেবপাড়া ছিল ৪ এপ্রিল রাতে লোকজন ধরে নেওয়ার এলাকাগুলোর একটি। গণকবরটি সীমানা প্রাচীর দিয়ে সংস্কার করে শহীদদের নাম লিখে রাখা হয়েছে।",
+      "summaryEn": "Several mass graves at different spots in the Sahebpara area of Lalmonirhat town hold 50 martyrs buried separately. Sahebpara was one of the neighbourhoods from which people were seized on the night of 4 April. The grave has been enclosed with a boundary wall and the martyrs' names are inscribed there.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": 50,
+        "displayBn": "৫০ জন",
+        "displayEn": "50",
+        "perSource": [
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "50",
+            "note": "Via Liberation War Museum compilation post #372324."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol4",
+            "estimate": "50",
+            "note": "Via Liberation War Museum compilation post #372324."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "not stated",
+            "note": "Listed as 'Sahebpara massacre', Lalmonirhat town."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Renovated with a boundary wall; the martyrs' names are inscribed.",
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372324,
+          "archiveUrl": "https://songramernotebook.com/archives/372324",
+          "evidenceSnippetBn": "লালমনিরহাটের সাহেবপাড়া এলাকার বিভিন্ন স্থানে রয়েছে অনেকগুলা গণকবর। এই গণকবরগুলোতে বিচ্ছিন্নভাবে ৫০ জন শহীদকে সমাহিত করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "১৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372324,
+          "archiveUrl": "https://songramernotebook.com/archives/372324",
+          "evidenceSnippetBn": "এই গণকবরগুলোতে বিচ্ছিন্নভাবে ৫০ জন শহীদকে সমাহিত করা হয়। এটি বাউন্ডারি ওয়াল দিয়ে সংস্কার করে শহীদদের নাম লেখা আছে।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503320,
+          "archiveUrl": "https://songramernotebook.com/archives/503320",
+          "evidenceSnippetBn": "৪ঠা এপ্রিল মধ্যরাতে শহরের সাহেবপাড়া, বাবুপাড়া, সুইপার কলোনি, আপইয়ার্ড কলোনি, সোহরাওয়ার্দী মাঠ, রেলওয়ে হাসপাতাল, রেলকলোনি, থানাপাড়া, গোশালা বাজার, লোকোশেড এলাকা, লালমনিরহাট উচ্চ বিদ্যালয় এলাকা, রেলওয়ে অফিসার্স ক্লাব, সাপটানা বাজার, স্টোরপাড়া, সুরকি মিল এলাকা, ডালপট্টি রসুলপুর,"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "সাহেবপাড়া গণহত্যা\nলালমনিরহাট শহর\nলালমনিরহাট সদর, লালমনিরহাট"
+        }
+      ]
+    },
+    "lalmonirhat-ratnai-bridge-killing-field": {
+      "summaryBn": "লালমনিরহাট–মোঘলহাট রেলপথে কর্ণপুর গ্রামের রত্নাই রেল ব্রিজের দক্ষিণ পাশে পাকিস্তানি সেনাদের দুটি ক্যাম্প ছিল। সেখানে বিভিন্ন স্থান থেকে লোক ধরে এনে নির্যাতনের পর ব্রিজের নিচে ও আশপাশের আধা কিলোমিটার এলাকায় কয়েকশ মানুষকে হত্যা করা হয়; লাশ দিনের পর দিন পড়ে থাকত। নভেম্বরের শেষে মুক্তিবাহিনীর আক্রমণে সেনারা ব্রিজ উড়িয়ে দিয়ে সরে যায়, এরপর ফিরে আসা গ্রামবাসীরা লাশ ও কংকাল মাটিচাপা দেন।",
+      "summaryEn": "Pakistani troops kept two camps at the south end of the Ratnai railway bridge at Karnapur village, on the Lalmonirhat–Mogalhat line. People seized from various places were tortured there and several hundred were killed under the bridge and within half a kilometre around it, their bodies left lying for days. When freedom fighters attacked in late November the troops blew up the bridge and withdrew; returning villagers then buried the remains.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (নভেম্বরের শেষে মুক্ত)",
+        "displayEn": "1971 (area freed in late November)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকশ",
+        "displayEn": "Several hundred",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "several hundred",
+            "note": "Killed under the bridge and within half a kilometre around it."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502929,
+          "archiveUrl": "https://songramernotebook.com/archives/502929",
+          "evidenceSnippetBn": "রত্নাই ব্রিজ বধ্যভূমি (লালমনিরহাট সদর) লালমনিরহাট সদর উপজেলার কর্ণপুর গ্রামের মধ্য দিয়ে বয়ে যাওয়া রত্নাই নদীর ওপর রত্নাই ব্রিজ ও আশপাশের এলাকায় অবস্থিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502929,
+          "archiveUrl": "https://songramernotebook.com/archives/502929",
+          "evidenceSnippetBn": "পাকিস্তানি সেনারা ব্রিজের নিচে এবং চতুর্দিকের অর্ধ কিলোমিটার এলাকা জুড়ে কয়েক শত মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502929,
+          "archiveUrl": "https://songramernotebook.com/archives/502929",
+          "evidenceSnippetBn": "এ-সময় তারা বিভিন্ন স্থানে পড়ে থাকা লাশ ও কংকালসমূহ গর্ত করে মাটিচাপা দেয়।"
+        }
+      ]
+    },
+    "lalmonirhat-batrishhazari-killing-field": {
+      "summaryBn": "পাকিস্তানি সেনা ও বিহারি দোসররা বত্রিশহাজারী ও পার্শ্ববর্তী খুটামারার সব ঘরবাড়ি পুড়িয়ে এলাকাটি জনশূন্য করে দেয় এবং দিনের পর দিন বিভিন্ন স্থান থেকে লোক ধরে এনে গুলি, জবাই বা ধারালো অস্ত্রে হত্যা করে। স্কুল মাঠ থেকে কবরস্থান পর্যন্ত পুরো এলাকা বধ্যভূমিতে পরিণত হয়; যুদ্ধের শেষে রাস্তা লাশে ঢাকা ছিল বলে একজন মুক্তিযোদ্ধা জানিয়েছেন। স্বাধীনতার পর স্থানীয়রা ছোট ছোট গর্তে কংকাল মাটিচাপা দেন।",
+      "summaryEn": "Pakistani troops and Bihari collaborators burned every house in Batrishhazari and neighbouring Khutamara, emptying the area, and for days on end brought people there from elsewhere to shoot, slaughter or hack them to death. The whole stretch from the school ground to the graveyard became a killing field; a freedom fighter recalled the road being covered with bodies late in the war. After liberation residents buried the skeletons in many small pits.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (অসংখ্য লাশ)",
+        "displayEn": "Unknown (countless bodies)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "not stated",
+            "note": "Freedom fighter Shamsul Haque saw bodies covering the whole road."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not preserved; shops, houses and roads now stand over the small mass graves.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501092,
+          "archiveUrl": "https://songramernotebook.com/archives/501092",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় পাকিস্তানি সেনা ও তাদের দোসর বিহারিরা বত্রিশহাজারীসহ তৎসংলগ্ন খুটামারার সব ঘরবাড়ি পুড়িয়ে দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501092,
+          "archiveUrl": "https://songramernotebook.com/archives/501092",
+          "evidenceSnippetBn": "এ দুই স্কুলের মাঠ থেকে বত্রিশহাজারী কবরস্থান পর্যন্ত পুরো এলাকা ছিল বধ্যভূমি।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501092,
+          "archiveUrl": "https://songramernotebook.com/archives/501092",
+          "evidenceSnippetBn": "বত্রিশহাজারীর বিভিন্ন স্থানে ছোট-ছোট বহু গণকবর রয়েছে। কিন্তু সেগুলোর কোনোটিই সংরক্ষিত নেই।"
+        }
+      ]
+    },
+    "lalmonirhat-airkhamar-barabari-hat-mass-grave": {
+      "summaryBn": "বড়বাড়ি হাটের পাশে পাকিস্তানি বাহিনীর ক্যাম্প ছিল, যার সঙ্গে কয়েকশ রাজাকার ও বিহারি যুক্ত ছিল। হাটের আশপাশে বিভিন্ন সময়ে গণহত্যায় শতাধিক মানুষ নিহত হন, যাঁদের বেশিরভাগ ইউনিয়নের বাইরের; লাশ ২-৪ জন করে ছড়ানো-ছিটানো গর্তে মাটিচাপা দেওয়া হয়। আইরখামার প্রাথমিক বিদ্যালয়ের পাশের টিনশেড ঘরে ইউপি চেয়ারম্যান আবুল কাশেমসহ কয়েকজনকে হত্যা করা হয়।",
+      "summaryEn": "The Pakistani army had a camp beside Barobari Hat, with several hundred Razakars and Biharis attached to it. Over a hundred people, mostly from outside the union, were killed around the hat at various times and buried two to four to a pit in scattered graves. In a tin-shed room beside Airkhamar Primary School, Union Parishad chairman Abul Kashem and several others were killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক (অন্তত ১০০)",
+        "displayEn": "Over 100 (at least 100)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "100+",
+            "note": "Victims buried in scattered pits around Barobari Hat."
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "at least 100",
+            "note": "Via Liberation War Museum compilation post #372319."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol3",
+            "estimate": "at least 100",
+            "note": "Via Liberation War Museum compilation post #372319."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "not stated",
+            "note": "Listed as 'Airkhamar massacre', Barobari."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "আবুল কাশেম"
+      ],
+      "memorialStatus": "Most graves were not preserved and have been built over; only the graves of martyred freedom fighter Mukhtar Ilahi and one other are preserved at Airkhamar, where a memorial minar has been built. The Liberation War Museum compilation reports the site as renovated.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496701,
+          "archiveUrl": "https://songramernotebook.com/archives/496701",
+          "evidenceSnippetBn": "বড়বাড়ি ইউনিয়নস্থ বড়বাড়ি হাটের বর্তমান ইউনিয়ন পরিষদ কার্যালয়টি মুক্তিযুদ্ধকালে ছিল আইরখামার প্রথমিক বিদ্যালয়ের পাশের টিনশেড ঘরে।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496701,
+          "archiveUrl": "https://songramernotebook.com/archives/496701",
+          "evidenceSnippetBn": "শতাধিক লােক এসব গণহত্যার শিকার হন, যাদের লাশ বিক্ষিপ্ত অবস্থায় বিভিন্ন স্থানে গর্ত করে মাটিচাপা দেয়া হয়। কোনাে গর্তে ২ জন, কোনাে গর্তে ৩-৪ জন করে লাশ মাটিচাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372319,
+          "archiveUrl": "https://songramernotebook.com/archives/372319",
+          "evidenceSnippetBn": "লালমনিরহাটের বড়বাড়ির হাট এলাকায় ছড়ানো ছিটানো অনেকগুলো গণকবর রয়েছে। পাকবাহিনী এলাকার অন্তত ১০০ জন সাধারণ বাঙালিকে হত্যা করে বিচ্ছিন্নভাবে এই গণকবরগুলোয় মাটিচাপা দেয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372319,
+          "archiveUrl": "https://songramernotebook.com/archives/372319",
+          "evidenceSnippetBn": "পাকবাহিনী এলাকার অন্তত ১০০ জন সাধারণ বাঙালিকে হত্যা করে বিচ্ছিন্নভাবে এই গণকবরগুলোয় মাটিচাপা দেয়। এটির সংস্কার করা হয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "আইরখামার গণহত্যা\nবড়বাড়ী\nলালমনিরহাট সদর, লালমনিরহাট"
+        }
+      ]
+    },
+    "lalmonirhat-swarnamati-bridge-killing-field": {
+      "summaryBn": "আদিতমারীর কান্তেশ্বর পাড়ায় স্বর্ণমতি নদীর ওপর রেলসেতু স্বর্ণমতি ব্রিজ (লালপুল) মুক্তিবাহিনী ভেঙে দিলে পাকিস্তানি সেনারা ২৪ ঘণ্টায় তা মেরামত করে অভিযান চালায়। তারা ব্রিজের নিচে ও আশপাশে বহু মানুষকে লাইনে দাঁড় করিয়ে ব্রাশফায়ারে হত্যা করে এবং ট্রেনে করে লাশ এনে নদীতে ফেলত; এটি আদিতমারী উপজেলার বৃহত্তম বধ্যভূমি, স্থানীয়দের মতে এখানে ২০ থেকে ৫০ হাজার মানুষ নিহত হন। স্বাধীনতার পর এখানে অসংখ্য মাথার খুলি ও কংকাল পাওয়া যায়।",
+      "summaryEn": "After freedom fighters damaged the Swarnamati railway bridge (Lalpul) at Kanteshwar Para, Aditmari, Pakistani troops rebuilt it within 24 hours and pressed on. They lined people up beneath and around the bridge and machine-gunned them, and brought bodies by train to dump in the river; it is the largest killing field in Aditmari upazila, where locals believe 20,000 to 50,000 people were killed. Skulls and skeletons, some still bound, were found after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "স্থানীয়দের মতে ২০ থেকে ৫০ হাজার",
+        "displayEn": "Local estimate: 20,000–50,000",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "20,000–50,000 (local estimate)",
+            "note": "Hundreds shot under the bridge; locals put the total at 20,000–50,000."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "not stated",
+            "note": "Listed as 'Swarnamati bridge killing field' (under Lalmonirhat Sadar in the list)."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial at the site, still under construction, was inaugurated on 25 March 2007 by the then Aditmari Upazila Nirbahi Officer A. T. M. Kamrul Islam.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504194,
+          "archiveUrl": "https://songramernotebook.com/archives/504194",
+          "evidenceSnippetBn": "স্বর্ণমতি ব্রিজ বধ্যভূমি (আদিতমারী, লালমনিরহাট) লালমনিরহাট জেলার আদিতমারী উপজেলার সারপুকুর ইউনিয়নের কান্তেশ্বর পাড়ায় অবস্থিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504194,
+          "archiveUrl": "https://songramernotebook.com/archives/504194",
+          "evidenceSnippetBn": "পাকসেনারা শতশত লোককে ধরে এনে ব্রিজের তলায় এবং এর আশপাশে লাইনে দাঁড় করিয়ে ব্রাশ ফায়ার করে হত্যা করে। স্থানীয়দের মতে স্বর্ণমতি ব্রিজের তলায় হাজার-হাজার (২০ হাজার থেকে ৫০ হাজার ) লোককে হত্যা করা হয়। এটি আদিতমারী উপজেলার বৃহত্তম বধ্যভূমি।"
+        },
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "আজহারুল আজাদ জুয়েল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504194,
+          "archiveUrl": "https://songramernotebook.com/archives/504194",
+          "evidenceSnippetBn": "শহীদদের স্মরণে স্বর্ণমতি বধ্যভূমিতে একটি স্মৃতিসৌধ নির্মাণাধীন অবস্থায় রয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "স্বর্ণামতি ব্রিজ বধ্যভূমি\nলালমনিরহাট সদর\nলালমনিরহাট সদর, লালমনিরহাট"
+        }
+      ]
+    },
+    "lalmonirhat-bdr-line-mass-grave": {
+      "summaryBn": "বিডিআর লাইনের সামান্য দূরে, আদিতমারীর স্বর্ণামতি সেতুর পাশে একটি বড় বধ্যভূমি ও গণকবর রয়েছে। এখানে পাকিস্তানি সেনারা একই দিনে ৩২ জন নিরীহ বাঙালিকে হত্যা করে ফেলে রাখে, পরে তাঁদের কবর দেওয়া হয়। স্বাধীনতার পরও এখানে শহীদদের হাড়গোড় পড়ে থাকতে দেখা যায়; গণকবরটির কোনো সংস্কার হয়নি।",
+      "summaryEn": "A large killing field and mass grave lies a short distance from the BDR lines, beside the Swarnamati bridge in Aditmari. Pakistani troops killed 32 unarmed Bengalis here on a single day and left the bodies, which were later buried. Bones of the victims could still be seen after liberation; the grave has never been renovated.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (একই দিনে)",
+        "displayEn": "1971 (on a single day)"
+      },
+      "casualties": {
+        "min": 32,
+        "max": 32,
+        "displayBn": "৩২ জন",
+        "displayEn": "32",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "32",
+            "note": "Entry by Dr. M. A. Hasan."
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "32",
+            "note": "Via Liberation War Museum compilation post #372316."
+          },
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "32",
+            "note": "Via Liberation War Museum compilation post #372316."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol3",
+            "estimate": "32",
+            "note": "Via Liberation War Museum compilation post #372316."
+          },
+          {
+            "sourceId": "daily-bangla-1972-01-22",
+            "estimate": "32",
+            "note": "Via Liberation War Museum compilation post #372316."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not renovated.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485242,
+          "archiveUrl": "https://songramernotebook.com/archives/485242",
+          "evidenceSnippetBn": "বিডিআর লাইনের (লালমনিরহাট) সামান্য দূরে রয়েছে একটি বৃহৎ বধ্যভূমি। এখানে পাকসেনারা একই দিনে ৩২ জন নিরীহ বাঙালিকে হত্যা করে ফেলে রাখে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372316,
+          "archiveUrl": "https://songramernotebook.com/archives/372316",
+          "evidenceSnippetBn": "লালমনিরহাটের আদিতমারীর স্বর্ণামতি সেতুর (ব্রিজ) পাশে বিডিআর লাইনের সামান্য দূরে রয়েছে একটি বড় গণকবর। এখানে পাক সেনারা একদিনে ৩২ জন সাধারণ বাঙালিকে হত্যা করে ফেলে রাখে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372316,
+          "archiveUrl": "https://songramernotebook.com/archives/372316",
+          "evidenceSnippetBn": "লালমনিরহাটের আদিতমারীর স্বর্ণামতি সেতুর (ব্রিজ) পাশে বিডিআর লাইনের সামান্য দূরে রয়েছে একটি বড় গণকবর। এখানে পাক সেনারা একদিনে ৩২ জন সাধারণ বাঙালিকে হত্যা করে ফেলে রাখে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "১৪১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372316,
+          "archiveUrl": "https://songramernotebook.com/archives/372316",
+          "evidenceSnippetBn": "এখানে পাক সেনারা একদিনে ৩২ জন সাধারণ বাঙালিকে হত্যা করে ফেলে রাখে। পরে তাঁদের কবর দেয়া হয়। এটিরও কোনো সংস্কার করা হয়নি।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-22",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372316,
+          "archiveUrl": "https://songramernotebook.com/archives/372316",
+          "evidenceSnippetBn": "এখানে পাক সেনারা একদিনে ৩২ জন সাধারণ বাঙালিকে হত্যা করে ফেলে রাখে। পরে তাঁদের কবর দেয়া হয়।"
+        }
+      ]
+    },
+    "lalmonirhat-borokhata-bus-stand-mass-grave": {
+      "summaryBn": "হাতীবান্ধা উপজেলার বড়খাতা বাসস্ট্যান্ডের পাশের এই গণকবরে বড়খাতা রণাঙ্গনে বিভিন্ন সময়ে শহীদ ৬ জন মুক্তিযোদ্ধাকে সমাহিত করা হয়। তাঁদের মধ্যে স্থানীয় বড়খাতা এলাকার পাশাপাশি কুমিল্লার মুক্তিযোদ্ধা এবং একজন ইপিআর সদস্য ছিলেন।",
+      "summaryEn": "This grave beside Borokhata bus stand in Hatibandha upazila holds six freedom fighters killed at various times on the Borokhata front. They included men from the Borokhata area, fighters from Cumilla and a member of the EPR.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন মুক্তিযোদ্ধা",
+        "displayEn": "6 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "6",
+            "note": "Six named freedom fighters buried."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "আফজাল হোসেন",
+        "আব্দুল খালেক",
+        "আ. কুদ্দুস",
+        "আবেদ আলী",
+        "আবুল হোসেন",
+        "নায়েক মজিবর রহমান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মন্জুরুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501052,
+          "archiveUrl": "https://songramernotebook.com/archives/501052",
+          "evidenceSnippetBn": "বড়খাতা বাসস্ট্যান্ডের পাশের এ গণকবরে বিভিন্ন সময়ে বড়খাতা রণাঙ্গনে শহীদ হওয়া ৬ জন বীর মুক্তিযোদ্ধাকে কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মন্জুরুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501052,
+          "archiveUrl": "https://songramernotebook.com/archives/501052",
+          "evidenceSnippetBn": "শহীদ মুক্তিযোদ্ধারা হলেন- আফজাল হোসেন (তিস্তা, লালমনিরহাট), আব্দুল খালেক (কুমিল্লা), আ. কুদ্দুস (কুমিল্লা), আবেদ আলী (পূর্ব ফকিরপাড়া, বড়খাতা, লালমনিরহাট), আবুল হোসেন (বুড়াসারোডুবি, বড়খাতা) ও নায়েক মজিবর রহমান (ইপিআর সদস্য, ঠ্যাংঝাড়া, বড়খাতা)।"
+        }
+      ]
+    },
+    "lalmonirhat-jamgram-mass-grave": {
+      "summaryBn": "পাটগ্রাম উপজেলার বাউরা ইউনিয়নের জমগ্রাম গণকবরে বড়খাতার বিভিন্ন রণাঙ্গনে শহীদ ৬ জন মুক্তিযোদ্ধাকে সমাহিত করা হয়। তাঁরা সুনামগঞ্জ, ব্রাহ্মণবাড়িয়া, বরিশাল, নোয়াখালী ও তিস্তা অঞ্চলের ছিলেন; তাঁদের মধ্যে বীর উত্তম সুবেদার ফজলুর রহমানও রয়েছেন।",
+      "summaryEn": "The Jamgram mass grave in Baura Union, Patgram upazila, holds six freedom fighters killed on the various Borokhata fronts. They came from Sunamganj, Brahmanbaria, Barishal, Noakhali and the Tista area, and include Subedar Fazlur Rahman, Bir Uttam.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন মুক্তিযোদ্ধা",
+        "displayEn": "6 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "6",
+            "note": "Six named freedom fighters buried."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "নায়েক মোহাম্মদ আলী",
+        "আনোয়ার হোসেন",
+        "সুবেদার ফজলুর রহমান",
+        "হাবিলদার রঙ্গু মিয়া",
+        "জহুরুল ইসলাম",
+        "নজরুল ইসলাম"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "মন্জুরুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499185,
+          "archiveUrl": "https://songramernotebook.com/archives/499185",
+          "evidenceSnippetBn": "জমগ্রাম গণকবর (পাটগ্রাম, লালমনিরহাট) লালমনিরহাট জেলার পাটগ্রাম উপজেলার বাউরা ইউনিয়নে অবস্থিত। এ গণকবরে বড়খাতার বিভিন্ন রণাঙ্গনে শহীদ হওয়া ৬ জন মুক্তিযোদ্ধাকে কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "মন্জুরুল হক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499185,
+          "archiveUrl": "https://songramernotebook.com/archives/499185",
+          "evidenceSnippetBn": "শহীদ মুক্তিযোদ্ধারা হলেন— নায়েক মোহাম্মদ আলী (সুনামগঞ্জ, সিলেট), আনোয়ার হোসেন (ব্রাহ্মণবাড়িয়া, কুমিল্লা), সুবেদার ফজলুর রহমান, বীর উত্তম- (বরিশাল), হাবিলদার রঙ্গু মিয়া (নোয়াখালী), জহুরুল ইসলাম (তিস্তা, রংপুর) ও নজরুল ইসলাম (তিস্তা, রংপুর)।"
+        }
+      ]
+    },
+    "lalmonirhat-sindurna-mass-grave": {
+      "summaryBn": "হাতীবান্ধা উপজেলার সিন্দুর্না এলাকায় মুক্তিযুদ্ধকালের একটি গণকবর রয়েছে, যা এখনো সংস্কার করা হয়নি। জেলা ডেপুটি মুক্তিযোদ্ধা কমান্ডারের ভাষ্যমতে অসংস্কৃত গণকবরগুলো পরিদর্শন করা হয়েছে। নিহতদের সংখ্যা বা পরিচয় সূত্রে উল্লেখ নেই।",
+      "summaryEn": "A Liberation War mass grave lies in the Sindurna area of Hatibandha upazila and has not been renovated. According to the district deputy freedom-fighter commander, the unrenovated graves have been inspected. The source gives no details of the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "not stated",
+            "note": "Post #372320 (no published source cited)."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Not renovated.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372320,
+          "archiveUrl": "https://songramernotebook.com/archives/372320",
+          "evidenceSnippetBn": "একই উপজেলার সিন্দুর্না এলাকায় একটি গণকবর রয়েছে যা সংস্কার করা হয়নি।"
+        }
+      ]
+    },
+    "lalmonirhat-baura-mass-grave": {
+      "summaryBn": "পাটগ্রাম উপজেলার বাউরা এলাকায় মুক্তিযুদ্ধকালের একটি গণকবর রয়েছে, যা সংস্কার করা হয়নি। সূত্রে নিহতদের সংখ্যা, পরিচয় বা তারিখের কোনো তথ্য নেই।",
+      "summaryEn": "A Liberation War mass grave lies in the Baura area of Patgram upazila and has not been renovated. The source gives no details of the victims, their number or the date.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "not stated",
+            "note": "Post #372320 (no published source cited)."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Not renovated.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372320,
+          "archiveUrl": "https://songramernotebook.com/archives/372320",
+          "evidenceSnippetBn": "পাটগ্রাম উপজেলার বাউরা এলাকায় একটি গণকবর রয়েছে যা সংস্কার হয়নি।"
+        }
+      ]
+    },
+    "lalmonirhat-mogalhat-mass-grave": {
+      "summaryBn": "লালমনিরহাট সদর উপজেলার মোগলহাটে মুক্তিযুদ্ধকালের একটি গণকবর রয়েছে, যা সংস্কার করা হয়নি। জেলা ডেপুটি মুক্তিযোদ্ধা কমান্ডার জানান, মন্ত্রণালয়ের সহযোগিতা পেলে এগুলো সংস্কার করা হবে।",
+      "summaryEn": "A Liberation War mass grave at Mogalhat in Lalmonirhat Sadar upazila has not been renovated. The district deputy freedom-fighter commander said such graves would be restored if ministry support were available.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "not stated",
+            "note": "Post #372320 (no published source cited)."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Not renovated.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372320,
+          "archiveUrl": "https://songramernotebook.com/archives/372320",
+          "evidenceSnippetBn": "সদর উপজেলার মোগলহাটে একটি গণকবর রয়েছে যা সংস্কার করা হয়নি"
+        }
+      ]
+    },
+    "lalmonirhat-bhotmari-killing-pond": {
+      "summaryBn": "বড়খাতায় মুক্তিযোদ্ধাদের প্রতিরোধ ভাঙতে না পেরে পাকিস্তানি বাহিনী ভোটমারী রেলস্টেশনের কাছে ভাকারি এলাকার রেলসেতুর পাশে ক্যাম্প করে। সেখান থেকে জেলার বিভিন্ন এলাকার ছাত্র, শিক্ষক, কৃষক, দিনমজুরদের ধরে এনে জবাই করে পাশের পুকুরে ফেলা হতো; স্থানীয়দের মতে প্রতিদিন ১৫-২০ জনকে হত্যা করা হতো। এটি লালমনিরহাটের সবচেয়ে বড় বধ্যপুকুর; হত্যাকাণ্ডের মূল হোতা হিসেবে চিহ্নিত স্থানীয় রাজাকার ওসমান মৌলভী মুক্তিযোদ্ধাদের হামলায় নিহত হলে এখানে হত্যা বন্ধ হয়।",
+      "summaryEn": "Unable to break the freedom fighters' resistance at Borokhata, Pakistani forces set up a camp by the rail bridge in the Bhakari area near Bhotmari station. Students, teachers, farmers and labourers seized across the district were slaughtered there and thrown into a nearby pond; residents say 15–20 people were killed each day. It is the largest killing pond in Lalmonirhat; the killings stopped after freedom fighters ambushed and killed the local Razakar Osman Moulvi, identified as the chief perpetrator.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৬ ডিসেম্বর লালমনিরহাট মুক্ত)",
+        "displayEn": "1971 (Lalmonirhat freed on 6 December)"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক (স্থানীয়দের মতে প্রতিদিন ১৫-২০ জন)",
+        "displayEn": "Over 100 (residents: 15–20 killed daily)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "100+; 15–20 per day (residents)",
+            "note": "Post #372315 gives over a hundred killed at the Bhotmari killing field; post #372314 reports residents' account of 15–20 killed daily. Neither post cites a published source."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (local Razakar Osman Moulvi)"
+      ],
+      "namedMartyrs": [
+        "আমজাদ হোসেন",
+        "জোবেদ আলী",
+        "মানিক"
+      ],
+      "memorialStatus": "Freedom fighter Sirajul Haque Master buried the remains in a pit after the war and named it 'Badhyapukur'; the foundation stone of the memorial 'Attotyager Michhil' was laid by the district administration on 26 March 2008, and the upazila administration lays wreaths every 15 December. The pond itself remains unmarked.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372314,
+          "archiveUrl": "https://songramernotebook.com/archives/372314",
+          "evidenceSnippetBn": "লালমনিরহাটের সবচেয়ে বড় বধ্যপুকুরটি কালীগঞ্জ উপজেলার ভোটমারীতে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372314,
+          "archiveUrl": "https://songramernotebook.com/archives/372314",
+          "evidenceSnippetBn": "স্থানীয় বাসিন্দারা জানান, মুক্তিযুদ্ধকালীন প্রতিদিনই ১৫/২০ জন নারী-পুরুষকে গরু-ছাগলের মতো জবাই করে পুকুরটির পানিতে ভাসিয়ে দেওয়া হতো।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372314,
+          "archiveUrl": "https://songramernotebook.com/archives/372314",
+          "evidenceSnippetBn": "কেউ কেউ বলেছেন, কাকিনার আমজাদ হোসেন, জোবেদ আলী, মানিকসহ অনেক মুক্তিযোদ্ধাকে জবাই করে তাঁদের লাশ বধ্যপুকুরটিতে ফেলা হয়েছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372314,
+          "archiveUrl": "https://songramernotebook.com/archives/372314",
+          "evidenceSnippetBn": "২০০৮ সালের ২৬ মার্চ জেলা প্রশাসনের উদ্যোগে বধ্যপুকুরটিতে স্মৃতি সোউধ “আত্মত্যাগের মিছিল” নির্মানের ভিত্তি স্থাপন ও ফলক উন্মোচন করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372315,
+          "archiveUrl": "https://songramernotebook.com/archives/372315",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধের সময় পাক হানাদার বাহিনী শতাধিক বাঙালিকে বিভিন্ন স্থান থেকে ধরে এনে কালীগঞ্জ উপজেলার ভটমারী বধ্যভূমিতে হত্যা করে। এটি এ অঞ্চলের সবচেয়ে বড় বধ্যভূমি।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488375,
+          "archiveUrl": "https://songramernotebook.com/archives/488375",
+          "evidenceSnippetBn": "মুশরতমতাদি বধ্যপুকুর বধ্যভূমি\nভোটমারী\nকালীগঞ্জ, লালমনিরহাট"
+        }
+      ]
+    },
+    "lalmonirhat-kup-degree-college-mass-grave": {
+      "summaryBn": "কালীগঞ্জ উপজেলার কেইউপি ডিগ্রী কলেজের পাশে উপজেলার একটি বড় গণকবর ছিল। বর্তমানে এর কোনো চিহ্ন নেই; এলাকাটি বাড়িঘরে ভরে গেছে। নিহতদের সংখ্যা বা পরিচয় সূত্রে উল্লেখ নেই।",
+      "summaryEn": "A large mass grave of Kaliganj upazila lay beside KUP Degree College. No trace of it remains today, as the area has been built over with houses. The source gives no details of the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "not stated",
+            "note": "Post #372315 (no published source cited)."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No trace remains; houses now cover the area.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372315,
+          "archiveUrl": "https://songramernotebook.com/archives/372315",
+          "evidenceSnippetBn": "এছাড়া কেইউপি ডিগ্রী কলেজের পাশে রয়েছে কালীগঞ্জ উপজেলার বড় গণকবর। বর্তমানে কেইউপি কলেজের পাশের গণকবরটির কোন চিহ্ন নেই। নির্মিত বাড়িঘরে ভোরে গেছে এলাকাটি।"
+        }
+      ]
+    }
+  }
+}

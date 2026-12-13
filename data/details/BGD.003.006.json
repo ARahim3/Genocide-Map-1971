@@ -1,0 +1,672 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.006",
+    "district": "Madaripur",
+    "districtBn": "মাদারীপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "madaripur-ar-howladar-jute-mill": {
+      "summaryBn": "১৯৭১ সালের ২৪ এপ্রিল মাদারীপুর শহরে ঢুকে পাকিস্তানি বাহিনী শহরের পশ্চিমে ইটের পুল এলাকার এ আর হাওলাদার জুট মিলসে ক্যাম্প গড়ে তোলে, যা ‘মিনি ক্যান্টনমেন্ট’ হিসেবে পরিচিত হয়ে ওঠে। জেলার নানা স্থান থেকে আওয়ামী লীগ নেতা, ছাত্র, মুক্তিযোদ্ধা ও সাধারণ মানুষকে ধরে এনে মিলের একটি ভবনে আটক রেখে নির্যাতন করা হতো; পরে আড়িয়াল খাঁ নদীর জেটিতে সারি বেঁধে গুলি করে হত্যা করা হতো অথবা মিলের ভেতরেই মাটিচাপা দেওয়া হতো, এবং নারীদের ওপরও নির্যাতন চালানো হয়। জ্ঞানকোষের হিসাবে মে থেকে ৮ ডিসেম্বর পর্যন্ত এখানে এক হাজারের বেশি মানুষকে হত্যা করা হয়। ৯ ডিসেম্বর শহর মুক্ত হলে মিল চত্বর ও নদীর চরে অসংখ্য নরকঙ্কাল পাওয়া যায় — জেটির নিচের চরে ১৮৩টি নরমুণ্ডু দেখা যায়।",
+      "summaryEn": "After entering Madaripur town on 24 April 1971, the Pakistan Army turned the A. R. Howladar Jute Mills in the Iter Pul area on the town's western side into a camp known as a 'mini cantonment'. Awami League leaders, students, freedom fighters and ordinary people from across the district were detained and tortured in a mill building, then shot in lines on the jetty over the Arial Khan river or buried inside the mill grounds; women were also held and abused there. The Encyclopedia of Bangladesh Liberation War puts the number killed here between May and 8 December at more than a thousand. When the town was freed on 9 December, countless skeletons were found in the mill and on the river char, including 183 skulls below the jetty.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মে – ৮ ডিসেম্বর ১৯৭১ (ক্যাম্প স্থাপন ২৪ এপ্রিল; ৯ ডিসেম্বর গণকবর ও কঙ্কাল আবিষ্কৃত)",
+        "displayEn": "May – 8 December 1971 (camp set up 24 April; remains found after liberation on 9 December)"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "এক হাজারের বেশি (জ্ঞানকোষ); অন্য বর্ণনায় ‘কয়েক হাজার’ ও ‘অগণিত’; জেটির নিচে ১৮৩টি নরমুণ্ডু পাওয়া যায়",
+        "displayEn": "More than 1,000 (Gyankosh); other accounts say 'several thousand' or 'countless'; 183 skulls found below the jetty",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "More than 1,000 killed (May – 8 December); 183 skulls seen below the jetty after liberation",
+            "note": "Entry by Benzir Ahmed Tipu"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Several thousand people killed over nine months; 'countless' in the district mass-grave table",
+            "note": "Archive posts 371860 (first paragraph, no source named) and 371892 (local freedom-fighter informants)"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Countless people tortured and killed; numerous skeletons found after 9 December",
+            "note": "Liberation War Museum compilation citing Biswas, Hasan, Daily Purbodesh 1972, Daily Sangbad 1993 and Muktijuddho Kosh vol. 1"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Bablu, Nanu, Shahed Ali)",
+        "Local collaborators (Havildar Shukur Ahmed)"
+      ],
+      "namedMartyrs": [
+        "আবদুর রশিদ খান (শার্শা, যশোর)",
+        "আবদুর রশিদ খানের স্ত্রী",
+        "টনি",
+        "রবিউল ইসলাম বাবু",
+        "জানু বেগম বেবী",
+        "সুফিয়া বেগম (২০)",
+        "মানিক শরিফ (কলেজ রোড, মাদারীপুর শহর)",
+        "নুরুল আলম পান্না (রাজদী, কালকিনি)",
+        "কাজী আবদুল মান্নান (গোপালপুর, কালকিনি)",
+        "ইয়াকুব আলী চানমিয়া (চরমুগরিয়া)",
+        "একরাম উদ্দিন আহমদ আরিফ (মাদারীপুর শহর)",
+        "হারুন অর রশিদ (দরগা শরীফ সড়ক, মাদারীপুর শহর)",
+        "আবদুস সাত্তার মাদবর (ছয়না, মাদারীপুর)",
+        "বদিউজ্জামান বদু (পুরান বাজার, মাদারীপুর শহর)",
+        "মো. শাহজাহান (পাঙ্গাশিয়া, কালকিনি)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "বেনজীর আহম্মদ টিপু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497504,
+          "archiveUrl": "https://songramernotebook.com/archives/497504",
+          "evidenceSnippetBn": "মাদারীপুর শহরের পশ্চিম দিকে ইটের পুল এলাকায় ছিল এ আর হাওলাদার জুট মিলস। ২৪শে এপ্রিল মাদারীপুর শহরে প্রবেশের পর পাকিস্তানি বাহিনী এ জুটমিলসে ক্যাম্প স্থাপন করে। এটিকে তারা মিনি ক্যান্টনমেন্ট হিসেবে গড়ে তােলে।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "বেনজীর আহম্মদ টিপু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497504,
+          "archiveUrl": "https://songramernotebook.com/archives/497504",
+          "evidenceSnippetBn": "হানাদার বাহিনী প্রতিদিন অসংখ্য নিরীহ মানুষকে ধরে এনে জুটমিলসের একটি ডি-টাইপ ভবনে বন্দি করে রেখে তাদের ওপর অমানুষিক নির্যাতন চালাত। পরে জুটমিলসের পেছনে আড়িয়াল খাঁ নদীর পাড়ে অবস্থিত জেটিতে দাঁড় করিয়ে গুলি করে হত্যা করত। সাধারণ মানুষকে হত্যা করে মিলের অভ্যন্তরেই মাটিচাপা দিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "বেনজীর আহম্মদ টিপু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497504,
+          "archiveUrl": "https://songramernotebook.com/archives/497504",
+          "evidenceSnippetBn": "মে মাস থেকে ৮ই ডিসেম্বর পর্যন্ত এক হাজারের বেশি মানুষকে তারা এখানে ধরে এনে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "বেনজীর আহম্মদ টিপু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497504,
+          "archiveUrl": "https://songramernotebook.com/archives/497504",
+          "evidenceSnippetBn": "মাদারীপুর শহর মুক্ত হবার পর ডা. এম এ কাসেম এমপি হাওলাদার জুটমিলসের জেটির নিচে নদীর চড়ায় ১৮৩টি নরমুণ্ডু দেখতে পান।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371860,
+          "archiveUrl": "https://songramernotebook.com/archives/371860",
+          "evidenceSnippetBn": "মাদারীপুর শহরে এ. আর. হাওলাদার জুট মিলের অভ্যন্তরে ১৯৭১ সালে ৯ মাস ব্যাপী জেলার বিভিন্ন প্রান্ত থেকে কয়েক হাজার বাঙালিকে ধরে এনে অত্যাচার করে হত্যা করা হয়েছে। ধর্ষণ করা হয়েছে অগণিত নারীকে। জুট মিলের অভ্যন্তরেই এসব বাঙালির লাশ গণকবর দেয় পাক হানাদার বাহিনী।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৪৩৮-৪৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371860,
+          "archiveUrl": "https://songramernotebook.com/archives/371860",
+          "evidenceSnippetBn": "একাত্তরে মাদারীপুরে এ. আর. হাওলাদার জুটমিলে পাকহানাদার বাহিনী ঘাঁটি স্থাপন করে। এখানে তারা প্রতিদিন অসংখ্য মানুষকে ধরে এনে নির্যাতন করে হত্যা করতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371860,
+          "archiveUrl": "https://songramernotebook.com/archives/371860",
+          "evidenceSnippetBn": "এখানে তারা প্রতিদিন অসংখ্য মানুষকে ধরে এনে নির্যাতন করে হত্যা করতো।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-20",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371860,
+          "archiveUrl": "https://songramernotebook.com/archives/371860",
+          "evidenceSnippetBn": "১৯৭১ সালে ৯ ডিসেম্বর মাদারীপুর শত্রুমুক্ত হলে এখানে অসংখ্য নরকঙ্কাল ও নির্যাতনের অনেক চিহ্ন দেখতে পাওয়া যায়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-08-27",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371860,
+          "archiveUrl": "https://songramernotebook.com/archives/371860",
+          "evidenceSnippetBn": "একাত্তরে মাদারীপুরে এ. আর. হাওলাদার জুটমিলে পাকহানাদার বাহিনী ঘাঁটি স্থাপন করে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-12-10",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371860,
+          "archiveUrl": "https://songramernotebook.com/archives/371860",
+          "evidenceSnippetBn": "১৯৭১ সালে ৯ ডিসেম্বর মাদারীপুর শত্রুমুক্ত হলে এখানে অসংখ্য নরকঙ্কাল ও নির্যাতনের অনেক চিহ্ন দেখতে পাওয়া যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol1",
+          "entryAuthorBn": null,
+          "page": "৩০৪-৩০৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371860,
+          "archiveUrl": "https://songramernotebook.com/archives/371860",
+          "evidenceSnippetBn": "একাত্তরে মাদারীপুরে এ. আর. হাওলাদার জুটমিলে পাকহানাদার বাহিনী ঘাঁটি স্থাপন করে। এখানে তারা প্রতিদিন অসংখ্য মানুষকে ধরে এনে নির্যাতন করে হত্যা করতো।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "৯ মাসব্যাপী (অগণিত) এ. আর. হাওলাদার জুট মিল"
+        }
+      ]
+    },
+    "madaripur-sendia-massacre": {
+      "summaryBn": "রাজৈরের সেনদিয়া গ্রামে বাংলা সনের ৫ জ্যৈষ্ঠ (১৯৭১) একদিনে বহু বাঙালিকে হত্যা করে গ্রামের চারটি স্থানে গণকবর দেওয়া হয়। বারিকাদার বাড়ির পুকুরের উত্তর ও পূর্ব পাড়ে ২৫ জনের বেশি করে এবং বুড়ির ভিটার বাশতলা ও কলাতলায় ৩০ জনের বেশি করে মানুষকে মাটিচাপা দেওয়া হয়। সূত্রগুলো ঘাতকদের পরিচয় উল্লেখ করেনি।",
+      "summaryEn": "On 5 Jyoishtho (Bengali calendar) 1971, many Bengalis were killed in Sendia village, Rajoir, and buried in four mass graves in the village. More than 25 people each were buried on the north and east banks of the Barikadar Bari pond, and more than 30 each at the bamboo grove and the banana grove of Burir Vita. The source posts do not identify the killers.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "৫ জ্যৈষ্ঠ (বাংলা সন), ১৯৭১",
+        "displayEn": "5 Jyoishtho (Bengali calendar), May 1971"
+      },
+      "casualties": {
+        "min": 110,
+        "max": null,
+        "displayBn": "১১০ জনের বেশি (চার গণকবরে যথাক্রমে ২৫+, ২৫+, ৩০+ ও ৩০+ জন)",
+        "displayEn": "More than 110 (four graves: 25+, 25+, 30+ and 30+)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "More than 25 (Barikadar pond north bank), more than 25 (east bank), more than 30 (Burir Vita bamboo grove), more than 30 (Burir Vita banana grove)",
+            "note": "Total is the sum of the four per-grave 'more than' figures"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371868,
+          "archiveUrl": "https://songramernotebook.com/archives/371868",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় রাজৈরের সেনদিয়া বারিকাদার বাড়ির পুকুরের উত্তর পাড়ে ২৫ জনের বেশি বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। হত্যাকাণ্ডের দিনটি ছিল ৫ জ্যৈষ্ঠ।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371863,
+          "archiveUrl": "https://songramernotebook.com/archives/371863",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় রাজৈরের সেনদিয়া বারিকাদার বাড়ির পুকুরের পূর্ব পাড়ে ২৫ জনের বেশি বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। দিনটি ছিল ৫ জ্যৈষ্ঠ।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371864,
+          "archiveUrl": "https://songramernotebook.com/archives/371864",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় রাজৈরের সেনদিয়া গ্রামের বুড়ির ভিটার বাশতলায় ৩০ জনের বেশি বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। বাংলা সনের ৫ জ্যৈষ্ঠ এ হত্যাকাণ্ড ঘটানো হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371865,
+          "archiveUrl": "https://songramernotebook.com/archives/371865",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় রাজৈরের সেনদিয়া গ্রামের বুড়ির ভিটার কলাতলায় ৩০ জনের বেশি বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। এটিও ৫ জ্যৈষ্ঠের ঘটনা।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "৫ জ্যৈষ্ঠ (২৫ জনের বেশি ) সেনদিয়া বারিকাদার বাড়ির পুকুরের পূর্ব পাড় ৫ জ্যৈষ্ঠ (২৫ জনের বেশি) সেনদিয়া বারিকাদার বাড়ির পুকুরের উত্তর পাড় ৫ জ্যৈষ্ঠ (৩০ জনের বেশি) সেনদিয়া বুড়ির ভিটার বাশতলা ৫ জ্যৈষ্ঠ (৩০ জনের বেশি) সেনদিয়া বুড়ির ভিটার কলাতলা"
+        }
+      ]
+    },
+    "madaripur-lalbridge-killing-field": {
+      "summaryBn": "কালকিনি-ভুরঘাটা সড়কে ভুরঘাটা গ্রামের পাশে চুন-সুরকির তৈরি লাল রঙের একটি ব্রিজ ‘লালব্রিজ’ নামে পরিচিত ছিল। ১৯৭১ সালে পাকিস্তানি সেনা এবং আলবদর ও আলশামস সদস্যরা বিভিন্ন এলাকা থেকে মুক্তিযুদ্ধের সমর্থকদের ধরে এনে এই ব্রিজে হত্যা করে লাশ খরস্রোতা নদীতে ফেলে দিত। ভুরঘাটা ক্যাম্পের পাঞ্জাবি রেজিমেন্টের এক হাবিলদারও এখানে বন্দিদের কুপিয়ে হত্যা করত। এখানে অন্তত দুশতাধিক মানুষ নিহত হন।",
+      "summaryEn": "A red lime-and-brick bridge beside Bhurghata village on the Kalkini–Bhurghata road was known as 'Lalbridge'. In 1971 the Pakistan Army together with Al-Badr and Al-Shams members brought supporters of the liberation struggle there from various areas, killed them on the bridge and threw the bodies into the fast-flowing river; a Punjab Regiment havildar from the Bhurghata camp also killed captives there. At least two hundred people were killed at the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালে বিভিন্ন সময়)",
+        "displayEn": "1971 (at various times during the war)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "অন্তত দুশতাধিক",
+        "displayEn": "At least 200",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "At least 200 killed",
+            "note": "Entry by Benzir Ahmed Tipu"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Punjab Regiment, Bhurghata camp)",
+        "Al-Badr (commander Mujibur Rahman Sardar 'Santal')",
+        "Al-Shams (commander Sibbir Ahmed Khan)",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "বেনজীর আহম্মদ টিপু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503292,
+          "archiveUrl": "https://songramernotebook.com/archives/503292",
+          "evidenceSnippetBn": "মাদারীপুর জেলার কালকিনি থানার কালকিনি-ভুরঘাটা সড়কে ভুরাঘাটা গ্রামের পাশে ১৯৭১ সালে একটি ব্রিজ ছিল। চুন-সুরকির তৈরি ব্রিজটির রং লাল ছিল বলে এটি লালব্রিজ নামে পরিচিতি পায়।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "বেনজীর আহম্মদ টিপু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503292,
+          "archiveUrl": "https://songramernotebook.com/archives/503292",
+          "evidenceSnippetBn": "মাদারীপুর ও কালকিনি থানার আলবদর বাহিনীর কমান্ডার মুজিবর রহমান সরদার (সন্তাল), আলশামস কমান্ডার সিব্বির আহম্মেদ খান ও কয়েকজন কুখ্যাত রাজাকার বিভিন্ন এলাকা থেকে মুক্তিযুদ্ধের সমর্থক বাঙালিদের ধরে এনে এ ব্রিজের ওপরে জবাই করে লাশ নদীতে ফেলে দিত ।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "বেনজীর আহম্মদ টিপু",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503292,
+          "archiveUrl": "https://songramernotebook.com/archives/503292",
+          "evidenceSnippetBn": "ঘৃণিত পাকসেনা এবং আলবদর ও আলশামসের ঘাতকরা দুশতাধিক লোককে লালব্রিজ বধ্যভূমিতে হত্যা করে।"
+        }
+      ]
+    },
+    "madaripur-mithapur-shikdar-bari-mass-grave": {
+      "summaryBn": "মাদারীপুর সদর উপজেলার মিঠাপুর গ্রামের শিকদার বাড়িতে বাংলা সনের ৫ জ্যৈষ্ঠ (১৯৭১) ১৬ জন বাঙালিকে হত্যা করে সেখানেই গণকবর দেওয়া হয়। এই বাড়ির পূর্বপুরুষেরা এলাকার জমিদারির দায়িত্বে ছিলেন। সূত্রে ঘাতকদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "On 5 Jyoishtho (Bengali calendar) 1971, sixteen Bengalis were killed at the Shikdar Bari, a well-known former zamindar household in Mithapur village, Madaripur Sadar, and buried there in a mass grave. The source does not identify the killers.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "৫ জ্যৈষ্ঠ (বাংলা সন), ১৯৭১",
+        "displayEn": "5 Jyoishtho (Bengali calendar), May 1971"
+      },
+      "casualties": {
+        "min": 16,
+        "max": null,
+        "displayBn": "১৬ জন",
+        "displayEn": "16",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "16 killed",
+            "note": "Archive post; consistent with the district mass-grave table (post 371892)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371862,
+          "archiveUrl": "https://songramernotebook.com/archives/371862",
+          "evidenceSnippetBn": "১৯৭১ সালে মাদারীপুর সদর উপজেলার মিঠাপুর গ্রামের বিখ্যাত শিকদার বাড়িতে ১৬ জন বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। ৫ জ্যৈষ্ঠ এই হত্যাকাণ্ড ঘটানো হয়। এই শিকদার বাড়ির উত্তরসূরিরা ওই এলাকার জমিদারির দায়িত্বে নিয়োজিত ছিলেন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "৫ই জ্যৈষ্ঠ (১৬ জন) মিঠাপুর শিকদার বাড়ি"
+        }
+      ]
+    },
+    "madaripur-mithapur-ghosh-bari-mass-grave": {
+      "summaryBn": "মাদারীপুর সদর উপজেলার মিঠাপুর গ্রামের ঘোষ বাড়িতে বাংলা সনের ১৭ আষাঢ় (১৯৭১) ২২ জন বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। সূত্রে ঘাতকদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "On 17 Asharh (Bengali calendar) 1971, twenty-two Bengalis were killed at the Ghosh Bari in Mithapur village, Madaripur Sadar, and buried in a mass grave. The source does not identify the killers.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৭ আষাঢ় (বাংলা সন), ১৯৭১",
+        "displayEn": "17 Asharh (Bengali calendar), 1971 (around the turn of June/July)"
+      },
+      "casualties": {
+        "min": 22,
+        "max": null,
+        "displayBn": "২২ জন",
+        "displayEn": "22",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "22 killed",
+            "note": "Archive post; consistent with the district mass-grave table (post 371892)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371867,
+          "archiveUrl": "https://songramernotebook.com/archives/371867",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় ১৭ আষাঢ় মাদারীপুর সদর উপজেলার মিঠাপুর গ্রামের ঘোষ বাড়িতে ২২ জন বাঙালিকে হত্যা করে গণকবর দেওয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "১৭ আষাঢ় (২২ জন) মিঠাপুর ঘোষ বাড়ি"
+        }
+      ]
+    },
+    "madaripur-kamalapur-boidya-bari-mass-grave": {
+      "summaryBn": "মাদারীপুরের কমলাপুর গ্রামের কেষ্ট বৈদ্যের বাড়ির পুকুর পাড়ে মুক্তিযুদ্ধের সময় ১৫ জনের বেশি অজ্ঞাতনামা বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। এ পোস্টে তারিখ ৫ কার্তিক লেখা হলেও জেলার গণকবর তালিকায় তারিখ ১৫ কার্তিক এবং নিহতের সংখ্যা অজ্ঞাত বলা হয়েছে। সূত্রে ঘাতকদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "More than fifteen unidentified Bengalis were killed and buried in a mass grave on the pond bank of Keshto Boidya's house in Kamalapur village, Madaripur, during the war. This post dates the killing to 5 Kartik, while the district mass-grave table gives 15 Kartik and an unknown death toll. The killers are not identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৫ কার্তিক (অন্য তালিকায় ১৫ কার্তিক), ১৯৭১",
+        "displayEn": "5 Kartik (15 Kartik in another list), 1971 (October/November)"
+      },
+      "casualties": {
+        "min": 15,
+        "max": null,
+        "displayBn": "১৫ জনের বেশি অজ্ঞাতনামা (অন্য তালিকায় সংখ্যা অজ্ঞাত)",
+        "displayEn": "More than 15 unidentified (another list: number unknown)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "More than 15 unidentified people (5 Kartik)",
+            "note": "Archive post 371889"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Unknown number (15 Kartik)",
+            "note": "District mass-grave table, post 371892 (local freedom-fighter informants)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371889,
+          "archiveUrl": "https://songramernotebook.com/archives/371889",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় ৫ কার্তিক মাদারীপুরের কমলাপুর গ্রামের কেষ্ট বৈদ্যের বাড়ির পুকুর পাড়ে অজ্ঞাতনামা ১৫ জনের বেশি বাঙালিকে হত্যা করে গণকবর দেওয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "১৫ কার্তিক (অজ্ঞাত সংখ্যক) কমলাপুর কেষ্ট বোইদ্যের বাড়ির পুকুর পাড়"
+        }
+      ]
+    },
+    "madaripur-bahadurpur-shikari-bari-mass-grave": {
+      "summaryBn": "মাদারীপুরের বাহাদুরপুরে শিকারী বাড়ির পুকুর পাড়ে বাংলা সনের ১৫ কার্তিক (১৯৭১) ২৯ জন বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। সূত্রে ঘাতকদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "On 15 Kartik (Bengali calendar) 1971, twenty-nine Bengalis were killed on the pond bank of the Shikari Bari at Bahadurpur, Madaripur, and buried in a mass grave. The source does not identify the killers.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৫ কার্তিক (বাংলা সন), ১৯৭১",
+        "displayEn": "15 Kartik (Bengali calendar), 1971 (late October / early November)"
+      },
+      "casualties": {
+        "min": 29,
+        "max": null,
+        "displayBn": "২৯ জন",
+        "displayEn": "29",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "29 killed",
+            "note": "Archive post; consistent with the district mass-grave table (post 371892)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371890,
+          "archiveUrl": "https://songramernotebook.com/archives/371890",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে ১৫ কার্তিক মাদারীপুরের বাহাদুরপুর শিকারী বাড়ির পুকুর পাড়ে ২৯ জন বাঙালিকে হত্যা করে গণকবর দেওয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "১৫ কার্তিক ( ২৯ জন) বাহাদুরপুর শিকারী বাড়ির পুকুর পাড়"
+        }
+      ]
+    },
+    "madaripur-chouhoddi-hatkhola-mass-grave": {
+      "summaryBn": "মাদারীপুরের চৌহদ্দি গ্রামের হাটখোলায় বাংলা সনের ১৫ কার্তিক (১৯৭১) ১২ জন বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। সূত্রে ঘাতকদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "On 15 Kartik (Bengali calendar) 1971, twelve Bengalis were killed at the hatkhola (market ground) of Chouhoddi village, Madaripur, and buried in a mass grave. The source does not identify the killers.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৫ কার্তিক (বাংলা সন), ১৯৭১",
+        "displayEn": "15 Kartik (Bengali calendar), 1971 (late October / early November)"
+      },
+      "casualties": {
+        "min": 12,
+        "max": null,
+        "displayBn": "১২ জন",
+        "displayEn": "12",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "12 killed",
+            "note": "Archive post; consistent with the district mass-grave table (post 371892)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371891,
+          "archiveUrl": "https://songramernotebook.com/archives/371891",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে ১৫ কার্তিক মাদারীপুরের চৌহদ্দি গ্রামের হাটখোলায় ১২ জন বাঙালিকে হত্যা করে গণকবর দেওয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "১৫ কার্তিক (১২ জন) চৌহদ্দি হাটখোলা"
+        }
+      ]
+    },
+    "madaripur-purba-kalagachhia-sushen-haldar-bari-mass-grave": {
+      "summaryBn": "মাদারীপুরের পূর্ব কলাগাছদিয়ায় (জেলার তালিকায় ‘পূর্ব কলাগাছি’) সুষেণ হালদারের বাড়িতে বাংলা সনের ১৫ কার্তিক (১৯৭১) ১০ জন বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। সূত্রে ঘাতকদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "On 15 Kartik (Bengali calendar) 1971, ten Bengalis were killed at Sushen Haldar's house in Purba Kalagachhdia (listed as 'Purba Kalagachhi' in the district table), Madaripur, and buried in a mass grave. The source does not identify the killers.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৫ কার্তিক (বাংলা সন), ১৯৭১",
+        "displayEn": "15 Kartik (Bengali calendar), 1971 (late October / early November)"
+      },
+      "casualties": {
+        "min": 10,
+        "max": null,
+        "displayBn": "১০ জন",
+        "displayEn": "10",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "10 killed",
+            "note": "Archive post; consistent with the district mass-grave table (post 371892)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371893,
+          "archiveUrl": "https://songramernotebook.com/archives/371893",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে ১৫ কার্তিক মাদারীপুরের পূর্ব কলাগাছদিয়া সুষেণ হালদারের বাড়ীতে ১০ জন বাঙালিকে হত্যা করে গণকবর দেওয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "১৫ কার্তিক (১০ জন) পূর্ব কলাগাছি সুষেণ হালদারের বাড়ি"
+        }
+      ]
+    },
+    "madaripur-pakhulla-rashu-gatia-bari-mass-grave": {
+      "summaryBn": "রাজৈরের পাখুল্যায় রাশু গাটিয়ার বাড়ির পুকুর পাড়ে বাংলা সনের ১৫ কার্তিক (১৯৭১) এলাকার অনেক বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। নিহতের সঠিক সংখ্যা জানা যায়নি এবং সূত্রে ঘাতকদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "On 15 Kartik (Bengali calendar) 1971, many local Bengalis were killed on the pond bank of Rashu Gatia's house at Pakhulla, Rajoir, and buried in a mass grave. The exact death toll was never established, and the source does not identify the killers.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৫ কার্তিক (বাংলা সন), ১৯৭১",
+        "displayEn": "15 Kartik (Bengali calendar), 1971 (late October / early November)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক (সঠিক সংখ্যা জানা যায়নি)",
+        "displayEn": "Many (exact number not established)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Many local people; exact figure not confirmed",
+            "note": "Post 371894; table 371892 says no accurate information found"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371894,
+          "archiveUrl": "https://songramernotebook.com/archives/371894",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালে ১৫ কার্তিক রাজৈরের পাখুল্যা রাশু গাটিয়ার বাড়ির পুকুর পাড়ে এই এলাকার অনেক বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। যার সঠিক পরিসংখ্যান নিশ্চিত পাওয়া যায়নি।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "১৫ কার্তিক (সঠিক তথ্য পাওয়া যায়নি) পাখুল্যা রাশু গাটিয়ার বাড়ি পুকুর পাড়"
+        }
+      ]
+    },
+    "madaripur-kadambari-ganesh-pagol-ashram-mass-grave": {
+      "summaryBn": "রাজৈরের কদমবাড়ীতে গণেশ পাগলের আশ্রমে বাংলা সনের ৫ জ্যৈষ্ঠ (১৯৭১) ১০ জনের বেশি বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। সূত্রে ঘাতকদের পরিচয় উল্লেখ নেই।",
+      "summaryEn": "On 5 Jyoishtho (Bengali calendar) 1971, more than ten Bengalis were killed at Ganesh Pagol's Ashram in Kadambari, Rajoir, and buried in a mass grave. The source does not identify the killers.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "৫ জ্যৈষ্ঠ (বাংলা সন), ১৯৭১",
+        "displayEn": "5 Jyoishtho (Bengali calendar), May 1971"
+      },
+      "casualties": {
+        "min": 10,
+        "max": null,
+        "displayBn": "১০ জনের বেশি",
+        "displayEn": "More than 10",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "More than 10 killed",
+            "note": "Archive post; consistent with the district mass-grave table (post 371892)"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371866,
+          "archiveUrl": "https://songramernotebook.com/archives/371866",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় রাজৈরের কদমবাড়ী গণেশ পাগলের আশ্রমে ১০ জনের বেশি বাঙালিকে হত্যা করে গণকবর দেওয়া হয়। ৫ জ্যৈষ্ঠ এই হত্যাকাণ্ড করা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371892,
+          "archiveUrl": "https://songramernotebook.com/archives/371892",
+          "evidenceSnippetBn": "৫ জ্যৈষ্ঠ (১০ জনের অধিক) কদমবাড়ী গণেশ পাগলের আশ্রম"
+        }
+      ]
+    }
+  }
+}

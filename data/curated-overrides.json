@@ -430,6 +430,48 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Nabagram village, Nabagram Union, Jhalokati Sadar (Napitkhali village bridge not in OSM)"
+    },
+    "lalmonirhat-railway-killing-field": {
+      "lat": 25.911516,
+      "lng": 89.444672,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Beside Lalmonirhat railway station (Trolleyland by the overbridge west of the station)"
+    },
+    "manikganj-pti-killing-field": {
+      "lat": 23.86948,
+      "lng": 89.998188,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "PTI Manikganj campus"
+    },
+    "lalmonirhat-ratnai-bridge-killing-field": {
+      "lat": 25.89126,
+      "lng": 89.47181,
+      "precision": "upazila",
+      "source": "hdx-adm3-centroid",
+      "label": "Ratnai rail bridge, Karnapur: not in OSM, kept at the upazila HQ (automated match was a town overbridge)"
+    },
+    "lalmonirhat-church-killing-field": {
+      "lat": 25.91159,
+      "lng": 89.43584,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Lalmonirhat Public Church area (OSM); the post's church is not individually verified (automated match was the railway station)"
+    },
+    "lalmonirhat-borokhata-killing-field": {
+      "lat": 26.20231,
+      "lng": 89.11126,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Beside Borokhata railway station, Hatibandha"
+    },
+    "magura-dinanta-club-killing-field": {
+      "lat": 23.48808,
+      "lng": 89.42018,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Magura town (Dinanta Club not in OSM; automated match was the tennis club)"
     }
   }
 }

@@ -1,0 +1,641 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.007",
+    "district": "Magura",
+    "districtBn": "মাগুরা",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "magura-pti-killing-field": {
+      "summaryBn": "মাগুরা শহরের পিটিআই ভবন ছিল পাকিস্তানি সেনাদের প্রধান ক্যাম্প ও নির্যাতনকেন্দ্র; জেলার নানা জায়গা থেকে ধরে আনা মানুষকে ভবনের দোতলায় আটকে নির্যাতনের পর হত্যা করে পেছনের মাঠে পুঁতে রাখা হতো। রাজাকারদের সহায়তায় নারীদের ধরে এনে নির্যাতন ও হত্যার পর পাশের একটি গর্তে গণকবর দেওয়া হতো। পিটিআই-এর অদূরে সাতদোহা নবগঙ্গা ঘাটেও বহু মানুষকে হত্যা করা হয়; ইসলামী ছাত্র সংঘের রিজু ও কবীর এ হত্যাকাণ্ডের জন্য কুখ্যাত ছিল।",
+      "summaryEn": "The PTI building in Magura town was the Pakistan Army's main camp and torture centre in the district: people seized from across the district were held on its upper floor, tortured and killed, and buried in the field behind it. With Razakar help, women were also brought here, abused and killed, and buried in a nearby pit. Many were also killed near the Satdoha ghat on the Nabaganga close to the PTI; Islami Chhatra Sangha members Riju and Kabir were notorious for these killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সুনির্দিষ্ট সংখ্যা অজ্ঞাত; একটি সূত্রমতে রিজু-কবীরের হাতে প্রতিদিন ১০–১২ জন নিহত হতো)",
+        "displayEn": "Numerous (no total given; one compilation says Riju and Kabir killed 10–12 people a day)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "10–12 killed daily by Riju and Kabir (Magura-wide)",
+            "note": "Liberation War Museum compilation (Biswas p.131, 406; Hasan p.398; Purbodesh 29 Mar 1972; Kosh Vol.2 p.240)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Unspecified",
+            "note": "Entry by Rafiqul Akbar describes torture, killing and burial behind the PTI"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators (Islami Chhatra Sangha: Riju, Kabir)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "The PTI building still stands as a silent witness to the atrocities (per Muktijuddho Kosh entry).",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485026,
+          "archiveUrl": "https://songramernotebook.com/archives/485026",
+          "evidenceSnippetBn": "মাগুরা শহরের পিটিআই ভবন ছিল অত্যাচারী পাকিস্তানিদের নির্মম নির্যাতনের কেন্দ্র।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485026,
+          "archiveUrl": "https://songramernotebook.com/archives/485026",
+          "evidenceSnippetBn": "হত্যার পর এসব লাশ পিটিআইর পেছনের মাঠে পুঁতে রাখত।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৩১, ৪০৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371809,
+          "archiveUrl": "https://songramernotebook.com/archives/371809",
+          "evidenceSnippetBn": "মাগুরা শহরের সাতদোহা নবঙ্গা নদীর ঘাট ও পিটিআই স্কুলের বর্তমানে মহিলা ছাত্রীবাসের অদূরে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371809,
+          "archiveUrl": "https://songramernotebook.com/archives/371809",
+          "evidenceSnippetBn": "ইসলামি ছাত্র সংঘের রিজু ও কবীর ছিল মাগুরার বিখ্যাত কসাই।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-03-29",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371809,
+          "archiveUrl": "https://songramernotebook.com/archives/371809",
+          "evidenceSnippetBn": "মাগুরা শহরের সাতদোহা নবঙ্গা নদীর ঘাট ও পিটিআই স্কুলের বর্তমানে মহিলা ছাত্রীবাসের অদূরে রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "২৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371809,
+          "archiveUrl": "https://songramernotebook.com/archives/371809",
+          "evidenceSnippetBn": "পিটিআই স্কুল ছিল জেলার পাক হানাদারদের সবচেয়ে বড়ঘাটি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484788,
+          "archiveUrl": "https://songramernotebook.com/archives/484788",
+          "evidenceSnippetBn": "নবগঙ্গার ওপর ঢাকা রোডের এই ব্রিজটি ছাড়াও শহরের দিনান্ত ক্লাবের পেছনে, শাখা নদী কালিগাঙের ওপর নির্মিত কাঠের পুলে, সাতদোহা পিটিআই ছাত্রাবাসের অদূরে কয়েকটি বধ্যভূমি রয়েছে।"
+        }
+      ]
+    },
+    "magura-nabaganga-river": {
+      "summaryBn": "মাগুরা শহরের বুক চিরে বয়ে যাওয়া নবগঙ্গা নদী একাত্তরে পাকিস্তানি বাহিনী ও তাদের দোসরদের হাতে নিহত বাঙালির রক্তে লাল হয়ে উঠেছিল। শহরে ঘরবাড়ি জ্বালানো, নারী নির্যাতন ও শত শত মানুষ হত্যার মধ্য দিয়ে তারা ত্রাসের রাজত্ব কায়েম করে।",
+      "summaryEn": "The Nabaganga River, which runs through Magura town, is recorded as having run red with the blood of Bengalis killed by the Pakistan Army and its collaborators in 1971. In the town they burned homes, abused women and killed hundreds, establishing a reign of terror.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত (মাগুরা শহরে; সুনির্দিষ্ট সংখ্যা অজ্ঞাত)",
+        "displayEn": "Hundreds (in Magura town; no exact figure)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds killed in Magura town",
+            "note": "Entry by Dr. M. A. Hasan (district overview)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485360,
+          "archiveUrl": "https://songramernotebook.com/archives/485360",
+          "evidenceSnippetBn": "বর্তমান জেলা শহর মাগুরার বুক চিরে বয়ে গেছে নবগঙ্গা নদী। এই নবগঙ্গার পানি ‘৭১-এর ভয়াল দিনগুলোতে বাঙালির রক্তে লাল হয়ে গিয়েছিল।"
+        }
+      ]
+    },
+    "magura-binodpur-bazar-ghat-killing-field": {
+      "summaryBn": "মহম্মদপুর উপজেলার বিনোদপুর চৌরাস্তা বাজার-ঘাট ছিল পাকিস্তানি বাহিনীর একটি বড় বধ্যভূমি। বিভিন্ন স্থান থেকে মুক্তিযোদ্ধা ও সাধারণ মানুষকে ধরে বিনোদপুর রাজাকার ক্যাম্পে নির্যাতনের পর ঘাটে এনে গুলি করে হত্যা করে লাশ নদীতে ভাসিয়ে দেওয়া হতো; নিহতদের মধ্যে অনেক হিন্দু ও ভারতগামী শরণার্থী ছিলেন। স্থানীয় মুক্তিযোদ্ধাদের বিবরণে সাহাপাড়ায় ১২–১৩ জনকে হত্যা করে নবগঙ্গায় ফেলে দেওয়ার কথাও রয়েছে।",
+      "summaryEn": "The Binodpur Chourasta bazar-ghat in Mohammadpur upazila was a major killing field. Freedom fighters and civilians seized from the area were tortured at the Binodpur Razakar camp, then shot at the ghat and their bodies set adrift in the river; many victims were Hindus and refugees heading to India. Local freedom fighters also recount 12–13 people shot in Sahapara and thrown into the Nabaganga.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিলের শেষ সপ্তাহ থেকে অক্টোবরের শেষ পর্যন্ত, ১৯৭১",
+        "displayEn": "Late April to late October 1971"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শতাধিক (অধিকাংশের পরিচয় অজ্ঞাত); সাহাপাড়ায় ১২–১৩ জন (স্থানীয় মুক্তিযোদ্ধাদের বিবরণ)",
+        "displayEn": "100+ (most unidentified); 12–13 in Sahapara (per local freedom fighters)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "100+",
+            "note": "Entry by Syed Hadiuzzaman; also notes 12–13 killed at Sahapara per local freedom fighters"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators (Muslim League leader Golam Sarwar, Chand Ali Sarkar)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "সৈয়দ হাদিউজ্জামান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501557,
+          "archiveUrl": "https://songramernotebook.com/archives/501557",
+          "evidenceSnippetBn": "মহম্মদপুর উপজেলার বিনোদপুর চৌরাস্তা বাজার-ঘাট ছিল পাকিস্তানি বাহিনীর বড় বধ্যভূমি।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "সৈয়দ হাদিউজ্জামান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501557,
+          "archiveUrl": "https://songramernotebook.com/archives/501557",
+          "evidenceSnippetBn": "এ বধ্যভূমিতে শতাধিক মানুষ শহীদ হন, যাদের অধিকাংশ ছিলেন দূর-দূরান্তের।"
+        }
+      ]
+    },
+    "magura-paka-setu-killing-field": {
+      "summaryBn": "নবগঙ্গার ওপর ঢাকা-মাগুরা সড়কের পাকা সেতুটি ছিল মাগুরার প্রধান বধ্যভূমিগুলোর একটি। পাকিস্তানি সেনারা বিভিন্ন গ্রাম থেকে যুবকদের ধরে এনে সেতু থেকে গলায় দড়ি বেঁধে ঝুলিয়ে গুলি করে নদীতে ফেলে দিত। স্বাধীনতার পর সেতুর আশপাশে বহু নরকঙ্কাল ছড়িয়ে থাকতে দেখা যায়।",
+      "summaryEn": "The concrete bridge on the Dhaka–Magura road over the Nabaganga (at the Dhaka Road sluice gate) was one of Magura's principal killing sites. Pakistani troops brought young men from surrounding villages, hanged them from the bridge by the neck, shot them and let them drop into the river. After liberation many human skeletons were found scattered around the bridge.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সুনির্দিষ্ট সংখ্যা অজ্ঞাত; স্বাধীনতার পর সেতুর আশপাশে বহু নরকঙ্কাল পাওয়া যায়)",
+        "displayEn": "Numerous (no exact figure; many skeletons found around the bridge after liberation)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Numerous",
+            "note": "Entry by Dr. M. A. Hasan, pp. 239–240"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Numerous; many skeletons around the bridge",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484788,
+          "archiveUrl": "https://songramernotebook.com/archives/484788",
+          "evidenceSnippetBn": "মাগুরার বধ্যভূমিগুলোর মধ্যে ঢাকা-মাগুরা সড়কের পাকা সেতুটি ছিল প্রধান।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484788,
+          "archiveUrl": "https://songramernotebook.com/archives/484788",
+          "evidenceSnippetBn": "পাক হানাদাররা বিভিন্ন গ্রাম থেকে যুবকদের ধরে এনে তাঁদের গলায় দড়ি বেঁধে ঝুলিয়ে দিত। তারপর গুলি করে ওপর থেকে ছেড়ে দিত। পানিতে পড়ার শব্দের সাথে সাথে লাশগুলো তলিয়ে যেত নবগঙ্গার বুকে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৩১-১৩২, ৪০৬-৪০৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371803,
+          "archiveUrl": "https://songramernotebook.com/archives/371803",
+          "evidenceSnippetBn": "মাগুরার বধ্যভুমিগুলোর মধ্যে ঢাকা-মাগুরা সড়কের (ঢাকারোড স্লুইচ গেট) পাকা সেতুটি (ব্রিজ) ছিল অন্যতম বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371803,
+          "archiveUrl": "https://songramernotebook.com/archives/371803",
+          "evidenceSnippetBn": "পাক হানাদাররা বিভিন্ন গ্রাম থেকে যুবকদের ধরে এনে তাঁদের গলায় দড়ি বেঁধে ঝুলিয়ে তাঁদের দিত।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-03-29",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371803,
+          "archiveUrl": "https://songramernotebook.com/archives/371803",
+          "evidenceSnippetBn": "এই সেতুতে অসংখ্য বাঙালিকে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "২৩৯-২৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371803,
+          "archiveUrl": "https://songramernotebook.com/archives/371803",
+          "evidenceSnippetBn": "স্বাধীনতার পর এইযে সেতুর আশে পাশে ছড়িয়ে ছিল অসংখ্য নরকঙ্কাল।"
+        }
+      ]
+    },
+    "magura-dinanta-club-killing-field": {
+      "summaryBn": "মাগুরা শহরের নোমানী ময়দান সংলগ্ন দিনান্ত ক্লাব এলাকা ছিল পাকিস্তানি বাহিনীর একটি উল্লেখযোগ্য বধ্যভূমি। মাগুরার দূরের নানা গ্রাম থেকে নিরীহ মানুষদের ধরে এনে এখানে হত্যা করে মাটিচাপা দেওয়া হতো।",
+      "summaryEn": "The Dinanta Club area next to Nomani Maidan in Magura town was one of the Pakistan Army's killing fields. Unarmed people seized from distant villages of Magura were brought here, killed and buried on the spot.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (বহু মানুষ)",
+        "displayEn": "Unknown (many people)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৩১, ৪০৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371804,
+          "archiveUrl": "https://songramernotebook.com/archives/371804",
+          "evidenceSnippetBn": "মাগুরা শহরের নোমানী ময়দান সংলগ্ন দিনান্ত ক্লাব এলাকা ছিল পাকবাহিনীর অন্যতম বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371804,
+          "archiveUrl": "https://songramernotebook.com/archives/371804",
+          "evidenceSnippetBn": "মাগুরার দূর-দুরান্তের বিভিন্ন গ্রাম থেকে নিরীহ মানুষদের ধরে এনে হত্যা করে এখানে পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-03-29",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371804,
+          "archiveUrl": "https://songramernotebook.com/archives/371804",
+          "evidenceSnippetBn": "মাগুরা শহরের নোমানী ময়দান সংলগ্ন দিনান্ত ক্লাব এলাকা ছিল পাকবাহিনীর অন্যতম বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "২৪০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371804,
+          "archiveUrl": "https://songramernotebook.com/archives/371804",
+          "evidenceSnippetBn": "মাগুরার দূর-দুরান্তের বিভিন্ন গ্রাম থেকে নিরীহ মানুষদের ধরে এনে হত্যা করে এখানে পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484788,
+          "archiveUrl": "https://songramernotebook.com/archives/484788",
+          "evidenceSnippetBn": "নবগঙ্গার ওপর ঢাকা রোডের এই ব্রিজটি ছাড়াও শহরের দিনান্ত ক্লাবের পেছনে, শাখা নদী কালিগাঙের ওপর নির্মিত কাঠের পুলে, সাতদোহা পিটিআই ছাত্রাবাসের অদূরে কয়েকটি বধ্যভূমি রয়েছে।"
+        }
+      ]
+    },
+    "magura-kaligang-wooden-bridge-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ কোষে ডা. এম.এ. হাসানের ভুক্তিতে মাগুরা শহরের বধ্যভূমিগুলোর মধ্যে শাখা নদী কালিগাঙের ওপর নির্মিত কাঠের পুলের কথা উল্লেখ আছে। এখানে সংঘটিত হত্যাকাণ্ডের বিস্তারিত বিবরণ বা নিহতের সংখ্যা উৎসে নেই।",
+      "summaryEn": "Dr. M. A. Hasan's entry in Muktijuddho Kosh lists the wooden bridge over the Kaligang, a branch river, among the killing sites of Magura town. The source gives no further detail of the killings or the number of victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484788,
+          "archiveUrl": "https://songramernotebook.com/archives/484788",
+          "evidenceSnippetBn": "নবগঙ্গার ওপর ঢাকা রোডের এই ব্রিজটি ছাড়াও শহরের দিনান্ত ক্লাবের পেছনে, শাখা নদী কালিগাঙের ওপর নির্মিত কাঠের পুলে, সাতদোহা পিটিআই ছাত্রাবাসের অদূরে কয়েকটি বধ্যভূমি রয়েছে।"
+        }
+      ]
+    },
+    "magura-parnanduali-canal-killing-field": {
+      "summaryBn": "মাগুরা শহরতলীর পারনান্দুয়ালী ক্যানেল এলাকা, বর্তমান পল্লী বিদ্যুৎ কার্যালয়ের কাছে, একাত্তরে হত্যাযজ্ঞের প্রধান স্থান ছিল। মাগুরা শহরের সাধারণ মানুষ ও বহু মুক্তিযোদ্ধাকে এখানে ধরে এনে হত্যা করা হয়; নেতৃত্বে ছিল ইসলামী ছাত্র সংঘের তৎকালীন নেতা রিজু ও কবীর। জেলা মুক্তিযোদ্ধা কমান্ডারের ভাষ্যমতে এখানে অন্তত তিন শতাধিক মানুষ নিহত হন।",
+      "summaryEn": "The Parnanduali canal area on the outskirts of Magura town, near the present rural electricity (Palli Bidyut) office, was the main killing site of 1971 for the town. Civilians from Magura town and many freedom fighters were taken there and killed, led by Islami Chhatra Sangha leaders Riju and Kabir. According to the district freedom-fighter commander, at least 300 people were killed here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কমপক্ষে ৩ শতাধিক (জেলা মুক্তিযোদ্ধা কমান্ডার মোল্লা নবুয়ত আলীর ভাষ্য)",
+        "displayEn": "At least 300+ (per District Muktijoddha Commander Molla Nabuyat Ali)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "At least 300+",
+            "note": "Testimony of District Muktijoddha Commander Molla Nabuyat Ali as quoted in the archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Local collaborators (Islami Chhatra Sangha leaders Riju and Kabir)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371806,
+          "archiveUrl": "https://songramernotebook.com/archives/371806",
+          "evidenceSnippetBn": "শহরতলীর পরনান্দুয়ালী ক্যানেল এলাকা বর্তমান পল্লী বিদ্যুৎ কার্যালয়ের অদূরে, এটি ৭১ সালের সংঘটিত হত্যাযজ্ঞের মূল স্থান ছিল।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371806,
+          "archiveUrl": "https://songramernotebook.com/archives/371806",
+          "evidenceSnippetBn": "জেলা মুক্তিযোদ্ধা কমান্ডার মোল্লা নবুয়ত আলী জানান এখানে কমপক্ষে ৩ শতাধিক লোককে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "magura-shalikha-old-thana-killing-field": {
+      "summaryBn": "একাত্তরে শালিখার পুরাতন থানা ভবনে রাজাকাররা ক্যাম্প স্থাপন করে। থানা সংলগ্ন চিত্রা নদীতে এ সময় বহু মানুষকে হত্যা করা হয়।",
+      "summaryEn": "During 1971 Razakars set up a camp in the old Shalikha thana building. Many people were killed in the adjoining Chitra River.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সুনির্দিষ্ট সংখ্যা অজ্ঞাত)",
+        "displayEn": "Numerous (no exact figure)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": "সরদার ফারুক আহমদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371808,
+          "archiveUrl": "https://songramernotebook.com/archives/371808",
+          "evidenceSnippetBn": "শালিখা পুরাতন থানা ভবনে রাজাকারদের ক্যাম্প স্থাপন করে। পরে থানা সংলগ্ন চিত্রা নদীতে অসংখ্য মানুষকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "magura-arpara-dak-bungalow-ghat-killing-field": {
+      "summaryBn": "শালিখা উপজেলার আড়পাড়া বাজারের পাশের ডাকবাংলোতে সাধারণ মানুষ ও মুক্তিযোদ্ধাদের আটকে নির্যাতন করা হতো। এরপর ফটকি নদীর ঘাটে নিয়ে তাঁদের হত্যা করা হতো।",
+      "summaryEn": "Civilians and freedom fighters were held and tortured at the dak bungalow beside Arpara bazar in Shalikha upazila, then taken to the ghat on the Fatki River and killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": "সরদার ফারুক আহমদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371807,
+          "archiveUrl": "https://songramernotebook.com/archives/371807",
+          "evidenceSnippetBn": "শালিখা উপজেলার আড়পাড়া বাজার সংলগ্ন ডাকবাংলোতে সাধারণ মানুষ ও মুক্তিযোদ্ধাদের নির্যাতনের পর ফটকি নদীর ঘাটে তাঁদের হত্যা করা হতো।"
+        }
+      ]
+    },
+    "magura-hazrahati-mass-grave": {
+      "summaryBn": "শালিখার হাজরাহাটি গ্রামে চিত্রা নদীর তীরে আটজনের একটি গণকবর রয়েছে। ভারত থেকে দেশে ফেরার পথে ৭ ডিসেম্বর তাঁরা রাজাকারদের হাতে ধরা পড়ে নিহত হন; নিহতদের অধিকাংশ ফরিদপুর জেলার বোয়ালমারী ও নগরকান্দা উপজেলার বাসিন্দা।",
+      "summaryEn": "A mass grave of eight people lies on the bank of the Chitra River at Hazrahati village in Shalikha. Returning home from India, they were captured and killed by Razakars on 7 December 1971; most were from Boalmari and Nagarkanda upazilas of Faridpur district.",
+      "date": {
+        "iso": "1971-12-07",
+        "displayBn": "৭ ডিসেম্বর ১৯৭১",
+        "displayEn": "7 December 1971"
+      },
+      "casualties": {
+        "min": 8,
+        "max": 8,
+        "displayBn": "৮ জন (একজনের পরিচয় অজ্ঞাত)",
+        "displayEn": "8 (one unidentified)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "8",
+            "note": "Information from Sardar Faruk Ahmad, freedom fighter and journalist"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "যদুনাথ গুহ",
+        "পঞ্চানন পাল",
+        "হরিপদ দাশ",
+        "নিত্যানন্দ ভদ্র",
+        "মনোরঞ্জন দত্ত",
+        "নাড়ু গোপাল রায়",
+        "সুষেনকর"
+      ],
+      "memorialStatus": "Mass grave on the bank of the Chitra River.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": "সরদার ফারুক আহমদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371857,
+          "archiveUrl": "https://songramernotebook.com/archives/371857",
+          "evidenceSnippetBn": "শালিখার হাজরাহাটি গ্রামে চিত্রা নদীর পাড়ে ৮ ব্যাক্তির গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": "সরদার ফারুক আহমদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371857,
+          "archiveUrl": "https://songramernotebook.com/archives/371857",
+          "evidenceSnippetBn": "এঁরা সকলে ৭ই ডিসেম্বর ভারত থেকে দেশে বাড়ি ফেরার পথে রাজাকারদের হাতে ধরা পড়ে নিহত হন।"
+        }
+      ]
+    },
+    "magura-chhoyghoria-mass-grave": {
+      "summaryBn": "শালিখা উপজেলার ছয়ঘরিয়ায় দুটি গণকবরে ছয়জন শহীদ শায়িত আছেন। ৯ ডিসেম্বর ভারত থেকে বাড়ি ফেরার সময় তাঁরা রাজাকারদের হাতে ধরা পড়ে নিহত হন; তাঁদের চারজনের নাম জানা গেছে, দুজনের পরিচয় অজ্ঞাত।",
+      "summaryEn": "Six people lie in two mass graves at Chhoyghoria in Shalikha upazila. They were captured and killed by Razakars while returning home from India on 9 December 1971; four have been identified and two remain unknown.",
+      "date": {
+        "iso": "1971-12-09",
+        "displayBn": "৯ ডিসেম্বর ১৯৭১ (ভারত থেকে বাড়ি ফেরার পথে)",
+        "displayEn": "9 December 1971 (while returning from India)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন (২ জনের পরিচয় অজ্ঞাত)",
+        "displayEn": "6 (2 unidentified)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "6",
+            "note": "Information from Sardar Faruk Ahmad, freedom fighter and journalist"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "সৈয়দ আকরাম হোসেন",
+        "মোঃ মান্নান জমার্দার",
+        "মোঃ মমিন উদ্দিন মোল্যা",
+        "মো. আ. রউফ বিশ্বাস"
+      ],
+      "memorialStatus": "Two mass graves at Chhoyghoria.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": "সরদার ফারুক আহমদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371858,
+          "archiveUrl": "https://songramernotebook.com/archives/371858",
+          "evidenceSnippetBn": "শালিখা উপজেলার ছয়ঘরিয়ার ২টি গণকবরে ৬ জন শায়িত আছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": "সরদার ফারুক আহমদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371858,
+          "archiveUrl": "https://songramernotebook.com/archives/371858",
+          "evidenceSnippetBn": "এঁরা ৯ই ডিসেম্বর ভারত থেকে বাড়ি ফিরছিলেন। এঁরা রাজাকারদের হাতে ধরা পড়ে শহীদ হন।"
+        }
+      ]
+    },
+    "magura-talkhari-mass-grave": {
+      "summaryBn": "নভেম্বরে ভারত থেকে প্রশিক্ষণ শেষে নিজ এলাকা ফরিদপুরে ফেরার পথে তালখড়িতে রেঞ্জার পুলিশ ও রাজাকারদের সঙ্গে যুদ্ধে সাতজন মুক্তিযোদ্ধা শহীদ হন। তালখড়িতে তাঁদের গণকবর রয়েছে; শহীদদের নাম জানা যায়নি।",
+      "summaryEn": "In November 1971, seven freedom fighters returning to their home area of Faridpur after training in India were killed at Talkhari in a fight with Ranger police and Razakars. Their mass grave is at Talkhari; their names are not known.",
+      "date": {
+        "iso": "1971-11",
+        "displayBn": "নভেম্বর ১৯৭১",
+        "displayEn": "November 1971"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন মুক্তিযোদ্ধা (নাম অজ্ঞাত)",
+        "displayEn": "7 freedom fighters (names unknown)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7",
+            "note": "Information from Sardar Faruk Ahmad, freedom fighter and journalist"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistani Rangers (police)",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Mass grave of the seven freedom fighters at Talkhari.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": "সরদার ফারুক আহমদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371859,
+          "archiveUrl": "https://songramernotebook.com/archives/371859",
+          "evidenceSnippetBn": "নভেম্বরের দিকে ভারত থেকে প্রশিক্ষণ নিয়ে নিজ এলাকা ফরিদপুর যাওয়ার পথে তালখড়িতে রেঞ্জার পুলিশ ও রাজাকারদের সঙ্গে যুদ্ধে এ ৭ জন মুক্তিযোদ্ধা শহীদ হন।"
+        }
+      ]
+    }
+  }
+}

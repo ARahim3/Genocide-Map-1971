@@ -89,6 +89,79 @@
           "evidenceSnippetBn": "ঝিনাইদহ শৈলকূপা উপজেলার কবিরপুর গ্রামের প্রমথ ভূষণ সাহার দোকানের সামনে আম বাগান ও জামরুল গাছের নিচে পাক সেনাদের বধ্যভূমি ছিল। বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হত। এপ্রিলে শৈলকূপার হরিদাশ সাহা, নারায়ণ সাহা, গৌর গোপাল সাহা, শিশির সাহা, নৃপেন অধিকারী ও কার্তিক চন্দ্রকে বাড়ি থেকে ধরে এনে হত্যা পর এখানে লাশ ফেলে যায়।"
         }
       ]
+    },
+    "jhenaidah-kamanna-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ২৫ নভেম্বর সন্ধ্যায় মাগুরার হাজীপুর এলাকা থেকে ৪২ জন মুক্তিযোদ্ধার একটি দল পাশের শৈলকূপা থানার কামান্না গ্রামে মাধব ভৌমিকের পরিত্যক্ত বাড়িতে রাত কাটাতে আশ্রয় নেয়। স্থানীয় দালালদের কাছে খবর পেয়ে ২৬ নভেম্বর ভোরে পাকিস্তানি সেনাদের বড় একটি দল বাড়িটি ঘিরে গুলি চালালে ২৮ জন মুক্তিযোদ্ধা ঘটনাস্থলেই শহীদ হন। পরে গ্রামবাসীর সহায়তায় কামান্না স্কুল মাঠের পাশে নদীর ধারে তাঁদের পাঁচটি গণকবরে সমাহিত করা হয়।",
+      "summaryEn": "On the evening of 25 November 1971 a group of 42 freedom fighters from the Hajipur area of Magura sheltered for the night in the abandoned house of Madhab Bhowmik in Kamanna village, Shailkupa thana. Tipped off by local collaborators, a large Pakistani force surrounded the house at dawn on 26 November and opened fire, killing 28 freedom fighters on the spot. With villagers' help, they were buried in five mass graves by the river next to the Kamanna school field.",
+      "date": {
+        "iso": "1971-11-26",
+        "displayBn": "২৬ নভেম্বর ১৯৭১ (ভোর)",
+        "displayEn": "Dawn of 26 November 1971"
+      },
+      "casualties": {
+        "min": 28,
+        "max": 28,
+        "displayBn": "২৮ জন মুক্তিযোদ্ধা (বন্দি তিন পাকিস্তানি গুপ্তচরও নিহত হয়)",
+        "displayEn": "28 freedom fighters (three captive Pakistani informants were also killed)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "28 freedom fighters",
+            "note": "Compiled entry ([৪৩৫] সংকলন); lists all 28 names"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators (informants)"
+      ],
+      "namedMartyrs": [
+        "তাজুল ইসলাম",
+        "সেলিম বিশ্বাস (কনস্টেবল)",
+        "খন্দকার রাশেদ",
+        "মতলেব মুন্সী",
+        "মাসিম মুন্সী",
+        "গৌরচন্দ্র রায়",
+        "গোলজার রহমান",
+        "শহিদুল ইসলাম (কনস্টেবল)",
+        "রিয়াত আলী",
+        "আনিসুর রহমান",
+        "আ. আজিজ (সেনাসদস্য)",
+        "আ. সালেক",
+        "মমিন উদ্দিন",
+        "হোসেন আলী",
+        "অধীর শিকদার"
+      ],
+      "memorialStatus": "Buried in five mass graves by the river next to Kamanna school field; a government-funded memorial stands at Hajipur High School field, Magura.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484314,
+          "archiveUrl": "https://songramernotebook.com/archives/484314",
+          "evidenceSnippetBn": "মাগুরার হাজীপুর এলাকা থেকে ৪২ জন মুক্তিযোদ্ধার একটি দল ২৫ নভেম্বর সন্ধ্যার প্রাক্কালে হাজীপুর সংলগ্ন শৈলকূপা থানার কামান্না গ্রামে গিয়ে পৌছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484314,
+          "archiveUrl": "https://songramernotebook.com/archives/484314",
+          "evidenceSnippetBn": "স্থানীয় দালালদের কাছে খবর পেয়ে পাকসেনাদের এক বিশাল বাহিনী ২৬ নভেম্বর প্রত্যুষে ওই বাড়ি ঘিরে একযোগে গুলিবর্ষণ শুরু করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484314,
+          "archiveUrl": "https://songramernotebook.com/archives/484314",
+          "evidenceSnippetBn": "পাকসেনারা এলাকা ত্যাগ করলে পার্শ্ববর্তী এলাকার মুক্তিযোদ্ধারা এসে গ্রামবাসীর সহায়তায় কামান্না স্কুল মাঠসংলগ্ন নদীর ধারে ২৮ শহীদকে ৫টি গণকবরে সমাহিত করেন।"
+        }
+      ]
     }
   }
 }
