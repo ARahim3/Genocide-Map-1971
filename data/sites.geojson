@@ -5,13 +5,13 @@
     "schemaVersion": "1.0.0",
     "adminBoundarySource": "UN OCHA HDX COD-AB (Bangladesh Bureau of Statistics / BBS)",
     "datasetSlug": "cod-ab-bgd",
-    "totalSites": 647,
+    "totalSites": 674,
     "precisionLevels": {
       "exact": "Verified specific landmark, memorial, building, bridge, ghat, or institution",
       "locality": "Verified village, union, neighborhood, bazar, or town locality",
       "upazila": "Upazila or City Corporation headquarters/centroid (sub-location approximate)"
     },
-    "enrichedSites": 449
+    "enrichedSites": 502
   },
   "features": [
     {
@@ -1486,8 +1486,8 @@
         "id": "khagrachhari-telang-tanga-killing-field",
         "name": "Telang Tanga Killing Field",
         "nameBn": "তেলাং তাঙ্গা বধ্যভূমি",
-        "location": "Mahalchari upazila",
-        "locationBn": "মহালছড়ি উপজেলা",
+        "location": "Telang Tanga area, Mahalchhari upazila (hill-area mass grave)",
+        "locationBn": "তেলাং তাঙ্গা এলাকা, মহালছড়ি উপজেলা (পাহাড়ি এলাকার গণকবর)",
         "adm1Pcode": "BGD.002",
         "division": "Chattogram",
         "divisionBn": "চট্টগ্রাম",
@@ -1501,8 +1501,17 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 3,
+        "date": "1971-05-13",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৩ মে ১৯৭১",
+        "dateDisplayEn": "13 May 1971",
+        "casualtiesDisplayBn": "৩ জন",
+        "casualtiesDisplayEn": "3"
       },
       "geometry": {
         "type": "Point",
@@ -1518,8 +1527,8 @@
         "id": "khulna-railway-station-killing-field",
         "name": "Railway Station Killing Field",
         "nameBn": "রেলস্টেশন বধ্যভূমি",
-        "location": "Center of Khulna city, Station area",
-        "locationBn": "খুলনা শহরের কেন্দ্রস্থল, স্টেশন এলাকা",
+        "location": "Khulna Railway Station and the railway line area, centre of Khulna city",
+        "locationBn": "খুলনা শহরের কেন্দ্রস্থলে রেলস্টেশন ও রেললাইনের বিস্তীর্ণ এলাকা",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1534,8 +1543,19 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "Railway Station, Khulna, Bangladesh -> Remodeling Khulna Railway Station",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971-04",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "dalilpatra-vol8",
+          "daily-bangla-1972-02-15"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "এপ্রিল – মে ১৯৭১",
+        "dateDisplayEn": "April – May 1971",
+        "casualtiesDisplayBn": "বহু বাঙালি (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many Bengalis (number unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -1549,10 +1569,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-rail-colony-pond",
-        "name": "Rail Colony Pond",
-        "nameBn": "রেল কলোনি ডোবা",
-        "location": "Pond adjacent to Rail Colony",
-        "locationBn": "রেল কলোনি সংলগ্ন ডোবা",
+        "name": "Rail Colony Pond Killing Field",
+        "nameBn": "রেল কলোনি সংলগ্ন ডোবা বধ্যভূমি",
+        "location": "Large pond in front of the Ashiani Hotel, adjacent to the Rail Colony, Khulna city",
+        "locationBn": "খুলনা শহর, রেল কলোনি সংলগ্ন আশিয়ানি হোটেলের সামনের বড় ডোবা",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1566,8 +1586,20 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001",
+          "muktijuddho-kosh-vol4",
+          "dalilpatra-vol8",
+          "daily-sangbad-1972-02-15"
+        ],
+        "hasDetails": true,
+        "citationCount": 5,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "বহু বাঙালি (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many Bengalis (number unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -1583,8 +1615,8 @@
         "id": "khulna-forest-ghat-killing-field",
         "name": "Forest Ghat Killing Field",
         "nameBn": "ফরেস্ট ঘাট বধ্যভূমি",
-        "location": "Behind Judge Court, on banks of Bhairab River",
-        "locationBn": "জজকোর্টের পিছনে ভৈরব নদীর তীরে",
+        "location": "Forest Ghat behind the Judge Court (behind the District Judge's residence), riverbank, Khulna city",
+        "locationBn": "খুলনা শহর, জজকোর্টের পেছনে (জেলা জজের বাসার ঠিক পেছনে) ফরেস্ট ঘাট, নদীতীর",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1599,8 +1631,20 @@
         "geocodeSource": "osm-nominatim",
         "geocodeQuery": "Khulna Judge Court / Forest Ghat area",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "dalilpatra-vol8",
+          "daily-bangla-1972-02-12"
+        ],
+        "hasDetails": true,
+        "citationCount": 5,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "প্রতি রাতে অন্তত ২০ জন বলে ধারণা করা হয় (মোট সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Believed to be at least 20 per night (total unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -1614,10 +1658,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-gallamari-killing-field",
-        "name": "Gallamari Killing Field",
-        "nameBn": "গল্লামারি বধ্যভূমি",
-        "location": "Adjacent to Khulna University, main city killing field",
-        "locationBn": "খুলনা বিশ্ববিদ্যালয় সংলগ্ন, শহরের প্রধান বধ্যভূমি",
+        "name": "Gallamari (Khulna Radio Station) Killing Field",
+        "nameBn": "গল্লামারি বধ্যভূমি (খুলনা বেতারকেন্দ্র)",
+        "location": "Gallamari, west of Khulna city, about 1.5 miles from the city centre; Khulna Radio Station building (now old administrative building of Khulna University), Gallamari beel and riverbank",
+        "locationBn": "গল্লামারী, খুলনা শহরের পশ্চিমে, শহরের কেন্দ্রস্থল থেকে প্রায় দেড় মাইল; খুলনা বেতারকেন্দ্র ভবন (বর্তমান খুলনা বিশ্ববিদ্যালয়ের পুরনো প্রশাসনিক ভবন), গল্লামারী বিল ও নদীতীর",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1631,9 +1675,19 @@
         "precision": "exact",
         "geocodeSource": "osm-nominatim",
         "geocodeQuery": "Gallamari, Khulna",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "torture_and_killing_site",
+        "date": "1971",
+        "sources": [
+          "gyankosh-vol3",
+          "muktijuddho-kosh-vol2",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 5,
+        "dateDisplayBn": "মার্চ – ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "March – December 1971",
+        "casualtiesDisplayBn": "হাজার হাজার মানুষ (সঠিক সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Thousands of people (exact number unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -1647,10 +1701,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-custom-ghat-killing-field",
-        "name": "Custom Ghat Killing Field",
-        "nameBn": "কাষ্টমঘাট বধ্যভূমি",
-        "location": "Banks of Rupsha River",
-        "locationBn": "রূপসা নদীর তীরে",
+        "name": "Custom Ghat (Customs Ghat) Killing Field",
+        "nameBn": "কাষ্টমঘাট (কাস্টমস ঘাট) বধ্যভূমি",
+        "location": "Customs Ghat on the bank of the Rupsha River, in front of the Pakistani army headquarters, Khulna city",
+        "locationBn": "খুলনা শহর, রূপসা নদীর তীরে কাস্টমস ঘাট, পাকিস্তানিদের সদর দপ্তরের সামনে",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1664,8 +1718,19 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-bangla-1972-01-29"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অজানা সংখ্যক বাঙালি",
+        "casualtiesDisplayEn": "Unknown number of Bengalis"
       },
       "geometry": {
         "type": "Point",
@@ -1679,10 +1744,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-crescent-jute-mill",
-        "name": "Crescent Jute Mill",
-        "nameBn": "ক্রিসেন্ট জুট মিল",
-        "location": "Khalishpur, banks of Bhairab River",
-        "locationBn": "খালিশপুর, ভৈরব নদীর তীরে",
+        "name": "Crescent Jute Mill Killing Field",
+        "nameBn": "ক্রিসেন্ট জুট মিল বধ্যভূমি",
+        "location": "Crescent Jute Mill, Khalishpur, on a bend of the Bhairab River (jute godown, riverside quarters)",
+        "locationBn": "ক্রিসেন্ট জুট মিল, খালিশপুর, ভৈরব নদীর বাঁকে (পাটের গুদাম ও নদীসংলগ্ন কোয়ার্টার)",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1695,10 +1760,22 @@
         "adm3Type": "city_corporation",
         "precision": "exact",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "Crescent Jute Mill, Khulna, Bangladesh -> Crescent Jute Mills",
+        "geocodeQuery": "Crescent Jute Mill Killing Field, Khulna, Bangladesh -> Crescent Jute Mills",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-bangla-1972-01-29",
+          "daily-bangla-1972-02-12"
+        ],
+        "hasDetails": true,
+        "citationCount": 6,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অসংখ্য মানুষ (সঠিক সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Countless people (exact number unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -1712,10 +1789,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-kantapur-killing-field",
-        "name": "Kantapur Killing Field",
-        "nameBn": "কান্তপুর বধ্যভূমি",
-        "location": "Kantapur village, Rupsha upazila",
-        "locationBn": "রূপসা উপজেলার কান্তপুর গ্রাম",
+        "name": "Kantapur (Chilmari) Killing Field",
+        "nameBn": "কান্তপুর (চিলমারী) বধ্যভূমি",
+        "location": "Chilmari, Kantapur, on the outskirts of Khulna city (upazila not stated in source; existing Rupsha assignment kept)",
+        "locationBn": "কান্তপুরের চিলমারী, খুলনা শহরের উপকণ্ঠ (সূত্রে উপজেলা উল্লেখ নেই; পূর্বের রূপসা নির্ধারণ বহাল)",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1729,8 +1806,18 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "biswas-2000",
+          "hasan-2001",
+          "daily-purbodesh-1972-01-29"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (১৯৭২-এ বধ্যভূমি আবিষ্কৃত)",
+        "dateDisplayEn": "1971 (site found in 1972)",
+        "casualtiesDisplayBn": "বহু নরনারী (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many men and women (number unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -1744,10 +1831,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-charerhat-killing-field",
-        "name": "Charerhat Killing Field",
+        "name": "Charerhat Killing Field (launch passengers massacre)",
         "nameBn": "চরেরহাট বধ্যভূমি",
-        "location": "Daulatpur, banks of Bhairab River",
-        "locationBn": "দৌলতপুর, ভৈরব নদীর তীরে",
+        "location": "Charerhat, on the riverbank across from Khulna city, on the launch route from Daulatpur",
+        "locationBn": "চরেরহাট, খুলনা শহরের অপর পাড়ে নদীতীর, দৌলতপুর থেকে খুলনাগামী লঞ্চপথে",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1761,9 +1848,22 @@
         "precision": "locality",
         "geocodeSource": "osm-photon",
         "geocodeQuery": "Charerhat, Khulna, Bangladesh -> Charerhat Main Road",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "massacre",
+        "casualties": 500,
+        "date": "1971-04",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "mia-mahanagari-khulna",
+          "daily-bangla-1972-02-17"
+        ],
+        "hasDetails": true,
+        "citationCount": 6,
+        "dateDisplayBn": "এপ্রিল ১৯৭১",
+        "dateDisplayEn": "April 1971",
+        "casualtiesDisplayBn": "প্রায় ৫০০ জন",
+        "casualtiesDisplayEn": "About 500"
       },
       "geometry": {
         "type": "Point",
@@ -1777,10 +1877,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-platinum-jute-mill",
-        "name": "Platinum Jute Mill",
-        "nameBn": "প্লাটিনাম জুট মিল",
-        "location": "Bodies burned inside boilers",
-        "locationBn": "বয়লারের ভেতরে পুড়িয়ে হত্যা করা হতো",
+        "name": "Platinum Jute Mill Killing Field",
+        "nameBn": "প্লাটিনাম জুট মিল বধ্যভূমি",
+        "location": "Platinum Jute Mill (mill boiler), Khulna city",
+        "locationBn": "প্লাটিনাম জুট মিল (মিলের বয়লার), খুলনা শহর",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1793,10 +1893,21 @@
         "adm3Type": "city_corporation",
         "precision": "exact",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "Platinum Jute Mill, Khulna, Bangladesh -> Platinum Jubilee Jute Mill ltd.",
+        "geocodeQuery": "Platinum Jute Mill Killing Field, Khulna, Bangladesh -> Platinum Jubilee Jute Mill ltd.",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 56,
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অন্তত ৫৬ জন",
+        "casualtiesDisplayEn": "At least 56"
       },
       "geometry": {
         "type": "Point",
@@ -1810,10 +1921,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-newsprint-mill",
-        "name": "Newsprint Mill",
-        "nameBn": "নিউজপ্রিন্ট মিল",
-        "location": "Khalishpur",
-        "locationBn": "খালিশপুর",
+        "name": "Newsprint Mill Killing Field & Mass Grave",
+        "nameBn": "নিউজপ্রিন্ট মিল বধ্যভূমি ও গণকবর",
+        "location": "Khulna Newsprint Mill and its colony, Khalishpur, beside PNS Titumir naval base on the Bhairab River",
+        "locationBn": "খালিশপুর, খুলনা নিউজপ্রিন্ট মিল ও মিল কলোনি, ভৈরব নদীতীরে নৌঘাঁটি পিএনএস তিতুমীরের পাশে",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1824,17 +1935,31 @@
         "upazila": "Khulna City Corporation",
         "upazilaBn": "খুলনা সিটি কর্পোরেশন",
         "adm3Type": "city_corporation",
-        "precision": "upazila",
-        "geocodeSource": "hdx-adm3-centroid",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "খালিশপুর, খুলনা -> খালিশপুর",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001",
+          "daily-bangla-1972-01-10",
+          "daily-bangla-1972-02-03",
+          "daily-purbodesh-1972-01-29"
+        ],
+        "hasDetails": true,
+        "citationCount": 7,
+        "dateDisplayBn": "১৯৭১ (মার্চ-পরবর্তী)",
+        "dateDisplayEn": "1971 (after March)",
+        "casualtiesDisplayBn": "বহু শ্রমিক (একদিনেই প্রায় শখানেক বলে উল্লেখ)",
+        "casualtiesDisplayEn": "Many workers (about a hundred on one day, per one account)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          89.53413,
-          22.84905
+          89.54441,
+          22.860421
         ]
       }
     },
@@ -1842,10 +1967,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-chuknagar-massacre",
-        "name": "Chuknagar Massacre",
-        "nameBn": "চুকনগর বধ্যভূমি",
-        "location": "Dumuria, banks of Bhadra River (largest massacre)",
-        "locationBn": "ডুমুরিয়া, ভদ্রা নদীর তীরে (বৃহত্তম গণহত্যা)",
+        "name": "Chuknagar Massacre Site",
+        "nameBn": "চুকনগর বধ্যভূমি (চুকনগর গণহত্যা)",
+        "location": "Chuknagar, on the bank of the Bhadra River, about 32 km west of Khulna city, Dumuria thana",
+        "locationBn": "চুকনগর, ভদ্রা নদীর তীরে, খুলনা শহর থেকে প্রায় ৩২ কিলোমিটার পশ্চিমে, ডুমুরিয়া থানা",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1861,9 +1986,21 @@
         "geocodeQuery": "Chuknagar, Dumuria, Khulna",
         "category": "massacre",
         "casualties": 10000,
+        "date": "1971-05-20",
         "note": "Considered one of the largest single-day massacres",
-        "hasDetails": false,
-        "citationCount": 0
+        "sources": [
+          "mia-bagerhater-itihas-v2",
+          "hasan-2001",
+          "muktijuddho-kosh-vol2",
+          "biswas-muktijuddhe-khulna-o-chuadanga",
+          "mia-mahanagari-khulna"
+        ],
+        "hasDetails": true,
+        "citationCount": 5,
+        "dateDisplayBn": "২০ মে ১৯৭১",
+        "dateDisplayEn": "20 May 1971",
+        "casualtiesDisplayBn": "আনুমানিক ৬,০০০–১০,০০০ জন নিহত বলে ধারণা করা হয়",
+        "casualtiesDisplayEn": "Estimated 6,000–10,000 killed"
       },
       "geometry": {
         "type": "Point",
@@ -1879,8 +2016,8 @@
         "id": "khulna-sholua-bazar-killing-field",
         "name": "Sholua Bazar Killing Field",
         "nameBn": "শলুয়া বাজার বধ্যভূমি",
-        "location": "Dumuria",
-        "locationBn": "ডুমুরিয়া",
+        "location": "Sholua Bazar, Rangpur village, near Daulatpur (upazila not stated in source; existing Dumuria assignment kept)",
+        "locationBn": "শলুয়া বাজার, রংপুর গ্রাম, দৌলতপুরের কাছে (সূত্রে উপজেলা উল্লেখ নেই; পূর্বের ডুমুরিয়া নির্ধারণ বহাল)",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1894,9 +2031,17 @@
         "precision": "locality",
         "geocodeSource": "osm-photon",
         "geocodeQuery": "Sholua Bazar, Dumuria, Khulna, Bangladesh -> বিল শলুয়া",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "massacre",
+        "date": "1971-04",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১ বৈশাখ ১৩৭৮ বঙ্গাব্দ (এপ্রিল ১৯৭১)",
+        "dateDisplayEn": "1 Baishakh 1378 BS (April 1971)",
+        "casualtiesDisplayBn": "অসংখ্য বাঙালি (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Countless Bengalis (number unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -1912,8 +2057,8 @@
         "id": "khulna-azgara-killing-field",
         "name": "Azgara Killing Field",
         "nameBn": "আজগড়া বধ্যভূমি",
-        "location": "Rupsha upazila",
-        "locationBn": "রূপসা উপজেলা",
+        "location": "Azgara, about 3 km north of Khulna city (upazila not stated in source; existing Rupsha assignment kept)",
+        "locationBn": "আজগড়া, খুলনা শহর থেকে প্রায় ৩ কিলোমিটার উত্তরে (সূত্রে উপজেলা উল্লেখ নেই; পূর্বের রূপসা নির্ধারণ বহাল)",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1926,9 +2071,17 @@
         "adm3Type": "upazila",
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "massacre",
+        "date": "1971",
+        "sources": [
+          "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অসংখ্য মানুষ (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Countless people (number unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -1944,8 +2097,8 @@
         "id": "khulna-sener-bazar-killing-field",
         "name": "Sener Bazar Killing Field",
         "nameBn": "সেনের বাজার বধ্যভূমি",
-        "location": "Rupsha upazila",
-        "locationBn": "রূপসা উপজেলা",
+        "location": "Sener Bazar, Rupsha upazila, across the river from the Jail Ghat, about 3 km from Khulna city",
+        "locationBn": "রূপসা উপজেলার সেনের বাজার, খুলনা শহরের জেলখানা ঘাটের অপর পারে, শহর থেকে ৩ কিলোমিটার দূরে",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1959,9 +2112,17 @@
         "precision": "locality",
         "geocodeSource": "osm-photon",
         "geocodeQuery": "সেনের বাজার বধ্যভূমি, খুলনা -> সেনের বাজার",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "massacre",
+        "date": "1971-05-01",
+        "sources": [
+          "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১ মে ১৯৭১",
+        "dateDisplayEn": "1 May 1971",
+        "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many people (number unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -1975,10 +2136,10 @@
       "type": "Feature",
       "properties": {
         "id": "khulna-paikgacha-killing-field",
-        "name": "Paikgacha Killing Field",
+        "name": "Paikgacha Killing Field (Silemanpur, Solua Muchipara, Baroari Bazar)",
         "nameBn": "পাইকগাছা বধ্যভূমি",
-        "location": "Paikgacha thana",
-        "locationBn": "পাইকগাছা থানা",
+        "location": "Various places in Paikgachha thana, including Silemanpur, Solua Muchipara and Baroari Bazar",
+        "locationBn": "পাইকগাছা থানার বিভিন্ন স্থান — সিলেমানপুর, সলুয়ার মুচিপাড়া ও বারোয়াড়ি বাজার",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -1992,8 +2153,16 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "বহু মানুষ (গুরুপদর পরিবারের ৫ জনসহ)",
+        "casualtiesDisplayEn": "Many people (including 5 members of Gurupada's family)"
       },
       "geometry": {
         "type": "Point",
@@ -4631,10 +4800,10 @@
       "type": "Feature",
       "properties": {
         "id": "joypurhat-pagla-dewan-killing-field",
-        "name": "Pagla Dewan Killing Field",
-        "nameBn": "পাগলা দেওয়ান বধ্যভূমি",
-        "location": "Joypurhat Sadar (one of the largest killing fields)",
-        "locationBn": "জয়পুরহাট সদর (অন্যতম বড় বধ্যভূমি)",
+        "name": "Pagla Dewan Killing Field & Mass Graves",
+        "nameBn": "পাগলা দেওয়ান বধ্যভূমি ও গণকবর",
+        "location": "Pagla Dewan village (around the shrine), Charbarkat union, about 10 km east of Joypurhat town near the India border, Joypurhat Sadar",
+        "locationBn": "পাগলা দেওয়ান গ্রাম (মাজার এলাকা), চরবরকত ইউনিয়ন, জয়পুরহাট শহর থেকে প্রায় ১০ কিলোমিটার পূর্বে, ভারত সীমান্তবর্তী, জয়পুরহাট সদর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -4648,8 +4817,21 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 4000,
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "songramernotebook",
+          "hasan-2001",
+          "biswas-2000",
+          "daily-sangbad-1994-04-16"
+        ],
+        "hasDetails": true,
+        "citationCount": 8,
+        "dateDisplayBn": "মে মাসের শেষ – ডিসেম্বর ১৯৭১ (১৮ জুন গণহত্যাসহ)",
+        "dateDisplayEn": "Late May – December 1971 (incl. the 18 June massacre)",
+        "casualtiesDisplayBn": "৪,০০০–৫,০০০ জন (উৎসভেদে); ১৮ জুনের ঘটনায় ৪০-৪৫ জন নির্যাতিত, ৮ জন বেঁচে যান",
+        "casualtiesDisplayEn": "4,000–5,000 (by source); on 18 June 40–45 tortured, 8 survived"
       },
       "geometry": {
         "type": "Point",
@@ -4663,10 +4845,10 @@
       "type": "Feature",
       "properties": {
         "id": "joypurhat-korai-kadirpur",
-        "name": "Korai Kadirpur",
-        "nameBn": "কড়ই কাদিরপুর",
-        "location": "Sadar upazila",
-        "locationBn": "সদর উপজেলা",
+        "name": "Korai Kadirpur Massacre & Killing Field",
+        "nameBn": "কড়ই কাদিরপুর গণহত্যা ও বধ্যভূমি",
+        "location": "Korai (Palpara) and adjoining Kadirpur villages, west bank of Dom Pukur beside the road, Joypurhat Sadar thana",
+        "locationBn": "কড়ই (পালপাড়া) ও সংলগ্ন কাদিরপুর গ্রাম, রাস্তাসংলগ্ন ডোমপুকুরের পশ্চিম পাড়, জয়পুরহাট সদর থানা",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -4679,10 +4861,18 @@
         "adm3Type": "upazila",
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
-        "category": "killing_field",
-        "casualties": 371,
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "massacre",
+        "casualties": 361,
+        "date": "1971-04-19",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯ এপ্রিল ১৯৭১ (সোমবার, ৫ বৈশাখ ১৩৭৮), সকাল প্রায় ১১টা",
+        "dateDisplayEn": "19 April 1971 (Monday), around 11 am",
+        "casualtiesDisplayBn": "৩৬১ জন",
+        "casualtiesDisplayEn": "361 killed"
       },
       "geometry": {
         "type": "Point",
@@ -4696,10 +4886,10 @@
       "type": "Feature",
       "properties": {
         "id": "joypurhat-degree-college-field",
-        "name": "Degree College Field",
-        "nameBn": "ডিগ্রি কলেজ মাঠ",
-        "location": "Joypurhat Government College",
-        "locationBn": "জয়পুরহাট সরকারি কলেজ",
+        "name": "Degree College Field (Joypurhat Government College) Killing Field & Mass Grave",
+        "nameBn": "জয়পুরহাট ডিগ্রি কলেজ মাঠ (সরকারি কলেজ) বধ্যভূমি ও গণকবর",
+        "location": "Joypurhat Government (Degree) College field, Sagarpara, west of the railway station, Joypurhat town, Joypurhat Sadar",
+        "locationBn": "জয়পুরহাট সরকারি (ডিগ্রি) কলেজ মাঠ, সাগরপাড়া, স্টেশনের পশ্চিম পাশে, জয়পুরহাট শহর, জয়পুরহাট সদর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -4713,9 +4903,18 @@
         "precision": "exact",
         "geocodeSource": "osm-nominatim",
         "geocodeQuery": "Joypurhat Government College",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "torture_and_killing_site",
+        "date": "1971-05",
+        "sources": [
+          "gyankosh-vol4",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 5,
+        "dateDisplayBn": "মে ১৯৭১ (প্রথম সপ্তাহে ক্যাম্প স্থাপন) থেকে মুক্তিযুদ্ধকালজুড়ে",
+        "dateDisplayEn": "From the first week of May 1971 (camp established) through the war",
+        "casualtiesDisplayBn": "অসংখ্য; বারোঘাটি পুকুরে শতাধিক ও আদর্শপাড়ায় শতাধিক লাশ; কলেজ মাঠে প্রায় ১০০ জনকে পুঁতে রাখা হয় (মুক্তিযোদ্ধাদের ভাষ্য)",
+        "casualtiesDisplayEn": "Countless; 100+ bodies in Baroghati pond and 100+ at Adarshapara; about 100 buried in the college field (freedom fighters' account)"
       },
       "geometry": {
         "type": "Point",
@@ -4729,10 +4928,10 @@
       "type": "Feature",
       "properties": {
         "id": "joypurhat-sugar-mill-dome",
-        "name": "Sugar Mill Dome",
-        "nameBn": "চিনি কল গম্বুজ",
-        "location": "Joypurhat Sugar Mill",
-        "locationBn": "জয়পুরহাট সুগার মিল",
+        "name": "Sugar Mill Dome (Joypurhat Sugar Mill Camp, Killing Field & Mass Grave)",
+        "nameBn": "চিনি কল গম্বুজ (জয়পুরহাট চিনিকল বধ্যভূমি ও গণকবর)",
+        "location": "Joypurhat Sugar Mill (Pakistan Army camp, guest house and mill pond), Joypurhat Sadar",
+        "locationBn": "জয়পুরহাট সুগার মিল (পাকিস্তানি বাহিনীর ক্যাম্প, গেস্ট হাউজ ও চিনিকল পুকুর), জয়পুরহাট সদর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -4745,9 +4944,18 @@
         "adm3Type": "upazila",
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
-        "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "category": "torture_and_killing_site",
+        "date": "1971-04-25",
+        "sources": [
+          "gyankosh-vol4",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 5,
+        "dateDisplayBn": "২৫ এপ্রিল – ১৪ ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "25 April – 14 December 1971",
+        "casualtiesDisplayBn": "কয়েক হাজার (জ্ঞানকোষের অনুমান); চিনিকল পুকুরে ৩০-৪০ জনের লাশ (মুক্তিযোদ্ধাদের ভাষ্য)",
+        "casualtiesDisplayEn": "Several thousand (Gyankosh estimate); 30–40 bodies in the mill pond (freedom fighters' account)"
       },
       "geometry": {
         "type": "Point",
@@ -4761,10 +4969,10 @@
       "type": "Feature",
       "properties": {
         "id": "joypurhat-akkelpur-killing-field",
-        "name": "Akkelpur Killing Field",
-        "nameBn": "আক্কেলপুর বধ্যভূমি",
-        "location": "Amur field and pond",
-        "locationBn": "আমুড় মাঠ ও পুকুর",
+        "name": "Akkelpur Killing Field (Amutt Field, Belai Field & West Amutt Mass Graves)",
+        "nameBn": "আক্কেলপুর বধ্যভূমি (আমুট্ট মাঠ, বেলাই মাঠ ও পশ্চিম আমুট্ট গণকবর)",
+        "location": "Amutt mouza about 1 km north of the upazila sadar: Belai field south-west of Akkelpur Mohila College, Amutt rail gate, Amutt C&B pond bank and West Amutt beside the Joypurhat–Badalgachhi road, Akkelpur",
+        "locationBn": "উপজেলা সদর থেকে প্রায় ১ কিলোমিটার উত্তরে আমুট্ট মৌজা: আক্কেলপুর মহিলা কলেজের দক্ষিণ-পশ্চিমে বেলাই মাঠ, আমুট্ট রেল গেইট, আমুট্ট সিএন্ডবি পুকুর পাড় ও জয়পুরহাট-বদলগাছি সড়কের পাশে পশ্চিম আমুট্ট, আক্কেলপুর",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -4778,8 +4986,18 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971-06",
+        "sources": [
+          "gyankosh-vol7",
+          "gyankosh-vol1",
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 8,
+        "dateDisplayBn": "১৯৭১ (১৪/১৫ জুন মুক্তিযোদ্ধা দল আটক ও হত্যা)",
+        "dateDisplayEn": "1971 (freedom-fighter group captured and killed, 14/15 June)",
+        "casualtiesDisplayBn": "অর্ধশতাধিক থেকে শতাধিক মুক্তিযোদ্ধা ও সাধারণ মানুষ (উৎসভেদে)",
+        "casualtiesDisplayEn": "Fifty to over a hundred freedom fighters and civilians (by source)"
       },
       "geometry": {
         "type": "Point",
@@ -4793,10 +5011,10 @@
       "type": "Feature",
       "properties": {
         "id": "joypurhat-panchbibi-killing-field",
-        "name": "Panchbibi Killing Field",
-        "nameBn": "পাঁচবিবি বধ্যভূমি",
-        "location": "Panchbibi cattle market and Balighata",
-        "locationBn": "পাঁচবিবি গো-হাটি ও বালিঘাটা",
+        "name": "Panchbibi Killing Field (Go-hati Pond Mass Grave)",
+        "nameBn": "পাঁচবিবি বধ্যভূমি (গো-হাটি পুকুর গণকবর)",
+        "location": "Panchbibi cattle market (Go-hati) pond and Balighata, Panchbibi (India border upazila)",
+        "locationBn": "পাঁচবিবি গো-হাটি পুকুর ও বালিঘাটা, পাঁচবিবি (ভারত সীমান্ত সংলগ্ন উপজেলা)",
         "adm1Pcode": "BGD.006",
         "division": "Rajshahi",
         "divisionBn": "রাজশাহী",
@@ -4810,8 +5028,16 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "dateDisplayEn": "1971 (during the Liberation War)",
+        "casualtiesDisplayBn": "শতাধিক (গো-হাটি পুকুর); আরও বহু ভারতগামী শরণার্থী",
+        "casualtiesDisplayEn": "Over a hundred (Go-hati pond); many more India-bound refugees"
       },
       "geometry": {
         "type": "Point",
@@ -5238,10 +5464,10 @@
       "type": "Feature",
       "properties": {
         "id": "jhenaidah-cadet-college-killing-field",
-        "name": "Cadet College Killing Field",
-        "nameBn": "ক্যাডেট কলেজ বধ্যভূমি",
-        "location": "Jhenaidah Cadet College area",
-        "locationBn": "ঝিনাইদহ ক্যাডেট কলেজ এলাকা",
+        "name": "Jhenaidah Cadet College Killing Field",
+        "nameBn": "ঝিনাইদহ ক্যাডেট কলেজ বধ্যভূমি",
+        "location": "Jhenaidah Cadet College area (Pakistan Army base in 1971)",
+        "locationBn": "ঝিনাইদহ ক্যাডেট কলেজ এলাকা (১৯৭১-এ পাকসেনাদের ঘাঁটি)",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -5254,10 +5480,22 @@
         "adm3Type": "upazila",
         "precision": "exact",
         "geocodeSource": "osm-photon",
-        "geocodeQuery": "Cadet College, Jhenaidah, Bangladesh -> Jhenaidah Cadet College",
+        "geocodeQuery": "Jhenaidah Cadet College Killing Field, Jhenaidah, Bangladesh -> Jhenaidah Cadet College",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 5,
+        "date": "1971-04",
+        "sources": [
+          "biswas-2000",
+          "dalilpatra-vol8",
+          "banglar-bani-1972-bangladesher-gonohatya",
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "১৬–১৮ এপ্রিল ১৯৭১ (এবং পরবর্তী সময়ে)",
+        "dateDisplayEn": "16–18 April 1971 (and afterwards)",
+        "casualtiesDisplayBn": "অন্তত ৫ জন (নাম জানা); পরে আরও অসংখ্য মানুষ (বলে জানা যায়)",
+        "casualtiesDisplayEn": "At least 5 named victims; countless others later (reported)"
       },
       "geometry": {
         "type": "Point",
@@ -5273,8 +5511,8 @@
         "id": "jhenaidah-kamanna-mass-grave",
         "name": "Kamanna Mass Grave",
         "nameBn": "কামান্না গণকবর",
-        "location": "Shailkupa",
-        "locationBn": "শৈলকুপা",
+        "location": "Kamanna village, on the north bank of the Kumar river, 14 km east of Shailkupa thana sadar, Shailkupa",
+        "locationBn": "কামান্না গ্রাম, কুমার নদীর উত্তর পাড়, শৈলকূপা থানা সদর থেকে ১৪ কিলোমিটার পূর্বে, শৈলকূপা",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -5289,13 +5527,16 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "কামান্না গণকবর, ঝিনাইদহ -> নৌপাড়া-কামান্না সড়ক",
         "category": "mass_grave",
-        "casualties": 28,
+        "casualties": 27,
         "date": "1971-11-26",
         "sources": [
-          "muktijuddho-kosh-vol2"
+          "muktijuddho-kosh-vol2",
+          "hasan-2001",
+          "biswas-2000",
+          "daily-sangbad-1972-11-27"
         ],
         "hasDetails": true,
-        "citationCount": 3,
+        "citationCount": 6,
         "dateDisplayBn": "২৬ নভেম্বর ১৯৭১ (ভোর)",
         "dateDisplayEn": "Dawn of 26 November 1971",
         "casualtiesDisplayBn": "২৮ জন মুক্তিযোদ্ধা (বন্দি তিন পাকিস্তানি গুপ্তচরও নিহত হয়)",
@@ -5313,10 +5554,10 @@
       "type": "Feature",
       "properties": {
         "id": "jhenaidah-kumar-river-bridge",
-        "name": "Kumar River Bridge",
-        "nameBn": "কুমার নদ সেতু",
-        "location": "Shailkupa",
-        "locationBn": "শৈলকুপা",
+        "name": "Kumar River Bridge Killing Field",
+        "nameBn": "কুমার নদ সেতু বধ্যভূমি",
+        "location": "Bridge over the Kumar river, Shailkupa",
+        "locationBn": "কুমার নদের সেতু, শৈলকূপা",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -5330,8 +5571,16 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অনেক মানুষ (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many people (number unknown)"
       },
       "geometry": {
         "type": "Point",
@@ -5347,8 +5596,8 @@
         "id": "jhenaidah-abaipur-mass-grave",
         "name": "Abaipur Mass Grave",
         "nameBn": "আবাইপুর গণকবর",
-        "location": "Shailkupa",
-        "locationBn": "শৈলকুপা",
+        "location": "Abaipur, Shailkupa (site of the 14 October 1971 battle)",
+        "locationBn": "আবাইপুর, শৈলকুপা (১৪ অক্টোবর ১৯৭১-এর যুদ্ধক্ষেত্র)",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -5362,8 +5611,17 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-hq",
         "category": "mass_grave",
-        "hasDetails": false,
-        "citationCount": 0
+        "casualties": 3,
+        "date": "1971-10-14",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৪ অক্টোবর ১৯৭১",
+        "dateDisplayEn": "14 October 1971",
+        "casualtiesDisplayBn": "৩ জন মুক্তিযোদ্ধা সমাহিত (যুদ্ধে মোট ৪১ জন শহীদ)",
+        "casualtiesDisplayEn": "3 freedom fighters buried here (41 killed in the battle overall)"
       },
       "geometry": {
         "type": "Point",
@@ -5395,8 +5653,18 @@
         "geocodeSource": "osm-photon",
         "geocodeQuery": "Water Tank, Tangail, Bangladesh -> Water Tank",
         "category": "killing_field",
-        "hasDetails": false,
-        "citationCount": 0
+        "date": "1971",
+        "sources": [
+          "daily-bangla-1972-02-07",
+          "hasan-2001",
+          "biswas-2000"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (স্বাধীনতার পর গণকবর আবিষ্কৃত)",
+        "dateDisplayEn": "1971 (mass graves found after liberation)",
+        "casualtiesDisplayBn": "অসংখ্য নরকঙ্কাল উদ্ধার",
+        "casualtiesDisplayEn": "Countless skeletons recovered"
       },
       "geometry": {
         "type": "Point",
@@ -21934,16 +22202,16 @@
         "precision": "upazila",
         "geocodeSource": "hdx-adm3-centroid",
         "category": "killing_field",
-        "date": "1971",
+        "date": "1971-03-28",
         "sources": [
           "gyankosh-vol9",
           "muktijuddho-kosh-vol2",
           "songramernotebook"
         ],
         "hasDetails": true,
-        "citationCount": 3,
-        "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাস)",
-        "dateDisplayEn": "1971 (throughout the nine months of war)",
+        "citationCount": 4,
+        "dateDisplayBn": "২৮ মার্চ ১৯৭১ (জীবিত সাক্ষীর বিবরণ) ও পরবর্তী সময়",
+        "dateDisplayEn": "28 March 1971 (survivor's account) and after",
         "casualtiesDisplayBn": "অসংখ্য/অগণিত মানুষ (সঠিক সংখ্যা অজানা)",
         "casualtiesDisplayEn": "Countless people (exact number unknown)"
       },
@@ -23628,10 +23896,10 @@
       "type": "Feature",
       "properties": {
         "id": "jhenaidah-maheshpur-hospital-killing-field",
-        "name": "Maheshpur Thana Hospital Torture & Killing Centre",
-        "nameBn": "মহেশপুর থানা হাসপাতাল নির্যাতন ও হত্যাকেন্দ্র",
-        "location": "Maheshpur thana hospital grounds, Maheshpur",
-        "locationBn": "মহেশপুর থানা হাসপাতাল এলাকা, মহেশপুর",
+        "name": "Maheshpur Thana Hospital (Health Complex) Torture & Killing Centre",
+        "nameBn": "মহেশপুর থানা হাসপাতাল (স্বাস্থ্য কমপ্লেক্স) নির্যাতন ও হত্যাকেন্দ্র",
+        "location": "Maheshpur thana hospital (now Maheshpur Health Complex) grounds; burials on the east side adjoining the complex, Maheshpur",
+        "locationBn": "মহেশপুর থানা হাসপাতাল (বর্তমান মহেশপুর স্বাস্থ্য কমপ্লেক্স) এলাকা; কমপ্লেক্স সংলগ্ন পূর্বদিকের স্থান, মহেশপুর",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -23650,7 +23918,7 @@
           "muktijuddho-kosh-vol2"
         ],
         "hasDetails": true,
-        "citationCount": 1,
+        "citationCount": 2,
         "dateDisplayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
         "dateDisplayEn": "1971 (during the Liberation War)",
         "casualtiesDisplayBn": "প্রায় ৫০০ নারী-পুরুষ (বলে জানা যায়)",
@@ -23711,8 +23979,8 @@
         "id": "jhenaidah-kabirpur-killing-field",
         "name": "Kabirpur Village Killing Field",
         "nameBn": "কবিরপুর গ্রাম বধ্যভূমি",
-        "location": "Mango orchard and rose-apple tree in front of Pramatha Bhushan Saha's shop, Kabirpur village, Shailkupa",
-        "locationBn": "শৈলকূপা, কবিরপুর গ্রাম, প্রমথ ভূষণ সাহার দোকানের সামনের আম বাগান ও জামরুল গাছতলা",
+        "location": "Mango orchard and rose-apple tree in front of Pramatha Bhushan Saha's shop, Kabirpur village, Shailkupa; victims buried beside the Kumar river bridge",
+        "locationBn": "শৈলকূপা, কবিরপুর গ্রাম, প্রমথ ভূষণ সাহার দোকানের সামনের আম বাগান ও জামরুল গাছতলা; কুমার নদের সেতুর পাশে গণকবর",
         "adm1Pcode": "BGD.004",
         "division": "Khulna",
         "divisionBn": "খুলনা",
@@ -23732,11 +24000,11 @@
           "songramernotebook"
         ],
         "hasDetails": true,
-        "citationCount": 1,
+        "citationCount": 3,
         "dateDisplayBn": "এপ্রিল ১৯৭১ (এবং যুদ্ধকালে বিভিন্ন সময়)",
         "dateDisplayEn": "April 1971 (and at other times during the war)",
-        "casualtiesDisplayBn": "অন্তত ৬ জন (নাম জানা); আরও অনেকে",
-        "casualtiesDisplayEn": "At least 6 named victims; others unnumbered"
+        "casualtiesDisplayBn": "এপ্রিলে এখানে নিহত ৬ জন; আবাইপুর যুদ্ধে শহীদ আরও ৬ মুক্তিযোদ্ধা এখানে সমাহিত",
+        "casualtiesDisplayEn": "6 killed here in April; 6 more freedom fighters from the Abaipur battle buried here"
       },
       "geometry": {
         "type": "Point",
@@ -25276,6 +25544,1111 @@
         "coordinates": [
           89.37603,
           23.30127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jhenaidah-shailkupa-muktijoddha-sangsad-mass-grave",
+        "name": "Muktijoddha Sangsad Office Mass Grave (Kumar River Bridge, Shailkupa)",
+        "nameBn": "মুক্তিযোদ্ধা সংসদ কার্যালয় গণকবর (কুমার নদ সেতু, শৈলকুপা)",
+        "location": "South bank of the Kumar river at the south-west corner of the bridge, central Shailkupa; site of the Shailkupa Upazila Muktijoddha Sangsad office",
+        "locationBn": "শৈলকুপা উপজেলার প্রাণকেন্দ্রে কুমার নদের দক্ষিণ পাশে সেতুর দক্ষিণ-পশ্চিম কোণ; শৈলকুপা উপজেলা মুক্তিযোদ্ধা সংসদ কার্যালয়",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.004",
+        "district": "Jhenaidah",
+        "districtBn": "ঝিনাইদহ",
+        "adm3Pcode": "BGD.004.004.006",
+        "upazila": "Shailkupa",
+        "upazilaBn": "শৈলকুপা",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "mass_grave",
+        "casualties": 10,
+        "date": "1971-10-15",
+        "sources": [
+          "gyankosh-vol8"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৪ অক্টোবর ১৯৭১ রাতে আটক, পরদিন সকালে হত্যা (এবং যুদ্ধকালে অন্যান্য সময়)",
+        "dateDisplayEn": "Seized on the night of 14 October 1971, killed the next morning (and at other times during the war)",
+        "casualtiesDisplayBn": "অন্তত ১০ জন (৬ জন মুক্তিযোদ্ধা ও ৪ জন নাম জানা গ্রামবাসী); আরও অসংখ্য মানুষ",
+        "casualtiesDisplayEn": "At least 10 (6 freedom fighters and 4 named villagers); countless others"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.25407,
+          23.68833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jhenaidah-kushtia-road-bridge-killing-field",
+        "name": "Jhenaidah–Kushtia Road Bridge Killing Field",
+        "nameBn": "ঝিনাইদহ-কুষ্টিয়া সড়ক সেতুর নিচের বধ্যভূমি",
+        "location": "Beneath the bridge on the Jhenaidah–Kushtia road, Jhenaidah (upazila not stated in source; linked in the source to killings at Jhenaidah Cadet College)",
+        "locationBn": "ঝিনাইদহ-কুষ্টিয়া সড়ক সেতুর নিচে, ঝিনাইদহ (উপজেলা উৎসে উল্লেখ নেই)",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.004",
+        "district": "Jhenaidah",
+        "districtBn": "ঝিনাইদহ",
+        "adm3Pcode": "BGD.004.004.002",
+        "upazila": "Jhenaidah Sadar",
+        "upazilaBn": "ঝিনাইদহ সদর",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Jhenaidah–Kushtia Road Bridge, Jhenaidah, Bangladesh -> Jhenaidah Cadet College",
+        "category": "killing_field",
+        "date": "1971-04-18",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৮ এপ্রিল ১৯৭১ থেকে",
+        "dateDisplayEn": "From 18 April 1971",
+        "casualtiesDisplayBn": "অসংখ্য মানুষ (বলে জানা যায়)",
+        "casualtiesDisplayEn": "Countless people (reported)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.177582,
+          23.566967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jhenaidah-castle-bridge-killing-field",
+        "name": "Castle Bridge Killing Field",
+        "nameBn": "ক্যাসেল সেতু বধ্যভূমি",
+        "location": "Beside the Castle bridge, Jhenaidah (upazila not stated in source)",
+        "locationBn": "ক্যাসেল সেতুর পাশে, ঝিনাইদহ (উপজেলা উৎসে উল্লেখ নেই)",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.004",
+        "district": "Jhenaidah",
+        "districtBn": "ঝিনাইদহ",
+        "adm3Pcode": "BGD.004.004.002",
+        "upazila": "Jhenaidah Sadar",
+        "upazilaBn": "ঝিনাইদহ সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অসংখ্য (সঠিক সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Countless (exact number unknown)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.19484,
+          23.50748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "joypurhat-pahnanda-mission-mass-grave",
+        "name": "Pahnanda Mission Bridge Mass Grave",
+        "nameBn": "পাহনন্দা মিশন সেতু সংলগ্ন গণকবর",
+        "location": "Beside the bridge on the east side of Pahnanda Mission, Joypurhat Sadar",
+        "locationBn": "পাহনন্দা মিশনের পূর্ব পাশে সেতু সংলগ্ন, জয়পুরহাট সদর",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.002",
+        "district": "Joypurhat",
+        "districtBn": "জয়পুরহাট",
+        "adm3Pcode": "BGD.006.002.002",
+        "upazila": "Joypurhat Sadar",
+        "upazilaBn": "জয়পুরহাট সদর",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "mass_grave",
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "১০-১২ জন অজ্ঞাতপরিচয় (মুক্তিযোদ্ধাদের ভাষ্য)",
+        "casualtiesDisplayEn": "10–12 unidentified (freedom fighters' account)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.04125,
+          25.08949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "joypurhat-khanjanpur-girls-school-mass-grave",
+        "name": "Khanjanpur Girls' High School Well Mass Grave",
+        "nameBn": "খঞ্জনপুর বালিকা উচ্চবিদ্যালয় গণকবর",
+        "location": "Drinking-water well in the field of Khanjanpur Girls' High School, Joypurhat (upazila not stated in source)",
+        "locationBn": "খঞ্জনপুর বালিকা উচ্চবিদ্যালয় মাঠের কুয়ো, জয়পুরহাট (উৎসে উপজেলার উল্লেখ নেই)",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.002",
+        "district": "Joypurhat",
+        "districtBn": "জয়পুরহাট",
+        "adm3Pcode": "BGD.006.002.002",
+        "upazila": "Joypurhat Sadar",
+        "upazilaBn": "জয়পুরহাট সদর",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Khanjanpur Girls' High School Well, Joypurhat, Bangladesh -> Khanjanpur Mission Girls High School",
+        "category": "mass_grave",
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "১৫-২০ জন অজ্ঞাতপরিচয় (মুক্তিযোদ্ধাদের ভাষ্য)",
+        "casualtiesDisplayEn": "15–20 unidentified (freedom fighters' account)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.999241,
+          25.104062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "joypurhat-chhoto-manik-mass-grave",
+        "name": "Chhoto Manik Mass Grave",
+        "nameBn": "ছোট মানিক গণকবর",
+        "location": "Chhoto Manik, beside the paved road in present-day Panchbibi municipal town, Panchbibi",
+        "locationBn": "ছোট মানিক, বর্তমান পাঁচবিবি পৌর শহরে পাকা রাস্তার পাশে, পাঁচবিবি",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.002",
+        "district": "Joypurhat",
+        "districtBn": "জয়পুরহাট",
+        "adm3Pcode": "BGD.006.002.005",
+        "upazila": "Panchbibi",
+        "upazilaBn": "পাঁচবিবি",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "mass_grave",
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "এপ্রিল – ১৪ ডিসেম্বর ১৯৭১",
+        "dateDisplayEn": "April – 14 December 1971",
+        "casualtiesDisplayBn": "প্রায় ১৫ জন",
+        "casualtiesDisplayEn": "About 15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.01967,
+          25.18728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "joypurhat-shalpara-bazar-mass-grave",
+        "name": "Shalpara Bazar (Chhoto Jamuna Bridge) Mass Grave",
+        "nameBn": "শালপাড়া বাজার গণকবর (ছোট যমুনা সেতুর পাশে)",
+        "location": "Beside the Chhoto Jamuna river bridge at Shalpara Bazar (upazila not stated in source; placed in Panchbibi from the archive's Panchbibi series and shared informant)",
+        "locationBn": "শালপাড়া বাজারের ছোট যমুনা নদীর সেতুর পাশে (উৎসে উপজেলার উল্লেখ নেই)",
+        "adm1Pcode": "BGD.006",
+        "division": "Rajshahi",
+        "divisionBn": "রাজশাহী",
+        "adm2Pcode": "BGD.006.002",
+        "district": "Joypurhat",
+        "districtBn": "জয়পুরহাট",
+        "adm3Pcode": "BGD.006.002.005",
+        "upazila": "Panchbibi",
+        "upazilaBn": "পাঁচবিবি",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "mass_grave",
+        "date": "1971",
+        "sources": [
+          "songramernotebook"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "৪০-৫০ জন সাধারণ মানুষ (মুক্তিযোদ্ধা আবদুল বাতেনের ভাষ্য)",
+        "casualtiesDisplayEn": "40–50 civilians (freedom fighter Abdul Baten's account)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.01967,
+          25.18728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-helipad-killing-field",
+        "name": "Helipad (Helipad by Circuit House) Killing Field",
+        "nameBn": "হেলিপোর্ট বধ্যভূমি",
+        "location": "Helipad in front of the Judge Court, adjacent to the Circuit House, Khulna city",
+        "locationBn": "খুলনা শহর, সার্কিট হাউসসংলগ্ন জজকোর্টের সামনের হেলিপোর্ট",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Beside Khulna Circuit House (the 1971 helipad; automated match was a modern hospital helipad)",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "বহু মানুষ (একবারে ১০ জনকে হত্যার বিবরণসহ)",
+        "casualtiesDisplayEn": "Many people (including one recorded killing of 10)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.57027,
+          22.81357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-peoples-jute-mill-killing-field",
+        "name": "People's Jute Mill Massacre & Killing Field",
+        "nameBn": "পিপলস জুট মিল গণহত্যা ও বধ্যভূমি",
+        "location": "People's Jute Mill, Khalishpur, on the Bhairab River, Khulna city",
+        "locationBn": "খালিশপুর, ভৈরব নদীতীরে পিপলস জুট মিল, খুলনা শহর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Khalishpur industrial area (People's Jute Mill not in OSM; automated match was Sonali Jute Mills)",
+        "category": "massacre",
+        "date": "1971-03-26",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "২৬ মার্চ ১৯৭১ থেকে",
+        "dateDisplayEn": "From 26 March 1971",
+        "casualtiesDisplayBn": "অজানা সংখ্যক শ্রমিক-কর্মচারী ও পরিবারের সদস্য",
+        "casualtiesDisplayEn": "Unknown number of workers, staff and family members"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.54441,
+          22.860421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-station-road-godown-mass-grave",
+        "name": "Station Road (Rail Road) Godown Mass Grave",
+        "nameBn": "স্টেশন রোড (রেল রোড) গুদাম গণকবর",
+        "location": "Abandoned godown on Station Road / Rail Road near the railway station and rail colony, Khulna city",
+        "locationBn": "খুলনা শহর, রেলস্টেশন ও রেল কলোনির কাছে স্টেশন রোড/রেল রোডের পরিত্যক্ত গুদাম",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "mass_grave",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৯৭১ (বিমান হামলার সময়কাল)",
+        "dateDisplayEn": "1971 (during the period of air raids)",
+        "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many people (number unknown)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.53413,
+          22.84905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-shikarpara-killing-field",
+        "name": "Shikarpara Killing Field",
+        "nameBn": "শিকারপাড়া বধ্যভূমি",
+        "location": "Shikarpara area, near the railway station, Khulna city",
+        "locationBn": "খুলনা শহর, রেলস্টেশনের আশপাশের শিকারপাড়া এলাকা",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "biswas-2000",
+          "daily-bangla-1972-01-29",
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "মার্চ – ডিসেম্বর ১৯৭১ (যুদ্ধের নয় মাস)",
+        "dateDisplayEn": "March – December 1971 (nine months of war)",
+        "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many people (number unknown)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.53413,
+          22.84905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-ferighat-killing-field",
+        "name": "Ferry Ghat (Ferighat) Killing Field",
+        "nameBn": "ফেরিঘাট বধ্যভূমি",
+        "location": "Ferry ghat area, Khulna city",
+        "locationBn": "খুলনা শহর, ফেরিঘাট এলাকা",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "biswas-2000",
+          "dalilpatra-vol8",
+          "daily-sangbad-1972-02-15",
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অজানা সংখ্যক লঞ্চ-স্টিমারযাত্রী",
+        "casualtiesDisplayEn": "Unknown number of launch and steamer passengers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.53413,
+          22.84905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-goalkhali-killing-field",
+        "name": "Goalkhali Killing Field",
+        "nameBn": "গোয়ালখালী বধ্যভূমি",
+        "location": "Goalkhali village, Khalishpur, north of the BDR sub-sector HQ and Navy Colony, Khulna city",
+        "locationBn": "খালিশপুরের গোয়ালখালী গ্রাম, বিডিআর সাব-সেক্টর হেডকোয়ার্টার ও নেভি কলোনির উত্তর পাশে, খুলনা শহর",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "গোয়ালখালী বধ্যভূমি, খুলনা -> গোয়ালখালী",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2",
+          "biswas-2000",
+          "hasan-2001"
+        ],
+        "hasDetails": true,
+        "citationCount": 4,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many people (number unknown)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.533453,
+          22.854851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-khalishpur-water-tank-killing-field",
+        "name": "Khalishpur Housing Water Tank Killing Field",
+        "nameBn": "খালিশপুর হাউজিং পানির ট্যাঙ্ক বধ্যভূমি",
+        "location": "Open ground around the water tank west of the old zamindar house beside Bhashani Bidyapith, Khalishpur Housing, Khulna city",
+        "locationBn": "খুলনা শহর, খালিশপুর হাউজিং, ভাসানী বিদ্যাপীঠের পাশে পুরানো জমিদার বাড়ির পশ্চিমের মাঠে পানির ট্যাঙ্ক ও আশপাশ",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "killing_field",
+        "date": "1971-03",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "মার্চ – ডিসেম্বর ১৯৭১ (২৮ মার্চের পর)",
+        "dateDisplayEn": "March – December 1971 (after 28 March)",
+        "casualtiesDisplayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many people (number unknown)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.53413,
+          22.84905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-goalpara-power-house-mass-grave",
+        "name": "Goalpara Power House Mass Grave",
+        "nameBn": "গোয়ালপাড়া পাওয়ার হাউজ গণকবর",
+        "location": "Gate of Goalpara Power House (power station west of People's Jute Mills), Khalishpur, Khulna city",
+        "locationBn": "খুলনা শহর, খালিশপুর, গোয়ালপাড়া পাওয়ার হাউজ (পিপলস জুট মিলসের পশ্চিমের বিদ্যুৎকেন্দ্র) গেট",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "গোয়ালপাড়া পাওয়ার হাউজ, খুলনা -> পাওয়ার হাউজ মোড়",
+        "category": "mass_grave",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১ (ডিসেম্বরে মুক্তির পর কঙ্কাল উদ্ধার)",
+        "dateDisplayEn": "1971 (remains found after liberation in December)",
+        "casualtiesDisplayBn": "বেশ কিছু অজ্ঞাতপরিচয় ব্যক্তি",
+        "casualtiesDisplayEn": "A number of unidentified people"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.558175,
+          22.818928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-khalishpur-sromik-moydan-pond",
+        "name": "Khalishpur Sromik Moydan Pond Killing Field",
+        "nameBn": "খালিশপুর শ্রমিক ময়দান ডোবা বধ্যভূমি",
+        "location": "Abandoned pond beside Khalishpur Sromik Moydan (workers' ground), Khalishpur, Khulna city",
+        "locationBn": "খুলনা শহর, খালিশপুর শ্রমিক ময়দানের পাশের পরিত্যক্ত ডোবা",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Khalishpur (Sromik Moydan pond not in OSM; automated match was Khalishpur Jute Mills)",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অসংখ্য (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Countless (number unknown)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.54441,
+          22.860421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-notun-rastar-mor-massacre",
+        "name": "Notun Rastar Mor Killing Site",
+        "nameBn": "নতুন রাস্তার মোড় গণহত্যা ও গণকবর",
+        "location": "Notun Rastar Mor, beside the Jashore–Khulna road at the junction of Khalishpur and Pabla, Khulna city",
+        "locationBn": "খুলনা শহর, যশোর-খুলনা সড়কের পাশে খালিশপুর ও পাবলার সংযোগস্থলে নতুন রাস্তার মোড়",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Notun Rastar Mor Killing Site, Khulna, Bangladesh -> Notun Rastar Morh",
+        "category": "massacre",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অজানা সংখ্যক বাসযাত্রী ও পথচারী",
+        "casualtiesDisplayEn": "Unknown number of bus passengers and passers-by"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.52998,
+          22.862746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-pabla-duck-farm-mass-grave",
+        "name": "Pabla Government Duck Breeding Farm Mass Grave",
+        "nameBn": "পাবলা সরকারি হাঁস প্রজনন খামার গণকবর",
+        "location": "Pabla Government Duck Breeding Farm (army camp), south side of the Jashore–Khulna highway near Notun Rastar Mor, Pabla (upazila not stated in source; city corporation assigned provisionally)",
+        "locationBn": "পাবলা সরকারি হাঁস প্রজনন খামার (সেনাক্যাম্প), যশোর-খুলনা মহাসড়কের দক্ষিণ পাশে, নতুন রাস্তার মোড়ের সন্নিকটে (সূত্রে উপজেলা উল্লেখ নেই; সিটি কর্পোরেশন অস্থায়ীভাবে নির্ধারিত)",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "torture_and_killing_site",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "অজানা সংখ্যক মানুষ",
+        "casualtiesDisplayEn": "Unknown number of people"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.53413,
+          22.84905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-daulatpur-bazar-ghat-killing-field",
+        "name": "Daulatpur Bazar Ghat (Panchashi Bhaban) Torture Centre & Killing Field",
+        "nameBn": "দৌলতপুর বাজার ঘাট নির্যাতন কেন্দ্র ও বধ্যভূমি",
+        "location": "Daulatpur Bazar kheya ghat beside the Panchashi Bhaban (Razakar camp), Bhairab riverbank, Daulatpur thana, Khulna city",
+        "locationBn": "খুলনা মহানগরীর দৌলতপুর থানা, ভৈরব নদীতীরে দৌলতপুর বাজারের খেয়াঘাট, পানচাষী ভবনের (রাজাকার ক্যাম্প) পাশে",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Daulatpur Bazar on the Bhairab, Khulna (kheya ghat beside the Panchashi Bhaban)",
+        "category": "torture_and_killing_site",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১ (২৯ জুলাই বাবর ও জাকিরকে অপহরণ)",
+        "dateDisplayEn": "1971 (Babar and Zakir abducted on 29 July)",
+        "casualtiesDisplayBn": "অজানা (কোনো পরিসংখ্যান নেই)",
+        "casualtiesDisplayEn": "Unknown (no count exists)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.52571,
+          22.87127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-durjanimahal-massacre",
+        "name": "Durjanimahal Massacre Site",
+        "nameBn": "দুর্জনীমহল বধ্যভূমি",
+        "location": "Durjanimahal, Khulna (upazila not stated in source; city corporation assigned provisionally)",
+        "locationBn": "দুর্জনীমহল, খুলনা (সূত্রে উপজেলা উল্লেখ নেই; সিটি কর্পোরেশন অস্থায়ীভাবে নির্ধারিত)",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.010",
+        "upazila": "Khulna City Corporation",
+        "upazilaBn": "খুলনা সিটি কর্পোরেশন",
+        "adm3Type": "city_corporation",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-centroid",
+        "category": "massacre",
+        "date": "1971-05-07",
+        "sources": [
+          "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "৭ মে ১৯৭১",
+        "dateDisplayEn": "7 May 1971",
+        "casualtiesDisplayBn": "বহু নারী, পুরুষ ও শিশু (সংখ্যা অজানা)",
+        "casualtiesDisplayEn": "Many men, women and children (number unknown)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.53413,
+          22.84905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-sholgatia-killing-field",
+        "name": "Sholgatia (Panchanan Tala Cremation Ground) Killing Field",
+        "nameBn": "শোলগাতিয়া বধ্যভূমি (পঞ্চানন তলা মহাশ্মশান)",
+        "location": "Beside Panchanan Tala Mahashmashan (cremation ground), north of the Sholgatia ferry on the Bhadra River, Rudaghara union, Dumuria",
+        "locationBn": "ডুমুরিয়া উপজেলার রুদাঘরা ইউনিয়ন, শোলগাতিয়া, ভদ্রা নদীর খেয়ার উত্তরে পঞ্চানন তলা মহাশ্মশান-সংলগ্ন স্থান",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.003",
+        "upazila": "Dumuria",
+        "upazilaBn": "ডুমুরিয়া",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "casualties": 27,
+        "date": "1971-07-14",
+        "sources": [
+          "gyankosh-vol10"
+        ],
+        "hasDetails": true,
+        "citationCount": 3,
+        "dateDisplayBn": "১৪ জুলাই ১৯৭১ (জুন – নভেম্বর ১৯৭১ জুড়ে হত্যাকাণ্ড)",
+        "dateDisplayEn": "14 July 1971 (killings from June to November 1971)",
+        "casualtiesDisplayBn": "বহু মানুষ; ২৭ জনের নাম জানা গেছে",
+        "casualtiesDisplayEn": "Many people; 27 identified by name"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.41773,
+          22.80633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-pipraile-charabari-ghat-killing-field",
+        "name": "Pipraile Charabari Ghat Killing Field",
+        "nameBn": "পিঁপরাইল চারাবাড়ি ঘাট বধ্যভূমি",
+        "location": "Charabari Ghat on Pipraile canal near the Jamira Bazar Razakar camp, beside Pipraile village, Union No. 3, Phultala",
+        "locationBn": "ফুলতলা উপজেলার ৩নং ইউনিয়ন, পিঁপরাইল গ্রামের পাশে পিঁপরাইল খালের চারাবাড়ি ঘাট, জামিরা বাজার রাজাকার ক্যাম্পের কাছে",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.007",
+        "upazila": "Phultala",
+        "upazilaBn": "ফুলতলা",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "massacre",
+        "casualties": 100,
+        "date": "1971",
+        "sources": [
+          "gyankosh-vol5",
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 5,
+        "dateDisplayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (ধামালিয়ার যুবকদের হত্যা আগস্ট-পরবর্তী)",
+        "dateDisplayEn": "April – December 1971 (Dhamalia youths killed after August)",
+        "casualtiesDisplayBn": "শত শত মানুষ; একটি ঘটনাতেই শতাধিক যুবক",
+        "casualtiesDisplayEn": "Hundreds; over 100 young men in a single massacre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.47457,
+          22.97355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-atra-mass-grave",
+        "name": "Atra (Alim Jute Mills / Srinath School) Mass Grave",
+        "nameBn": "আটরা বধ্যভূমি ও গণকবর",
+        "location": "Abandoned plot by a former date-palm grove south of Atra Srinath Secondary School, inside the Alim Jute Mills area, Atra industrial area beside the Khulna–Jashore road, Phultala",
+        "locationBn": "ফুলতলা, খুলনা-যশোর রোড-সংলগ্ন আটরা শিল্প এলাকা, আলীম জুট মিলস এলাকার ভেতরে আটরা শ্রীনাথ মাধ্যমিক বিদ্যালয়ের দক্ষিণে খেজুর বাগানের পাশের পরিত্যক্ত স্থান",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.007",
+        "upazila": "Phultala",
+        "upazilaBn": "ফুলতলা",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "আটরা ও, ফুলতলা, খুলনা -> আটরা",
+        "category": "mass_grave",
+        "casualties": 30,
+        "date": "1971",
+        "sources": [
+          "gyankosh-vol1"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "১৯৭১",
+        "dateDisplayEn": "1971",
+        "casualtiesDisplayBn": "প্রায় ৩০ জন (গণকবরে); এলাকায় আরও বহু",
+        "casualtiesDisplayEn": "About 30 (in the mass grave); many more in the area"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.488392,
+          22.935539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-deyara-massacre",
+        "name": "Deyara Massacre & Mass Grave",
+        "nameBn": "দেয়াড়া গণহত্যা ও গণকবর",
+        "location": "Deyara village, Dighalia thana",
+        "locationBn": "দিঘলিয়া থানার দেয়াড়া গ্রাম",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.004",
+        "upazila": "Dighalia",
+        "upazilaBn": "দিঘলিয়া",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "massacre",
+        "casualties": 9,
+        "date": "1971-08",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "আগস্ট ১৯৭১ (মাসের শেষ দিকে)",
+        "dateDisplayEn": "Late August 1971",
+        "casualtiesDisplayBn": "৯ জন (আজিম বিহারিসহ)",
+        "casualtiesDisplayEn": "9 (including Azim Bihari)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.56713,
+          22.99083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-nikeripara-mosque-mass-grave",
+        "name": "Nikeripara Mosque Mass Grave (Barakpur Razakar Camp)",
+        "nameBn": "নিকেরীপাড়া মসজিদ গণকবর (বারাকপুর রাজাকার ক্যাম্প)",
+        "location": "Beside Nikeripara Mosque, Dighalia thana, across the Bhairab from Khalishpur/Daulatpur (Razakar camp at Barakpur village)",
+        "locationBn": "দিঘলিয়া থানা, খালিশপুর ও দৌলতপুরের বিপরীতে ভৈরব নদীর অপর তীর, নিকেরীপাড়া মসজিদের পাশে (রাজাকার ক্যাম্প বারাকপুর গ্রামে)",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.004",
+        "upazila": "Dighalia",
+        "upazilaBn": "দিঘলিয়া",
+        "adm3Type": "upazila",
+        "precision": "locality",
+        "geocodeSource": "osm-photon",
+        "geocodeQuery": "Barakpur village, Dighalia (the Razakar camp village; Nikeripara mosque not in OSM)",
+        "category": "mass_grave",
+        "casualties": 6,
+        "date": "1971-04",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 2,
+        "dateDisplayBn": "এপ্রিলের শেষ দিক, ১৯৭১",
+        "dateDisplayEn": "Late April 1971",
+        "casualtiesDisplayBn": "৬-৭ জন অজ্ঞাতপরিচয় ব্যক্তি",
+        "casualtiesDisplayEn": "6–7 unidentified people"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.51902,
+          22.91887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-ranai-bakultala-killing-field",
+        "name": "Ranai Bakultala Killing Field",
+        "nameBn": "রাণাই বকুলতলা বধ্যভূমি",
+        "location": "Bakultala, Ranai village, beside the Kharnia–Shahapur road on the bank of the Bhadra River, Dumuria thana",
+        "locationBn": "ডুমুরিয়া থানা, খর্ণিয়া-শাহাপুর সড়কের পাশে ভদ্রা নদীর তীরে রাণাই গ্রামের বকুলতলা",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.003",
+        "upazila": "Dumuria",
+        "upazilaBn": "ডুমুরিয়া",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১ (মে মাসের পর)",
+        "dateDisplayEn": "1971 (after May)",
+        "casualtiesDisplayBn": "অজানা (নিহত সকলের পরিচয় উদ্ধার হয়নি)",
+        "casualtiesDisplayEn": "Unknown (not all victims identified)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.41773,
+          22.80633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "khulna-kharnia-kheyaghat-killing-field",
+        "name": "Kharnia Kheyaghat Killing Field",
+        "nameBn": "খর্ণিয়া খেয়াঘাট বধ্যভূমি",
+        "location": "Kharnia kheyaghat (ferry ghat), Dumuria thana",
+        "locationBn": "ডুমুরিয়া থানা, খর্ণিয়া খেয়াঘাট",
+        "adm1Pcode": "BGD.004",
+        "division": "Khulna",
+        "divisionBn": "খুলনা",
+        "adm2Pcode": "BGD.004.005",
+        "district": "Khulna",
+        "districtBn": "খুলনা",
+        "adm3Pcode": "BGD.004.005.003",
+        "upazila": "Dumuria",
+        "upazilaBn": "ডুমুরিয়া",
+        "adm3Type": "upazila",
+        "precision": "upazila",
+        "geocodeSource": "hdx-adm3-hq",
+        "category": "killing_field",
+        "date": "1971",
+        "sources": [
+          "muktijuddho-kosh-vol2"
+        ],
+        "hasDetails": true,
+        "citationCount": 1,
+        "dateDisplayBn": "১৯৭১ (মে মাসের পর)",
+        "dateDisplayEn": "1971 (after May)",
+        "casualtiesDisplayBn": "অজানা (নিহত সকলের পরিচয় উদ্ধার হয়নি)",
+        "casualtiesDisplayEn": "Unknown (not all victims identified)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.41773,
+          22.80633
         ]
       }
     }

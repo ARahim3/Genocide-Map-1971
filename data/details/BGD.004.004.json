@@ -25,14 +25,21 @@
             "sourceId": "muktijuddho-kosh-vol2",
             "estimate": "About 500 men and women reportedly killed; 50–60 burial pits",
             "note": "Dr. M. A. Hasan entry [১৪] (Jashore Cantonment)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds killed (local freedom fighters' accounts)",
+            "note": "Entry [৪১৭] by Abdur Rahman Milton"
           }
         ]
       },
       "perpetrators": [
         "Pakistan Army"
       ],
-      "namedMartyrs": [],
-      "memorialStatus": null,
+      "namedMartyrs": [
+        "নাজিমউদ্দিন মণ্ডল"
+      ],
+      "memorialStatus": "Unmarked; the land is now under cultivation and human remains surface when it is dug.",
       "citations": [
         {
           "sourceId": "muktijuddho-kosh-vol2",
@@ -42,12 +49,21 @@
           "archivePostId": 485464,
           "archiveUrl": "https://songramernotebook.com/archives/485464",
           "evidenceSnippetBn": "যশোর জেলার মহেশপুর থানা হাসপাতাল ছিল আরেকটি নির্যাতন ও হত্যা কেন্দ্র। পাকসেনারা মহেশপুর, কোটচাঁদপুর, কালীগঞ্জ, খালিশপুর ইত্যাদি এলাকা থেকে বাঙালিদের ধরে এনে হাসপাতালে একটি কক্ষে আটকে রাখত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আবদুর রহমান মিল্টন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485364,
+          "archiveUrl": "https://songramernotebook.com/archives/485364",
+          "evidenceSnippetBn": "মহেশপুর স্বাস্থ্য কমপ্লেক্স ছিল হানাদার পাকিস্তান বাহিনীর ক্যাম্প ও টর্চার সেল। যুদ্ধ শুরু হওয়ার পর থেকে এখানে ৯ মাস ধরেই বিভিন্ন এলাকা থেকে শত শত মুক্তিকামী মানুষকে ধরে এনে নির্মম নির্যাতন করা হয়। এরপর নৃশংসভাবে তাদের হত্যা করে কমপ্লেক্স সংলগ্ন পূর্বদিকের স্থানটিতে পুঁতে রাখা হয়।"
         }
       ]
     },
     "jhenaidah-kabirpur-killing-field": {
-      "summaryBn": "ঝিনাইদহের শৈলকূপা উপজেলার কবিরপুর গ্রামে প্রমথ ভূষণ সাহার দোকানের সামনের আম বাগান ও জামরুল গাছের নিচে পাকসেনাদের একটি বধ্যভূমি ছিল, যেখানে বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে হত্যা করা হতো। এপ্রিলে শৈলকূপার ছয়জনকে বাড়ি থেকে ধরে নিয়ে হত্যার পর তাঁদের লাশ এখানে ফেলে যাওয়া হয়। বাগান ও গাছের চিহ্ন আর নেই; স্থানটিতে এখন দোকানপাট গড়ে উঠেছে।",
-      "summaryEn": "In Kabirpur village, Shailkupa (Jhenaidah), the Pakistan Army used the mango orchard and rose-apple tree in front of Pramatha Bhushan Saha's shop as a killing site for Bengalis brought from various areas. In April, six people from Shailkupa were seized from their homes and killed, and their bodies left here. No trace of the orchard remains; shops now occupy the site.",
+      "summaryBn": "শৈলকূপার কবিরপুর গ্রামে প্রমথ ভূষণ সাহার দোকানের সামনের আম বাগান ও জামরুল গাছতলা ছিল পাকসেনাদের বধ্যভূমি। এপ্রিলে সেখানে ছয়জনকে হত্যার পর কুমার নদের সেতুর পাশের জায়গায় তাঁদের গণকবর দেওয়া হয়; স্থানটি কখনো চিহ্নিত করা হয়নি এবং চারপাশে এখন বাড়িঘর। ১৪ অক্টোবর ১৯৭১ আবাইপুরের সম্মুখযুদ্ধে শহীদ ৪১ জন মুক্তিযোদ্ধার মধ্যে ৬ জনকেও কবিরপুরের এই বধ্যভূমিতে গণকবর দেওয়া হয়।",
+      "summaryEn": "The mango orchard and rose-apple tree in front of Pramatha Bhushan Saha's shop in Kabirpur village, Shailkupa, served as a Pakistan Army killing site. Six people killed there in April were buried in a mass grave beside the Kumar river bridge; the spot was never marked and houses now surround it. Six of the 41 freedom fighters killed in the Abaipur battle of 14 October 1971 were also buried in a mass grave at this Kabirpur killing field.",
       "date": {
         "iso": "1971-04",
         "displayBn": "এপ্রিল ১৯৭১ (এবং যুদ্ধকালে বিভিন্ন সময়)",
@@ -56,13 +72,18 @@
       "casualties": {
         "min": 6,
         "max": null,
-        "displayBn": "অন্তত ৬ জন (নাম জানা); আরও অনেকে",
-        "displayEn": "At least 6 named victims; others unnumbered",
+        "displayBn": "এপ্রিলে এখানে নিহত ৬ জন; আবাইপুর যুদ্ধে শহীদ আরও ৬ মুক্তিযোদ্ধা এখানে সমাহিত",
+        "displayEn": "6 killed here in April; 6 more freedom fighters from the Abaipur battle buried here",
         "perSource": [
           {
             "sourceId": "songramernotebook",
             "estimate": "6 named victims in April; others brought from various areas",
             "note": "Unsourced archive post"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "6 of the 41 Abaipur battle martyrs buried here",
+            "note": "Unsourced archive posts 371102 and 371104 (6 killed under the rose-apple tree buried beside the bridge)"
           }
         ]
       },
@@ -87,6 +108,24 @@
           "archivePostId": 371101,
           "archiveUrl": "https://songramernotebook.com/archives/371101",
           "evidenceSnippetBn": "ঝিনাইদহ শৈলকূপা উপজেলার কবিরপুর গ্রামের প্রমথ ভূষণ সাহার দোকানের সামনে আম বাগান ও জামরুল গাছের নিচে পাক সেনাদের বধ্যভূমি ছিল। বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হত। এপ্রিলে শৈলকূপার হরিদাশ সাহা, নারায়ণ সাহা, গৌর গোপাল সাহা, শিশির সাহা, নৃপেন অধিকারী ও কার্তিক চন্দ্রকে বাড়ি থেকে ধরে এনে হত্যা পর এখানে লাশ ফেলে যায়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371102,
+          "archiveUrl": "https://songramernotebook.com/archives/371102",
+          "evidenceSnippetBn": "ঝিনাইদহ শৈলকূপা কুমার নদের সেতুর (ব্রিজ) পাশের স্থানটি গণকবর ছিল। প্রমথ ভূষণ সাহার দোকানের সামনে জামরুল তলায় ৬ জনকে হত্যার পর এখানে তাঁদের লাশ গণকবর দেওয়া হয়েছিল।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371104,
+          "archiveUrl": "https://songramernotebook.com/archives/371104",
+          "evidenceSnippetBn": "এ যুদ্ধে ৪১ জন মুক্তিযোদ্ধা শহীদ হন। তাঁদের ৬ জনকে কবিরপুরের (ছবিতে) এই বধ্যভূমিতে গণকবর দেওয়া হয়।"
         }
       ]
     },
@@ -99,7 +138,7 @@
         "displayEn": "Dawn of 26 November 1971"
       },
       "casualties": {
-        "min": 28,
+        "min": 27,
         "max": 28,
         "displayBn": "২৮ জন মুক্তিযোদ্ধা (বন্দি তিন পাকিস্তানি গুপ্তচরও নিহত হয়)",
         "displayEn": "28 freedom fighters (three captive Pakistani informants were also killed)",
@@ -108,12 +147,18 @@
             "sourceId": "muktijuddho-kosh-vol2",
             "estimate": "28 freedom fighters",
             "note": "Compiled entry ([৪৩৫] সংকলন); lists all 28 names"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "27 (incl. 2 helpers); 5 mass graves",
+            "note": "Liberation War Museum compilation also citing Hasan p. 397 and Daily Sangbad (27 Nov 1972)"
           }
         ]
       },
       "perpetrators": [
         "Pakistan Army",
-        "Local collaborators (informants)"
+        "Local collaborators (informants)",
+        "Razakars"
       ],
       "namedMartyrs": [
         "তাজুল ইসলাম",
@@ -160,6 +205,322 @@
           "archivePostId": 484314,
           "archiveUrl": "https://songramernotebook.com/archives/484314",
           "evidenceSnippetBn": "পাকসেনারা এলাকা ত্যাগ করলে পার্শ্ববর্তী এলাকার মুক্তিযোদ্ধারা এসে গ্রামবাসীর সহায়তায় কামান্না স্কুল মাঠসংলগ্ন নদীর ধারে ২৮ শহীদকে ৫টি গণকবরে সমাহিত করেন।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371100,
+          "archiveUrl": "https://songramernotebook.com/archives/371100",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকাররা এই গ্রামেই ২ জন সহযোগীসহ ২৭ জন মুক্তিযোদ্ধাকে গুলি করে হত্যা করে। এখানকার ৫টি গণকবরে এঁদেরকে সমাহিত করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৯-১৩০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371100,
+          "archiveUrl": "https://songramernotebook.com/archives/371100",
+          "evidenceSnippetBn": "পাক হানাদার ও তাঁদের দোসর রাজাকাররা এই গ্রামেই ২ জন সহযোগীসহ ২৭ জন মুক্তিযোদ্ধাকে গুলি করে হত্যা করে। এখানকার ৫টি গণকবরে এঁদেরকে সমাহিত করা হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-11-27",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371100,
+          "archiveUrl": "https://songramernotebook.com/archives/371100",
+          "evidenceSnippetBn": "শৈলকূপা থানার কামান্না গ্রামে রয়েছে বধ্যভূমি ও গণকবর। কামান্না শৈলকূপা থানা সদর থেকে ১৪ কিলোমিটার পূব দিকে কুমার নদীর উত্তর পাড়ের ছোট্ট একটি গ্রাম।"
+        }
+      ]
+    },
+    "jhenaidah-shailkupa-muktijoddha-sangsad-mass-grave": {
+      "summaryBn": "শৈলকুপায় কুমার নদের সেতুর দক্ষিণ-পশ্চিম কোণে নদীর পাড়ে এই গণকবর অবস্থিত, যাকে ঘিরে এখন উপজেলা মুক্তিযোদ্ধা সংসদ কার্যালয় গড়ে উঠেছে। ১৪ অক্টোবর ১৯৭১ আবাইপুরের যুদ্ধের পর ৬ জন মুক্তিযোদ্ধাকে শৈলকুপা রাজাকার ক্যাম্পে ধরে আনা হয় এবং পরদিন সকালে বেয়নেটে হত্যা করে নদীর ভাঙনে একসঙ্গে মাটিচাপা দেওয়া হয়। দেবতলা, বারইপাড়া, শ্যামপুর ও শৈলকুপা গ্রামের আরও চারজনকে গুলি করে সেতু থেকে ফেলে এখানে পুঁতে ফেলা হয়; প্রত্যন্ত এলাকার আরও বহু মানুষকেও এখানে হত্যা করে মাটিচাপা দেওয়া হয়েছিল। স্থানটিতে এখন একটি স্মৃতিসৌধ রয়েছে।",
+      "summaryEn": "This mass grave lies on the bank of the Kumar river at the south-west corner of the bridge in central Shailkupa; the upazila Muktijoddha Sangsad office now stands around it. After the Abaipur battle of 14 October 1971, six captured freedom fighters were brought to the Shailkupa Razakar camp, bayoneted to death the next morning and buried together in the eroded riverbank. Four other men from Debtala, Baraipara, Shyampur and Shailkupa villages were shot, thrown from the bridge and buried here, and many more people from outlying areas were also killed and buried at the spot. A memorial has since been built.",
+      "date": {
+        "iso": "1971-10-15",
+        "displayBn": "১৪ অক্টোবর ১৯৭১ রাতে আটক, পরদিন সকালে হত্যা (এবং যুদ্ধকালে অন্যান্য সময়)",
+        "displayEn": "Seized on the night of 14 October 1971, killed the next morning (and at other times during the war)"
+      },
+      "casualties": {
+        "min": 10,
+        "max": null,
+        "displayBn": "অন্তত ১০ জন (৬ জন মুক্তিযোদ্ধা ও ৪ জন নাম জানা গ্রামবাসী); আরও অসংখ্য মানুষ",
+        "displayEn": "At least 10 (6 freedom fighters and 4 named villagers); countless others",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "6 freedom fighters + 4 named villagers; 'countless' others from outlying areas",
+            "note": "Entry by Md. Abdul Wahab"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "মো. মকছেদ আলি",
+        "মো. রুস্তম আলী",
+        "মো. বাবুর আলী",
+        "মো. চেতন আলী",
+        "মো. সীমার আলী",
+        "মো. আজিবর হোসেন",
+        "ইকবাল",
+        "শাহজাহান",
+        "আদালত",
+        "ডাক্তার মনোরঞ্জন"
+      ],
+      "memorialStatus": "A memorial (smritisoudho) stands at the site, surrounded by the Shailkupa Upazila Muktijoddha Sangsad office; wreaths are laid on 26 March and 16 December.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "মো. আব্দুল ওহাব",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502392,
+          "archiveUrl": "https://songramernotebook.com/archives/502392",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৪ই অক্টোবর আবাইপুরের যুদ্ধ-এ এম্বুশরত অবস্থায় পাকবাহিনীর অতর্কিত আক্রমণে নির্মমভাবে শহীদ হন সহযোগীসহ ৪১ জন মুক্তিযোদ্ধা। ঐদিন রাতে ৬ জন মুক্তিযোদ্ধাকে শৈলকুপা রাজাকার ক্যাম্পে ধরে আনা হয় এবং সকালের দিকে তাঁদের বেয়নেট দিয়ে খুঁচিয়ে-খুঁচিয়ে হত্যা করে নদীর ভাঙনে গর্ত করে একই সঙ্গে মাটিচাপা দেয়া হয়।"
+        }
+      ]
+    },
+    "jhenaidah-kushtia-road-bridge-killing-field": {
+      "summaryBn": "পাকিস্তানি সেনারা ঝিনাইদহ ক্যাডেট কলেজে ঘাঁটি গেড়ে সেখানে বাঙালিদের হত্যা করত এবং লাশ ঝিনাইদহ-কুষ্টিয়া সড়কের সেতুর নিচে ফেলে দিত। ১৮ এপ্রিল ১৯৭১ কলেজের অধ্যাপক হালিম খান, মালী সাত্তার ও চৌকিদার সাইজুদ্দীনকে হত্যার মধ্য দিয়ে এর শুরু। এই বধ্যভূমিতে অসংখ্য মানুষকে হত্যা করা হয়েছিল বলে জানা যায়।",
+      "summaryEn": "The Pakistan Army, based at Jhenaidah Cadet College, killed Bengalis there and dumped their bodies beneath the bridge on the Jhenaidah–Kushtia road. The killings began on 18 April 1971 with the college's lecturer Halim Khan, gardener Sattar and watchman Saijuddin. Countless people are reported to have been killed at this site.",
+      "date": {
+        "iso": "1971-04-18",
+        "displayBn": "১৮ এপ্রিল ১৯৭১ থেকে",
+        "displayEn": "From 18 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (বলে জানা যায়)",
+        "displayEn": "Countless people (reported)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless (reported)",
+            "note": "Entry [৩৪] by Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Captain Iqbal (12 Punjab Regiment)"
+      ],
+      "namedMartyrs": [
+        "হালিম খান",
+        "সাত্তার",
+        "সাইজুদ্দীন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484654,
+          "archiveUrl": "https://songramernotebook.com/archives/484654",
+          "evidenceSnippetBn": "এভাবে হত্যা করে বাঙালিদের লাশগুলো ঝিনাইদহ- কুষ্টিয়া সড়ক সেতুর নিচে ফেলে দেয়া হতো। এই বধ্যভূমিতে অসংখ্য মানুষকে হত্যা করা হয় বলে জানা যায়।"
+        }
+      ]
+    },
+    "jhenaidah-cadet-college-killing-field": {
+      "summaryBn": "যুদ্ধের শুরুতে ঝিনাইদহ ক্যাডেট কলেজের কর্মচারী ও শিক্ষকেরা প্রতিরোধ গড়ে তুলেছিলেন। ১৬ এপ্রিল ১৯৭১ পাকিস্তানি বাহিনী ঝিনাইদহ দখলের পর কলেজটিকে ঘাঁটিতে পরিণত করে এবং বিহারিদের অগ্রণী ভূমিকায় কলেজের মালামাল লুট হয়। ১৬ থেকে ১৮ এপ্রিলের মধ্যে অধ্যক্ষ কর্ণেল রহমান, অধ্যাপক হালিম খান, মালী আব্দুস সাত্তার এবং চৌকিদার গাজী ও সইজুদ্দীনসহ অনেককে নির্যাতন করে হত্যা করা হয়; পরে এখানে আরও বহু মানুষকে হত্যা করা হয়েছিল বলে জানা যায়।",
+      "summaryEn": "Staff and teachers of Jhenaidah Cadet College organised resistance at the start of the war. After the Pakistan Army attacked Jhenaidah on 16 April 1971 it turned the college into a base, and its property was looted, with Biharis in the lead. Between 16 and 18 April the principal Colonel Rahman, lecturer Halim Khan, gardener Abdus Sattar and watchmen Gazi and Saijuddin, among others, were tortured and killed; many more people are reported to have been killed here later.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "১৬–১৮ এপ্রিল ১৯৭১ (এবং পরবর্তী সময়ে)",
+        "displayEn": "16–18 April 1971 (and afterwards)"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "অন্তত ৫ জন (নাম জানা); পরে আরও অসংখ্য মানুষ (বলে জানা যায়)",
+        "displayEn": "At least 5 named victims; countless others later (reported)",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "5 named staff killed 16–18 April; countless later (reported)",
+            "note": "Liberation War Museum compilation also citing Dalilpatra Vol. 8 and Banglar Bani special issue (1972)"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Halim Khan, Sattar and Saijuddin killed from 18 April",
+            "note": "Entry [৩৪] by Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Captain Iqbal (12 Punjab Regiment)",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "কর্ণেল রহমান",
+        "হালিম খান",
+        "আব্দুস সাত্তার",
+        "গাজী",
+        "সইজুদ্দীন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৮-১২৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371099,
+          "archiveUrl": "https://songramernotebook.com/archives/371099",
+          "evidenceSnippetBn": "পাকসেনারা ১৬ থেকে ১৮ এপ্রিল পর্যন্ত ঝিনাইদহ ক্যাডেট কলেজের অধ্যক্ষ কর্ণেল রহমান, অধ্যাপক হালিম খান, মালি আব্দুস সাত্তার, চৌকিদার গাজী ও চৌকিদার সইজুদ্দীন প্রমুখকে নির্যাতন করে হত্যা করে। তৈরি হয় এক বধ্যভূমি।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৫৩৫-৫৩৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371099,
+          "archiveUrl": "https://songramernotebook.com/archives/371099",
+          "evidenceSnippetBn": "পাকসেনারা ১৬ থেকে ১৮ এপ্রিল পর্যন্ত ঝিনাইদহ ক্যাডেট কলেজের অধ্যক্ষ কর্ণেল রহমান, অধ্যাপক হালিম খান, মালি আব্দুস সাত্তার, চৌকিদার গাজী ও চৌকিদার সইজুদ্দীন প্রমুখকে নির্যাতন করে হত্যা করে। তৈরি হয় এক বধ্যভূমি।"
+        },
+        {
+          "sourceId": "banglar-bani-1972-bangladesher-gonohatya",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371099,
+          "archiveUrl": "https://songramernotebook.com/archives/371099",
+          "evidenceSnippetBn": "১৬ এপ্রিল পাকবাহিনী ঝিনাইদহ আক্রমণ করে। তারপরই শুরু হয় নির্যাতন ও হত্যা। পাকসেনারা ১৬ থেকে ১৮ এপ্রিল পর্যন্ত ঝিনাইদহ ক্যাডেট কলেজের অধ্যক্ষ কর্ণেল রহমান, অধ্যাপক হালিম খান, মালি আব্দুস সাত্তার, চৌকিদার গাজী ও চৌকিদার সইজুদ্দীন প্রমুখকে নির্যাতন করে হত্যা করে। তৈরি হয় এক বধ্যভূমি। এই বধ্যভূমিতে অসংখ্য মানুষকে পরে হত্যা করা হয়েছে বলে জানা যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484654,
+          "archiveUrl": "https://songramernotebook.com/archives/484654",
+          "evidenceSnippetBn": "১৮ এপ্রিল ১২ পাঞ্জাব রেজিমেন্টের ক্যাপ্টেন ইকবাল কলেজের অধ্যাপক হালিম খানকে গুলি করে হত্যা করে। এরপর হত্যা করা হয় কলেজের মালী সাত্তার ও চৌকিদার সাইজুদ্দীনকে।"
+        }
+      ]
+    },
+    "jhenaidah-castle-bridge-killing-field": {
+      "summaryBn": "ঝিনাইদহের ক্যাসেল সেতুর পাশে বহু নিরপরাধ বাঙালিকে হত্যা করে পুঁতে রাখা হয়েছিল, যাঁদের কঙ্কাল সেখানে রয়ে গেছে; নিহতের সঠিক সংখ্যা আজও জানা যায়নি। স্থানীয় জনশ্রুতি অনুযায়ী, পাকিস্তানি সেনা ও তাদের দোসররা শুরুর দিকে বাঙালিদের লাশ ব্যবহার করে এই সেতু তৈরি করেছিল এবং পরে এটি দিয়েই চলাচল করত।",
+      "summaryEn": "Many innocent Bengalis were killed and buried beside the Castle bridge in Jhenaidah, where their skeletal remains lie; the exact number has never been established. According to local lore, Pakistani soldiers and their collaborators initially used the bodies of Bengalis in building the bridge and then used it for their own movements.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সঠিক সংখ্যা অজানা)",
+        "displayEn": "Countless (exact number unknown)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless; exact number unknown",
+            "note": "Entry [৩৪] by Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484410,
+          "archiveUrl": "https://songramernotebook.com/archives/484410",
+          "evidenceSnippetBn": "ক্যাসেল সেতুর পাশেই রয়েছে অসংখ্য নিরপরাধ বাঙালির কঙ্কাল। এই বধ্যভূমিতে কত মানুষকে যে পুঁতে রাখা হয়, তাঁর সঠিক সংখ্যা আজও আজো জানা সম্ভব হয়নি।"
+        }
+      ]
+    },
+    "jhenaidah-abaipur-mass-grave": {
+      "summaryBn": "১৪ অক্টোবর ১৯৭১ শৈলকুপার আবাইপুরে মুক্তিযোদ্ধাদের সঙ্গে পাকিস্তানি সেনাদের সম্মুখযুদ্ধে ৪১ জন মুক্তিযোদ্ধা শহীদ হন। তাঁদের মধ্যে ৩ জনকে আবাইপুরের একটি গণকবরে সমাহিত করা হয়; ৬ জনকে কবিরপুরে কবর দেওয়া হয় এবং বাকিদের লাশ নদীতে ভাসিয়ে দেওয়া হয়েছিল।",
+      "summaryEn": "On 14 October 1971 freedom fighters fought a pitched battle with the Pakistan Army at Abaipur, Shailkupa, in which 41 freedom fighters were killed. Three of them were buried in a mass grave at Abaipur; six were buried at Kabirpur and the bodies of the rest were set adrift in the river.",
+      "date": {
+        "iso": "1971-10-14",
+        "displayBn": "১৪ অক্টোবর ১৯৭১",
+        "displayEn": "14 October 1971"
+      },
+      "casualties": {
+        "min": 3,
+        "max": 3,
+        "displayBn": "৩ জন মুক্তিযোদ্ধা সমাহিত (যুদ্ধে মোট ৪১ জন শহীদ)",
+        "displayEn": "3 freedom fighters buried here (41 killed in the battle overall)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3 buried at Abaipur; 41 killed in the battle",
+            "note": "Unsourced archive post 371104"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371104,
+          "archiveUrl": "https://songramernotebook.com/archives/371104",
+          "evidenceSnippetBn": "ঝিনাইদহে ৭১’র ১৪ অক্টোবর শৈলকুপার আবাইপুরে মুক্তিযোদ্ধাদের সঙ্গে পাক সেনাদের সম্মুখ যুদ্ধ হয়। এ যুদ্ধে ৪১ জন মুক্তিযোদ্ধা শহীদ হন। তাঁদের ৬ জনকে কবিরপুরের (ছবিতে) এই বধ্যভূমিতে গণকবর দেওয়া হয়। আবাইপুরে একটি গণকবরে ৩ জন মুক্তিযোদ্ধাকে গণকবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "jhenaidah-kumar-river-bridge": {
+      "summaryBn": "শৈলকূপায় কুমার নদের সেতু ছিল পাকিস্তানি সেনা ও রাজাকারদের একটি বধ্যভূমি। বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করে লাশ সেতু থেকে নদীতে ফেলে দেওয়া হতো। শৈলকূপার পরিচিত চিকিৎসক ডা. মরোরঞ্জন জোয়ার্দ্দারকে গলায় সিমেন্টের বস্তা বেঁধে জীবিত অবস্থায় এই সেতু থেকে নদীতে ফেলে দেওয়া হয়।",
+      "summaryEn": "The bridge over the Kumar river at Shailkupa was a killing site of the Pakistan Army and Razakars. Bengalis brought from various areas were killed here and their bodies thrown from the bridge into the river. The well-known Shailkupa physician Dr. Monoranjan Joardar was thrown alive from the bridge with a cement sack tied to his neck.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ (সংখ্যা অজানা)",
+        "displayEn": "Many people (number unknown)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Many; number not given",
+            "note": "Unsourced archive post 371103"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "ডা. মরোরঞ্জন জোয়ার্দ্দার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371103,
+          "archiveUrl": "https://songramernotebook.com/archives/371103",
+          "evidenceSnippetBn": "ঝিনাইদহ শৈলকূপা কুমার নদের সেতুটিও (ব্রিজ) পাকসেনা ও রাজাকারদের বধ্যভূমি ছিল। বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করে তাঁদের লাশ এ সেতুর উপর থেকে নদীতে নিক্ষেপ করত পাক সেনা ও রাজাকাররা। শৈলকূপার বিশিষ্ট চিকিৎসক ডা. মরোরঞ্জন জোয়ার্দ্দারকে জীবিত অবস্থায় গলায় সিমেন্টের বস্তা বেঁধে এ সেতু থেকে নদীতে নিক্ষেপ করা হয়েছিল।"
         }
       ]
     }

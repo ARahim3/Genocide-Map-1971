@@ -1,0 +1,690 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.006.002",
+    "district": "Joypurhat",
+    "districtBn": "জয়পুরহাট",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "joypurhat-pagla-dewan-killing-field": {
+      "summaryBn": "জয়পুরহাট সদরের চরবরকত ইউনিয়নের পাগলা দেওয়ান গ্রামে ১৯৭১ সালের মে মাসের শেষ দিকে পাকিস্তানি সেনারা মাজারের চারপাশে বাঙ্কার তৈরি করে প্রায় আট মাস ঘাঁটি গেড়ে থাকে। রাজাকারদের সহায়তায় দূরদূরান্তের গ্রাম থেকে তরুণদের ধরে এনে নির্যাতনের পর হত্যা করা হতো; ভারতগামী শত শত শরণার্থী, গরু-মহিষের গাড়ির যাত্রীসহ, এখানে গুলিতে প্রাণ হারান এবং বাঙ্কারে আটক নারীরা দিনের পর দিন নির্যাতনের শিকার হন। প্রত্যক্ষদর্শীদের বর্ণনায়, ১৮ জুন জুমার নামাজ শেষে ফেরা গ্রামবাসীদের ধরে এনে ৪০-৪৫ জনকে নির্যাতনের পর জবাই করে গর্তে ফেলা হয়, যাঁদের ৮ জন বৃষ্টির পর জ্ঞান ফিরে বেঁচে যান। মুক্তিযুদ্ধ কোষে এখানে ৪-৫ হাজার মানুষ হত্যার কথা উল্লেখ করে একে উত্তরাঞ্চলের বৃহত্তম বধ্যভূমি বলা হয়েছে; এখানকার দুটি গণকবর সংরক্ষিত।",
+      "summaryEn": "In late May 1971 Pakistani troops set up a base at Pagla Dewan village (Charbarkat union, Joypurhat Sadar), building bunkers around the shrine and staying for about eight months. With Razakar help, young men from distant villages were brought here, tortured and killed; hundreds of refugees heading for India, including whole convoys of bullock and buffalo carts, were shot, and women were held in the bunkers and abused for days. Eyewitnesses say that on 18 June villagers returning from Friday prayers were rounded up and 40–45 of them were tortured, slaughtered and thrown into a pit, of whom 8 revived after rain and survived. Muktijuddho Kosh puts the toll at 4,000–5,000 and calls it the largest killing field of the northern region; two mass graves here are preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মে মাসের শেষ – ডিসেম্বর ১৯৭১ (১৮ জুন গণহত্যাসহ)",
+        "displayEn": "Late May – December 1971 (incl. the 18 June massacre)"
+      },
+      "casualties": {
+        "min": 4000,
+        "max": 5000,
+        "displayBn": "৪,০০০–৫,০০০ জন (উৎসভেদে); ১৮ জুনের ঘটনায় ৪০-৪৫ জন নির্যাতিত, ৮ জন বেঁচে যান",
+        "displayEn": "4,000–5,000 (by source); on 18 June 40–45 tortured, 8 survived",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "4,000–5,000 killed",
+            "note": "Entry by Rafiqul Akbar"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "4,000 killed; 1,000 women raped",
+            "note": "Liberation War Museum compilation quoting 'another private account', citing Hasan p. 424, Muktijuddho Kosh Vol. 2 pp. 352–353, Biswas p. 102 and Daily Sangbad (16 Apr 1994)"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "18 June: 40–45 tortured and slaughtered; 8 survived",
+            "note": "Survivor/eyewitness accounts (Salim Mia, Abed Ali and others)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Peace Committee"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Two mass graves at Pagla Dewan are preserved, according to the eyewitness-based field report.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484990,
+          "archiveUrl": "https://songramernotebook.com/archives/484990",
+          "evidenceSnippetBn": "জয়পুরহাট জেলার সদর থানার অন্তর্গত চরবরকত ইউনিয়নের পাগলা দেওয়ান গ্রামে ১৯৭১ সালে পাকসেনারা বর্বর হত্যাযজ্ঞ চালিয়ে সর্বস্তরের বাঙালিকে নির্মমভাবে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484990,
+          "archiveUrl": "https://songramernotebook.com/archives/484990",
+          "evidenceSnippetBn": "এই পাগলা দেওয়ানের বধ্যভূমিতে ৪-৫ হাজার লোককে হত্যা করা হয়েছে। এটি উত্তরাঞ্চলের বৃহত্তম বধ্যভূমি।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370964,
+          "archiveUrl": "https://songramernotebook.com/archives/370964",
+          "evidenceSnippetBn": "গণকবর থেকে বেঁচে যাওয়া চিরলা গ্রামের সলিম মিয়া জানান, তাকেসহ ৫/৭ জনকে গর্ত খুঁড়তে নির্দেশ দেওয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370964,
+          "archiveUrl": "https://songramernotebook.com/archives/370964",
+          "evidenceSnippetBn": "এই পাগলা দেওয়ানেই গণকবরের পাশে প্রায় ১০০ গজের মধ্যে আরো একটি গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370964,
+          "archiveUrl": "https://songramernotebook.com/archives/370964",
+          "evidenceSnippetBn": "অন্য এক বেসরকারি তথ্য বিবরণীতে বলা হয়েছে, জয়পুরহাটের পাগলা দেওানে পাকবাহিনী ও তার দোসররা চার হাজার মানুষকে হয়তা, এক হাজার নারীর সম্ভ্রম হরণ এবং অসংখ্য বাড়িঘর ধ্বংস করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৫২-৩৫৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370964,
+          "archiveUrl": "https://songramernotebook.com/archives/370964",
+          "evidenceSnippetBn": "মাজারের পঁচিশ হাত দূরে একটি বধ্যভূমির সন্ধান পাওয়া যায়। এখানে অসংখ্য মানুষকে হত্যা করে পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370964,
+          "archiveUrl": "https://songramernotebook.com/archives/370964",
+          "evidenceSnippetBn": "মাজারের পশ্চিম দিকের বাঁধানো কূপটি মৃতদেহে ঠাসা ছিল।"
+        },
+        {
+          "sourceId": "daily-sangbad-1994-04-16",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370964,
+          "archiveUrl": "https://songramernotebook.com/archives/370964",
+          "evidenceSnippetBn": "আবার একসাথে ৭০/৮০ টি গরু ও মহিষের গাড়ি যাত্রী বোঝাই করে ভারতে যাওয়ার সময় পাকসেনাদের ধরে এনে সবাইকে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "joypurhat-korai-kadirpur": {
+      "summaryBn": "১৯৭১ সালের ১৯ এপ্রিল (সোমবার, ৫ বৈশাখ) সকাল ১১টার দিকে পাকিস্তানি সেনা ও অবাঙালি বিহারি রাজাকাররা জয়পুরহাট সদর থানার কড়ই ও সংলগ্ন কাদিরপুর গ্রাম ঘিরে ফেলে ঘরবাড়িতে আগুন দেয়। সব বয়সের পুরুষদের রাস্তার পাশের ডোমপুকুরের পশ্চিম পাড়ে জড়ো করে উপুড় করে ব্রাশফায়ারে হত্যা করা হয়; মুক্তিযুদ্ধ কোষ অনুযায়ী কড়ইয়ের পালপাড়া ও কাদিরপুর মিলিয়ে নিহত হন ৩৬১ জন। গ্রামপ্রধান হলধর পালকে ধারালো অস্ত্রে হত্যা করা হয়; লাশগুলো ২০-২৫টি করে পুকুরপাড়ের সেচগর্তে এবং আখের গুড় তৈরির চুল্লিতে মাটিচাপা দেওয়া হয়। বেঁচে যাওয়া দেবেন পালের পরিবারেরই ১৭ জন নিহত হন; পালপাড়া আজও জনশূন্য।",
+      "summaryEn": "Around 11 am on Monday, 19 April 1971, Pakistani soldiers and non-Bengali (Bihari) Razakars surrounded Korai and adjoining Kadirpur villages in Joypurhat Sadar thana and set the houses on fire. Men of all ages were herded to the west bank of Dom Pukur beside the road, forced face-down and shot with automatic fire; Muktijuddho Kosh records 361 killed from Korai's Palpara and Kadirpur together. Village headman Haladhar Pal was hacked to death; bodies were buried 20–25 at a time in irrigation pits by the pond and in a large sugarcane-jaggery furnace. Survivor Deben Pal lost 17 members of his household; Palpara remains deserted.",
+      "date": {
+        "iso": "1971-04-19",
+        "displayBn": "১৯ এপ্রিল ১৯৭১ (সোমবার, ৫ বৈশাখ ১৩৭৮), সকাল প্রায় ১১টা",
+        "displayEn": "19 April 1971 (Monday), around 11 am"
+      },
+      "casualties": {
+        "min": 361,
+        "max": 361,
+        "displayBn": "৩৬১ জন",
+        "displayEn": "361 killed",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "361 killed",
+            "note": "Entry by Aminul Haque Babul; survivor Deben Pal reports 17 killed in his household alone"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "হলধর পাল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আমিনুল হক বাবুল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484251,
+          "archiveUrl": "https://songramernotebook.com/archives/484251",
+          "evidenceSnippetBn": "গ্রামের মানূষদের বন্দুকের মুখে একত্র করে দুহাত মাটিতে রেখে উপুড় করে ব্রাশ ফায়ার চালিয়ে পাকিস্তানি হানাদাররা ৩৬১ জনকে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আমিনুল হক বাবুল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484251,
+          "archiveUrl": "https://songramernotebook.com/archives/484251",
+          "evidenceSnippetBn": "সেদিন ছিল সোমবার (পাঁচবিবি হাটের আগের দিন), ১৯ এপ্রিল ১৯৭১ (৫ বৈশাখ, ১৩৭৮)।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "আমিনুল হক বাবুল",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484251,
+          "archiveUrl": "https://songramernotebook.com/archives/484251",
+          "evidenceSnippetBn": "রাইফেলের মুখে হানাদাররা গ্রামের সকল বয়সের পুরুষ মানুষকে ঠেলে এনে একত্র করে রাস্তাসংলগ্ন ডোমপুকুরের পশ্চিম পাড়ে।"
+        }
+      ]
+    },
+    "joypurhat-degree-college-field": {
+      "summaryBn": "জয়পুরহাট সদরের সাগরপাড়ায় অবস্থিত জয়পুরহাট (ডিগ্রি) কলেজে ১৯৭১ সালের মে মাসের প্রথম সপ্তাহে পাকিস্তানি সেনারা ক্যাম্প স্থাপন করে, যা ছিল তাদের ঘাঁটি ও নির্যাতনকেন্দ্র। জয়পুরহাট ও আশপাশ থেকে ধরে আনা মুক্তিযোদ্ধা ও ছাত্র-যুবকদের কলেজ মাঠের পূর্ব পাশের একটি কাঁঠাল গাছে ঝুলিয়ে নির্যাতনের পর হত্যা করা হতো; পাশের বারোঘাটি পুকুরে শতাধিক মৃতদেহ দেখা যায় এবং আদর্শপাড়া জুম্মা ঘরের সামনের নিচু জমিতে আরও শতাধিক লাশ ফেলা হয়। মল্লিকপুর গ্রামের আইনজীবী আব্দুল জোব্বার ও লুৎফর রহমানকে বাড়ি থেকে ধরে এনে হত্যার পর কলেজ মাঠের পূর্ব পাশের গণকবরে মাটিচাপা দেওয়া হয়। মুক্তিযোদ্ধাদের ভাষ্যে কলেজ মাঠে প্রায় একশ জনকে পুঁতে রাখা হয়েছিল।",
+      "summaryEn": "In the first week of May 1971 the Pakistan Army set up a camp at Joypurhat (Degree) College in Sagarpara, Joypurhat Sadar, using it as a base and torture centre. Freedom fighters and pro-liberation students and youths seized from Joypurhat and nearby areas were hung from a jackfruit tree on the east side of the college field, tortured and killed; over a hundred bodies were seen in the adjacent Baroghati pond and more than a hundred were dumped in low land in front of the Adarshapara prayer house. Bogura lawyer Abdul Jobbar and Lutfar Rahman were dragged from their homes in Mallikpur and, after being killed, buried in the mass grave east of the field. Local freedom fighters say about a hundred people were buried in pits in the college field.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১ (প্রথম সপ্তাহে ক্যাম্প স্থাপন) থেকে মুক্তিযুদ্ধকালজুড়ে",
+        "displayEn": "From the first week of May 1971 (camp established) through the war"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য; বারোঘাটি পুকুরে শতাধিক ও আদর্শপাড়ায় শতাধিক লাশ; কলেজ মাঠে প্রায় ১০০ জনকে পুঁতে রাখা হয় (মুক্তিযোদ্ধাদের ভাষ্য)",
+        "displayEn": "Countless; 100+ bodies in Baroghati pond and 100+ at Adarshapara; about 100 buried in the college field (freedom fighters' account)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "Exact toll unknown; 100+ bodies seen in Baroghati pond; 100+ dumped at Adarshapara",
+            "note": "Entry by Rehana Parvin"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "About 100 killed and buried in the college field",
+            "note": "Account of freedom fighters Abdul Gafur and Nabin Marmu"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "আব্দুল জোব্বার",
+        "লুৎফর রহমান"
+      ],
+      "memorialStatus": "A memorial pillar has been built for the victims (Gyankosh Vol. 4); a field report notes that no trace of the burial pits remains in the college field.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499209,
+          "archiveUrl": "https://songramernotebook.com/archives/499209",
+          "evidenceSnippetBn": "জয়পুরহাট সদরের সাগরপাড়া নামক স্থানে জয়পুরহাট কলেজ অবস্থিত। মে মাসের প্রথম সপ্তাহে পাকিস্তানি সেনাবাহিনী এ কলেজে ক্যাম্প স্থাপন করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499209,
+          "archiveUrl": "https://songramernotebook.com/archives/499209",
+          "evidenceSnippetBn": "পাশের বারোঘাটি পুকুর এবং পুকুরের দক্ষিণ-পূর্ব কোণায় পানিতে ও পুকুরের পাড়ে শতাধিক মৃতদেহ দেখা গেছে।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499209,
+          "archiveUrl": "https://songramernotebook.com/archives/499209",
+          "evidenceSnippetBn": "এখানকার বন্দিদের হত্যা করে আদর্শপাড়া জুম্মা ঘরের সামনে নিচু জমিতে তাদের শতাধিক লাশ ফেলে দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499209,
+          "archiveUrl": "https://songramernotebook.com/archives/499209",
+          "evidenceSnippetBn": "নির্মম অত্যাচার চালিয়ে হত্যার পর কলেজ মাঠের পূর্ব পাশের গণকবরে তাদের লাশ মাটিচাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370965,
+          "archiveUrl": "https://songramernotebook.com/archives/370965",
+          "evidenceSnippetBn": "জেলা মুক্তিযোদ্ধা ইউনিটের সাংগঠনিক কমান্ডার আবদুল গফুর ও সদস্য নবীন মর্মূ জানান, হানাদার বাহিনী ও রাজাকাররা বিভিন্ন স্থান প্রায় একশ’ জন মুক্তিকামী মানুষকে ধরে এনে পাশবিক নির্যাতনের পর হত্যা করে এই কলেজ মাঠে গর্ত করে পুঁতে রাখে। তবে সেখানে এখন কোন চিহ্ন নেই।"
+        }
+      ]
+    },
+    "joypurhat-sugar-mill-dome": {
+      "summaryBn": "২৪ এপ্রিল ১৯৭১ জয়পুরহাটে প্রবেশের পরপরই পাকিস্তানি সেনারা জয়পুরহাট চিনিকলে স্থায়ী ক্যাম্প স্থাপন করে, যা জয়পুরহাটের অন্যতম প্রধান বন্দিশিবির ও নির্যাতনকেন্দ্রে পরিণত হয়। মেজর আফজাল ও শান্তি কমিটির চেয়ারম্যান আব্দুল আলীম নিয়মিত বন্দিদের জিজ্ঞাসাবাদ করে কাকে হত্যা করা হবে তা ঠিক করত; একটি তথাকথিত বিচারালয়ে মুক্তিযুদ্ধ-সংশ্লিষ্ট সন্দেহে আটক বাঙালিদের মৃত্যুদণ্ড দিয়ে তা কার্যকর করা হতো। কৃষক নেতা সোলাইমান আলী ফকিরসহ ২৭ বন্দির একটি দলের ৪ জন ছাড়া সবাইকে হত্যা করা হয়। ২৫ এপ্রিল থেকে ১৪ ডিসেম্বর জয়পুরহাট মুক্ত হওয়া পর্যন্ত এখানে হত্যাযজ্ঞ চলে; জ্ঞানকোষের অনুমানে নিহতের সংখ্যা কয়েক হাজার, আর মুক্তিযোদ্ধাদের ভাষ্যে ৩০-৪০ জনকে গুলি করে চিনিকলের পুকুরে ফেলে দেওয়া হয়।",
+      "summaryEn": "Soon after entering Joypurhat on 24 April 1971, the Pakistan Army set up a permanent camp at Joypurhat Sugar Mill, which became one of the area's main prison camps and torture centres. Major Afzal and Peace Committee chairman Abdul Alim regularly interrogated detainees and decided who would die; a so-called court sentenced Bengalis suspected of links to the liberation struggle to death and carried out the executions. Of one group of 27 prisoners, including peasant leader Solaiman Ali Fakir, all but four were killed. Killings continued from 25 April until Joypurhat's liberation on 14 December; the Gyankosh estimates several thousand victims, while local freedom fighters say 30–40 people were shot and dumped in the mill pond.",
+      "date": {
+        "iso": "1971-04-25",
+        "displayBn": "২৫ এপ্রিল – ১৪ ডিসেম্বর ১৯৭১",
+        "displayEn": "25 April – 14 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েক হাজার (জ্ঞানকোষের অনুমান); চিনিকল পুকুরে ৩০-৪০ জনের লাশ (মুক্তিযোদ্ধাদের ভাষ্য)",
+        "displayEn": "Several thousand (Gyankosh estimate); 30–40 bodies in the mill pond (freedom fighters' account)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "Several thousand (estimate; exact toll hard to determine)",
+            "note": "Entry by Rehana Parvin; 23 of a group of 27 prisoners killed"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "30–40 freedom fighters and civilians shot and dumped in the mill pond",
+            "note": "Account of commander Abdul Gafur and Nabin Marmu"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Afzal)",
+        "Peace Committee (chairman Abdul Alim)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499207,
+          "archiveUrl": "https://songramernotebook.com/archives/499207",
+          "evidenceSnippetBn": "২৪শে এপ্রিল পাকিস্তানি বাহিনী জয়পুরহাটে অনুপ্রবেশের পরপরই তারা জয়পুরহাট চিনিকলে স্থায়ী ক্যাম্প স্থাপন করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499207,
+          "archiveUrl": "https://songramernotebook.com/archives/499207",
+          "evidenceSnippetBn": "এখানে পাকিস্তানি মেজর আফজালের নেতৃত্বে পাকসেনারা একটি তথাকথিত বিচারালয় চালাত। মুক্তিযোদ্ধা ও মুক্তিযুদ্ধের সঙ্গে জড়িত সন্দেহে বাঙালিদের ধরে এনে এখানে জিজ্ঞাসাবাদ করে মৃত্যুদণ্ড দিত এবং তা কার্যকর করত।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499207,
+          "archiveUrl": "https://songramernotebook.com/archives/499207",
+          "evidenceSnippetBn": "এখানে বন্দি ২৭ জনের একটি দলে ছিলেন স্থানীয় কৃষক সমিতির নেতা সোলাইমান আলী ফকির (পাঁচবিবি উপজেলার মালঞ্চা গ্রাম)। তিনিসহ মোট ৪ জন বাদে বাকিদের হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499207,
+          "archiveUrl": "https://songramernotebook.com/archives/499207",
+          "evidenceSnippetBn": "জয়পুরহাট চিনিকল বধ্যভূমি (জয়পুরহাট সদর) ছিল পাকিস্তানি হানাদার বাহিনীর অন্যতম বধ্যভূমি। ২৫শে এপ্রিল থেকে জয়পুরহাট হানাদারমুক্ত হওয়া (১৪ই ডিসেম্বর) পর্যন্ত এ বধ্যভূমিতে গণহত্যা চলে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370991,
+          "archiveUrl": "https://songramernotebook.com/archives/370991",
+          "evidenceSnippetBn": "৩০/৪০ জন মুক্তিযোদ্ধা ও সাধারণ মানুষকে গুলি করে হত্যার পর জয়পুরহাট চিনিক্ল পুকুরে ফেলে দেওয়া হয়।"
+        }
+      ]
+    },
+    "joypurhat-akkelpur-killing-field": {
+      "summaryBn": "আক্কেলপুর সিনিয়র মাদ্রাসায় মেজর আফজালের অধীনে পাকিস্তানি বাহিনীর বড় ক্যাম্প ও নির্যাতনকেন্দ্র ছিল; বিভিন্ন এলাকা থেকে ধরে আনা মানুষকে নির্যাতনের পর হত্যা করে উপজেলা সদরের প্রায় ১ কিলোমিটার উত্তরে আমুট্ট মৌজার বেলাই মাঠ, পশ্চিম আমুট্ট ও আমুট্ট সিএন্ডবি পুকুর পাড়ের গণকবরে মাটিচাপা দেওয়া হতো। ১৯৭১ সালের জুনের মাঝামাঝি (উৎসভেদে ১৪ বা ১৫ জুন) ভারত থেকে প্রশিক্ষণ নিয়ে ফেরা মুক্তিযোদ্ধাদের একটি দলকে রাজাকার ও দালালরা আক্কেলপুর এলাকায় ধরে পাকিস্তানি ক্যাম্পে তুলে দেয়; নির্যাতনের পর তাঁদের হত্যা করে এখানে পুঁতে রাখা হয়, যাঁদের মধ্যে ছিলেন বগুড়ার তরুণ মুক্তিযোদ্ধা গোলাম মোহাম্মদ পাইকার খোকন। ভারতগামী নিরীহ মানুষ ও ৬ জন গাড়োয়ানকেও এখানে হত্যা করে কবর দেওয়া হয়। স্থানীয় সাংবাদিকদের ভাষ্যে, মুক্তিযোদ্ধা ফজলুর রহমানকে ধরে নিয়ে হত্যার পর আক্কেলপুরে হত্যাযজ্ঞ তীব্র হয় এবং রেল গেইট ও মহিলা কলেজ সংলগ্ন গণকবরেই ৪০-৪৫ জনকে কবর দেওয়া হয়।",
+      "summaryEn": "The Pakistan Army ran a large camp and torture centre at Akkelpur Senior Madrasa under Major Afzal; people seized from the surrounding area were tortured, killed and buried in mass graves in Amutt mouza about 1 km north of the upazila sadar — at Belai field, West Amutt and the Amutt C&B pond bank. In mid-June 1971 (14 or 15 June, depending on the source) a group of freedom fighters returning from training in India was caught near Akkelpur by Razakars and collaborators and handed over to the army camp; they were tortured, killed and buried here, among them young Bogura freedom fighter Golam Mohammad Paikar Khokon. Unarmed people fleeing to India and six cart drivers were also killed and buried at the site. Local journalists report that killings in Akkelpur intensified after freedom fighter Fazlur Rahman was captured and killed, and that 40–45 people were buried in the grave by the rail gate and Mohila College alone.",
+      "date": {
+        "iso": "1971-06",
+        "displayBn": "১৯৭১ (১৪/১৫ জুন মুক্তিযোদ্ধা দল আটক ও হত্যা)",
+        "displayEn": "1971 (freedom-fighter group captured and killed, 14/15 June)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অর্ধশতাধিক থেকে শতাধিক মুক্তিযোদ্ধা ও সাধারণ মানুষ (উৎসভেদে)",
+        "displayEn": "Fifty to over a hundred freedom fighters and civilians (by source)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "Over a hundred buried (opening line); over fifty freedom fighters and civilians (later in the same entry)",
+            "note": "Entry by Rehana Parvin; group of 15 freedom fighters, captured 14 June"
+          },
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "20 freedom fighters (13 + 7) captured and killed, besides other victims, refugees and 6 cart drivers",
+            "note": "Entry by Moniruzzaman Shahin & Rehana Parvin; group crossed the border on 15 June"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Over a hundred killed; 40–45 at the rail gate/Mohila College grave and 3 freedom fighters incl. Khokon at the C&B pond grave",
+            "note": "Local journalists citing eyewitnesses"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Afzal)",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "গোলাম মোহাম্মদ পাইকার খোকন",
+        "আবের জোয়ারদার",
+        "মকলেছ জোয়ারদার",
+        "নবীর উদ্দীন",
+        "নজের প্রামাণিক",
+        "নছির প্রামাণিক",
+        "আছের প্রামাণিক",
+        "ডা. বুলচান",
+        "তোফাজ্জল হোসেন তোফা",
+        "প্রদীপ",
+        "সাধু",
+        "সুনীল"
+      ],
+      "memorialStatus": "A memorial plaque listing martyrs' names stands at Belai field (Gyankosh Vol. 7); the West Amutt mass grave was enclosed in 2016 but carries no nameplate because most of those buried are unidentified (Gyankosh Vol. 1).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501655,
+          "archiveUrl": "https://songramernotebook.com/archives/501655",
+          "evidenceSnippetBn": "বেলাই মাঠ বধ্যভূমি ও গণকবর (আক্কেলপুর, জয়পুরহাট) উপজেলা সদর থেকে ১ কিলোমিটার উত্তরে আমুট্ট মৌজায় আক্কেলপুর মহিলা কলেজের দক্ষিণ-পশ্চিম দিকে অবস্থিত। এখানে শতাধিক মুক্তিযোদ্ধা ও সাধারণ মানুষের গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501655,
+          "archiveUrl": "https://songramernotebook.com/archives/501655",
+          "evidenceSnippetBn": "এখানে স্থাপিত স্মৃতিফলকে শহীদদের নামের একটি তালিকা রয়েছে। তালিকায় গোপীনাথপুর গ্রামের আবের জোয়ারদার ও মকলেছ জোয়ারদার, বানদীঘি গ্রামের নবীর উদ্দীন, মাটিহাঁস গ্রামের নজের প্রামাণিক, নছির প্রামাণিক, আছের প্রামাণিক, ডা. বুলচান, তোফাজ্জল হোসেন তোফা এবং আরো ৩ জন মুক্তিযোদ্ধা ও ৬ জন গাড়োয়ানের নাম আছে।"
+        },
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501655,
+          "archiveUrl": "https://songramernotebook.com/archives/501655",
+          "evidenceSnippetBn": "ভারত থেকে প্রশিক্ষণ নিয়ে মুক্তিযুদ্ধে অংশগ্রহণের জন্য ১৫ জন মুক্তিযোদ্ধা নিজ জেলা বগুড়ায় ফিরছিলেন। কিন্তু পথ ভুল হওয়ায় ১৪ই জুন সকালে বেলাই নামে এক মাঠে ঐ দলের তরুণ মুক্তিযোদ্ধা গোলাম মোহাম্মদ পাইকার খোকন (পিতা মোজাম পাইকার, বগুড়া) রাজাকার ও দালালদের হাতে ধরা পড়েন।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন ও রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497218,
+          "archiveUrl": "https://songramernotebook.com/archives/497218",
+          "evidenceSnippetBn": "আক্কেলপুর উপজেলার সিনিয়র মাদ্রাসায় ছিল পাকিস্তানি বাহিনীর বড় ক্যাম্প। এ ক্যাম্পের দায়িত্বে ছিল অত্যন্ত নিষ্ঠুর প্রকৃতির মেজর আফজাল।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন ও রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497218,
+          "archiveUrl": "https://songramernotebook.com/archives/497218",
+          "evidenceSnippetBn": "হানাদারদের এ ঘাঁটি থেকে কয়েকশ গজ উত্তর-পশ্চিমে জয়পুরহাট-বদলগাছি সড়কের পাশে পশ্চিম আমুট্ট গ্রামে গণকবর রয়েছে। এখানে তরুণ মুক্তিযােদ্ধা গােলাম মােহাম্মদ পাইকার ওরফে খােকন (পিতা মােজাম পাইকার, বগুড়া)-কে হত্যা করে একটি গর্তে মাটিচাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "মনিরুজ্জামান শাহীন ও রেহানা পারভীন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497218,
+          "archiveUrl": "https://songramernotebook.com/archives/497218",
+          "evidenceSnippetBn": "গণকবরটি ২০১৬ সালে বাঁধানাে হয়। গণকবরের প্রায় সকলেই অজ্ঞাতপরিচয়ধারী হওয়ায় কোনাে নামফলক বসানাে সম্ভব হয়নি।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370993,
+          "archiveUrl": "https://songramernotebook.com/archives/370993",
+          "evidenceSnippetBn": "এ ঘটনার পর আক্কেলপুরে হানাদার বাহিনী শুরু করে নারকীয় তাণ্ডব। মুক্তিযোদ্ধাসহ শতাধিক সাধারণ মানুষকে খুন করে। যাদের ঠাই হয় আক্কেলপুরে মহিলা কলেজ সংলগ্ন আমুট্ট মাঠ, আমুট্ট সিন্ডবি পুকুর পাড় গণকবরে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370993,
+          "archiveUrl": "https://songramernotebook.com/archives/370993",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শীদের বরাত দিয়ে স্থানীয় সঙ্গাব্দিক রবিউল ইসলাম রুবেল ও হারুন অর রশিদ জানান, আমুট্ট রেল গেইট ও মহিলা কলেজ সংলগ্ন গণকবরে মুক্তিযোদ্ধাসহ মুক্তিকামী ৪০/৪৫ জন, আমুট্ট সিএন্ডবি গণকবরে মুক্তিযোদ্ধা শহীদ খোকনসহ (বগুড়ার সন্তান, যার নামানুসারে বগুড়ার খোকন পার্ক নামকরণ করা হয়) ৩ জন মুক্তিযোদ্ধাকে কবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "joypurhat-panchbibi-killing-field": {
+      "summaryBn": "ভারত সীমান্ত সংলগ্ন পাঁচবিবি উপজেলায় মুক্তিযুদ্ধকালে ব্যাপক সংঘর্ষ হয়; কয়া, কড়িয়া, হাটখোলাসহ বিভিন্ন গোপন পথে মুক্তিযোদ্ধারা প্রবেশ করায় পাকিস্তানি বাহিনী সীমান্তে কড়া নজর রাখত। তারা এলাকাবাসীকে ধরে এনে নির্যাতন করে হত্যা করত এবং দেশের নানা প্রান্ত থেকে আসা বহু ভারতগামী শরণার্থীকে হত্যা করে বিভিন্ন স্থানে পুঁতে রাখত; স্থানীয়দের মতে পাঁচবিবিতে ৩টি গণকবর রয়েছে। মুক্তিযোদ্ধাদের ভাষ্যে, শতাধিক মুক্তিকামী মানুষকে ধরে এনে গুলি করে হত্যার পর তাঁদের লাশ পাঁচবিবি গো-হাটির পুকুরে ফেলে দেওয়া হয়।",
+      "summaryEn": "Panchbibi, on the India border, saw heavy fighting in 1971; because freedom fighters infiltrated through routes such as Koya, Koria and Hatkhola, the Pakistan Army kept the border under close watch. Troops seized local people, tortured and killed them, and killed many India-bound refugees from across the country, burying them at various spots; locals say Panchbibi has three mass graves. According to freedom fighters, over a hundred pro-liberation people were brought to the Panchbibi cattle-market (Go-hati) pond, shot, and their bodies thrown into the pond.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শতাধিক (গো-হাটি পুকুর); আরও বহু ভারতগামী শরণার্থী",
+        "displayEn": "Over a hundred (Go-hati pond); many more India-bound refugees",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Over a hundred shot and thrown into the Go-hati pond",
+            "note": "Freedom fighters' account"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370997,
+          "archiveUrl": "https://songramernotebook.com/archives/370997",
+          "evidenceSnippetBn": "শতাধিক মুক্তিকামী মানুষকে ধরে এনে গুলি করে হত্যা করে তাঁদের লাশ এ পুকুরে ফেলে দেওয়া হয়েছে বলে মুক্তিযোদ্ধারা জানান।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370994,
+          "archiveUrl": "https://songramernotebook.com/archives/370994",
+          "evidenceSnippetBn": "এলাকাবাসীদের ধরে এনে পাশবিক নির্যাতন করে হত্যা করত তারা। এছাড়া দেশের বিভিন্ন এলাকার অনেক ভারতেগামী শরানার্থীকে হত্যা করে বিভিন্ন স্থানে পুঁতে রাখা হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370994,
+          "archiveUrl": "https://songramernotebook.com/archives/370994",
+          "evidenceSnippetBn": "জয়পুরহাটে চিনিকল মুক্তিযোদ্ধা ইউনিটের সাবেক শিল্প কমান্ডার মুক্তিযোদ্ধা আবদুল বাতেন, ধলাহার ইউনিয়ন আওয়ামী লীগ সভাপতি আবদুল খালেক, স্থানীয় সাংবাদিক সুমন চৌধুরীসহ কয়েকজন এলাকাবাসী জানান, পাঁচবিবিতে ৩টি গণকবর আছে।"
+        }
+      ]
+    },
+    "joypurhat-pahnanda-mission-mass-grave": {
+      "summaryBn": "জয়পুরহাট সদর উপজেলার পাহনন্দা মিশনের পূর্ব পাশে সেতুর কাছে একটি গণকবর রয়েছে। জেলা মুক্তিযোদ্ধা ইউনিটের সাংগঠনিক কমান্ডার আবদুল গফুর ও মুক্তিযোদ্ধা নবীন মর্মূর ভাষ্যে, দেশের বিভিন্ন স্থান থেকে ধরে আনা ১০-১২ জন অজ্ঞাতপরিচয় মুক্তিকামী মানুষকে হত্যা করে এখানে পুঁতে রাখা হয়।",
+      "summaryEn": "A mass grave lies beside the bridge on the east side of Pahnanda Mission in Joypurhat Sadar upazila. According to district freedom fighters' unit organising commander Abdul Gafur and freedom fighter Nabin Marmu, 10–12 unidentified pro-liberation people seized from different parts of the country were killed and buried here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১০-১২ জন অজ্ঞাতপরিচয় (মুক্তিযোদ্ধাদের ভাষ্য)",
+        "displayEn": "10–12 unidentified (freedom fighters' account)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "10–12 unidentified people",
+            "note": "Account of Abdul Gafur and Nabin Marmu"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370992,
+          "archiveUrl": "https://songramernotebook.com/archives/370992",
+          "evidenceSnippetBn": "সদর উপজেলার পাহনন্দা মিশনের পূর্ব পাশে সেতু সংলগ্ন আরও একটি গণকবর আছে, যেখানে ১০/১২ জন অজ্ঞাত পরিচয় মুক্তিকামী মানুষদের দেশের বিভিন্ন স্থান থেকে ধরে এনে হত্যা করে তাঁদের লাশ পুঁতে রাখা হয়েছে বলে জানান মুক্তিযোদ্ধা ও জেলা মুক্তিযোদ্ধা ইউনিটের সাংগঠনিক কমান্ডার আবদুল গফুর ও মুক্তিযোদ্ধা নবীন মর্মূ।"
+        }
+      ]
+    },
+    "joypurhat-khanjanpur-girls-school-mass-grave": {
+      "summaryBn": "জয়পুরহাটের খঞ্জনপুর বালিকা উচ্চবিদ্যালয়ের মাঠে খাবার পানির একটি কুয়ো ছিল। মুক্তিযোদ্ধা আবদুল গফুর ও নবীন মর্মূর ভাষ্যে, ১৫-২০ জনকে হত্যার পর এই কুয়োতে ফেলে দেওয়া হয়; নিহতদের পরিচয় জানা না গেলেও মুক্তিযোদ্ধা আনিছুর রহমান ও হাদি ঘটনাটি নিশ্চিত করেছেন।",
+      "summaryEn": "There was a drinking-water well in the field of Khanjanpur Girls' High School in Joypurhat. According to freedom fighters Abdul Gafur and Nabin Marmu, 15–20 people were killed and thrown into this well; the victims remain unidentified, but freedom fighters Anisur Rahman and Hadi have confirmed the incident.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১৫-২০ জন অজ্ঞাতপরিচয় (মুক্তিযোদ্ধাদের ভাষ্য)",
+        "displayEn": "15–20 unidentified (freedom fighters' account)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "15–20 killed and thrown into the well",
+            "note": "Account of Abdul Gafur and Nabin Marmu, confirmed by Anisur Rahman and Hadi"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371000,
+          "archiveUrl": "https://songramernotebook.com/archives/371000",
+          "evidenceSnippetBn": "এখানে ১৫/২০ জনকে হত্যার পর ফেলে দেওয়া হয় বলে জানান মুক্তিযোদ্ধা আবদুল গফুর ও নবীন মর্মূ। ওই শহীদদের পরিচয় পাওয়া না গেলেও ঘটনা সঠিক বলে নিশ্চিত করেন মুক্তিযোদ্ধা আনিছুর রহমান ও হাদি।"
+        }
+      ]
+    },
+    "joypurhat-chhoto-manik-mass-grave": {
+      "summaryBn": "বর্তমান পাঁচবিবি পৌর শহরে পাকা রাস্তার পাশে ছোট মানিকে একটি গণকবর রয়েছে। ১৯৭১ সালের এপ্রিল থেকে ১৪ ডিসেম্বরের মধ্যে এখানে ও পার্শ্ববর্তী হিলি স্থলবন্দর এলাকায় কয়েকটি খণ্ডযুদ্ধ হয়। এ সময় মালঞ্চা গ্রামের ময়েজ ফকির, নওদা গ্রামের জয়পুরহাট ডিগ্রি কলেজের ছাত্রনেতা লোকমান হোসেনসহ বিভিন্ন অঞ্চল থেকে ধরে আনা প্রায় ১৫ জনকে হত্যা করে এখানে দাফন করা হয়।",
+      "summaryEn": "A mass grave lies at Chhoto Manik beside the paved road in present-day Panchbibi municipal town. Between April and 14 December 1971 several skirmishes took place here and around the nearby Hili land port. During this period about 15 people seized from different areas — among them Moyez Fakir of Malancha village and Joypurhat Degree College student leader Lokman Hossain of Nauda village — were killed and buried here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ১৪ ডিসেম্বর ১৯৭১",
+        "displayEn": "April – 14 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ১৫ জন",
+        "displayEn": "About 15",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "About 15 killed and buried",
+            "note": null
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "ময়েজ ফকির",
+        "লোকমান হোসেন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370995,
+          "archiveUrl": "https://songramernotebook.com/archives/370995",
+          "evidenceSnippetBn": "এখানে পার্শবর্তী মালঞ্চা গ্রামের ময়েজ ফকির, নওদা গ্রামের বাসিন্দা ও জয়পুরহাট ডিগ্রী কলেজের ছাত্রনেতা লোকমান হোসেনসহ দেশের বিভিন্ন অঞ্চল থেকে ধরে আনা প্রায় ১৫ জনকে হত্যা করে তাঁদের লাশ এই গণকবরে দাফন করা হয়।"
+        }
+      ]
+    },
+    "joypurhat-shalpara-bazar-mass-grave": {
+      "summaryBn": "শালপাড়া বাজারে ছোট যমুনা নদীর সেতুর পাশে একটি গণকবর রয়েছে, যেখানে মুক্তিযোদ্ধা আবদুল বাতেনের ভাষ্যে ৪০-৫০ জন সাধারণ মানুষকে হত্যা করে রাখা হয়। নির্বাচনে নৌকায় ভোট দেওয়ার 'অপরাধে' স্থানীয় রাজাকার ছইমুদ্দিন তাঁর জেঠা আলীমুদ্দিনকে পাকিস্তানি বাহিনীর হাতে ধরিয়ে দেয়; তাঁকে এখানে নৃশংস নির্যাতনের পর হত্যা করা হয়। এ ঘটনা দেখেই আবদুল বাতেন মুক্তিযুদ্ধে যোগ দেন।",
+      "summaryEn": "A mass grave lies beside the Chhoto Jamuna river bridge at Shalpara Bazar, where, according to freedom fighter Abdul Baten, 40–50 civilians were killed and buried. Local Razakar Chhoimuddin handed Baten's uncle Alimuddin to the Pakistan Army for having voted for the boat symbol in the election; Alimuddin was brutally tortured and killed here. Witnessing this led Abdul Baten to join the liberation war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৪০-৫০ জন সাধারণ মানুষ (মুক্তিযোদ্ধা আবদুল বাতেনের ভাষ্য)",
+        "displayEn": "40–50 civilians (freedom fighter Abdul Baten's account)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "40–50 civilians",
+            "note": "Account of freedom fighter Abdul Baten"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (local Razakar Chhoimuddin)"
+      ],
+      "namedMartyrs": [
+        "আলীমুদ্দিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370996,
+          "archiveUrl": "https://songramernotebook.com/archives/370996",
+          "evidenceSnippetBn": "শালপাড়া বাজারের ছোট যমুনা নদীর সেতুর পাশে ৪০/৫০ জন সাধারণ মানুষকে হত্যা করে এই গণকবরে তাঁদের লাশ রাখা হয় বলে জানান মুক্তিযোদ্ধা আবদুল বাতেন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370996,
+          "archiveUrl": "https://songramernotebook.com/archives/370996",
+          "evidenceSnippetBn": "এই অপরাধে স্থানীয় রাজাকার ছইমুদ্দিন তার জেঠাকে পাক বাহিনীর হাতে ধরিয়ে দেয়।"
+        }
+      ]
+    }
+  }
+}

@@ -626,6 +626,81 @@
       "titleBn": "দৈনিক বাংলা (১৬ ফেব্রুয়ারি ১৯৭২)",
       "year": 1972,
       "type": "newspaper"
+    },
+    "daily-sangbad-1972-11-27": {
+      "title": "Daily Sangbad (27 November 1972)",
+      "titleBn": "দৈনিক সংবাদ (২৭ নভেম্বর ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "banglar-bani-1972-bangladesher-gonohatya": {
+      "title": "Bangladesher Gonohatya (Banglar Bani special issue, 1972)",
+      "titleBn": "বাংলাদেশের গণহত্যা, বাংলার বাণী’র বিশেষ সংখ্যা (১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1994-04-16": {
+      "title": "Daily Sangbad (16 April 1994)",
+      "titleBn": "দৈনিক সংবাদ (১৬ এপ্রিল ১৯৯৪)",
+      "year": 1994,
+      "type": "newspaper"
+    },
+    "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi": {
+      "title": "Ekattorer Khulnar Gonokobor O Badhyabhumi",
+      "titleBn": "একাত্তরের খুলনার গণকবর ও বধ্যভূমি",
+      "author": "Prof. Golam Mostafa Sindaini",
+      "authorBn": "অধ্যাপক গোলাম মোস্তফা সিন্দাইনি",
+      "type": "book"
+    },
+    "biswas-muktijuddhe-khulna-o-chuadanga": {
+      "title": "Muktijuddhe Khulna O Chuadanga",
+      "titleBn": "মুক্তিযুদ্ধে খুলনা ও চুয়াডাঙ্গা",
+      "editor": "Sukumar Biswas",
+      "editorBn": "সুকুমার বিশ্বাস",
+      "type": "book"
+    },
+    "mia-mahanagari-khulna": {
+      "title": "Mahanagari Khulna Itihaser Aloke",
+      "titleBn": "মহানগরী খুলনা ইতিহাসের আলোকে",
+      "author": "Dr. Sheikh Gaus Mia",
+      "authorBn": "ড. শেখ গাউস মিয়া",
+      "type": "book"
+    },
+    "daily-bangla-1972-01-10": {
+      "title": "Dainik Bangla (10 January 1972)",
+      "titleBn": "দৈনিক বাংলা (১০ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-01-29": {
+      "title": "Dainik Bangla (29 January 1972)",
+      "titleBn": "দৈনিক বাংলা (২৯ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-02-15": {
+      "title": "Dainik Bangla (15 February 1972)",
+      "titleBn": "দৈনিক বাংলা (১৫ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-02-17": {
+      "title": "Dainik Bangla (17 February 1972)",
+      "titleBn": "দৈনিক বাংলা (১৭ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-purbodesh-1972-01-29": {
+      "title": "Daily Purbodesh (29 January 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (২৯ জানুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1972-02-15": {
+      "title": "Daily Sangbad (15 February 1972)",
+      "titleBn": "দৈনিক সংবাদ (১৫ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
     }
   }
 }

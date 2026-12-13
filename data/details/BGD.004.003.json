@@ -111,9 +111,9 @@
       "summaryBn": "যশোর শহর থেকে প্রায় ১০ কিলোমিটার পূর্বে রূপদিয়া বাজারের কাছে ভৈরব নদের তীরের পুরোনো নীলকুঠি মুক্তিযুদ্ধের সময় বধ্যভূমিতে পরিণত হয়। রাজাকাররা নীলকুঠি ও আওয়ামী লীগ নেতা ডা. রোস্তম আলীর বাড়ি দখল করে ক্যাম্প বসায়; বিভিন্ন এলাকা থেকে মুক্তিযোদ্ধা, সাধারণ মানুষ ও শরণার্থীদের ধরে এনে নির্যাতনের পর নদীতীরে গুলি বা জবাই করে হত্যা করা হতো এবং লাশ নীলকুঠির চৌবাচ্চায় বা নদীতে ফেলা হতো। নিহতের সঠিক সংখ্যা জানা যায়নি; বধ্যভূমির জায়গায় এখন ঘরবাড়ি উঠেছে এবং স্থানীয় মুক্তিযোদ্ধারা এখানে স্মৃতিসৌধ নির্মাণের দাবি জানিয়েছেন।",
       "summaryEn": "The ruined indigo factory (Nilkuthi) near Rupdia Bazar on the Bhairab River, about 10 km east of Jashore town, became a killing field in 1971. Razakars set up a camp in the Nilkuthi and in the seized house of Awami League leader Dr. Rostam Ali; freedom fighters, civilians and fleeing refugees brought from various places were tortured and then shot or slaughtered on the riverbank, their bodies dumped in the factory's vats or the river. The number of victims is unknown; buildings now stand on much of the site and local freedom fighters have called for a memorial.",
       "date": {
-        "iso": "1971",
-        "displayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাস)",
-        "displayEn": "1971 (throughout the nine months of war)"
+        "iso": "1971-03-28",
+        "displayBn": "২৮ মার্চ ১৯৭১ (জীবিত সাক্ষীর বিবরণ) ও পরবর্তী সময়",
+        "displayEn": "28 March 1971 (survivor's account) and after"
       },
       "casualties": {
         "min": null,
@@ -135,6 +135,11 @@
             "sourceId": "songramernotebook",
             "estimate": "Numerous youths and freedom fighters",
             "note": "Uncredited Songramer Notebook post"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless; survivor says at least 50 detained before one night's shooting",
+            "note": "Molla Amir Hossain entry"
           }
         ]
       },
@@ -143,7 +148,8 @@
         "Local non-Bengali (Bihari) collaborators",
         "Al-Badr",
         "Al-Shams",
-        "Pakistan Army"
+        "Pakistan Army",
+        "Razakars"
       ],
       "namedMartyrs": [
         "মাফুজুল হক",
@@ -156,7 +162,8 @@
         "আবদুল জলিল (গমতিতলা)",
         "মোস্তফা মৌলভী (চাউলদিয়া)",
         "হোসেন আলী খান (কচুয়া)",
-        "নুরুল ইসলাম (হাটবিলা)"
+        "নুরুল ইসলাম (হাটবিলা)",
+        "মাহফুজ-উল-হক"
       ],
       "memorialStatus": "No memorial; the site has been built over and only ruined walls of the Nilkuthi remain. Local freedom fighters have demanded a memorial.",
       "citations": [
@@ -186,6 +193,15 @@
           "archivePostId": 372043,
           "archiveUrl": "https://songramernotebook.com/archives/372043",
           "evidenceSnippetBn": "চাউলদিয়া গ্রামের মোস্তফা মৌলভী কচুয়ার হোসেন আলী খান, হাটবিলা গ্রামের নুরুল ইসলামসহ নাম না জানা অনেক মুক্তিযোদ্ধাকে এখানে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485519,
+          "archiveUrl": "https://songramernotebook.com/archives/485519",
+          "evidenceSnippetBn": "যশোর-খুলনা মহাসড়কের পাশে রূপদিয়া বাজারসংলগ্ন ভৈরব নদের পাড়ে নীলকুঠি নামক স্থানে অসংখ্য দেশপ্রেমিক মানুষকে হত্যা করা হয়। বিশিষ্ট মুক্তিযোদ্ধা মাহফুজ-উল-হক ও গোলাম মোস্তফাসহ অনেক খ্যাতিমান ব্যক্তিকে এখানে হত্যা করা হয়।"
         }
       ]
     },

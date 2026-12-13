@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.002.008",
+    "district": "Khagrachhari",
+    "districtBn": "খাগড়াছড়ি",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "khagrachhari-telang-tanga-killing-field": {
+      "summaryBn": "খাগড়াছড়ির মহালছড়ি উপজেলার তেলাং তাঙ্গা এলাকায় ১৩ মে ১৯৭১ পাকিস্তানি সেনারা চিত্ত রঞ্জন চাকমা (কার্বারী), গৌরাঙ্গ দেওয়ান ও সব্যসাচি চাকমাকে বাড়ি থেকে ধরে এনে গুলি করে হত্যা করে এবং পাহাড়ি এলাকায় তাঁদের গণকবর দেয়। শহীদ চিত্তরঞ্জনের ছেলে, খাগড়াছড়ি সরকারি কলেজের সাবেক অধ্যক্ষ ড. সুধিন চাকমা জানান, গণকবরটি রাষ্ট্রীয় স্বীকৃতি পায়নি এবং প্রশাসন একে বধ্যভূমি হিসেবে সংরক্ষণের উদ্যোগ নেয়নি।",
+      "summaryEn": "At Telang Tanga in Mahalchhari upazila, Khagrachhari, Pakistani soldiers seized Chitta Ranjan Chakma (karbari), Gouranga Dewan and Sabyasachi Chakma from their homes on 13 May 1971, shot them dead and buried them in a mass grave in the hills. Dr. Sudhin Chakma, Chitta Ranjan's son and a former principal of Khagrachhari Government College, says the grave has received no state recognition and the administration has taken no step to preserve it as a killing-field site.",
+      "date": {
+        "iso": "1971-05-13",
+        "displayBn": "১৩ মে ১৯৭১",
+        "displayEn": "13 May 1971"
+      },
+      "casualties": {
+        "min": 3,
+        "max": 3,
+        "displayBn": "৩ জন",
+        "displayEn": "3",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3 named victims",
+            "note": "Unsourced archive post; date per victim's son Dr. Sudhin Chakma"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "চিত্ত রঞ্জন চাকমা (কার্বারী)",
+        "গৌরাঙ্গ দেওয়ান",
+        "সব্যসাচি চাকমা"
+      ],
+      "memorialStatus": "No state recognition or memorial; the administration has not taken steps to mark the mass grave (per Dr. Sudhin Chakma).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370448,
+          "archiveUrl": "https://songramernotebook.com/archives/370448",
+          "evidenceSnippetBn": "খাগড়াছড়ির মহালছড়ি উপজেলার তেলাং তাঙ্গা এলাকায় মুক্তিযুদ্ধের সময় পাকিস্তানি সেনারা বাড়ি থেকে ধরে এনে চিত্ত রঞ্জন চাকমা (কার্বারী), গৌরাঙ্গ দেওয়ান, সব্যসাচি চাকমা এই তিঞ্জঙ্কে গুলি করে হত্যা করে। পরে তাঁদের পাহাড়ি এলাকায় গণকবর দেয় পাক সেনারা।"
+        }
+      ]
+    }
+  }
+}

@@ -472,6 +472,41 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Magura town (Dinanta Club not in OSM; automated match was the tennis club)"
+    },
+    "khulna-peoples-jute-mill-killing-field": {
+      "lat": 22.860421,
+      "lng": 89.54441,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Khalishpur industrial area (People's Jute Mill not in OSM; automated match was Sonali Jute Mills)"
+    },
+    "khulna-khalishpur-sromik-moydan-pond": {
+      "lat": 22.860421,
+      "lng": 89.54441,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Khalishpur (Sromik Moydan pond not in OSM; automated match was Khalishpur Jute Mills)"
+    },
+    "khulna-daulatpur-bazar-ghat-killing-field": {
+      "lat": 22.87127,
+      "lng": 89.52571,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Daulatpur Bazar on the Bhairab, Khulna (kheya ghat beside the Panchashi Bhaban)"
+    },
+    "khulna-helipad-killing-field": {
+      "lat": 22.81357,
+      "lng": 89.57027,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Beside Khulna Circuit House (the 1971 helipad; automated match was a modern hospital helipad)"
+    },
+    "khulna-nikeripara-mosque-mass-grave": {
+      "lat": 22.91887,
+      "lng": 89.51902,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Barakpur village, Dighalia (the Razakar camp village; Nikeripara mosque not in OSM)"
     }
   }
 }

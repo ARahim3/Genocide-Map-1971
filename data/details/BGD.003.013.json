@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.013",
+    "district": "Tangail",
+    "districtBn": "টাঙ্গাইল",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "tangail-water-tank-killing-field": {
+      "summaryBn": "একাত্তরে টাঙ্গাইলে পাকিস্তানি বাহিনী ব্যাপক ধ্বংসযজ্ঞ ও হত্যাকাণ্ড চালায়। স্বাধীনতার পর টাঙ্গাইল শহরের পানির ট্যাংকের কাছে ডি-কোয়ার্টারের পেছনে এবং চতুর্থ শ্রেণির কর্মচারীদের কোয়ার্টারের সামনে অনেকগুলো গর্তের সন্ধান মেলে, যেগুলোতে অসংখ্য মানুষের কঙ্কাল পাওয়া যায়।",
+      "summaryEn": "Pakistani forces carried out widespread destruction and killing in Tangail in 1971. After liberation, numerous pits were found near the water tank in Tangail town, behind the D-quarters and in front of the quarters of fourth-class employees, containing countless human skeletons.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর গণকবর আবিষ্কৃত)",
+        "displayEn": "1971 (mass graves found after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য নরকঙ্কাল উদ্ধার",
+        "displayEn": "Countless skeletons recovered",
+        "perSource": [
+          {
+            "sourceId": "daily-bangla-1972-02-07",
+            "estimate": "Many pits with countless skeletons",
+            "note": "Liberation War Museum compilation also citing Hasan p. 368 and Biswas p. 107"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-bangla-1972-02-07",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371105,
+          "archiveUrl": "https://songramernotebook.com/archives/371105",
+          "evidenceSnippetBn": "স্বাধীনতার পর টাঙ্গাইল শহরের পানির ট্যাংকের কাছে ডি-কোয়ার্টারের পিছনে ও চতুর্থ শ্রেণীর কর্মচারিদের কোয়ার্টারের সম্মুখে আবিষ্কৃত হয়েছে অনেকগুলো গর্ত। এসব গর্তে পাওয়া গেছে অসংখ্য নরকঙ্কাল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৬৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371105,
+          "archiveUrl": "https://songramernotebook.com/archives/371105",
+          "evidenceSnippetBn": "স্বাধীনতার পর টাঙ্গাইল শহরের পানির ট্যাংকের কাছে ডি-কোয়ার্টারের পিছনে ও চতুর্থ শ্রেণীর কর্মচারিদের কোয়ার্টারের সম্মুখে আবিষ্কৃত হয়েছে অনেকগুলো গর্ত। এসব গর্তে পাওয়া গেছে অসংখ্য নরকঙ্কাল।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371105,
+          "archiveUrl": "https://songramernotebook.com/archives/371105",
+          "evidenceSnippetBn": "স্বাধীনতার পর টাঙ্গাইল শহরের পানির ট্যাংকের কাছে ডি-কোয়ার্টারের পিছনে ও চতুর্থ শ্রেণীর কর্মচারিদের কোয়ার্টারের সম্মুখে আবিষ্কৃত হয়েছে অনেকগুলো গর্ত। এসব গর্তে পাওয়া গেছে অসংখ্য নরকঙ্কাল।"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1960 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.005",
+    "district": "Khulna",
+    "districtBn": "খুলনা",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "khulna-gallamari-killing-field": {
+      "summaryBn": "খুলনা শহরের পশ্চিমে তৎকালীন নির্জন গল্লামারী এলাকায় খুলনা বেতারকেন্দ্র (বর্তমান খুলনা বিশ্ববিদ্যালয়ের পুরনো প্রশাসনিক ভবন) দখল করে পাকিস্তানি সেনারা সেটিকে নির্যাতনকেন্দ্রে পরিণত করে; পাশের বিল ও নদীতীর হয়ে ওঠে খুলনার সবচেয়ে বড় বধ্যভূমি। শহর ও আশপাশ থেকে ধরে আনা মানুষকে জেলখানা, হেলিপ্যাড ও ইউএফটি ক্লাবে আটকে রাখার পর রাতে, পরে দিনেও, ট্রাকে করে এনে গুলি করে বা জবাই করে হত্যা করে নদীতে ফেলা হতো; জবাইয়ের কাজে অবাঙালি বিহারিরাও যুক্ত ছিল। স্বাধীনতার পর এখানকার খাল-বিল থেকে বিপুল সংখ্যক মাথার খুলি ও হাড়গোড় উদ্ধার করা হয়।",
+      "summaryEn": "Pakistani troops seized the Khulna Radio Station at then-deserted Gallamari, west of the city (today the old administrative building of Khulna University), and used it as a torture centre; the adjoining beel and riverbank became Khulna's largest killing field. People rounded up in and around the city were held at the jail, the helipad and the UFT club, then trucked here at night (later also by day) and shot or slaughtered and thrown into the river, with non-Bengali Biharis taking part in the killings. After liberation, large numbers of skulls and bones were recovered from the canals and fields.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মার্চ – ডিসেম্বর ১৯৭১",
+        "displayEn": "March – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "হাজার হাজার মানুষ (সঠিক সংখ্যা অজানা)",
+        "displayEn": "Thousands of people (exact number unknown)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Hundreds of bodies, skeletons and skulls found after the war; 17 victims identified",
+            "note": "Shankar Kumar Mallik entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Thousands killed; at least 100+ killed per night at the peak; two truckloads of skulls recovered from the Gallamari canal",
+            "note": "Dilruba Begum entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Countless Bengalis killed",
+            "note": "Uncredited post referring to a 1972 Dainik Bangla report"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "মাহাতাব বিশ্বাস (গড়খালি, দাকোপ)",
+        "শান্তিলতা সাহা (দামোদর সাহাপাড়া, ফুলতলা)",
+        "বেজে মল্লিক (টোলনা, ডুমুরিয়া)",
+        "আবুবকর ফকির (টোলনা, ডুমুরিয়া)",
+        "ইদ্রিস মোল্লা (টোলনা, ডুমুরিয়া)",
+        "সোফাল মণ্ডল (টোলনা, ডুমুরিয়া)",
+        "রমজান বিশ্বাস (টোলনা, ডুমুরিয়া)",
+        "হামান বিশ্বাস (টোলনা, ডুমুরিয়া)",
+        "মতলেব সরদার (পিপরাইল, ফুলতলা)",
+        "হালিম শেখ (পিপরাইল, ফুলতলা)",
+        "হোছেন কারিকর (জামিরা, ফুলতলা)",
+        "দলিল আকুঞ্জি (জামিরা, ফুলতলা)",
+        "রুহিদাস (দত্তগাতি, ফুলতলা)",
+        "মো. রওশন আলী (রেলওয়ে ফুয়েল ইন্সপেক্টর, খুলনা)",
+        "শামছুদ্দিন (রেলওয়ে কর্মকর্তা, খুলনা)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "শংকর কুমার মল্লিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498544,
+          "archiveUrl": "https://songramernotebook.com/archives/498544",
+          "evidenceSnippetBn": "রেডিও স্টেশন নিয়ন্ত্রণের জন্য মুক্তিযুদ্ধের শুরুতেই পাকিস্তানি সেনারা এ ভবনের দখল নেয় এবং এর চারপাশের নিরাপত্তা ব্যবস্থা জোরদার করে। পাকসেনাদের ভয়ে এ ভবনের আশপাশে তেমন কেউ যেত না।"
+        },
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "শংকর কুমার মল্লিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498544,
+          "archiveUrl": "https://songramernotebook.com/archives/498544",
+          "evidenceSnippetBn": "যুদ্ধপরবর্তীতে এখানে শতশত মানুষের লাশ, কঙ্কাল, হাড়-গোড় ও মাথার খুলি পাওয়া যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484475,
+          "archiveUrl": "https://songramernotebook.com/archives/484475",
+          "evidenceSnippetBn": "গল্লামারী খুলনার সবচেয়ে বড় বধ্যভুমি বিস্তীর্ণ এলাকা লাশে ভরা ছিল। পাকসেনারা গল্লামারীতে হাজার হাজার নিরীহ বাঙালিকে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484475,
+          "archiveUrl": "https://songramernotebook.com/archives/484475",
+          "evidenceSnippetBn": "খুলনা শহর মুক্ত হওয়ার পর গল্লামারীর খাল থেকেই দুই ট্রাক মাথার খুলি পাওয়া গিয়েছিল।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370473,
+          "archiveUrl": "https://songramernotebook.com/archives/370473",
+          "evidenceSnippetBn": "খুলনা সদরের একটি বধ্যভূমি গল্লামারিতে। খুলনা শহরের কেন্দ্রস্থল থেকে দেড়মাইল দুপরে গল্লামারির অবস্থান। এখানে তারা অসংখ্য বাঙালিকে হত্যা করে।"
+        }
+      ]
+    },
+    "khulna-forest-ghat-killing-field": {
+      "summaryBn": "খুলনা শহরে জজকোর্ট ও জেলা জজের বাসার ঠিক পেছনের ফরেস্ট ঘাটে রাতের বেলা বাঙালিদের এনে জবাই করে হত্যা করা হতো। লাশ যাতে ডুবে যায় সেজন্য পেট চিরে নদীতে ফেলে দেওয়া হতো। ধারণা করা হয়, প্রতি রাতে গড়ে অন্তত ২০ জনকে এখানে হত্যা করা হতো।",
+      "summaryEn": "At Forest Ghat, directly behind the Judge Court and the District Judge's residence in Khulna city, Bengalis were brought at night and slaughtered. Their bodies were cut open and thrown into the river so they would sink. It is believed that at least 20 people were killed here on average every night.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রতি রাতে অন্তত ২০ জন বলে ধারণা করা হয় (মোট সংখ্যা অজানা)",
+        "displayEn": "Believed to be at least 20 per night (total unknown)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "At least 20 slaughtered per night on average (believed)",
+            "note": "Sukumar Biswas entry"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "At least 20 per night (believed)",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485828,
+          "archiveUrl": "https://songramernotebook.com/archives/485828",
+          "evidenceSnippetBn": "রাতের বেলায় জজকোটের পেছনে ফরেস্ট ঘাটে বাঙালিদের এনে জবাই করে হত্যা করা হতো এবং দেহগুলোর পেট চিরে নদীতে ফেলে দেয়া হতো। এই ঘাটটি আবার জজ সাহেবের বাসার ঠিক পেছনেই।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370605,
+          "archiveUrl": "https://songramernotebook.com/archives/370605",
+          "evidenceSnippetBn": "খুলনায় জজকোর্টের পিছনে ফরেস্ট ঘাটে বাঙালিদের জবাই করে হত্যা করা হতো এবং লাশগুলোর পেট চিরে নদীতে ফেলে দেওয়া হতো। সেসময় প্রতিরাতে অন্তত ২০ জনকে জবাই করে হত্যা করা হতো বলে ধারণা করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370605,
+          "archiveUrl": "https://songramernotebook.com/archives/370605",
+          "evidenceSnippetBn": "সেসময় প্রতিরাতে অন্তত ২০ জনকে জবাই করে হত্যা করা হতো বলে ধারণা করা হয়।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৭০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370605,
+          "archiveUrl": "https://songramernotebook.com/archives/370605",
+          "evidenceSnippetBn": "খুলনায় জজকোর্টের পিছনে ফরেস্ট ঘাটে বাঙালিদের জবাই করে হত্যা করা হতো এবং লাশগুলোর পেট চিরে নদীতে ফেলে দেওয়া হতো।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370605,
+          "archiveUrl": "https://songramernotebook.com/archives/370605",
+          "evidenceSnippetBn": "সেসময় প্রতিরাতে অন্তত ২০ জনকে জবাই করে হত্যা করা হতো বলে ধারণা করা হয়।"
+        }
+      ]
+    },
+    "khulna-helipad-killing-field": {
+      "summaryBn": "খুলনা শহরে সার্কিট হাউসসংলগ্ন জজকোর্টের সামনের হেলিপোর্টে পাকিস্তানি সেনারা নিরস্ত্র বাঙালিদের ধরে এনে প্রকাশ্য দিবালোকে হত্যা করত। তৎকালীন জেলা জজের চোখের সামনেই একবার দশজন নিরপরাধ মানুষকে হত্যা করা হয়। গল্লামারীতে নেওয়ার আগে বন্দিদের এই হেলিপ্যাডেও আটকে রাখা হতো বলে অন্য সূত্রে উল্লেখ আছে।",
+      "summaryEn": "At the helipad in front of the Judge Court beside the Circuit House in Khulna city, Pakistani troops brought unarmed Bengalis and killed them in broad daylight. On one occasion ten innocent people were killed before the eyes of the then District Judge. Other entries note that captives were also held at the helipad before being taken to Gallamari.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (একবারে ১০ জনকে হত্যার বিবরণসহ)",
+        "displayEn": "Many people (including one recorded killing of 10)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Ten people killed before the District Judge's eyes on one occasion; many others",
+            "note": "Sukumar Biswas entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485828,
+          "archiveUrl": "https://songramernotebook.com/archives/485828",
+          "evidenceSnippetBn": "হেলিপোর্টটি ছিল সার্কিট হাউসসংলগ্ন জজকোর্টের সামনে। পাকিস্তানিরা নিরপরাধ নিরস্ত্র বাঙালিদের ধরে এনে প্রকাশ্য দিবালোকে এই স্থানটিতেই হত্যা করত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485828,
+          "archiveUrl": "https://songramernotebook.com/archives/485828",
+          "evidenceSnippetBn": "তার চোখের সামনেই হত্যা করা হয়েছিল দশজন মানুষকে-নিরপরাধ মানুষ।"
+        }
+      ]
+    },
+    "khulna-custom-ghat-killing-field": {
+      "summaryBn": "রূপসা নদীর তীরের কাস্টমস ঘাট ছিল পাকিস্তানি বাহিনীর সদর দপ্তরের সামনে অবস্থিত একটি বধ্যভূমি। এখানে বাঙালিদের পিছমোড়া করে হাত-পা বেঁধে বেয়নেট দিয়ে খুঁচিয়ে হত্যা করা হতো এবং লাশ নদীতে ফেলে দেওয়া হতো।",
+      "summaryEn": "The Customs Ghat on the bank of the Rupsha River, right in front of the Pakistani forces' headquarters, was used as a killing ground. Bengalis were bound hand and foot and bayoneted to death, and their bodies were pushed into the river.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজানা সংখ্যক বাঙালি",
+        "displayEn": "Unknown number of Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484344,
+          "archiveUrl": "https://songramernotebook.com/archives/484344",
+          "evidenceSnippetBn": "রূপসা নদীর তীরে কাস্টম ঘাট ছিল আরেকটি বধ্যভূমি।পাকিস্তানিদের সদর দফতরের সামনেই ছিল এই কসাইখানাটি।হানাদার জল্লাদরা বাঙ্গালিদের পিছমোড়া হাত-পা বাধা অবস্থায় বেয়নেয় দিয়ে খুচিয়ে হত্যা করত।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370604,
+          "archiveUrl": "https://songramernotebook.com/archives/370604",
+          "evidenceSnippetBn": "খুলনার রূপসা নদীর তীরে কাস্টমঘাট ছিল একটি বধ্যভূমি। এই কসাইখানাটি পাকিস্তানিদের সদর দপ্তরের সামনে ছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370604,
+          "archiveUrl": "https://songramernotebook.com/archives/370604",
+          "evidenceSnippetBn": "এখানে বাঙালিদের হাত পা বাধা অবস্থায় বেয়োনেট দিয়ে খুঁচিয়ে হত্যা করে নদীতে ফেলে দিত হানাদার জল্লাদরা।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-29",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370604,
+          "archiveUrl": "https://songramernotebook.com/archives/370604",
+          "evidenceSnippetBn": "খুলনার রূপসা নদীর তীরে কাস্টমঘাট ছিল একটি বধ্যভূমি।"
+        }
+      ]
+    },
+    "khulna-crescent-jute-mill": {
+      "summaryBn": "ভৈরব নদীর বাঁকে অবস্থিত ক্রিসেন্ট জুট মিলের দীর্ঘ নদীতীর বাঙালি হত্যার স্থানে পরিণত হয়; বহু মানুষকে ধরে এনে হত্যা করে নদীতে ভাসিয়ে দেওয়া হয়। মিলের নদীসংলগ্ন কোয়ার্টারে থাকা ফেরদৌসী প্রিয়ভাষিণীর প্রত্যক্ষদর্শী বিবরণ অনুযায়ী, রাতে ট্রাকে করে আনা হাত-পা-চোখ বাঁধা মানুষকে পাটের গুদামের পাশে পাট কাটার যন্ত্রে হত্যা করা হতো। মিলের কাস্টমস অফিসারের কোয়ার্টারকেও নির্যাতন সেলে পরিণত করা হয়; স্বাধীনতার পর এখানে অসংখ্য নরকঙ্কাল পাওয়া যায়।",
+      "summaryEn": "The long riverfront of the Crescent Jute Mill, on a bend of the Bhairab River, became a site where many Bengalis were brought, killed and cast into the river. According to the eyewitness account of Ferdousi Priyabhashini, who lived in the mill's riverside quarters, people brought by truck at night with hands, feet and eyes bound were killed with the jute-cutting machine beside the jute godown. The customs officer's quarters of the mill were also turned into a torture cell; countless skeletons were found here after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (সঠিক সংখ্যা অজানা)",
+        "displayEn": "Countless people (exact number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484409,
+          "archiveUrl": "https://songramernotebook.com/archives/484409",
+          "evidenceSnippetBn": "ক্রিসেন্ট জুট মিল ছিল আর এক বধ্যভূমি। এখানে স্বাধীনতার পর অসংখ্য নরকঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484409,
+          "archiveUrl": "https://songramernotebook.com/archives/484409",
+          "evidenceSnippetBn": "ক্রিসেন্ট জুট মিলের কাস্টমস অফিসারের কোয়ার্টারটিও নির্যাতন সেলে পরিনত করা হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370607,
+          "archiveUrl": "https://songramernotebook.com/archives/370607",
+          "evidenceSnippetBn": "খুলনা সদরে ভৈরব নদীর তীরে ক্রিসেন্ট জুট মিল ছিল আরেক বধ্যভূমি। পাক হানাদার বাহিনী এই মিলের হতভাগ্য বাঙালি শ্রমিকদের হত্যা করে তাঁদের লাশ নদীর পানিতে ছুঁড়ে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370607,
+          "archiveUrl": "https://songramernotebook.com/archives/370607",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী এই মিলের হতভাগ্য বাঙালি শ্রমিকদের হত্যা করে তাঁদের লাশ নদীর পানিতে ছুঁড়ে ফেলে দেয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-29",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370607,
+          "archiveUrl": "https://songramernotebook.com/archives/370607",
+          "evidenceSnippetBn": "খুলনা সদরে ভৈরব নদীর তীরে ক্রিসেন্ট জুট মিল ছিল আরেক বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370607,
+          "archiveUrl": "https://songramernotebook.com/archives/370607",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী এই মিলের হতভাগ্য বাঙালি শ্রমিকদের হত্যা করে তাঁদের লাশ নদীর পানিতে ছুঁড়ে ফেলে দেয়।"
+        }
+      ]
+    },
+    "khulna-platinum-jute-mill": {
+      "summaryBn": "খুলনার প্লাটিনাম জুট মিলে বাঙালি শ্রমিকদের বস্তাবন্দি করে মিলের জ্বলন্ত বয়লারে ঢুকিয়ে ধীরে ধীরে পুড়িয়ে হত্যা করা হয়। এভাবে অন্তত ৫৬ জনকে হত্যার তথ্য পাওয়া গেছে; নিহতদের মধ্যে হারুন, হেমায়েত ও আজিজের নাম জানা যায়।",
+      "summaryEn": "At the Platinum Jute Mill in Khulna, Bengali workers were tied in sacks and pushed slowly into the mill's burning boiler. At least 56 people are reported to have been killed this way; among them the names Harun, Hemayet and Aziz are known.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 56,
+        "max": null,
+        "displayBn": "অন্তত ৫৬ জন",
+        "displayEn": "At least 56",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "At least 56 burned alive in the boiler (reported)",
+            "note": "Sukumar Biswas entry"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "At least 56",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "হারুন",
+        "হেমায়েত",
+        "আজিজ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485098,
+          "archiveUrl": "https://songramernotebook.com/archives/485098",
+          "evidenceSnippetBn": "মিলের জ্বলন্ত বয়লারের ভেতরে ফেলে অন্তত ৫৬ জনকে পুড়িয়ে মেরেছে এমন সংবাদ পাওয়া গেছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370609,
+          "archiveUrl": "https://songramernotebook.com/archives/370609",
+          "evidenceSnippetBn": "মিলের জ্বলন্ত বয়লারের ভেতরে ফেলে কমপক্ষে ৫৬ জনকে পুড়িয়ে হত্যা করে হানাদাররা।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370609,
+          "archiveUrl": "https://songramernotebook.com/archives/370609",
+          "evidenceSnippetBn": "এসব হতভাগ্যদের মধ্যে হারুন, হেমায়েত, আজিজ প্রমুখের নাম জানা যায়।"
+        }
+      ]
+    },
+    "khulna-newsprint-mill": {
+      "summaryBn": "খালিশপুরের নিউজপ্রিন্ট মিলের শ্রমিকরা মার্চের শেষে শহর ছেড়ে গেলেও খুলনা বেতারে কাজে যোগ দেওয়ার আহ্বান শুনে অনেকে ফিরে আসেন। ঘাতকরা মিলে ওঁৎ পেতে থেকে কাজে যোগ দিতে আসা শ্রমিকদের ধরে হত্যা করে ভৈরব নদীতে ফেলে দেয়; একদিনেই প্রায় শখানেক শ্রমিক এভাবে নিহত হন বলে উল্লেখ আছে। পাশের পাকিস্তান নৌঘাঁটি পিএনএস তিতুমীরের সদস্যরাও এ হত্যাযজ্ঞে জড়িত ছিল; মিলের কলোনিতে একটি গণকবরও আবিষ্কৃত হয়।",
+      "summaryEn": "Although most workers of the Newsprint Mill at Khalishpur had left the city by late March, many returned after Khulna radio broadcast orders to rejoin work. The killers lay in wait inside the mill, seized the returning workers, killed them and dumped them in the Bhairab River; about a hundred workers who came to join on a single day were reportedly killed. Personnel of the adjacent Pakistan Navy base PNS Titumir were involved, and a mass grave was also found in the mill colony.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মার্চ-পরবর্তী)",
+        "displayEn": "1971 (after March)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু শ্রমিক (একদিনেই প্রায় শখানেক বলে উল্লেখ)",
+        "displayEn": "Many workers (about a hundred on one day, per one account)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "About a hundred workers who came to join on one day were all killed",
+            "note": "Molla Amir Hossain entry"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Workers who rejoined were all arrested and killed",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484915,
+          "archiveUrl": "https://songramernotebook.com/archives/484915",
+          "evidenceSnippetBn": "এখানে একদিনেই শখানেক শ্রমিক কাজে যোগ দিতে আসে। ঘাতকরা পূর্ব পরিকল্পনা মোতাবেক তাদের সকলকে ধরে নিয়ে হত্যা করে ভৈরব নদীতে ফেলে দেয়। নিউজপ্রিন্ট মিলের এ হত্যাযজ্ঞে পাশে অবস্থিত পাকিস্তান নৌঘাঁটি তিতুমীরের নৌবাহিনীর সদস্যরা জড়িত ছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484915,
+          "archiveUrl": "https://songramernotebook.com/archives/484915",
+          "evidenceSnippetBn": "নিউজপ্রিন্ট মিলের কলোনিতে একটি গণকবরও আবিষ্কৃত হয়েছে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370611,
+          "archiveUrl": "https://songramernotebook.com/archives/370611",
+          "evidenceSnippetBn": "শ্রমিকরা সেদিন কাজে যোগ দিলে পাকসেনারা তাঁদের সবাইকে গ্রেপ্তার করে একে একে হত্যা করে নদীতে ভাসিয়ে দেয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370611,
+          "archiveUrl": "https://songramernotebook.com/archives/370611",
+          "evidenceSnippetBn": "পাকহানাদাররা সুপরিকল্পিতভাবে এই মিলের শ্রমিকদের হত্যা করেছিল।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-10",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370611,
+          "archiveUrl": "https://songramernotebook.com/archives/370611",
+          "evidenceSnippetBn": "সেসময় খুলনা বেতারের মাধ্যমে ঘন ঘন শ্রমিকদের কাজে যোগ দেওয়ার কথা সম্প্রচার করা হতো।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370611,
+          "archiveUrl": "https://songramernotebook.com/archives/370611",
+          "evidenceSnippetBn": "শ্রমিকরা সেদিন কাজে যোগ দিলে পাকসেনারা তাঁদের সবাইকে গ্রেপ্তার করে একে একে হত্যা করে নদীতে ভাসিয়ে দেয়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-01-29",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370611,
+          "archiveUrl": "https://songramernotebook.com/archives/370611",
+          "evidenceSnippetBn": "এই বধ্যভূমিগুলোর মধ্যে খালিশপুরের নিউজপ্রিন্ট মিল বধ্যভূমিটি অন্যতম। পাকহানাদাররা সুপরিকল্পিতভাবে এই মিলের শ্রমিকদের হত্যা করেছিল।"
+        }
+      ]
+    },
+    "khulna-peoples-jute-mill-killing-field": {
+      "summaryBn": "২৬ মার্চ থেকে খালিশপুর বাঙালিশূন্য হয়ে পড়লে পিপলস জুট মিল পাকিস্তানি বাহিনী ও বিহারিদের দখলে চলে যায় এবং বধ্যভূমিতে পরিণত হয়। যারা পালাতে পারেননি তাদের ধরে হত্যা করা হয়; শিপিং ক্লার্ক আব্দুস সাত্তারকে সপরিবারে হত্যা করা হয় এবং ময়নুদ্দিন ও আব্দুর রহিমসহ কয়েকজনকে মিলের জ্বলন্ত বয়লারে ফেলে হত্যা করা হয়। মিল চালুর প্রচারণায় কাজে যোগ দিতে আসা অনেক শ্রমিক-কর্মচারীও অবাঙালিদের হাতে নিহত হন।",
+      "summaryEn": "As Khalishpur emptied of Bengalis from 26 March, the People's Jute Mill was taken over by Pakistani forces and Biharis and turned into a killing field. Those who could not flee were seized and killed: shipping clerk Abdus Sattar was killed with his family, and several men including Moinuddin and Abdur Rahim were thrown into the mill's burning boiler. Many workers who returned when the mill's reopening was announced were also killed by non-Bengalis.",
+      "date": {
+        "iso": "1971-03-26",
+        "displayBn": "২৬ মার্চ ১৯৭১ থেকে",
+        "displayEn": "From 26 March 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজানা সংখ্যক শ্রমিক-কর্মচারী ও পরিবারের সদস্য",
+        "displayEn": "Unknown number of workers, staff and family members",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আব্দুস সাত্তার (শিপিং ক্লার্ক, সপরিবারে)",
+        "ময়নুদ্দিন (ফরিদপুর)",
+        "আব্দুর রহিম (সাতক্ষীরা)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485068,
+          "archiveUrl": "https://songramernotebook.com/archives/485068",
+          "evidenceSnippetBn": "ফলে অন্য জুট মিলগুলোর মতো পিপলস জুট মিলকেও পাকিস্তানি হানদার বাহিনী ও বিহারীরা দখল করে নেয় ও বধ্যভূমিতে পরিণত করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485068,
+          "archiveUrl": "https://songramernotebook.com/archives/485068",
+          "evidenceSnippetBn": "ইলেক্ট্রিসিয়ানকে মিলের জ্বলন্ত বয়লারে ফেলে হত্যা করা হয়। মিলের ভিমের শ্রমিক, ফরিদপুরের অধিবাসী ময়নুদ্দিনকে বয়লারে ফেলে হত্যা করা হয়। সাতক্ষীরার অধিবাসী, পিপলস জুট মিলের ১নং মিলেল ক্লার্ক আব্দুর রহিমকে বয়লারে ঢুকিয়ে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "khulna-charerhat-killing-field": {
+      "summaryBn": "একাত্তরের এপ্রিলে দৌলতপুর থেকে খুলনাগামী যাত্রীবোঝাই পাঁচটি লঞ্চ খুলনা শহরের অপর পাড়ের চরেরহাটে থামিয়ে পাকিস্তানি সেনারা যাত্রীদের নদীতীরে সারিবদ্ধ করে দাঁড় করায়। তাদের মালামাল ও গয়না-টাকাপয়সা লুট করে নারী-শিশু-পুরুষ নির্বিশেষে গুলি করে হত্যা করা হয়। প্রায় পাঁচশ মানুষ এ হত্যাকাণ্ডে নিহত হন; সূত্রে একে ভিয়েতনামের মাইলাই হত্যাকাণ্ডের সঙ্গে তুলনা করা হয়েছে।",
+      "summaryEn": "In April 1971 Pakistani troops stopped five passenger-laden launches travelling from Daulatpur towards Khulna at Charerhat, across the river from Khulna city, and lined the passengers up on the bank. After looting their belongings, jewellery and cash, they shot men, women and children alike. About 500 people were killed; the source likens it to the My Lai massacre in Vietnam.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১",
+        "displayEn": "April 1971"
+      },
+      "casualties": {
+        "min": 500,
+        "max": 500,
+        "displayBn": "প্রায় ৫০০ জন",
+        "displayEn": "About 500",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "About 500",
+            "note": "Sukumar Biswas entry"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "About 500",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484526,
+          "archiveUrl": "https://songramernotebook.com/archives/484526",
+          "evidenceSnippetBn": "খুলনার চরের হাটের হত্যাযজ্ঞের ভিয়েতনামের মাইলাই-এ সংঘটিত হত্যাযজ্ঞের সঙ্গে তুলনা করা যায়। খুলনা শহরের অপর পাড়েই রয়েছে চরের হাট।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484526,
+          "archiveUrl": "https://songramernotebook.com/archives/484526",
+          "evidenceSnippetBn": "প্রায় পাঁচ শ লোকের রক্তের বন্যায় নদীর পাড় নদীর জল লালে লাল হয়ে উঠল।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370610,
+          "archiveUrl": "https://songramernotebook.com/archives/370610",
+          "evidenceSnippetBn": "একাত্তরের এপ্রিলে দৌলতপুরের দিক থেকে কয়েকটি লঞ্চ খুলনার দিকে আসছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370610,
+          "archiveUrl": "https://songramernotebook.com/archives/370610",
+          "evidenceSnippetBn": "প্রায় পাচ’শ মানুষের রক্তে নদীর পানি লাল হয়ে যায় সেদিন।"
+        },
+        {
+          "sourceId": "mia-mahanagari-khulna",
+          "entryAuthorBn": null,
+          "page": "৩৫২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370610,
+          "archiveUrl": "https://songramernotebook.com/archives/370610",
+          "evidenceSnippetBn": "এই চরেরহাটে পাকিসেনারা একে একে সব লঞ্চ থামিয়ে লঞ্চের ভেতর থেকে সবাইকে বের করে এনে নদীর তীরে সারিবদ্ধভাবে দাঁড় করায়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-17",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370610,
+          "archiveUrl": "https://songramernotebook.com/archives/370610",
+          "evidenceSnippetBn": "এরপর পাকসেনারা তাঁদের মালামাল লুট করে গুলি করে হত্যা করে। প্রায় পাচ’শ মানুষের রক্তে নদীর পানি লাল হয়ে যায় সেদিন।"
+        }
+      ]
+    },
+    "khulna-kantapur-killing-field": {
+      "summaryBn": "স্বাধীনতার পর খুলনা শহরের উপকণ্ঠে কান্তপুরের চিলমারীতে একটি বধ্যভূমির সন্ধান পাওয়া যায়। ১৯৭২ সালের পূর্বদেশ প্রতিবেদন অনুযায়ী, সেখানে শাড়ি বা লুঙ্গি জড়ানো বহু নরকঙ্কাল ছড়িয়ে ছিল। স্থানীয়রা প্রতি রাতে এখানে বন্দি নারী-পুরুষের আর্তচিৎকার ও গুলির শব্দ শুনতে পেতেন।",
+      "summaryEn": "After liberation a killing field was found at Chilmari in Kantapur, on the outskirts of Khulna city. A 1972 Purbodesh report described many skeletons, still wrapped in saris or lungis, scattered across the site. Local residents said they heard the cries of captive men and women and the sound of gunfire there every night.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১৯৭২-এ বধ্যভূমি আবিষ্কৃত)",
+        "displayEn": "1971 (site found in 1972)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নরনারী (সংখ্যা অজানা)",
+        "displayEn": "Many men and women (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370608,
+          "archiveUrl": "https://songramernotebook.com/archives/370608",
+          "evidenceSnippetBn": "স্বাধীনতার পর খুলনা শহরের উপকণ্ঠে কান্তপুরের চিলমারীতে বধ্যভূমির সন্ধান পাওয়া যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370608,
+          "archiveUrl": "https://songramernotebook.com/archives/370608",
+          "evidenceSnippetBn": "স্বাধীনতার পর খুলনা শহরের উপকণ্ঠে কান্তপুরের চিলমারীতে বধ্যভূমির সন্ধান পাওয়া যায়।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-01-29",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370608,
+          "archiveUrl": "https://songramernotebook.com/archives/370608",
+          "evidenceSnippetBn": "১৯৭২ সালে ‘পূর্বদেশ’ প্রতিবেদন বলা হয়, ‘এই বধ্যভূমিতে বহু নরকঙ্কাল ছড়িয়ে ছিটিয়ে রয়েছে। কঙ্কাল গুলোতে জড়ানো রয়েছে শাড়ি কিংবা লুঙ্গি।"
+        }
+      ]
+    },
+    "khulna-railway-station-killing-field": {
+      "summaryBn": "খুলনা শহরের কেন্দ্রস্থলে রেলস্টেশন ও রেললাইনের বিস্তীর্ণ এলাকায় এপ্রিল-মে মাসে পাকিস্তানি সেনারা বহু বাঙালিকে হত্যা করে, যাদের অনেকেই ছিলেন জেলার বাইরে থেকে আসা ট্রেনযাত্রী। তাদের সর্বস্ব লুট করে হত্যার পর লাশ যাতে তলিয়ে যায় সেজন্য পেট চিরে নদীতে ফেলে দেওয়া হতো। স্টেশন, শিকারপাড়া ও ফেরিঘাটের আশপাশে এমন কয়েকটি বধ্যভূমি ছিল বলে উল্লেখ আছে।",
+      "summaryEn": "Across the railway station and railway line area in the centre of Khulna city, Pakistani troops killed many Bengalis in April–May 1971, many of them train passengers arriving from outside the district. Victims were robbed, killed, and their bodies cut open and thrown into the river so they would sink. Several killing grounds are recorded around the station, Shikarpara and the ferry ghat.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল – মে ১৯৭১",
+        "displayEn": "April – May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু বাঙালি (সংখ্যা অজানা)",
+        "displayEn": "Many Bengalis (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485540,
+          "archiveUrl": "https://songramernotebook.com/archives/485540",
+          "evidenceSnippetBn": "খুলনা রেলওয়ে স্টেশন, শিকারপাড়া এবং ফেরিঘাটের আশপাশ এলাকাতেও ছিল বেশ কয়েকটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370446,
+          "archiveUrl": "https://songramernotebook.com/archives/370446",
+          "evidenceSnippetBn": "এপ্রিল–মে মাসে জল্লাদ সৈনরা খুলনা রেল স্টেশন এলাকাতে বহু বাঙালিকে হত্যা করেছে। যাদের অনেকেই জেলার বাইরে থেকে আসা ট্রেন যাত্রী।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৮০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370446,
+          "archiveUrl": "https://songramernotebook.com/archives/370446",
+          "evidenceSnippetBn": "খুলনা শহরের কেন্দ্রস্থলে রেল স্টেশন ও রেল লাইনের বিস্তির্ন এলাকা জুড়ে করা হয়েছে বাঙালি নিধন।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-15",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370446,
+          "archiveUrl": "https://songramernotebook.com/archives/370446",
+          "evidenceSnippetBn": "সবকিছু লুটপাট করে এদের হত্যা করা হতো। তারপর লাশগুলোর পেট চিরে নদীতে ফেলে দেওয়া হতো যেন সেগুল জলের গভীরে তলিয়ে যায়।"
+        }
+      ]
+    },
+    "khulna-station-road-godown-mass-grave": {
+      "summaryBn": "খুলনার স্টেশন রোডের একটি পরিত্যক্ত গুদামের ভেতর বহু মৃতদেহ পাওয়া যায় এবং গুদামের পেছনের পাকা উঠানে জমাট বাঁধা রক্তের বিরাট স্তূপ আবিষ্কৃত হয়। বিমান হামলার সাইরেন বাজলে স্টেশন রোডে কেরোসিন কিনতে আসা গ্রামের মানুষসহ পথচারীরা রেল রোড বা রেল কলোনিতে আশ্রয় নিলে বিহারিরা তাদের টাকা-পয়সা কেড়ে নিয়ে হত্যা করে এই গুদামে ফেলে দিত। কতজনকে এখানে হত্যা করা হয়েছে তার হিসাব পাওয়া যায়নি।",
+      "summaryEn": "Many bodies were found inside an abandoned godown on Station Road in Khulna, and a large mass of congealed blood was discovered on the paved yard behind it. When air-raid sirens sounded, passers-by — including villagers queuing on Station Road to buy kerosene — who took shelter on Rail Road or in the rail colony were robbed by Biharis, killed and thrown into this godown. The number of victims has never been established.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিমান হামলার সময়কাল)",
+        "displayEn": "1971 (during the period of air raids)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "displayEn": "Many people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485540,
+          "archiveUrl": "https://songramernotebook.com/archives/485540",
+          "evidenceSnippetBn": "স্টেশন রোডের একটি পরিত্যক্ত গুদামের ভেতর বহু মৃতদেহ পাওয়া যায়। গুদামের পেছনে পাকা উঠানের ওপর একটি গভীর নলকূপ রয়েছে। পাকা উঠানটিতে জমাট বাঁধা নর রক্তের বিরাট স্তূপ আবিষ্কৃত হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485545,
+          "archiveUrl": "https://songramernotebook.com/archives/485545",
+          "evidenceSnippetBn": "খুলনায় বিমান হামলা চলাকালীন পথের লোকজন রেল রোড বা রেল কলোনিতে আশ্রয় নিলেই সেখান থেকে তাঁদের ধরে টাকা-পয়সা কেড়ে নিয়ে হত্যা করে ঐ গুদামে ফেলে দেয়া হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485545,
+          "archiveUrl": "https://songramernotebook.com/archives/485545",
+          "evidenceSnippetBn": "এখানে তাঁদের কাছ থেকে বিহারিরা টাকা-পয়সা কেড়ে নিয়ে হত্যা করে ঐ গুদামে ফেলে দিত।"
+        }
+      ]
+    },
+    "khulna-rail-colony-pond": {
+      "summaryBn": "খুলনার অবাঙালি-অধ্যুষিত রেল কলোনি এলাকায় দিনে বা রাতে কোনো বাঙালি গেলে আর ফিরত না; তাদের হত্যা করে পুঁতে রাখা হতো, এবং কলোনিতে বসবাসকারী অনেক বাঙালি রেলকর্মচারীও নিহত হন। আশিয়ানি হোটেলের সামনের বড় ডোবায় বহু বাঙালির লাশ ফেলা হয়, বস্তাবন্দি লাশও ভাসতে দেখা যায়। রেল কলোনি থেকে খুলনা থানার তৎকালীন দারোগা আবুল কাশেমের গলিত লাশ উদ্ধার করা হয়।",
+      "summaryEn": "In Khulna's rail colony, dominated by non-Bengali collaborators, any Bengali who entered by day or night did not return; they were killed and buried, and many Bengali railway employees living in the colonies were also killed. Many bodies were thrown into the large pond in front of the Ashiani Hotel, and sacked bodies were seen floating there. The decomposed body of Abul Kashem, then sub-inspector of Khulna police station, was recovered from the rail colony.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু বাঙালি (সংখ্যা অজানা)",
+        "displayEn": "Many Bengalis (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আবুল কাশেম (খুলনা থানার দারোগা)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩০২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370375,
+          "archiveUrl": "https://songramernotebook.com/archives/370375",
+          "evidenceSnippetBn": "এলাকার আশিয়ানি হোটেলের সামনে বিরাট একটা ডোবা আছে। সে ডোবায় বহু বাঙ্গালির লাশও নিক্ষেপ্ত করা হয়েছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370375,
+          "archiveUrl": "https://songramernotebook.com/archives/370375",
+          "evidenceSnippetBn": "ঐসব কলোনিতে বসবাসকারী অনেক বাঙালি রেল কর্মচারীও এই হত্যার শিকার হয়েছে। এখান থেকেই খুলনা থানার তৎকালীন দারোগা আবুল কাশেমের লাশ উদ্ধার করা হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "৫৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370375,
+          "archiveUrl": "https://songramernotebook.com/archives/370375",
+          "evidenceSnippetBn": "খুলনার রেল কলোনি এলাকাতে পাকসেনাদের সহযোগী একদম অবাঙালির প্রাধান্য ছিল।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৮০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370375,
+          "archiveUrl": "https://songramernotebook.com/archives/370375",
+          "evidenceSnippetBn": "রেল কলোনি থেকে খুলনা থানার দারোগা আবুল কাশেমের গলিত লাশ উদ্ধার করা হয়েছিল।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-15",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370375,
+          "archiveUrl": "https://songramernotebook.com/archives/370375",
+          "evidenceSnippetBn": "এলাকার আশিয়ানি হোটেলের সামনে বিরাট একটা ডোবা আছে।"
+        }
+      ]
+    },
+    "khulna-shikarpara-killing-field": {
+      "summaryBn": "খুলনা শহরের শিকারপাড়া এলাকায় একটি বধ্যভূমি রয়েছে। যুদ্ধের নয় মাস ধরে পাকিস্তানি হানাদার বাহিনী এখানে বহু মানুষকে নির্যাতনের পর হত্যা করে। রেলস্টেশন ও ফেরিঘাটের আশপাশের বধ্যভূমিগুলোর সঙ্গে এটিরও উল্লেখ পাওয়া যায়।",
+      "summaryEn": "There is a killing field in the Shikarpara area of Khulna city. Throughout the nine months of war the Pakistani army tortured and killed many people here. It is listed together with the killing grounds around the railway station and the ferry ghat.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মার্চ – ডিসেম্বর ১৯৭১ (যুদ্ধের নয় মাস)",
+        "displayEn": "March – December 1971 (nine months of war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "displayEn": "Many people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370458,
+          "archiveUrl": "https://songramernotebook.com/archives/370458",
+          "evidenceSnippetBn": "খুলনার শিকারপাড়া এলাকায় রয়েছে বধ্যভূমি। যুদ্ধের নয়মাস পাক হানাদার বাহিনী এখানে বহু মানুষের ওপর অত্যাচার চালিয়ে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-01-29",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370458,
+          "archiveUrl": "https://songramernotebook.com/archives/370458",
+          "evidenceSnippetBn": "খুলনার শিকারপাড়া এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485540,
+          "archiveUrl": "https://songramernotebook.com/archives/485540",
+          "evidenceSnippetBn": "খুলনা রেলওয়ে স্টেশন, শিকারপাড়া এবং ফেরিঘাটের আশপাশ এলাকাতেও ছিল বেশ কয়েকটি বধ্যভূমি।"
+        }
+      ]
+    },
+    "khulna-ferighat-killing-field": {
+      "summaryBn": "খুলনার ফেরিঘাট এলাকায় পাকিস্তানি সেনারা লঞ্চ-স্টিমারের যাত্রীদের ধরে এনে তাদের সর্বস্ব লুট করে হত্যা করত। এরপর লাশগুলো নদীতে ভাসিয়ে দেওয়া হতো। রেলস্টেশন ও শিকারপাড়ার পাশাপাশি ফেরিঘাটের আশপাশেও বধ্যভূমি ছিল বলে উল্লেখ আছে।",
+      "summaryEn": "In the ferry ghat area of Khulna, Pakistani troops seized passengers from launches and steamers, robbed them and killed them. The bodies were then set adrift in the river. The area is recorded alongside the railway station and Shikarpara as one of the city's killing grounds.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজানা সংখ্যক লঞ্চ-স্টিমারযাত্রী",
+        "displayEn": "Unknown number of launch and steamer passengers",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370456,
+          "archiveUrl": "https://songramernotebook.com/archives/370456",
+          "evidenceSnippetBn": "এই ফেরিঘাট এলাকায় পাকসেনারা লঞ্চ–স্টিমারের যাত্রীদের ধরে এনে লুটপাট করে হত্যা করত তাঁদের।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৪৮০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370456,
+          "archiveUrl": "https://songramernotebook.com/archives/370456",
+          "evidenceSnippetBn": "খুলনা ফেরিঘাট এলাকায় ছিল বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-sangbad-1972-02-15",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370456,
+          "archiveUrl": "https://songramernotebook.com/archives/370456",
+          "evidenceSnippetBn": "এই ফেরিঘাট এলাকায় পাকসেনারা লঞ্চ–স্টিমারের যাত্রীদের ধরে এনে লুটপাট করে হত্যা করত তাঁদের। এরপর লাশগুলো নদীতে ভাসিয়ে দেওয়া হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485540,
+          "archiveUrl": "https://songramernotebook.com/archives/485540",
+          "evidenceSnippetBn": "খুলনা রেলওয়ে স্টেশন, শিকারপাড়া এবং ফেরিঘাটের আশপাশ এলাকাতেও ছিল বেশ কয়েকটি বধ্যভূমি।"
+        }
+      ]
+    },
+    "khulna-goalkhali-killing-field": {
+      "summaryBn": "খালিশপুরের গোয়ালখালী গ্রামে বিডিআর সাব-সেক্টর হেডকোয়ার্টার ও নেভি কলোনির উত্তর পাশে একটি বধ্যভূমি আবিষ্কৃত হয়। গোয়ালখালী সরকারি প্রাথমিক বিদ্যালয় ও ওয়াদুদ চেয়ারম্যানের বাগানে রাজাকার ক্যাম্প এবং সরকারি অন্ধ, মূক ও বধির বিদ্যালয়ে পাকিস্তানি সেনাক্যাম্প স্থাপনের পর আশপাশ থেকে প্রতিদিন মানুষ ধরে এনে এখানে হত্যা করে একটি ডোবায় ফেলা হতো। স্বাধীনতার পর এখানে বহু নরকঙ্কাল, হাড় ও মাথার খুলি পাওয়া যায়।",
+      "summaryEn": "A killing field was found at Goalkhali village in Khalishpur, north of the BDR sub-sector headquarters and the Navy Colony. After Razakars set up camp at Goalkhali Government Primary School and Wadud Chairman's orchard, and the Pakistan Army at the Government School for the Blind, Deaf and Mute, people from the surrounding areas were brought here daily, killed and thrown into a pond. Many skeletons, bones and skulls were found after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "displayEn": "Many people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484500,
+          "archiveUrl": "https://songramernotebook.com/archives/484500",
+          "evidenceSnippetBn": "খালিশপুরের একটি গ্রাম গোয়ালখালী। এখানে অবস্থিত বিডিআর সাব-সেক্টর হেড কোয়ার্টার ও নেভি কলোনির উত্তর পাশে একটি বধ্যভূমি আবিষ্কৃত হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484500,
+          "archiveUrl": "https://songramernotebook.com/archives/484500",
+          "evidenceSnippetBn": "প্রতিদিন এর আশপাশের বিভিন্ন এলাকা থেকে লোকজন ধরে এনে উক্ত বধ্যভূমিতে হত্যা করে একটি ডোবায় ফেলে দেয়া হতো। স্বাধীনতার পর এখানে অনেক নরকঙ্কাল, হাড় ও মাথার খুলি পাওয়া যায়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৮৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370606,
+          "archiveUrl": "https://songramernotebook.com/archives/370606",
+          "evidenceSnippetBn": "খুলনার গোয়ালখালিতে একটি বধ্যভূমি ছিল। এই বধ্যভূমিতে বহু মানুষকে হত্যা করা হয়। স্বাধীনতার পর এখানে বহু নরকঙ্কাল ও হাড়গোড় পাওয়া যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370606,
+          "archiveUrl": "https://songramernotebook.com/archives/370606",
+          "evidenceSnippetBn": "স্বাধীনতার পর এখানে বহু নরকঙ্কাল ও হাড়গোড় পাওয়া যায়।"
+        }
+      ]
+    },
+    "khulna-khalishpur-water-tank-killing-field": {
+      "summaryBn": "একাত্তরে বিহারি-অধ্যুষিত শিল্পাঞ্চল খালিশপুরে পাকিস্তানি বাহিনী ও অবাঙালিরা ব্যাপক গণহত্যা চালায়; ঘরবাড়ির খোঁজে বা কাজে যোগ দিতে ফেরা বাঙালিরা, বিশেষত শ্রমিকরা, এর শিকার হন। ভাসানী বিদ্যাপীঠের পাশে পুরানো জমিদার বাড়ির পশ্চিমের মাঠে খালিশপুর হাউজিংয়ের উঁচু পানির ট্যাঙ্কের নিচে ও আশপাশের জায়গা বধ্যভূমিতে পরিণত হয়; কাউকে কাউকে ট্যাঙ্কের ওপর থেকে ধাক্কা দিয়ে ফেলে হত্যা করা হতো। যুদ্ধের পর এখানে বহু কঙ্কাল, মাথার খুলি ও রক্তমাখা কাপড়চোপড় দেখা যায় বলে প্রত্যক্ষদর্শী সৈয়দ আলী হাকিম লিখেছেন।",
+      "summaryEn": "In 1971 Pakistani forces and non-Bengalis carried out large-scale killings in the Bihari-dominated industrial suburb of Khalishpur; Bengalis returning to check on their homes or to rejoin work, mostly mill workers, were the main victims. The ground beneath and around the tall water tank of Khalishpur Housing, west of the old zamindar house beside Bhashani Bidyapith, became a killing field; some victims were forced up the tank and pushed off. Eyewitness Syed Ali Hakim wrote of the many skeletons, skulls and bloodied clothes he saw there after the war.",
+      "date": {
+        "iso": "1971-03",
+        "displayBn": "মার্চ – ডিসেম্বর ১৯৭১ (২৮ মার্চের পর)",
+        "displayEn": "March – December 1971 (after 28 March)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "displayEn": "Many people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484447,
+          "archiveUrl": "https://songramernotebook.com/archives/484447",
+          "evidenceSnippetBn": "খালিশপুর এলাকায় ভাষানি বিদ্যাপীঠের পাশে অবস্থিত পুরানো জমিদার বাড়ির পশ্চিম পাশের ফাঁকা মাঠে ছিল একটি সউচ্চ পানির ট্যাঙ্ক। এ ট্যাঙ্কের নিচে ও আশেপাশে ফাঁকা জায়গা একটি বধ্যভূমিতে পরিনত হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484447,
+          "archiveUrl": "https://songramernotebook.com/archives/484447",
+          "evidenceSnippetBn": "এছাড়া জোর করে পানি সরবরাহের ট্যাঙ্কের উপর নিয়ে যাওয়া হত ও ধাক্কা দিয়ে সেখান থেকে নিচে ফেলে দিয়ে মানুষ হত্যা করা হত।"
+        }
+      ]
+    },
+    "khulna-goalpara-power-house-mass-grave": {
+      "summaryBn": "খুলনা শত্রুমুক্ত হওয়ার পর খালিশপুরের গোয়ালপাড়া পাওয়ার হাউজের ভেতরে বেশ কিছু নরকঙ্কাল পাওয়া যায়। নিহতদের পরিচয় আজও জানা যায়নি; কঙ্কালগুলো পাওয়ার হাউজের গেটে গণকবর দেওয়া হয়। খালিশপুর শিল্পাঞ্চলে পাকিস্তানি বাহিনীর তত্ত্বাবধানে অবাঙালিরা যে গণহত্যা চালায়, এটি তারই একটি নিদর্শন।",
+      "summaryEn": "After Khulna was freed, a number of human skeletons were found inside the Goalpara Power House in Khalishpur. The victims have never been identified; the remains were buried in a mass grave at the power house gate. It is one of the traces of the killings carried out by non-Bengalis under Pakistani army administration in the Khalishpur industrial area.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (ডিসেম্বরে মুক্তির পর কঙ্কাল উদ্ধার)",
+        "displayEn": "1971 (remains found after liberation in December)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বেশ কিছু অজ্ঞাতপরিচয় ব্যক্তি",
+        "displayEn": "A number of unidentified people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484447,
+          "archiveUrl": "https://songramernotebook.com/archives/484447",
+          "evidenceSnippetBn": "খুলনা শত্রুমুক্ত হলে খালিশপুরে অবস্থিত গোয়ালপাড়া পাওয়ার হাউজের অভ্যান্তরে বেশ কিছু নতর কঙ্কাল পাওয়া যায়। তারপর স্বাভাবিক কারনেই এদের পরিচয় আজো অজ্ঞাত। এগুলো পাওয়ার হাওজের গেটে গন কবর দেয়া হয়।"
+        }
+      ]
+    },
+    "khulna-khalishpur-sromik-moydan-pond": {
+      "summaryBn": "খালিশপুরে নিহতদের অধিকাংশের লাশ ভৈরব নদীতে ফেলে দেওয়া হলেও শ্রমিক ময়দানের পাশের একটি পরিত্যক্ত ডোবায় অসংখ্য নরকঙ্কাল পাওয়া যায়। নিহতদের বেশির ভাগ ছিলেন কাজে যোগ দিতে ফেরা মিল শ্রমিক। একই সূত্রে খালিশপুর নৌঘাঁটি ও তেলের ডিপোকেও বধ্যভূমি হিসেবে ব্যবহারের কথা বলা হয়েছে।",
+      "summaryEn": "Although most of those killed in Khalishpur were thrown into the Bhairab River, countless skeletons were found in an abandoned pond beside the Sromik Moydan (workers' ground). Most victims were mill workers who had returned to work. The same source also names the Khalishpur naval base and oil depots as places used for killing.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সংখ্যা অজানা)",
+        "displayEn": "Countless (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484447,
+          "archiveUrl": "https://songramernotebook.com/archives/484447",
+          "evidenceSnippetBn": "এলাকার নিহত অধীকাংশের লাশ ভৈরব ন্দীতে ফেলে দেয়া হত। খালিশপুর শ্রমিক ময়দানের পাশে পরিত্যাক্ত একটি ডোবায়ও অসখ্য নর কঙ্কাল পাওয়া যায়। এছাড়া খালিশপুর নেভালবেজ, তেলের ডিপো প্রভৃতি স্থান ও বধ্যভুমি হিসেবে ব্যাবহৃত হতো।"
+        }
+      ]
+    },
+    "khulna-notun-rastar-mor-massacre": {
+      "summaryBn": "যশোর-খুলনা সড়কের পাশে খালিশপুর ও পাবলার সংযোগস্থলের নতুন রাস্তার মোড় ছিল দূরপাল্লার বাসযাত্রীদের ওঠানামার স্থান। মুক্তিযুদ্ধের সময় বিহারি ও রাজাকাররা রাতে এখানে ওঁৎ পেতে থাকত এবং বাসযাত্রী বা পথচারীদের ধরে রাস্তার পাশে গাছের আড়ালে নিয়ে হত্যা করে ফেলে রেখে যেত।",
+      "summaryEn": "Notun Rastar Mor, beside the Jashore–Khulna road where Khalishpur meets Pabla, was where long-distance bus passengers boarded and alighted. During the war Biharis and Razakars lay in wait here at night, seized bus passengers and passers-by, took them behind roadside trees, killed them and left the bodies.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজানা সংখ্যক বাসযাত্রী ও পথচারী",
+        "displayEn": "Unknown number of bus passengers and passers-by",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484898,
+          "archiveUrl": "https://songramernotebook.com/archives/484898",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ চলাকালে বিহারি ও রাজকাররা রাতে এ মোড়ে এসে ওঁৎ পেতে থাকত। বাসের যাত্রী বা পথচারীদের পেয়েই তারা তাদেরকে ধরে রাস্তার পাশে গাছের আড়ালে নিয়ে হত্যা করে ফেলে রেখে যেত।"
+        }
+      ]
+    },
+    "khulna-pabla-duck-farm-mass-grave": {
+      "summaryBn": "নতুন রাস্তার মোড়ের কাছে যশোর-খুলনা মহাসড়কের দক্ষিণ পাশে পাবলা সরকারি হাঁস প্রজনন খামারে পাকিস্তানি সেনারা একটি ক্যাম্প স্থাপন করে। বিহারি ও স্থানীয় দোসরদের সহায়তায় তারা পাবলা, খালিশপুর ও দৌলতপুর এলাকা থেকে নিরীহ মানুষ ধরে এনে খামারে নির্যাতনের পর রাতে হত্যা করত এবং খামারের পাশের খোলা জায়গায় পুঁতে রাখত। স্বাধীনতার পর এ ধরনের বহু জায়গা থেকে নরকঙ্কাল উদ্ধার করা হয়।",
+      "summaryEn": "Pakistani troops set up a camp at the Pabla Government Duck Breeding Farm on the south side of the Jashore–Khulna highway near Notun Rastar Mor. With help from Biharis and local collaborators they seized civilians from Pabla, Khalishpur, Daulatpur and nearby areas, tortured them at the farm, killed them at night and buried them in the open ground beside it. Skeletons were recovered from many such places after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজানা সংখ্যক মানুষ",
+        "displayEn": "Unknown number of people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484898,
+          "archiveUrl": "https://songramernotebook.com/archives/484898",
+          "evidenceSnippetBn": "নতুন রাস্তার মোড়ের সন্নিকটে পাবলার আর একটি গণকবর হলো পাবলা সরকারি হাঁস প্রজনন খামার। যশোর-খুলনা মহাসড়কের দক্ষিণ পাশে অবস্থিত এ খামারে পাকবাহিনী একটি ক্যাম্প স্থাপন করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484898,
+          "archiveUrl": "https://songramernotebook.com/archives/484898",
+          "evidenceSnippetBn": "এসব লাশ তারা খামারের পার্শ্বস্থ খোলা জায়গায় পুঁতে রাখত। স্বাধীনতার পর এ রকম অনেক জায়গা থেকে নরকঙ্কাল উদ্ধার করা হয়েছে।"
+        }
+      ]
+    },
+    "khulna-daulatpur-bazar-ghat-killing-field": {
+      "summaryBn": "খুলনা মহানগরীর দৌলতপুর থানায় ভৈরব নদীর তীরের দৌলতপুর বাজার খেয়াঘাটের পাশে পানচাষী ভবনে রাজাকার ক্যাম্প স্থাপিত হয়। রাজাকাররা বিভিন্ন এলাকা থেকে লোক ধরে এনে ক্যাম্পে নির্যাতনের পর রাতে ঘাটে জবাই করে হত্যা করে লাশ নদীতে ফেলত; নিহতের কোনো পরিসংখ্যান নেই। ২৯ জুলাই তারা হাজী মুহসীন স্কুলের শিক্ষক এসএম হানিফের বাসা থেকে বিএল কলেজের ছাত্রনেতা রওনাকুল ইসলাম বাবর ও তার ভাই এসএম জাকির হোসেনকে ধরে নেয়; কয়েক দিন পর মহেশ্বরপাশা প্রাইমারি স্কুলের পাশে তাদের লাশ পাওয়া যায়।",
+      "summaryEn": "Razakars set up camp in the Panchashi Bhaban beside the Daulatpur Bazar ferry ghat on the Bhairab River, in Daulatpur thana of Khulna city. People seized from various areas were tortured at the camp and slaughtered at the ghat at night, their bodies thrown into the river; there is no count of the dead. On 29 July Razakars raided the home of Haji Muhsin School teacher S.M. Hanif and took away B.L. College student leader Raunakul Islam Babar and his brother S.M. Zakir Hossain, whose bodies were found days later beside Maheshwarpasha Primary School.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (২৯ জুলাই বাবর ও জাকিরকে অপহরণ)",
+        "displayEn": "1971 (Babar and Zakir abducted on 29 July)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজানা (কোনো পরিসংখ্যান নেই)",
+        "displayEn": "Unknown (no count exists)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "রওনাকুল ইসলাম বাবর (বিএল কলেজের ছাত্র)",
+        "এসএম জাকির হোসেন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484840,
+          "archiveUrl": "https://songramernotebook.com/archives/484840",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় এ ভবনে স্থাপিত হয় রাজাকার ক্যাম্প। রাজাকাররা প্রতিদিন বিভিন্ন এলাকা থেকে লোকজন ধরে এনে ক্যাম্পে নির্যাতন চালাত। রাতে এদের এই ঘাটে এনে জবাই করে হত্যা করত ও লাশ নদীতে ফেলে দিত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484840,
+          "archiveUrl": "https://songramernotebook.com/archives/484840",
+          "evidenceSnippetBn": "এখানে বসবাসরত বিএল কলেজের ছাত্র ও ছাত্র ইউনিয়নের নেতা রওনাকুল ইসলাম বাবর ও তার ভাই এসএম জাকির হোসেনকে রাজাকাররা ধরে নিয়ে যায় এবং কয়েক দিন পর মহেশ্বরপাশা প্রাইমারী স্কুলের পাশে তাদের গলিত লাশ পাওয়া যায়।"
+        }
+      ]
+    },
+    "khulna-chuknagar-massacre": {
+      "summaryBn": "খুলনা শহর থেকে প্রায় ৩২ কিলোমিটার পশ্চিমে ভদ্রা নদীর তীরে ডুমুরিয়া থানার চুকনগরে একাত্তরের ২০ মে খুলনা অঞ্চলের সবচেয়ে বড় গণহত্যাটি সংঘটিত হয়। যশোর, খুলনা, বাগেরহাট, সাতক্ষীরা, বরিশালসহ বিভিন্ন এলাকা থেকে নির্যাতিত হয়ে ভারতে যাওয়ার পথে অসংখ্য শরণার্থী এখানে জড়ো হয়েছিলেন। সেদিন বেলা এগারোটার দিকে সাতক্ষীরা সড়ক ধরে দুটি (মতান্তরে ৩-৪টি) ট্রাকে পাকিস্তানি সেনারা এসে শরণার্থীদের ওপর নির্বিচারে গুলি চালায়; চার-পাঁচ ঘণ্টায় ছয় থেকে দশ হাজার মানুষ নিহত হন বলে ধারণা করা হয়।",
+      "summaryEn": "On 20 May 1971 the largest massacre of the Khulna region took place at Chuknagar, on the Bhadra River in Dumuria thana, about 32 km west of Khulna city. Countless refugees fleeing persecution in Jashore, Khulna, Bagerhat, Satkhira, Barishal and elsewhere had gathered there as a transit point on the way to India. Around 11 a.m. Pakistani troops arrived along the Satkhira road in two trucks (three or four by other accounts) and fired indiscriminately on the refugees; an estimated six to ten thousand people were killed within four to five hours.",
+      "date": {
+        "iso": "1971-05-20",
+        "displayBn": "২০ মে ১৯৭১",
+        "displayEn": "20 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "আনুমানিক ৬,০০০–১০,০০০ জন নিহত বলে ধারণা করা হয়",
+        "displayEn": "Estimated 6,000–10,000 killed",
+        "perSource": [
+          {
+            "sourceId": "mia-bagerhater-itihas-v2",
+            "estimate": "6,000–10,000 (estimated)",
+            "note": "Liberation War Museum compilation citing Mia, Hasan, Muktijuddho Kosh Vol. 2, Biswas (ed.) and Mia's Mahanagari Khulna"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "mia-bagerhater-itihas-v2",
+          "entryAuthorBn": null,
+          "page": "২৮৪-২৮৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370613,
+          "archiveUrl": "https://songramernotebook.com/archives/370613",
+          "evidenceSnippetBn": "একাত্তরের ২০ মে খুলনার ডুমুরদিয়া থানার চুকনগরে সবচেয়ে বড় গণহত্যাটি সংঘটিত হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370613,
+          "archiveUrl": "https://songramernotebook.com/archives/370613",
+          "evidenceSnippetBn": "ছয় থেকে দশ হাজার বাঙালি সেদিন নিহত হয় বলে ধারণা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "১২৩-১২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370613,
+          "archiveUrl": "https://songramernotebook.com/archives/370613",
+          "evidenceSnippetBn": "এগারোটার দিকে সাতক্ষীরা সড়ক ধরে পাকবাহিনীর দু’টি ট্রাক (মতান্তরে ৩টি/৪টি) চুকনগরে এসে পৌছে এবং শরনার্থীদের ওপর নির্বিচারে গুলি করতে থাকে।"
+        },
+        {
+          "sourceId": "biswas-muktijuddhe-khulna-o-chuadanga",
+          "entryAuthorBn": null,
+          "page": "১৭৯-১৮২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370613,
+          "archiveUrl": "https://songramernotebook.com/archives/370613",
+          "evidenceSnippetBn": "২০ মে-এর কয়েকদিন আগে থেকে যশোর, খুলনা, বাগেরহাট, সাতক্ষীরা, বরিশালসহ বিভিন্ন এলাকা থেকে অসংখ্য শরনার্থী পাকহানাদার বাহিনী ও তাঁদের এদেশীয় দোসরদের হাতে অত্যাচারিত ও নির্যাতিত হয়ে বাঁচার তাগিদের ভারতে যাওয়ার জন্য এই চুকনগরে এসে আশ্রয় নেয়।"
+        },
+        {
+          "sourceId": "mia-mahanagari-khulna",
+          "entryAuthorBn": null,
+          "page": "৩৫২-৩৫৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370613,
+          "archiveUrl": "https://songramernotebook.com/archives/370613",
+          "evidenceSnippetBn": "চুকনগর এলাকাটি খুলনা শহর থেকে প্রায় ৩২ কিলোমিটার পশ্চিমে ভদ্রা নদীর তীরে অবস্থিত।"
+        }
+      ]
+    },
+    "khulna-sholua-bazar-killing-field": {
+      "summaryBn": "দৌলতপুরের কাছে রংপুর গ্রামের শলুয়া বাজার খুলনার অন্যতম বধ্যভূমি। ১৩৭৮ বঙ্গাব্দের ১ বৈশাখ (এপ্রিল ১৯৭১) পাকিস্তানি হানাদার বাহিনী হঠাৎ শলুয়া বাজারে হামলা চালিয়ে অসংখ্য বাঙালিকে গুলি করে হত্যা করে। গ্রামবাসী আজও প্রতি ১ বৈশাখে এই শহীদদের স্মরণ করে।",
+      "summaryEn": "Sholua Bazar in Rangpur village, near Daulatpur, is one of Khulna's killing fields. On 1 Baishakh 1378 of the Bengali calendar (April 1971) the Pakistani army suddenly attacked the bazar and shot dead countless Bengalis. Villagers still remember these martyrs every year on 1 Baishakh.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "১ বৈশাখ ১৩৭৮ বঙ্গাব্দ (এপ্রিল ১৯৭১)",
+        "displayEn": "1 Baishakh 1378 BS (April 1971)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য বাঙালি (সংখ্যা অজানা)",
+        "displayEn": "Countless Bengalis (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Annual commemoration by villagers on 1 Baishakh.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": "ড. শেখ গাউস মিয়া",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370612,
+          "archiveUrl": "https://songramernotebook.com/archives/370612",
+          "evidenceSnippetBn": "শলুয়া বাজার খুলনার অন্যতম একটি বধ্যভূমি। এটি দৌলতপুরের কাছে রংপুর গ্রামে অবস্থিত। ১ বৈশাখ ১৩৭৮ বঙ্গাব্দে হঠাত করে শলুয়াবাজারে হামলা চালিয়ে পাকহানাদার বাহিনী অসংখ্য বাঙালিকে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "khulna-azgara-killing-field": {
+      "summaryBn": "খুলনা শহর থেকে প্রায় ৩ কিলোমিটার উত্তরে আজগড়ায় ১৯৭১ সালে পাকিস্তানি বাহিনী ও তাদের দোসররা হত্যাযজ্ঞ চালায়। তারা বহু মানুষকে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে। নিহতদের মধ্যে কালিদাস চক্রবর্তী, ধীরেন্দ্র নাথ ঘোষাল, হীরালাল গোসাই ও অতুল চন্দ্র বাছাড়সহ কয়েকজনের নাম জানা যায়।",
+      "summaryEn": "At Azgara, about 3 km north of Khulna city, the Pakistani army and its collaborators carried out a massacre in 1971. Many people were lined up and shot. Among the victims the names of Kalidas Chakraborty, Dhirendra Nath Ghoshal, Hiralal Gosai, Atul Chandra Bachhar and several others are known.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (সংখ্যা অজানা)",
+        "displayEn": "Countless people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "কালিদাস চক্রবর্তী",
+        "ধীরেন্দ্র নাথ ঘোষাল",
+        "দৈবচরণ",
+        "হীরালাল গোসাই",
+        "মন্সুর শিখদার",
+        "বৈদ্যনাথ পাড়",
+        "অতুল চন্দ্র বাছাড়"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370649,
+          "archiveUrl": "https://songramernotebook.com/archives/370649",
+          "evidenceSnippetBn": "আজগড়া খুলনা শহর থেকে উত্তরে ৩ কিলোমিটার দূরে অবস্থিত। ১৯৭১ সালে আজগড়াতে হত্যাযজ্ঞ চালানো হয়। পাকবাহিনী ও তার দোসররা লাইন দিয়ে দাঁড় করিয়ে অসংখ্য মানুষকে গুলি করে হত্যা করেছিল।"
+        },
+        {
+          "sourceId": "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370649,
+          "archiveUrl": "https://songramernotebook.com/archives/370649",
+          "evidenceSnippetBn": "আজগড়ার গণহত্যার শিকার হয়েছিলেন, কালিদাস চক্রবর্তী, ধীরেন্দ্র নাথ ঘোষাল, দৈবচরণ, হীরালাল গোসাই, মন্সুর শিখদার, বৈদ্যনাথ পাড়, অতুল চন্দ্র বাছাড়সহ আরও অনেকে।"
+        }
+      ]
+    },
+    "khulna-sener-bazar-killing-field": {
+      "summaryBn": "খুলনা শহরের জেলখানা ঘাটের অপর পারে, শহর থেকে প্রায় ৩ কিলোমিটার দূরে রূপসা উপজেলার সেনের বাজারে ১৯৭১ সালের ১ মে পাকিস্তানি বাহিনী ও তাদের দোসররা ব্যাপক হত্যাকাণ্ড চালায়। বাজার ও আশপাশের বহু মানুষকে সেদিন গুলি করে হত্যা করা হয়, যাদের মধ্যে যজ্ঞেশ্বর একজন।",
+      "summaryEn": "On 1 May 1971 the Pakistani army and its collaborators carried out a large-scale killing at Sener Bazar in Rupsha upazila, across the river from Khulna city's Jail Ghat and about 3 km from the city. Many people from the bazar and its surroundings were shot dead that day, among them one Jogeshwar.",
+      "date": {
+        "iso": "1971-05-01",
+        "displayBn": "১ মে ১৯৭১",
+        "displayEn": "1 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সংখ্যা অজানা)",
+        "displayEn": "Many people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "যজ্ঞেশ্বর"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370650,
+          "archiveUrl": "https://songramernotebook.com/archives/370650",
+          "evidenceSnippetBn": "খুলনা শহরের জেলখানা ঘাটের অপর পারে শহর থেকে ৩ কিলোমিটার দূরে রূপসা উপজেলার সেনের বাজার। ১৯৭১ সাল্লের ১ মে পাক বাহিনী ও তাঁদের দোসররা সেনের বাজারে ব্যাপক হত্যাকাণ্ড চালায়।"
+        },
+        {
+          "sourceId": "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370650,
+          "archiveUrl": "https://songramernotebook.com/archives/370650",
+          "evidenceSnippetBn": "যজ্ঞেশ্বরসহ আরও অনেকে সেদিন নিহত হন।"
+        }
+      ]
+    },
+    "khulna-paikgacha-killing-field": {
+      "summaryBn": "১৯৭১ সালে পাকিস্তানি বাহিনী ও তাদের দোসররা খুলনার পাইকগাছা থানার সিলেমানপুর, সলুয়ার মুচিপাড়া ও বারোয়াড়ি বাজারসহ বিভিন্ন স্থানকে বধ্যভূমিতে পরিণত করে। বারোয়াড়ি বাজারের দর্জি গুরুপদ, তাঁর ছেলে অংশুপতি খোকন এবং মেয়ে মঞ্জু, ডলি ও পারুলকে রাজাকাররা একে একে গুলি করে হত্যা করে। মুক্তিযোদ্ধা স. ম. বাবর আলীর বিবরণ অনুযায়ী, গুরুপদর স্ত্রী গুরুদাসীকে ধরে ক্যাম্পে নিয়ে নির্যাতন করা হয়।",
+      "summaryEn": "In 1971 the Pakistani army and its collaborators turned several places in Paikgachha thana, Khulna — including Silemanpur, Solua Muchipara and Baroari Bazar — into killing grounds. Razakars shot dead Gurupada, a tailor of Baroari Bazar, his son Anshupati Khokon and his daughters Manju, Dolly and Parul one after another. According to freedom fighter S.M. Babar Ali, Gurupada's wife Gurudasi was taken to the camp and abused.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (গুরুপদর পরিবারের ৫ জনসহ)",
+        "displayEn": "Many people (including 5 members of Gurupada's family)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "গুরুপদ (দর্জি, বারোয়াড়ি বাজার)",
+        "অংশুপতি খোকন",
+        "মঞ্জু",
+        "ডলি",
+        "পারুল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370652,
+          "archiveUrl": "https://songramernotebook.com/archives/370652",
+          "evidenceSnippetBn": "খুলনার পাইকগাছা থানার বিভিন্ন স্থানকে পাকবাহিনী ও তাঁদের দোসর বাহিনী ১৯৭১ সালে বধ্যভূমিতে পরিণত করেছিল। এর মধ্যে সিলেমান পুর, সলুয়ার মুচিপাড়া ও বারোয়াড়ি বাজারের দর্জ্জি গুরুপদ, তার ছেলে অংশুপতি খোকন, মেয়ে মঞ্জু, ডলি ও পারুলকে একে একে গুলি করে হত্যা করেছিল রাজাকাররা।"
+        }
+      ]
+    },
+    "khulna-durjanimahal-massacre": {
+      "summaryBn": "১৯৭১ সালের ৭ মে খুলনার দুর্জনীমহল এলাকায় পাকিস্তানি সেনারা ও তাদের দোসররা নিধনযজ্ঞ চালায়। তারা গ্রামের বহু নারী, পুরুষ ও শিশুকে গুলি করে হত্যা করে। নিহতের সংখ্যা ও পরিচয় সূত্রে উল্লেখ নেই।",
+      "summaryEn": "On 7 May 1971 Pakistani troops and their collaborators carried out a massacre in the Durjanimahal area of Khulna. They shot dead many of the village's men, women and children. The source does not give the number or names of the victims.",
+      "date": {
+        "iso": "1971-05-07",
+        "displayBn": "৭ মে ১৯৭১",
+        "displayEn": "7 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নারী, পুরুষ ও শিশু (সংখ্যা অজানা)",
+        "displayEn": "Many men, women and children (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "sindaini-ekattorer-khulnar-gonokobor-o-badhyabhumi",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370651,
+          "archiveUrl": "https://songramernotebook.com/archives/370651",
+          "evidenceSnippetBn": "১৯৭১ সালে খুলনার দুর্জনীমহল এলাকায় পাক সেনারা ও তাঁদের দোসররা অনেক লোককে গুলি করে হত্যা করে। ১৯৭১ সালে ৭ মে দুর্জনীমহলে নিধনযজ্ঞ চালানো হয়েছিল। তারা এই গ্রামের অনেক নারী পুরুষ ও শিশুকে হত্যা করে।"
+        }
+      ]
+    },
+    "khulna-sholgatia-killing-field": {
+      "summaryBn": "ডুমুরিয়া উপজেলার রুদাঘরা ইউনিয়নের শোলগাতিয়ায় ভদ্রা নদীর পাশে পঞ্চানন তলা মহাশ্মশান-সংলগ্ন স্থানে জুন থেকে নভেম্বরের মধ্যে রাজাকার ও পাকিস্তানি সেনারা বহু মানুষকে হত্যা করে। জুলাইয়ের প্রথমার্ধে রুদাঘরার রাজাকার ক্যাম্পে মজিদ বাহিনীর আক্রমণের প্রতিশোধ নিতে রাজাকাররা ইউপি চেয়ারম্যান আবদুল কাদের মোড়ল ও তাঁর ১৬ বছরের ছেলেকে হত্যা করে এবং ১৪ জুলাই কয়েকজনকে ধরে এনে পঞ্চানন তলায় হত্যা করে, যাদের মধ্যে মিকশিমিলের পঞ্চানন বসু ছিলেন। এখানে নিহতদের মধ্যে ২৭ জনের নাম জানা গেছে।",
+      "summaryEn": "At Sholgatia in Rudaghara union of Dumuria upazila, beside the Panchanan Tala cremation ground on the Bhadra River, Razakars and Pakistani troops killed many people between June and November 1971. In revenge for an early-July attack on the Rudaghara Razakar camp by the Majid Bahini, which led most operations against Razakars in Dumuria, Razakars killed union chairman Abdul Kader Morol and his 16-year-old son, and on 14 July seized several people and killed them at Panchanan Tala, among them Panchanan Basu of Mikshimil. The names of 27 of those killed here are known.",
+      "date": {
+        "iso": "1971-07-14",
+        "displayBn": "১৪ জুলাই ১৯৭১ (জুন – নভেম্বর ১৯৭১ জুড়ে হত্যাকাণ্ড)",
+        "displayEn": "14 July 1971 (killings from June to November 1971)"
+      },
+      "casualties": {
+        "min": 27,
+        "max": null,
+        "displayBn": "বহু মানুষ; ২৭ জনের নাম জানা গেছে",
+        "displayEn": "Many people; 27 identified by name",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Many killed; 27 named",
+            "note": "Dibyadyuti Sarkar entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars",
+        "Peace Committee",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "দেলোয়ার হোসেন তোতা (ধামালিয়া)",
+        "গোলাজার আহমেদ বিশ্বাস (ধামালিয়া)",
+        "ফজর আলী সরদার (আন্দুলিয়া)",
+        "মকবুল হোসেন সরদার (আন্দুলিয়া)",
+        "ইউসুফ আলী সরদার (আন্দুলিয়া)",
+        "পঞ্চানন বসু (মিকশিমিল)",
+        "জ্যোতিন সাধু খাঁ (খরসঙ্গ)",
+        "নজরুল সরদার (খরসঙ্গ)",
+        "রতন কুমার ধোপা (রুদাঘরা)",
+        "শুকুর সরদার (হাসানপুর)",
+        "কালীদাসী পাটনি",
+        "আবু জাফর খান (রুদাঘরা)",
+        "হাসান আলী ফকির (রুদাঘরা, ডুমুরিয়া)",
+        "আবদুল কাদের মোড়ল (হাসানপুর)",
+        "আবদুর রাজ্জাক মোড়ল (হাসানপুর)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "দিব্যদ্যুতি সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503670,
+          "archiveUrl": "https://songramernotebook.com/archives/503670",
+          "evidenceSnippetBn": "শোলগাতিয়া বধ্যভূমি (ডুমুরিয়া, খুলনা) খুলনা জেলার ডুমুরিয়া উপজেলার রুদাঘরা ইউনিয়নে অবস্থিত। এখানে জুন থেকে নভেম্বর মাসের মধ্যে অনেক মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "দিব্যদ্যুতি সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503670,
+          "archiveUrl": "https://songramernotebook.com/archives/503670",
+          "evidenceSnippetBn": "এরপর ১৪ই জুলাই রুদাঘরা ও ধামালিয়া ইউনিয়নের রাজাকাররা বেশ কয়েকজন ব্যক্তিকে ধরে এনে শোলগাতিয়ার পঞ্চানন তলায় হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "দিব্যদ্যুতি সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503670,
+          "archiveUrl": "https://songramernotebook.com/archives/503670",
+          "evidenceSnippetBn": "শোলগাতিয়া বধ্যভূমিতে নিহতদের মধ্যে ২৭ জনের নাম জানা গেছে।"
+        }
+      ]
+    },
+    "khulna-pipraile-charabari-ghat-killing-field": {
+      "summaryBn": "ফুলতলা উপজেলার পিঁপরাইল খালের তীরে জামিরা বাজারে রাজাকার ক্যাম্প ছিল; কাছের চারাবাড়ি ঘাটে এপ্রিল থেকে ডিসেম্বর পর্যন্ত ফুলতলা, ডুমুরিয়া প্রভৃতি এলাকা থেকে ধরে আনা শত শত মানুষকে হত্যা করে খালে ভাসিয়ে দেওয়া হয়। সবচেয়ে মর্মান্তিক ঘটনায়, আগস্টের পর ডুমুরিয়ার রাজাকার কমান্ডার গাউসুল আযম হাদীর নেতৃত্বে রাজাকার ও পাকিস্তানি সেনারা ধামালিয়ায় হামলার পর নিরাপত্তার মিথ্যা আশ্বাস দিয়ে গ্রামবাসীকে আত্মসমর্পণ করায় এবং তাদের মধ্য থেকে শতাধিক যুবককে বেছে নিয়ে এই ঘাটে ব্রাশফায়ারে হত্যা করে। ঘাটে শহীদদের স্মরণে একটি স্মৃতিফলক রয়েছে।",
+      "summaryEn": "Razakars kept a camp at Jamira Bazar on the Pipraile canal in Phultala upazila; at the nearby Charabari Ghat, hundreds of people seized from Phultala, Dumuria and elsewhere were killed between April and December and their bodies set adrift in the canal. In the worst incident, after August a joint force of Razakars and Pakistani troops led by Dumuria Razakar commander Gausul Azam Hadi attacked Dhamalia, then lured the villagers into surrendering with false promises of safety, picked out more than a hundred young men and killed them by brush-fire at the ghat. A memorial plaque to the martyrs stands at the ghat.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (ধামালিয়ার যুবকদের হত্যা আগস্ট-পরবর্তী)",
+        "displayEn": "April – December 1971 (Dhamalia youths killed after August)"
+      },
+      "casualties": {
+        "min": 100,
+        "max": null,
+        "displayBn": "শত শত মানুষ; একটি ঘটনাতেই শতাধিক যুবক",
+        "displayEn": "Hundreds; over 100 young men in a single massacre",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Over 100 young men of Dhamalia; 27 named",
+            "note": "Parvin Sultana entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Over 100 young men (51 identified through interviews); hundreds killed April–December",
+            "note": "Molla Amir Hossain entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars",
+        "Peace Committee",
+        "Pakistan Army",
+        "Razakar commander Gausul Azam Hadi"
+      ],
+      "namedMartyrs": [
+        "সবুর বিশ্বাস (ধামালিয়া)",
+        "ছোট বুড়া মোল্লা (ধামালিয়া)",
+        "গনি মোল্লা (ধামালিয়া)",
+        "আব্দুল জোয়াদ্দার (ধামালিয়া)",
+        "শফিউদ্দিন জোয়াদ্দার (ধামালিয়া)",
+        "আহাদ আলী মোড়ল (ধামালিয়া)",
+        "মোজাহার তরফদার (ধামালিয়া)",
+        "জামাল সরদার (পিঁপরাইল)",
+        "জালাল বিশ্বাস (পিঁপরাইল)",
+        "ওহাব আলী গাজী (পিঁপরাইল)",
+        "আবু বকর মোল্লা (পিঁপরাইল)",
+        "আফছার চৌধুরী (কাটেঙ্গা)",
+        "সিদ্দিক মোল্লা (কাটেঙ্গা)",
+        "গোলাম নবী (ডাউকোনা)",
+        "ইমান আলী (ডাউকোনা)"
+      ],
+      "memorialStatus": "Memorial plaque for the martyrs at Charabari Ghat.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "পারভীন সুলতানা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500664,
+          "archiveUrl": "https://songramernotebook.com/archives/500664",
+          "evidenceSnippetBn": "এ খালের তীরে জামিরা বাজারে ছিল রাজাকার ক্যাম্প। বাজারের কাছেই খাল পারাপারের ঘাট, যা চারাবাড়ি ঘাট নামে পরিচিত। মুক্তিযুদ্ধকালে হানাদার বাহিনী ও তাদের দোসর রাজাকার কর্তৃক বহু বাঙালিকে চারাবাড়ি ঘাটে ধরে এনে হত্যা করা হয় এবং হত্যার পর লাশ খালে ভাসিয়ে দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "পারভীন সুলতানা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500664,
+          "archiveUrl": "https://songramernotebook.com/archives/500664",
+          "evidenceSnippetBn": "এসময় রাজাকাররা তাদের মধ্য থেকে শতাধিক যুবককে বেছে নিয়ে বাকি গ্রামবাসীকে ছেড়ে দেয়। বিশ্বাসঘাতক রাজাকাররা এরপর যুবকদের পিঁপরাইল চারাবাড়ি ঘাটে নিয়ে ব্রাশ ফায়ার করে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "পারভীন সুলতানা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500664,
+          "archiveUrl": "https://songramernotebook.com/archives/500664",
+          "evidenceSnippetBn": "চারাবাড়ি ঘাটে শহীদদের স্মরণে একটি স্মৃতিফলক রয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485070,
+          "archiveUrl": "https://songramernotebook.com/archives/485070",
+          "evidenceSnippetBn": "সাক্ষাৎকারের মাধ্যমে মাত্র ৫১ জনের পরিচয় উদ্ধার করা গেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485070,
+          "archiveUrl": "https://songramernotebook.com/archives/485070",
+          "evidenceSnippetBn": "এপ্রিল থেকে ডিসেম্বর পর্যন্ত রাজাকাররা এ ঘাটে শত শত লোককে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "khulna-atra-mass-grave": {
+      "summaryBn": "খুলনা-যশোর রোডসংলগ্ন আটরা শিল্প এলাকায় আলীম জুট মিলসের ভেতরের আটরা শ্রীনাথ মাধ্যমিক বিদ্যালয়ের দক্ষিণের তৎকালীন জনবসতিহীন এলাকায় পাকিস্তানি সেনা ও অবাঙালিরা বহু নিরীহ বাঙালিকে গুলি করে হত্যা করে। দুই রাস্তার সংযোগস্থলের পাশের খেজুর বাগানে প্রায় ৩০ জনকে হত্যা করে সেখানেই গণকবর দেওয়া হয়। দূরদূরান্ত থেকে আসা এই মানুষদের পরিচয় জানা যায়নি।",
+      "summaryEn": "In the then-uninhabited area south of Atra Srinath Secondary School, inside the Alim Jute Mills compound in the Atra industrial area beside the Khulna–Jashore road, Pakistani troops and non-Bengalis shot many innocent Bengalis. About 30 people were killed at a date-palm grove near a road junction and buried there in a mass grave. The victims had come from far away and have never been identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 30,
+        "max": 30,
+        "displayBn": "প্রায় ৩০ জন (গণকবরে); এলাকায় আরও বহু",
+        "displayEn": "About 30 (in the mass grave); many more in the area",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "About 30 shot and buried in one grave",
+            "note": "Parvin Sultana entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "পারভীন সুলতানা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496776,
+          "archiveUrl": "https://songramernotebook.com/archives/496776",
+          "evidenceSnippetBn": "খুলনা জেলার ফুলতলা উপজেলায় অবস্থিত। মুক্তিযুদ্ধের সময় পাকবাহিনী ও অবাঙালিরা এখানে বহু লােককে হত্যা করে কবর দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "পারভীন সুলতানা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496776,
+          "archiveUrl": "https://songramernotebook.com/archives/496776",
+          "evidenceSnippetBn": "পাকহানাদার বাহিনী এখানে ৩০ জনের মতাে নিরীহ বাঙালিকে ধরে এনে গুলি করে হত্যা করে। হত্যার পর তাদের একই স্থানে গণকবর দেয়া হয়।"
+        }
+      ]
+    },
+    "khulna-deyara-massacre": {
+      "summaryBn": "দিঘলিয়া থানার দেয়াড়া গ্রামে প্রায় ৩০০ বিহারির বসবাস ছিল এবং ১৯৭১ সালের আগস্টে সেখানে রাজাকার ক্যাম্প স্থাপিত হয়। আগস্টের শেষ দিকে ক্যাম্প কমান্ডার শওকতের নেতৃত্বে রাজাকার ও বিহারিরা গ্রামে আকস্মিক হামলা চালিয়ে লুটপাট-অগ্নিসংযোগ ও হত্যাকাণ্ড ঘটায়। বাঙালিদের রক্ষায় সচেষ্ট উদারমনা আজিম বিহারিকেও তারা হত্যা করে; এ হামলায় তিনিসহ মোট ৯ জন নিহত হন এবং স্থানীয়রা লাশগুলো গণকবর দেয়।",
+      "summaryEn": "About 300 Biharis lived in Deyara village in Dighalia thana, where a Razakar camp was set up in August 1971. Late that month Razakars and Biharis led by camp commander Shawkat raided the village, looting, burning homes and killing. They also killed Azim Bihari, a liberal-minded man who had tried to protect Bengalis; nine people in all, including him, died in the attack, and local people buried the bodies in a mass grave.",
+      "date": {
+        "iso": "1971-08",
+        "displayBn": "আগস্ট ১৯৭১ (মাসের শেষ দিকে)",
+        "displayEn": "Late August 1971"
+      },
+      "casualties": {
+        "min": 9,
+        "max": 9,
+        "displayBn": "৯ জন (আজিম বিহারিসহ)",
+        "displayEn": "9 (including Azim Bihari)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "9 killed (Azim Bihari and 8 others)",
+            "note": "Molla Amir Hossain entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators",
+        "Razakar camp commander Shawkat (Shawkat Mia)"
+      ],
+      "namedMartyrs": [
+        "আজিম বিহারি"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484844,
+          "archiveUrl": "https://songramernotebook.com/archives/484844",
+          "evidenceSnippetBn": "দিঘলীয়া থানার দেয়াড়া গ্রামে প্রায় ৩০০ বিহারি বসবাস করত। ১৯৭১ সালের আগস্ট মাসে এ গ্রামে রাজাকার ক্যাম্প স্থাপিত হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484844,
+          "archiveUrl": "https://songramernotebook.com/archives/484844",
+          "evidenceSnippetBn": "হত্যালীলা চরিতার্থ করার পর তারা চলে গেলে স্থানীয় লোকজন বিভিন্ন জায়গায় পড়ে থাকা লাশগুলো গণকবর দেয়। এ হামলায় আজিম বিহারি ছাড়াও ৮ জন নিহত হয়।"
+        }
+      ]
+    },
+    "khulna-nikeripara-mosque-mass-grave": {
+      "summaryBn": "খালিশপুর ও দৌলতপুরের বিপরীতে ভৈরব নদীর অপর তীরে দিঘলিয়া থানার বারাকপুর গ্রামে রবিকান্ত বিশ্বাস ও ডা. হরিহর রায়ের পরিত্যক্ত বাড়িতে শরীফ আনোয়ার হোসেনের নেতৃত্বে এক কোম্পানি রাজাকারের ক্যাম্প স্থাপিত হয়, যারা এলাকায় লুটপাট, ধর্ষণ ও সন্ত্রাস চালায়। এপ্রিলের শেষ দিকে রাজাকাররা নিকেরীপাড়া মসজিদের পাশে অজ্ঞাতপরিচয় ৬-৭ জনকে হত্যা করে; পরে স্থানীয়রা মসজিদের পাশেই তাদের গণকবর দেয়।",
+      "summaryEn": "Across the Bhairab from Khalishpur and Daulatpur, a company of Razakars under Sharif Anwar Hossain set up camp in the abandoned houses of Robikanta Biswas and Dr. Harihar Roy at Barakpur village in Dighalia thana and spread terror through looting and rape. In late April Razakars killed six or seven unidentified people beside the Nikeripara mosque; local people later buried them in a mass grave beside the mosque.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিলের শেষ দিক, ১৯৭১",
+        "displayEn": "Late April 1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 7,
+        "displayBn": "৬-৭ জন অজ্ঞাতপরিচয় ব্যক্তি",
+        "displayEn": "6–7 unidentified people",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "6–7 unidentified",
+            "note": "Molla Amir Hossain entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars",
+        "Local collaborators",
+        "Razakar commander Sharif Anwar Hossain"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484845,
+          "archiveUrl": "https://songramernotebook.com/archives/484845",
+          "evidenceSnippetBn": "খালিশপুর ও দৌলতপুর সংলগ্ন ভৈরব নদীর অপর তীরে দিঘলিয়া থানার বারাকপুর গ্রামের রবিকান্ত বিশ্বাস ও ডা. হরিহর রায়ের পরিত্যক্ত বাড়িতে শরীফ আনোয়ার হোসেনের নেতৃত্বে রাজাকার ক্যাম্প স্থাপিত হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোল্লা আমীর হোসেন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484845,
+          "archiveUrl": "https://songramernotebook.com/archives/484845",
+          "evidenceSnippetBn": "এপ্রিল মাসের শেষের দিকে নিকেরীপাড়া মসজিদের পাশে অজ্ঞাতনামা ৬-৭ জন লোককে রাজাকাররা হত্যা করে। পরে স্থানীয় মানুষ মসজিদের পাশে তাদের লাশ গণকবর দেয়।"
+        }
+      ]
+    },
+    "khulna-ranai-bakultala-killing-field": {
+      "summaryBn": "মে মাসের মধ্যে ডুমুরিয়া থানার বিভিন্ন গ্রামের হিন্দু সম্প্রদায়ের মানুষ ভারতে চলে গেলে পাকিস্তানি সেনা, রাজাকার ও তাদের সহযোগীরা এলাকায় থেকে যাওয়া মুসলমানদের সর্বস্ব কেড়ে নিয়ে বিভিন্ন বধ্যভূমিতে হত্যা করে। এগুলোর মধ্যে খর্ণিয়া-শাহাপুর সড়কের পাশে ভদ্রা নদীর তীরে রাণাই গ্রামের বকুলতলা উল্লেখযোগ্য, যেখানে পথিক ও মুক্তিযুদ্ধের পক্ষের নিকটবর্তী গ্রামবাসীদের নির্যাতন করে হত্যা করা হতো। নিহতদের সবার পরিচয় উদ্ধার করা যায়নি।",
+      "summaryEn": "After Hindu residents of many villages in Dumuria thana had fled to India by May 1971, the Pakistan Army, Razakars and their collaborators robbed and killed the Muslims who remained at several killing grounds. Prominent among them was Bakultala in Ranai village, beside the Kharnia–Shahapur road on the bank of the Bhadra River, where travellers and pro-liberation villagers from nearby were tortured and killed. Not all the victims have been identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মে মাসের পর)",
+        "displayEn": "1971 (after May)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজানা (নিহত সকলের পরিচয় উদ্ধার হয়নি)",
+        "displayEn": "Unknown (not all victims identified)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars",
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ সুলতান আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484674,
+          "archiveUrl": "https://songramernotebook.com/archives/484674",
+          "evidenceSnippetBn": "এ সকল বধ্যভূমির মধ্যে খর্ণিয়া- শাহাপুর সড়কের পাশে ভদ্রা নদীর তীরে রাণাই গ্রামের বকুলতলা, খর্ণিয়া খেয়াঘাট উল্লেখযোগ্য। এ সকল বধ্যভূমিতে রাজাকাররা বিভিন্ন সময় পথিক ও নিকটবর্তী গ্রামের মুক্তিযুদ্ধের স্বপক্ষের মানুষকে বিভিন্নভাবে নির্যাতন করে হত্যা করে।"
+        }
+      ]
+    },
+    "khulna-kharnia-kheyaghat-killing-field": {
+      "summaryBn": "ডুমুরিয়া থানার খর্ণিয়া খেয়াঘাট ছিল মুক্তিযুদ্ধের সময় রাজাকারদের ব্যবহৃত উল্লেখযোগ্য বধ্যভূমিগুলোর একটি। মে মাসে এলাকার হিন্দুরা ভারতে চলে যাওয়ার পর রাজাকাররা পথিক ও আশপাশের গ্রামের মুক্তিযুদ্ধের সমর্থকদের ধরে এনে নির্যাতনের পর এখানে হত্যা করত। নিহতদের সবার পরিচয় পাওয়া যায়নি।",
+      "summaryEn": "The Kharnia ferry ghat in Dumuria thana was one of the notable killing grounds used by Razakars during the war. After the area's Hindus fled to India in May 1971, Razakars brought travellers and supporters of the liberation struggle from nearby villages here, tortured them and killed them. Not all the victims have been identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মে মাসের পর)",
+        "displayEn": "1971 (after May)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজানা (নিহত সকলের পরিচয় উদ্ধার হয়নি)",
+        "displayEn": "Unknown (not all victims identified)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars",
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মোহাম্মদ সুলতান আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484674,
+          "archiveUrl": "https://songramernotebook.com/archives/484674",
+          "evidenceSnippetBn": "এ সকল বধ্যভূমির মধ্যে খর্ণিয়া- শাহাপুর সড়কের পাশে ভদ্রা নদীর তীরে রাণাই গ্রামের বকুলতলা, খর্ণিয়া খেয়াঘাট উল্লেখযোগ্য। এ সকল বধ্যভূমিতে রাজাকাররা বিভিন্ন সময় পথিক ও নিকটবর্তী গ্রামের মুক্তিযুদ্ধের স্বপক্ষের মানুষকে বিভিন্নভাবে নির্যাতন করে হত্যা করে। এ সকল বধ্যভূমিতে নিহত সকলের পরিচয় উদ্ধার করা সম্ভব হয়নি।"
+        }
+      ]
+    }
+  }
+}
