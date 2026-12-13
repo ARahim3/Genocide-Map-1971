@@ -1047,15 +1047,25 @@
         "displayEn": "November 1971 (late in the war)"
       },
       "casualties": {
-        "min": null,
+        "min": 5,
         "max": null,
-        "displayBn": "৫ জন যুবক (প্রত্যক্ষদর্শীর ভাষ্য অনুযায়ী)",
-        "displayEn": "5 young men (per eyewitness account)",
+        "displayBn": "৫ জন",
+        "displayEn": "5",
         "perSource": [
           {
             "sourceId": "songramernotebook",
             "estimate": "5 young men buried in one grave (3 unidentified)",
             "note": "Eyewitness Chandali of Samta village and others"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Matiar, Abdur Rashid and others — 5 buried",
+            "note": "Compiled entry on Kalaroa"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5 buried at Jamtala",
+            "note": "Kalaroa list (archive post)"
           }
         ]
       },
@@ -1079,6 +1089,33 @@
           "archivePostId": 372128,
           "archiveUrl": "https://songramernotebook.com/archives/372128",
           "evidenceSnippetBn": "যশোর-সাতক্ষীরা মহাসড়কের পাশে জামতলা বাজারের কাছে ৭১’র একটি গণকবর রয়েছে। স্থানীয়ভাবে এটাকে পাঁচ কবর বা পাকা মাজার বলা হয়। জেলা সদর সড়ক পথে ৩৫ কিলোমিটার দূরে শার্শা উপজেলায় এটির অবস্থান।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372367,
+          "archiveUrl": "https://songramernotebook.com/archives/372367",
+          "evidenceSnippetBn": "কলারোয়া পাঁচনল গ্রামের মতিয়ার ও রশিদকে পাক বাহিনী বাড়ি থেকে তুলে নিয়ে শার্শার জামতলায় ব্রাশ ফায়ারে হত্যা করে। জামতলা গণকবরে তাঁদের সমাহিত করা হয়। বটগাছসহ বিভিন্ন গাছপালায় ঢাকা এই গণকবরটি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484290,
+          "archiveUrl": "https://songramernotebook.com/archives/484290",
+          "evidenceSnippetBn": "পার্শ্ববর্তী শার্শা থানার জামতলা নামক স্থানে কলারোয়ার পাচনল গ্রামের মতিয়ার ও আব্দুর রশিদসহ অজ্ঞাত ৫ জনকে গণকবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372365,
+          "archiveUrl": "https://songramernotebook.com/archives/372365",
+          "evidenceSnippetBn": "ও পার্শ্ববর্তী শার্শার জামতলায় (৫জন)"
         }
       ]
     },

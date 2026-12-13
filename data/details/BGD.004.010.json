@@ -1,0 +1,1037 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.010",
+    "district": "Satkhira",
+    "districtBn": "সাতক্ষীরা",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "satkhira-shyamnagar-thana-killing-field": {
+      "summaryBn": "শ্যামনগর থানা ভবন ও উপজেলা পরিষদ সংলগ্ন আনসার-ভিডিপি অফিস ভবনে মুক্তিযুদ্ধকালে পাকবাহিনীর ক্যাম্প ছিল। স্থানীয় রাজাকার, আলবদর ও পাকবাহিনী এলাকার মুক্তিযুদ্ধের সমর্থক, সাধারণ মানুষ ও নারীদের এখানে ধরে এনে নির্যাতন করত এবং তাঁদের বেশির ভাগকে হত্যা করে। স্বাধীনতার পর উপজেলা চত্বরের আশপাশে মানুষের হাড়, শাঁখা-চুড়ি ও কাপড়ের টুকরা পাওয়া যায়।",
+      "summaryEn": "During the war the Pakistan Army kept a camp in the Shyamnagar thana building and the Ansar-VDP office beside the Upazila Parishad. Local Razakars, Al-Badr and the army brought in pro-liberation supporters, ordinary people and women, tortured them, and killed most of them. After independence, human bones, conch-shell bangles and torn clothing were found around the present Upazila Chattar.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless people",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Countless people killed; most of those detained at the camp were killed",
+            "note": "Mizanur Rahman entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মিজানুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503667,
+          "archiveUrl": "https://songramernotebook.com/archives/503667",
+          "evidenceSnippetBn": "শ্যামনগর থানা ভবন ও উপজেলা পরিষদ সংলগ্ন আনসার-ভিডিপি অফিস ভবনে পাকবাহিনীর ক্যাম্প ছিল। তারা এলাকার মুক্তিযুদ্ধের সমর্থক, সাধারণ মানুষ ও নারীদের এ ক্যাম্পে ধরে এনে নির্যাতন চালাত। তাদের অধিকাংশই হত্যার শিকার হয়।"
+        }
+      ]
+    },
+    "satkhira-gopalpur-mass-grave": {
+      "summaryBn": "সাতক্ষীরার শ্যামনগর উপজেলার গোপালপুরে ১৯৭১ সালের আগস্ট মাসে পাকসেনা ও রাজাকাররা পাঁচজনকে হত্যা করে কবর দেয়। নিহতদের মধ্যে ছিলেন সুবেদার ইলিয়াস খান, তাঁর স্ত্রী খুলনার ক্রিসেন্ট জুট মিলসের প্রশাসনিক কর্মকর্তা শাহিদা বেগম, ফরিদপুরের ছাত্র আবুল কালাম আজাদ, রাজশাহী বিশ্ববিদ্যালয়ের ছাত্র মো. আব্দুল কাদের এবং ঢাকা বিশ্ববিদ্যালয়ের এক অজ্ঞাতনামা ছাত্র।",
+      "summaryEn": "In August 1971 Pakistani soldiers and Razakars killed five people at Gopalpur in Shyamnagar and buried them there. They were Subedar Ilias Khan; his wife Shahida Begum, an administrative officer at Crescent Jute Mills, Khulna; Abul Kalam Azad, a student from Faridpur; Md. Abdul Kader, a Rajshahi University student; and an unnamed Dhaka University student.",
+      "date": {
+        "iso": "1971-08",
+        "displayBn": "আগস্ট ১৯৭১",
+        "displayEn": "August 1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": 5,
+        "displayBn": "৫ জন",
+        "displayEn": "5",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "5 killed and buried",
+            "note": "Mizanur Rahman entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "সুবেদার ইলিয়াস খান",
+        "শাহিদা বেগম",
+        "আবুল কালাম আজাদ",
+        "মো. আব্দুল কাদের"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "মিজানুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498665,
+          "archiveUrl": "https://songramernotebook.com/archives/498665",
+          "evidenceSnippetBn": "আগস্ট মাসে পাকসেনা ও রাজাকার রা এখানে পাঁচজনকে হত্যার পর কবর দেয়। তারা হলেন- সুবেদার ইলিয়াস খান, তার স্ত্রী শাহিদা বেগম (প্রশাসনিক কর্মকর্তা, ক্রিসেট জুট মিলস লিমিটেড, খুলনা), আবুল কালাম আজাদ (ছাত্র, ফরিদপুর), মো. আব্দুল কাদের (ছাত্র, রাজশাহী বিশ্ববিদ্যালয়) এবং ঢাকা বিশ্ববিদ্যালয়ের একজন ছাত্র।"
+        }
+      ]
+    },
+    "satkhira-katkhali-killing-field": {
+      "summaryBn": "শ্যামনগর ইউনিয়নে চুনার নদীর পাড়ে কাতখালির খেয়াঘাট সংলগ্ন স্থানে এপ্রিল থেকে ডিসেম্বর পর্যন্ত স্থানীয় রাজাকার, আলবদর ও পাকবাহিনী নিরীহ বাঙালিদের ধরে এনে হত্যা করে; জ্ঞানকোষ অনুযায়ী নিহতের সংখ্যা কয়েক হাজার। লাশ নদীতে ভাসত বা চরে পড়ে থাকত। স্বাধীনতার পর নদীর চরে বিপুল পরিমাণ হাড়, মাথার খুলি ও ব্যবহার্য জিনিসপত্র পাওয়া যায়; ২০০২ সালে এখানে একটি নামফলক বসানো হয়।",
+      "summaryEn": "From April to December 1971, local Razakars, Al-Badr and the Pakistan Army brought unarmed Bengalis to the ferry ghat at Katkhali on the Chunar River in Shyamnagar Union and killed them; the encyclopedia puts the toll at several thousand. Bodies floated in the river or lay on its banks. After independence large quantities of bones, skulls and personal items were found on the riverbank; a name plaque was installed in 2002.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "April – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েক হাজার নিরীহ বাঙালি",
+        "displayEn": "Several thousand unarmed Bengalis",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Several thousand",
+            "note": "Mizanur Rahman entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A name plaque was installed at the site on 16 December 2002 by Shyamnagar Shaheed Smriti Pathagar.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মিজানুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497983,
+          "archiveUrl": "https://songramernotebook.com/archives/497983",
+          "evidenceSnippetBn": "শ্যামনগর ইউনিয়নের চুনার নদীর একপাশে কাতখালি অবস্থিত। ১৯৭১ সালে সেখানে একটি খেয়াঘাট ছিল। খেয়াঘাট সংলগ্ন স্থানে স্থানীয় রাজাকার, আলবদর- ও পাকবাহিনীর লোকেরা কয়েক হাজার নিরীহ বাঙালিকে ধরে এনে নিষ্ঠুরভাবে হত্যা করে।"
+        }
+      ]
+    },
+    "satkhira-dinesh-karmakar-house-killing-field": {
+      "summaryBn": "সাতক্ষীরা টাউন স্কুলের (বর্তমানে সরকারি বালক বিদ্যালয়) পেছনে দীনেশ কর্মকারের বাড়িতে পাকবাহিনী ও তাদের দোসররা মুক্তিকামী বাঙালিদের ধরে এনে হত্যা করত। ২০ এপ্রিল ভারতগামী কয়েকশ শরণার্থী হাইস্কুলে আশ্রয় নিলে পরদিন সন্ধ্যায় তাঁদের এই বাড়িতে নিয়ে হত্যা করা হয়। স্বাধীনতার পর বাড়িটি থেকে প্রায় ৪০০ মানুষের মাথার খুলি ও কঙ্কাল উদ্ধার হয়; এখন সেখানে বসতবাড়ি, কোনো স্মৃতিচিহ্ন নেই।",
+      "summaryEn": "Pakistani forces and their collaborators used Dinesh Karmakar's house, behind Satkhira Town School (now the Govt. Boys' High School), to kill pro-liberation Bengalis. After some 400–500 refugees bound for India sheltered at the high school on 20 April 1971, they were killed at this house the following evening. About 400 skulls and skeletons were recovered from the house after independence; the site is now built over with homes and carries no memorial.",
+      "date": {
+        "iso": "1971-04-21",
+        "displayBn": "২১ এপ্রিল ১৯৭১ (সন্ধ্যা)",
+        "displayEn": "21 April 1971 (evening)"
+      },
+      "casualties": {
+        "min": 400,
+        "max": null,
+        "displayBn": "প্রায় ৪০০ (স্বাধীনতার পর উদ্ধার হওয়া খুলি ও কঙ্কাল)",
+        "displayEn": "~400 (skulls and skeletons recovered after independence)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "~400 skulls and skeletons recovered",
+            "note": "Mizanur Rahman entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "4–5 hundred refugees who had sheltered at the high school were killed",
+            "note": "Local account (archive post)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; the house was sold and residences now stand on the site. Locals point to a small pond behind the Govt. Boys' High School as the grave.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মিজানুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484842,
+          "archiveUrl": "https://songramernotebook.com/archives/484842",
+          "evidenceSnippetBn": "সাতক্ষীরা টাউন স্কুলের (বর্তমানে সরকারি বালক বিদ্যালয়) পেছনে দীনেশ কর্মকারের বাড়ি। স্বাধীনতার পর এই বাড়ি থেকে উদ্ধার করা হয় প্রায় ৪০० মানুষের মাথার খুলি ও কঙ্কাল। পাকহানাদার ও তাদের দোসররা এখানে এই কর্মকারের বাড়িতে বাঙালি মুক্তিকামীদের ধরে নৃশংসভাবে হত্যা করত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372342,
+          "archiveUrl": "https://songramernotebook.com/archives/372342",
+          "evidenceSnippetBn": "১৯৭১ সালের ২০ এপ্রিল দেশের বিভিন্ন এলাকা থেকে আগত ৪/৫শ’ নির্যাতিত মুক্তিকামী মানুষ ভারতে যাওয়ার উদ্দেশ্যে সাতক্ষীরা এসে হাইস্কুলে আশ্রয় নেয়। পরদিন সন্ধ্যায় পাক হানাদার বাহিনী ও তাঁদের দোসররা স্কুলের পিছনে দীনেশ কর্মকারের বাড়িতে গিয়ে মুক্তিকামীদের নৃশংসভাবে হত্যা করে।"
+        }
+      ]
+    },
+    "satkhira-gobindakati-bil-massacre": {
+      "summaryBn": "১২ এপ্রিল ১৯৭১ পাকিস্তানি সেনারা সাতক্ষীরা সদর থানার গোবিন্দকাটি বিলে কলারোয়ার মাহমুদপুর গ্রামের আফসার উদ্দীনকে গুলি করে হত্যা করে। একই দিন একই স্থানে মনিরামপুর থানার ছিয়ানব্বই গ্রাম থেকে আসা ভারতগামী দুই-তিনশ শরণার্থীকে সারি বেঁধে দাঁড় করিয়ে ব্রাশ ফায়ার করা হয়; এতে ৩০-৪০ জন নিহত ও শতাধিক আহত হন। সূত্রমতে এ হত্যার মূল হোতা ছিল দুই রাজাকার কমান্ডার।",
+      "summaryEn": "On 12 April 1971 Pakistani soldiers shot dead Afsar Uddin of Mahmudpur, Kalaroa, in the Gobindakati wetland of Satkhira Sadar thana. The same day, at the same spot, they lined up a group of two to three hundred India-bound refugees from Chhiyanobboi village in Monirampur and opened fire, killing 30–40 and wounding more than a hundred. The source names two Razakar commanders as the chief instigators.",
+      "date": {
+        "iso": "1971-04-12",
+        "displayBn": "১২ এপ্রিল ১৯৭১",
+        "displayEn": "12 April 1971"
+      },
+      "casualties": {
+        "min": 30,
+        "max": 40,
+        "displayBn": "৩০-৪০ জন শরণার্থী নিহত, শতাধিক আহত",
+        "displayEn": "30–40 refugees killed, over 100 wounded",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "30–40 killed, 100+ wounded (plus Afsar Uddin)",
+            "note": "Compiled entry on Kalaroa"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Wajed Ali of Kashiadanga (Razakar commander)",
+        "Matiar Rahman of Jhaudanga (Razakar commander)"
+      ],
+      "namedMartyrs": [
+        "আফসার উদ্দীন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484290,
+          "archiveUrl": "https://songramernotebook.com/archives/484290",
+          "evidenceSnippetBn": "১২ এপ্রিল পাকিস্তানি সেনারা কলারোয়া থেকে মাহমুদপুর গ্রামের আফসার উদ্দীনকে তুলে নিয়ে পার্শ্ববর্তী সাতক্ষীরা সদর থানার গোবিন্দকাটি বিলের মধ্যে গুলি করে হত্যা করে লাশ গাড়িতে তুলে চলে যায়। ঐদিন একই স্থানে পার্শ্ববর্তী মনিরামপুর থানার ছিয়ানব্বই গ্রাম থেকে আগত ২-৩ শত ভারতগামী নারী-পুরুষ ও শিশুর একটি আগন্তুক দলকে সারিবদ্ধভাবে দাঁড় করিয়ে পাকিস্তানি সেনারা ব্রাশ ফায়ার করে। এর ফলে ৩০-৪০ জন শহীদ ও শতাধিক ব্যক্তি আহত হন।"
+        }
+      ]
+    },
+    "satkhira-bhadukhali-mahmudpur-school-mass-grave": {
+      "summaryBn": "সাতক্ষীরা সদর উপজেলার ভাডুখালী-মাহমুদপুর স্কুলের পেছনের পুকুর থেকে স্বাধীনতার পর কয়েকশ মানুষের কঙ্কাল ও খুলি উদ্ধার করা হয়। স্থানটি সাতক্ষীরার দ্বিতীয় বৃহত্তম গণকবর হিসেবে চিহ্নিত হলেও বর্তমানে এর কোনো চিহ্ন অবশিষ্ট নেই।",
+      "summaryEn": "After independence the skeletons and skulls of several hundred people were recovered from the pond behind Bhadukhali–Mahmudpur School in Satkhira Sadar. Although identified as the second-largest mass grave in Satkhira, no trace of it remains today.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর গণকবর উদ্ধার)",
+        "displayEn": "1971 (grave uncovered after independence)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকশ মানুষ (কঙ্কাল ও খুলি উদ্ধার)",
+        "displayEn": "Several hundred (skeletons and skulls recovered)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Several hundred skeletons and skulls",
+            "note": "Archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No trace of the grave remains.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372344,
+          "archiveUrl": "https://songramernotebook.com/archives/372344",
+          "evidenceSnippetBn": "সাতক্ষীরা সদর উপজেলার ভাডুখালী-মাহমুদপুর স্কুলের পিছনের পুকুর থেকে স্বাধীনতার পর কয়েকশ’ মানুষের কঙ্কাল ও খুলি উদ্ধার করা হয়। সাতক্ষীরায় দ্বিতীয় বৃহৎ গণকবর হিসাবে এটি চিহ্নিত হলেও এখন এর কোনো অস্তিত্ব নেই।"
+        }
+      ]
+    },
+    "satkhira-sultanpur-palpara-canal-killing-field": {
+      "summaryBn": "সাতক্ষীরা শহরের সুলতানপুর পালপাড়া খালের পাড়ে মুক্তিযুদ্ধকালে বাঙালিদের ধরে এনে হত্যা করা হতো। সুরেন, নরেন ও কেষ্টপদ নামের তিন মুক্তিকামী যুবক এখানে নিহত হন।",
+      "summaryEn": "During the war Bengalis were killed on the bank of the Sultanpur Palpara canal in Satkhira town. Three pro-liberation young men, Suren, Naren and Keshtopodo, were among those killed here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 3,
+        "max": null,
+        "displayBn": "অন্তত ৩ জন (নাম জানা)",
+        "displayEn": "At least 3 (named)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3 named young men among those killed",
+            "note": "Archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "সুরেন",
+        "নরেন",
+        "কেষ্টপদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372346,
+          "archiveUrl": "https://songramernotebook.com/archives/372346",
+          "evidenceSnippetBn": "সাতক্ষীরা শহরের সুলতানপুর পালপাড়া খালের ধারে বাঙালিদের হত্যা করা হতো। সুরেন, নরেন ও কেষ্টপদ নামের তিন মুক্তিকামী যুবককে এখানে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "satkhira-razzak-park-torture-centre": {
+      "summaryBn": "সাতক্ষীরায় পিটিআই স্কুলের শহীদ আব্দুর রাজ্জাক পার্কের পাশে রুহুল আমিন সাহেবের বাড়িটি রাজাকার ও পাকবাহিনী নির্যাতনকেন্দ্র হিসেবে ব্যবহার করত। সাতক্ষীরার রাজাকার প্রধান ও পাকবাহিনী বাঙালিদের ধরে এনে এখানে নির্যাতন ও হত্যা করত; এক বিধবা মায়ের একমাত্র সন্তান মেধাবী আনছার আলীকে এখানে নির্যাতন করে হত্যা করা হয়।",
+      "summaryEn": "Razakars and the Pakistan Army used Ruhul Amin's house beside Shaheed Abdur Razzak Park at the PTI School in Satkhira as a torture centre. The head of Satkhira's Razakars and the army brought Bengalis here to torture and kill them; Anchhar Ali, the only son of a widowed mother, was tortured to death here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক; একজনের নাম জানা",
+        "displayEn": "Unknown number; one victim named",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "আনছার আলী"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372360,
+          "archiveUrl": "https://songramernotebook.com/archives/372360",
+          "evidenceSnippetBn": "সাতক্ষীরায় হানাদার বাহিনী পিটিআই স্কুলের শহীদ আব্দুর রাজ্জাক পার্ক সংলগ্ন রুহুল আমিন সাহেবের বাড়িটি নির্যাতন কেন্দ্র হিসাবে রাজাকার ও পাক হানাদার বাহিনী ব্যবহার করত। সাতক্ষীরার রাজাকার বাহিনীর প্রধান ও পাক বাহিনী বাঙালিদের ধরে এখানে নির্যাতনসহ হত্যাযজ্ঞ চালাতো।"
+        }
+      ]
+    },
+    "satkhira-chouddopota-mass-grave": {
+      "summaryBn": "কালিগঞ্জের পশ্চিম নারায়ণপুর গ্রামে আকিমদ্দি মোড়লের বাড়িতে (বর্তমান উপজেলা হাসপাতালের উত্তরে) পাকবাহিনী দুটি বাঙ্কারসহ ঘাঁটি গাড়ে এবং রাজাকার-আলবদরদের সহায়তায় আশপাশে হত্যা ও নির্যাতন চালায়। বিভিন্ন এলাকা থেকে ধরে আনা মানুষকে হত্যা করে বাড়ির ভেতরে খোঁড়া একটি বড় গর্তে পুঁতে রাখা হতো। একসঙ্গে ১৪ জন মুক্তিযোদ্ধার লাশ এখানে পুঁতে রাখায় স্থানটি 'চৌদ্দপোতা' নামে পরিচিত; যুদ্ধ শেষে বাড়িতে অসংখ্য হাড় ও খুলি পাওয়া যায়।",
+      "summaryEn": "The Pakistan Army set up a base with two bunkers at Akimuddi Morol's house in West Narayanpur, Kaliganj (north of the present upazila hospital), and with Razakar and Al-Badr help carried out killings and torture in the area. People seized from different places were killed and buried in a large pit dug inside the homestead. Because the bodies of 14 freedom fighters were buried here together, the spot became known as 'Chouddopota' (fourteen buried); many bones and skulls were found at the house after the war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 14,
+        "max": null,
+        "displayBn": "১৪ জন মুক্তিযোদ্ধা একসঙ্গে; আরও বহু মানুষ",
+        "displayEn": "14 freedom fighters buried together; many others",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "14 freedom fighters buried together; many others killed",
+            "note": "Dilruba Begum entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Reportedly 14 freedom fighters killed on one day; countless bones and skulls found",
+            "note": "Local account (archive post)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Mokchhed Ali (Razakar)",
+        "Abu Bakkar (Razakar)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484351,
+          "archiveUrl": "https://songramernotebook.com/archives/484351",
+          "evidenceSnippetBn": "পশ্চিম নারায়ণপুর গ্রামের আকিমদ্দি মোড়লের বাড়ির ভেতরের আম ও জামগাছ পাড়ে ১৪ জন মুক্তিযোদ্ধাকে হত্যা করে তাঁদের লাশ এখানে পুঁতে রাখা হয়। যুদ্ধের সময় পাকবাহিনী এবং তাঁদের এদেশীয় দোসর রাজাকার, আলবদররা বাঙালিদের হত্যার পর লাশ ফেলার জন্য এখানে একটি বড় গর্ত করে। বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে হত্যা করে এ গর্তে লাশ পুঁতে রাখত হানাদাররা। একসঙ্গে ১৪ জন মুক্তিযোদ্ধার লাশ পুঁতে রাখার জন্য এ স্থানটির নাম হয়ে গেছে চৌদ্দপোতা।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372361,
+          "archiveUrl": "https://songramernotebook.com/archives/372361",
+          "evidenceSnippetBn": "আনোয়ারা বেগম জানান,মুক্তিযুদ্ধ শেষ হলে বসতভিটায় ফিরে দেখেন মানুষের অসংখ্য হাড়, খুলি পড়ে আছে। সেগুলো তার পরিবারের সদস্যরা কুড়িয়ে নিয়ে পারিবারিক কবরস্থানে পুঁতে রাখে। তার বাড়ির ভিতরে জাম গাছের গোড়ায় একটি বোড় গর্ত করে হানাদার বাহিনী। মুক্তিযোদ্ধা ও তাঁদের সহযোগিতাকারীদের হত্যা করে ঐ গর্তে লাশ ফেলে দেওয়া হতো।"
+        }
+      ]
+    },
+    "satkhira-barpota-killing-field": {
+      "summaryBn": "চৌদ্দপোতা থেকে প্রায় ৫০০ মিটার দূরে পশ্চিম নারায়ণপুরে আরেকটি বধ্যভূমিতে বিভিন্ন সময় মুক্তিযোদ্ধাদের হত্যা করা হয়; একদিন ১২ জন মুক্তিযোদ্ধাকে একসঙ্গে গুলি করে একটি গর্তে পুঁতে রাখা হয়, তাই এর নাম 'বারপোতা'। কালীগঞ্জ মুক্ত হওয়ার পর পাশের বাড়ির জোবেদা বেগমের পরিবার উঠানের গর্তে ১২টি গুলিবিদ্ধ গলিত লাশ পায়; তাঁর ননদ আয়েশা খাতুন লাশগুলো পাশের খালের পাড়ে কবর দেন।",
+      "summaryEn": "About 500 m from Chouddopota in West Narayanpur, freedom fighters were killed at various times at another site; on one day 12 freedom fighters were shot together and buried in a pit, giving the place its name 'Barpota' (twelve buried). After Kaliganj was freed, Jobeda Begum's family found 12 decomposed bodies with bullet wounds in a pit in their yard; her sister-in-law Ayesha Khatun reburied them beside a nearby canal.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 12,
+        "max": null,
+        "displayBn": "১২ জন মুক্তিযোদ্ধা (একসঙ্গে গুলি করে হত্যা)",
+        "displayEn": "12 freedom fighters shot together",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "12 freedom fighters shot on one day; 12 bodies recovered from the pit",
+            "note": "Archive post; eyewitness Jobeda Begum"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372362,
+          "archiveUrl": "https://songramernotebook.com/archives/372362",
+          "evidenceSnippetBn": "চৌদ্দপোতা থেকে মাত্র ৫শ’ মিটার দূরে রয়েছে আরও একটি বধ্যভূমি। সেখানে বিভিন্ন সময় মুক্তিযোদ্ধাদের হত্যা করা ছাড়াও একদিন ১২ জন মুক্তিযোদ্ধাকে একই সঙ্গে গুলি করেহত্যার পর একটি গর্তে পুঁতে রাখে পাক হানাদার এবং তাঁদের দোসররা। সে কারণে পশ্চিম নারায়নপুরের এ স্থানটিকে বারপোতা নামে আখ্যায়িত করেন স্থানীয় এলাকাবাসী।"
+        }
+      ]
+    },
+    "satkhira-east-narayanpur-killing-field": {
+      "summaryBn": "জুনের মাঝামাঝি থেকে পাকবাহিনী কালীগঞ্জে বর্তমান পানি উন্নয়ন বোর্ডের ভবনগুলোতে অবস্থান নিয়ে লুটপাট, ধর্ষণ ও নির্যাতনের পাশাপাশি বহু সাধারণ মানুষ ও মুক্তিযোদ্ধাকে হত্যা করে; অনেকের লাশ কাকশিয়ালী নদীতে ফেলে দেওয়া হয়। পূর্ব নারায়ণপুরে আবুল মোড়লের বাড়ির পাশে একটি বধ্যভূমিতে অনেককে হত্যা করা হয়; নিহতের সংখ্যা নিশ্চিত নয়, তবে যুদ্ধের পর সেখানে অসংখ্য খুলি ও হাড় পাওয়া যায়।",
+      "summaryEn": "From mid-June the Pakistan Army, based in the present Water Development Board buildings in Kaliganj, looted, raped and killed many civilians and freedom fighters, throwing many bodies into the Kakshiali River. Many people were killed at a site beside Abul Morol's house in East Narayanpur; the toll is not known, but countless skulls and bones were found there after the war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "জুন ১৯৭১-এর মাঝামাঝি থেকে",
+        "displayEn": "From mid-June 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; যুদ্ধের পর অসংখ্য খুলি ও হাড় পাওয়া যায়",
+        "displayEn": "Unknown; countless skulls and bones found after the war",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Toll unknown; countless skulls and bones found",
+            "note": "Archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372363,
+          "archiveUrl": "https://songramernotebook.com/archives/372363",
+          "evidenceSnippetBn": "পূর্বনারায়নপুর গ্রামের মৃত ছাবিরুদ্দীন মোড়লের ছেলে আবুল মোড়লের বাড়ির পাশে রয়েছে একটি বধ্যভূমি। এখানে অনেককে হত্যা করেছিল পাক বাহিনী। তবে মৃতের সংখ্যা সম্পর্কে নিশ্চিত করে কেউ জানাতে পারেনি। যুদ্ধ শেষ হওয়ার পর এখানে অসংখ্য মানুষের খুলি ও হাড় পাওয়া গেছে। যেগুলো সে সময়ে মাটিতে পুঁতে ফেলা হয়েছে।"
+        }
+      ]
+    },
+    "satkhira-kakshiali-killing-field": {
+      "summaryBn": "কালিগঞ্জের কাকশিয়ালী গ্রামে খান বাহাদুর আহছান উল্লাহ সেতুর কাছে পাকবাহিনী ও তাদের দোসররা বহু মানুষকে গুলি করে হত্যা করে। বুদ্ধি প্রতিবন্ধী মিয়াজান আলী বিশ্বাসকে কাকশিয়ালী নদীতে নামিয়ে প্রকাশ্যে গুলি করা হয়; এখানে গ্রামের মুক্তিযোদ্ধা আরমান আলী ও চাদখালীর ডা. শুভ্র সরকারকেও হত্যা করা হয়। নারায়নপুরে এক বাড়িতে এক যুবককে রাজাকার-আলবদররা জবাই করে হত্যা করে।",
+      "summaryEn": "Near the Khan Bahadur Ahsanullah bridge in Kakshiali village, Kaliganj, the Pakistan Army and its collaborators shot many people dead. Miajan Ali Biswas, who had an intellectual disability, was made to stand in the Kakshiali River and shot in public; freedom fighter Arman Ali of the village and Dr. Shubhra Sarkar of Chadkhali were also killed here. In Narayanpur, Razakars and Al-Badr killed a young man inside a house.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ; ৩ জনের নাম জানা",
+        "displayEn": "Many people; 3 named",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Many shot dead; 3 named victims",
+            "note": "Local accounts (archive post)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "মিয়াজান আলী বিশ্বাস",
+        "আরমান আলী",
+        "ডা. শুভ্র সরকার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372364,
+          "archiveUrl": "https://songramernotebook.com/archives/372364",
+          "evidenceSnippetBn": "কাকশিয়ালী গ্রামে খান বাহাদুর আহছান উল্লাহ সেতু সংলগ্ন এলাকায় পাক হানাদার ও তাঁদের দোসররা সে সময় অনেক মানুষকে নির্বিচারে গুলি করে হত্যা করেছিল। তাঁদের হাত থেকে রেহাই পায়নি বুদ্ধি প্রতিবন্ধী মিয়াজান আলী বিশ্বাস। তাকে কাকশিয়ালী নদীতে পানিতে নামিয়ে প্রকাশ্যে গুলি করে হত্যা করা হয়। কাকশিয়ালী বধ্যভূমিতে গুলি করে হত্যা করা হয়েছিল ওই গ্রামের আরমান আলী নামের এক মুক্তিযোদ্ধাকে এবং চাদখালী গ্রামের ডা. শুভ্র সরকারকে।"
+        }
+      ]
+    },
+    "satkhira-sreepatipur-palpara-massacre": {
+      "summaryBn": "২৮ এপ্রিল ১৯৭১ কলারোয়ার শ্রীপতিপুরের পালপাড়ায় পাকিস্তানি হানাদারদের প্রথম আক্রমণে ব্রাশ ফায়ারে নয়জন নিহত হন; লাশগুলো একটি গর্তে মাটিচাপা দেওয়া হয়। স্থানীয় ২০-২৫ জন দালাল এ সময় উপস্থিত ছিল এবং তারা পুরো পালপাড়া লুট করে নারী-পুরুষ-শিশুদের ওপর নির্যাতন চালায়। এটি কলারোয়ার অন্যতম বধ্যভূমি ও গণকবর।",
+      "summaryEn": "On 28 April 1971, in the first Pakistani attack in Kalaroa, soldiers opened fire at Palpara in Sreepatipur and killed nine people, whose bodies were covered over in a pit. Some 20–25 local collaborators were present; they looted the whole of Palpara and abused women, men and children. It is one of the principal killing sites and mass graves in Kalaroa.",
+      "date": {
+        "iso": "1971-04-28",
+        "displayBn": "২৮ এপ্রিল ১৯৭১",
+        "displayEn": "28 April 1971"
+      },
+      "casualties": {
+        "min": 9,
+        "max": 9,
+        "displayBn": "৯ জন",
+        "displayEn": "9",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "9 killed",
+            "note": "Compiled entry on Kalaroa"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "9 killed (named)",
+            "note": "Archive posts"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Nurul Hoque of Gadkhali",
+        "Abdur Rashid of Langoljhara",
+        "Idris Ali of Sreepatipur",
+        "Forman of Shibanandakati"
+      ],
+      "namedMartyrs": [
+        "বৈদ্যনাথ পাল",
+        "নিতাই পাল",
+        "গোপাল পাল",
+        "সতীশ পাল",
+        "রামচন্দ্র পাল",
+        "বিমল পাল",
+        "রঞ্জন পাল",
+        "অনিল্পাল",
+        "রামপদ পাল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484290,
+          "archiveUrl": "https://songramernotebook.com/archives/484290",
+          "evidenceSnippetBn": "২৮ এপ্রিল পাকিস্তানি হানাদারদের প্রথম আক্রমণের শিকার হয় শ্রীপতিপুরের পালপাড়া। ঐ দিন হানাদারদের হাতে শহীদ হন বৈদ্যনাথ পাল, রঞ্জন পাল, বিমল পালসহ নয় জন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372366,
+          "archiveUrl": "https://songramernotebook.com/archives/372366",
+          "evidenceSnippetBn": "একাত্তরের ২৮ এপ্রিল কলারোয়ার শ্রীপতিপুর পাল পাড়ায় প্রথম গণহত্যা চালানো হয়। এতে নিহত হন ৯ মুক্তিকামী মানুষ। এটি কলারোয়ায় অন্যতম বধ্যভূমি। সেদিন পাক সেনারা ব্রাশ ফায়ারে বৈদ্যনাথ পাল (৪৫), নিতাই পাল (৪০), গোপাল পাল (৪২), সতীশ পাল (৪৫), রামচন্দ্র পাল (৪০), বিমল পাল (৪২), রঞ্জন পাল (৪০), অনিল্পাল (৪৫), ও রামপদ পাল (৪২)কে হত্যা করে। তাদেরলাশ একটি গর্তে ফেলে মাটি চাপা দেয় তারা।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372365,
+          "archiveUrl": "https://songramernotebook.com/archives/372365",
+          "evidenceSnippetBn": "বিভিন্ন সূত্র মতে, কলারোয়া উপজেলায় ৯টি গণকবরের অস্তিত্ব রয়েছে। সেগুলো হলো, শ্রীপতিপুরের পাল পাড়ায় (৯জন)"
+        }
+      ]
+    },
+    "satkhira-kalaroa-thana-mass-grave": {
+      "summaryBn": "স্থানীয়দের ভাষ্যমতে ১৯৭১ সালের ১৭ মে মুক্তিযুদ্ধে যোগ দিতে গোপালগঞ্জ থেকে আসা পাঁচ মুক্তিযোদ্ধাকে রাজাকাররা আটক করে কলারোয়া থানার পেছনে সারিতে দাঁড় করিয়ে গুলি ও বেয়নেটে হত্যা করে এবং সেখানেই গর্তে পুঁতে ফেলে; ২০১০ সালের ১ মার্চ তাঁদের পরিচয় শনাক্ত হয় এবং কলারোয়া থানায় যুদ্ধাপরাধের মামলা হয়। কলারোয়ার গণকবরের তালিকাগুলোতে (মুক্তিযুদ্ধ কোষসহ) হাইস্কুল (ফুটবল) মাঠের দক্ষিণ পাশে পাঁচজনের একটি গণকবরের উল্লেখ আছে।",
+      "summaryEn": "According to local residents, on 17 May 1971 Razakars seized five freedom fighters who had come from Gopalganj to join the war, lined them up behind Kalaroa thana, killed them with bullets and bayonets and buried them in a pit on the spot; they were identified on 1 March 2010 and a war-crimes case was filed at Kalaroa thana. Lists of Kalaroa's mass graves (including Muktijuddho Kosh) record a five-person grave south of the Kalaroa High School (football) field.",
+      "date": {
+        "iso": "1971-05-17",
+        "displayBn": "১৭ মে ১৯৭১",
+        "displayEn": "17 May 1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "৫ জন মুক্তিযোদ্ধা (গোপালগঞ্জের অধিবাসী)",
+        "displayEn": "5 freedom fighters (from Gopalganj)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5 freedom fighters from Gopalganj killed behind the thana; 5 in the grave south of the football field",
+            "note": "Archive posts"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "5 buried south of the Kalaroa High School field",
+            "note": "Compiled entry on Kalaroa"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "সাহেব আলি",
+        "মুন্সি মহসীন",
+        "সুভাষ চন্দ্র",
+        "শিশির চন্দ্র",
+        "মনোরঞ্জন"
+      ],
+      "memorialStatus": "The buried were identified on 1 March 2010; a war-crimes case (No. 02, 01/03/2010) was filed at Kalaroa thana.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372367,
+          "archiveUrl": "https://songramernotebook.com/archives/372367",
+          "evidenceSnippetBn": "স্থানীয়রা জানান, একাত্তরের ১৭ মে মুক্তিযুদ্ধে যোগ দিতে গোপালগঞ্জ থেকে আসা ৫ মুক্তিযোদ্ধাকে রাজাকাররা আটক করে কলারোয়া থানার পিছনে লাইনে দাঁড় করিয়ে গুলি ও বেয়োনেট দিয়ে হত্যা করে। এ বধ্যভূমিতেই মাটির গর্তে তাঁদের পুঁতে ফেলে রাজাকাররা। ২০১০ সালের ১ মার্চ এই গণকবরটিতে চিরনিদ্রায় শায়িতদের পরিচয় পাওয়া যায়। এঁরা হলেন, শহীদ সাহেব আলি, শহীদ মুন্সি মহসীন, শহীদ সুভাষ চন্দ্র, শহীদ শিশির চন্দ্র ও শহীদ মনোরঞ্জন। এঁরা সকলেই গোপালগঞ্জ জেলার অধিবাসী।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484290,
+          "archiveUrl": "https://songramernotebook.com/archives/484290",
+          "evidenceSnippetBn": "তবে কলারোয়া হাইস্কুল মাঠের দক্ষিণ পাশে ৫ জন, শ্রীপতিপুরের পালপাড়ায় ৯ জন সোনাবাড়িয়ায় হিন্দুপাড়ায় ২ জন"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372365,
+          "archiveUrl": "https://songramernotebook.com/archives/372365",
+          "evidenceSnippetBn": "কলারোয়া ফুটবল ময়দানের দক্ষিণে (৫জন)"
+        }
+      ]
+    },
+    "satkhira-baliadanga-bazar-mass-grave": {
+      "summaryBn": "কলারোয়ার বালিয়াডাঙ্গা বাজারের গণকবরে হাফিজ, জাকারিয়া ও ইমাদুলসহ সাতজন শহীদ সমাহিত আছেন। মুক্তিযুদ্ধ কোষে বৈদ্যপুরের শহীদ মুক্তিযোদ্ধা ডাকারিয়ার কবর বালিয়াডাঙ্গায় বলে উল্লেখ আছে। তাঁদের মৃত্যুর পরিস্থিতি সূত্রে বিস্তারিত বলা হয়নি।",
+      "summaryEn": "Seven martyrs, including Hafiz, Zakaria and Imadul, lie in the mass grave at Baliadanga Bazar in Kalaroa. Muktijuddho Kosh records the grave of martyred freedom fighter Dakaria of Baidyapur at Baliadanga. The sources do not detail how they were killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 7,
+        "max": null,
+        "displayBn": "৭ জন শহীদ",
+        "displayEn": "7 martyrs",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7 buried",
+            "note": "Archive posts"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "হাফিজ",
+        "জাকারিয়া",
+        "ইমাদুল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372367,
+          "archiveUrl": "https://songramernotebook.com/archives/372367",
+          "evidenceSnippetBn": "কলারোয়ার বালিয়াডাঙা বাজারের গণকবরে হাফিজ, জাকারিয়া, ইমাদুলসহ ৭ জন শহীদ চিরনিদ্রায় শায়িত রয়েছেন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372365,
+          "archiveUrl": "https://songramernotebook.com/archives/372365",
+          "evidenceSnippetBn": "বালিয়াডাঙ্গা বাজারে (৭জন)"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484290,
+          "archiveUrl": "https://songramernotebook.com/archives/484290",
+          "evidenceSnippetBn": "বৈদ্যপুরের ডাকারিয়া (কবর বালিয়াডাঙ্গা)"
+        }
+      ]
+    },
+    "satkhira-bhadiali-sonai-mass-grave": {
+      "summaryBn": "কলারোয়ার ভাদিয়ালি গ্রামে সীমান্ত নদী সোনাইয়ের তীরে ইউসাসহ চারজন শহীদকে সমাহিত করা হয়। মুক্তিযুদ্ধ কোষে কাউরিয়া গ্রামের শহীদ মুক্তিযোদ্ধা মো. হাফিজ উদ্দীনের কবর ভাদিয়ালিতে বলে উল্লেখ আছে। নিহত হওয়ার পরিস্থিতি সূত্রে বিস্তারিত নেই।",
+      "summaryEn": "Four martyrs, including Yusa, were buried on the bank of the border river Sonai at Bhadiali village in Kalaroa. Muktijuddho Kosh places the grave of martyred freedom fighter Md. Hafiz Uddin of Kauria village at Bhadiali. The sources do not detail how they were killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 4,
+        "max": null,
+        "displayBn": "৪ জন শহীদ",
+        "displayEn": "4 martyrs",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "4 buried",
+            "note": "Archive posts"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ইউসা",
+        "মো. হাফিজ উদ্দীন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372367,
+          "archiveUrl": "https://songramernotebook.com/archives/372367",
+          "evidenceSnippetBn": "ভাদিয়ালি গ্রামের সীমান্ত নদী সোনাই এর তীরে সমাহিত করা হয় ইউসাসহ ৪ শহীদকে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372365,
+          "archiveUrl": "https://songramernotebook.com/archives/372365",
+          "evidenceSnippetBn": "ভাদিয়ালিতে (৪জন)"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484290,
+          "archiveUrl": "https://songramernotebook.com/archives/484290",
+          "evidenceSnippetBn": "কাউরিয়া গ্রামের মো. হাফিজ উদ্দীন (কবর ভাদিয়ালী)"
+        }
+      ]
+    },
+    "satkhira-gayra-bazar-mass-grave": {
+      "summaryBn": "কলারোয়ার গয়ড়া বাজারের শহীদ মিনারের পেছনে শহীদ মুক্তিযোদ্ধা নূর মোহাম্মদ ও এলাহী বক্স সমাহিত আছেন। স্থানীয় উদ্যোগে কবরটি মোটামুটি সংরক্ষণ করা হয়েছে। কলারোয়ার গণকবরের তালিকায় এটি দুইজনের কবর হিসেবে উল্লেখিত।",
+      "summaryEn": "Martyred freedom fighters Nur Mohammad and Elahi Box are buried behind the Shaheed Minar at Gayra Bazar in Kalaroa; the grave has been reasonably preserved through local effort. Lists of Kalaroa's mass graves count it as a two-person grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 2,
+        "max": 2,
+        "displayBn": "২ জন মুক্তিযোদ্ধা",
+        "displayEn": "2 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "2 buried",
+            "note": "Archive posts"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "নূর মোহাম্মদ",
+        "এলাহী বক্স"
+      ],
+      "memorialStatus": "Reasonably preserved through local initiative, behind the Shaheed Minar at Gayra Bazar.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372367,
+          "archiveUrl": "https://songramernotebook.com/archives/372367",
+          "evidenceSnippetBn": "গয়ড়া বাজারের শহীদ মিনারে পিছনের চিরনিদ্রায় শায়িত রয়েছেন শহীদ নূর মোহাম্মদ ও এলাহী বক্স। এই ২ মুক্তিযোদ্ধার কবরটি স্থানীয় উদ্যোগে মোটামুটি সংরক্ষণ করা হয়েছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372365,
+          "archiveUrl": "https://songramernotebook.com/archives/372365",
+          "evidenceSnippetBn": "গয়ড়া বাজারে (২জন)"
+        }
+      ]
+    },
+    "satkhira-sonabaria-temple-mass-grave": {
+      "summaryBn": "কলারোয়ার সোনাবাড়িয়ায় মঠমন্দিরের পুরোহিত হাজরা গাঙ্গুলিকে শান্তি কমিটির সদস্য ডা. আব্দুর রহমান পাকিস্তানি বাহিনীকে সঙ্গে নিয়ে মন্দির থেকে তুলে নিয়ে হত্যা করে। মঠমন্দির সংলগ্ন গণকবরে হাজরা গাঙ্গুলিসহ তিনজনকে মাটিচাপা দেওয়া হয়; মুক্তিযুদ্ধ কোষে সোনাবাড়িয়ার হিন্দুপাড়ায় দুজনকে গণকবর দেওয়ার কথা আছে। সোনাবাড়িয়া গণকবরে শায়িত শহীদদের পরিচয় অনেকেরই অজানা।",
+      "summaryEn": "At Sonabaria in Kalaroa, Peace Committee member Dr. Abdur Rahman brought the Pakistan Army, took Hazra Ganguly, the priest of the Moth-Mandir temple, from the temple and killed him. Three people, including Hazra Ganguly, were buried in a mass grave beside the temple; Muktijuddho Kosh records two buried in Sonabaria's Hindu quarter. The identities of those in the Sonabaria grave are largely unknown.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 2,
+        "max": 3,
+        "displayBn": "২-৩ জন (সূত্রভেদে)",
+        "displayEn": "2–3 (sources differ)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3 buried beside the temple",
+            "note": "Archive posts"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "2 buried in the Hindu quarter",
+            "note": "Compiled entry on Kalaroa"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee",
+        "Dr. Abdur Rahman of Sonabaria (Peace Committee member)"
+      ],
+      "namedMartyrs": [
+        "হাজরা গাঙ্গুলি",
+        "শিবু পোদ্দার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372367,
+          "archiveUrl": "https://songramernotebook.com/archives/372367",
+          "evidenceSnippetBn": "সোনাবাড়িয়া মঠমন্দির সংলগ্ন গণকবরে হাজরা গাঙ্গুলিসহ ৩ জনকে মাটি চাপা দেওয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484290,
+          "archiveUrl": "https://songramernotebook.com/archives/484290",
+          "evidenceSnippetBn": "সোনাবাড়িয়ায় মঠ মন্দিরের পুরোহিত হাজরা গাঙ্গগুলি ও শিবু পোদ্দার। পাকিস্তানি বাহিনীকে সঙ্গে নিয়ে একই গ্রামের শান্তি কমিটির সদস্য ডা. আব্দুর রহমান মন্দিরের পুরোহিতকে মন্দির থেকে তুলে নিয়ে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372365,
+          "archiveUrl": "https://songramernotebook.com/archives/372365",
+          "evidenceSnippetBn": "সোনাবাড়িয়া  মঠমন্দির এলাকায় (৩জন)"
+        }
+      ]
+    },
+    "satkhira-bamankhali-ghoshpara-mass-grave": {
+      "summaryBn": "কলারোয়ার বামনখালি ঘোষপাড়ার গণকবরে রাজেন্দ্র ঘোষ ও খগেন্দ্র ঘোষসহ তিনজন শহীদকে মাটিচাপা দেওয়া হয়; মুক্তিযুদ্ধ কোষে বামনখালীতে দুজনকে গণকবর দেওয়ার কথা আছে। কবরটির তেমন কোনো খোঁজখবর রাখা হয় না।",
+      "summaryEn": "Three martyrs, including Rajendra Ghosh and Khagendra Ghosh, were buried in the mass grave at Ghoshpara in Bamankhali, Kalaroa; Muktijuddho Kosh records two buried at Bamankhali. The grave is largely neglected.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 2,
+        "max": 3,
+        "displayBn": "২-৩ জন (সূত্রভেদে)",
+        "displayEn": "2–3 (sources differ)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3 buried",
+            "note": "Archive posts"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "2 buried at Bamankhali",
+            "note": "Compiled entry on Kalaroa"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "রাজেন্দ্র ঘোষ",
+        "খগেন্দ্র ঘোষ"
+      ],
+      "memorialStatus": "Neglected; few keep track of the grave.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372367,
+          "archiveUrl": "https://songramernotebook.com/archives/372367",
+          "evidenceSnippetBn": "বামনখালি ঘোষ পাড়ার গণকবরে রাজেন্দ্র ঘোষ, খগেন্দ্র ঘোষসহ ৩ শহীদকে মাটি চাপা  দেওয়া হ। এই কবরটির তেমন কেউ খোঁজ রাখে না।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484290,
+          "archiveUrl": "https://songramernotebook.com/archives/484290",
+          "evidenceSnippetBn": "সোনাবাড়িয়ায় হিন্দুপাড়ায় ২ জন, বামনখালীতে ২ জন"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372365,
+          "archiveUrl": "https://songramernotebook.com/archives/372365",
+          "evidenceSnippetBn": "বামন খালি ঘোষ পাড়ায় (৩জন)"
+        }
+      ]
+    },
+    "satkhira-jhaudanga-killing-field": {
+      "summaryBn": "সাতক্ষীরা সদর উপজেলার ঝাউডাঙ্গায় স্বাধীনতার কয়েকদিন আগে ভারতে যাওয়ার পথে শত শত বাঙালি নারী, পুরুষ ও শিশু শরণার্থীকে গুলি করে হত্যা করা হয়। পরে লাশগুলো গোবিন্দকাটি খালপাড়ে ও রূপালী ব্যাংকের পেছনে গণকবর দেওয়া হয়; এসব গণকবর আলাদা করে চিহ্নিত নেই।",
+      "summaryEn": "A few days before independence, hundreds of Bengali refugees — men, women and children — were shot dead at Jhaudanga in Satkhira Sadar while on their way to India. Their bodies were buried in mass graves on the Gobindakati canal bank and behind Rupali Bank; the graves are not separately marked.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতা লাভের কয়েকদিন আগে)",
+        "displayEn": "1971 (a few days before independence)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত শরণার্থী নারী, পুরুষ ও শিশু",
+        "displayEn": "Hundreds of refugee men, women and children",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Hundreds",
+            "note": "Archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "The mass graves are not separately marked.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372345,
+          "archiveUrl": "https://songramernotebook.com/archives/372345",
+          "evidenceSnippetBn": "সাতক্ষীরার সদর উপজেলার ঝাউডাঙ্গায় স্বাধীনতা লাভের কয়েকদিন আগে ভারতে যাওয়ার সময় শত শত বাঙালি নারী, পুরুষ, ও শিশু শরনার্থীকে গুলি করে হত্যা করা হয়। পরে লাশগুলো গোবিন্দকাটি খালপাড় ও রূপালী ব্যাংকের পিছনে গণকবর দেওয়া হয়। এসব গণকবর গুলোরও আলাদা করে চিহ্নিত করা নেই।"
+        }
+      ]
+    },
+    "satkhira-bankal-killing-field": {
+      "summaryBn": "সাতক্ষীরা সদর উপজেলায় সাতক্ষীরা-কালিগঞ্জ সড়কের বাঁকাল সেতু ছিল পাকবাহিনীর একটি হত্যাস্থল। মুক্তিকামী বাঙালিদের ধরে এনে গুলি বা জবাই করে হত্যার পর লাশ সেতুর নিচে ফেলে দেওয়া হতো। স্থানটি এখন প্রভাবশালীদের দখলে।",
+      "summaryEn": "The Bankal bridge on the Satkhira–Kaliganj road in Satkhira Sadar was a Pakistani killing site. Pro-liberation Bengalis were brought here, shot or slaughtered, and their bodies thrown under the bridge. The site has since been taken over by influential people.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক মুক্তিকামী বাঙালি",
+        "displayEn": "Unknown number of pro-liberation Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; the site has been occupied by influential people.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372343,
+          "archiveUrl": "https://songramernotebook.com/archives/372343",
+          "evidenceSnippetBn": "সদর উপজেলায় সাতক্ষীরা-কালিগঞ্জ সড়কের বাঁকাল সেতু ছিল পাক হানাদারদের একটি হত্যাযজ্ঞের স্থান। মুক্তিকামী বাঙালিদের ধরে এনে গুলি করে বা জবাই করে সেতুর নিচে লাশ ফেলে দিতো।"
+        }
+      ]
+    }
+  }
+}

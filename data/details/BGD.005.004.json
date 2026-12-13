@@ -47,6 +47,487 @@
           "evidenceSnippetBn": "জামালপুর জেলার অন্যতম থানা শেরপুরের গোরস্থানের কাছে নদীর ঘাট ছিল একটি বধ্যভূমি। যুদ্ধকালে পাকসেনারা এখানে অজ্ঞাত অনেক বাঙালিকে হত্যা করেছে।"
         }
       ]
+    },
+    "sherpur-ahmednagar-killing-field": {
+      "summaryBn": "ঝিনাইগাতীর আহম্মদনগরে (আহাম্মদ নগর উচ্চ বিদ্যালয়) পাকিস্তানি বাহিনী ও রাজাকাররা ক্যাম্প স্থাপন করে, যা ছিল পাকবাহিনীর হেড কোয়ার্টার ক্যাম্প। এখানে অসংখ্য মানুষকে ধরে এনে নির্যাতনের পর হত্যা করা হয়। শেরপুর কলেজের অধ্যক্ষ সৈয়দ আবদুল হান্নানকেও এই বধ্যভূমিতে নিয়ে নির্যাতন করা হয়েছিল।",
+      "summaryEn": "The Pakistan Army and Razakars set up a camp at Ahmednagar in Jhenaigati, at Ahmednagar High School, which served as the army's headquarters camp. Countless people were brought here, tortured and killed. Syed Abdul Hannan, principal of Sherpur College, was also taken to this killing site and tortured.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485666,
+          "archiveUrl": "https://songramernotebook.com/archives/485666",
+          "evidenceSnippetBn": "শেরপুর ঝিনাইগাতীর আহম্মদনগরে ক্যাম্প করে পাকবাহিনী ও রাজাকারেরা।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372340,
+          "archiveUrl": "https://songramernotebook.com/archives/372340",
+          "evidenceSnippetBn": "এছাড়া ঝিনাইগাতীর আহাম্মদ নগর উচ্চ বিদ্যালয়ে স্থাপিত পাক বাহিনীর হেড কোয়াটার ক্যাম্পে অসংখ্য মানুষ ধরে নিয়ে নির্যাতন শেষে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "sherpur-bagadubi-bridge-killing-field": {
+      "summaryBn": "১৯৭১ সালে ঝিনাইগাতীর বগাডুবি সেতুতে পাকিস্তানি বাহিনী অনেক মানুষকে ধরে নিয়ে হত্যা করে। আহাম্মদ নগরের পাকবাহিনী ক্যাম্পের পাশাপাশি এটি ছিল ঝিনাইগাতী এলাকার আরেকটি হত্যাস্থল।",
+      "summaryEn": "In 1971 many people were taken to the Bagadubi bridge in Jhenaigati and killed by Pakistani forces. Alongside the army camp at Ahmednagar, it was another killing site in the Jhenaigati area.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ",
+        "displayEn": "Many people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372340,
+          "archiveUrl": "https://songramernotebook.com/archives/372340",
+          "evidenceSnippetBn": "ঝিনাইগাতীর বগাডুবি সেতুতে নিয়েও অনেক মানুষকে হত্যা করা হয়েছে।"
+        }
+      ]
+    },
+    "sherpur-surjodi-killing-field": {
+      "summaryBn": "একাত্তরের ২৪ নভেম্বর শেরপুর সদর উপজেলার কামারিয়া ইউনিয়নের সূর্যদী গ্রামে পাকিস্তানি বাহিনী হামলা চালিয়ে একজন মুক্তিযোদ্ধাসহ ৫৩ জন বাঙালিকে হত্যা করে। গান পাউডার দিয়ে গ্রামের শতাধিক ঘরবাড়ি পুড়িয়ে দেওয়া হয়। শহীদ পরিবারগুলো এ ঘটনায় জড়িত দালাল ও আলবদর সদস্যদের বিচার দাবি করেছে।",
+      "summaryEn": "On 24 November 1971 Pakistani forces attacked Surjodi village in Kamaria union, Sherpur Sadar, killing 53 Bengalis including one freedom fighter. More than a hundred houses in the village were burned with gunpowder. Families of the victims have demanded trial of the collaborators and Al-Badr members involved.",
+      "date": {
+        "iso": "1971-11-24",
+        "displayBn": "২৪ নভেম্বর ১৯৭১",
+        "displayEn": "24 November 1971"
+      },
+      "casualties": {
+        "min": 53,
+        "max": 53,
+        "displayBn": "৫৩ জন (একজন মুক্তিযোদ্ধাসহ)",
+        "displayEn": "53 (including one freedom fighter)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "53 killed, including one freedom fighter",
+            "note": "Post 372336"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372336,
+          "archiveUrl": "https://songramernotebook.com/archives/372336",
+          "evidenceSnippetBn": "একাত্তরের ২৪ নভেম্বর শেরপুর সদর উপজেলার কামারিয়া ইউনিয়নের সূর্যদী গ্রামে পাক হানাদারদের বর্বরোচিত হামলায় একজন মুক্তিযোদ্ধাসহ ৫৩ জন বাঙালি শহীদ হন। গ্রামের শতাধিক ঘরবাড়ি গান পাউডার ছিটিইয়ে পুড়িয়ে দেওয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485666,
+          "archiveUrl": "https://songramernotebook.com/archives/485666",
+          "evidenceSnippetBn": "শেরপুরের ঝাউগড়া, সূর্যদি, নালিতাবাড়ির কাকরকান্দি, সোহাগপুর, জগতপুর গ্রামে নৃশংস গণহত্যা চালায় পাকবাহিনী।"
+        }
+      ]
+    },
+    "sherpur-sohagpur-massacre": {
+      "summaryBn": "একাত্তরের ২৫ জুলাই রাজাকার, আলবদর ও আলশামসের সহায়তায় পাকিস্তানি বাহিনী নালিতাবাড়ী উপজেলার সোহাগপুর গ্রামে হামলা চালিয়ে ১৮৭ জনকে গুলি করে হত্যা করে। বহু নারী স্বামী হারিয়ে বিধবা হন, ফলে গ্রামটি \"বিধবা পল্লী\" নামে পরিচিতি পায়। পরবর্তীকালে সেনাবাহিনী কয়েকটি গণকবর শনাক্ত করে সেখানে স্মৃতিফলক নির্মাণ করে।",
+      "summaryEn": "On 25 July 1971 the Pakistan Army, aided by Razakars, Al-Badr and Al-Shams, attacked Sohagpur village in Nalitabari and shot dead 187 people. So many women lost their husbands that the village came to be known as \"Bidhoba Palli\" (Widows' Village). Several mass graves were later identified by the army and memorial plaques erected there.",
+      "date": {
+        "iso": "1971-07-25",
+        "displayBn": "২৫ জুলাই ১৯৭১",
+        "displayEn": "25 July 1971"
+      },
+      "casualties": {
+        "min": 187,
+        "max": 187,
+        "displayBn": "১৮৭ জন",
+        "displayEn": "187",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "187 shot dead",
+            "note": "Post 372338"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Al-Shams"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Several mass graves were identified by the army during the caretaker government period and memorial plaques were erected there.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372338,
+          "archiveUrl": "https://songramernotebook.com/archives/372338",
+          "evidenceSnippetBn": "৭১’র ২৫ জুলাই নালিতাবাড়ী উপজেলার সোহাগপুর গ্রামে রাজাকার, আলবদর ও আলশামস বাহিনীর সহায়তায় পাক হানাদার বাহিনী হামলা চালিয়ে ১৮৭ জন মানুষকে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372338,
+          "archiveUrl": "https://songramernotebook.com/archives/372338",
+          "evidenceSnippetBn": "গত তত্ত্ববধায়ক সরকারের আমলে সেনা বাহিনী কয়েকটি গণকবর সনাক্ত করে সেখানে স্মৃতিফলক নির্মাণ করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485666,
+          "archiveUrl": "https://songramernotebook.com/archives/485666",
+          "evidenceSnippetBn": "শেরপুরের ঝাউগড়া, সূর্যদি, নালিতাবাড়ির কাকরকান্দি, সোহাগপুর, জগতপুর গ্রামে নৃশংস গণহত্যা চালায় পাকবাহিনী।"
+        }
+      ]
+    },
+    "sherpur-jagatpur-massacre": {
+      "summaryBn": "একাত্তরের ৩০ এপ্রিল ঝিনাইগাতীর জগৎপুরে পাকিস্তানি বাহিনী ব্যাপক হত্যাযজ্ঞ চালায়, যাতে ৩৯ জন নিহত হন। মুক্তিযুদ্ধ কোষেও জগতপুর গ্রামে পাকবাহিনীর নৃশংস গণহত্যার উল্লেখ রয়েছে।",
+      "summaryEn": "On 30 April 1971 Pakistani forces carried out a large-scale massacre at Jagatpur in Jhenaigati, killing 39 people. Muktijuddho Kosh also records a brutal massacre by the Pakistan Army in Jagatpur village.",
+      "date": {
+        "iso": "1971-04-30",
+        "displayBn": "৩০ এপ্রিল ১৯৭১",
+        "displayEn": "30 April 1971"
+      },
+      "casualties": {
+        "min": 39,
+        "max": 39,
+        "displayBn": "৩৯ জন",
+        "displayEn": "39",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "39 killed",
+            "note": "Post 372337"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372337,
+          "archiveUrl": "https://songramernotebook.com/archives/372337",
+          "evidenceSnippetBn": "৭১’র ৩০ এপ্রিল ঝিনাইগাতীর জগৎপুরে চালানো হয় ব্যাপক হত্যাযজ্ঞ। সেখানে ৩৯ জনকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485666,
+          "archiveUrl": "https://songramernotebook.com/archives/485666",
+          "evidenceSnippetBn": "শেরপুরের ঝাউগড়া, সূর্যদি, নালিতাবাড়ির কাকরকান্দি, সোহাগপুর, জগতপুর গ্রামে নৃশংস গণহত্যা চালায় পাকবাহিনী।"
+        }
+      ]
+    },
+    "sherpur-jhaugara-massacre": {
+      "summaryBn": "শেরপুর সদর উপজেলার ঝাউগড়া (ঝাওগড়া) গ্রামে মুক্তিযুদ্ধকালে পাকিস্তানি বাহিনী নৃশংস গণহত্যা চালায়। স্থানীয় সূত্রমতে এখানে এখনও গণহত্যার নিদর্শন ছড়িয়ে রয়েছে।",
+      "summaryEn": "Pakistani forces carried out a brutal massacre in Jhaugara village, Sherpur Sadar, during the Liberation War. Local accounts note that traces of the killings remain scattered in the area.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485666,
+          "archiveUrl": "https://songramernotebook.com/archives/485666",
+          "evidenceSnippetBn": "শেরপুরের ঝাউগড়া, সূর্যদি, নালিতাবাড়ির কাকরকান্দি, সোহাগপুর, জগতপুর গ্রামে নৃশংস গণহত্যা চালায় পাকবাহিনী।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372347,
+          "archiveUrl": "https://songramernotebook.com/archives/372347",
+          "evidenceSnippetBn": "শেরপুর সদর উপজেলার ঝাওগড়াসহ জেলার বিভিন্ন স্থানে ছড়িয়ে ছিটিয়ে আছে আরও গণহত্যার নিদর্শন।"
+        }
+      ]
+    },
+    "sherpur-kakarkandi-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধ কোষ অনুযায়ী নালিতাবাড়ীর কাকরকান্দি গ্রামে পাকিস্তানি বাহিনী নৃশংস গণহত্যা চালায়। সূত্রে তারিখ বা নিহতের সংখ্যা উল্লেখ নেই।",
+      "summaryEn": "According to Muktijuddho Kosh, the Pakistan Army carried out a brutal massacre in Kakarkandi village of Nalitabari. The source gives no date or death toll.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485666,
+          "archiveUrl": "https://songramernotebook.com/archives/485666",
+          "evidenceSnippetBn": "শেরপুরের ঝাউগড়া, সূর্যদি, নালিতাবাড়ির কাকরকান্দি, সোহাগপুর, জগতপুর গ্রামে নৃশংস গণহত্যা চালায় পাকবাহিনী।"
+        }
+      ]
+    },
+    "sherpur-hira-mia-house-killing-field": {
+      "summaryBn": "গৃদারায়নপুরের রাজনৈতিক নেতা প্রয়াত ইমদাদুল হক হীরা মিয়ার বাসায় রাজাকাররা ক্যাম্প স্থাপন করে মানুষ ধরে এনে হত্যা করে এবং লাশ সেখানেই পুঁতে রাখে। স্বাধীনতার পর এখান থেকে মাথার খুলি ও হাড়গোড় উদ্ধার করা হয়। আওয়ামী লীগ নেতা প্রয়াত আব্দুস ছামাদের বাসা থেকেও মানুষের কঙ্কাল উদ্ধার হয়েছিল।",
+      "summaryEn": "Razakars set up a camp in the house of the late political leader Imdadul Haque Hira Mia of Gridarayanpur, where they killed captured people and buried the bodies on the spot. Skulls and bones were recovered there after independence. Human skeletons were also recovered from the house of the late Awami League leader Abdus Samad.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (স্বাধীনতার পর দেহাবশেষ উদ্ধার)",
+        "displayEn": "1971 (remains recovered after independence)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (খুলি ও হাড়গোড় উদ্ধার)",
+        "displayEn": "Unknown (skulls and bones recovered)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372347,
+          "archiveUrl": "https://songramernotebook.com/archives/372347",
+          "evidenceSnippetBn": "গৃদারায়নপুরের বিশিষ্ট রাজনৈতিক নেতা প্রয়াত ইমদাদুল হক হীরা মিয়ার বাসায় রাজাকাররা ক্যাম্প করে মানুষকে ধরে হত্যা করে লাশ পুঁতে রেখে ছিল। স্বাধীনতার পর সেখান থেকে খুলি ও হাড় গোড় উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "sherpur-shani-mandir-killing-site": {
+      "summaryBn": "১৯৭১ সালের ২৬ এপ্রিল শেরপুরে প্রবেশ করেই পাকিস্তানি বাহিনী পূজারত অবস্থায় শনি মন্দিরের ঠাকুরকে হত্যা করে লাশ কূপে ফেলে দেয়। এর কিছুক্ষণ পর রঘুনাথ বাজার এলাকায় একজন পিয়াজু বিক্রেতাকেও হত্যা করা হয়।",
+      "summaryEn": "On 26 April 1971, immediately upon entering Sherpur, the Pakistan Army killed the priest of the Shani temple while he was at worship and threw his body into a well. Shortly afterwards a piyaju (snack) vendor was also killed in the Raghunath Bazar area.",
+      "date": {
+        "iso": "1971-04-26",
+        "displayBn": "২৬ এপ্রিল ১৯৭১",
+        "displayEn": "26 April 1971"
+      },
+      "casualties": {
+        "min": 1,
+        "max": 1,
+        "displayBn": "১ জন (মন্দিরের ঠাকুর); কিছুক্ষণ পর রঘুনাথ বাজার এলাকায় আরও ১ জন",
+        "displayEn": "1 (the temple priest); 1 more killed shortly after in the Raghunath Bazar area",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372341,
+          "archiveUrl": "https://songramernotebook.com/archives/372341",
+          "evidenceSnippetBn": "১৯৭১ সালে ২৬ এপ্রিল পাক হানাদার বাহিনী শেরপুরে প্রবেশ করেই পূজা করা অবস্থায় শনি মন্দিরের ঠাকুরকে হত্যা করে কূপের ভেতর ফেলে দেয়। এর কিছুক্ষণ পরেই রঘুনাথ বাজার এলাকার এক পিয়াজু বিক্রেতাকে হত্যা করে।"
+        }
+      ]
+    },
+    "sherpur-surendra-mohan-saha-house-torture-site": {
+      "summaryBn": "মুক্তিযুদ্ধকালে বৃহত্তর ময়মনসিংহ অঞ্চলের আলবদর প্রধান, তৎকালীন ছাত্র সংঘ নেতা মুহাম্মদ কামারুজ্জামান শেরপুর শহরের ব্যবসায়ী সুরেন্দ্র মোহন সাহার বাসভবনকে আলবদর ক্যাম্প ও নির্যাতন কেন্দ্রে পরিণত করে। অসংখ্য মানুষকে এখানে এনে নির্যাতন করা হয় এবং নাম না জানা অনেককে এই বাড়িতেই হত্যা করা হয়। বাড়িটি আজও সেই নির্যাতনের সাক্ষ্য বহন করছে।",
+      "summaryEn": "During the war Muhammad Kamaruzzaman, then a Chhatra Sangha leader and Al-Badr chief for greater Mymensingh, turned the residence of Sherpur town businessman Surendra Mohan Saha into an Al-Badr camp and torture centre. Countless people were brought here and tortured, and many unidentified people were killed in the house. The house still stands as a witness to these atrocities.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "নাম না জানা অনেকে",
+        "displayEn": "Many unidentified people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Al-Badr",
+        "মুহাম্মদ কামারুজ্জামান (Al-Badr chief, greater Mymensingh)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Surendra Mohan Saha's house still stands and bears witness to the atrocities.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372339,
+          "archiveUrl": "https://songramernotebook.com/archives/372339",
+          "evidenceSnippetBn": "শেরপুর শহরের বিশিষ্ট ব্যবসায়ী সুরেন্দ্র মোহন সাহার বাসভবনকে আলবদর ক্যাম্প বানিয়ে নির্যাতন কেন্দ্র হিসেবে ব্যবহার করত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372339,
+          "archiveUrl": "https://songramernotebook.com/archives/372339",
+          "evidenceSnippetBn": "অসংখ্য মানুষকে এখানে ধরে এনে নির্যাতন করা হতো এবং নাম না জানা অনেককেই এ বাড়িতে হত্যা করেছে আলবদর বাহিনী।"
+        }
+      ]
+    },
+    "sherpur-sheri-bridge-killing-field": {
+      "summaryBn": "শেরপুর শহরে সুরেন্দ্র মোহন সাহার বাসভবনের আলবদর ক্যাম্পে নির্যাতনের পর মুক্তিযোদ্ধা ও মুক্তিকামী মানুষকে মৃগী নদীর ওপর শেরী ব্রিজে নিয়ে হত্যা করা হতো। হত্যার পর লাশ মৃগী নদীর পানিতে ফেলে দেওয়া হতো। পুরনো শেরী ব্রিজের একাংশ আজও সেই হত্যাকাণ্ডের সাক্ষী।",
+      "summaryEn": "After torture at the Al-Badr camp in Surendra Mohan Saha's house in Sherpur town, freedom fighters and pro-liberation people were taken to the Sheri bridge over the Mrigi river and killed. The bodies were thrown into the Mrigi river. Part of the old Sheri bridge still survives as a witness to the killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (মুক্তিযোদ্ধা ও মুক্তিকামী মানুষ)",
+        "displayEn": "Unknown (freedom fighters and pro-liberation civilians)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Part of the old Sheri bridge survives and bears witness to the killings.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372339,
+          "archiveUrl": "https://songramernotebook.com/archives/372339",
+          "evidenceSnippetBn": "সেই সঙ্গে নির্যাতন শেষে মৃগী নদীর ওপর শেরী ব্রিজে নিয়ে হত্যা করা হয়েছে মুক্তিযোদ্ধা ও মুক্তিকামী মানুষকে। হত্যা শেষে লাশগুলো মৃগী নদীর পানিতে ফেলে দেওয়া হতো।"
+        }
+      ]
+    },
+    "sherpur-nakugaon-land-port-killing-field": {
+      "summaryBn": "১৯৭১ সালের ২৫ মে ভারতের মেঘালয়ের ডালু বিএসএফ ক্যাম্প সংলগ্ন ভোগাই নদীর তীরে নাকুগাঁও স্থলবন্দরের কাছে পাকিস্তানি বাহিনী পেছন দিক থেকে অতর্কিতে হামলা চালিয়ে সীমান্তে আশ্রয় নেওয়া অসংখ্য সাধারণ মানুষ ও মুক্তিযোদ্ধাকে গুলি করে হত্যা করে; এ সময় ৯ জন বিএসএফ সদস্যও নিহত হন। অনেক লাশ নদীতে ভেসে যায়, বাকিগুলো স্থানীয়রা সেখানেই সমাহিত করে। বাংলাদেশ অংশে এখনও কোনো স্মৃতিস্তম্ভ নির্মিত হয়নি।",
+      "summaryEn": "On 25 May 1971 Pakistani forces launched a surprise rear attack near the Nakugaon land port on the bank of the Bhogai river, next to the Dalu BSF camp in Meghalaya, India, shooting dead countless civilians and freedom fighters who had sheltered at the border; nine BSF personnel were also killed. Many bodies were carried away by the river, and local people buried the rest at the site. No memorial has yet been built on the Bangladesh side.",
+      "date": {
+        "iso": "1971-05-25",
+        "displayBn": "২৫ মে ১৯৭১",
+        "displayEn": "25 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য সাধারণ মানুষ ও মুক্তিযোদ্ধা; এছাড়া ৯ জন বিএসএফ সদস্য",
+        "displayEn": "Countless civilians and freedom fighters; also 9 BSF personnel",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "India built a memorial at Dalu camp for the nine BSF personnel, but no memorial exists on the Bangladesh side; an earlier attempt left only bricks that have since disappeared, and part of the site is now paddy field, bamboo thicket or lost to the Bhogai river. Locals demand its preservation.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372323,
+          "archiveUrl": "https://songramernotebook.com/archives/372323",
+          "evidenceSnippetBn": "১৯৭১ সালে ২৫ মে মুক্তিযুদ্ধের সময় ভারতের মেঘালয় রাজ্যের তোড়া জেলার ডালু বিএসএফ ক্যাম্প সংলগ্ন ভোগাই নদীর তীর ঘেঁষে নাকুগাও স্থলবন্দরের কাছে হানাদার পাকবাহিনী অতর্কিতে পিছন দিক থেকে হামলা চালিয়ে সীমান্তে আশ্রয় নেওয়া অসংখ্য সাধারণ মানুষ ও মুক্তিযোদ্ধাকে গুলি করে হত্যা করে। এ সময় পাক হানাদারদের গুলিতে ৯ জন বিএসএফ সদস্যও নিহত হয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372323,
+          "archiveUrl": "https://songramernotebook.com/archives/372323",
+          "evidenceSnippetBn": "নিহত ভারতীয় সেনাদের স্মরণে নাকুগাও স্থল বন্দরের কাছে ডালু ক্যাম্পে স্বাধীনতার পরই ভারত সরকার একটি স্মৃতিস্তম্ভ নির্মাণ করলেও বাংলাদেশ অংশে এখনও কোন স্মৃতিস্তম্ভ নির্মিত হয়নি।"
+        }
+      ]
     }
   }
 }

@@ -903,6 +903,18 @@
       "titleBn": "দৈনিক সংবাদ (৩ ফেব্রুয়ারি ১৯৭২)",
       "year": 1972,
       "type": "newspaper"
+    },
+    "daily-sangbad-1999-08-25": {
+      "title": "Daily Sangbad (25 August 1999)",
+      "titleBn": "দৈনিক সংবাদ (২৫ আগস্ট ১৯৯৯)",
+      "year": 1999,
+      "type": "newspaper"
+    },
+    "daily-bhorer-kagoj-1999-11-03": {
+      "title": "Daily Bhorer Kagoj (3 November 1999)",
+      "titleBn": "দৈনিক ভোরের কাগজ (৩ নভেম্বর ১৯৯৯)",
+      "year": 1999,
+      "type": "newspaper"
     }
   }
 }

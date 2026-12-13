@@ -1,0 +1,852 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.006.008",
+    "district": "Sirajganj",
+    "districtBn": "সিরাজগঞ্জ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "sirajganj-dahakula-rail-bridge-killing-field": {
+      "summaryBn": "উল্লাপাড়ার লাহিড়ী মোহনপুর ইউনিয়নে দহকুলা নদীর রেলসেতুর পাশে পাকসেনারা বিভিন্ন সময়ে অন্তত ৭০ জন নারী-পুরুষকে হত্যা করে; বাইরে থেকে আনা অনেকের পরিচয় জানা যায়নি। জুলাইয়ের শেষ সপ্তাহে মোস্তফা ও কাশেম নামের দুই স্থানীয় দালালের সহায়তায় লাহিড়ীপাড়া, চরমোহনপুর ঘোষপাড়া ও মোহনপুর বাজারের ১৬ জনকে বাড়ি থেকে ধরে নৌকায় এনে গুলি করে হত্যা করা হয় এবং তাদের ঘরবাড়ি পুড়িয়ে দেওয়া হয়। নিহতদের স্মরণে নদীর পাড়ে একটি স্মৃতিফলক নির্মিত হয়েছে।",
+      "summaryEn": "Beside the railway bridge over the Dahakula river in Lahiri Mohanpur Union, Ullapara, the Pakistan Army killed at least 70 men and women at different times; many brought from elsewhere were never identified. In the last week of July, aided by two local collaborators named Mostafa and Kashem, soldiers seized 16 people from Lahiripara, Char Mohanpur Ghoshpara and Mohanpur Bazar, took them by boat to the site and shot them, and burned their homes. A memorial plaque stands on the river bank.",
+      "date": {
+        "iso": "1971-07",
+        "displayBn": "জুলাই ১৯৭১ (শেষ সপ্তাহ); এছাড়া বিভিন্ন সময়ে",
+        "displayEn": "July 1971 (last week); also at other times"
+      },
+      "casualties": {
+        "min": 70,
+        "max": null,
+        "displayBn": "অন্তত ৭০ জন নারী-পুরুষ",
+        "displayEn": "At least 70 men and women",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators (Mostafa, Kashem)"
+      ],
+      "namedMartyrs": [
+        "নিতাই ঠাকুর",
+        "প্রভাত ঠাকুর",
+        "রাসবিহারী কুণ্ডু",
+        "শচিন কুণ্ডু",
+        "ন্যাপাল কুণ্ডু",
+        "গোলাপ শীল",
+        "হিরু শীল",
+        "মংলা শীল",
+        "গণেশ শীল",
+        "নিতাই সাহা",
+        "বিমল বাগচি",
+        "হারান সরকার",
+        "সূর্য ঘোষ",
+        "মনোরঞ্জন ঘোষ",
+        "মানিক পাল"
+      ],
+      "memorialStatus": "Memorial plaque on the bank of the Dahakula river, built at the initiative of freedom fighter Abdul Latif Mirza.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "কল্যাণ ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499769,
+          "archiveUrl": "https://songramernotebook.com/archives/499769",
+          "evidenceSnippetBn": "দহকুলা রেলসেতু বধ্যভূমি (উল্লাপাড়া, সিরাজগঞ্জ) সিরাজগঞ্জ জেলার উল্লাপাড়া উপজেলায় অবস্থিত। পাকসেনারা এখানে বিভিন্ন সময়ে অন্তত ৭০ জন নারী- পুরুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "কল্যাণ ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499769,
+          "archiveUrl": "https://songramernotebook.com/archives/499769",
+          "evidenceSnippetBn": "তাদের জুলাই মাসের শেষ সপ্তাহে পাকসেনারা স্থানীয় মোস্তফা ও কাশেম নামে দুই দালালের সহযোগিতায় বাড়ি থেকে ধরে এনে হাত-পা বেঁধে নৌকায় করে বধ্যভূমিতে নিয়ে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "sirajganj-ullapara-karatoya-canal-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ জ্ঞানকোষের দহকুলা রেলসেতু ভুক্তিতে উল্লেখ আছে, উল্লাপাড়া পাটবন্দরের পাশে করতোয়া খালেও পাকবাহিনী বহু নারী-পুরুষকে হত্যা করে। স্থানটি সংরক্ষণ করা হয়নি, ফলে নৃশংসতার চিহ্ন হারিয়ে যাচ্ছে বলে সূত্রে বলা হয়েছে।",
+      "summaryEn": "The encyclopedia entry on the Dahakula rail bridge notes that the Pakistan Army also killed many men and women at the Karatoya canal beside the Ullapara jute port. The source says the site has not been preserved and its traces are disappearing.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নারী-পুরুষ",
+        "displayEn": "Many men and women",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not preserved (per source).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "কল্যাণ ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499769,
+          "archiveUrl": "https://songramernotebook.com/archives/499769",
+          "evidenceSnippetBn": "উল্লাপাড়া পাটবন্দরের পাশে করতোয়া খাল ও বড়হর ইউনিয়নের পাটধারী আন্ধার পুকুর বধ্যভূমিতেও পাকবাহিনী বহু নারী-পুরুষকে নির্মমভাবে হত্যা করে। এ বধ্যভূমি সংরক্ষণ না করায় পাকবাহিনীর নৃশংসতার চিহ্ন হারিয়ে যাচ্ছে।"
+        }
+      ]
+    },
+    "sirajganj-chariya-shikar-mass-grave": {
+      "summaryBn": "উল্লাপাড়ার হাটিকুমরুল ইউনিয়নের চড়িয়া শিকার গ্রামে ২৫ এপ্রিল স্থানীয় রাজাকারদের সহায়তায় পাকবাহিনী গণহত্যা চালায়। এতে নিহত দেড় শতাধিক নারী-পুরুষকে চড়িয়া সরকারি প্রাথমিক বিদ্যালয়ের পাশে গণকবর দেওয়া হয়। স্থানটি সংরক্ষিত হয়নি, এখন চাষের জমি হিসেবে ব্যবহৃত হচ্ছে।",
+      "summaryEn": "On 25 April the Pakistan Army, helped by local Razakars, carried out a massacre at Chariya Shikar village in Hatikumrul Union, Ullapara. More than 150 men and women killed in it were buried in a mass grave beside Chariya Government Primary School. The site has not been preserved and is now farmland.",
+      "date": {
+        "iso": "1971-04-25",
+        "displayBn": "২৫ এপ্রিল ১৯৭১",
+        "displayEn": "25 April 1971"
+      },
+      "casualties": {
+        "min": 150,
+        "max": null,
+        "displayBn": "দেড় শতাধিক নারী-পুরুষ",
+        "displayEn": "More than 150 men and women",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Not preserved; the site is used as farmland (per source).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "কল্যাণ ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498880,
+          "archiveUrl": "https://songramernotebook.com/archives/498880",
+          "evidenceSnippetBn": "২৫শে এপ্রিল স্থানীয় রাজাকার-দের সহায়তায় পাকবাহিনী চড়িয়া শিকার গণহত্যা সংঘটিত করে। এতে যে দেড় শতাধিক নারী-পুরুষ নিহত হন, তাদের এখানে গণকবর দেয়া হয়।"
+        }
+      ]
+    },
+    "sirajganj-chariya-madhyapara-patdhari-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ২৫ এপ্রিল ভোরে বগুড়া-নগরবাড়ি মহাসড়কে ব্যারিকেড পেয়ে পাকবাহিনীর একটি দল হাটিকুমরুল ইউনিয়নের চড়িয়া মধ্যপাড়া, পাটধারী, কালীবাড়ীসহ ৭টি গ্রামে ঢুকে ঘুমন্ত গ্রামবাসীর ওপর সকাল পর্যন্ত গুলি চালায় ও ঘরবাড়ি পুড়িয়ে দেয়; প্রায় দুই শতাধিক মানুষ নিহত হন। চড়িয়া মধ্যপাড়ায় ৩৬ জনকে পুকুরপাড়ে সারিবদ্ধ করে গুলি করা হয়, এর মধ্যে ৩৫ জন মারা যান এবং একজন গুলিবিদ্ধ হয়েও বেঁচে যান। নিহতদের মধ্যে ৩৫ জনকে চড়িয়া মধ্যপাড়া পুকুরপাড় ও পাটধারী অন্ধ পুকুরপাড়ে গণকবর দেওয়া হয়।",
+      "summaryEn": "At dawn on 25 April 1971 a Pakistan Army unit, having met a barricade on the Bogura–Nagarbari highway, entered seven villages of Hatikumrul Union including Chariya Madhyapara, Patdhari and Kalibari, firing on sleeping villagers until morning and burning homes; about 200 people were killed. At Chariya Madhyapara 36 people were lined up beside a pond and shot; 35 died and one survived with three bullet wounds. Thirty-five of the dead were buried in mass graves at the Chariya Madhyapara pond bank and at Patdhari Andha Pukur.",
+      "date": {
+        "iso": "1971-04-25",
+        "displayBn": "২৫ এপ্রিল ১৯৭১ (সোমবার, ভোর থেকে সকাল ৯টা)",
+        "displayEn": "25 April 1971 (Monday, dawn to 9 am)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় দুই শতাধিক গ্রামবাসী নিহত (৭টি গ্রামে); এর মধ্যে ৩৫ জনকে এখানে গণকবর দেওয়া হয়",
+        "displayEn": "About 200 villagers killed across 7 villages; 35 of them buried in these graves",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "বাহাজ উদ্দিন",
+        "ইয়াকুব আলী",
+        "আদম আলীম",
+        "ইউছুব আলী",
+        "মেছের উদ্দিন মুন্সী",
+        "ছলিম উদ্দিন",
+        "আজিজুল জক",
+        "গগন মণ্ডল",
+        "ডাঃ শাহজাহান আলী",
+        "মোহাম্মদ আলী",
+        "তারা সরকার",
+        "কানছু সরকার",
+        "আবু বকর প্রামাণিক",
+        "আবেদ আলী",
+        "আব্দুর কাইয়ুম"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372442,
+          "archiveUrl": "https://songramernotebook.com/archives/372442",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৫ এপ্রিল সোমবার সিরাজগঞ্জের উল্লাপাড়া উপজেলার সলঙ্গা থানার হাটিকুমরুল ইউনিয়নের ৭টি গ্রামে গণহত্যা চালায় পাক বাহিনী। চড়িয়া মধ্যপাড়া, পাটধারী, কালিবাড়ী, শিকার মগড়াপাড়া, চড়িয়া শিকার দক্ষিনপাড়া, গোলকপুর, কাচিয়া গ্রামে এ হত্যাযজ্ঞ চলে। পাকসেনাদের ব্রাশ ফায়ারে প্রায় ২ শতাধিক গ্রামবাসী শহীদ হন। এঁদের মধ্যে ৩৫ জনকে চড়িয়া মধ্যপাড়া পুকুরপাড় ও পাটধারী অন্ধ পুকুরপাড়ে গণকবর দেওয়া হয়েছে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372442,
+          "archiveUrl": "https://songramernotebook.com/archives/372442",
+          "evidenceSnippetBn": "ওই দিন সকালে পাকসেনারা ৩৬ জনকে ধরে এনে চড়িয়া মধ্যপাড়ার আব্দুল মজিদ ও ইয়ার আলীর পুকুরের পাশে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি চালায়। ঘটনাস্থলে ৩৫ জনের মৃত্যু হয়। ৩টি গুলিবিদ্ধ হয়েও বেঁচে যান তিনি।"
+        },
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "কল্যাণ ভৌমিক",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499769,
+          "archiveUrl": "https://songramernotebook.com/archives/499769",
+          "evidenceSnippetBn": "উল্লাপাড়া পাটবন্দরের পাশে করতোয়া খাল ও বড়হর ইউনিয়নের পাটধারী আন্ধার পুকুর বধ্যভূমিতেও পাকবাহিনী বহু নারী-পুরুষকে নির্মমভাবে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372465,
+          "archiveUrl": "https://songramernotebook.com/archives/372465",
+          "evidenceSnippetBn": "হাটিকুমরুল ইউনিয়নের চড়িয়া মধ্যপাড়ায়, হাটিকুমরুল ইউনিয়নের পাটধারী অন্ধপুকুড়পাড়ে"
+        }
+      ]
+    },
+    "sirajganj-ambaria-mass-grave": {
+      "summaryBn": "১১ নভেম্বর তাড়াশের নওগাঁয় মুক্তিযোদ্ধাদের সঙ্গে যুদ্ধের পর ১৩ নভেম্বর পাকবাহিনী মাগুড়াবিনোদ ইউনিয়নের কয়েকটি গ্রামে আগুন দেয় এবং আমবাড়িয়া গ্রামে লুটপাট ও হত্যাযজ্ঞ চালায়। এতে গ্রামের ১৩ জন নিরীহ মানুষ নিহত হন। হানাদাররা চলে যাওয়ার পর গ্রামবাসী তাদের দাখিল মাদ্রাসার পাশের কবরস্থানের উত্তরে একসঙ্গে কবর দেয়; পরে চারপাশে পাকা দেয়াল দিয়ে গণকবরটি সংরক্ষণ করা হয়েছে।",
+      "summaryEn": "After a battle with freedom fighters at Naogaon, Tarash on 11 November, the Pakistan Army on 13 November burned several villages of Maguravinod Union and carried out looting and killings at Ambaria village, killing 13 unarmed villagers. After the troops left, villagers buried them together north of the graveyard beside the Dakhil madrasa; the grave has since been enclosed with a brick wall.",
+      "date": {
+        "iso": "1971-11-13",
+        "displayBn": "১৩ নভেম্বর ১৯৭১",
+        "displayEn": "13 November 1971"
+      },
+      "casualties": {
+        "min": 13,
+        "max": 13,
+        "displayBn": "১৩ জন গ্রামবাসী",
+        "displayEn": "13 villagers",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ইয়ার মোহাম্মদ",
+        "মেহের আলী মন্ডল",
+        "সুলতান সেখ",
+        "সফিজ সেখ",
+        "দেছের আলী প্রামানিক",
+        "মজিবর রহমান",
+        "কিসমত আলী",
+        "ফয়েজ উদ্দিন",
+        "মোক্তার হোসেন",
+        "ওসমান গনি",
+        "জুব্বার ফকির",
+        "আমিন উদ্দিন",
+        "আব্দুর রহমান"
+      ],
+      "memorialStatus": "Preserved with a surrounding brick wall about 3 feet high (108 ft by 8 ft per the local account), built with a government TR allocation.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "সােহেল রানা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497197,
+          "archiveUrl": "https://songramernotebook.com/archives/497197",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনী ১৩ই নভেম্বর আমবাড়িয়া গণহত্যায় ১৩ জন নিরীহ মানুষকে হত্যা করে। হানাদার বাহিনী লুণ্ঠন, অগ্নিকাণ্ড ও গণহত্যা শেষে গ্রাম থেকে চলে গেলে গ্রামবাসী নিহতদের এখানে গণকবর দেয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372438,
+          "archiveUrl": "https://songramernotebook.com/archives/372438",
+          "evidenceSnippetBn": "এরপর ১৩ নভেম্বর পাকসেনারা মাগুড়া বিনোদ ইউনিয়নের কয়েকটি গ্রাম জ্বালিয়ে দেয় এবং পার্শ্ববর্তী আমবাড়িয়া গ্রামে হত্যাযজ্ঞ চালায়। এসময় পাকবাহিনীর হাতে এ গ্রামের ১৩ জন শহীদ হন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372465,
+          "archiveUrl": "https://songramernotebook.com/archives/372465",
+          "evidenceSnippetBn": "তাড়াশ উপজেলায় মাগুড়া বিনোদ ইউনিয়নের আমবাড়িয়া গ্রামের দাখিল মাদ্রাসার উত্তর পাশের কবরস্থানের উত্তর দিকে"
+        }
+      ]
+    },
+    "sirajganj-bagbati-harinagopal-massacre": {
+      "summaryBn": "নিরাপদ ভেবে বগুড়া, শেরপুর, চান্দাইকোনা, রায়গঞ্জ, তাড়াশ ও সিরাজগঞ্জ শহরের বহু মানুষ সিরাজগঞ্জ সদরের বাগবাটি ইউনিয়নের বাগবাটি, হরিণাগোপাল ও উত্তর আলোকদিয়া গ্রামে আশ্রয় নিয়েছিলেন। ১৯৭১ সালের ৩১ মে ভোর ৫টা থেকে সকাল ৮টা পর্যন্ত পাকবাহিনী স্থানীয় দোসরদের নিয়ে গ্রাম তিনটি ঘিরে ঘুমন্ত মানুষের ওপর গুলি চালায় এবং লুটপাট, অগ্নিসংযোগ ও নারী নির্যাতন করে। প্রত্যক্ষদর্শীদের বিবরণে নিহতের সংখ্যা প্রায় ৮০; বলরাম নমদাসের বাঁশঝাড়, খুদু রায়ের কুয়া ও উত্তর আলোকদিয়া শ্মশানসহ বিভিন্ন স্থানে লাশ পুঁতে রাখা হয়। ১৯৯৯ সালে এলাকাটি বধ্যভূমি হিসেবে চিহ্নিত হয় এবং ৩৭ জন শহীদের তালিকা তৈরি হয়।",
+      "summaryEn": "Believing the area safe, many people from Bogura, Sherpur, Chandaikona, Raiganj, Tarash and Sirajganj town had sheltered in Bagbati, Harinagopal and Uttar Alokdia villages of Bagbati Union, Sirajganj Sadar. From 5 to 8 am on 31 May 1971 the Pakistan Army, with local collaborators, surrounded the three villages, fired on sleeping people, and looted, burned homes and assaulted women. Eyewitnesses put the dead at about 80; bodies were buried across the villages, including a bamboo grove, a well and the Uttar Alokdia cremation ground. The site was officially identified as a killing field in 1999, when a list of 37 martyrs was prepared.",
+      "date": {
+        "iso": "1971-05-31",
+        "displayBn": "৩১ মে ১৯৭১ (ভোর ৫টা – সকাল ৮টা)",
+        "displayEn": "31 May 1971 (5–8 am)"
+      },
+      "casualties": {
+        "min": 80,
+        "max": 80,
+        "displayBn": "৮০ জন",
+        "displayEn": "80",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "About 80",
+            "note": "Eyewitness Mangal Malakar counted 80 bodies; 'about 80' described as a preliminary estimate"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol4",
+            "estimate": "80 killed; 37 named",
+            "note": "Museum compilation (Biswas; Hasan; Muktijuddho Kosh vol. 4; Bhorer Kagoj 1999): Mangal Malakar says 80 were killed and buried; eyewitness Santosh Sikdar counted 30 bodies; a 1999 list names 37 martyred villagers"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators (Tamezuddin of Subarnagati, Azam Bihari of Ghorchara, Monu Munshi, Tofiz Bhuiyan)",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "জ্ঞানেন্দ্র দেব",
+        "ভানু দত্ত",
+        "ছানু দত্ত",
+        "কালীপদ দত্ত",
+        "জ্ঞানেন্দ্রনাথ দত্ত",
+        "দুলাল চন্দ্র",
+        "কানাই লাল",
+        "অলক কুমার পোদ্দার",
+        "বিমুলেন্দু রায়",
+        "হেমেন্ত চন্দ্র রায় (ক্ষুদ্র রায়)",
+        "হরিমঙ্গল হালদার",
+        "রতন চক্রবর্তী",
+        "যতীন্দ্রনাথ দত্ত",
+        "তারা কর্মকার",
+        "হরিপদ"
+      ],
+      "memorialStatus": "Declared a killing field by the government in 1999; a memorial pillar stands in the Bagbati Union Parishad compound. The killing-field land itself is now grazing ground and housing.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হেলাল উদ্দিন ও কবীর আজম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485788,
+          "archiveUrl": "https://songramernotebook.com/archives/485788",
+          "evidenceSnippetBn": "১৯৭১ সালে পাকহানাদার বাহিনীর হাতে নিহতদের বধ্যভূমি আবিষ্কৃত হয়েছে সিরাজগঞ্জের হরিণাগোপাল ও বাগবাটি গ্রামে। শহর থেকে ১৫ কিলোমিটার উত্তরে সদর থানার বাগবাটি ইউনিয়নের মধ্যে গ্রাম দুটি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হেলাল উদ্দিন ও কবীর আজম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485788,
+          "archiveUrl": "https://songramernotebook.com/archives/485788",
+          "evidenceSnippetBn": "মঙ্গল মালাকার জানান, ভোর ৫টা থেকে বিরতিহীন এ হত্যাযজ্ঞ চলতে থাকে সকাল ৮টা পর্যন্ত। পাকসেনারা চলে যাওয়ার পর তিনি নিজেই ছড়িয়ে- ছিটিয়ে থাকা ৮০টি মৃতদেহ গুনেছেন।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৭২-৩৭৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372468,
+          "archiveUrl": "https://songramernotebook.com/archives/372468",
+          "evidenceSnippetBn": "১৯৭১ সালে সিরাজগঞ্জের উত্তর আলোকদিয়া শ্মশানে পাক হানাদার বাহিনীর বধ্যভূমি ছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২৭১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372468,
+          "archiveUrl": "https://songramernotebook.com/archives/372468",
+          "evidenceSnippetBn": "১৯৭১ সালে সিরাজগঞ্জের উত্তর আলোকদিয়া শ্মশানে পাক হানাদার বাহিনীর বধ্যভূমি ছিল।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৩৭২-৩৭৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372440,
+          "archiveUrl": "https://songramernotebook.com/archives/372440",
+          "evidenceSnippetBn": "১৯৭১ সালের ৩১ মে ভোরে সিরাজগঞ্জ সদর উপজেলার বাগবাটি ইউনিয়নের ৩টি গ্রামে গণহত্যা চালায় পাকবাহিনী।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372440,
+          "archiveUrl": "https://songramernotebook.com/archives/372440",
+          "evidenceSnippetBn": "ভোর ৫টা থেকে সকাল ৮টা পর্যন্ত হত্যাযজ্ঞ চলে। পাকিস্তানি সেনারা চলে যাবার পর ৩০টি লাশ গুনেছেন তিনি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "২৭১-২৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372440,
+          "archiveUrl": "https://songramernotebook.com/archives/372440",
+          "evidenceSnippetBn": "১৯৯৯ সালে সদর উপজেলার তৎকালীন ইউএনও বিএন ঘোষাল বাগবাটি বধ্যভূমি চিহ্নিতকরনের উদ্যোগ নেন। প্রত্যক্ষদর্শীর বর্ণনা ৩৭ জন শহীদ গ্রামবাসীর তালিকা প্রস্তুত করেন।"
+        },
+        {
+          "sourceId": "daily-bhorer-kagoj-1999-11-03",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372440,
+          "archiveUrl": "https://songramernotebook.com/archives/372440",
+          "evidenceSnippetBn": "সেদিন ৮০ জনকে হত্যা করে পুঁতে ফেলা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485202,
+          "archiveUrl": "https://songramernotebook.com/archives/485202",
+          "evidenceSnippetBn": "৩১ মে রাতের শেষ প্রহরে পাক আর্মি তাদের এদেশীয় দোসরদের সহায়তায় এ গ্রামে প্রবেশ করে।"
+        }
+      ]
+    },
+    "sirajganj-babti-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্য অনুযায়ী, ১৯৭১ সালের মে মাসে পাকসেনারা সিরাজগঞ্জ থানার বাবতী গ্রামে আক্রমণ চালায় এবং ১৭০ জনকে হত্যা করে। সূত্রে এ ঘটনার আর কোনো বিবরণ দেওয়া হয়নি।",
+      "summaryEn": "According to records compiled by the Liberation War Museum, in May 1971 the Pakistan Army attacked Babti village in Sirajganj thana and killed 170 people. The source gives no further detail.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১",
+        "displayEn": "May 1971"
+      },
+      "casualties": {
+        "min": 170,
+        "max": 170,
+        "displayBn": "১৭০ জন",
+        "displayEn": "170",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372470,
+          "archiveUrl": "https://songramernotebook.com/archives/372470",
+          "evidenceSnippetBn": "পাকসেনারা  মে মাসে সিরাজগঞ্জ থানার বাবতী গ্রামে হামলা চালিয়ে ১৭০ জনকে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372470,
+          "archiveUrl": "https://songramernotebook.com/archives/372470",
+          "evidenceSnippetBn": "পাকসেনারা  মে মাসে সিরাজগঞ্জ থানার বাবতী গ্রামে হামলা চালিয়ে ১৭০ জনকে হত্যা করে।"
+        }
+      ]
+    },
+    "sirajganj-subjail-killing-field": {
+      "summaryBn": "একাত্তরে সিরাজগঞ্জ মহকুমা সাবজেল পাকসেনাদের নির্যাতন ও হত্যার কেন্দ্র ছিল; সূত্রে একে পাকসেনাদের ‘কসাইখানা’ বলা হয়েছে। নিহতের সংখ্যা বা পরিচয় সূত্রে উল্লেখ নেই।",
+      "summaryEn": "In 1971 the Sirajganj subdivisional subjail served the Pakistan Army as a place of torture and killing; the source calls it the soldiers' 'slaughterhouse'. It gives no number or names of victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372462,
+          "archiveUrl": "https://songramernotebook.com/archives/372462",
+          "evidenceSnippetBn": "সিরাজগঞ্জ মহকুমা সাবজেল ছিল পাকসেনাদের কসাইখানা।"
+        }
+      ]
+    },
+    "sirajganj-launch-ghat-killing-field": {
+      "summaryBn": "সিরাজগঞ্জ লঞ্চঘাট ছিল পাকসেনাদের হত্যাকেন্দ্র। বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে এখানে জবাই করে হত্যা করা হতো এবং লাশ নদীতে ফেলে দেওয়া হতো।",
+      "summaryEn": "The Sirajganj launch ghat was a Pakistan Army killing site. Bengalis were brought here, killed with knives and their bodies thrown into the river.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত, বহু বাঙালি",
+        "displayEn": "Unknown; many Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372463,
+          "archiveUrl": "https://songramernotebook.com/archives/372463",
+          "evidenceSnippetBn": "সিরাজগঞ্জ লঞ্চঘাট ছিল পাকসেনাদের কসাইখানা।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372463,
+          "archiveUrl": "https://songramernotebook.com/archives/372463",
+          "evidenceSnippetBn": "এই লঞ্চঘাটে বাঙালিদের ধরে এনে জবাই করে নদীতে ফেলে দেওয়া হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৬৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372463,
+          "archiveUrl": "https://songramernotebook.com/archives/372463",
+          "evidenceSnippetBn": "এই লঞ্চঘাটে বাঙালিদের ধরে এনে জবাই করে নদীতে ফেলে দেওয়া হতো।"
+        }
+      ]
+    },
+    "sirajganj-old-jail-ghat-killing-field": {
+      "summaryBn": "যমুনা নদীর সিরাজগঞ্জ পয়েন্টে নদীতে ও পুরাতন জেলখানা ঘাট এলাকায় পাকসেনারা কয়েকটি ক্যাম্প স্থাপন করে। বিভিন্ন জায়গা থেকে মুক্তিযোদ্ধা ও সাধারণ মানুষকে ধরে এনে গুলি করে বা জবাই করে হত্যার পর এখানে মাটিচাপা দেওয়া হতো; অন্যত্র হত্যার পর ট্রেনের বগিতে করে এনেও পুরাতন জেলখানা ঘাট, মতি সাহেবের লঞ্চঘাট ও রানীগ্রাম রেলওয়ে ঘাটে লাশ ফেলা হতো। নদীভাঙনে এসব স্থান যমুনায় বিলীন হয়ে গেছে।",
+      "summaryEn": "The Pakistan Army set up several camps on the Jamuna and around the old jail ghat at Sirajganj. Freedom fighters and civilians brought from many places were shot or killed with knives here and buried; bodies of people killed elsewhere were also brought in railway wagons and dumped at the old jail ghat, Moti Saheb's launch ghat and the Ranigram railway ghat. Soldiers at these camps also sank passing boats with gunfire. River erosion has since swallowed all these sites.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মুক্তিযোদ্ধা ও সাধারণ মানুষ",
+        "displayEn": "Countless freedom fighters and civilians",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Lost to Jamuna river erosion (per source).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372459,
+          "archiveUrl": "https://songramernotebook.com/archives/372459",
+          "evidenceSnippetBn": "যমুনা নদীর সিরাজগঞ্জ পয়েন্টে পাকসেনারা নদীতে ও পুরাতন কারাগার ঘাট (জেলখানা ঘাট) এলাকায় কয়েকটি ক্যাম্প করে। বিভিন্ন স্থান থেকে অনেক মুক্তিযোদ্ধা ও সাধারণ মানুষকে এখানে ধরে এনে গুলিও জবাই করে হত্যা করে লাশগুলো মাটিতে পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372459,
+          "archiveUrl": "https://songramernotebook.com/archives/372459",
+          "evidenceSnippetBn": "বিভিন্ন স্থানে হত্যা করার পর পুরাতন জেলখানার ঘাট, মতি সাহেবের লঞ্চ ঘাট ও রানীগ্রাম রেলওয়ে ঘাটে ট্রেনের বগি বোঝাই করে এনে লাশ ফেলেছে পাকসেনারা।"
+        }
+      ]
+    },
+    "sirajganj-gharadah-mass-grave": {
+      "summaryBn": "শাহজাদপুরের গাড়াদহ ইউনিয়নের গাড়াদহ গ্রামে বিদ্যালয়ের পশ্চিম পাশে আজিম প্রামাণিকের পরিত্যক্ত বাড়ির মাটি কাটার সময় মাটির এক ফুট নিচ থেকে মানুষের হাড় ও মাথার খুলি বেরিয়ে আসে। হিন্দু অধ্যুষিত এই এলাকায় মুক্তিযুদ্ধের সময় পাকবাহিনী ও তাদের দোসররা কয়েকবার অগ্নিসংযোগ ও গণহত্যা চালায়। স্থানীয়দের ভাষ্যে, পাকসেনারা অনেক মুক্তিযোদ্ধাকে চোখ বেঁধে এখানে এনে হত্যা করে মাটিচাপা দিয়েছিল।",
+      "summaryEn": "While soil was being dug from the abandoned homestead of Azim Pramanik, west of the school in Gharadah village, Gharadah Union, Shahjadpur, human bones and skulls surfaced about a foot below ground. This Hindu-majority area suffered several rounds of arson and killing by the Pakistan Army and its collaborators in 1971. According to local residents, soldiers brought many blindfolded freedom fighters here, killed them and buried them on the spot.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (পরবর্তীতে মাটি কাটার সময় গণকবর আবিষ্কৃত)",
+        "displayEn": "1971 (mass grave later discovered during earth digging)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত; বহু মুক্তিযোদ্ধা (স্থানীয়দের ভাষ্য)",
+        "displayEn": "Unknown; many freedom fighters (according to local residents)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484470,
+          "archiveUrl": "https://songramernotebook.com/archives/484470",
+          "evidenceSnippetBn": "এটি আবিষ্কৃত হয়েছে জেলার শাহজাদপুর থানার গাড়াদহ ইউনিয়নের গাড়াদহ গ্রামের গাড়াদহ উচ্চবিদ্যালইয়ের পশ্চিম পাশের একটি জায়গায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484470,
+          "archiveUrl": "https://songramernotebook.com/archives/484470",
+          "evidenceSnippetBn": "এই গ্রামে পাকবাহিনীর সদস্যরা অনেক মুক্তিযোদ্ধাকে চোখ বেঁধে ধরে নিয়ে আসে। তাদেরই হত্যা করে ঐ জায়গায় মাটিচাপা দিয়ে রাখা হয়েছিল।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372461,
+          "archiveUrl": "https://songramernotebook.com/archives/372461",
+          "evidenceSnippetBn": "শাহজাদপুর থানার গাড়াদহ ইউনিয়নের গাড়াদহ বালিকা উচ্চ বিদ্যালয়ের পশ্চিম পাশে একটি গণকবরের সন্ধান পাওয়া যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৭৫-৭৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372461,
+          "archiveUrl": "https://songramernotebook.com/archives/372461",
+          "evidenceSnippetBn": "শাহজাদপুর থানার গাড়াদহ ইউনিয়নের গাড়াদহ বালিকা উচ্চ বিদ্যালয়ের পশ্চিম পাশে একটি গণকবরের সন্ধান পাওয়া যায়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1999-08-25",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372461,
+          "archiveUrl": "https://songramernotebook.com/archives/372461",
+          "evidenceSnippetBn": "শাহজাদপুর থেকে ৮ কিমি দূরে গাড়াদহ গ্রামের ঐ জায়গাটির মালিক আজিম প্রামানিকের পরিত্যক্ত বাড়ির মাটি কাটার সময় এক ফুট নিচ থেকে বেরিয়ে আসে মানুষের শরীরের বিভিন্ন অঙ্গ প্রত্যঙ্গের হাড় ও মাথার খুলি।"
+        }
+      ]
+    },
+    "sirajganj-singhagati-mass-grave": {
+      "summaryBn": "উল্লাপাড়া পৌর এলাকার সিংহগাতি গ্রামের পাশে সিএনবি ও এলজিইডির গুদামে পাকসেনাদের ক্যাম্প ছিল। প্রত্যক্ষদর্শী হাজী আব্দুস সামাদ মণ্ডলের বর্ণনায়, ১৯৭১ সালের ১১ নভেম্বর দুপুরে পাকসেনারা তাঁকে ও তাঁর বড় ভাইকে দিয়ে গ্রামের কবরস্থানের দক্ষিণ অংশে গভীর গর্ত খোঁড়ায় এবং ট্রাকে করে আনা ২৪টি লাশ সেখানে একসঙ্গে পুঁতে ফেলে। সৈন্যরা বলাবলি করছিল লাশগুলো নওগাঁ যুদ্ধক্ষেত্র থেকে আনা; নিহতদের পরিচয় সূত্রে উল্লেখ নেই।",
+      "summaryEn": "The Pakistan Army had a camp in the CNB and LGED godowns beside Singhagati village in Ullapara municipality. According to eyewitness Haji Abdus Samad Mondal, at midday on 11 November 1971 soldiers made him and his elder brother dig a deep pit in the southern part of the village graveyard and buried 24 bodies brought by truck there together. The soldiers were heard saying the bodies came from the Naogaon battlefield; the source does not identify the dead.",
+      "date": {
+        "iso": "1971-11-11",
+        "displayBn": "১১ নভেম্বর ১৯৭১",
+        "displayEn": "11 November 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "২৪টি লাশ (প্রত্যক্ষদর্শীর বর্ণনা অনুযায়ী)",
+        "displayEn": "24 bodies (according to an eyewitness)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372460,
+          "archiveUrl": "https://songramernotebook.com/archives/372460",
+          "evidenceSnippetBn": "সিরাজগঞ্জের উল্লাপাড়া পৌর এলাকার সিংহগাতি গ্রামের কবরস্থানে একটি স্থানে গর্ত করে ২৪ জনকে এক সঙ্গে পুতে রাখে পাক সেনারা।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372460,
+          "archiveUrl": "https://songramernotebook.com/archives/372460",
+          "evidenceSnippetBn": "পাকসেনারা ট্রাক ভর্তি করে ২৪টি লাশ এনে সেখানে গণকবর দেয়। এসময় পাকসেনারা বলাবলি করছিল লাশগুলো তারা নওগাঁ যুদ্ধক্ষেত্র থেকে এনেছে"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372465,
+          "archiveUrl": "https://songramernotebook.com/archives/372465",
+          "evidenceSnippetBn": "উল্লাপাড়া উপজেলায় দূর্গানগর ইউনিয়নের সিংহগাতি বটতলায়"
+        }
+      ]
+    },
+    "sirajganj-baraitala-massacre": {
+      "summaryBn": "কাজিপুরের গান্দাইল ইউনিয়নের বড়ইতলা গ্রামে নিরাপদ ভেবে হাজারো মানুষ আশ্রয় নিয়েছিলেন। ১৯৭১ সালের ১৭ নভেম্বর রাতে রাজাকারদের সহায়তায় পাকসেনারা গ্রাম ঘিরে গুলি চালায়; মুক্তিবাহিনীর প্রতিরোধ ও পরদিন বিকেল পর্যন্ত যুদ্ধের মধ্যে তারা গ্রাম পুড়িয়ে দেয় এবং মসজিদে ইতিকাফরত ৩০ জন মুসল্লিকে বেঁধে এনে সারিবদ্ধ করে গুলি করে হত্যা করে। স্থানীয় মুক্তিযোদ্ধা সংসদের তথ্যে শহীদ ১০৪ জন, অন্য সূত্রে ২০০ জন নিহত ও দুই শতাধিক ঘর পোড়ানোর দাবি রয়েছে। বরইতলীতে শহীদদের নামখচিত স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "Thousands of people had sheltered in Baraitala village, Gandail Union, Kazipur, believing it safe. On the night of 17 November 1971 the Pakistan Army, aided by Razakars, surrounded the village and opened fire; amid resistance by the Mukti Bahini and fighting that lasted into the next afternoon, the troops burned the village and shot dead 30 worshippers taken from the mosque, where they were in i'tikaf. The local freedom fighters' association counts 104 martyrs, while another account claims 200 killed and over 200 homes burned. A memorial bearing martyrs' names stands at Baraitali.",
+      "date": {
+        "iso": "1971-11-17",
+        "displayBn": "১৭ নভেম্বর ১৯৭১ (রাত) থেকে পরদিন বিকেল",
+        "displayEn": "17 November 1971 (night) into the following afternoon"
+      },
+      "casualties": {
+        "min": 104,
+        "max": 200,
+        "displayBn": "১০৪ জন শহীদ (কাজিপুর উপজেলা মুক্তিযোদ্ধা সংসদ); অন্য সূত্রে ২০০ জন",
+        "displayEn": "104 martyrs (Kazipur Upazila Muktijoddha Sangsad); another account: 200",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "104 martyrs; elsewhere 200",
+            "note": "Museum compilation (Biswas; Hasan): 104 per Kazipur upazila freedom fighters' commander Habibur Rahman, with about 2,000 villagers injured; also notes a claim elsewhere of 200 killed and 200+ homes burned"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial built at Baraitali inscribed with the names of 76 martyrs; 28 remain unidentified.",
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372441,
+          "archiveUrl": "https://songramernotebook.com/archives/372441",
+          "evidenceSnippetBn": "মসজিদে এত্তেকাফরত ৩০ জন মুসল্লিকেও বেঁধে এনে গ্রামের উত্তরপাশে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372441,
+          "archiveUrl": "https://songramernotebook.com/archives/372441",
+          "evidenceSnippetBn": "তবে অন্যত্র বরইতলা গ্রামে হামলা চালিয়ে দুই শতাধিক ঘরবাড়ি জ্বালিয়ে ২০০ জনকে হত্যা করে বলে দাবি করা হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372441,
+          "archiveUrl": "https://songramernotebook.com/archives/372441",
+          "evidenceSnippetBn": "১৯৭১ সালের ১৭ নভেম্বর রাতে রাজাকারদের সহায়তায় পাকিস্তানি সেনারা বরইতলা গ্রাম ঘেরাও করে নির্বিচারে গুলি চালায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪২১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372441,
+          "archiveUrl": "https://songramernotebook.com/archives/372441",
+          "evidenceSnippetBn": "অন্যদিকে, প্রায় দু’হাজার গ্রামবাসী আহত ও ১০৪ জন শহীদ হন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372465,
+          "archiveUrl": "https://songramernotebook.com/archives/372465",
+          "evidenceSnippetBn": "কাজিপুর উপজেলায় বড়ইতলী গণকবর"
+        }
+      ]
+    },
+    "sirajganj-shialkol-muchibari-killing-field": {
+      "summaryBn": "সিরাজগঞ্জ সদরের শিয়ালকোল ইউনিয়নে পাশের কামারখন্দের পাইকুশা বাজারে রাজাকারদের সঙ্গে বৈঠকের পর পাকসেনারা দুপুরে শিয়ালকোল গ্রামে ঢোকে। হিন্দু সম্প্রদায়ের ৭ জনকে বিভিন্ন বাড়ি থেকে পিঠমোড়া করে বেঁধে এনে মুছিবাড়ির সামনে সারিবদ্ধ করে গুলি করে হত্যা করা হয়; এদের ৪ জনের নাম জানা গেছে।",
+      "summaryEn": "After a meeting with Razakars at Paikusha Bazar in neighbouring Kamarkhanda, the Pakistan Army entered Shialkol village, Shialkol Union, Sirajganj Sadar, at midday. Seven members of the Hindu community were tied up, taken from their homes, lined up in front of Muchibari and shot dead; four of them have been identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (সূত্রে মার্চের শেষ দিকে পাইকুশা বাজারে বৈঠকের উল্লেখ)",
+        "displayEn": "1971 (source mentions a meeting at Paikusha Bazar in late March)"
+      },
+      "casualties": {
+        "min": 7,
+        "max": 7,
+        "displayBn": "৭ জন (৩ জনের নাম অজ্ঞাত)",
+        "displayEn": "7 (3 unidentified)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "ফনি দাস",
+        "শিবচরন দাস",
+        "প্রেম দাস",
+        "হুটু দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372439,
+          "archiveUrl": "https://songramernotebook.com/archives/372439",
+          "evidenceSnippetBn": "সিরাজগঞ্জের সদর উপজেলার শিয়ালকোল ইউনিয়নের শিয়ালকোল মুছিবাড়ির পুবপাশে (বর্তমান সিরাজগঞ্জ –নলকা আঞ্চলিক সড়কের শিয়ালকোল পল্লী বিদ্যুৎ কার্যালয়ের দান দিকে) পাকসেনারা হিন্দু সম্প্রদায়ের ৭ জনকে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372439,
+          "archiveUrl": "https://songramernotebook.com/archives/372439",
+          "evidenceSnippetBn": "পাকসেনারা দুপুরে গ্রামে ঢুকে বিভিন্ন বাড়ি থেকে ওই ৭ জনকে পিঠমোড়া করে বেঁধে এনে মুছিবাড়ির সামনে লাইন করে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "sirajganj-baghabari-killing-field": {
+      "summaryBn": "স্থানীয় রাজাকার আমির হোসেনের সহায়তায় পাকসেনারা সিংহগাতি গ্রামে ঢুকে নারী নির্যাতন করলে গ্রামবাসী দুই পাকসেনাকে পিটিয়ে হত্যা করে। এর প্রতিশোধে পাকসেনারা গ্রামের ঘরবাড়ি জ্বালিয়ে দেয় এবং ৭–৮ জন গ্রামবাসীকে ধরে নিয়ে যায়। প্রত্যক্ষদর্শীর শোনা কথা অনুযায়ী, তাঁদের শাহজাদপুরের বাঘাবাড়ি ঘাটে নিয়ে হত্যা করে লাশ নদীতে ফেলে দেওয়া হয়।",
+      "summaryEn": "After Pakistan Army soldiers, guided by local Razakar Amir Hossain, entered Singhagati village and assaulted women, villagers beat two soldiers to death. In reprisal the army burned houses and seized seven or eight villagers. According to what a local witness heard, they were taken to Baghabari Ghat in Shahjadpur, killed, and their bodies thrown into the river.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৭–৮ জন (শোনা কথা অনুযায়ী এখানে নিয়ে হত্যা)",
+        "displayEn": "7–8 (reportedly killed here, per hearsay of a witness)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Amir Hossain)"
+      ],
+      "namedMartyrs": [
+        "কোরবান সরকার",
+        "জয়নাল মন্ডল",
+        "জেলহক",
+        "সাহেব আলী",
+        "মোক্তার হোসেন",
+        "আবুল কাশেম"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372465,
+          "archiveUrl": "https://songramernotebook.com/archives/372465",
+          "evidenceSnippetBn": "এ সময় গ্রামের কোরবান সরকার, জয়নাল মন্ডল, জেলহক, সাহেব আলী, মোক্তার হোসেন ও আবুল কাশেমসহ ৭/৮জনকে পাকসেনারা ধরে নিয়ে যায়। শুনেছি তাঁদের শাহজাদপুর উপজেলার বাঘাবাড়ি ঘাটে নিয়ে হত্যা করে লাশ নদীতে ফেলে দেয়।"
+        }
+      ]
+    }
+  }
+}

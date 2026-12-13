@@ -871,6 +871,13 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Nabiganj, now in Narayanganj City Corporation (pin at Nabiganj Central Eid-Gah; the bazar is not mapped)"
+    },
+    "sherpur-sheri-bridge-killing-field": {
+      "lat": 24.98786,
+      "lng": 90.04697,
+      "precision": "upazila",
+      "source": "hdx-adm3-centroid",
+      "label": "Sheri bridge over the Mrigi is not mapped (automated match was a point on the river line); kept at the Sherpur Sadar HQ"
     }
   }
 }

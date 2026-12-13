@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.012",
+    "district": "Shariatpur",
+    "districtBn": "শরীয়তপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "shariatpur-mohishar-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১৫ অক্টোবর তৎকালীন ফরিদপুর জেলার ডামুড্যা থানার খেজুরতলায় পাকিস্তানি বাহিনীর সঙ্গে যুদ্ধে ক্যাপ্টেন বাবুল গ্রুপের ৯ জনসহ ১১ জন মুক্তিযোদ্ধা (বিশ্ববিদ্যালয়ের ছাত্র) শহীদ হন। সহযোদ্ধারা বাংকার থেকে লাশ উদ্ধার করে সারারাত নৌকায় বয়ে ১৬ অক্টোবর ভোরে সাজানপুর বাজার হয়ে ভেদরগঞ্জের মহিষার গ্রামে পৌঁছান এবং বড় দীঘির কাছে হানিফ হাওলাদারের বাড়ির উত্তর পাশে গোপনে ৮ জনকে গণকবর দেন। শহীদদের দুজনের বাড়ি ডামুড্যা সদরে, অন্যদের বর্তমান গোপালগঞ্জ জেলায়। ১৯৯৯ সালে গণকবরটি পাকা করা হয়।",
+      "summaryEn": "On 15 October 1971 eleven freedom fighters, university students including nine from Captain Babul's group, were killed in a battle with the Pakistan Army at Khejurtola in Damudya thana (then Faridpur district). Their comrades recovered the bodies from the bunkers, carried them by boat through the night, reached Sajanpur Bazar in Bhedarganj at dawn on 16 October and then secretly buried eight of them in a mass grave north of Hanif Howladar's house by the big dighi of Mohishar village. Two of those buried were from Damudya upazila headquarters and the rest from present-day Gopalganj district. The grave was made permanent (paved) in 1999.",
+      "date": {
+        "iso": "1971-10-15",
+        "displayBn": "১৫ অক্টোবর ১৯৭১ (খেজুরতলা যুদ্ধ; ১৬ অক্টোবর দাফন)",
+        "displayEn": "15 October 1971 (Khejurtola battle; buried 16 October)"
+      },
+      "casualties": {
+        "min": 8,
+        "max": 8,
+        "displayBn": "৮ জন মুক্তিযোদ্ধা এখানে সমাহিত (খেজুরতলা যুদ্ধে মোট ১১ জন শহীদ)",
+        "displayEn": "8 freedom fighters buried here (11 killed in total in the Khejurtola battle)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "8 freedom fighters buried; 11 killed in the battle",
+            "note": "Account of wartime Bhedarganj thana commander Abdul Mannan Rari"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "শহীদুল্লা সরদার",
+        "আহসান"
+      ],
+      "memorialStatus": "The mass grave was paved (made permanent) in 1999.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372322,
+          "archiveUrl": "https://songramernotebook.com/archives/372322",
+          "evidenceSnippetBn": "১৯৭১ সালে যুদ্ধকালীন ভেদরগঞ্জ থানার মুক্তিযোদ্ধা কমান্ডার আবদুল মান্নান রাঢ়ি জানান, ১৯৭১ সালের ১৫ অক্টোবর তৎকালীন ফরিদপুর জেলার ডামুড্যা থানার খেজুরতলা নামক স্থানে মুক্তিযোদ্ধাদের সঙ্গে পাক হানাদার বাহিনীর যুদ্ধ হয়। এ যুদ্ধে মুক্তিযোদ্ধা ক্যাপ্টেন বাবুল গ্রুপের ৯ জনসহ মোট ১১ জন (বিশ্ববিদ্যালয়ের ছাত্র) মুক্তিযোদ্ধা শহীদ হন।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372322,
+          "archiveUrl": "https://songramernotebook.com/archives/372322",
+          "evidenceSnippetBn": "অত্যন্ত গোপনে মহিষার বড় দীঘির পশ্চিম পাড়ে নৌকা থেকে লাশ নামিয়ে সেখান গোসল করিয়ে মহিষার গ্রামের হানিফ হাওলাদারের বাড়ির উত্তর পাশে ৮ মুক্তিযোদ্ধার লাশ গণকবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "shariatpur-monohor-bazar": {
+      "summaryBn": "১৯৭১ সালের ২২ মে তৎকালীন মাদারীপুর মহকুমা শহরের সেনা ক্যাম্প থেকে আসা পাকিস্তানি বাহিনী রাজাকারদের সহায়তায় পালং থানার নীলকান্দি, কাশাভোগ ও রুদ্রকরসহ হিন্দু অধ্যুষিত এলাকায় লুটপাট, অগ্নিসংযোগ ও নারী নির্যাতন চালায় এবং নির্বিচারে গুলি করে ৩ শতাধিক নারী-পুরুষকে হত্যা করে। নিহতদের লাশ মনোহর বাজারের আশেপাশে গর্ত করে মাটিচাপা দেওয়া হয়। ২০১১ সালে শরীয়তপুর পৌরসভা মনোহর বাজারের পূর্ব পাশে মধ্যপাড়া স্মৃতিস্তম্ভ নির্মাণ করে, যার ফলকে ৭৫ জন শহীদের নাম রয়েছে।",
+      "summaryEn": "On 22 May 1971 Pakistan Army troops from the camp in Madaripur subdivision town, aided by Razakars, raided Hindu-majority areas of Palong thana including Nilkandi, Kashabhog and Rudrakar, looting, burning homes and shops and assaulting women, and shot dead more than 300 men and women. The bodies were later buried in pits around Monohor Bazar. In 2011 Shariatpur Municipality built the Moddhopara memorial east of Monohor Bazar; its plaque lists the names of 75 martyrs.",
+      "date": {
+        "iso": "1971-05-22",
+        "displayBn": "২২ মে ১৯৭১",
+        "displayEn": "22 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "দুই মুক্তিযোদ্ধার ভাষ্যে ৩ শতাধিক নারী-পুরুষ (২০১১ সালের স্মৃতিস্তম্ভে ৭৫ জনের নাম)",
+        "displayEn": "More than 300 men and women, according to two freedom fighters (75 names on the 2011 memorial)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "More than 300 killed; 75 names on the memorial plaque",
+            "note": "Account of wartime Palong thana commander Adv. Abul Kashem Mridha and freedom fighter Abdul Aziz Sikder"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Moddhopara memorial built by Shariatpur Municipality in 2011 on the east side of Monohor Bazar; plaque lists 75 martyrs.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372321,
+          "archiveUrl": "https://songramernotebook.com/archives/372321",
+          "evidenceSnippetBn": "১৯৭১ সালের ২২ মে তৎকালীন মাদারিপুর মহকুমা শহরের সেনা ক্যাম্প থেকে পাক হানাদার বাহিনী এসে রাজাকারদের সহযোগিতায় নীলকান্দি, কাশাভোগ, রুদ্রকর, হিন্দু অধ্যুষিত এলাকায় অত্যাচার চালিয়ে বাড়ি-ঘর, দোকান-পাট লুটতরাজ, অগ্নিসংযোগ ও নারী ধর্ষণ করে এবং নির্বিচারে গুলি করে ৩ শতাধিক নারী-পুরুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372321,
+          "archiveUrl": "https://songramernotebook.com/archives/372321",
+          "evidenceSnippetBn": "পরে এসব লাশ উদ্ধার করে মনোহর বাজারের আশে পাশে গণকবরের মত গর্ত করে মাটিতে চাপা দেওয়া হয়।\n২০১১তে শরীয়তপুর পৌরসভা মনোহর বাজারের পুব পাশে মধ্যপাড়া স্মৃতিস্তম্ভ নির্মাণ করে। এখানে ৭৫ জন শহীদদের নাম ফলকে লেখা রয়েছে।"
+        }
+      ]
+    }
+  }
+}

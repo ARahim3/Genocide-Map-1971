@@ -371,44 +371,6 @@
         }
       ]
     },
-    "pabna-bagbati-massacre": {
-      "summaryBn": "বাগবাটি গ্রামকে নিরাপদ ভেবে বগুড়া, শেরপুর, চান্দাইকোনা ও রায়গঞ্জ থেকে বহু মানুষ এখানে আশ্রয় নিয়েছিলেন। ৩১ মে রাতের শেষ প্রহরে পাকবাহিনী স্থানীয় দোসরদের সহায়তায় গ্রামে ঢুকে ঘুমন্ত মানুষের ওপর গুলি চালায় এবং লুট, অগ্নিসংযোগ ও নারী নির্যাতন করে। সেদিন ৮০ জনকে হত্যা করে পুঁতে ফেলা হয়; সুবলচন্দ্র পালের পনেরো জন আত্মীয়ও নিহত হন।",
-      "summaryEn": "Believing Bagbati village to be safe, many people from Bogura, Sherpur, Chandaikona and Raiganj had taken shelter there. In the last hours of the night of 31 May the Pakistan Army, with local collaborators, entered the village and fired on sleeping people, looting, burning and assaulting women. Eighty people were killed and buried that day, including fifteen relatives of Subal Chandra Pal.",
-      "date": {
-        "iso": "1971-05-31",
-        "displayBn": "৩১ মে ১৯৭১ (রাতের শেষ প্রহর)",
-        "displayEn": "31 May 1971 (last hours of the night)"
-      },
-      "casualties": {
-        "min": 80,
-        "max": 80,
-        "displayBn": "৮০ জন",
-        "displayEn": "80",
-        "perSource": []
-      },
-      "perpetrators": [
-        "Pakistan Army",
-        "Local collaborators"
-      ],
-      "namedMartyrs": [
-        "হরিপদ",
-        "শ্যামাপদ",
-        "কালীপদ দত্ত",
-        "তারাপদ দত্ত"
-      ],
-      "memorialStatus": null,
-      "citations": [
-        {
-          "sourceId": "muktijuddho-kosh-vol2",
-          "entryAuthorBn": "দিলরুবা বেগম",
-          "page": null,
-          "archiveId": "songramernotebook",
-          "archivePostId": 485202,
-          "archiveUrl": "https://songramernotebook.com/archives/485202",
-          "evidenceSnippetBn": "৩১ মে রাতের শেষ প্রহরে পাক আর্মি তাদের এদেশীয় দোসরদের সহায়তায় এ গ্রামে প্রবেশ করে।"
-        }
-      ]
-    },
     "pabna-nurpur-killing-field": {
       "summaryBn": "১১ এপ্রিল পাবনা শহরে ঢুকে পাকবাহিনী নূরপুর ডাকবাংলোতে অফিস ও বিচারিক দপ্তর স্থাপন করে; এর পাশের নির্জন ও জঙ্গলাকীর্ণ নূরপুর বিদ্যুৎ কেন্দ্র এলাকা বধ্যভূমিতে পরিণত হয়। নকশাল, আলবদর প্রধান আব্দুল মতিন ঘেটু, রাজাকার, বিহারি ও মিলিশিয়াদের সহায়তায় বিভিন্ন স্থান থেকে লোকজন ধরে এনে ডাকবাংলোসহ নির্যাতনকেন্দ্রে নির্যাতনের পর এখানে গুলি বা বেয়নেটে হত্যা করা হতো। বেশিরভাগ লাশ খোলা জায়গায় ফেলে রাখা হতো; বিজয়ের ১-২ দিন আগেও এখানে হত্যাকাণ্ড চলে।",
       "summaryEn": "After entering Pabna town on 11 April, the Pakistan Army set up its office and tribunal at the Nurpur Dak Bungalow; the secluded, overgrown Nurpur power station grounds beside it became a killing field. Helped by Naxalites, Pabna Al-Badr chief Abdul Matin Ghetu, Razakars, Biharis and militia, the army brought people from many places, tortured them at the dak bungalow and other centres, and shot or bayoneted them here. Most bodies were left in the open, and killings continued until a day or two before victory.",
