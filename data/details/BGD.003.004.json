@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.004",
+    "district": "Gopalganj",
+    "districtBn": "গোপালগঞ্জ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "gopalganj-joy-bangla-pond": {
+      "summaryBn": "৩০ এপ্রিল ১৯৭১ গোপালগঞ্জে প্রবেশের পর পাকিস্তানি বাহিনী সিও অফিসে একটি ক্যাম্প বা 'মিনি ক্যান্টনমেন্ট' গড়ে তোলে। রাজাকার ও আলবদরদের সহায়তায় শশাবাড়িয়া, পাইককান্দি, খাটরা, ঘোষেরচর, গোপীনাথপুরসহ আশপাশের গ্রাম থেকে মুক্তিকামী মানুষ ও নারীদের ধরে এনে নির্যাতনের পর পাশের পদ্ম পুকুরের ঘাটে গুলি বা বেয়নেটে হত্যা করে লাশ পুকুরে ফেলা হতো; এভাবে পুকুরটি 'জয়বাংলা পুকুর' নামে পরিচিতি পায়। শত শত মানুষ এখানে নিহত হন বলে উল্লেখ আছে; স্বাধীনতার পর পুকুর ও পাড়ে মাথার খুলি ও হাড়গোড় পড়ে থাকতে দেখা যায়। পরে পুকুরটি ভরাট করে শহীদদের নামে স্মৃতিস্তম্ভ নির্মাণ করা হয়েছে।",
+      "summaryEn": "After entering Gopalganj on 30 April 1971, the Pakistan Army set up a camp, known as the 'mini cantonment', at the CO office. With the help of Razakars and Al-Badr, pro-liberation civilians and women from Shashabaria, Paikkandi, Khatra, Ghosherchar, Gopinathpur and nearby villages were brought there, tortured, then shot or bayoneted at the adjacent lotus pond and thrown into it, which became known as the 'Joy Bangla Pond'. Accounts state hundreds were killed here; after liberation skulls and bones lay scattered around the pond. The pond has since been filled in and a memorial bearing the martyrs' names built on the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৩০ এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "30 April – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত মানুষ (জ্ঞানকোষে ৩৬ জন ও মুক্তিযুদ্ধ কোষে ২৮টি ক্রমিকে শহীদের পরিচয় উল্লিখিত)",
+        "displayEn": "Hundreds of people (36 victims named in the Gyankosh entry; 28 numbered entries of identified victims in Muktijuddho Kosh)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol4",
+            "estimate": "Hundreds killed; 36 victims named",
+            "note": "Entry by Shafiuddin Talukdar"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many killed; 28 numbered entries of identified victims",
+            "note": "Entry by Dr. M. A. Hasan"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Hundreds killed",
+            "note": "Per freedom fighter and Sadar upazila chairman Sheikh Lutfar Rahman Bachchu (archive post #370700)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "মাহবুবুর রহমান ওরফে চাঁদ মিয়া",
+        "গোলজার হোসেন চৌধুরী",
+        "সুধীর রঞ্জন বিশ্বাস",
+        "সন্তোষ কুমার দাস",
+        "হারুনর রশীদ মোল্লা",
+        "আসাদ সরদার",
+        "মোসলেম শেখ",
+        "বালা মোল্লা",
+        "আবদুল বারেক",
+        "ইউনুস আলী",
+        "দাউদ শেখ",
+        "আফসার মোল্লা",
+        "সচীন্দ্রনাথ বিশ্বাস",
+        "নারায়ণ মণ্ডল",
+        "কিবরিয়া খান"
+      ],
+      "memorialStatus": "The pond has been filled in and a memorial pillar bearing the martyrs' names built on the site (per Gyankosh Vol. 4).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol4",
+          "entryAuthorBn": "শফিউদ্দিন তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499234,
+          "archiveUrl": "https://songramernotebook.com/archives/499234",
+          "evidenceSnippetBn": "জয়বাংলা পুকুর ঘাটে নিয়ে কাউকে বেয়নেট দিয়ে খুঁচিয়ে, কাউকে গুলি করে হত্যা করে পুকুরে ফেলে দিত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484619,
+          "archiveUrl": "https://songramernotebook.com/archives/484619",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধের সময় গোপালগঞ্জ উপকেণ্ঠ জয়বাংলা পুকুর বধ্যভূমিতে পাকবাহিনী অনেক মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370700,
+          "archiveUrl": "https://songramernotebook.com/archives/370700",
+          "evidenceSnippetBn": "ক্যান্টনমেন্ট সংলগ্ন পুকুরপাড়ে মুক্তিকামী মানুষকে হত্যা করে লাশ পদ্ম পুকুরে ফেলে দিত। ফলে এক সময়ের পদ্ম পুকুরে পরিচিত হয়ে ওঠে জয় বাংলা পুকুর নামে।"
+        }
+      ]
+    },
+    "gopalganj-kolabari-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১২ অক্টোবর পাকিস্তানি বাহিনী গানবোটে করে আধুনিক অস্ত্রশস্ত্র নিয়ে কোটালীপাড়ার কলাবাড়ি এলাকায় আক্রমণ চালায়। মুক্তিযুদ্ধ জাদুঘরের সংকলিত তথ্য অনুযায়ী এ হামলায় প্রায় ২০০ নিরীহ গ্রামবাসী নিহত হন এবং গোটা গ্রামটিই বধ্যভূমিতে পরিণত হয়। জ্ঞানকোষের এক ভুক্তি অনুযায়ী এটি কলাবাড়িতে দ্বিতীয় দফার গণহত্যা ছিল, এবং নিহতদের কাছের রুথিয়ার পাড়ে কবর দেওয়া হয়।",
+      "summaryEn": "On 12 October 1971 the Pakistan Army arrived by gunboat with modern weapons and attacked the Kolabari area of Kotalipara. According to material compiled by the Liberation War Museum, about 200 unarmed villagers were killed and the entire village became a killing field. A Gyankosh entry describes this as the second massacre at Kolabari and notes that its victims were buried at nearby Ruthiyar Par.",
+      "date": {
+        "iso": "1971-10-12",
+        "displayBn": "১২ অক্টোবর ১৯৭১",
+        "displayEn": "12 October 1971"
+      },
+      "casualties": {
+        "min": 200,
+        "max": 200,
+        "displayBn": "প্রায় ২০০ নিরীহ গ্রামবাসী",
+        "displayEn": "About 200 unarmed villagers",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "About 200 villagers",
+            "note": "Liberation War Museum compilation citing Daily Sangbad (12 Oct 1993), Biswas pp. 424–425, Hasan p. 375, Muktijuddho Kosh Vol. 2 pp. 06–07"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "daily-sangbad-1993-10-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370713,
+          "archiveUrl": "https://songramernotebook.com/archives/370713",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘরের সংগৃহীত তথ্য থেকে জানা যায়, গোপালগঞ্জের কোটালিপাড়ায় কলাবাড়ি এলাকায় ১৯৭১ সালের ১২ অক্টোবর পাকবাহিনী আধুনিক মরণাস্ত্রে সজ্জিত হয়ে গানবোট নিয়ে নির্মমভাবে হামলা চালায় এবং ঐ এলাকার প্রায় ২০০ নিরীহ গ্রামবাসীকে হত্যা করে। পুরো কলাবাড়ি গ্রামটি এ সময় বধ্যভূমিতে পরিণত হয়।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৪২৪-৪২৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370713,
+          "archiveUrl": "https://songramernotebook.com/archives/370713",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘরের সংগৃহীত তথ্য থেকে জানা যায়, গোপালগঞ্জের কোটালিপাড়ায় কলাবাড়ি এলাকায় ১৯৭১ সালের ১২ অক্টোবর পাকবাহিনী আধুনিক মরণাস্ত্রে সজ্জিত হয়ে গানবোট নিয়ে নির্মমভাবে হামলা চালায় এবং ঐ এলাকার প্রায় ২০০ নিরীহ গ্রামবাসীকে হত্যা করে। পুরো কলাবাড়ি গ্রামটি এ সময় বধ্যভূমিতে পরিণত হয়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370713,
+          "archiveUrl": "https://songramernotebook.com/archives/370713",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘরের সংগৃহীত তথ্য থেকে জানা যায়, গোপালগঞ্জের কোটালিপাড়ায় কলাবাড়ি এলাকায় ১৯৭১ সালের ১২ অক্টোবর পাকবাহিনী আধুনিক মরণাস্ত্রে সজ্জিত হয়ে গানবোট নিয়ে নির্মমভাবে হামলা চালায় এবং ঐ এলাকার প্রায় ২০০ নিরীহ গ্রামবাসীকে হত্যা করে। পুরো কলাবাড়ি গ্রামটি এ সময় বধ্যভূমিতে পরিণত হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "০৬-০৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370713,
+          "archiveUrl": "https://songramernotebook.com/archives/370713",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধ জাদুঘরের সংগৃহীত তথ্য থেকে জানা যায়, গোপালগঞ্জের কোটালিপাড়ায় কলাবাড়ি এলাকায় ১৯৭১ সালের ১২ অক্টোবর পাকবাহিনী আধুনিক মরণাস্ত্রে সজ্জিত হয়ে গানবোট নিয়ে নির্মমভাবে হামলা চালায় এবং ঐ এলাকার প্রায় ২০০ নিরীহ গ্রামবাসীকে হত্যা করে। পুরো কলাবাড়ি গ্রামটি এ সময় বধ্যভূমিতে পরিণত হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "রবীন্দ্রনাথ অধিকারী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503188,
+          "archiveUrl": "https://songramernotebook.com/archives/503188",
+          "evidenceSnippetBn": "এছাড়া ১২ই অক্টোবর কলাবাড়ি গ্রামে দ্বিতীয়বার গণহত্যায় পাকবাহিনীর হাতে যে সব মানুষ নিহত হয়, তাদেরও এখানে সমাহিত করা হয়।"
+        }
+      ]
+    },
+    "gopalganj-bonbari-killing-field": {
+      "summaryBn": "১৯৭১ সালের ১৭ মে মুকসুদপুর ও টেকেরহাট ক্যাম্প থেকে শতাধিক পাকিস্তানি সৈন্য নৌকায় করে বহুগ্রাম ইউনিয়নের বিল এলাকার গ্রামগুলোতে অভিযান চালিয়ে বাড়িঘরে আগুন দেয়। প্রাণভয়ে আশপাশের গ্রামের মানুষ বনবাড়ির বৈরাগীর ভিটায় আশ্রয় নিলে সেনারা সেখানে হামলা করে ২৩ জনকে হত্যা করে। পরে অন্য এলাকা থেকেও মানুষ ধরে এনে এখানে গুলি করে হত্যা করা হয়; স্থানীয় প্রবীণ শিক্ষকের ভাষ্যে এ সংখ্যা আরও অন্তত ২৫ জন। স্বাধীনতার পর স্থানটিতে মানুষের হাড়গোড় ও খুলি ছড়িয়ে থাকতে দেখা যায়।",
+      "summaryEn": "On 17 May 1971 more than a hundred Pakistani soldiers from the Muksudpur and Tekerhat camps raided the marshland villages of Bahugram union by boat and set homes on fire. Villagers who had sheltered at Bairagir Bhita in Bonbari were attacked there and 23 were killed. People seized elsewhere were later brought to the site and shot; a local senior teacher put this at no fewer than 25 more. After independence, human bones and skulls were seen scattered across the site.",
+      "date": {
+        "iso": "1971-05-17",
+        "displayBn": "১৭ মে ১৯৭১ (পরবর্তীতেও হত্যাকাণ্ড)",
+        "displayEn": "17 May 1971 (with further killings afterwards)"
+      },
+      "casualties": {
+        "min": 23,
+        "max": null,
+        "displayBn": "১৭ মে ২৩ জন; পরে আরও অন্তত ২৫ জন (স্থানীয় শিক্ষক গোবিন্দ চন্দ্র বিশ্বাসের ভাষ্য)",
+        "displayEn": "23 on 17 May; at least 25 more later (per local teacher Gobinda Chandra Biswas)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "23 killed on 17 May, at least 25 more brought and shot later",
+            "note": "Archive post #370702; later figure per local teacher Gobinda Chandra Biswas"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "গোকুল মজুমদার",
+        "কৈলাশ বোস",
+        "খগেন মজুমদার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370702,
+          "archiveUrl": "https://songramernotebook.com/archives/370702",
+          "evidenceSnippetBn": "সেখানে হামলা চালিয়ে পাক বাহিনী প্রথম ২৩ জনকে হত্যা করে। পরে গোকুল মজুমদার, কৈলাশ বোস, খগেন মজুমদারসহ আরও অন্তত ২৫ জনকে এখানে ধরে এনে গুলি করে লাশ বৈরাগীর ভিটার ওপর ফেলে যায়।"
+        }
+      ]
+    },
+    "gopalganj-bhatiapara-mass-grave": {
+      "summaryBn": "১৯৭১ সালের মে মাসে পাকিস্তানি বাহিনী কাশিয়ানীর ভাটিয়াপাড়া রেল স্টেশন ও নদীবন্দরের ওয়্যারলেস স্টেশনে সামরিক ঘাঁটি স্থাপন করে। গোপালগঞ্জ, নড়াইল, যশোর ও ফরিদপুরের সীমান্তবর্তী এই ঘাঁটি থেকে আশপাশের গ্রামে অভিযান চালিয়ে মুক্তিযোদ্ধা ও মুক্তিকামী মানুষকে ধরে এনে আটক ও নির্যাতনের পর হত্যা করে রেল স্টেশনের পাশে মাটিচাপা দেওয়া হতো। মুক্তিযোদ্ধা কমান্ডারদের ভাষ্যে মিন্টু, জয়নাল, ইয়াসিনসহ শত শত মানুষ এই গণকবরে শায়িত।",
+      "summaryEn": "In May 1971 the Pakistan Army set up a military base at the wireless station of Bhatiapara, a railway station and river port in Kashiani. From this base on the borders of Gopalganj, Narail, Jashore and Faridpur, troops raided surrounding villages; captured freedom fighters and civilians were held and tortured there, then killed and buried beside the railway station. According to freedom-fighter commanders, hundreds of people, including freedom fighters Mintu, Joynal and Yasin, lie in this mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মে – ডিসেম্বর ১৯৭১ (মে মাসে ঘাঁটি স্থাপন)",
+        "displayEn": "May – December 1971 (base set up in May)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতপরিচয় শত শত মানুষ (মুক্তিযোদ্ধা কমান্ডারদের ভাষ্য)",
+        "displayEn": "Hundreds of unidentified people (per freedom-fighter commanders)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Hundreds",
+            "note": "Per freedom-fighter commanders Captain Huda and Kamal Siddiqui (archive post #370701)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মিন্টু",
+        "জয়নাল",
+        "ইয়াসিন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370701,
+          "archiveUrl": "https://songramernotebook.com/archives/370701",
+          "evidenceSnippetBn": "মুক্তিযোদ্ধা ও মুক্তিকামী মানুষকে ধরে এনে এ ক্যান্টনমেন্টে আটক রেখে নির্যাতন করত। তাঁদের হত্যা করে রেল স্টেশন সংলগ্ন এলাকায় মাটি চাপা দিতো। ফলে এটি গণকবরে পরিণত হয়।"
+        }
+      ]
+    },
+    "gopalganj-ruthiyarpar-mass-grave": {
+      "summaryBn": "কোটালীপাড়ার রুথিয়ার পাড় গ্রামে, শেওড়াবাড়ি বিলের উত্তর প্রান্তে, হেমায়েত বাহিনীর একটি ঘাঁটি ছিল। এখান থেকে পরিচালিত বিভিন্ন যুদ্ধে শহীদ কয়েকজন মুক্তিযোদ্ধাকে ঘাঁটির পাশের উঁচু ভিটায় দাফন করা হয়। ১২ অক্টোবর কলাবাড়ি গ্রামে পাকিস্তানি বাহিনীর দ্বিতীয় দফা গণহত্যায় নিহতদেরও এখানে কবর দেওয়া হয়; নিমাই ওঝা ও সুভাষ হালদার তাঁদের মধ্যে রয়েছেন।",
+      "summaryEn": "Ruthiyar Par village in Kotalipara, at the northern edge of Sheorabari Beel, held a camp of the Hemayet Bahini. Several freedom fighters killed in battles fought from this base were buried on raised ground beside the camp. Victims of the Pakistan Army's second massacre at Kolabari village on 12 October were also buried here, among them Nimai Ojha and Subhash Haldar.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (১২ অক্টোবর কলাবাড়ি গণহত্যার শহীদদেরও এখানে সমাহিত করা হয়)",
+        "displayEn": "1971 (including victims of the 12 October Kolabari massacre)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকজন শহীদ মুক্তিযোদ্ধাসহ বহু সাধারণ মানুষ",
+        "displayEn": "Several martyred freedom fighters and many civilians",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Several freedom fighters and many civilians buried",
+            "note": "Entry by Rabindranath Adhikari"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "নিমাই ওঝা",
+        "সুভাষ হালদার"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "রবীন্দ্রনাথ অধিকারী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503188,
+          "archiveUrl": "https://songramernotebook.com/archives/503188",
+          "evidenceSnippetBn": "রুথিয়ারপাড় গণকবর (কোটালীপাড়া, গোপালগঞ্জ) গোপালগঞ্জ সদর থানার পূর্ব সীমান্তে এবং শেওড়াবাড়ি বিলের উত্তর প্রান্তে রুথিয়ার পাড় গ্রামে অবস্থিত। এখানে কয়েকজন শহীদ মুক্তিযোদ্ধাসহ বহু সাধারণ মানুষকে কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "রবীন্দ্রনাথ অধিকারী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503188,
+          "archiveUrl": "https://songramernotebook.com/archives/503188",
+          "evidenceSnippetBn": "নিমাই ওঝা ও সুভাষ হালদারসহ আরো অনেককেই এখানে কবর দেয়া হয়।"
+        }
+      ]
+    }
+  }
+}

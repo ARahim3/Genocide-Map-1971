@@ -1,0 +1,499 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.003.003",
+    "district": "Gazipur",
+    "districtBn": "গাজীপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "gazipur-sripur-killing-field": {
+      "summaryBn": "শ্রীপুর মুক্তিযোদ্ধা রহমত আলী কলেজের (শ্রীপুর বিশ্ববিদ্যালয় কলেজ) দক্ষিণ পাশের নিচু ঝোপঝাড়পূর্ণ জায়গাটি ছিল শ্রীপুরে পাকিস্তানি বাহিনীর সবচেয়ে বড় বধ্যভূমি। ১৭ জুন থেকে ১০ ডিসেম্বর পর্যন্ত স্থানীয় রাজাকার ও দালালদের সহায়তায় উজিলাব, কেওয়া, সাতখামাইর, গোসিংগা, ভাংনাহাটিসহ বিভিন্ন গ্রাম থেকে মুক্তিযোদ্ধা, তাঁদের স্বজন এবং নারী-পুরুষদের ধরে এনে শ্রীপুর হাইস্কুল ক্যাম্পে নির্যাতনের পর এখানে সারি করে গুলি করে হত্যা করা হতো। এখানে কয়েক শত মানুষ শহীদ হন বলে জ্ঞানকোষে উল্লেখ আছে; ১৭ জুন উজিলাব ও কেওয়া গ্রামের কয়েকজনকে একসঙ্গে হত্যা করে এখানে গণকবর দেওয়া হয়।",
+      "summaryEn": "The low, overgrown ground south of Sreepur Muktijoddha Rahmat Ali College (referred to as Sreepur University College) was the largest Pakistan Army killing field in Sreepur. From 17 June to 10 December 1971, with help from local Razakars and collaborators, freedom fighters, their relatives and other men and women from Uzilab, Keowa, Satkhamair, Gosinga, Bhangnahati and other villages were tortured at the Sreepur High School camp, then lined up here and shot. The encyclopedia entry puts the toll at several hundred; on 17 June a group from Uzilab and Keowa villages was killed together and buried in the mass grave here.",
+      "date": {
+        "iso": "1971-06-17",
+        "displayBn": "১৭ জুন – ১০ ডিসেম্বর ১৯৭১",
+        "displayEn": "17 June – 10 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েক শত মানুষ (সকলের পরিচয় জানা যায়নি)",
+        "displayEn": "Several hundred people (not all identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Several hundred killed (17 June – 10 December)",
+            "note": "15 victims named"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "আলমগীর বাদশা আকন্দ (কেওয়া)",
+        "ওমর আলী প্রধান (উজিলাব)",
+        "আ. ছামাদ (উজিলাব)",
+        "লিয়াকত আলী মিঞা (উজিলাব)",
+        "আ. ছাত্তার ভাঙ্গী (কেওয়া)",
+        "আ. খালেক পালোয়ান (কেওয়া)",
+        "শুক্কুর আলী (ভাংনাহাটি)",
+        "আ. লতিফ (সাতখামাইর)",
+        "আব্দুস ছাত্তার (সাতখামাইর)",
+        "ছালেহা বেগম (টেংরা, তেলিহাটি)",
+        "শিরিন আক্তার (সাতখামাইর)",
+        "সিরাজ উদ্দিন (পেলাইদ, গোসিংগা)",
+        "আফাজ উদ্দিন আকন্দ (কর্নপুর, গোসিংগা)",
+        "মাইন উদ্দিন খন্দকার (খিলপাড়া, গোসিংগা)",
+        "আ. রশীদ সরকার (খিলপাড়া, গোসিংগা)"
+      ],
+      "memorialStatus": "A memorial pillar was built by Advocate Md. Jamil Hasan Durjoy, former president of the college governing body; floral tributes are offered there every 25 March. The grave has been preserved.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মো. নূরুন্নবী আকন্দ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503685,
+          "archiveUrl": "https://songramernotebook.com/archives/503685",
+          "evidenceSnippetBn": "শ্রীপুরে পাকিস্তানি হানাদার বাহিনীর সর্ববৃহৎ বধ্যভূমি। ১৭ই জুন থেকে ১০ই ডিসেম্বর পর্যন্ত এ বধ্যভূমিতে হানাদার বাহিনী নির্যাতন শেষে কয়েক শত মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মো. নূরুন্নবী আকন্দ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503685,
+          "archiveUrl": "https://songramernotebook.com/archives/503685",
+          "evidenceSnippetBn": "উপজেলার শ্রীপুর মুক্তিযোদ্ধা রহমত আলী কলেজের বর্তমান অনার্স ভবনের দক্ষিণ পার্শ্বের ঝোপঝাড়ে আচ্ছাদিত নিচু জায়গাটি হানাদাররা বধ্যভূমি হিসেবে ব্যবহার করত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370656,
+          "archiveUrl": "https://songramernotebook.com/archives/370656",
+          "evidenceSnippetBn": "পরে তাঁদের লাশ এনে শ্রীপুর বিশ্ববিদ্যালয় কলেজ মাঠের দক্ষিণে গণকবর দেওয়া হতো। ১৯৭১ এ ১৭ জুন স্থানীয় উজিলা গ্রামের আলী প্রধান, আ. ছামাদ, তার ভাই আলাউদ্দিন, নাজিম উদ্দিন, লিয়াকত আলী, আবদুল আলী, কেওয়া গ্রামের আ. ছাত্তার, আ. খালেক, বাদশা আকন্দ প্রমুখকে ধরে এনে ব্রাশ ফায়ার করে হত্যার পর ঐ গণকবরে দাফন করা হয়। কবরটি পরে সংরক্ষণ করা হয়েছে।"
+        }
+      ]
+    },
+    "gazipur-satkhamair-mass-grave": {
+      "summaryBn": "মুক্তিযোদ্ধাদের সহায়তা করার অভিযোগে স্থানীয় দালালদের সহযোগিতায় পাকিস্তানি সেনারা শ্রীপুরের সাতখামাইর গ্রামের কয়েকজন বাসিন্দাকে ধরে এনে সারিবদ্ধ করে গুলি করে হত্যা করে। নিহতদের মরদেহ গ্রামেরই এরশাদ আলীর জমিতে গণকবর দেওয়া হয়।",
+      "summaryEn": "Accused of aiding freedom fighters, several residents of Satkhamair village in Sreepur were seized by Pakistani troops with the help of local collaborators, lined up and shot. Their bodies were buried in a mass grave on the land of Ershad Ali in the same village.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ অনুল্লেখিত)",
+        "displayEn": "1971 (date not stated)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সাতখামাইর গ্রামের কয়েকজন (নাম উল্লেখিত)",
+        "displayEn": "Several villagers of Satkhamair (named)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "আ. সাত্তার",
+        "সোনাব আলী",
+        "ইসমাইল হোসেন",
+        "ইউসুফ আলী",
+        "আতর আলী",
+        "আজম আলী মানিক"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370655,
+          "archiveUrl": "https://songramernotebook.com/archives/370655",
+          "evidenceSnippetBn": "মুক্তিযোদ্ধাদের সহযোগিতায় অপরাধে স্থানীয় দালালদের সহযোগিতায় পাক সেনারা শ্রীপুরের সাতখামাইর গ্রামের আ. সাত্তার, সোনাব আলী, ইসমাইল হোসেন, ইউসুফ আলী, আতর আলী, আজম আলী মানিককে ধরে এনে লাইনে দাঁড় করিয়ে ব্রাশ ফায়ারে হত্যা করে। তাঁদের মৃতদেহগুলো ঐ গ্রামের এরশাদ আলীর জমিতে গণকবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "gazipur-kaliganj-killing-field": {
+      "summaryBn": "কালীগঞ্জ উপজেলার জামালপুরে ন্যাশনাল জুট মিলের পাশে খলাপাড়া বধ্যভূমি অবস্থিত। নভেম্বরে মিলের শ্রমিকরা মুক্তিযোদ্ধাদের শীতবস্ত্র দেওয়ার সিদ্ধান্ত নিলে সে খবর ঘোড়াশাল সেতুর পশ্চিম পাড়ের পাকিস্তানি ক্যাম্পে পৌঁছায়। ১ ডিসেম্বর পাকসেনারা মিলের কর্মকর্তা-কর্মচারীদের ধরে পুকুর পাড়ে দুই সারিতে দাঁড় করিয়ে গুলি ও বেয়নেট দিয়ে হত্যা করে; তিনজনকে জামালপুর বাজারের পাশে এবং বাকি ১০১ জনকে মিলের দক্ষিণ-পশ্চিম কোণের দুটি গর্তে কবর দেওয়া হয়।",
+      "summaryEn": "The Khalapara killing field lies beside the National Jute Mill at Jamalpur in Kaliganj upazila. After mill workers decided in November to give winter clothing to freedom fighters, word reached the Pakistani camp on the west bank of the Ghorashal bridge. On 1 December 1971 troops rounded up mill officers and employees, lined them up in two rows by the mill pond and killed them with gunfire and bayonets; three were buried beside Jamalpur bazar and 101 in two pits at the mill's south-west corner.",
+      "date": {
+        "iso": "1971-12-01",
+        "displayBn": "১ ডিসেম্বর ১৯৭১",
+        "displayEn": "1 December 1971"
+      },
+      "casualties": {
+        "min": 104,
+        "max": 106,
+        "displayBn": "১০৪ জন কর্মকর্তা-কর্মচারী (একই বিবরণে ১০৬ জনকে ধরে এনে হত্যার কথাও আছে)",
+        "displayEn": "104 mill officers and employees (the same account also says 106 were rounded up and killed)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "104 killed (3 + 101 buried); elsewhere in the same text 106",
+            "note": "Account given by the local upazila chairman S. M. Nazrul Islam"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আবু তালেব",
+        "আহসান উল্যাহ",
+        "শ্যাম চরণ ঘোষ"
+      ],
+      "memorialStatus": "In 1996 the mill authority built a memorial plaque, 'Shohid Smarane', over the mass grave site.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370693,
+          "archiveUrl": "https://songramernotebook.com/archives/370693",
+          "evidenceSnippetBn": "গাজীপুরের কালীগঞ্জ উপজেলার জামালপুরের ন্যাশনাল জুট মিলের পাশে খলাপাড়া বধ্যভূমিটি। ১৯৭১ সালের ১ ডিসেম্বর এখানে পাক হান্দার বাহিনী ন্যশনাল জুট মিলের ১০৪ কর্মকর্তা-কর্মচারীকে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370693,
+          "archiveUrl": "https://songramernotebook.com/archives/370693",
+          "evidenceSnippetBn": "এ তিনজনকে জামালপুর বাজারের পাশে এবং অন্য ১০১ জনকে জুট মিলের দক্ষিণ-পশ্চিম কোণে দুটি গর্তে গণকবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "gazipur-joydebpur-rajbari": {
+      "summaryBn": "জয়দেবপুরের ভাওয়াল রাজবাড়ি ঘিরে ছিল দ্বিতীয় ইস্ট বেঙ্গল রেজিমেন্টের অবস্থান, যেখান থেকে মেজর কে.এম. সফিউল্লাহ বিদ্রোহ করেন। জয়দেবপুর পাকিস্তানি নিয়ন্ত্রণে আসার পর রাজবাড়িকে নির্যাতন ও হত্যাকেন্দ্রে পরিণত করা হয়; বিভিন্ন স্থান থেকে মানুষ ধরে এনে হত্যা করে আশপাশে পুঁতে রাখা হতো। স্থানীয় এক মুক্তিযোদ্ধার বিবরণ অনুযায়ী ৯ এপ্রিল দুপুরে রাজবাড়ির পুব পাশে বর্তমান জজকোর্ট সংলগ্ন পুকুর ও নিচু জমিতে শতাধিক মানুষকে বোমা ও গুলি করে হত্যা করা হয়। স্বাধীনতার পর রাজবাড়ির আশপাশে বহু মাথার খুলি ও হাড়গোড় পাওয়া যায়।",
+      "summaryEn": "The Bhawal Rajbari in Joydebpur housed the 2nd East Bengal Regiment, from where Major K. M. Safiullah led its revolt. Once Joydebpur fell under Pakistani control, the Rajbari became a torture and killing centre: people seized from many places were killed and buried around it. A local freedom fighter recounts that around midday on 9 April 1971 more than a hundred people were killed with bombs and gunfire at the pond and low ground on the Rajbari's east side, beside the present Judge Court. After independence many skulls and bones were recovered around the Rajbari.",
+      "date": {
+        "iso": "1971-04-09",
+        "displayBn": "৯ এপ্রিল ১৯৭১ (গণহত্যা); পরবর্তীতে নির্যাতন ও হত্যাকেন্দ্র",
+        "displayEn": "9 April 1971 (massacre); later a torture and killing centre"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৯ এপ্রিলে শতাধিক (স্থানীয় মুক্তিযোদ্ধার বিবরণ); এছাড়া পরবর্তীকালে অসংখ্য",
+        "displayEn": "Over a hundred on 9 April (local freedom fighter's account); countless others later",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless people tortured and killed; many skulls and bones found after liberation",
+            "note": ""
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Over a hundred killed on 9 April 1971",
+            "note": "Account of local freedom fighter Abdus Sattar Mia"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Brigadier Jahanzeb Arbab"
+      ],
+      "namedMartyrs": [
+        "রমিজ উদ্দিন (বরুদা)",
+        "রওশন আলী (চান্দনা)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484621,
+          "archiveUrl": "https://songramernotebook.com/archives/484621",
+          "evidenceSnippetBn": "পরবর্তীতে জয়দেবপুর পাকিস্তানিদের নিয়ন্ত্রণে চলে আসার পর পাকসেনারা রাজবাড়িকে নির্যাতন আর হত্যাকেন্দ্রে পরিণত করে। বিভিন্ন স্থান থেকে অসংখ্য মানুষকে ধরে এনে নির্যাতন ও হত্যা করে রাজবাড়ির আশপাশে পুঁতে রাখে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484621,
+          "archiveUrl": "https://songramernotebook.com/archives/484621",
+          "evidenceSnippetBn": "স্বাধীনতার পর রাজবাড়ির আশপাশে থেকে বহু মানুষের মাথার খুলি ও হাড়গোড় পাওয়া যায়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370658,
+          "archiveUrl": "https://songramernotebook.com/archives/370658",
+          "evidenceSnippetBn": "গাজীপুর শহর তৎকালীন জয়দেবপুর সদরের ভাওয়াল রাজবাড়ির পুব পাশে বর্তমান জজকোর্ট সংলগ্ন পুকুর, নিচু ভূমি এবং সরকারি আবাসিক ভবন ও পাশের ফাঁকা জায়গায় বিভিন্ন এলাকার শতাধিক মানুষ ধরে এনে ১৯৭১ সালের ৯ এপ্রিল দুপুরে বোমা ও গুলি করে হত্যা করে পাক সেনারা।"
+        }
+      ]
+    },
+    "gazipur-isarkandi-mass-grave": {
+      "summaryBn": "১৯৭১ সালে গাজীপুর সদরের ইছরকান্দি গ্রামে গণহত্যা সংঘটিত হয়। রাজাকারদের সহায়তায় পাকিস্তানি সেনারা এক রাতে গ্রামের ঘরবাড়িতে আগুন দেয় ও গুলি চালায়, এতে বেশ কয়েকজন হতাহত হন যাঁদের অধিকাংশ ছিলেন হিন্দু সম্প্রদায়ের। অনেকে তুরাগ নদী পেরিয়ে পালিয়ে আত্মরক্ষা করেন।",
+      "summaryEn": "In 1971 a massacre took place in Isarkandi village, Gazipur Sadar. Aided by Razakars, Pakistani troops set fire to homes one night and opened fire, causing a number of casualties, most of them Hindu villagers. Many others escaped by crossing the Turag River.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (এক রাতে; তারিখ অনুল্লেখিত)",
+        "displayEn": "1971 (one night; date not stated)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বেশ কিছু হতাহত (অধিকাংশ হিন্দু ধর্মাবলম্বী)",
+        "displayEn": "A number killed and wounded (mostly Hindu)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370657,
+          "archiveUrl": "https://songramernotebook.com/archives/370657",
+          "evidenceSnippetBn": "১৯৭১ এ গাজীপুর সদরের ইছরকান্দি গ্রামে গণহত্যা সংঘটিত হয়। অনেকেই পাক হানাদারদের হাত থেকে রক্ষা পেতে তুরাগ নদী পার হয়ে নিরাপদ আশ্রয়ে যায়। রাজাকারদের সহযোগিতায় পাক সেনারা এক রাতে সেখানকার ঘরবাড়িতে আগুন ধরিয়ে দেয় এবং গুলি চালায়। এতে বেশ কিছু হতাহতের ঘটনা ঘটে।"
+        }
+      ]
+    },
+    "gazipur-tongi-killing-field": {
+      "summaryBn": "২৭ মার্চ ১৯৭১ পাকিস্তানি বাহিনীর প্রবেশ ঠেকাতে টঙ্গীর তুরাগ নদীর সেতুর কাছে এলাকাবাসী জড়ো হয়ে পাশের কাঠের সেতুতে আগুন দেয়। নদীর ওপার থেকে পাকসেনারা মেশিনগানে গুলি চালাতে চালাতে এগিয়ে এলে শ্রমিক ও এলাকাবাসীদের অনেকে টঙ্গী রেলস্টেশনের পুবে বিসিক এলাকার পেসোসকার কারখানার মাঠে আশ্রয় নেন; সেখানে গুলিতে কয়েকজন শহীদ হন। পরে তাঁদের স্থানীয় বিসিক কবরস্থানে দাফন করা হয়।",
+      "summaryEn": "On 27 March 1971 residents gathered at the Turag River bridge in Tongi to block the Pakistani advance and set fire to the adjacent wooden bridge. Troops fired machine guns from across the river and advanced; workers and residents who took cover on the field of the Pesoscar factory in the BSCIC area, east of Tongi railway station, came under fire and several were killed. They were buried in the local BSCIC graveyard.",
+      "date": {
+        "iso": "1971-03-27",
+        "displayBn": "২৭ মার্চ ১৯৭১",
+        "displayEn": "27 March 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকজন শ্রমিক ও এলাকাবাসী (নাম উল্লেখিত)",
+        "displayEn": "Several workers and residents (named)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আবদুল মান্নান",
+        "মো. আমিন",
+        "হাবিব উল্যাহ",
+        "মান্নান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370653,
+          "archiveUrl": "https://songramernotebook.com/archives/370653",
+          "evidenceSnippetBn": "বেশ কজন শ্রমিক ও এলাকাবাসী দৌড়ে টঙ্গী রেলস্টেশনের পুবদিকে টঙ্গী বিসিক এলাকার পেসোসকার কারখানার মাঠে অবস্থান নেয়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370653,
+          "archiveUrl": "https://songramernotebook.com/archives/370653",
+          "evidenceSnippetBn": "এ সময় পাক সেনাদের গুলিতে আবদুল মান্নান, মো. আমিন, হাবিব উল্যাহ, মান্নান প্রমুখ শহীদ হন। পরে স্থানীয় বিসিক কবরস্থানে তাঁদের কবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "gazipur-arichpur-killing-field": {
+      "summaryBn": "১৭ এপ্রিল ১৯৭১ টিআইসি (বর্তমান টেলিফোন শিল্প সংস্থা, টেশিস) থেকে পাকিস্তানি সেনারা টঙ্গীর আরিচপুরে এসে ঘরে ঘরে ঢুকে প্রায় ৩০ জন গ্রামবাসীকে বেয়নেট ও গুলিতে হত্যা করে। নিহতদের বিসিক কবরস্থানে দাফন করা হয়। স্থানীয় পৌর কমিশনার ও বিসিকের শহীদ স্মৃতি হাইস্কুলের প্রধান শিক্ষক এই তথ্য দেন।",
+      "summaryEn": "On 17 April 1971 Pakistani troops came from TIC (now Telephone Shilpa Sangstha, TESIS) to Arichpur in Tongi, went house to house and killed about 30 villagers with bayonets and gunfire. The dead were buried in the BSCIC graveyard. The account comes from a local municipal commissioner and the head teacher of the BSCIC Shaheed Smriti High School.",
+      "date": {
+        "iso": "1971-04-17",
+        "displayBn": "১৭ এপ্রিল ১৯৭১",
+        "displayEn": "17 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ৩০ জন গ্রামবাসী (স্থানীয় পৌর কমিশনার ও প্রধান শিক্ষকের বিবরণ অনুযায়ী)",
+        "displayEn": "About 30 villagers (per a local municipal commissioner and head teacher)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "নিয়ত আলি",
+        "মো. হাবিব",
+        "তালেব আলী",
+        "মো. মান্নান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370654,
+          "archiveUrl": "https://songramernotebook.com/archives/370654",
+          "evidenceSnippetBn": "১৭ এপ্রিল টিআইসি (বর্তমান টেলিফোন শিল্প সংস্থা টেশিস) থেকে পাকিস্তানি সেনারা আরিচপুরে এসে ঘরে ঘরে ঢুকে প্রায় ৩০ জন গ্রামবাসীকে ধরে ধরে বেয়নেট দিয়ে খুঁচিয়ে ও গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370654,
+          "archiveUrl": "https://songramernotebook.com/archives/370654",
+          "evidenceSnippetBn": "নিহতদের মধ্যে নিয়ত আলি, মো. হাবিব, তালেব আলী, মো. মান্নানের নাম জানা গেছে। পরে তাঁদের বিসিক কবরস্থানে কবর দেওয়া হয়।"
+        }
+      ]
+    },
+    "gazipur-tongi-teshis-torture-camp": {
+      "summaryBn": "২৭ মার্চ ১৯৭১ পাকিস্তানি বাহিনী টঙ্গীতে টেশিসের কর্মকর্তা বদিউল আলম ও বিপিআই-এর মোশারফ হোসেনসহ কয়েকজনকে গুলি করে। ২৮ মার্চ তারা টেশিসে ঢাকা উত্তর জোনের প্রশাসনিক দপ্তর স্থাপন করে, যেখানে মেজর আরিফের নেতৃত্বে পাঁচ শতাধিক সৈন্য মোতায়েন ছিল। স্থানীয় দালালদের সহায়তায় বিভিন্ন এলাকা থেকে সাধারণ মানুষ ও নারীদের ধরে এনে টেশিসের একটি ঘরে নির্যাতন করে হত্যা করা হতো। একই বিবরণে ব্রিগেডিয়ার করিমুল্যাহর নির্দেশে জয়দেবপুর সমরাস্ত্র কারখানার কয়েকজন কর্মকর্তাকে গুলি করে হত্যার কথাও আছে, তবে স্থান উল্লেখ নেই।",
+      "summaryEn": "On 27 March 1971 Pakistani troops in Tongi shot several people, including TESIS officer Badiul Alam and Mosharraf Hossain of BPI. On 28 March they set up the Dhaka North Zone administrative office at TESIS, with more than 500 soldiers stationed under Major Arif. With help from local collaborators, civilians and women seized from various areas were tortured and killed in a room at TESIS. The same account records that several officials of the Joydebpur ordnance factory were shot dead on Brigadier Karimullah's orders, without naming the place.",
+      "date": {
+        "iso": "1971-03-27",
+        "displayBn": "২৭ মার্চ – ডিসেম্বর ১৯৭১",
+        "displayEn": "27 March – December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক সাধারণ মানুষ ও নারী",
+        "displayEn": "Unknown number of civilians and women",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Major Arif",
+        "Brigadier Karimullah"
+      ],
+      "namedMartyrs": [
+        "বদিউল আলম",
+        "মোশারফ হোসেন",
+        "এ. কে. এম. মাহবুব চৌধুরী",
+        "ডা. মেজর নঈমুল ইসলাম",
+        "আ. কুদ্দুস মাস্টার",
+        "মাহবুবুর রহমান"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370654,
+          "archiveUrl": "https://songramernotebook.com/archives/370654",
+          "evidenceSnippetBn": "এছাড়া, ১৯৭১ এর ২৭ মার্চ পাক হানাদার বাহিনী টেশিস’র  কর্মকর্তা বদিউল আলম, বিপিআই’র মোশারফ হোসেনসহ বেশ কয়েকজনকে গুলি করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370654,
+          "archiveUrl": "https://songramernotebook.com/archives/370654",
+          "evidenceSnippetBn": "মেজর আরিফের নেতৃত্বে এখানে ৫ শতাধিক সৈন্য মোতায়েন করা হয়। পাকসেনারা স্থানীয় দালালদের সহযোগিতায় বিভিন্ন এলাকা থেকে সাধারণ মানুষ ও নারীদের ধরে টেশিসের একটি ঘরে নির্যাতন করে হত্যা করত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370654,
+          "archiveUrl": "https://songramernotebook.com/archives/370654",
+          "evidenceSnippetBn": "ব্রিগেডিয়ার করিমুল্যাহর নির্দেশে জয়দেবপুর সমরাস্ত্র কারখানার ওয়ার্কস ম্যানেজার এ. কে. এম. মাহবুব চৌধুরী, ডা. মেজর নঈমুল ইসলাম, আ. কুদ্দুস মাস্টার, ওয়েফেয়ার অফিসার মাহবুবুর রহমানসহ বেশ ক’জনকে ব্রাশ ফায়ার করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "gazipur-morkun-killing-field": {
+      "summaryBn": "টঙ্গীর মরকুন এলাকায় পাকিস্তানি বাহিনীর হত্যাকাণ্ডের চিহ্ন রয়েছে। মুক্তিযুদ্ধ জাদুঘরের সংগৃহীত তথ্য অনুযায়ী যুদ্ধের সময় এখানে বহু বাঙালিকে হত্যা করা হয়।",
+      "summaryEn": "The Morkun area of Tongi bears traces of killings by the Pakistan Army. According to information compiled by the Liberation War Museum, many Bengalis were killed here during the war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক বাঙালি",
+        "displayEn": "Many Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "৪৬১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370695,
+          "archiveUrl": "https://songramernotebook.com/archives/370695",
+          "evidenceSnippetBn": "টঙ্গীর মরকুন এলাকাতে পাকবাহিনীর হত্যাকাণ্ডের নৃশংস চিহ্ন রয়েছে।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-12-26",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370695,
+          "archiveUrl": "https://songramernotebook.com/archives/370695",
+          "evidenceSnippetBn": "যুদ্ধকালে তারা এখানে অনেক বাঙালিকে হত্যা করেছিল।"
+        }
+      ]
+    },
+    "gazipur-kapasia-killing-field": {
+      "summaryBn": "কাপাসিয়া উপজেলার বরুন গ্রামের দাসপাড়া এলাকার একটি জঙ্গলে একটি বধ্যভূমির সন্ধান পাওয়া যায়, যেখানে শহীদদের কঙ্কাল পাওয়া গেছে। কঙ্কালগুলো সংরক্ষণ ও শহীদদের স্মরণে ২০১১ সালের ডিসেম্বরে উপজেলা প্রশাসনের উদ্যোগে সেখানে স্মৃতিসৌধ নির্মাণ করে ফলক উন্মোচন করা হয়।",
+      "summaryEn": "A killing field was found in a jungle at Daspara, Barun village, Kapasia upazila, where skeletal remains of victims were recovered. In December 2011 the upazila administration built a memorial and unveiled a plaque there to preserve the remains and honour the dead.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (জঙ্গলে কঙ্কাল পাওয়া যায়)",
+        "displayEn": "Unknown (skeletal remains found)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial built and plaque unveiled by the Kapasia upazila administration in December 2011.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370694,
+          "archiveUrl": "https://songramernotebook.com/archives/370694",
+          "evidenceSnippetBn": "গাজীপুরের কাপাসদিয়া উপজেলার বরুন গ্রামের দাসপাড়া এলাকার এক জঙ্গলে বধ্যভূমিত সন্ধান পাওয়া গেছে। সেখানে পাওয়া কঙ্কালগুলো সংরক্ষণের লক্ষ্যে তাঁদের স্মরণে ২০১১ সালের ডিসেম্বরে স্থানীয় উপজেলা প্রশাসনের উদ্যোগে স্মৃতিসৌধ নির্মাণ করে ফলক উন্মোচন করা হয়েছে বলে জানিয়েছেন, স্থানীয় উপজেলা চেয়ারম্যান মো. মোতাহার হোসেন।"
+        }
+      ]
+    }
+  }
+}

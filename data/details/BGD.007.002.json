@@ -1,0 +1,987 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.007.002",
+    "district": "Gaibandha",
+    "districtBn": "গাইবান্ধা",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "gaibandha-stadium-killing-field": {
+      "summaryBn": "১৭ এপ্রিল ১৯৭১ গাইবান্ধা শহরে ঢুকে পাকিস্তানি সেনাবাহিনী হেলাল পার্কে (বর্তমান শাহ আব্দুল হামিদ স্টেডিয়াম) ক্যাম্প বসায়, যা পরে তাদের মহকুমা সদর দপ্তর ও প্রধান নির্যাতনকেন্দ্রে পরিণত হয়। মহকুমার নানা স্থান থেকে ধরে আনা নারী-পুরুষদের নির্যাতনের পর হত্যা করে স্টেডিয়ামের দক্ষিণে কফিল শাহের গুদাম সংলগ্ন মাঠে মাটিচাপা দেওয়া হতো; বহু নারী এখানে যৌন নির্যাতনের শিকার হন। জ্ঞানকোষে নিহতের সংখ্যা ৫ শতাধিক বলা হয়েছে, আর একটি স্থানীয় সংকলনে তা হাজারের বেশি। স্বাধীনতার পর এখানে গণকবর ও নারীদের লাশ পাওয়া যায়।",
+      "summaryEn": "Pakistani troops entered Gaibandha town on 17 April 1971 and camped at Helal Park (now Shah Abdul Hamid Stadium), which became their subdivisional headquarters and main torture centre. Men and women seized across the subdivision were tortured, killed and buried in the field beside the Kafil Shah godown south of the stadium; many women were subjected to sexual violence. The Encyclopedia puts the toll at over 500, while one local compilation says more than a thousand. Mass graves, including the bodies of women, were uncovered after liberation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৭ এপ্রিল – ডিসেম্বর ১৯৭১",
+        "displayEn": "17 April – December 1971"
+      },
+      "casualties": {
+        "min": 500,
+        "max": 1000,
+        "displayBn": "৫০০-এর বেশি (একটি স্থানীয় সংকলনে হাজারেরও বেশি)",
+        "displayEn": "500+ (one local compilation: over 1,000)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "500+",
+            "note": "Entry by Zahurul Qayyum: over 500 killed at Helal Park between 17 April and 5 December."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "at least 500 (hundreds buried)",
+            "note": "Mahbubur Rahman entry quoting officer Azizul Haq's recollection of a Pakistani tally; 'hundreds' of men and women buried."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "countless (40+ massacre incidents)",
+            "note": "Uncounted Bengalis killed; partial list of 29 minority victims."
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "over 1,000",
+            "note": "Compilation post #370696 citing local histories (Gaibandha Foundation; Mahbubar Rahman; Azizul Haq) and an interview with G. M. Mithu; figure refers to those killed by Pakistani troops in the town."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Lt. Col. Saeed, Lt. Col. Aziz, Maj. Mehmud, Maj. Tahsin Mirza, Maj. Afzal, Maj. Sher Khan, Capt. Khokkor)",
+        "Peace Committee (subdivision convener Khandakar Azizul Islam)",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "ননী গোপাল সাহা",
+        "পরেশ নাথ প্রসাদ",
+        "কেদার নাথ প্রসাদ",
+        "বিজয় কুমার রায়",
+        "প্রকাশ চক্রবর্তী",
+        "জগৎ চন্দ্র কর্মকার",
+        "শ্যামাচরণ সাহা",
+        "মহিম যোগী",
+        "গৌর চন্দ্র কর্মকার",
+        "মাখন লাল কর্মকার",
+        "নজরুল ইসলাম",
+        "বিমল চন্দ্র দাস",
+        "সুরেন সরদার",
+        "আব্দুল হাই",
+        "রওশন আলম রেজা"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "জহুরুল কাইয়ুম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504429,
+          "archiveUrl": "https://songramernotebook.com/archives/504429",
+          "evidenceSnippetBn": "হেলাল পার্ক বধ্যভূমি (গাইবান্ধা সদর) গাইবান্ধা সদর উপজেলার ডাকবাংলো রোড থেকে ৩৫০ মিটার দক্ষিণে অবস্থিত। পাককিস্তানি হানাদার বাহিনী এ বধ্যভূমিতে ৫ শতাধিক মানুষকে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488418,
+          "archiveUrl": "https://songramernotebook.com/archives/488418",
+          "evidenceSnippetBn": "সেখানে (হেলাল পার্কে) গণকবর আবিস্কৃত হয়। এখানে চল্লিশটির অধিক গণহত্যা সংঘটিত হয়। অগণিত বাঙালি শহিদ হন যাদের সবার নাম ঠিকানা তথ্য সংগ্রহ করা সম্ভব হয়নি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. মো. মাহবুবুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484473,
+          "archiveUrl": "https://songramernotebook.com/archives/484473",
+          "evidenceSnippetBn": "এখানে (হেলাল পার্কের বধ্যভূমিতে) যুদ্ধ চলাকালীন সময়ে শত শত নারী পুরুষকে জেলার বিভিন্ন এলাকা থেকে ধরে এনে নির্যাতন চালানো হত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484293,
+          "archiveUrl": "https://songramernotebook.com/archives/484293",
+          "evidenceSnippetBn": "কফিল শাহ গুদাম সংলগ্ন মাঠের পুরোটাই গণকবরে পূর্ণ। পাকিস্তানি বাহিনী শত শত নিরীহ বাঙালিকে হত্যা করে এই মাঠে মাটি চাপা দেয়।"
+        },
+        {
+          "sourceId": "gaibandha-foundation-itihas-o-oitijhya",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370696,
+          "archiveUrl": "https://songramernotebook.com/archives/370696",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনীরা রংপুর থেকে এসে ’৭১ এর ১৭ এপ্রিল গাইবান্ধা স্টেডিয়ামে ঘাঁটি করে এবং তার কিছু দূরে পানি উন্নয়ন বোর্ডের রেস্ট হাউজে থাকতো পাক সেনা কর্মকর্তারা। শুরু করে তাঁদের পৈশাচিক হত্যাযজ্ঞ ও নারী নির্যাতন। প্রতি রাতেই অসংখ্য মানুষকে নৃশংসভাবে হত্যা করে স্টেডিয়াম সংলগ্ন দক্ষিণ পাশে কফিল সাহার গোডাউনে মাটি চাপা দিতো।"
+        },
+        {
+          "sourceId": "rahman-ekattore-gaibandha",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370696,
+          "archiveUrl": "https://songramernotebook.com/archives/370696",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনীরা রংপুর থেকে এসে ’৭১ এর ১৭ এপ্রিল গাইবান্ধা স্টেডিয়ামে ঘাঁটি করে এবং তার কিছু দূরে পানি উন্নয়ন বোর্ডের রেস্ট হাউজে থাকতো পাক সেনা কর্মকর্তারা। শুরু করে তাঁদের পৈশাচিক হত্যাযজ্ঞ ও নারী নির্যাতন। প্রতি রাতেই অসংখ্য মানুষকে নৃশংসভাবে হত্যা করে স্টেডিয়াম সংলগ্ন দক্ষিণ পাশে কফিল সাহার গোডাউনে মাটি চাপা দিতো।"
+        },
+        {
+          "sourceId": "haq-amar-upolobdhite-muktijuddhe-gaibandha",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370696,
+          "archiveUrl": "https://songramernotebook.com/archives/370696",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনীরা রংপুর থেকে এসে ’৭১ এর ১৭ এপ্রিল গাইবান্ধা স্টেডিয়ামে ঘাঁটি করে এবং তার কিছু দূরে পানি উন্নয়ন বোর্ডের রেস্ট হাউজে থাকতো পাক সেনা কর্মকর্তারা। শুরু করে তাঁদের পৈশাচিক হত্যাযজ্ঞ ও নারী নির্যাতন। প্রতি রাতেই অসংখ্য মানুষকে নৃশংসভাবে হত্যা করে স্টেডিয়াম সংলগ্ন দক্ষিণ পাশে কফিল সাহার গোডাউনে মাটি চাপা দিতো।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "হেলাল পার্ক গণহত্যা\nগাইবান্ধা স্টেডিয়াম"
+        }
+      ]
+    },
+    "gaibandha-saghata-sujalpur": {
+      "summaryBn": "৬ ডিসেম্বর ১৯৭১ সকালে পাকিস্তানি সেনারা সুজালপুর ও পাশের কয়েকটি গ্রামে হানা দিয়ে লুটপাট ও অগ্নিসংযোগ করে এবং গ্রামে থেকে যাওয়া ১১ জনকে মাদ্রাসা মাঠে (বর্তমান সুজালপুর সরকারি প্রাথমিক বিদ্যালয়) ধরে আনে। মুক্তিযোদ্ধাদের খোঁজ দিতে না পারায় তাঁদের বেঁধে সারিবদ্ধ করে গুলি করা হয়; গুরুতর আহত অবস্থায় তিনজন বেঁচে যান। মুক্তিযুদ্ধ কোষে ছয়জন নিহতের কথা আছে, আর ২০১১ সালের জানুয়ারিতে মাঠে নির্মিত স্মৃতিসৌধে সেদিনের ৮ শহীদকে স্মরণ করা হয়েছে।",
+      "summaryEn": "On the morning of 6 December 1971 Pakistani troops raided Sujalpur and neighbouring villages, looting and burning homes, and took 11 villagers who had stayed behind to the madrasa ground (now Sujalpur Government Primary School). When the men could not name freedom fighters they were tied, lined up and shot; three survived with serious wounds. Muktijuddho Kosh records six killed, while the memorial built on the ground in January 2011 honours eight martyrs of that day.",
+      "date": {
+        "iso": "1971-12-06",
+        "displayBn": "৬ ডিসেম্বর ১৯৭১",
+        "displayEn": "6 December 1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 8,
+        "displayBn": "৬–৮ জন",
+        "displayEn": "6–8",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "6",
+            "note": "Six villagers of Chhilmaner Para and Sujalpur lined up and shot (survivor's account: four died on the spot, two later)."
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "8",
+            "note": "11 seized, three survived; memorial commemorates 8 martyrs of that day (post #370697, interviews)."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "ফয়েজ উদ্দিন আহম্মেদ",
+        "জালাল উদ্দিন আহম্মেদ",
+        "ইউসুফ আলী",
+        "মনির উদ্দিন কবিরাজ",
+        "ময়ছেন আলী কবিরাজ",
+        "শুকালু শেখ"
+      ],
+      "memorialStatus": "Memorial built on the ground in January 2011 for the 8 martyrs of that day and 17 freedom fighters killed in the 24 October battle at Saghata.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370697,
+          "archiveUrl": "https://songramernotebook.com/archives/370697",
+          "evidenceSnippetBn": "এক পর্যায়ে মাদ্রাসা মাথের দক্ষিণ-পশ্চিম কোণে দড়ি দিয়ে বেঁধে সার করে তাঁদের দার করানো হয়। এরপর তাদেরকে গুলি করে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ড. মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485720,
+          "archiveUrl": "https://songramernotebook.com/archives/485720",
+          "evidenceSnippetBn": "এখানে পাকসেনারা ছিলমানের পাড়া ও সুজালপুর গ্রামের ছয়জনকে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "সুজালপুর প্রাথমিক স্কুল গণহত্যা ও বধ্যভূমি\nকামালের পাড়া"
+        }
+      ]
+    },
+    "gaibandha-kamarjani-killing-field": {
+      "summaryBn": "১৯৭১ সালের মে মাসের দিকে পাকিস্তানি সেনারা ব্রহ্মপুত্র তীরের কামারজানি হাইস্কুলে ক্যাম্প স্থাপন করে, কারণ এই পথে নদী পেরিয়ে মুক্তিযোদ্ধারা প্রশিক্ষণের জন্য ভারতে যেতেন। ক্যাম্পের পশ্চিমে বাজারের তৎকালীন বাঁশঝাড় ও নিচু জলাভূমিতে মানুষকে হত্যা করে মাটিচাপা দেওয়া বা জলাশয়ে ফেলে রাখা হতো। মে মাসে দালালদের খবরে মুক্তিযোদ্ধা তোফাজ্জেল হোসেনকে ধরে নির্যাতনের পর কামারজানি গ্রামের আরও ৯ জনের সঙ্গে একই দিনে হত্যা করা হয়। ১৯৯৯ সালের ১৫ ডিসেম্বর জেলা বধ্যভূমি সংরক্ষণ কমিটি স্থানটি চিহ্নিত করলেও কোনো স্মৃতিস্তম্ভ হয়নি; সেখানে এখন কাঠ চেরাই কল।",
+      "summaryEn": "Around May 1971 Pakistani troops set up a camp at Kamarjani High School on the Brahmaputra, a crossing used by freedom fighters heading to India for training. In the then bamboo grove and low marsh by the bazaar west of the camp, victims were killed and buried or left in the water. In May, acting on collaborators' information, troops seized freedom fighter Tofazzel Hossain, tortured him and killed him on the same day as nine people of Kamarjani village. The District Killing Field Preservation Committee identified the site on 15 December 1999, but no memorial was built and a sawmill now stands there.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১ থেকে (ক্যাম্প স্থাপনের পর)",
+        "displayEn": "From May 1971 (after the camp was set up)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (মে মাসে এক দিনে মুক্তিযোদ্ধা তোফাজ্জেল হোসেনসহ ১০ জন)",
+        "displayEn": "Countless (10, including freedom fighter Tofazzel Hossain, on one day in May)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "countless; 10 on one day",
+            "note": "Freedom fighter's account in post #370698: Tofazzel Hossain killed with 9 others the same day."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "তোফাজ্জেল হোসেন",
+        "উমেদ আলী",
+        "ছালামত মিয়া",
+        "ময়েজ উদ্দিন",
+        "ছাবেদ আলী",
+        "জসিজল"
+      ],
+      "memorialStatus": "Identified by the Gaibandha District Killing Field Preservation Committee survey on 15 December 1999; no memorial — a sawmill stands on the site.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370698,
+          "archiveUrl": "https://songramernotebook.com/archives/370698",
+          "evidenceSnippetBn": "কামারজানি হাইস্কুল ’৭১ এ ছিল পাক সেনাদের ক্যাম্প। ক্যাম্পের পশ্চিমে বাজার। ওই বাজারে গাইবান্ধা শহর থেকে দাড়িয়াপুর হয়ে বাজারে ঢুকতেই হাতের ডান ধারে কামারজানি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ড. মো. মাহবুবুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484313,
+          "archiveUrl": "https://songramernotebook.com/archives/484313",
+          "evidenceSnippetBn": "কামারজানিতে (বাজারের দক্ষিণে) একটি গণকবর আছে। ওখানে আর্মি ক্যাম্প ছিল।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "কামারজানি বাজার গণহত্যা ও গণকবর\nগাইবান্ধা সদর"
+        }
+      ]
+    },
+    "gaibandha-gobindaganj-katakhali": {
+      "summaryBn": "২৭ মার্চ ১৯৭১ রংপুর থেকে আসা পাকিস্তানি সেনাবহর ঠেকাতে কাটাখালী সেতুর উত্তরে রাস্তা কেটে প্রতিবন্ধক তৈরি করা নিরস্ত্র ছাত্র-জনতার ওপর সেনারা গুলি চালালে ঘটনাস্থলেই ১০ জন শহীদ হন। এপ্রিলের শুরুতে (জ্ঞানকোষ ও আব্রাহামের মতে ১০ এপ্রিল) সেতু পাহারায় এখানে ক্যাম্প বসানোর পর থেকে ডিসেম্বর পর্যন্ত এটি নির্যাতন ও হত্যাকেন্দ্র ছিল; মহাসড়কে বাস থামিয়ে যাত্রীদের নামিয়ে নির্যাতনের পর হত্যা করে সেতুর পাশে মাটিচাপা দেওয়া বা করতোয়া নদীতে ফেলে দেওয়া হতো। জ্ঞানকোষ অনুযায়ী এখানে প্রায় ৫ শতাধিক মানুষকে গণকবর দেওয়া হয় এবং স্বাধীনতার পর শতাধিক মাথার খুলি পাওয়া যায়। ১১–১২ ডিসেম্বর মুক্তিযোদ্ধা ও মিত্রবাহিনীর আক্রমণে ক্যাম্পের পতন ঘটে; এখানে এখন একটি স্মৃতিসৌধ রয়েছে।",
+      "summaryEn": "On 27 March 1971 Pakistani troops advancing from Rangpur fired on unarmed students and residents who had cut the road north of Katakhali Bridge to block them, killing 10 on the spot. After a camp was set up to guard the bridge in early April (10 April per the Encyclopedia and Abraham), it served as a torture and killing centre until December: buses on the highway were stopped and passengers taken off, tortured and killed, then buried beside the bridge or thrown into the Karatoya. The Encyclopedia says about 500 people were buried here and that over a hundred skulls were found after liberation. The camp fell to freedom fighters and allied forces on 11–12 December; a memorial now stands at the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৭ মার্চ – ১১ ডিসেম্বর ১৯৭১",
+        "displayEn": "27 March – 11 December 1971"
+      },
+      "casualties": {
+        "min": 500,
+        "max": null,
+        "displayBn": "প্রায় ৫০০-এর বেশি (স্বাধীনতার পর শতাধিক মাথার খুলি পাওয়া যায়)",
+        "displayEn": "About 500+ (over 100 skulls found after liberation)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "about 500+",
+            "note": "Zahurul Qayyum entry: about 500 buried in the mass grave; 100+ skulls recovered beside the bridge after liberation."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "hundreds (50+ massacre incidents)",
+            "note": "Hundreds of passengers seized as suspected freedom fighters and killed; bodies floated down the Karatoya."
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "10 on 27 March",
+            "note": "Post #370699: 10 named civilians shot on 27 March; also 500+ killed across Gobindaganj thana during the war."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "বিনয় চন্দ্র বর্মণ",
+        "শুকটু চন্দ্র বর্মণ",
+        "সৈয়দ শামছুল হুদা",
+        "আবদুল মান্নান",
+        "মো. হারেজ",
+        "মনোরঞ্জন মহন্ত বাবলু",
+        "আবদুল মজিদ",
+        "ফজলুল করিম",
+        "তোবারক আলী",
+        "আবদুল কুদ্দুস",
+        "মোনোঢার হোসেন সরকার",
+        "সিরাজুল ইসলাম",
+        "বাবু দত্ত"
+      ],
+      "memorialStatus": "A memorial stands at the Katakhali Bridge killing field and mass grave, with a nameplate for martyred freedom fighters beside the Rangpur–Bogura highway.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "জহুরুল কাইয়ুম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497965,
+          "archiveUrl": "https://songramernotebook.com/archives/497965",
+          "evidenceSnippetBn": "কাটাখালী বধ্যভূমি ও গণকবর (গোবিন্দগঞ্জ, গাইবান্ধা) গাইবান্ধা জেলার গোবিন্দগঞ্জ উপজেলা সদরের নিকটবর্তী করতোয়া নদীর ওপর নির্মিত কাটাখালী ব্রিজের পাশে অবস্থিত। প্রায় ৫ শতাধিক মানুষকে এ গণকবরে মাটিচাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488422,
+          "archiveUrl": "https://songramernotebook.com/archives/488422",
+          "evidenceSnippetBn": "পাকিস্তানিরা স্থানীয় স্বাধীনতা বিরোধী ও রাজাকারদের সহযোগিতায় শত শত যাত্রীদের মুক্তিযোদ্ধা সন্দেহে ধরে এনে কাটাখালী ক্যাম্পে নির্যাতনের পর হত্যা করে পাশেই প্রবাহিত করতোয়া নদীতে লাশ ভাসিয়ে দিত।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370699,
+          "archiveUrl": "https://songramernotebook.com/archives/370699",
+          "evidenceSnippetBn": "মার্চ থেকে ডিসেম্বর পর্যন্ত জেলা বিভিন্ন এলাকা থেকে মুক্তিকামী বাঙালিদের ধরে এনে এখানে হত্যা করতো। ঐ সেতুর উত্তর-পশ্চিম ও দক্ষিণ-পশ্চিম ধারে লাশ মাটি চাপা দিয়ে রাখা হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "কাটাখালী ব্রিজ বধ্যভূমি\nগোবিন্দগঞ্জ"
+        }
+      ]
+    },
+    "gaibandha-fulchhari-killing-field": {
+      "summaryBn": "১৮ এপ্রিল ১৯৭১ ফুলছড়িতে প্রবেশের পর পাকিস্তানি সেনারা তিস্তামুখ ঘাটের কাছে টিটিডিসি কমপ্লেক্স ও সার্কেল অফিসারের (উন্নয়ন) কার্যালয়ে ক্যাম্প বসায় এবং পাশেই ব্রহ্মপুত্রের পশ্চিম তীরে ২ ডিসেম্বর পর্যন্ত হত্যাকাণ্ড চালায়। ফুলছড়ি, সাঘাটা ও গাইবান্ধা সদর থেকে ধরে আনা মানুষ এবং ট্রেনযাত্রীদের নির্যাতনের পর সারিবদ্ধ করে গুলি করা হতো; অনেক সময় নিহতদের দিয়েই আগে গর্ত খোঁড়ানো হতো। ২৬ এপ্রিল বোনারপাড়া থেকে ধরে আনা ছাত্রলীগ নেতা আমানউল্লা ও জিআরপি থানার ওসি আব্দুল মান্নানসহ কয়েকজনকে এখানে হত্যা করা হয়। তিনটি সূত্রেই নিহতের সংখ্যা প্রায় এক হাজার বা তার বেশি; বোনারপাড়া জংশন ও ফুলছড়ি ঘাটের অবাঙালি রেলকর্মীরা এতে সহায়তা করে।",
+      "summaryEn": "After entering Fulchhari on 18 April 1971, Pakistani troops camped at the TTDC complex and the CO (Development) office near Tistamukh Ghat and carried out killings on the adjoining west bank of the Brahmaputra until 2 December. People seized in Fulchhari, Saghata and Gaibandha Sadar, as well as train passengers, were tortured, lined up and shot, often after being made to dig their own pits. On 26 April Chhatra League leader Amanullah, GRP station OC Abdul Mannan and others brought from Bonarpara were killed here. All three sources put the toll at around a thousand or more; non-Bengali railway staff at Bonarpara junction and Fulchhari ghat assisted the killings.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৮ এপ্রিল – ২ ডিসেম্বর ১৯৭১",
+        "displayEn": "18 April – 2 December 1971"
+      },
+      "casualties": {
+        "min": 1000,
+        "max": null,
+        "displayBn": "সহস্রাধিক",
+        "displayEn": "1,000+",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "1,000+",
+            "note": "Zahurul Qayyum entry; most victims unidentified (many were train passengers)."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "1,000+",
+            "note": "Outsiders outnumbered locals among the dead; 14 local minority victims named."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "about 1,000",
+            "note": "Mahbubar Rahman entry: around a thousand Bengalis from Fulchhari, Saghata and elsewhere shot in rows."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "গৌর চন্দ্র সরকার",
+        "বসন্ত কুমার সরকার",
+        "ভুবন মোহন সরকার",
+        "শরৎ চন্দ্র সরকার",
+        "আকালু রাম চৌধুরী",
+        "কামিনী কান্ত মোদক",
+        "আমানত উল্ল্যা",
+        "আবুল হোসেন",
+        "অশ্বিনী কুমার সরকার",
+        "বিশ্বেশ্বর সরকার",
+        "শেখ রজ্জব আলী",
+        "রোহিণীকান্ত সরকার",
+        "আব্দুল মান্নান (ওসি)",
+        "আব্দুস সাত্তার (দারোগা)",
+        "আব্দুর রাজ্জাক (টিএক্সআর)"
+      ],
+      "memorialStatus": "Site area reduced by Brahmaputra river erosion since 1971 (per the Encyclopedia).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "জহুরুল কাইয়ুম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500896,
+          "archiveUrl": "https://songramernotebook.com/archives/500896",
+          "evidenceSnippetBn": "ফুলছড়ি থানা সদরে তিস্তামুখ ঘাটের নিকটবর্তী টিটিডিসি কমপ্লেক্স ও সার্কেল অফিসার (উন্নয়ন)-এর কার্যালয়ে পাকিস্তানি সেনাবাহিনী ক্যাম্প স্থাপন করে। তার পাশেই ব্রহ্মপুত্র নদের পশ্চিম তীরে এ বধ্যভূমি ও গণকবরের অবস্থান।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488423,
+          "archiveUrl": "https://songramernotebook.com/archives/488423",
+          "evidenceSnippetBn": "সমগ্র যুদ্ধকালে ফুলছড়িতে সহস্রাধিক বাঙালির জীবন হরণ করেছিল পাকিস্তানিরা।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ড. মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485087,
+          "archiveUrl": "https://songramernotebook.com/archives/485087",
+          "evidenceSnippetBn": "হানাদার বাহিনী ও অবাঙালিরা মুক্তিযুদ্ধ চলাকালীন দেশের বিভিন্ন স্থানসহ ফুলছড়ি ও সাঘাটা থানার বিভিন্ন অঞ্চল থেকে হাজার খানেক বাঙালিকে ধরে এনে চরম নির্যাতনের পর সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে হত্যা করে এই বধ্যভূমিতে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "ফুলছড়ি গণহত্যা ও বধ্যভূমি\nফুলছড়ি\nফুলছড়ি, গাইবান্ধা"
+        }
+      ]
+    },
+    "gaibandha-fulchhari-railway-mass-grave": {
+      "summaryBn": "মুক্তিযুদ্ধ কোষে ডা. এম. এ. হাসানের ভুক্তি অনুযায়ী ফুলছড়িতে রেললাইনের ধারে প্রায় ৩০০–৪০০ শহীদের একটি গণকবর রয়েছে। এস এম আব্রাহামের গাইবান্ধা জেলার তালিকাতেও ফুলছড়ি রেললাইন বধ্যভূমির উল্লেখ আছে। সূত্রগুলোতে হত্যার তারিখ, পরিস্থিতি বা শহীদদের পরিচয় দেওয়া হয়নি।",
+      "summaryEn": "According to Dr. M. A. Hasan's entry in Muktijuddho Kosh, a mass grave of some 300–400 martyrs lies beside the railway line at Fulchhari. S. M. Abraham's list of Gaibandha killing sites also records a Fulchhari railway-line killing field. The sources give no date, circumstances or names of the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 300,
+        "max": 400,
+        "displayBn": "প্রায় ৩০০–৪০০ জন",
+        "displayEn": "About 300–400",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "about 300–400",
+            "note": "Dr. M. A. Hasan entry (Kafil Shah godown article)."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484293,
+          "archiveUrl": "https://songramernotebook.com/archives/484293",
+          "evidenceSnippetBn": "এছাড়া ফুলছড়িতে রেল লাইনের ধারে প্রায় ৩-৪শ’ শহীদের একটি গণকবর রয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "ফুলছড়ি রেললাইন বধ্যভূমি\nফুলছড়ি\nফুলছড়ি, গাইবান্ধা"
+        }
+      ]
+    },
+    "gaibandha-ramchandrapur-killing-field": {
+      "summaryBn": "এস এম আব্রাহামের গ্রন্থে রামচন্দ্রপুর বধ্যভূমিকে রংপুর তথা উত্তরাঞ্চলের বড় বধ্যভূমিগুলোর একটি বলা হয়েছে, যেখানে পাকিস্তানি বাহিনী স্থানীয় ও বহিরাগত বহু নারী-পুরুষকে হত্যা করে এবং নিহতদের উল্লেখযোগ্য অংশ ছিলেন সংখ্যালঘু সম্প্রদায়ের। লাশগুলো খোলা জায়গায় পড়ে থাকত। গ্রন্থে পলাশবাড়ীর কাশিয়াবাড়ী, রামচন্দ্রপুর, পবনাপুর, হাসানখোর ও মহদিপুরের ৫৬ জন সংখ্যালঘু শহিদের আংশিক তালিকা রয়েছে; একই লেখকের জেলা তালিকায় রামচন্দ্রপুর গণহত্যাকে পলাশবাড়ী উপজেলায় দেখানো হয়েছে।",
+      "summaryEn": "S. M. Abraham describes Ramchandrapur as one of the largest killing fields of Rangpur and the wider north, where Pakistani forces killed many local and outside men and women, a significant share of them from religious minorities. Bodies were left lying in the open. The book gives a partial list of 56 minority victims from Kashiabari, Ramchandrapur, Pabanapur, Hasankhor and Mahdipur in Palashbari, and the same author's district list places the Ramchandrapur massacre in Palashbari upazila.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (৫৬ জন সংখ্যালঘু শহিদের আংশিক নামতালিকা)",
+        "displayEn": "Countless (partial list of 56 minority victims)",
+        "perSource": [
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "countless",
+            "note": "Partial list of 56 minority victims; full list never compiled."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "রামবল্লভ কর্মকার",
+        "রাজেন্দ্রনাথ শীল",
+        "অতুল চন্দ্র প্রামানিক",
+        "কুমুদ চন্দ্র প্রামানিক",
+        "জ্ঞানেন্দ্র নাথ দাস",
+        "উপেন্দ্রনাথ প্রামানিক",
+        "ক্ষুদিরাম",
+        "গেন্থরহরি",
+        "নরেন্দ্রনাথ সরকার",
+        "সীতারাম",
+        "চেংটু মন্ডল",
+        "কালু দাস",
+        "গাদু সরকার",
+        "মুকুন্দ শীল",
+        "বালু রাম দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488424,
+          "archiveUrl": "https://songramernotebook.com/archives/488424",
+          "evidenceSnippetBn": "গাইবান্ধা রামচন্দ্রপুর বধ্যভূমি রংপুর তথা উত্তরাঞ্চলের অন্যতম বড় বধ্যভূমি। এখানে পাকিস্তানি বাহিনী বহু নর-নারীকে হত্যা করেছিল।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "রামচন্দ্রপুর গণহত্যা\nপলাশবাড়ী\nপলাশবাড়ী, গাইবান্ধা"
+        }
+      ]
+    },
+    "gaibandha-sundarganj-co-office-killing-field": {
+      "summaryBn": "সুন্দরগঞ্জ থানার সার্কেল অফিসার (উন্নয়ন) কার্যালয়ে পাকিস্তানি সেনাদের মূল ক্যাম্প ও নির্যাতনকেন্দ্র ছিল, যেখানে এপ্রিল থেকে নভেম্বর পর্যন্ত শান্তি কমিটি ও রাজাকারদের সহায়তায় প্রায় প্রতি রাতে হত্যাকাণ্ড চলত। অক্টোবরে মুক্তিযোদ্ধারা দারিয়াপুর ব্রিজ ধ্বংস করার পর থানা শান্তি কমিটির চেয়ারম্যান আব্দুল জব্বারের চক্রান্তে সভার কথা বলে বিভিন্ন ইউনিয়নের ১৮ জন চেয়ারম্যান-মেম্বারকে ক্যাম্পে ডেকে আনা হয়; জ্ঞানকোষ অনুযায়ী তাঁদের ১৩ জনকে এক রাতে হত্যা করা হয় (মুক্তিযুদ্ধ কোষে ১৮ জন)। জ্ঞানকোষের মতে এখানে ৫ শতাধিক মানুষকে হত্যা করে পাশের গোয়ালের ঘাট বধ্যভূমিতে মাটিচাপা দেওয়া হয়; মুক্তিযুদ্ধ কোষ অনুযায়ী থানা সদরের বর্তমান শহীদ মিনারের জায়গায় কমপক্ষে একশ জনকে মাটিচাপা দেওয়া হয়েছিল।",
+      "summaryEn": "The Circle Officer (Development) office at Sundarganj was the Pakistani army's main camp and torture centre in the thana, where killings took place almost nightly from April to November with help from the Peace Committee and Razakars. After freedom fighters destroyed Dariapur bridge in October, thana Peace Committee chairman Abdul Jabbar had 18 union chairmen and members summoned to the camp on the pretext of a meeting; the Encyclopedia says 13 of them were killed in one night (Muktijuddho Kosh says 18). The Encyclopedia counts over 500 killed here and buried at nearby Goyaler Ghat, while Muktijuddho Kosh says at least 100 were buried at the site of the present Shaheed Minar at the thana headquarters.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – নভেম্বর ১৯৭১ (অক্টোবরের পর চেয়ারম্যান-মেম্বার হত্যা)",
+        "displayEn": "April – November 1971 (chairmen and members killed after October)"
+      },
+      "casualties": {
+        "min": 100,
+        "max": 500,
+        "displayBn": "কমপক্ষে ১০০ থেকে ৫ শতাধিক",
+        "displayEn": "At least 100 to 500+",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "500+",
+            "note": "Zahurul Qayyum entry: over 500 killed at the CO office camp; 13 of 18 summoned chairmen/members killed in one night; buried at Goyaler Ghat."
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "at least 100",
+            "note": "Mahbubar Rahman entry: at least 100 buried at the present Shaheed Minar site, including 18 union chairmen and members."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (camp commander Lt. Afzal)",
+        "Peace Committee (thana chairman Abdul Jabbar)",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "ছইমউদ্দিন মিয়া",
+        "মুনছুর আলী সরকার",
+        "লুৎফর রহমান প্রামাণিক ওরফে বাদশা মিয়া",
+        "পঁচা মামুদ ব্যাপারি",
+        "তায়েজউদ্দিন আহমেদ",
+        "আকবর আলী সরকার",
+        "মমতাজ আলী সরকার",
+        "মুসলিম আলী সরকার",
+        "নবীবক্স সরকার",
+        "আফছার আলী খান",
+        "বায়েজ উদ্দিন সরকার",
+        "গিয়াস উদ্দিন সরকার",
+        "আব্দুল জলিল সরকার",
+        "বয়েজ উদ্দিন",
+        "আজিমউদ্দিন ব্যাপারি"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "জহুরুল কাইয়ুম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503907,
+          "archiveUrl": "https://songramernotebook.com/archives/503907",
+          "evidenceSnippetBn": "গাইবান্ধা মহকুমার সুন্দরগঞ্জ থানার সার্কেল অফিসার (সিও) ডেভেলপমেন্টের কার্যালয়ে পাকিস্তানি হানাদার বাহিনীর মূল ক্যাম্প ও নির্যাতনকেন্দ্র ছিল।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ড. মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485748,
+          "archiveUrl": "https://songramernotebook.com/archives/485748",
+          "evidenceSnippetBn": "সুন্দরগঞ্জ থানা সদরে অবস্থিত বর্তমান শহীদ মিনারের স্থলে পাকহানাদাররা ১৮ জন ইউনিয়ন পরিষদ চেয়ারম্যান-মেম্বারকে হত্যা করে পুঁতে রেখেছিল।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "সুন্দরগঞ্জ থানা গণহত্যা ও গণকবর\nসুন্দরগঞ্জ\nসুন্দরগঞ্জ, গাইবান্ধা"
+        }
+      ]
+    },
+    "gaibandha-lalchamar-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ কোষে সুন্দরগঞ্জ থানার বধ্যভূমি প্রসঙ্গে উল্লেখ আছে যে ব্রহ্মপুত্র ও তিস্তার মোহনায় লাল চামার নামের জায়গায় বাঁধের নিচে পাকিস্তানি সেনারা অসংখ্য মানুষকে গুলি করে হত্যা করে পুঁতে রাখে। এস এম আব্রাহামের জেলা তালিকায় লালচামার বধ্যভূমিকে সুন্দরগঞ্জ উপজেলায় দেখানো হয়েছে। নিহতদের সংখ্যা বা পরিচয় সূত্রে নেই।",
+      "summaryEn": "Muktijuddho Kosh, in its entry on Sundarganj thana, records that Pakistani troops shot countless people and buried them beneath the embankment at a place called Lal Chamar, at the confluence of the Brahmaputra and Teesta. S. M. Abraham's district list places the Lalchamar killing field in Sundarganj upazila. The sources give no count or names of the victims.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য",
+        "displayEn": "Countless",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "countless",
+            "note": "Mahbubar Rahman entry on Sundarganj thana."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ড. মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485748,
+          "archiveUrl": "https://songramernotebook.com/archives/485748",
+          "evidenceSnippetBn": "পাক হায়েনারা ব্রহ্মপুত্র-তিস্তার মোহনায় (লাল চামার নামক স্থানে) বাঁধের নিচে অসংখ্য মানুষকে গুলি করে পুঁতে রেখেছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "লালচামার বধ্যভূমি\nসুন্দরগঞ্জ\nসুন্দরগঞ্জ, গাইবান্ধা"
+        }
+      ]
+    },
+    "gaibandha-saghata-wapda-embankment-killing-field": {
+      "summaryBn": "১৯৭১ সালে সাঘাটা হাইস্কুলের সামনে ওয়াপদা বাঁধের দুই পাশে একটি বধ্যভূমি ছিল, যেখানে বাঁধ ধরে চলাচলকারী পথচারীদের ধরে হত্যা করে পুঁতে রাখা হতো। পরে এক ভূমিহীন কৃষক বাঁধের নিচের এই খাসজমিতে বাড়ি তৈরির সময় চারটি মাথার খুলি পান; মুক্তিযুদ্ধ কোষের মতে আশপাশে খুঁড়লে আরও কঙ্কাল মিলতে পারে। স্থানটি এখনো চিহ্নিত করা হয়নি।",
+      "summaryEn": "In 1971 a killing field lay on both sides of the WAPDA embankment in front of Saghata High School, where people travelling along the embankment were seized, killed and buried. Years later a landless farmer found four skulls while building a house on this government land below the embankment; Muktijuddho Kosh notes that more remains may lie nearby. The site has not been marked.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত (চারটি মাথার খুলি পাওয়া গেছে)",
+        "displayEn": "Unknown (four skulls recovered)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "unknown; 4 skulls found",
+            "note": "Mahbubar Rahman entry."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Unmarked; skulls found on khas land during house construction.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ড. মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485683,
+          "archiveUrl": "https://songramernotebook.com/archives/485683",
+          "evidenceSnippetBn": "সাঘাটা হাইস্কুলের সামনে ওয়াপদা বাঁধের পূর্ব ও পশ্চিম পাশে একটি বধ্যভুমি ছিল। স্থানটি খাস জমি। ভুমিহীন কৃষক তাজুল ইসলাম বাঁধের নিচে এই খাসজমিতে বাড়ি তৈরির সময় ৪টি মাথার খুলি পায়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "সাঘাটা স্কুলের সামনে বধ্যভূমি\nসাঘাটা\nসাঘাটা, গাইবান্ধা"
+        }
+      ]
+    },
+    "gaibandha-bonarpara-locoshed-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের শুরুতে সাঘাটা থানার বোনারপাড়ায় প্রায় ৩,০০০ বিহারির বাস ছিল, যাদের অনেকে রেলে চাকরি করত। মুক্তিযুদ্ধকালে বোনারপাড়া লোকোশেডের স্টিম ইঞ্জিনের বয়লারে জীবিত মানুষকে ফেলে পুড়িয়ে মারা হতো; বিহারিরা ফাঁসিমঞ্চ বানিয়ে বহু বাঙালিকে ফাঁসি দিয়ে লাশও বয়লারে পুড়িয়ে ফেলত। ৫ ডিসেম্বর এই বিহারিরা পাকিস্তানি সেনাদের সঙ্গে সৈয়দপুরে পালিয়ে যায়। বোনারপাড়ায় বিএডিসির তেলের ট্যাঙ্ক, বর্তমান কেজি স্কুল ও বোনারপাড়া কলেজের পাশে আরও তিনটি গণকবর রয়েছে।",
+      "summaryEn": "On the eve of the war about 3,000 Biharis lived at Bonarpara in Saghata thana, many of them railway employees. During the war people were thrown alive into the boilers of steam engines at the Bonarpara locoshed; Biharis also built a gallows, hanged many Bengalis and burned their bodies in the boilers. On 5 December the Biharis fled to Saidpur with the Pakistani army. Three more mass graves lie at Bonarpara: beside the BADC oil tank, beside the present KG school and beside Bonarpara College.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৫ ডিসেম্বর বিহারিরা পালিয়ে যায়)",
+        "displayEn": "1971 (perpetrators fled on 5 December)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত (বহু বাঙালি)",
+        "displayEn": "Unknown (many Bengalis)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "many (no figure)",
+            "note": "Mahbubar Rahman entry."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ড. মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485281,
+          "archiveUrl": "https://songramernotebook.com/archives/485281",
+          "evidenceSnippetBn": "বোনারপাড়া লোকোশেড স্টিম ইঞ্জিনের বয়লারে জ্যান্ত মানুষ নিক্ষেপ করে পুড়ে মারা হতো।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "বোনারপাড়া লোকোসেড স্টিম ইঞ্জিন গণহত্যা\nসাঘাটা\nসাঘাটা, গাইবান্ধা"
+        }
+      ]
+    },
+    "gaibandha-palashbari-dakbungalow-killing-field": {
+      "summaryBn": "১৯৭১ সালে পলাশবাড়ী থানা সদরে সড়ক ও জনপথ বিভাগের ডাকবাংলো ছিল পাকিস্তানি সেনাদের অস্থায়ী ক্যাম্প। এখানকার বধ্যভূমিটি তখন ছিল ডোবার মতো, আর তার পাশেই ছিল নির্যাতন কক্ষ; থানার বাইরে থেকে মানুষ ধরে এনে নির্যাতন করে হত্যা করা হতো। এস এম আব্রাহামের জেলা তালিকায় পলাশবাড়ী ডাকবাংলোয় ২০টি গণহত্যা ও গণকবরের উল্লেখ আছে।",
+      "summaryEn": "In 1971 the Roads and Highways Department dak bungalow at Palashbari thana headquarters served as a temporary Pakistani army camp. Its killing ground was then a pond-like hollow with a torture room beside it, where people brought in from outside the thana were tortured to death. S. M. Abraham's district list records 20 massacres and mass graves at the Palashbari dak bungalow.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত (তালিকায় ২০টি গণহত্যার উল্লেখ)",
+        "displayEn": "Unknown (20 massacre incidents listed)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "unknown",
+            "note": "Mahbubar Rahman entry."
+          },
+          {
+            "sourceId": "abraham-uttar-ranangane",
+            "estimate": "20 massacre incidents",
+            "note": "District list entry; number of victims not given."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484944,
+          "archiveUrl": "https://songramernotebook.com/archives/484944",
+          "evidenceSnippetBn": "গাইবান্ধার পলাশবাড়ি থানা সদরে সড়ক ও জনপথ বিভাগের ডাকবাংলো ছিল পাকিস্তানি বাহিনীর অস্থায়ী ক্যাম্প। এখানে একটি বধ্যভূমি আছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "পলাশবাড়ী ডাকবাংলো ২০টি গণহত্যা ও গণকবর\nপলাশবাড়ী\nপলাশবাড়ী, গাইবান্ধা"
+        }
+      ]
+    },
+    "gaibandha-chak-gayeshpur-mass-grave": {
+      "summaryBn": "বল্লমঝার ইউনিয়নের চক গয়েশপুর গ্রামে নান্দিনার যুদ্ধে পরাজয়ের পর সরে আসা তিন মুক্তিযোদ্ধা রাজাকারদের আক্রমণের শিকার হলে দুজন শহীদ হন। সেই রাতে গ্রামবাসী গাইবান্ধা-সাদুল্লাপুর সড়কের পূর্ব পাশে মাঠের গ্রাম্য গোরস্তানে তাঁদের পাশাপাশি কবর দেন; তাঁদের নাম-পরিচয় জানা যায়নি। মুক্তিযুদ্ধ কোষের মতে এখানে আরও অনেক শহীদের কবর রয়েছে।",
+      "summaryEn": "At Chak Gayeshpur in Ballamjhar Union, three freedom fighters withdrawing after defeat in the battle of Nandina were attacked by Razakars, and two were killed. That night villagers buried the two side by side in the village graveyard in the field east of the Gaibandha–Sadullapur road; their names are unknown. Muktijuddho Kosh adds that many other martyrs are buried here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (নান্দিনার যুদ্ধের পর)",
+        "displayEn": "1971 (after the battle of Nandina)"
+      },
+      "casualties": {
+        "min": 2,
+        "max": null,
+        "displayBn": "২ জন মুক্তিযোদ্ধা; আরও অনেক শহীদের কবর",
+        "displayEn": "2 freedom fighters; graves of many other martyrs",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "2 (plus many other graves)",
+            "note": "Mahbubar Rahman entry (posts #484536, #484313)."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484536,
+          "archiveUrl": "https://songramernotebook.com/archives/484536",
+          "evidenceSnippetBn": "গাইবান্ধার বল্লমজার ইউনিয়নের চক গয়েশপুর শহীদের কবর। নান্দিনার যুদ্ধে পরাজিত হয়ে পালানোর সময় তিনজন মুক্তিযোদ্ধা এই গ্রামে রাজাকার কর্তৃক আক্রান্ত হয়ে দুজন শহীদ হন।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ড. মো. মাহবুবুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484313,
+          "archiveUrl": "https://songramernotebook.com/archives/484313",
+          "evidenceSnippetBn": "বল্লমঝার ইউনিয়নের চক গয়েশপুর শহীদের কবর। নান্দিনার যুদ্ধে পরাজিত হয়ে পালানোর সময় তিনজন মুক্তিযোদ্ধা এই গ্রামে রাজাকার কতৃক আক্রান্ত হয়ে দুজন শহীদ হন।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "চক গয়েশপুর গণহত্যা ও গণকবর\nগাইবান্ধা সদর"
+        }
+      ]
+    },
+    "gaibandha-kaiyarhat-mass-grave": {
+      "summaryBn": "ফুলছড়ি থানার কাইয়ারহাটের দক্ষিণে চৌরাস্তার পাশে, সেনা ক্যাম্প থেকে আধা কিলোমিটার দূরে, পাকিস্তানি সেনাদের গুলিতে নিহত অপরিচিত মানুষদের কবর দেওয়া হয়েছিল। বর্তমানে কবরের কোনো চিহ্ন নেই; জায়গাটির ওপর দিয়ে বালাসী রেলপথ গেছে এবং নদীভাঙা মানুষের বাড়িঘর উঠেছে।",
+      "summaryEn": "Unidentified people shot by Pakistani troops were buried beside the crossroads south of Kaiyarhat in Fulchhari thana, half a kilometre from the army camp. No trace of the graves remains; the Balasi railway line now runs over the area and families displaced by river erosion have built homes there.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাত",
+        "displayEn": "Unknown",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "unknown",
+            "note": "Mahbubar Rahman entry; victims unidentified."
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No trace remains; the Balasi railway line and houses now cover the site.",
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মো. মাহবুবর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484286,
+          "archiveUrl": "https://songramernotebook.com/archives/484286",
+          "evidenceSnippetBn": "গাইবান্ধার ফুলছড়ি থানার কাইয়ারহাটের দক্ষিণপাশে চৌরাস্তার পাশে ক্যাম্প থেকে আধা কিলোমিটার দূরে আর্মিদের গুলিতে নিহত অপরিচিত ব্যক্তিদের এখানে কবর দেয়া হয়।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "কাইয়ারহাট গণকবর\nফুলছড়ি\nফুলছড়ি, গাইবান্ধা"
+        }
+      ]
+    },
+    "gaibandha-tulsighat-mass-grave": {
+      "summaryBn": "মুক্তিযুদ্ধ কোষ অনুযায়ী গাইবান্ধা-পলাশবাড়ী সড়কে তুলসীঘাট বিসিক শিল্পনগরীর কাছে দুটি আলাদা কবরে তিনজন শহীদকে সমাহিত করা হয়েছে। এস এম আব্রাহামের জেলা তালিকায় তুলশীঘাট গণকবরকে গাইবান্ধা সদর উপজেলায় দেখানো হয়েছে। শহীদদের নাম, হত্যার তারিখ বা পরিস্থিতি সূত্রে উল্লেখ নেই।",
+      "summaryEn": "According to Muktijuddho Kosh, three martyrs are buried in two separate graves near the Tulsighat BSCIC industrial estate on the Gaibandha–Palashbari road. S. M. Abraham's district list places the Tulsighat mass grave in Gaibandha Sadar upazila. The sources do not give the victims' names or the date and circumstances of their deaths.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 3,
+        "max": 3,
+        "displayBn": "৩ জন",
+        "displayEn": "3",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "3",
+            "note": "Three martyrs in two graves (Mahbubur Rahman entry)."
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ড. মো. মাহবুবুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484313,
+          "archiveUrl": "https://songramernotebook.com/archives/484313",
+          "evidenceSnippetBn": "গাইবান্ধা-পলাশবাড়ী সড়কে তুলসীঘাট বিসিক শিল্প নগরীর সন্নিকটে দুটি ভিন্ন কবরে তিনজন শহীদকে সমাধিস্থ করা হয়েছে।"
+        },
+        {
+          "sourceId": "abraham-uttar-ranangane",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 488377,
+          "archiveUrl": "https://songramernotebook.com/archives/488377",
+          "evidenceSnippetBn": "তুলশীঘাট গণকবর\nগাইবান্ধা সদর"
+        }
+      ]
+    }
+  }
+}

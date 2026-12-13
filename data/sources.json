@@ -512,6 +512,65 @@
       "author": "Md. Solaiman Ali",
       "authorBn": "মো. সোলাইমান আলী",
       "type": "book"
+    },
+    "regional-history-bd-vol1": {
+      "title": "Regional History of Bangladesh Liberation War (Vol. 1)",
+      "titleBn": "মুক্তিযুদ্ধের আঞ্চলিক ইতিহাস (প্রথম খণ্ড)",
+      "editor": "Abu Mohammad Delwar Hossain",
+      "editorBn": "আবু মোহাম্মদ দেলোয়ার হোসেন",
+      "volume": "1",
+      "type": "book"
+    },
+    "daily-purbodesh-1972-02-06": {
+      "title": "Daily Purbodesh (6 February 1972)",
+      "titleBn": "দৈনিক পূর্বদেশ (৬ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-azad-1972-02-24": {
+      "title": "Daily Azad (24 February 1972)",
+      "titleBn": "দৈনিক আজাদ (২৪ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1993-10-08": {
+      "title": "Daily Sangbad (8 October 1993)",
+      "titleBn": "দৈনিক সংবাদ (৮ অক্টোবর ১৯৯৩)",
+      "year": 1993,
+      "type": "newspaper"
+    },
+    "gaibandha-foundation-itihas-o-oitijhya": {
+      "title": "Gaibandhar Itihas O Oitijhya",
+      "titleBn": "গাইবান্ধার ইতিহাস ও ঐতিহ্য",
+      "author": "Gaibandha Foundation",
+      "authorBn": "গাইবান্ধা ফাউন্ডেশন",
+      "type": "book"
+    },
+    "rahman-ekattore-gaibandha": {
+      "title": "Ekattore Gaibandha",
+      "titleBn": "একাত্তরে গাইবান্ধা",
+      "author": "Dr. Md. Mahbubar Rahman",
+      "authorBn": "ড. মো. মাহবুবর রহমান",
+      "type": "book"
+    },
+    "haq-amar-upolobdhite-muktijuddhe-gaibandha": {
+      "title": "Amar Upolobdhite Muktijuddhe Gaibandha",
+      "titleBn": "আমার উপলব্ধিতে মুক্তিযুদ্ধে গাইবান্ধা",
+      "author": "Muhammad Azizul Haq",
+      "authorBn": "মুহম্মদ আজিজুল হক",
+      "type": "book"
+    },
+    "daily-sangbad-1993-12-26": {
+      "title": "Daily Sangbad (26 December 1993)",
+      "titleBn": "দৈনিক সংবাদ (২৬ ডিসেম্বর ১৯৯৩)",
+      "year": 1993,
+      "type": "newspaper"
+    },
+    "daily-sangbad-1993-10-12": {
+      "title": "Daily Sangbad (12 October 1993)",
+      "titleBn": "দৈনিক সংবাদ (১২ অক্টোবর ১৯৯৩)",
+      "year": 1993,
+      "type": "newspaper"
     }
   }
 }

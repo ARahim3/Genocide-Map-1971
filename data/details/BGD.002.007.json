@@ -1,0 +1,840 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.002.007",
+    "district": "Feni",
+    "districtBn": "ফেনী",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "feni-feni-college-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় ফেনী কলেজ ছিল পাকিস্তানি সেনাবাহিনীর কুখ্যাত ক্যাম্প ও নির্যাতন কেন্দ্র; রাজাকার ও আলবদরদের সহায়তায় বিভিন্ন স্থান থেকে মুক্তিযুদ্ধের সমর্থকদের এখানে ধরে এনে নির্যাতনের পর হত্যা করে কলেজ মাঠে পুঁতে রাখা হতো। মাঠের গোলপোস্টকে ফাঁসির মঞ্চ হিসেবে ব্যবহার করা হতো বলে জ্ঞানকোষে উল্লেখ আছে। ৬ ডিসেম্বর ফেনী মুক্ত হওয়ার পর মাঠ খুঁড়ে শত শত কঙ্কাল ও খুলি উদ্ধার হয়, যার একটি গর্তেই ২০০টি কঙ্কাল পাওয়া যায়; একে ফেনী জেলার সর্ববৃহৎ গণকবর বলা হয়েছে। শহরের অন্যান্য নির্যাতন কেন্দ্রে নিহতদের লাশও কলেজ মাঠের দক্ষিণ পাশে মাটিচাপা দেওয়া হতো। শহীদদের স্মরণে মাঠে একটি স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "During the war Feni College served as a notorious Pakistan Army camp and torture centre; with help from Razakars and Al-Badr, suspected supporters of the liberation struggle were brought here, tortured, killed and buried in the college field, and the field's goalpost was reportedly used as a gallows. After Feni was freed on 6 December, hundreds of skeletons and skulls were exhumed from pits in the field — 200 skeletons from a single pit — and the encyclopedia describes it as the largest mass grave in Feni district. Bodies of people killed at other torture centres in town were also buried at the southern edge of the field. A memorial has since been built on the college field.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৬ ডিসেম্বর ফেনী মুক্ত হওয়ার পর গণকবর উন্মোচিত)",
+        "displayEn": "1971 (mass graves uncovered after Feni's liberation on 6 December)"
+      },
+      "casualties": {
+        "min": 200,
+        "max": null,
+        "displayBn": "শত শত (একটি গর্তেই ২০০টি কঙ্কাল পাওয়া যায়)",
+        "displayEn": "Hundreds (200 skeletons found in a single pit)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Many skeletons and skulls; 200 skeletons in a single pit",
+            "note": "Entry by Md. Fakhrul Islam"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds of skeletons exhumed; 20–25 bodies buried together at a time",
+            "note": "Entry by Riaz Ahmed"
+          },
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "Exact number unknown; locals claim hundreds were killed",
+            "note": "Liberation War Museum compilation citing Biswas p. 144, Hasan p. 390, Kosh Vol. 2 pp. 378–379, Regional History Vol. 1 p. 94, Daily Purbodesh 6 Feb 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial (smritisoudho) has been built on the Feni College field in memory of the martyrs.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500938,
+          "archiveUrl": "https://songramernotebook.com/archives/500938",
+          "evidenceSnippetBn": "ফেনী কলেজ মাঠ ছিল ফেনী জেলার সর্ববৃহৎ গণকবর। পাকবাহিনী কলেজের খেলার মাঠের গোল পোস্টকে ফাঁসিকাষ্ঠ বানিয়েছিল। এখানে অনেককে তারা ফাঁসি দিয়ে কলেজ মাঠে মাটিচাপা দেয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500938,
+          "archiveUrl": "https://songramernotebook.com/archives/500938",
+          "evidenceSnippetBn": "৬ই ডিসেম্বর ফেনী মুক্ত হওয়ার পর ১০ই ডিসেম্বর কলেজ মাঠে গিয়ে মাঠের বিভিন্ন স্থানে বহু গর্ত দেখা যায়। দেশ স্বাধীন হওয়ার এ সকল গর্ত খুঁড়ে বহু কংকাল ও মাথার খুলি উদ্ধার করা হয়। একটি গর্তেই ২০০টি কংকাল পাওয়া যায়। শহীদদের স্মরণে কলেজ মাঠে একটি স্মৃতিসৌধ নির্মিত হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485142,
+          "archiveUrl": "https://songramernotebook.com/archives/485142",
+          "evidenceSnippetBn": "ফেনী কলেজের অভ্যন্তরে কতকগুলো কবর খুঁড়ে শত শত নরকঙ্কাল উদ্ধার করা হয়েছে। স্থানীয় জনসাধারণ ও সরকারি কর্মচারীদের কাছ থেকে জানা যায় যে ঐ সমস্ত কঙ্কাল কলেজের ছাত্র, শিক্ষক এবং বিভিন্ন অফিসের হতভাগ্য অফিসারদের।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485142,
+          "archiveUrl": "https://songramernotebook.com/archives/485142",
+          "evidenceSnippetBn": "শহরের ট্রাংক রোডস্থ তৎকালীন জামায়াত অফিস (বর্তমানে মুক্তিযোদ্ধা সংসদ) শহরের দর্জিপট্টি ও ফেনী পাইলট হাইস্কুলের অ্যাসেম্বলি নির্যাতন কেন্দ্রে হত্যার পর ২০-২৫টি লাশ এক সঙ্গে ফেনী কলেজ মাঠের দক্ষিণ পাশে সামান্য মাটিচাপা দিয়ে রাখা হতো।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371632,
+          "archiveUrl": "https://songramernotebook.com/archives/371632",
+          "evidenceSnippetBn": "ফেনী কলেজের মাঠ ছিল পাকিস্তানিদের নির্যাতন কেন্দ্র। বিভিন্ন স্থান থেকে স্বাধীনতাকামী বাঙালিদের ফেনী কলেজে ধরে এনে চালানো হতো অমানুষিক নির্যাতন। এরপর হতভাগ্যদের হত্যা করে কলেজ মাঠে মাটিচাপা দেওয়া হতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371632,
+          "archiveUrl": "https://songramernotebook.com/archives/371632",
+          "evidenceSnippetBn": "৬ ডিসেম্বর ফেনী পাকিস্তানী হানাদার মুক্ত হলে হাজার হাজার মানুষ ছুটে আসে কলেজ মাঠে তাঁদের আত্মীয়-স্বজনের খোঁজে। ফেনী কলেজ মাঠ খুঁড়লে বেরিয়ে আসে অসংখ্য মানুষের হাড়গোড়, খুলি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৭৮-৩৭৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371632,
+          "archiveUrl": "https://songramernotebook.com/archives/371632",
+          "evidenceSnippetBn": "ফেনী কলেজের মাঠ ছিল পাকিস্তানিদের নির্যাতন কেন্দ্র। বিভিন্ন স্থান থেকে স্বাধীনতাকামী বাঙালিদের ফেনী কলেজে ধরে এনে চালানো হতো অমানুষিক নির্যাতন। এরপর হতভাগ্যদের হত্যা করে কলেজ মাঠে মাটিচাপা দেওয়া হতো।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol1",
+          "entryAuthorBn": null,
+          "page": "৯৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371632,
+          "archiveUrl": "https://songramernotebook.com/archives/371632",
+          "evidenceSnippetBn": "এই কলেজ মাঠে কতজন  বাঙালিকে হত্যা করে গণকবরে ঠাই দেওয়া হয়েছে তার সঠিক সংখ্যা জানা না থাকলেও এলাকাবাসীর দাবী শত শত মানুষকে এখানে হত্যা করা হয়েছে।"
+        },
+        {
+          "sourceId": "daily-purbodesh-1972-02-06",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371632,
+          "archiveUrl": "https://songramernotebook.com/archives/371632",
+          "evidenceSnippetBn": "৬ ডিসেম্বর ফেনী পাকিস্তানী হানাদার মুক্ত হলে হাজার হাজার মানুষ ছুটে আসে কলেজ মাঠে তাঁদের আত্মীয়-স্বজনের খোঁজে। ফেনী কলেজ মাঠ খুঁড়লে বেরিয়ে আসে অসংখ্য মানুষের হাড়গোড়, খুলি। এই গণকবরে সদ্য নিহত কিছু মানুষের লাশও পাওয়া যায়।"
+        }
+      ]
+    },
+    "feni-sultanpur-kalibari-mass-grave": {
+      "summaryBn": "ফেনী পৌরসভার উত্তরে সুলতানপুর কালীবাড়ি গ্রামের দক্ষিণে ফেনী সিও অফিসে ছিল পাকিস্তানি সেনাবাহিনীর একটি শক্ত ঘাঁটি। পাকিস্তানি সেনা এবং রাজাকার, আলবদর ও আলশামস সদস্যরা আশপাশের সাধারণ মানুষকে ধরে সিও অফিসে নির্যাতন করত এবং গভীর রাতে কালীবাড়ির একটি বড় বটগাছের নিচে তাদের পুঁতে ফেলত। ফেনী মুক্ত হওয়ার পরদিন, ৭ ডিসেম্বর, খাজা আহমেদ এমএনএ-র নির্দেশে মুক্তিযোদ্ধা ভিপি জয়নাল আবেদীন ও কিবরিয়া গণকবরটি খুঁজে পান এবং বহু কঙ্কাল ও খুলি উদ্ধার করেন।",
+      "summaryEn": "The Feni CO office, just south of Sultanpur Kalibari village north of Feni municipality, was a Pakistan Army stronghold. Soldiers together with Razakars, Al-Badr and Al-Shams seized civilians, tortured them at the CO office, and buried them late at night beneath a large banyan tree at Kalibari. On 7 December, a day after Feni's liberation, freedom fighters VP Joynal Abedin and Kibria, acting on the instructions of Khaja Ahmed MNA, located the mass grave and recovered many skeletons and skulls.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৭ ডিসেম্বর ১৯৭১ গণকবরের সন্ধান মেলে)",
+        "displayEn": "1971 (mass grave found on 7 December 1971)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু সাধারণ মানুষ (সংখ্যা অজ্ঞাত)",
+        "displayEn": "Many civilians (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr",
+        "Al-Shams"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504063,
+          "archiveUrl": "https://songramernotebook.com/archives/504063",
+          "evidenceSnippetBn": "পাকিস্তানি হানাদার বাহিনী ও তাদের এ দেশীয় দোসর রাজাকারআলবদর ও আলশামস বাহিনীর সদস্যরা বহু সাধারণ মানুষকে ধরে সিও অফিসে নিয়ে আসত। সেখানে তাদের ওপর অমানুষিক নির্যাতন শেষে গভীর রাতে সুলতানপুর কালীবাড়িতে নিয়ে বিশাল এক বটগাছের নিচে মাটিচাপা দিত।"
+        },
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504063,
+          "archiveUrl": "https://songramernotebook.com/archives/504063",
+          "evidenceSnippetBn": "৬ই ডিসেম্বর ফেনী হানাদারমুক্ত হলে ৭ই ডিসেম্বর এ অঞ্চলের মুক্তিযুদ্ধের অন্যতম সংগঠক ও আওয়ামী লীগ নেতা খাজা আহমেদ এমএনএ-র নির্দেশে মুক্তিযোদ্ধা ভিপি জয়নাল আবেদীন ও কিবরিয়া কালীবাড়ি গিয়ে গণকবরের সন্ধান পান এবং বহু কংকাল ও মাথার খুলি উদ্ধার করেন।"
+        }
+      ]
+    },
+    "feni-dhumghat-napit-bari-killing-field": {
+      "summaryBn": "ছাগলনাইয়ার ধুমঘাট রেলব্রিজ মুক্তিযোদ্ধারা বারবার ভেঙে দিলে পাকিস্তানি সেনারা গ্রামবাসীদের জোর করে ধরে এনে সেতু মেরামতের ভারী কাজে লাগাত, এবং কেউ অনাগ্রহ দেখালে গুলি করে হত্যা করত। যুদ্ধের নয় মাস ধরে রাতের অন্ধকারে বহু মানুষকে ধরে এনে সেতুর পূর্ব পাশে নাপিত বাড়ির পুকুরপাড়ে গুলি করে হত্যার পর লাশ পুকুরে ফেলা হতো। স্বাধীনতার পর পুকুর থেকে অসংখ্য খুলি ও হাড়গোড় উদ্ধার করা হয়।",
+      "summaryEn": "Freedom fighters repeatedly disabled the Dhumghat railway bridge in Chhagalnaiya, and the Pakistan Army forced villagers to do heavy repair work there, shooting those who were reluctant. Throughout the nine months of war, many people were brought at night to the pond of Napit Bari on the east side of the bridge, shot, and thrown into the pond. After independence, countless skulls and bones were recovered from the pond.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাস জুড়ে)",
+        "displayEn": "1971 (throughout the nine months of war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নিরীহ মানুষ; পুকুর থেকে অসংখ্য খুলি ও হাড়গোড় উদ্ধার",
+        "displayEn": "Many unarmed civilians; countless skulls and bones recovered from the pond",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500061,
+          "archiveUrl": "https://songramernotebook.com/archives/500061",
+          "evidenceSnippetBn": "ধুমঘাট নাপিত বাড়ি বধ্যভূমি (ছাগলনাইয়া, ফেনী) ফেনী জেলার ছাগলনাইয়া উপজেলাধীন ধুমঘাট রেলব্রিজের পূর্ব পাশে অবস্থিত। মুক্তিযুদ্ধের সময় এখানে বহু নিরীহ মানুষকে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "মো. ফখরুল ইসলাম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500061,
+          "archiveUrl": "https://songramernotebook.com/archives/500061",
+          "evidenceSnippetBn": "এভাবে মুক্তিযুদ্ধের ৯ মাসে পাকিস্তানি হানাদার বাহিনী রাতের অন্ধকারে বহু মানুষকে ধরে ধুমঘাট নাপিত বাড়ির পুকুরপাড়ে এনে গুলি করে হত্যা করে লাশ পুকুরে ফেলে দিত। দেশ স্বাধীন হওয়ার পর এ পুকুর থেকে অসংখ্য মানুষের মাথার খুলি ও হাড়গোড় উদ্ধার করা হয়।"
+        }
+      ]
+    },
+    "feni-kalidah-pahalia-bridge-killing-field": {
+      "summaryBn": "রেলওয়ের কালিদহ-পাহালিয়া সেতু ছিল একটি বধ্যভূমি। কালিদহ ইউনিয়নের এক রাজাকার কমান্ডার আশপাশের গ্রাম থেকে মুক্তিযোদ্ধা সন্দেহে বাঙালিদের ধরে আনত; প্রত্যক্ষদর্শী আবু আহমদের বর্ণনা অনুযায়ী বন্দিদের হাত-পা বেঁধে দুটি রেলবগিতে তুলে ইঞ্জিন দিয়ে ঠেলে সেতুর গোড়ায় নেওয়া হতো। সেখানে অপেক্ষমাণ পাকিস্তানি সেনা ও রাজাকারদের উপস্থিতিতে রাজাকার নূর ইসলাম তাদের সারিবদ্ধ করে গুলি করে হত্যার পর নদীতে ফেলে দিত।",
+      "summaryEn": "The Kalidah–Pahalia railway bridge was a killing site. A Razakar commander of Kalidah Union rounded up Bengalis from nearby villages on suspicion of being freedom fighters; according to eyewitness Abu Ahmed, captives were bound hand and foot, loaded into two rail wagons and pushed by an engine to the foot of the bridge. There, with Pakistani soldiers and Razakars waiting, Razakar Nur Islam lined them up, shot them one after another, and threw the bodies into the river.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা উল্লেখ নেই",
+        "displayEn": "Number not stated",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Razakar Nur Islam"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485542,
+          "archiveUrl": "https://songramernotebook.com/archives/485542",
+          "evidenceSnippetBn": "রেলওয়ের কালিদহ-পাহালিয়া ব্রিজ আর একটি বধ্যভূমি। কালিদহ ইউনিয়নের কুখ্যাত রাজাকার কমান্ডার আশপাশের গ্রাম থেকে মুক্তিযোদ্ধা সন্দেহে বাঙালিদের ধরে এনে গুলি করে হত্যা করত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "সুকুমার বিশ্বাস",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485542,
+          "archiveUrl": "https://songramernotebook.com/archives/485542",
+          "evidenceSnippetBn": "প্রত্যক্ষদর্শী আবু আহমদ ১৯৭১ সালে ফেনী ট্রাঙ্ক রোডে পারভীন স্টুডিও চালাতেন। তিনি জানিয়েছেন, বাঙালিদের ধরে এনে হাত-পা বেঁধে দুটি রেলবগিতে তোলা হতো। তারপর রেলবগির পেছন দিক থেকে রেলের ইঞ্জিন বগি দুটিকে ঠেলে পাহালিয়া ব্রিজের গোড়ায় নিয়ে যেত।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৪-১৪৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371637,
+          "archiveUrl": "https://songramernotebook.com/archives/371637",
+          "evidenceSnippetBn": "ফেনীর রেলওয়ে কালিদহ-পাহালিয়া সেতু ছিল একটি বধ্যভূমি। কালিদহ ইউনিয়নের কুখ্যাত রাজাকার কমান্ডার আশেপাশের গ্রাম থেকে মুক্তিযোদ্ধা সন্দেহে বাঙালিদের ধরে হাত –পা বেঁধে দুটি রেল বগিতে তোলা হতো। তারপর রেলবগির পেছন দিক থেকে রেলের ইঞ্জিন বগি দু’টিকে ঠেলে পাহালিয়া সেতুর গোড়ায় নিয়ে যেতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371637,
+          "archiveUrl": "https://songramernotebook.com/archives/371637",
+          "evidenceSnippetBn": "এখানে আগে থেকেই প্রস্তুত থাকতো ঘাতক পাকসেনা ও রাজাকার দল। এরপর কুখ্যাত রাজাকার নূর ইসলাম হতভাগ্য বন্দীদের বগি থেকে নামিয়ে লাইনে দাঁড় করিয়ে একের পর এক গুলি চালিয়ে হত্যা করে নদীতে ফেলে দিতো।"
+        }
+      ]
+    },
+    "feni-railway-station-killing-field": {
+      "summaryBn": "১৯৭১ সালের মে মাসে পাকিস্তানি সেনাবাহিনী ফেনী শহরের রেলস্টেশন সংলগ্ন একটি ডোবায় বহু মানুষকে ধরে এনে হত্যা করে। মুক্তিযুদ্ধ কোষের একই ভুক্তিতে জোয়ার কাছাড় গ্রামের ৪৯ জন নারী-পুরুষকে গুলি করে হত্যার কথাও বলা হয়েছে এবং তাঁদের কয়েকজনের নাম দেওয়া আছে; তবে তাঁরা ঠিক কোথায় নিহত হন তা স্পষ্ট নয়।",
+      "summaryEn": "In May 1971 the Pakistan Army brought many people to a pond beside the Feni railway station in town and killed them there. The same Muktijuddho Kosh entry also records the shooting of 49 men and women from Joar Kachhar village and names several of them, though it does not say exactly where they were killed.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "মে ১৯৭১",
+        "displayEn": "May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (একই ভুক্তিতে জোয়ার কাছাড় গ্রামের ৪৯ জনের উল্লেখ)",
+        "displayEn": "Many people (the same entry also records 49 villagers of Joar Kachhar)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many killed at the station pond; separately 49 men and women of Joar Kachhar village shot",
+            "note": "Entry by Dilruba Begum"
+          },
+          {
+            "sourceId": "dalilpatra-vol8",
+            "estimate": "Many killed (no figure)",
+            "note": "Liberation War Museum compilation citing Dalilpatra Vol. 8 p. 558, Regional History p. 94, Daily Azad 24 Feb 1972"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মমিনুল হক",
+        "তারিকুলনেসা",
+        "আমিনুল হক",
+        "আবুল খায়ের",
+        "হোসনে আরা বেগম",
+        "মোহসেনা বেগম",
+        "হাজেরা খাতুন",
+        "সুলতান আহমেদ সুজা মিয়া",
+        "মকবুল",
+        "অহিদুর রহমান",
+        "আবদুল গফুর",
+        "ওয়াহিদুল হক",
+        "আমিনুল হক",
+        "শামসুল হক",
+        "আবদুস সালাম"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485141,
+          "archiveUrl": "https://songramernotebook.com/archives/485141",
+          "evidenceSnippetBn": "‘৭১-এর মে মাসে ফেনী শহরের রেল স্টেশন এলাকার একটি ডোবায় বহু লোককে হত্যা করে পাকবাহিনী। এছাড়া জোয়ার কাছাড় গ্রামের ৪৯ জন নারী- পুরুষকে গুলি করে হত্যা করা।"
+        },
+        {
+          "sourceId": "dalilpatra-vol8",
+          "entryAuthorBn": null,
+          "page": "৫৫৮",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371634,
+          "archiveUrl": "https://songramernotebook.com/archives/371634",
+          "evidenceSnippetBn": "একাত্তরের মে মাসে পাক বাহিনী ফেনী রেলওয়ে স্টেশন সংলগ্ন ডোবায় বহু লোককে ধরে এনে হত্যা করে।"
+        },
+        {
+          "sourceId": "regional-history-bd",
+          "entryAuthorBn": null,
+          "page": "৯৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371634,
+          "archiveUrl": "https://songramernotebook.com/archives/371634",
+          "evidenceSnippetBn": "একাত্তরের মে মাসে পাক বাহিনী ফেনী রেলওয়ে স্টেশন সংলগ্ন ডোবায় বহু লোককে ধরে এনে হত্যা করে।"
+        },
+        {
+          "sourceId": "daily-azad-1972-02-24",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371634,
+          "archiveUrl": "https://songramernotebook.com/archives/371634",
+          "evidenceSnippetBn": "একাত্তরের মে মাসে পাক বাহিনী ফেনী রেলওয়ে স্টেশন সংলগ্ন ডোবায় বহু লোককে ধরে এনে হত্যা করে।"
+        }
+      ]
+    },
+    "feni-polytechnic-institute-killing-field": {
+      "summaryBn": "বর্তমান ফেনী উপজেলা অফিসের পাশে অবস্থিত ফেনী পলিটেকনিক্যাল ইনস্টিটিউটে একটি বধ্যভূমি রয়েছে। মুক্তিযুদ্ধের সমর্থক সন্দেহে বহু মানুষকে এখানে ধরে এনে নির্যাতনের পর হত্যা করা হয়। স্বাধীনতার পর এখান থেকে অসংখ্য কঙ্কাল, হাড়গোড় ও খুলি উদ্ধার করা হয়।",
+      "summaryEn": "Feni Polytechnic Institute, beside the present-day Feni upazila office, holds a killing site. Many people suspected of supporting the liberation struggle were brought here, tortured and killed. After independence, numerous skeletons, bones and skulls were recovered from the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (সংখ্যা অজ্ঞাত)",
+        "displayEn": "Countless people (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371633,
+          "archiveUrl": "https://songramernotebook.com/archives/371633",
+          "evidenceSnippetBn": "বর্তমান ফেনী উপজেলা অফিসের পার্শ্ববর্তী ফেনী পলিটেকনিক্যাল ইনস্টিটিউটে রয়েছে একটি বধ্যভূমি। এখানে মুক্তিযুদ্ধের সমর্থক সন্দেহে ধরে এনে নির্যাতন চালিয়ে হত্যা করা হয়েছে অসংখ্য মানুষকে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371633,
+          "archiveUrl": "https://songramernotebook.com/archives/371633",
+          "evidenceSnippetBn": "এখানে মুক্তিযুদ্ধের সমর্থক সন্দেহে ধরে এনে নির্যাতন চালিয়ে হত্যা করা হয়েছে অসংখ্য মানুষকে। স্বাধীনতার পর এখান থেকে উদ্ধার করা হয়েছে অসংখ্য মানুষের কঙ্কাল, হাড়গোড় ও খুলি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৭৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371633,
+          "archiveUrl": "https://songramernotebook.com/archives/371633",
+          "evidenceSnippetBn": "বর্তমান ফেনী উপজেলা অফিসের পার্শ্ববর্তী ফেনী পলিটেকনিক্যাল ইনস্টিটিউটে রয়েছে একটি বধ্যভূমি। এখানে মুক্তিযুদ্ধের সমর্থক সন্দেহে ধরে এনে নির্যাতন চালিয়ে হত্যা করা হয়েছে অসংখ্য মানুষকে। স্বাধীনতার পর এখান থেকে উদ্ধার করা হয়েছে অসংখ্য মানুষের কঙ্কাল, হাড়গোড় ও খুলি।"
+        }
+      ]
+    },
+    "feni-daudpur-bridge-killing-field": {
+      "summaryBn": "ফেনী শহরের দক্ষিণ পাশের দাউদপুর সেতু ও তার নিচের নদী ছিল একটি বধ্যভূমি। বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে সেতুর ওপর দাঁড় করিয়ে গুলি করে হত্যা করা হতো, আর অন্য জায়গায় হত্যা করা মানুষের লাশও এনে এই সেতুর নিচে নদীতে ফেলা হতো। ফেনী কলেজের জীববিজ্ঞানের অধ্যাপক ফজলুল হককে এখানে হত্যা করা হয়।",
+      "summaryEn": "The Daudpur bridge on the south side of Feni town, and the river beneath it, formed a killing site. Bengalis seized from various places were made to stand on the bridge and shot, and bodies of people killed elsewhere were also brought and dumped into the river below it. Fazlul Haque, a biology professor at Feni College, was killed here.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা উল্লেখ নেই",
+        "displayEn": "Number not stated",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ফজলুল হক (ফেনী কলেজের জীববিজ্ঞানের অধ্যাপক)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371635,
+          "archiveUrl": "https://songramernotebook.com/archives/371635",
+          "evidenceSnippetBn": "ফেনী নদীর ওপর নির্মিত দাউদপুর সেতু এবং তার তলদেশে রয়েছে একটি বধ্যভূমি। বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে ব্রিজের উপর দাঁড় করিয়ে গুলি করে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371635,
+          "archiveUrl": "https://songramernotebook.com/archives/371635",
+          "evidenceSnippetBn": "ফেনী নদীর ওপর নির্মিত দাউদপুর সেতু এবং তার তলদেশে রয়েছে একটি বধ্যভূমি। বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে ব্রিজের উপর দাঁড় করিয়ে গুলি করে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "২৬০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371635,
+          "archiveUrl": "https://songramernotebook.com/archives/371635",
+          "evidenceSnippetBn": "ফেনী কলেজের জীববিজ্ঞানের অধ্যাপক ফজলুল হককে এখানে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "daily-sangbad-1993-10-08",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371635,
+          "archiveUrl": "https://songramernotebook.com/archives/371635",
+          "evidenceSnippetBn": "ফেনী কলেজের জীববিজ্ঞানের অধ্যাপক ফজলুল হককে এখানে হত্যা করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485142,
+          "archiveUrl": "https://songramernotebook.com/archives/485142",
+          "evidenceSnippetBn": "আর অন্যান্য স্থানে হত্যা করে লাশ এনে শহরের দক্ষিণ পাশে দাউদপুর পুলের নিচে নদীতে ফেলে।"
+        }
+      ]
+    },
+    "feni-feni-river-rail-bridge-killing-field": {
+      "summaryBn": "কুমিল্লা সেনানিবাস থেকে অগ্রসরমান পাকিস্তানি সেনাদের ঠেকাতে বেঙ্গল রেজিমেন্ট, ইপিআর, আনসার, মুজাহিদ ও ছাত্রনেতারা ফেনী নদীর রেলসেতুর দক্ষিণাংশ ধ্বংস করে দেন। এতে ক্ষুব্ধ পাকিস্তানি সেনারা ছাগলনাইয়ার একটি গ্রাম থেকে ২৪০ জনকে ধরে এনে হত্যা করে। এরপর থেকে প্রায় প্রতিদিন আশপাশের গ্রাম থেকে বাঙালিদের ধরে এনে সেতুর ওপর দাঁড় করিয়ে হত্যা করা হতো এবং সেতুটি বধ্যভূমিতে পরিণত হয়।",
+      "summaryEn": "To halt the Pakistan Army advancing from Cumilla cantonment, Bengal Regiment, EPR, Ansar and Mujahid members together with student leaders destroyed the southern span of the Feni River railway bridge. In reprisal, Pakistani troops seized 240 people from a village in Chhagalnaiya and killed them. From then on, Bengalis from surrounding villages were brought to the bridge and shot almost daily, turning it into a killing field.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 240,
+        "max": null,
+        "displayBn": "অন্তত ২৪০ জন (ছাগলনাইয়ার একটি গ্রাম থেকে); পরে প্রায় প্রতিদিন হত্যা",
+        "displayEn": "At least 240 (from one Chhagalnaiya village), followed by near-daily killings",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "240 people from a Chhagalnaiya village, then daily killings",
+            "note": "Entry by Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485143,
+          "archiveUrl": "https://songramernotebook.com/archives/485143",
+          "evidenceSnippetBn": "বেঙ্গল রেজিমেন্ট, ইপিআর, আনসার, মুজাহিদ ও ছাত্রনেতারা সম্মিলিতভাবে কুমিল্লা সেনানিবাস থেকে অগ্রসরমান পাকসেনাদের গতিপথ রোধ করার জন্য ফেনী নদীর রেলসেতুর দক্ষিণাংশ ধ্বংস করে দেন। পাকিস্তানি সেনাবাহিনী এখানে এসে থমকে দাঁড়ায়। ক্ষুব্ধ পাক হানাদাররা এ সময় নোয়াখালী জেলার ছাগলনাইয়ার একটি গ্রামে ২৪০ জনকে ধরে এনে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485143,
+          "archiveUrl": "https://songramernotebook.com/archives/485143",
+          "evidenceSnippetBn": "এরপর থেকে পাকিস্তানিরা প্রতিদিন এই সেতুর আশেপাশের গ্রাম থেকে বাঙালিদের ধরে এনে সেতুর ওপর দাঁড় করিয়ে হত্যা করত। সেতুটি একটি বধ্যভূমিতে পরিণত হয়। সে সময় এমন একটি দিনও যায়নি যেদিন বাঙালিদের হত্যা করা হয়নি।"
+        }
+      ]
+    },
+    "feni-daganbhuiyan-killing-field": {
+      "summaryBn": "দাগনভূঞা সেতু এলাকা মুক্তিযুদ্ধের সময় পাকিস্তানি সেনাবাহিনী বধ্যভূমি হিসেবে ব্যবহার করে। মুক্তিযুদ্ধ কোষ অনুযায়ী ফেনীর বিভিন্ন অঞ্চল থেকে মানুষ ধরে এনে দাগনভূঞা, মাতুভূঞা, কুটিরহাট ও রেজুমিয়ার সেতু এলাকায় শত শত মানুষকে হত্যা করা হয়। স্বাধীনতার পর এখানে অসংখ্য কঙ্কাল ও খুলি পাওয়া যায়, তবে নিহতের সংখ্যা জানা যায়নি।",
+      "summaryEn": "The Daganbhuiyan bridge area was used by the Pakistan Army as a killing site. According to Muktijuddho Kosh, people seized across Feni were brought to the bridge areas of Daganbhuiyan, Matubhuiyan, Kutirhat and Rezumia, where hundreds were killed. Countless skeletons and skulls were found here after independence, but the number of victims is not known.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (সংখ্যা অজ্ঞাত)",
+        "displayEn": "Countless (number unknown)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds killed across the Daganbhuiyan, Matubhuiyan, Kutirhat and Rezumia bridge areas (combined); exact toll unknown",
+            "note": "Entries by Dilruba Begum and Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371636,
+          "archiveUrl": "https://songramernotebook.com/archives/371636",
+          "evidenceSnippetBn": "ফেনীর দাগনভূইয়া এলাকা ব্যবহার করা হয়েছে বধ্যভূমি হিসেবে। এখানে অসংখ্য মানুষের কঙ্কাল ও মাথার খুলি পাওয়া গেছে। এখানে কত মানুষকে হত্যা করা হয়েছে তার পরিসংখ্যান জানা যায়নি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371636,
+          "archiveUrl": "https://songramernotebook.com/archives/371636",
+          "evidenceSnippetBn": "ফেনীর দাগনভূইয়া এলাকা ব্যবহার করা হয়েছে বধ্যভূমি হিসেবে। এখানে অসংখ্য মানুষের কঙ্কাল ও মাথার খুলি পাওয়া গেছে। এখানে কত মানুষকে হত্যা করা হয়েছে তার পরিসংখ্যান জানা যায়নি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৭৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371636,
+          "archiveUrl": "https://songramernotebook.com/archives/371636",
+          "evidenceSnippetBn": "ফেনীর দাগনভূইয়া এলাকা ব্যবহার করা হয়েছে বধ্যভূমি হিসেবে। এখানে অসংখ্য মানুষের কঙ্কাল ও মাথার খুলি পাওয়া গেছে। এখানে কত মানুষকে হত্যা করা হয়েছে তার পরিসংখ্যান জানা যায়নি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485140,
+          "archiveUrl": "https://songramernotebook.com/archives/485140",
+          "evidenceSnippetBn": "দাগনভূঁইয়া, মাতুভূঁইয়া, কুটিরহাট, ছাগলনাইয়ার রেজুমিয়া এসব স্থানের সেতু এলাকায় শত শত মানুষকে হত্যা করে ফেলে রাখা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485143,
+          "archiveUrl": "https://songramernotebook.com/archives/485143",
+          "evidenceSnippetBn": "এছাড়া ফেনীর দাগনভূঁইয়া ও মাতুভূঁইয়া সেতু, কুটিরহাট সেতু এবং ছাগলনাইয়ার রেজুমিয়া সেতু এলাকা বধ্যভূমি হিসেবে ব্যবহার করা হয়েছে। এসব এলাকায় পাওয়া গেছে অসংখ্য কঙ্কাল ও মাথার খুলি।"
+        }
+      ]
+    },
+    "feni-matubhuiyan-bridge-killing-field": {
+      "summaryBn": "ফেনীর মাতুভূঞা সেতু এলাকায় একটি বধ্যভূমি রয়েছে। মুক্তিযুদ্ধ কোষ অনুযায়ী দাগনভূঞা, মাতুভূঞা, কুটিরহাট ও রেজুমিয়ার সেতু এলাকায় পাকিস্তানি সেনারা ফেনীর বিভিন্ন অঞ্চল থেকে ধরে আনা শত শত মানুষকে হত্যা করে, এবং স্বাধীনতার পর এসব এলাকায় অসংখ্য কঙ্কাল ও খুলি পাওয়া যায়। উৎসে সেতুটির উপজেলা উল্লেখ নেই।",
+      "summaryEn": "A killing site lies in the Matubhuiyan bridge area of Feni. According to Muktijuddho Kosh, the Pakistan Army killed hundreds of people seized across Feni at the bridge areas of Daganbhuiyan, Matubhuiyan, Kutirhat and Rezumia, and countless skeletons and skulls were found there after independence. The sources do not name the upazila of the bridge.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত (চারটি সেতু এলাকা মিলিয়ে; সঠিক সংখ্যা অজ্ঞাত)",
+        "displayEn": "Hundreds (combined across four bridge areas; exact number unknown)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds killed across the Daganbhuiyan, Matubhuiyan, Kutirhat and Rezumia bridge areas (combined); exact toll unknown",
+            "note": "Entries by Dilruba Begum and Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371647,
+          "archiveUrl": "https://songramernotebook.com/archives/371647",
+          "evidenceSnippetBn": "ফেনীর মাতুভূইয়া সেতু এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371647,
+          "archiveUrl": "https://songramernotebook.com/archives/371647",
+          "evidenceSnippetBn": "ফেনীর মাতুভূইয়া সেতু এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৭৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371647,
+          "archiveUrl": "https://songramernotebook.com/archives/371647",
+          "evidenceSnippetBn": "ফেনীর মাতুভূইয়া সেতু এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485140,
+          "archiveUrl": "https://songramernotebook.com/archives/485140",
+          "evidenceSnippetBn": "দাগনভূঁইয়া, মাতুভূঁইয়া, কুটিরহাট, ছাগলনাইয়ার রেজুমিয়া এসব স্থানের সেতু এলাকায় শত শত মানুষকে হত্যা করে ফেলে রাখা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485143,
+          "archiveUrl": "https://songramernotebook.com/archives/485143",
+          "evidenceSnippetBn": "এছাড়া ফেনীর দাগনভূঁইয়া ও মাতুভূঁইয়া সেতু, কুটিরহাট সেতু এবং ছাগলনাইয়ার রেজুমিয়া সেতু এলাকা বধ্যভূমি হিসেবে ব্যবহার করা হয়েছে। এসব এলাকায় পাওয়া গেছে অসংখ্য কঙ্কাল ও মাথার খুলি।"
+        }
+      ]
+    },
+    "feni-kutirhat-bridge-killing-field": {
+      "summaryBn": "ফেনীর কুটিরহাট সেতু এলাকায় একটি বধ্যভূমি রয়েছে। মুক্তিযুদ্ধ জাদুঘরের সংকলিত তথ্য অনুযায়ী এখানে প্রায় ১১৩৪ জন নিরীহ গ্রামবাসীকে হত্যা করা হয় এবং সেতুর নিচে অসংখ্য কঙ্কাল পাওয়া যায়। মুক্তিযুদ্ধ কোষেও দাগনভূঞা, মাতুভূঞা ও রেজুমিয়ার সঙ্গে কুটিরহাট সেতু এলাকাকে বধ্যভূমি হিসেবে উল্লেখ করা হয়েছে। উৎসে সেতুটির উপজেলা উল্লেখ নেই।",
+      "summaryEn": "A killing site lies in the Kutirhat bridge area of Feni. The Liberation War Museum compilation states that about 1,134 unarmed villagers were killed here and that countless skeletons were found beneath the bridge. Muktijuddho Kosh likewise lists the Kutirhat bridge area alongside Daganbhuiyan, Matubhuiyan and Rezumia as killing sites. The sources do not name the upazila of the bridge.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": 1134,
+        "max": null,
+        "displayBn": "প্রায় ১,১৩৪ জন নিরীহ গ্রামবাসী",
+        "displayEn": "About 1,134 unarmed villagers",
+        "perSource": [
+          {
+            "sourceId": "biswas-2000",
+            "estimate": "About 1,134 villagers",
+            "note": "Liberation War Museum compilation citing Biswas p. 145, Hasan p. 391, Kosh Vol. 2 p. 379, Regional History Vol. 1 p. 94"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds killed across the Daganbhuiyan, Matubhuiyan, Kutirhat and Rezumia bridge areas (combined); exact toll unknown",
+            "note": "Entries by Dilruba Begum and Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371658,
+          "archiveUrl": "https://songramernotebook.com/archives/371658",
+          "evidenceSnippetBn": "ফেনীর কুটিরহাট সেতু এলাকায় রয়েছে বধ্যভূমি। এখানে প্রায় ১১৩৪ জন নিরীহ গ্রামবাসীকে হত্যা করা হয়। এখানে পুলের নিচে অসংখ্য কঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371658,
+          "archiveUrl": "https://songramernotebook.com/archives/371658",
+          "evidenceSnippetBn": "ফেনীর কুটিরহাট সেতু এলাকায় রয়েছে বধ্যভূমি। এখানে প্রায় ১১৩৪ জন নিরীহ গ্রামবাসীকে হত্যা করা হয়। এখানে পুলের নিচে অসংখ্য কঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৭৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371658,
+          "archiveUrl": "https://songramernotebook.com/archives/371658",
+          "evidenceSnippetBn": "ফেনীর কুটিরহাট সেতু এলাকায় রয়েছে বধ্যভূমি। এখানে প্রায় ১১৩৪ জন নিরীহ গ্রামবাসীকে হত্যা করা হয়। এখানে পুলের নিচে অসংখ্য কঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "regional-history-bd-vol1",
+          "entryAuthorBn": null,
+          "page": "৯৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371658,
+          "archiveUrl": "https://songramernotebook.com/archives/371658",
+          "evidenceSnippetBn": "ফেনীর কুটিরহাট সেতু এলাকায় রয়েছে বধ্যভূমি। এখানে প্রায় ১১৩৪ জন নিরীহ গ্রামবাসীকে হত্যা করা হয়। এখানে পুলের নিচে অসংখ্য কঙ্কাল পাওয়া যায়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485140,
+          "archiveUrl": "https://songramernotebook.com/archives/485140",
+          "evidenceSnippetBn": "দাগনভূঁইয়া, মাতুভূঁইয়া, কুটিরহাট, ছাগলনাইয়ার রেজুমিয়া এসব স্থানের সেতু এলাকায় শত শত মানুষকে হত্যা করে ফেলে রাখা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485143,
+          "archiveUrl": "https://songramernotebook.com/archives/485143",
+          "evidenceSnippetBn": "এছাড়া ফেনীর দাগনভূঁইয়া ও মাতুভূঁইয়া সেতু, কুটিরহাট সেতু এবং ছাগলনাইয়ার রেজুমিয়া সেতু এলাকা বধ্যভূমি হিসেবে ব্যবহার করা হয়েছে। এসব এলাকায় পাওয়া গেছে অসংখ্য কঙ্কাল ও মাথার খুলি।"
+        }
+      ]
+    },
+    "feni-rezumia-bridge-killing-field": {
+      "summaryBn": "ছাগলনাইয়ার রেজুমিয়া সেতু এলাকায় একটি বধ্যভূমি রয়েছে। মুক্তিযুদ্ধ কোষ অনুযায়ী পাকিস্তানি সেনারা ফেনীর বিভিন্ন অঞ্চল থেকে মানুষ ধরে এনে দাগনভূঞা, মাতুভূঞা, কুটিরহাট ও রেজুমিয়ার সেতু এলাকায় শত শত মানুষকে হত্যা করে। স্বাধীনতার পর এসব এলাকায় অসংখ্য কঙ্কাল ও খুলি পাওয়া যায়; নিহতের সঠিক সংখ্যা জানা যায়নি।",
+      "summaryEn": "A killing site lies in the Rezumia bridge area of Chhagalnaiya. According to Muktijuddho Kosh, the Pakistan Army brought people seized across Feni to the bridge areas of Daganbhuiyan, Matubhuiyan, Kutirhat and Rezumia and killed hundreds there. Countless skeletons and skulls were found in these areas after independence; the exact toll is unknown.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত (চারটি সেতু এলাকা মিলিয়ে; সঠিক সংখ্যা অজ্ঞাত)",
+        "displayEn": "Hundreds (combined across four bridge areas; exact number unknown)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds killed across the Daganbhuiyan, Matubhuiyan, Kutirhat and Rezumia bridge areas (combined); exact toll unknown",
+            "note": "Entries by Dilruba Begum and Dr. M. A. Hasan"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১৪৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371659,
+          "archiveUrl": "https://songramernotebook.com/archives/371659",
+          "evidenceSnippetBn": "ফেনীর ছাগলনাইয়ার রেজুমিয়ার সেতু এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৯১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371659,
+          "archiveUrl": "https://songramernotebook.com/archives/371659",
+          "evidenceSnippetBn": "ফেনীর ছাগলনাইয়ার রেজুমিয়ার সেতু এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": "৩৭৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371659,
+          "archiveUrl": "https://songramernotebook.com/archives/371659",
+          "evidenceSnippetBn": "ফেনীর ছাগলনাইয়ার রেজুমিয়ার সেতু এলাকায় রয়েছে বধ্যভূমি।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485140,
+          "archiveUrl": "https://songramernotebook.com/archives/485140",
+          "evidenceSnippetBn": "দাগনভূঁইয়া, মাতুভূঁইয়া, কুটিরহাট, ছাগলনাইয়ার রেজুমিয়া এসব স্থানের সেতু এলাকায় শত শত মানুষকে হত্যা করে ফেলে রাখা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485143,
+          "archiveUrl": "https://songramernotebook.com/archives/485143",
+          "evidenceSnippetBn": "এছাড়া ফেনীর দাগনভূঁইয়া ও মাতুভূঁইয়া সেতু, কুটিরহাট সেতু এবং ছাগলনাইয়ার রেজুমিয়া সেতু এলাকা বধ্যভূমি হিসেবে ব্যবহার করা হয়েছে। এসব এলাকায় পাওয়া গেছে অসংখ্য কঙ্কাল ও মাথার খুলি।"
+        }
+      ]
+    }
+  }
+}

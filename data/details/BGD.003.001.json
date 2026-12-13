@@ -3328,6 +3328,49 @@
           "evidenceSnippetBn": "ঢাকার মিরপুরের বসিলার ইটখোলা বধ্যভূমিতে পাক বাহিনী বিভিন্ন জায়গা থেকে লোকদের ধরে এনে হত্যা করত।"
         }
       ]
+    },
+    "dhaka-mandail-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ কোষের বিবরণ অনুযায়ী এক ভোরে পাকিস্তানি বাহিনী মান্দাইল গ্রামে আক্রমণ চালিয়ে যাকে যেখানে পেয়েছে গুলি করে। মান্দাইলের নবম শ্রেণির ছাত্র মুক্তিযোদ্ধা বেঞ্জু কালিন্দীতে খালার বাড়িতে আশ্রয় নিলেও পাকসেনারা দরজা ভেঙে ঢুকে তাঁকে ও অন্যদের হত্যা করে। কালিন্দী, মান্দাইল ও আশপাশের গ্রামের অসংখ্য মানুষকে গুলি করে খালের পাশে ক্ষেতে ফেলে রাখা হয়েছিল বলে তাঁর ভাই কামরুল হাসান আন্টু জানান।",
+      "summaryEn": "According to the Muktijuddho Kosh entry, Pakistani troops attacked Mandail village one dawn, shooting people wherever they found them. Benju, a ninth-grade student and freedom fighter from Mandail, sheltered at his aunt's house in Kalindi, but soldiers broke in and shot him and others hiding there. His brother Kamrul Hasan Antu recalled seeing countless dead and wounded people from Kalindi, Mandail and nearby villages left in a field beside a canal.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ অনুল্লেখিত)",
+        "displayEn": "1971 (date not stated)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (প্রত্যক্ষদর্শীর বিবরণ)",
+        "displayEn": "Countless people (eyewitness account)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "বেঞ্জু"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485379,
+          "archiveUrl": "https://songramernotebook.com/archives/485379",
+          "evidenceSnippetBn": "পাকবাহিনী গ্রামের যাকে যেখানে যে অবস্থায় পেয়েছে সেভাবেই গুলি করেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "দিলরুবা বেগম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485379,
+          "archiveUrl": "https://songramernotebook.com/archives/485379",
+          "evidenceSnippetBn": "আন্টু জানান, ক্ষেতের মধ্যে খালের পাশে অসংখ্য মানুষকে আহত ও মৃত অবস্থায় পড়ে থাকতে দেখেন। পাকসেনারা কালিন্দী, মান্দাইল ও তাঁর আশপাশের গ্রামের মানুষকে গুলি করে এখানে ফেলে রেখেছিল।"
+        }
+      ]
     }
   }
 }

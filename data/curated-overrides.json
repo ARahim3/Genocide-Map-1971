@@ -332,6 +332,48 @@
       "precision": "upazila",
       "source": "hdx-adm3-hq",
       "label": "Tejgaon Orphanage: not found in OSM, kept at the city corporation HQ (automated match was Tejgaon Airport)"
+    },
+    "gaibandha-stadium-killing-field": {
+      "lat": 25.324551,
+      "lng": 89.544166,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "Gaibandha Stadium (Shah Abdul Hamid Stadium), Gaibandha town"
+    },
+    "feni-polytechnic-institute-killing-field": {
+      "lat": 23.006816,
+      "lng": 91.396528,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Feni town (the government polytechnic is not in OSM; the post places it beside the Feni upazila office; automated match was a private institute)"
+    },
+    "gazipur-satkhamair-mass-grave": {
+      "lat": 24.19888,
+      "lng": 90.4782,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Satkhamair village, Sreepur: not in OSM, kept at the upazila HQ (automated match was a Mawna land office)"
+    },
+    "gazipur-tongi-killing-field": {
+      "lat": 23.894209,
+      "lng": 90.412484,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Tongi BSCIC industrial area (an area, not a single facility)"
+    },
+    "gazipur-tongi-teshis-torture-camp": {
+      "lat": 23.891184,
+      "lng": 90.4007,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "Telephone Shilpa Sangstha (TESIS, then TIC) compound, Tongi"
+    },
+    "dhaka-mandail-killing-field": {
+      "lat": 23.7051679,
+      "lng": 90.3830709,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Mandail village, Keraniganj (OSM: Mandail Primary School); bodies were left in fields by a canal near Mandail and Kalindi"
     }
   }
 }
