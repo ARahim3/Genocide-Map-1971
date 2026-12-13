@@ -51,6 +51,9 @@ python3 scripts/geocode_sites.py
 
 # 2. Validate P-codes, Unicode, and point-in-polygon integrity, then rebuild data/sites.geojson & js/data.js
 python3 scripts/validate_and_build.py
+
+# 3. Regenerate the 1200x630 social preview (assets/social-preview.png) from the current data (uses headless Chrome)
+python3 scripts/build_og_image.py
 ```
 
 To add human-verified GPS coordinates that automated geocoding should never overwrite, add an entry by site `id` in `data/curated-overrides.json` and re-run both commands.
