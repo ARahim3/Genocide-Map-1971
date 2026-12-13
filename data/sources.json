@@ -571,6 +571,25 @@
       "titleBn": "দৈনিক সংবাদ (১২ অক্টোবর ১৯৯৩)",
       "year": 1993,
       "type": "newspaper"
+    },
+    "tajul-sylhete-gonohotya": {
+      "title": "Sylhete Gonohotya",
+      "titleBn": "সিলেটে গণহত্যা",
+      "author": "Tajul Mohammad",
+      "authorBn": "তাজুল মোহাম্মদ",
+      "type": "book"
+    },
+    "daily-bangla-1972-02-12": {
+      "title": "Dainik Bangla (12 February 1972)",
+      "titleBn": "দৈনিক বাংলা (১২ ফেব্রুয়ারি ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
+    },
+    "daily-bangla-1972-05-10": {
+      "title": "Dainik Bangla (10 May 1972)",
+      "titleBn": "দৈনিক বাংলা (১০ মে ১৯৭২)",
+      "year": 1972,
+      "type": "newspaper"
     }
   }
 }

@@ -1,0 +1,576 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.008.001",
+    "district": "Habiganj",
+    "districtBn": "হবিগঞ্জ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "habiganj-laskarpur-railway-bridge-killing-field": {
+      "summaryBn": "৩০ এপ্রিল ১৯৭১ পাকিস্তানি সেনাবাহিনী শায়েস্তাগঞ্জে সড়ক বিভাগের বাংলোয় শক্তিশালী ক্যাম্প স্থাপন করে এবং প্রায় সাত মাস ধরে বিভিন্ন এলাকা থেকে ধরে আনা মানুষকে সেখানে নির্যাতন চালায়। নির্যাতনের পর বন্দিদের খোয়াই নদীর ওপর লস্করপুর রেল সেতুর নিচে এনে হত্যা করে লাশ নদীতে ভাসিয়ে দেওয়া হতো, ফলে অধিকাংশ নিহতের পরিচয় অজানা রয়ে গেছে। শনাক্ত শহীদদের মধ্যে রয়েছেন শায়েস্তাগঞ্জ খাদ্য গুদামের সাত কর্মকর্তা-কর্মচারী, আওয়ামী লীগ নেতা ডা. সালেহ আহমদ, বাহুবলের রূপ শংকর গ্রামের জেলে সম্প্রদায়ের সাতজন এবং শায়েস্তাগঞ্জ স্টেশন এলাকার দর্জি আফাজ উদ্দিন ও তাঁর দুই ছেলে।",
+      "summaryEn": "On 30 April 1971 the Pakistan Army set up a strong camp at the Roads Department bungalow in Shayestaganj and for about seven months tortured people seized from across the area there. Detainees were then taken beneath the Laskarpur railway bridge over the Khowai River, shot, and their bodies thrown into the river, so most victims were never identified. Those identified include seven staff of the Shayestaganj food depot, Awami League leader Dr. Saleh Ahmed, seven fishermen from Rup Shankar village in Bahubal, and tailor Afaz Uddin of the Shayestaganj station area with his two sons.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "৩০ এপ্রিল ১৯৭১ থেকে প্রায় সাত মাস",
+        "displayEn": "From 30 April 1971, for about seven months"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (অধিকাংশের পরিচয় অজানা; ২৬ জনের নাম উল্লিখিত)",
+        "displayEn": "Countless people (most unidentified; 26 victims named)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Countless; named victims include 7 food-depot staff, 7 fishermen of Rup Shankar and others",
+            "note": "Entry by Muhammad Sayedur Rahman Talukdar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Fazar Ali (Razakar)"
+      ],
+      "namedMartyrs": [
+        "আবদুল আজিজ",
+        "রেজাউল করিম",
+        "আবদুস খালিদ",
+        "মাজত আলী",
+        "গেদা উল্লা",
+        "আব্দুর রহমান",
+        "মো. তারা মিয়া",
+        "ডা. সালেহ আহমদ",
+        "হীরেন্দ্র কুমার রায়",
+        "আফাজ উদ্দিন",
+        "বেণু রায়",
+        "নন্দলাল পাল চৌধুরী",
+        "কৃষ্ণকুমার রায়",
+        "মোক্তার মিয়া",
+        "গজেন্দ্র কুমার পাল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "মুহম্মদ সায়েদুর রহমান তালুকদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503258,
+          "archiveUrl": "https://songramernotebook.com/archives/503258",
+          "evidenceSnippetBn": "এ ক্যাম্পে মুক্তিযুদ্ধের সময় প্রায় ৭ মাস ধরে বিভিন্ন স্থান থেকে নিরীহ মানুষকে ধরে এনে পাকিস্তানি হানাদার বাহিনী নির্যাতন করে। অসংখ্য মানুষকে নির্যাতন শেষে এই সেতুর নিচে এনে হত্যার পর লাশ খোয়াই নদীতে ভাসিয়ে দেয়।"
+        }
+      ]
+    },
+    "habiganj-foyzabad-hill": {
+      "summaryBn": "২০ এপ্রিল ১৯৭১ পাকিস্তানি সেনাবাহিনী বাহুবলে প্রবেশ করে মিরপুরের দক্ষিণে হাফিজপুর গ্রামের দিঘির পাড়ে ক্যাম্প স্থাপন করে। মুক্তিযুদ্ধের পক্ষের লোকদের এই ক্যাম্পে নির্যাতনের পর হত্যা করে রশিদপুর গ্যাসফিল্ড সংলগ্ন ফয়েজাবাদ হিলের জঙ্গলঘেরা লেকে ফেলে দেওয়া হতো; সিলেট, মৌলভীবাজার, শ্রীমঙ্গল, চুনারুঘাট ও মাধবপুর থেকেও মুক্তিযোদ্ধা ও সাধারণ মানুষকে এখানে এনে হত্যা করা হয়। স্বাধীনতার পর এখানে শত শত কঙ্কাল পাওয়া যায়, যাদের মধ্যে মাত্র ১৬ জনের পরিচয় শনাক্ত হয়েছে। মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয় এখানে একটি স্মৃতিস্তম্ভ নির্মাণ করেছে।",
+      "summaryEn": "After entering Bahubal on 20 April 1971, the Pakistan Army set up a camp beside a pond in Hafizpur village south of Mirpur. Pro-liberation people were tortured there, killed, and dumped into a lake in the dense forest of Foyzabad Hill near the Rashidpur gas field; freedom fighters and civilians seized in Sylhet, Moulvibazar, Sreemangal, Chunarughat and Madhabpur were also brought here to be killed. Hundreds of skeletons were found after liberation, of which only 16 were identified. The Ministry of Liberation War Affairs has built a memorial at the site.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২০ এপ্রিল ১৯৭১-এর পর থেকে মুক্তিযুদ্ধকাল জুড়ে",
+        "displayEn": "From 20 April 1971 through the war"
+      },
+      "casualties": {
+        "min": 150,
+        "max": null,
+        "displayBn": "১৫০-এরও বেশি মুক্তিযোদ্ধা ও অসংখ্য সাধারণ মানুষ (স্বাধীনতার পর শত শত কঙ্কাল উদ্ধার; ১৬ জন শনাক্ত)",
+        "displayEn": "150+ freedom fighters and countless civilians (hundreds of skeletons found after liberation; 16 identified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Hundreds of skeletons found after 16 December; 16 identified",
+            "note": "Entry by Milon Rashid"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "150+ freedom fighters and countless civilians",
+            "note": "Entry by Manjuma Selim"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "About 150 freedom fighters",
+            "note": "Unattributed archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "আছলম খান",
+        "আব্দুল হামিদ",
+        "নিতাই বনিক ওরফে নিত্যানন্দ কর",
+        "কৃপেশ ভট্টাচার্য",
+        "মনছব উল্লা",
+        "আনছব উল্লা",
+        "আব্দুর রহিম ওরফে রহিম উল্লা",
+        "ইদ্রিছ আলী",
+        "নায়েক ছুরত আলী",
+        "হিরন মিয়া",
+        "সফিক মিয়া",
+        "গোপাল চন্দ্র দেব",
+        "আমির হোসেন",
+        "আবুল হোসেন",
+        "আজিজুর রহমান"
+      ],
+      "memorialStatus": "Memorial built by the Ministry of Liberation War Affairs; plaque visible on the Habiganj–Moulvibazar road.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "মিলন রশীদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500864,
+          "archiveUrl": "https://songramernotebook.com/archives/500864",
+          "evidenceSnippetBn": "১৬ই ডিসেম্বরের পর এ বধ্যভূমিতে শতশত মানুষের কঙ্কাল পাওয়া যায়। কিন্তু পরিচয় পাওয়া গেছে মাত্র ১৬ জনের।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মঞ্জুমা সেলিম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485862,
+          "archiveUrl": "https://songramernotebook.com/archives/485862",
+          "evidenceSnippetBn": "হবিগঞ্জ জেলার ঢাকা-সিলেট মহাসড়কের বাহুবল উপজেলার রশিদপুর গ্যাসফিল্ড সংলগ্ন ফয়েজবাদ হিলে একটি বধ্যভূমি রয়েছে। এখানে মুক্তিযুদ্ধ চলাকালীন পাকিস্তানি সময় সেনাবাহিনী ১৫০ জনেরও বেশি মুক্তিযোদ্ধাকে ও অসংখ্য নিরীহ সাধারণ মানুষকে নৃশংসভাবে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372473,
+          "archiveUrl": "https://songramernotebook.com/archives/372473",
+          "evidenceSnippetBn": "১৯৭১ সালে পাক হানাদার প্রায় দেড়শ’ মুক্তিযোদ্ধাকে এখানে নির্মমভাবে হত্যা করে। পাক হানাদার ও তার দোসররা সিলেট, মৌলভীবাজার, শ্রীমঙ্গল, চুনারুঘাট, মাধবপুর থেকে মুক্তিবাহিনী ও নিরীহ লোকদের ধরে এনে হত্যা করতো এ বধ্যভূমিতে।"
+        }
+      ]
+    },
+    "habiganj-lamatashi-massacre": {
+      "summaryBn": "১৯৭১ সালের নভেম্বরে পাকিস্তানি সেনাবাহিনী স্থানীয় দালাল বাসুক চৌধুরীর নেতৃত্বে বাহুবলের লামাতাশী ইউনিয়নের বাইশটি গ্রামে হামলা চালায়। গোলাগুলি ও অগ্নিসংযোগে গ্রামগুলোর বাড়িঘর পুড়িয়ে দেওয়া হয়। সুখময় ধর, অনিল দেব ও বিনয় দেবকে আগুনে ফেলে হত্যা করা হয়; ৯০ বছরের বৃদ্ধ মর্দন সেনসহ আরও কয়েকজন গ্রামবাসী নিহত হন।",
+      "summaryEn": "In November 1971 the Pakistan Army, led by local collaborator Basuk Chowdhury, attacked twenty-two villages of Lamatashi Union in Bahubal. Homes across the villages were burned amid gunfire and arson. Sukhomoy Dhar, Anil Deb and Binoy Deb were thrown into the fire and killed, and several other villagers, including 90-year-old Mardan Sen, were also killed.",
+      "date": {
+        "iso": "1971-11",
+        "displayBn": "নভেম্বর ১৯৭১",
+        "displayEn": "November 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১১ জন নিহতের নাম উল্লিখিত; ২২টি গ্রামে বাড়িঘর ভস্মীভূত",
+        "displayEn": "11 victims named; homes burned in 22 villages",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "11 victims named",
+            "note": "Entry by Mahfuzur Rahman"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Basuk Chowdhury (collaborator)"
+      ],
+      "namedMartyrs": [
+        "সুখময় ধর",
+        "অনিলদেব",
+        "বিনয় দেব",
+        "মর্দন সেন",
+        "বসন্ত ঘোষ",
+        "শৈলেন্দ্র সেন",
+        "ইন্দ্র মোহন দেব",
+        "প্রভা দেব",
+        "প্রমীলা লাল",
+        "গোপাল চন্দ্র দেব",
+        "মুদাহর বাজ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মাহফুজুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485561,
+          "archiveUrl": "https://songramernotebook.com/archives/485561",
+          "evidenceSnippetBn": "বাহুবলের লামাতাশী ইউনিয়নের বাইশটি গ্রামে নভেম্বর মাসে পাকিস্তানি বাহিনী ও তাদের এদেশীয় দালাল বাসুক চৌধুরীর নেতৃত্বে হানাদার বাহিনী নিষ্ঠুর তাণ্ডবলীলা চালায়।"
+        }
+      ]
+    },
+    "habiganj-krishnapur-massacre": {
+      "summaryBn": "২১ সেপ্টেম্বর ১৯৭১ পাকিস্তানি সেনাবাহিনী স্পিডবোট ও নৌকায় এসে লাখাই উপজেলার কৃষ্ণপুর গ্রাম ঘিরে ফেলে নির্বিচারে গুলি চালায়। গ্রামের ৩২ জন সক্ষম পুরুষকে ননী গোপাল রায়ের বাড়িতে জড়ো করে নির্যাতনের পর গুলি করা হয়; এতে প্রায় ২৮ জন শহীদ হন। মুক্তিযুদ্ধ কোষে লাখাইয়ের 'কৃষ্ণনগর' বধ্যভূমি নামে প্রায় ৪০ জন নিহতের তালিকা রয়েছে, যার কয়েকটি নাম (জয়কুমার রায়, ক্ষিতীশ গোপ, রেবতী রায়) কৃষ্ণপুরের শহীদ তালিকার সঙ্গে মিলে যায়।",
+      "summaryEn": "On 21 September 1971 the Pakistan Army arrived by speedboat and country boat, surrounded Krishnapur village in Lakhai and opened indiscriminate fire. Thirty-two able-bodied men of the village were gathered at Nani Gopal Roy's house, tortured and shot; about 28 were killed. The Muktijuddho Kosh lists some 40 victims under a 'Krishnanagar' killing field in Lakhai, several of whose names (Joykumar Roy, Kshitish Gope, Rebati Roy) match the Krishnapur victims.",
+      "date": {
+        "iso": "1971-09-21",
+        "displayBn": "২১ সেপ্টেম্বর ১৯৭১",
+        "displayEn": "21 September 1971"
+      },
+      "casualties": {
+        "min": 28,
+        "max": null,
+        "displayBn": "প্রায় ২৮ জন (৩২ জনকে জড়ো করা হয়); অন্য সূত্রে প্রায় ৪০ জনের নাম",
+        "displayEn": "About 28 killed (32 rounded up); another source names about 40",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "~28 killed of 32 men gathered",
+            "note": "Liberation War Museum compilation citing Tajul Mohammad, Sylhete Gonohotya pp. 199–200"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "40 names listed (one repeated) under 'Krishnanagar', Lakhai",
+            "note": "Entry by Mahfuzur Rahman; place spelled কৃষননগর/কৃষ্ণনগর"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ননী গোপাল চক্রবর্তী",
+        "সুকুমার সুত্রধর",
+        "রামা চরণ রায়",
+        "মহেন্দ্র রায়",
+        "জয়কুমার রায়",
+        "ক্ষিতীশ গোপ",
+        "রেবতী মোহন রায়",
+        "কালিদাস রায়",
+        "যোগেন্দ্র সূত্রধর",
+        "রাধিকা মোহন রায়",
+        "অনিল মাঝি",
+        "চন্দ্র কুমার রায়",
+        "শান্তি রায়",
+        "কিশোর রায়",
+        "ডা অবিনাশ রায়"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১৯৯-২০০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372494,
+          "archiveUrl": "https://songramernotebook.com/archives/372494",
+          "evidenceSnippetBn": "এক পর্যায়ে পাকবাহিনী ননী গোপাল্রায়ের বাড়িতে এই গ্রামের ৩২ জন শক্ত সমর্থ লোককে জড়ো করে এবং তাঁদেরকে এখানে নির্যাতনের পর গুলি করে হত্যা করে। এই ঘটনায় প্রায় ২৮ জন শহীদ হন।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "মাহফুজুর রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484376,
+          "archiveUrl": "https://songramernotebook.com/archives/484376",
+          "evidenceSnippetBn": "লাখাই উপজেলার কৃষননগর বধ্যভূমিতে হত্যা করা হয় কালিদাস রায়, যোগেন্দ্র সূত্রধর,রাধিকা মোহন রায়"
+        }
+      ]
+    },
+    "habiganj-chunarughat-killing-field": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলে পাকিস্তানি সেনাবাহিনী রাজাকারদের সহায়তায় চুনারুঘাটে ক্যাম্প স্থাপন করে হত্যাযজ্ঞ শুরু করে। অশোক কুমার রায়, যোগেন্দ্র কুমার সরকার ও মহেন্দ্র চন্দ্র সরকারকে খোয়াই নদীর তীরে গুলি করে হত্যা করা হয়। প্রায় সাত মাস ধরে থানার বিভিন্ন এলাকায় হত্যা ও নারী নির্যাতন চলে; গোছাপাড়া গ্রামের কয়েকজন এবং চান্দপুর চা বাগানের কয়েকজন শ্রমিক এ সময় শহীদ হন।",
+      "summaryEn": "In April 1971 the Pakistan Army, aided by Razakars, set up a camp in Chunarughat and began killings. Ashok Kumar Roy, Jogendra Kumar Sarkar and Mahendra Chandra Sarkar were shot dead on the bank of the Khowai River. Killings and sexual violence against women continued across the thana for about seven months; victims included villagers of Gochhapara and several workers of Chandpur tea garden.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ থেকে প্রায় সাত মাস",
+        "displayEn": "From April 1971, for about seven months"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক; ১০ জনের বেশি নাম উল্লিখিত",
+        "displayEn": "Unknown; more than 10 victims named",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "Named victims incl. 3 shot at Khowai riverbank, Gochhapara villagers and Chandpur tea garden workers",
+            "note": "Liberation War Museum compilation citing Tajul Mohammad pp. 189–190 and Biswas p. 126"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "অশোক কুমার রায়",
+        "যোগেন্দ্র কুমার সরকার",
+        "মহেন্দ্র চন্দ্র সরকার",
+        "যোগেন্দ্র পাল",
+        "সুরেন্দ্র পাল",
+        "যোগেস শুক্ল বৈদ্য",
+        "নিবারং উরাং",
+        "কার্তিক ইয়ামুদ"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১৮৯-১৯০",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372495,
+          "archiveUrl": "https://songramernotebook.com/archives/372495",
+          "evidenceSnippetBn": "তারা অশোক কুমার রায়, যোগেন্দ্র কুমার সরকার ও মহেন্দ্র চন্দ্র সরকারকে চুনারুঘাটের খোয়াই নদীর তীরে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372495,
+          "archiveUrl": "https://songramernotebook.com/archives/372495",
+          "evidenceSnippetBn": "হবিগঞ্জের চুনারুঘাট থানায় রয়েছে পাকবাহিনীর বধ্যভূমি। একাত্তরের এপ্রিলে পাকবাহিনী এদেশীয় রাজাকারদের সহযোগিতায় চুনারুঘাটে তাঁদের ক্যাম্প স্থাপন করে এবং শুরু করে হত্যাযজ্ঞ।"
+        }
+      ]
+    },
+    "habiganj-nojipur-massacre": {
+      "summaryBn": "১৬ আগস্ট ১৯৭১ স্থানীয় দালাল আবদুল কুদ্দুছ চৌধুরী, আবদুল মছব্বির চৌধুরী ও ফজলুল হক মতওলীর তৎপরতায় পাকিস্তানি সেনাবাহিনী বানিয়াচংয়ের নজিপুর গ্রাম ঘেরাও করে গুলি চালায় এবং গ্রামে আগুন দেয়। বহু গ্রামবাসীকে বেঁধে সারিবদ্ধ করে গুলি করা হয়; কেউ কেউ হাওরে ঝাঁপ দিয়ে প্রাণে বাঁচেন। এ হামলায় প্রায় ৫০ জন নিরীহ মানুষ শহীদ হন, যাঁদের মধ্যে নারীরাও ছিলেন।",
+      "summaryEn": "On 16 August 1971, prompted by local collaborators Abdul Kuddus Chowdhury, Abdul Mosabbir Chowdhury and Fazlul Haque Motoli, the Pakistan Army surrounded Nojipur village in Baniachong, opened fire and set the village ablaze. Many villagers were tied up, lined up and shot, while some escaped by jumping into the haor. About 50 unarmed people, including women, were killed.",
+      "date": {
+        "iso": "1971-08-16",
+        "displayBn": "১৬ আগস্ট ১৯৭১",
+        "displayEn": "16 August 1971"
+      },
+      "casualties": {
+        "min": 50,
+        "max": null,
+        "displayBn": "প্রায় ৫০ জন",
+        "displayEn": "About 50",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "~50",
+            "note": "Liberation War Museum compilation citing Tajul Mohammad pp. 182–183"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators",
+        "Abdul Kuddus Chowdhury (collaborator)",
+        "Abdul Mosabbir Chowdhury (collaborator)",
+        "Fazlul Haque Motoli (collaborator)"
+      ],
+      "namedMartyrs": [
+        "কমল চন্দ্র দাস",
+        "ষোড়শী ছায়া রানী দাস",
+        "বারীন্দ্র চন্দ্র দাস",
+        "সুনীতি বালা দাস",
+        "মীনা রানী দাস",
+        "ঝরনা রানী দাস",
+        "মাধুরী রানী দাস",
+        "সুবল চন্দ্র নদশূদ্র",
+        "প্রফুলময়ী দাস",
+        "গোসাইরাম নবশূদ্র",
+        "গবিন্দ চন্দ্র নবশূদ্র",
+        "বিদ্যাবন নবশূদ্র"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১৮২-১৮৩",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372493,
+          "archiveUrl": "https://songramernotebook.com/archives/372493",
+          "evidenceSnippetBn": "একাত্তরের ১৬ অগাস্ট দালাল আবদুল কুদ্দুছ চৌধুরী, আবদুল মছব্বির চৌধুরী এবং ফজলুল হক মতওলীর তৎপরতায় পাকহানাদার বাহিনী হবিগঞ্জ জেলার বানিয়াচং উপজেলার নজিপুর গ্রামে প্রবেশ করে।"
+        }
+      ]
+    },
+    "habiganj-makalkandi-massacre": {
+      "summaryBn": "১৭ আগস্ট ১৯৭১ সকালে পাকিস্তানি সেনাবাহিনী নৌকায় করে বানিয়াচংয়ের মাকালকান্দি হাওরের মধ্যে অবস্থিত হিন্দু অধ্যুষিত মাকালকান্দি গ্রামে আসে, যেখানে তখন চণ্ডীমণ্ডপে বিষহরি পূজার আয়োজন চলছিল। সেনারা গ্রাম ঘিরে গুলি চালায় ও আগুন দেয় এবং নারী, পুরুষ, বৃদ্ধ ও শিশুদের চণ্ডীমণ্ডপের সামনে সারিবদ্ধ করে গুলি করে হত্যা করে। এ ঘটনায় প্রায় ৮২ থেকে ৮৭ জন নিহত হন।",
+      "summaryEn": "On the morning of 17 August 1971 the Pakistan Army came by boat to Makalkandi, a Hindu-majority village set like an island in the Makalkandi haor of Baniachong, where villagers had gathered at the chandimandap for a Bishohori puja. The troops surrounded the village, fired continuously and set it on fire, then lined up men, women, the elderly and children in front of the chandimandap and shot them. About 82 to 87 people were killed.",
+      "date": {
+        "iso": "1971-08-17",
+        "displayBn": "১৭ আগস্ট ১৯৭১",
+        "displayEn": "17 August 1971"
+      },
+      "casualties": {
+        "min": 82,
+        "max": 87,
+        "displayBn": "প্রায় ৮২–৮৭ জন",
+        "displayEn": "About 82–87",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "~82–87",
+            "note": "Liberation War Museum compilation citing Tajul Mohammad pp. 183–185, Biswas pp. 123–124 and Hasan p. 417"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "অভিনয় দাস",
+        "সূর্য কুমার দাস",
+        "তরনী কান্ত দাস",
+        "গিরিন্দ্র কুমার দাস",
+        "ধীরেন্দ্র কুমার দাস",
+        "কৃপেন্দ্র সরকার",
+        "নকুল চন্দ্র দাস",
+        "কর্ণ সরকার",
+        "অন্নদাচরণ দাস",
+        "সুভাষিণী দাস",
+        "সরলা রাণী দাস",
+        "খুশি রাণী দাস",
+        "অমরি রাণী দাস",
+        "মানদা বালা দাস",
+        "তমাল রাণী দাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১৮৩-১৮৫",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372492,
+          "archiveUrl": "https://songramernotebook.com/archives/372492",
+          "evidenceSnippetBn": "একাত্তরের ১৭ অগাস্ট সকাল ৯টায় পাক বাহিনী নৌকায় করে মাকালকান্দি গ্রামে আসে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১২৩-১২৪",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372492,
+          "archiveUrl": "https://songramernotebook.com/archives/372492",
+          "evidenceSnippetBn": "তারা গ্রামের বৃদ্ধ-নারী-পুরুষ-শিশু নির্বিশেষে সকলকে চণ্ডীমণ্ডপের সামনে লাইন করে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৪১৭",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372492,
+          "archiveUrl": "https://songramernotebook.com/archives/372492",
+          "evidenceSnippetBn": "এখানে প্রায় ৮২ থেকে ৮৭ জন নিরীহ মানুষকে মারা হয়।"
+        }
+      ]
+    },
+    "habiganj-surma-tea-garden-killing-field": {
+      "summaryBn": "১৯৭১ সালের এপ্রিলে পাকিস্তানি সেনাবাহিনী মাধবপুর থানায় সিলেট-ঢাকা মহাসড়কের পাশের সুরমা চা বাগানে প্রবেশ করে হত্যাযজ্ঞ শুরু করে। বাগানের অসংখ্য শ্রমিককে নির্যাতনের পর হত্যা করা হয়। যুদ্ধকালে এখানে নিহতদের মধ্যে আয়ছর আলী, আব্দুল আজিজ, নাজিম উদ্দিন এবং মুন্ডা ও সাঁওতাল সম্প্রদায়ের কয়েকজন শ্রমিকের নাম পাওয়া যায়।",
+      "summaryEn": "In April 1971 the Pakistan Army entered Surma tea garden beside the Sylhet–Dhaka highway in Madhabpur thana and began killings. Countless garden workers were tortured and killed. Named victims from the war period include Aysar Ali, Abdul Aziz, Nazim Uddin and several Munda and Santal workers.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ থেকে যুদ্ধকাল জুড়ে",
+        "displayEn": "From April 1971 through the war"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য চা শ্রমিক ও বাঙালি",
+        "displayEn": "Countless tea workers and Bengalis",
+        "perSource": [
+          {
+            "sourceId": "tajul-sylhete-gonohotya",
+            "estimate": "Countless",
+            "note": "Liberation War Museum compilation citing Tajul Mohammad pp. 198–199"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আয়ছর আলী",
+        "আব্দুল আজিজ",
+        "নাজিম উদ্দিন",
+        "প্রেমসিং মাকি মুন্ডা",
+        "চান্দা মুন্ডা",
+        "চুনু সাওতাল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "tajul-sylhete-gonohotya",
+          "entryAuthorBn": null,
+          "page": "১৯৮-১৯৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 372491,
+          "archiveUrl": "https://songramernotebook.com/archives/372491",
+          "evidenceSnippetBn": "একাত্তরের এপ্রিলে পাকবাহিনী এই চা বাগানে প্রবেশ করে শুরু করে হত্যাযজ্ঞ। তারা চা বাগানের অসংখ্য শ্রমিকের ওপর অমানুবিক নির্যাতন করে হত্যা করে।"
+        }
+      ]
+    },
+    "habiganj-gazipur-sagardighi-killing-field": {
+      "summaryBn": "২ মে ১৯৭১ পাকিস্তানি সেনারা চুনারুঘাট থানার সীমান্তবর্তী গাজীপুর ইউনিয়নে হানা দেয় এবং গাজীপুরের সাগরদিঘীর পাড়কে বধ্যভূমিতে পরিণত করে; সেখানকার গর্তটি এখন বিলীন হয়ে গেছে। একই বিবরণে আহমদাবাদ ইউনিয়নের নালুয়া চা বাগানের ধরমনাথ লেনে ১৫–২০ জনকে হত্যা করে একটি পানির কূপে ফেলে দেওয়ার কথাও রয়েছে; সেই কূপে কোনো স্মৃতিফলক নির্মিত হয়নি।",
+      "summaryEn": "On 2 May 1971 Pakistani troops raided Gazipur, a border union of Chunarughat thana, and turned the bank of the Gazipur Sagardighi into a killing field; the pit there has since disappeared. The same account records that 15–20 people were killed at Dharamnath Lane in Nalua tea garden, Ahmadabad Union, and thrown into a water well, where no memorial has been built.",
+      "date": {
+        "iso": "1971-05-02",
+        "displayBn": "২ মে ১৯৭১",
+        "displayEn": "2 May 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক (নালুয়া চা বাগানে ১৫/২০ জন)",
+        "displayEn": "Unknown (15–20 at Nalua tea garden)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Unknown at Sagardighi; 15–20 at Nalua tea garden",
+            "note": "Unattributed archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; the pit at Sagardighi has disappeared and no plaque exists at the Nalua tea garden well.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372469,
+          "archiveUrl": "https://songramernotebook.com/archives/372469",
+          "evidenceSnippetBn": "পাকিস্তানি সেনারা ২ মে চুনারুঘাট থানার সীমান্ত ইউনিয়ন গাজিপুরে হানা দেয়। গাজীপুরের সাগরদিঘীর পাড়কে পাক সেনারা বধ্যভূমিতে পরিণত করে। সাগর দিঘীর পাড়ের সেই গর্ত এখন বিলীন হয়ে গেছে।"
+        }
+      ]
+    },
+    "habiganj-lalchand-tea-garden-killing-field": {
+      "summaryBn": "পাকিস্তানি সেনারা চুনারুঘাট থানার পাইকপাড়া ইউপির ফুলপুর গ্রামে অতর্কিতে হামলা চালিয়ে একই পরিবারের পিতা-পুত্রসহ ৮ জনকে ধরে নিয়ে শায়েস্তাগঞ্জ-দেউন্দি সড়কের পূর্ব পাশের শ্মশানে হত্যা করে। এরপর তারা শানখলা ইউপির লালচান্দ চা বাগানে গণহত্যা চালায়। স্বাধীনতার পর শহীদদের স্বজনেরা বিক্ষিপ্তভাবে পড়ে থাকা মরদেহ জড়ো করেন এবং লালচান্দ চা বাগানে 'ওরা এগার জন' নামে একটি স্মৃতিফলক নির্মিত হয়।",
+      "summaryEn": "Pakistani troops made a surprise raid on Fulpur village in Paikpara Union of Chunarughat thana, seized eight members of one family, including a father and his sons, and killed them at a cremation ground east of the Shayestaganj–Deundi road. They then carried out a massacre at Lalchand tea garden in Shankhola Union. After independence, victims' relatives gathered the scattered remains, and a memorial plaque named 'Ora Egaro Jon' (Those Eleven) was built at Lalchand tea garden.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক (ফুলপুরের একই পরিবারের ৮ জনসহ; স্মৃতিফলক 'ওরা এগার জন')",
+        "displayEn": "Unknown (incl. 8 members of one Fulpur family; memorial 'Ora Egaro Jon')",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "8 of one family from Fulpur killed at a cremation ground; further killings at Lalchand",
+            "note": "Unattributed archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial plaque 'Ora Egaro Jon' (Those Eleven) built at Lalchand tea garden after independence.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372469,
+          "archiveUrl": "https://songramernotebook.com/archives/372469",
+          "evidenceSnippetBn": "পরে শানখলা ইউপির লালচান্দ চা বাগানে চালায় গণহত্যা। বিক্ষিপ্তভাবে হত্যাকাণ্ডের পর স্বাধীনতা পরবর্তী সময়ে শহীদদের স্বজন পরিজন এঁদের মরদেহ জড়ো করে লালচান্দ চা বাগানে ওরা এগার জন নামে একটি স্মৃতিফলক নির্মাণ করা হয়েছে।"
+        }
+      ]
+    }
+  }
+}

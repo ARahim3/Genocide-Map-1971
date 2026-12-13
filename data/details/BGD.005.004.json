@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.005.004",
+    "district": "Sherpur",
+    "districtBn": "শেরপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "sherpur-gorosthan-river-ghat-killing-field": {
+      "summaryBn": "১৯৭১ সালে তৎকালীন জামালপুর মহকুমার শেরপুর থানার (বর্তমান শেরপুর জেলা) গোরস্থানের কাছের নদীর ঘাট পাকিস্তানি বাহিনীর একটি বধ্যভূমি ছিল। মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্য অনুযায়ী, যুদ্ধকালে পাকসেনারা এখানে অজ্ঞাতপরিচয় অনেক বাঙালিকে হত্যা করে।",
+      "summaryEn": "In 1971 the river ghat near the graveyard in Sherpur thana (then under Jamalpur, now Sherpur District) was a Pakistan Army killing site. According to records compiled by the Liberation War Museum, soldiers killed many unidentified Bengalis there during the war.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতপরিচয় অনেক বাঙালি",
+        "displayEn": "Many unidentified Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭১-৩৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371028,
+          "archiveUrl": "https://songramernotebook.com/archives/371028",
+          "evidenceSnippetBn": "জামালপুর জেলার অন্যতম থানা শেরপুরের গোরস্থানের কাছে নদীর ঘাট ছিল একটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371028,
+          "archiveUrl": "https://songramernotebook.com/archives/371028",
+          "evidenceSnippetBn": "জামালপুর জেলার অন্যতম থানা শেরপুরের গোরস্থানের কাছে নদীর ঘাট ছিল একটি বধ্যভূমি। যুদ্ধকালে পাকসেনারা এখানে অজ্ঞাত অনেক বাঙালিকে হত্যা করেছে।"
+        }
+      ]
+    }
+  }
+}

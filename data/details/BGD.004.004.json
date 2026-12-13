@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.004",
+    "district": "Jhenaidah",
+    "districtBn": "ঝিনাইদহ",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "jhenaidah-maheshpur-hospital-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় তৎকালীন যশোর জেলার (বর্তমান ঝিনাইদহ জেলা) মহেশপুর থানা হাসপাতাল ছিল পাকিস্তানি সেনাদের একটি নির্যাতন ও হত্যাকেন্দ্র। মহেশপুর, কোটচাঁদপুর, কালীগঞ্জ, খালিশপুর প্রভৃতি এলাকা থেকে বাঙালিদের ধরে এনে হাসপাতালের একটি কক্ষে আটকে রাখা হতো এবং রাতে হাসপাতাল এলাকার ৫০-৬০টি গর্তে গুলি, বেয়নেট বা জবাই করে হত্যা করে ফেলা হতো; নারীরা পাশবিক নির্যাতনের শিকার হন। এই হাসপাতাল এলাকায় প্রায় ৫০০ নারী-পুরুষকে হত্যা করা হয়েছিল বলে জানা যায়।",
+      "summaryEn": "During the war the Maheshpur thana hospital, then in Jessore district and now in Jhenaidah District, served as a Pakistan Army torture and killing centre. Bengalis seized in Maheshpur, Kotchandpur, Kaliganj, Khalishpur and nearby areas were locked in a hospital room and, night after night, killed by gunfire, bayonet or slaughter and thrown into 50–60 pits on the hospital grounds; women were sexually assaulted before being killed. Some 500 men and women are reported to have been killed there.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "প্রায় ৫০০ নারী-পুরুষ (বলে জানা যায়)",
+        "displayEn": "About 500 men and women (reported)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "About 500 men and women reportedly killed; 50–60 burial pits",
+            "note": "Dr. M. A. Hasan entry [১৪] (Jashore Cantonment)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485464,
+          "archiveUrl": "https://songramernotebook.com/archives/485464",
+          "evidenceSnippetBn": "যশোর জেলার মহেশপুর থানা হাসপাতাল ছিল আরেকটি নির্যাতন ও হত্যা কেন্দ্র। পাকসেনারা মহেশপুর, কোটচাঁদপুর, কালীগঞ্জ, খালিশপুর ইত্যাদি এলাকা থেকে বাঙালিদের ধরে এনে হাসপাতালে একটি কক্ষে আটকে রাখত।"
+        }
+      ]
+    },
+    "jhenaidah-kabirpur-killing-field": {
+      "summaryBn": "ঝিনাইদহের শৈলকূপা উপজেলার কবিরপুর গ্রামে প্রমথ ভূষণ সাহার দোকানের সামনের আম বাগান ও জামরুল গাছের নিচে পাকসেনাদের একটি বধ্যভূমি ছিল, যেখানে বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে হত্যা করা হতো। এপ্রিলে শৈলকূপার ছয়জনকে বাড়ি থেকে ধরে নিয়ে হত্যার পর তাঁদের লাশ এখানে ফেলে যাওয়া হয়। বাগান ও গাছের চিহ্ন আর নেই; স্থানটিতে এখন দোকানপাট গড়ে উঠেছে।",
+      "summaryEn": "In Kabirpur village, Shailkupa (Jhenaidah), the Pakistan Army used the mango orchard and rose-apple tree in front of Pramatha Bhushan Saha's shop as a killing site for Bengalis brought from various areas. In April, six people from Shailkupa were seized from their homes and killed, and their bodies left here. No trace of the orchard remains; shops now occupy the site.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ (এবং যুদ্ধকালে বিভিন্ন সময়)",
+        "displayEn": "April 1971 (and at other times during the war)"
+      },
+      "casualties": {
+        "min": 6,
+        "max": null,
+        "displayBn": "অন্তত ৬ জন (নাম জানা); আরও অনেকে",
+        "displayEn": "At least 6 named victims; others unnumbered",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "6 named victims in April; others brought from various areas",
+            "note": "Unsourced archive post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "হরিদাশ সাহা",
+        "নারায়ণ সাহা",
+        "গৌর গোপাল সাহা",
+        "শিশির সাহা",
+        "নৃপেন অধিকারী",
+        "কার্তিক চন্দ্র"
+      ],
+      "memorialStatus": "No memorial; the orchard is gone and shops now stand on the site.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371101,
+          "archiveUrl": "https://songramernotebook.com/archives/371101",
+          "evidenceSnippetBn": "ঝিনাইদহ শৈলকূপা উপজেলার কবিরপুর গ্রামের প্রমথ ভূষণ সাহার দোকানের সামনে আম বাগান ও জামরুল গাছের নিচে পাক সেনাদের বধ্যভূমি ছিল। বিভিন্ন এলাকা থেকে বাঙালিদের ধরে এনে এখানে হত্যা করা হত। এপ্রিলে শৈলকূপার হরিদাশ সাহা, নারায়ণ সাহা, গৌর গোপাল সাহা, শিশির সাহা, নৃপেন অধিকারী ও কার্তিক চন্দ্রকে বাড়ি থেকে ধরে এনে হত্যা পর এখানে লাশ ফেলে যায়।"
+        }
+      ]
+    }
+  }
+}

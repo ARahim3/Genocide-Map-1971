@@ -1,0 +1,977 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.001.004",
+    "district": "Jhalokati",
+    "districtBn": "ঝালকাঠি",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "jhalokati-sugandha-river-killing-field": {
+      "summaryBn": "ঝালকাঠি পৌরসভার সামনে সুগন্ধা নদীর তীরের এই স্থানটি জেলার সবচেয়ে বড় বধ্যভূমি হিসেবে পরিচিত। ২৭ এপ্রিল ঝালকাঠি দখলের পর থেকে ৮ ডিসেম্বর মুক্ত হওয়া পর্যন্ত পাকবাহিনী রাজাকার, আলবদর ও শান্তি কমিটির সহায়তায় ঝালকাঠি, নলছিটি, কাঁঠালিয়া ও রাজাপুর থেকে হিন্দু সম্প্রদায়ের মানুষ, আওয়ামী লীগ কর্মী ও মুক্তিযোদ্ধাদের ধরে এনে এখানে হত্যা করে লাশ নদীতে ভাসিয়ে দিত বা গর্তে মাটিচাপা দিত; বন্দি নারীদের নির্যাতনের পর এখানে হত্যা করা হতো। জ্ঞানকোষের বিবরণে পোনাবালিয়া ইউনিয়ন থেকে ধরে আনা ১০৮ জন হিন্দুকে এপ্রিলের এক দিনে হত্যার কথা আছে; স্থানীয় সূত্রে ৩০ মে এক দিনে ১০৮ জনকে হত্যার কথা বলা হয়েছে। বধ্যভূমিটি পরে নদীভাঙনে বিলীন হলে শহীদদের দেহাবশেষ সিটি পার্কের পূর্বদিকে সমাহিত করে কেন্দ্রীয় শহীদ মিনার নির্মিত হয়।",
+      "summaryEn": "The Sugandha riverbank in front of the Jhalakathi municipality is known as the district's largest killing site. From the Pakistan Army's capture of Jhalakathi on 27 April until liberation on 8 December, troops aided by Razakars, Al-Badr and the Peace Committee brought Hindus, Awami League workers and freedom fighters from Jhalakathi, Nalchity, Kathalia and Rajapur here to be shot, their bodies thrown in the river or buried in pits; women held captive were also killed here after abuse. The encyclopedia entry records 108 Hindus from Ponabalia union killed on one day in April, while local accounts describe 108 people killed on a single day, 30 May. After river erosion swallowed the site, remains were reburied east of City Park, where the Central Shaheed Minar was built.",
+      "date": {
+        "iso": "1971-04-27",
+        "displayBn": "২৭ এপ্রিল – ৮ ডিসেম্বর ১৯৭১",
+        "displayEn": "27 April – 8 December 1971"
+      },
+      "casualties": {
+        "min": 108,
+        "max": null,
+        "displayBn": "অসংখ্য; এক দিনেই ১০৮ জন হত্যার বিবরণ",
+        "displayEn": "Countless; 108 reported killed on a single day",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "108 Hindus from Ponabalia union killed on one day in April; from July 15-20 bodies buried per pit",
+            "note": "Shyamal Chandra Sarkar entry; also states at least 15,000 people were killed in Jhalokati over seven months (area-wide, not site-specific)"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "108 killed in a single day on 30 May; countless over nine months",
+            "note": "Per local writer Shyamal Sarkar, journalist Hemayet Uddin Himu, the local Muktijoddha Sangsad and eyewitnesses"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Capt. Azmat Hayat Malik Khan)",
+        "Razakars",
+        "Al-Badr",
+        "Peace Committee",
+        "Local collaborators (Ali Hossain alias Ali Chairman, Ashrab Ali Howlader alias Ashrab Member)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Original site lost to Sugandha river erosion; remains reburied east of City Park beneath the Central Shaheed Minar. A memorial plaque was placed around 2013 by mayor Afzal Hossain, and local youths built a memorial in the 40th year of victory.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "শ্যামল চন্দ্র সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 504009,
+          "archiveUrl": "https://songramernotebook.com/archives/504009",
+          "evidenceSnippetBn": "কুখ্যাত পাকিস্তানি ক্যাপ্টেন আজমত হায়াত মালিক খানের নেতৃত্বে ও নির্দেশে রাজাকার বাহিনী ঝালকাঠি, নলছিটি, কাঁঠালিয়া ও রাজাপুরের বিভিন্ন অঞ্চল থেকে নিরীহ হিন্দু সম্প্রদায়ের লোকজন, আওয়ামী লীগের কর্মী-সমর্থক এবং মুক্তিবাহিনীর লোকজনদের ধরে এনে এ বধ্যভূমিতে গুলি করে হত্যা করত এবং তাদের লাশগুলো নদীতে ভাসিয়ে দিত। এপ্রিল মাসের কোনো একদিন আলী হোসেন ওরফে আলী চেয়ারম্যান এবং আশ্রাব আলী হাওলাদার ওরফে আশ্রাব মেম্বার স্থানীয় এক চৌকিদারের সহায়তায় পোনাবালিয়া ইউনিয়নের বিভিন্ন এলাকা থেকে ১০৮ জন হিন্দুকে ধরে এনে এখানে হত্যা করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371034,
+          "archiveUrl": "https://songramernotebook.com/archives/371034",
+          "evidenceSnippetBn": "ঝালকাঠি শহরের সুগন্ধা নাদী পাড়ে বর্তমান পৌরসভার খেয়াঘাট এলাকায় একাত্তরের ৩০ মে এক দিনেই ১০৮ জন বাঙালিকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-rajapur-thanaghat-killing-field": {
+      "summaryBn": "রাজাপুর থানা সংলগ্ন বাঘরী ঘাটের কাছের এই স্থানে এপ্রিলের মাঝামাঝি থেকে নভেম্বরের মাঝামাঝি পর্যন্ত পাকবাহিনী ও রাজাকাররা কয়েকশ মানুষকে হত্যা করে, যাদের মধ্যে ১৫ জনের পরিচয় জানা গেছে। স্থানীয় মুক্তিযোদ্ধা শাহ আলম নান্নুর ভাষ্যে ৩ জুলাই এখানে ১০ জন মুক্তিযোদ্ধাকে এবং পুরো যুদ্ধকালে দুই শতাধিক সাধারণ মানুষকে হত্যা করা হয়। এখানে সরকারি উদ্যোগে একটি আংশিক নির্মিত স্তম্ভ রয়েছে।",
+      "summaryEn": "At this spot near Baghri ghat beside Rajapur Thana, the Pakistan Army and Razakars killed several hundred people between mid-April and mid-November 1971; fifteen of the victims have been identified. According to local freedom fighter Shah Alam Nannu, ten freedom fighters were killed here on 3 July and more than two hundred civilians over the course of the war. A partially completed government memorial column stands at the site.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিলের মাঝামাঝি – নভেম্বরের মাঝামাঝি ১৯৭১ (৩ জুলাই ১০ জন মুক্তিযোদ্ধা হত্যা)",
+        "displayEn": "Mid-April – mid-November 1971 (10 freedom fighters killed on 3 July)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকশ (১৫ জন শনাক্ত); স্থানীয় ভাষ্যে দুই শতাধিক সাধারণ মানুষ ও ১০ জন মুক্তিযোদ্ধা",
+        "displayEn": "Several hundred (15 identified); local account: 200+ civilians and 10 freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Several hundred killed; 15 identified",
+            "note": "Nurul Islam Khalifa entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "10 freedom fighters on 3 July; 200+ civilians over the war",
+            "note": "Per local freedom fighter Shah Alam Nannu"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "কেতার চক্রবর্তী (রাজাপুর)",
+        "অনিল কর্মকার (রাজাপুর)",
+        "মো. হারুন শরীফ (রাজাপুর)",
+        "নির্মল চন্দ্র দে (রাজাপুর)",
+        "শশিভূষণ বিশ্বাস (মনোহরপুর)",
+        "নিখিল চন্দ্র দাস (রাজাপুর)",
+        "মো. ইউনুচ আলী সিকদার (ছোট কৈবর্তখালী)",
+        "আবুল কালাম আজাদ (গালুয়া)",
+        "মো. ইউনুস মোল্লা (নৈকাঠী)",
+        "আ. মন্নান (নৈকাঠী)",
+        "মো. মোকলেছুর রহমান (নৈকাঠী)",
+        "কাছেম জোমাদ্দার (সাতুরিয়া)",
+        "ড. কার্তিক চন্দ্র (কাঠীপাড়া)",
+        "পুতুল (কাঠীপাড়া)",
+        "শংকর চন্দ্র দে (মনোহরপুর)"
+      ],
+      "memorialStatus": "Partially completed government-built memorial column at the site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "নুরুল ইসলাম খলিফা",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503061,
+          "archiveUrl": "https://songramernotebook.com/archives/503061",
+          "evidenceSnippetBn": "রাজাপুর থানাঘাট বধ্যভূমি (রাজাপুর, ঝালকাঠি) এখানে এপ্রিলের মাঝামাঝি থেকে নভেম্বরের মাঝামাঝি পর্যন্ত কয়েকশ লোককে হত্যা করা হয়। পাকবাহিনী ও রাজাকার বাহিনী এ হত্যাকাণ্ড ঘটায়।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371082,
+          "archiveUrl": "https://songramernotebook.com/archives/371082",
+          "evidenceSnippetBn": "ঝালকাঠীর রাজাপুর উপজেলা শহরের থানা সংলগ্ন বাঘরী ঘাটের কাছের বধ্যভূমিতে একাত্তরের ৩ জুলাই ১০ জন মুক্তিযোদ্ধাকে হত্যা করা হয়। এছাড়া যুদ্ধের পুরো সময় জুড়ে এ স্থানে ২ শতাধিক সাধারণ মানুষকে হত্যা করা হয় বলে জানান স্থানীয় মুক্তিযোদ্ধা শাহ আলম নান্নু।"
+        }
+      ]
+    },
+    "jhalokati-palbari-killing-field": {
+      "summaryBn": "২৭ এপ্রিল ঝালকাঠি দখলের পর পাকবাহিনী শহরের পালবাড়ি এলাকায় ক্যাম্প স্থাপন করে খাদ্য গুদামের কাছে একটি দ্বিতল ভবনে নির্যাতন কক্ষ গড়ে তোলে; রাজাকারদের সহায়তায় ধরে আনা মানুষদের সেখানে নির্যাতন করা হতো এবং নারীদের আটকে রেখে ধর্ষণ করা হতো। বন্দিদের বাসন্ডা নদীতে সাঁতরে যেতে বলে গুলি করে মারা হতো, আর গোডাউন ঘাটের সিঁড়িতে অসংখ্য মানুষকে জবাই করে লাশ পানিতে ভাসিয়ে দেওয়া হতো। নিহতদের অনেকের পরিচয় অজানা থাকলেও জ্ঞানকোষে কয়েকজনের নাম পাওয়া যায়; ৭ ডিসেম্বর রাতে পাকবাহিনী ক্যাম্প ছেড়ে পালায়।",
+      "summaryEn": "After capturing Jhalakathi on 27 April, the Pakistan Army set up a camp in the town's Palbari area and a torture room in a two-storey building near the food godown, where people seized with Razakar help were tortured and women were held and raped. Prisoners were told to swim across the Basanda river and shot mid-stream, and countless people were slaughtered on the steps of the Godown Ghat, their bodies set adrift. Most victims remain unidentified, though the encyclopedia names several; the army abandoned the camp on the night of 7 December.",
+      "date": {
+        "iso": "1971-04-27",
+        "displayBn": "২৭ এপ্রিল – ৭ ডিসেম্বর ১৯৭১",
+        "displayEn": "27 April – 7 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অগণিত (অধিকাংশের পরিচয় অজ্ঞাত)",
+        "displayEn": "Countless (most unidentified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Countless slaughtered at Godown Ghat steps; several named victims",
+            "note": "Shyamal Chandra Sarkar entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Countless slaughtered on the ghat steps",
+            "note": "Per freedom-fighter couple Partha Sarathi Das and Rama Das"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Local collaborators (Abdul Barek, known as 'Kasai Barek')"
+      ],
+      "namedMartyrs": [
+        "রুস্তুম আলী খান",
+        "মানিক মিয়া",
+        "বরুণ কুমার শীল",
+        "শীতল চন্দ্র ডাকুয়া",
+        "ক্ষিতীশ চন্দ্র সাহা",
+        "মাধব চন্দ্র সাহা",
+        "সুধাংশু কুমার",
+        "রাজেন বিশ্বাস",
+        "আনসার",
+        "রমাবতী বসু",
+        "দিলীপ কুমার বসু",
+        "সুরেন্দ্র নাথ কর্মকার",
+        "সমীরণ",
+        "কল্পনা রাণী দাস",
+        "কাজল রাণী দাস"
+      ],
+      "memorialStatus": "No memorial; part of the original ghat steps survives. Not on the district Muktijoddha Sangsad list.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "শ্যামল চন্দ্র সরকার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500674,
+          "archiveUrl": "https://songramernotebook.com/archives/500674",
+          "evidenceSnippetBn": "পালবাড়ি টর্চার সেলে ধরে নিয়ে আনা নিরপরাধ মানুষগুলো প্রায়ই জীবন ভিক্ষা চেয়ে কান্নাকাটি করত। হানাদাররা তাদের ক্যাম্প-সংলগ্ন বাসন্ডা নদীর পাড়ে নিয়ে সাঁতরে চলে যেতে বলত। বাঁচার আশায় তারা সাঁতরে মাঝ নদী পর্যন্ত গেলে পাকসেনারা তাদের গুলি করে হত্যা করত। গোডাউন ঘাটের সিঁড়ির ওপর অগণিত জনকে জবাই করে হত্যা করা হয়েছে। কসাই বারেক নামে পরিচিত আজিজ পাইলটের ভাই আবদুল বারেক সেটি বেশি করে।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371035,
+          "archiveUrl": "https://songramernotebook.com/archives/371035",
+          "evidenceSnippetBn": "একাত্তরের বিভিন্ন সময় ঝালকাঠী শহরের বর্তমান সরকারি খাদ্য গুদামের সামনে পালবাড়ি এলাকায় খালের ঘাটের সিঁড়ির উপরে অসংখ্য মানুষকে জবাই করে হত্যা করে পানিতে ভাসিয়ে দেয় পাকবাহিনী ও রাজাকাররা।"
+        }
+      ]
+    },
+    "jhalokati-gabkhan-killing-field": {
+      "summaryBn": "ঝালকাঠি শহরের কাছের গাবখান ইউনিয়নে গাবখান নদীর পাড়ে, গাবখান হাটের কাছে পাকবাহিনীর একটি ঘাঁটি ছিল। মুক্তিযুদ্ধের বিভিন্ন সময়ে হানাদার ও রাজাকাররা নদীপাড়ের মাঠে অনেক মানুষকে হত্যা করে। প্রত্যক্ষদর্শী স্থানীয় কৃষক এনামূল হক হিরু এ তথ্য জানান; মাঠটি এখনো আছে, তবে কোনো স্মৃতিস্তম্ভ নেই।",
+      "summaryEn": "The Pakistan Army kept a base on the bank of the Gabkhan river near Gabkhan Hat, in Gabkhan union close to Jhalakathi town. At various times during 1971 the army and Razakars killed many people on the riverside field there, according to eyewitness and local farmer Enamul Haque Hiru. The field remains, but no memorial has been built.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিভিন্ন সময়ে)",
+        "displayEn": "1971 (at various times)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেক মানুষ (সংখ্যা অজ্ঞাত)",
+        "displayEn": "Many (number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; the field remains.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371051,
+          "archiveUrl": "https://songramernotebook.com/archives/371051",
+          "evidenceSnippetBn": "এ নদীর পাড়ে গাবখান হাটের কাছে পাকবাহিনীর একটি ঘাঁটি ছিল। একাত্তরের বিভিন্ন সময় অনেককে নদী পাড়ের এ মাঠে হত্যা করে হানাদার ও রাজাকাররা।"
+        }
+      ]
+    },
+    "jhalokati-dumuria-killing-field": {
+      "summaryBn": "ঝালকাঠি সদরের কীর্ত্তিপাশা ইউনিয়নের হিন্দুপ্রধান গ্রাম ডুমুরিয়া পেয়ারা বাগান-ঘেরা বিলাঞ্চলের অংশ। ১৯৭১ সালের ১০ জুন গ্রামের পেয়ারা বাগান থেকে ১৯ জনকে ধরে এনে স্থানীয় একটি ক্লাবের কাছে খালপাড়ে গুলি করে হত্যা করা হয়, যাঁদের অধিকাংশ মুক্তিযোদ্ধা মানিক বাহিনীর সদস্য ছিলেন। গ্রামবাসীদের ভাষ্যে পেয়ারা বাগানে আশ্রয় নেওয়া আরও অসংখ্য মানুষকে বিভিন্ন সময়ে এখানে হত্যা করা হয়; ক্লাব কর্তৃপক্ষ সেখানে একটি শহীদ ফলক নির্মাণ করেছে।",
+      "summaryEn": "Dumuria, a Hindu-majority village of Kirtipasha union in Jhalokati Sadar, lies in the guava-orchard wetland belt. On 10 June 1971, 19 people were taken from the village's guava gardens and shot on a canal bank near a local club; most were members of the freedom-fighter group known as Manik Bahini. Villagers say many more people sheltering in the guava gardens were killed here at other times; the club has since erected a martyrs' plaque.",
+      "date": {
+        "iso": "1971-06-10",
+        "displayBn": "১০ জুন ১৯৭১",
+        "displayEn": "10 June 1971"
+      },
+      "casualties": {
+        "min": 19,
+        "max": null,
+        "displayBn": "১৯ জন (১০ জুন); পরে আরও অসংখ্য",
+        "displayEn": "19 (on 10 June); countless more at other times",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "19 shot on 10 June, mostly Manik Bahini members; countless others later",
+            "note": "Per villagers Biren Roy, Shyamal and others"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Martyrs' plaque built by the local club a few years ago.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371052,
+          "archiveUrl": "https://songramernotebook.com/archives/371052",
+          "evidenceSnippetBn": "একাত্তরের ১০ জুন এ গ্রামের পেয়ারা বাগান থেকে ১৯ জনকে ধরে এনে ঐ গ্রামেরই স্থানীয় একটি ক্লাবের কাছে খাল পাড়ে গুলি করে হত্যা করা হয়। এদের বেশির ভাহই ছিলেন মুক্তিযোদ্ধা মানিক বাহিনীর সদস্য।"
+        }
+      ]
+    },
+    "jhalokati-bhimruli-killing-field": {
+      "summaryBn": "কীর্ত্তিপাশা ইউনিয়নের পেয়ারা বাগান-ঘেরা ভীমরুলী গ্রামে ১৯৭১ সালের ৭ জুন বাগান থেকে স্থানীয় ৭ জনকে ধরে এনে ভীমরুলী স্কুলের পিছনে খালপাড়ে হত্যা করা হয়। স্থানীয় মুক্তিযোদ্ধা ও শিক্ষক ভবেন্দ্রনাথ হালদারের ভাষ্যে যুদ্ধের নয় মাসে নাম না জানা অসংখ্য মুক্তিযোদ্ধা ও সাধারণ মানুষকে এখানে হত্যা করা হয়।",
+      "summaryEn": "In Bhimruli, a guava-orchard village of Kirtipasha union, seven local people were taken from the gardens on 7 June 1971 and killed on the canal bank behind Bhimruli School. According to local freedom fighter and teacher Bhabendranath Haldar, countless unnamed freedom fighters and civilians were killed at this spot during the nine months of war.",
+      "date": {
+        "iso": "1971-06-07",
+        "displayBn": "৭ জুন ১৯৭১ (এবং যুদ্ধের নয় মাস জুড়ে)",
+        "displayEn": "7 June 1971 (and throughout the war)"
+      },
+      "casualties": {
+        "min": 7,
+        "max": null,
+        "displayBn": "৭ জন (৭ জুন); যুদ্ধকালে আরও অসংখ্য",
+        "displayEn": "7 (on 7 June); countless more during the war",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "7 killed on 7 June; countless others over nine months",
+            "note": "Per local freedom fighter and teacher Bhabendranath Haldar"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371053,
+          "archiveUrl": "https://songramernotebook.com/archives/371053",
+          "evidenceSnippetBn": "একাত্তরের ৭ জুন এ গ্রামের পেয়ারা বাগান থেকে স্থানীয় ৭ জনকে ধরে এনে গ্রামের ভীমরুলী স্কুলের পিছনে খালের পাড়ে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-ramanathpur-killing-field": {
+      "summaryBn": "ঝালকাঠি সদরের রমানাথপুর গ্রামের শরীফ বাড়ির পুকুর পাড়ে ১৯৭১ সালের ২১ মে ৫ জনকে গুলি করে হত্যা করা হয়। ২৩ মে ওই বাড়ির মসজিদ থেকে আরও ১৭ জনকে ধরে এনে একই পুকুর পাড়ে গুলি করে হত্যা করা হয়। স্থানীয়রা মসজিদের পাশে একটি স্মৃতিফলক নির্মাণ করেছেন।",
+      "summaryEn": "At the pond of Sharif Bari in Ramanathpur village, Jhalokati Sadar, five people were shot dead on 21 May 1971. On 23 May another seventeen were taken from the homestead's mosque and shot at the same pond. Local residents have since placed a memorial plaque beside the mosque.",
+      "date": {
+        "iso": "1971-05-21",
+        "displayBn": "২১ ও ২৩ মে ১৯৭১",
+        "displayEn": "21 & 23 May 1971"
+      },
+      "casualties": {
+        "min": 22,
+        "max": 22,
+        "displayBn": "২২ জন (২১ মে ৫ জন, ২৩ মে ১৭ জন)",
+        "displayEn": "22 (5 on 21 May, 17 on 23 May)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5 on 21 May + 17 on 23 May",
+            "note": "Per local writer Shyamal Sarkar and the local Muktijoddha Sangsad"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial plaque built by locals beside the mosque.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371056,
+          "archiveUrl": "https://songramernotebook.com/archives/371056",
+          "evidenceSnippetBn": "ঝালকাঠীর সদর উপজেলার রমানাথপুর গ্রামের শরীফ বাড়ি পুকুর পাড়ে ২১ মে ৫ জনকে এবং ২৩ মে বাড়ীটির মসজিদ থেকে ১৭ জনকে ধরে এনে পুকুর পাড়ে গুলি করে হত্যা কয়া হয়।"
+        }
+      ]
+    },
+    "jhalokati-aorabunia-high-school-massacre": {
+      "summaryBn": "১৯৭১ সালের ৯ জুন (২৬ জ্যৈষ্ঠ) পাকবাহিনী ও রাজাকাররা কাঁঠালিয়ার আওরাবুনিয়া ও আশপাশের গ্রাম থেকে ২৭ জনকে ধরে এনে আওরাবুনিয়া হাইস্কুলের সামনে সারিবদ্ধ করে গুলি করে হত্যা করে। স্থানীয় মুক্তিযোদ্ধা নারায়ণ কাজি লালা বাবুল ঠাকুর এ তথ্য জানান। মুক্তিযোদ্ধা সংসদের তালিকায় স্থানটির নাম থাকলেও কোনো স্মৃতিস্তম্ভ নেই।",
+      "summaryEn": "On 9 June 1971 (26 Jyoishtho), the Pakistan Army and Razakars rounded up 27 people from Aorabunia and nearby villages in Kathalia, lined them up in front of Aorabunia High School and shot them. The account comes from local freedom fighter Narayan Kaji Lala Babul Thakur. The site is on the Muktijoddha Sangsad list but has no memorial.",
+      "date": {
+        "iso": "1971-06-09",
+        "displayBn": "৯ জুন ১৯৭১ (২৬ জ্যৈষ্ঠ, বুধবার)",
+        "displayEn": "9 June 1971 (26 Jyoishtho, Wednesday)"
+      },
+      "casualties": {
+        "min": 27,
+        "max": 27,
+        "displayBn": "২৭ জন",
+        "displayEn": "27",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "27 shot",
+            "note": "Per local freedom fighter Narayan Kaji Lala Babul Thakur"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; listed by the Muktijoddha Sangsad.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371109,
+          "archiveUrl": "https://songramernotebook.com/archives/371109",
+          "evidenceSnippetBn": "একাত্তরের ৯ জুন বা ২৬ জ্যৈষ্ঠ বুধবার পাকবাহিনী ও রাজাকাররা কাঁঠালদিয়া উপজেলার আওরাবুনিয়া ও আহসেপাশের গ্রামের ২৭ জনকে ধরে এনে স্থানীয় আওরাবুনিয়া হাইস্কুলের সামনে লাইনে দাঁড় করিয়ে গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "jhalokati-dasherbari-massacre": {
+      "summaryBn": "১৯৭১ সালের ২৫ মে (১১ জ্যৈষ্ঠ) সকাল ১১টার দিকে হানাদাররা কাঁঠালদিয়া ঘাটে স্পিডবোট থামিয়ে দুই দিক থেকে গ্রামে প্রবেশ করে এবং আমুরা ইউনিয়নের দাশের বাড়ি নামক স্থানে ৩৯ জন সাধারণ গ্রামবাসীকে হত্যা করে। স্থানীয় মুক্তিযোদ্ধা নারায়ণ কাঞ্জি লালা বাবুল ঠাকুর এ তথ্য জানান। স্থানটি এখনো আছে, তবে কোনো স্মৃতিস্তম্ভ নেই।",
+      "summaryEn": "Around 11 a.m. on 25 May 1971 (11 Jyoishtho), Pakistani troops landed by speedboat at Kathaldia ghat, entered the village from two sides and killed 39 ordinary villagers at a place called Dasher Bari in 'Amura' union. The account comes from local freedom fighter Narayan Kanji Lala Babul Thakur. The site still exists but has no memorial.",
+      "date": {
+        "iso": "1971-05-25",
+        "displayBn": "২৫ মে ১৯৭১ (১১ জ্যৈষ্ঠ)",
+        "displayEn": "25 May 1971 (11 Jyoishtho)"
+      },
+      "casualties": {
+        "min": 39,
+        "max": 39,
+        "displayBn": "৩৯ জন গ্রামবাসী",
+        "displayEn": "39 villagers",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "39 villagers",
+            "note": "Per local freedom fighter Narayan Kanji Lala Babul Thakur"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; the site remains.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371084,
+          "archiveUrl": "https://songramernotebook.com/archives/371084",
+          "evidenceSnippetBn": "একাত্তরের ১১ জৈষ্ঠ্য বা ২৫ মে সকাল ১১টার দিকে হানাদাররা কাঁঠালদিয়া ঘাটে স্পিডবোট থামিয়ে দু’দিক থেকে গ্রামে ঢুকে পড়ে। কাঁঠালদিয়া উপজেলার আমুরা ইউনিয়নের দাশের বাড়ি নামক স্থানে ৩৯ জন সাধারণ গ্রামবাসীকে হত্যা করে তারা।"
+        }
+      ]
+    },
+    "jhalokati-kathipara-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ১৭ এপ্রিল পাকবাহিনী ও রাজাকাররা রাজাপুরের শুক্রাগড় ইউনিয়নের কাঠিপাড়া গ্রামে ঢুকলে আশপাশের গ্রামের হিন্দু ধর্মাবলম্বীরা গ্রামের জঙ্গলে আশ্রয় নেন। শিশুর কান্না শুনে হানাদাররা জঙ্গলে হানা দিয়ে অসংখ্য পুরুষকে হত্যা করে সেখানেই গণকবর দেয়; শহীদ পরিবার ও স্থানীয় মুক্তিযোদ্ধা শাহ আলম নান্নুর ভাষ্যে সেদিন কোনো নারীকে হত্যা করা হয়নি। ২০০৯ সালে মাটি খোঁড়ার সময় গণকবরটি নতুন করে আবিষ্কৃত হয় এবং অসংখ্য হাড়গোড় ও মাথার খুলি উদ্ধার হয়।",
+      "summaryEn": "On 17 April 1971, when the Pakistan Army and Razakars entered Kathipara village in Shukragar union, Rajapur, Hindu residents of two or three nearby villages hid in the village jungle. Hearing a child cry, the troops raided the jungle, killed countless men and buried them on the spot; according to martyrs' families and local freedom fighter Shah Alam Nannu, no women were killed that day. The grave was rediscovered during digging in 2009, when many bones and skulls were recovered.",
+      "date": {
+        "iso": "1971-04-17",
+        "displayBn": "১৭ এপ্রিল ১৯৭১ (২০০৯ সালে গণকবর পুনরাবিষ্কৃত)",
+        "displayEn": "17 April 1971 (grave rediscovered in 2009)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য পুরুষ",
+        "displayEn": "Countless men",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371083,
+          "archiveUrl": "https://songramernotebook.com/archives/371083",
+          "evidenceSnippetBn": "জঙ্গলের ভেতর থেকে শিশুর কান্নার শব্দ শুনে পাক সেনা ও রাজাকাররা হানা দিয়ে অসংখ্য পুরুষকে হত্যা করে সেখানেই গণকবর দেয়। সেদিন তারা কোনো নারীকে হত্যা করেনি বলে জানান, এলাকার শহীদ পরিবারের সদস্যরা এবং স্থানীয় মুক্তিযোদ্ধা শাহ আলম নান্নু। ২০০৯ সালে মাটি খুঁড়তে গিয়ে গণকবরটি নতুন করে আবিষ্কৃত হয়। উদ্ধার হয় অসংখ্য হাড়গোড় ও মাথার খুলি।"
+        }
+      ]
+    },
+    "jhalokati-rajapur-memorial-killing-field": {
+      "summaryBn": "রাজাপুর ১৯৭১ সালের ২৩ নভেম্বর হানাদারমুক্ত হয়, যা বরিশাল অঞ্চলে প্রথম মুক্ত এলাকা হিসেবে উল্লেখিত। পোস্টটিতে বলা হয়েছে ক্ষিপ্ত পাকসেনারা বহু মানুষকে হত্যা করে এই স্থানের নিকটস্থ খালে ফেলে দেয় এবং তাঁদের স্মরণে এখানে একটি সৌধ নির্মিত হয়েছে। স্থানটির সুনির্দিষ্ট অবস্থান পোস্টে উল্লেখ নেই।",
+      "summaryEn": "Rajapur was freed from Pakistani occupation on 23 November 1971, described as the first area of Barishal to be liberated. The post states that enraged Pakistani soldiers killed many people and threw their bodies into a canal near this spot, and that a memorial monument now stands in their memory. The exact location is not given in the post.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (রাজাপুর ২৩ নভেম্বর মুক্ত হয়)",
+        "displayEn": "1971 (Rajapur liberated 23 November)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ",
+        "displayEn": "Many people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "A memorial monument stands at the site.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 87881,
+          "archiveUrl": "https://songramernotebook.com/archives/87881",
+          "evidenceSnippetBn": "১৯৭১ এর ২৩ নভেম্বর ঝালকাঠির রাজাপুর হানাদার মুক্ত হয়। বরিশালের মধ্যে এটি প্রথম মুক্ত হয়। ক্ষিপ্ত পাকসেনারা বহু মানুষকে হত্যা করে এই স্থানের নিকটস্থ খালে ফেলে দেয়। তাঁদের স্মরণে এই সৌধ নির্মিত হয়।"
+        }
+      ]
+    },
+    "jhalokati-manpasha-rishibari-killing-field": {
+      "summaryBn": "ঝালকাঠির নলছিটি উপজেলার মানপাশা গ্রামের ঋষি বাড়িতে ১৯৭১ সালের কোনো এক দিনে বেশ কয়েকজনকে হত্যা করা হয়। তারিখ ও নিহতদের সংখ্যা জানা যায়নি; তথ্যটি জেলা মুক্তিযোদ্ধা সংসদের দেওয়া।",
+      "summaryEn": "On an unrecorded day in 1971, several people were killed at the Rishi Bari homestead in Manpasha village, Nalchity upazila. Neither the date nor the number of victims is known; the information comes from the district Muktijoddha Sangsad.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ অজ্ঞাত)",
+        "displayEn": "1971 (date unknown)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বেশ কয়েকজন",
+        "displayEn": "Several people",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371080,
+          "archiveUrl": "https://songramernotebook.com/archives/371080",
+          "evidenceSnippetBn": "ঝালকাঠীর নলছিটি উপজেলার মানপাশা গ্রামের ঋষি বাড়িতে একাত্তরে কোনো একদিন বেশ কয়েকজনকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-nalchity-tamakpatti-massacre": {
+      "summaryBn": "তৎকালীন নলছিটি পৌর এলাকায় তামাকপট্টি খালের পাড়ে, বর্তমান ফেরিঘাটের কাছে, ১৯৭১ সালের ১৩ মে কমপক্ষে ১৪ জন হিন্দু ব্যবসায়ীকে গুলি করে হত্যা করা হয়। নলছিটি উপজেলা মুক্তিযোদ্ধা কমান্ডার হাজী সিকান্দার আলী মিয়া এ তথ্য জানান। স্থানটি এখন বধ্যভূমি সংরক্ষণ কমিটির তত্ত্বাবধানে রয়েছে।",
+      "summaryEn": "On 13 May 1971, at least fourteen Hindu traders were shot dead on the bank of the Tamakpatti canal in the then Nalchity municipal area, near today's ferry ghat. The account comes from Nalchity upazila freedom-fighter commander Haji Sikandar Ali Mia. The site is now under the care of a killing-field preservation committee.",
+      "date": {
+        "iso": "1971-05-13",
+        "displayBn": "১৩ মে ১৯৭১",
+        "displayEn": "13 May 1971"
+      },
+      "casualties": {
+        "min": 14,
+        "max": null,
+        "displayBn": "কমপক্ষে ১৪ জন হিন্দু ব্যবসায়ী",
+        "displayEn": "At least 14 Hindu traders",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "At least 14 Hindu traders shot",
+            "note": "Per Nalchity upazila freedom-fighter commander Haji Sikandar Ali Mia"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Site is under the control of a killing-field preservation committee.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371081,
+          "archiveUrl": "https://songramernotebook.com/archives/371081",
+          "evidenceSnippetBn": "ঝালকাঠীর তৎকালীন নলিছিটি পৌর এলাকায় তামাকপট্টি খালের পাড়ের (বর্তমান ফেরিঘাট সংলগ্ন) এই বধ্যভূমিতে একাত্তরের ১৩ মে কমপক্ষে ১৪ জন হিন্দু ব্যবসায়ীকে গুলি করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-rajpasha-killing-field": {
+      "summaryBn": "ঝালকাঠি সদরের রাজপাশা গ্রামে মুক্তিযুদ্ধের শেষ পর্যায়ে, ৬ ডিসেম্বর, রোকেয়া খাতুন বালিকা বিদ্যালয়ের কাছে অনেক মানুষকে জবাই ও গুলি করে হত্যা করা হয়। মুক্তিযুদ্ধের স্থানীয় লেখক শ্যামল সরকার এ তথ্য জানান; স্থানটি জেলা মুক্তিযোদ্ধা সংসদের তালিকায় নেই।",
+      "summaryEn": "In the final days of the war, on 6 December 1971, many people were killed by slaughter and gunfire near Rokeya Khatun Girls' School in Rajpasha village, Jhalokati Sadar. The account is from local Liberation War writer Shyamal Sarkar; the site is not on the district Muktijoddha Sangsad list.",
+      "date": {
+        "iso": "1971-12-06",
+        "displayBn": "৬ ডিসেম্বর ১৯৭১",
+        "displayEn": "6 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেকে",
+        "displayEn": "Many people",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371079,
+          "archiveUrl": "https://songramernotebook.com/archives/371079",
+          "evidenceSnippetBn": "ঝালকাঠীর সদর উপজেলার রাজপাশা গ্রামে মুক্তিযুদ্ধের শেষ মুহূর্তে ৬ ডিসেম্বর রোকেয়া খাতুন বালিকা বিদ্যালয়ের কাছে অনেককে জবাই ও গুলি করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-chachoir-killing-field": {
+      "summaryBn": "ঝালকাঠি সদরের চাচৈর প্রাথমিক বিদ্যালয়ের পিছনে যুদ্ধকালে কয়েকজনকে হত্যা করা হয়। পরে ১৩ নভেম্বর এখানে মুক্তিযোদ্ধাদের সঙ্গে সম্মুখযুদ্ধে পাকবাহিনী পরাজিত হয়; সেই যুদ্ধে আবদুল আউয়াল শহীদ হন। তথ্যটি জেলা মুক্তিযোদ্ধা সংসদের দেওয়া।",
+      "summaryEn": "Several people were killed behind Chachoir Primary School in Jhalokati Sadar during the war. Later, on 13 November, the Pakistan Army was defeated here in a pitched battle with freedom fighters, in which Abdul Awal was killed. The information comes from the district Muktijoddha Sangsad.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (যুদ্ধকালে; ১৩ নভেম্বর চাচৈর যুদ্ধ)",
+        "displayEn": "1971 (during the war; Chachoir battle on 13 November)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকজন",
+        "displayEn": "Several people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "আবদুল আউয়াল"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371078,
+          "archiveUrl": "https://songramernotebook.com/archives/371078",
+          "evidenceSnippetBn": "ঝালকাঠীর সদর উপজেলার চাচৈর প্রাথমিক বিদ্যালয়ের পিছনে যুদ্ধাকালীন সময়ে কয়েকজনকে হত্যা করা হয়। পরে ১৩ নভেম্বর এখানে সম্মুখ যুদ্ধে মুক্তিযোদ্ধাদের কাছে পাকবাহিনী পরাজিত হয়। এ যুদ্ধে শহীদ হন আবদুল আউয়াল।"
+        }
+      ]
+    },
+    "jhalokati-guaton-killing-field": {
+      "summaryBn": "ঝালকাঠি সদর উপজেলার সীমান্তবর্তী গুয়াটন গ্রামে ১৯৭১ সালের ২ অক্টোবর কয়েকজন গ্রামবাসীকে হত্যা করা হয়। স্থানীয় লেখক শ্যামল সরকার এ তথ্য জানান; এখানে কোনো স্মৃতিচিহ্ন নেই এবং মুক্তিযোদ্ধা সংসদের তালিকায়ও স্থানটির নাম নেই।",
+      "summaryEn": "On 2 October 1971, several villagers were killed in Guaton, a village on the edge of Jhalokati Sadar upazila. The account comes from local writer Shyamal Sarkar; there is no memorial, and the site is not on the Muktijoddha Sangsad list.",
+      "date": {
+        "iso": "1971-10-02",
+        "displayBn": "২ অক্টোবর ১৯৭১",
+        "displayEn": "2 October 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকজন গ্রামবাসী",
+        "displayEn": "Several villagers",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; not on the Muktijoddha Sangsad list.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371077,
+          "archiveUrl": "https://songramernotebook.com/archives/371077",
+          "evidenceSnippetBn": "ঝালকাঠীর সদর উপজেলার সীমান্তবর্তী গুয়াটন গ্রামে ২ অক্টোবর কয়েকজন গ্রামবাসীকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-berhmahal-hat-killing-field": {
+      "summaryBn": "ঝালকাঠি সদরের গাভারামচন্দ্রপুর ইউনিয়নের বেড়মহল হাটে পাকবাহিনী ১৯৭১ সালে অনেক মানুষকে হত্যা করে। হাটটি এখনো আছে, তবে সেখানে কোনো শহীদ স্মৃতিস্তম্ভ নির্মিত হয়নি; জেলা মুক্তিযোদ্ধা সংসদের তালিকায় স্থানটির নাম রয়েছে।",
+      "summaryEn": "The Pakistan Army killed many people at Berhmahal Hat in Gabharamchandrapur union, Jhalokati Sadar, in 1971. The market still operates but has no martyrs' memorial; the site appears on the district Muktijoddha Sangsad list.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেকে",
+        "displayEn": "Many people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; listed by the district Muktijoddha Sangsad.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371085,
+          "archiveUrl": "https://songramernotebook.com/archives/371085",
+          "evidenceSnippetBn": "ঝালকাঠীর সদর উপজেলার গাভারামচন্দ্রপুর ইউনিয়নের বেড়মহল হাটে পাকবাহিনী অনেককে হত্যা করে।"
+        }
+      ]
+    },
+    "jhalokati-napitkhali-bridge-killing-field": {
+      "summaryBn": "ঝালকাঠি সদরের নবগ্রাম ইউনিয়নের নাপিতখালী গ্রামের খালের ওপর নির্মিত পুলে যুদ্ধকালে বিভিন্ন সময়ে গণহত্যা চালানো হয়। স্থানটি জেলা মুক্তিযোদ্ধা সংসদের তালিকায় আছে, তবে মোট কতজন এখানে শহীদ হয়েছেন তা জানা যায়নি।",
+      "summaryEn": "Mass killings were carried out at various times during the war on the bridge over the canal at Napitkhali village, Nabagram union, Jhalokati Sadar. The site is on the district Muktijoddha Sangsad list, but the number of people killed here is not known.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিভিন্ন সময়ে)",
+        "displayEn": "1971 (at various times)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "সংখ্যা অজ্ঞাত",
+        "displayEn": "Number unknown",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Listed by the district Muktijoddha Sangsad.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371076,
+          "archiveUrl": "https://songramernotebook.com/archives/371076",
+          "evidenceSnippetBn": "ঝালকাঠীর সদর উপজেলার নবগ্রাম, ইউনিয়নের নাপিতখালী গ্রামের খালে নির্মিত পুলের (সেতু) উপর যুদ্ধাকালীন বিভিন্ন সময় গণহত্যা চালানো হয়।"
+        }
+      ]
+    },
+    "jhalokati-kunihari-killing-field": {
+      "summaryBn": "ঝালকাঠি সদরের বাসণ্ডা ইউনিয়নের কূনীহাড়ি গ্রামে কার্তিক হালদারের বাড়ির পূর্ব পাশে ১৯৭১ সালে কয়েকজন গ্রামবাসীকে হত্যা করা হয়। ঘটনার দিনটি স্থানীয়রা বলতে পারেননি; স্থানটি মুক্তিযোদ্ধা সংসদের তালিকায় রয়েছে।",
+      "summaryEn": "Several villagers were killed in 1971 beside the east side of Kartik Haldar's house in Kunihari village, Basanda union, Jhalokati Sadar. Local residents could not recall the date; the site is on the Muktijoddha Sangsad list.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ অজ্ঞাত)",
+        "displayEn": "1971 (date unknown)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকজন গ্রামবাসী",
+        "displayEn": "Several villagers",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Listed by the Muktijoddha Sangsad.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371075,
+          "archiveUrl": "https://songramernotebook.com/archives/371075",
+          "evidenceSnippetBn": "ঝালকাঠীর সদর উপজেলার বাসণ্ডা ইউনিয়নের কূনীহাড়ি গ্রামের কার্তিক হালদারের বাড়ির পুব পাশে কয়েকজন গ্রামবাসীকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-kalidas-bari-killing-field": {
+      "summaryBn": "১৯৭১ সালের কোনো এক দিনে ঝালকাঠি সদরের বাসণ্ডা গ্রামের কালীদাশ বাড়ির অনেক সদস্যকে ধরে এনে বাড়ির সামনেই হত্যা করা হয়। তারিখ ও সংখ্যা জানা যায়নি; স্থানটি মুক্তিযোদ্ধা সংসদের তালিকায় রয়েছে।",
+      "summaryEn": "On an unrecorded day in 1971, many members of the Kalidas Bari household in Basanda village, Jhalokati Sadar, were seized and killed in front of their home. The date and number are not known; the site is on the Muktijoddha Sangsad list.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (তারিখ অজ্ঞাত)",
+        "displayEn": "1971 (date unknown)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেকে",
+        "displayEn": "Many people",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Listed by the Muktijoddha Sangsad.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371060,
+          "archiveUrl": "https://songramernotebook.com/archives/371060",
+          "evidenceSnippetBn": "একাত্তরের কোনো একদিন সদর উপজেলার বাসণ্ডা গ্রামের কালীদাশ বাড়ির অনেককে ধরে এনে বাড়ির সামনেই হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-khajuria-gainbari-killing-field": {
+      "summaryBn": "ঝালকাঠি সদরের কীর্ত্তিপাশা ইউনিয়নের খাজুরিয়া গ্রামে গাইন বাড়ির পূর্ব পাশের জঙ্গলে ১৯৭১ সালে বেশ কয়েকজনকে হত্যা করা হয়। মোট কতজনকে হত্যা করা হয়েছিল তা গ্রামবাসী বা জেলা মুক্তিযোদ্ধা সংসদ জানাতে পারেনি।",
+      "summaryEn": "Several people were killed in 1971 in the jungle east of Gain Bari in Khajuria village, Kirtipasha union, Jhalokati Sadar. Neither villagers nor the district Muktijoddha Sangsad could say how many died.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১",
+        "displayEn": "1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বেশ কয়েকজন (মোট সংখ্যা অজ্ঞাত)",
+        "displayEn": "Several (total unknown)",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371059,
+          "archiveUrl": "https://songramernotebook.com/archives/371059",
+          "evidenceSnippetBn": "ঝালকাঠীর সদর উপজেলার কীর্ত্তিপাশা ইউনিয়নের খাজুরিয়া গ্রামের গাইন বাড়ির পূর্ব পাশের জঙ্গলে বেশ কয়েকজনকে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-khayerhat-killing-field": {
+      "summaryBn": "জেলা মুক্তিযোদ্ধা সংসদের তথ্যমতে, ঝালকাঠি সদরের খায়েরহাট গ্রামের খায়েরহাট ফজলুল হক মাধ্যমিক বিদ্যালয়ের সামনে ১৯৭১ সালের বিভিন্ন দিনে অনেক মানুষকে হত্যা করা হয়। নিহতদের পরিচয় ও সংখ্যা জানা যায়নি।",
+      "summaryEn": "According to the district Muktijoddha Sangsad, many people were killed on various days in 1971 in front of Khayerhat Fazlul Haque Secondary School in Khayerhat village, Jhalokati Sadar. The victims' identities and number remain unknown.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিভিন্ন দিনে)",
+        "displayEn": "1971 (on various days)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অনেকে (পরিচয় ও সংখ্যা অজ্ঞাত)",
+        "displayEn": "Many (identities and number unknown)",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371058,
+          "archiveUrl": "https://songramernotebook.com/archives/371058",
+          "evidenceSnippetBn": "সদর উপজেলার খায়েরহাট গ্রামের খায়েরহাট ফজলুল হক মাধ্যমিক বিদ্যালয়ের সামনে ৭১’র বিভিন্ন দিনে অনেক লোককে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-beshainkhan-massacre": {
+      "summaryBn": "ঝালকাঠি সদরের বেশাইন খান গ্রামের স্থানীয় হাইস্কুলের সামনে খালপাড়ে ১৯৭১ সালের ১৭ জুন ১৪ জনকে গুলি করে হত্যা করা হয়। জেলা মুক্তিযোদ্ধা সংসদ স্থানটির কথা জানিয়েছে; স্থানীয় উদ্যোগে স্কুলের সামনে ১৪ শহীদের নাম লিখে একটি স্মৃতিফলক নির্মাণ করা হয়েছে।",
+      "summaryEn": "On 17 June 1971, fourteen people were shot dead on the canal bank in front of the local high school in Beshainkhan village, Jhalokati Sadar. The district Muktijoddha Sangsad reported the site, and local residents have erected a plaque bearing the names of the fourteen martyrs in front of the school.",
+      "date": {
+        "iso": "1971-06-17",
+        "displayBn": "১৭ জুন ১৯৭১",
+        "displayEn": "17 June 1971"
+      },
+      "casualties": {
+        "min": 14,
+        "max": 14,
+        "displayBn": "১৪ জন",
+        "displayEn": "14",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "14 shot",
+            "note": "Reported by the district Muktijoddha Sangsad"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial plaque listing the 14 martyrs' names, built by locals in front of the high school.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371057,
+          "archiveUrl": "https://songramernotebook.com/archives/371057",
+          "evidenceSnippetBn": "ঝালকাঠীর সদর উপজেলার বেশাইন খান গ্রামের স্থানীয় হাইস্কুলের সামনে খাল পাড়ে একাত্তরের ১৭ জুন ১৪ জনকে গুলি করে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-sachilapur-killing-field": {
+      "summaryBn": "ঝালকাঠি সদরের বিষখালী নদীতীরের গ্রাম সচিলাপুরের দুই ভাই দিলীপ ও সঞ্জীব বসু এবং তাঁদের বোন রমাবতী বসু মুক্তিযুদ্ধে অংশ নেন। ১৯৭১ সালের ২২ জুন রমাবতী বসু, তাঁর দুই সহযোগী সোনাই ও কমলা এবং গ্রামের আরও তিনজন পুরুষ—মোট ছয়জনকে—বাড়ি থেকে ধরে এনে নদীর পাড়ে গুলি করে হত্যা করা হয়; রমাবতীকে হত্যার আগে ধর্ষণ করা হয়। তাঁর ভাই দিলীপ বসু এ তথ্য জানান; স্থানটি জেলা মুক্তিযোদ্ধা সংসদের তালিকায় নেই।",
+      "summaryEn": "Siblings Dilip, Sanjib and Ramabati Basu of Sachilapur, a village on the Bishkhali river in Jhalokati Sadar, joined the Liberation War. On 22 June 1971, Ramabati Basu, her two companions Sonai and Kamala, and three other village men—six people in all—were taken from home and shot on the riverbank; Ramabati was raped before being killed. Her brother Dilip Basu, who describes her as the district's only woman freedom-fighter martyr, gave this account; the site is not on the district Muktijoddha Sangsad list.",
+      "date": {
+        "iso": "1971-06-22",
+        "displayBn": "২২ জুন ১৯৭১",
+        "displayEn": "22 June 1971"
+      },
+      "casualties": {
+        "min": 6,
+        "max": 6,
+        "displayBn": "৬ জন",
+        "displayEn": "6",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "6 shot (Ramabati Basu, Sonai, Kamala and three men)",
+            "note": "Per Dilip Basu, brother of Ramabati Basu"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [
+        "রমাবতী বসু",
+        "সোনাই",
+        "কমলা"
+      ],
+      "memorialStatus": "Not on the district Muktijoddha Sangsad list.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371061,
+          "archiveUrl": "https://songramernotebook.com/archives/371061",
+          "evidenceSnippetBn": "একাত্তরের ২২ জুন গ্রামের নদীটির পাড়ে বাড়ি থেকে ধরে এনে রমাবতী বসু, তার দুই সহযোগী সোনাই ও কমলা এবং গ্রামের অপর তিন পুরুষকে (ছয় জন) গুলি করে হত্যা করা হয়। রমাবতীকে ধর্ষণের পর হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jhalokati-jagadishpur-school-killing-field": {
+      "summaryBn": "ঝালকাঠির জগদীশপুর প্রাথমিক বিদ্যালয়ের পিছনে ১৯৭১ সালের বাংলা জ্যৈষ্ঠ ও আষাঢ় মাসে পাকবাহিনী নিয়মিত গণহত্যা চালায়; স্থানীয়দের সঙ্গে পেয়ারা বাগানে আশ্রয় নেওয়া অসংখ্য মানুষকে হাত বেঁধে সারিবদ্ধ করে হত্যা করা হতো। স্কুলের দেয়ালে সেই হত্যার চিহ্ন স্বাধীনতার পরও অনেকদিন ছিল বলে জানান গ্রামের মুক্তিযোদ্ধা হিরালাল সমাদ্দার। ১৯৯৬ সালে স্থানীয়রা একটি শহীদ বেদী তৈরি করেছিলেন, যা সংস্কারের অভাবে ভেঙে গেছে।",
+      "summaryEn": "Behind Jagadishpur Primary School in Jhalokati, the Pakistan Army carried out regular mass killings in the Bengali months of Jyoishtho and Asharh (roughly mid-May to mid-July) 1971; countless locals and people sheltering in the guava orchards were bound, lined up and killed. According to village freedom fighter Hiralal Samaddar, marks of the killings remained on the school wall long after independence. A martyrs' altar built by locals in 1996 has since collapsed for lack of upkeep.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "জ্যৈষ্ঠ–আষাঢ় ১৩৭৮ (মে–জুলাই ১৯৭১)",
+        "displayEn": "Jyoishtho–Asharh (c. May–July 1971)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Martyrs' altar built by locals in 1996; now broken for lack of maintenance.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371055,
+          "archiveUrl": "https://songramernotebook.com/archives/371055",
+          "evidenceSnippetBn": "এখানে স্থানীয়দের সঙ্গে পেয়ারা বাগানে আশ্রয় নেওয়া অসংখ্য মানুষকে হাত বেঁধে লাইনে দাঁড় করিয়ে হত্যা করা হতো। যুদ্ধের সময় এই হত্যাকাণ্ড ছিল নিয়মিত ঘটনা।"
+        }
+      ]
+    },
+    "jhalokati-shatadashkathi-school-killing-field": {
+      "summaryBn": "ঝালকাঠির শতদশকাঠী সতীলক্ষী বালিকা বিদ্যালয়ে পাকবাহিনী ক্যাম্প স্থাপন করে। ১৯৭১ সালের জ্যৈষ্ঠ ও আষাঢ় মাসে পেয়ারা বাগানে পালিয়ে আসা অসংখ্য সাধারণ মানুষকে ধরে এনে বিদ্যালয়ের পিছনের পুকুর ও খালপাড়ে হত্যা করা হয়। স্থানীয় মুক্তিযোদ্ধা ও ইউপি সদস্য বীরেন মিস্ত্রী এবং প্রত্যক্ষদর্শী প্রসান্ত হাওলাদারের ভাষ্যে বিদ্যালয়ের পুরোনো কূপ ও পুকুরে এখনো মানুষের হাড় ও মাথার খুলি পাওয়া যায়।",
+      "summaryEn": "The Pakistan Army set up a camp at Shatadashkathi Satilakshmi Girls' School in Jhalokati. In the months of Jyoishtho and Asharh (c. May–July) 1971, countless civilians who had fled into the guava orchards were captured and killed at the pond and canal bank behind the school. According to local freedom fighter and union council member Biren Mistri and eyewitness Prasanta Howlader, human bones and skulls are still found in the school's old well and pond.",
+      "date": {
+        "iso": "1971-05",
+        "displayBn": "জ্যৈষ্ঠ–আষাঢ় ১৩৭৮ (মে–জুলাই ১৯৭১)",
+        "displayEn": "Jyoishtho–Asharh (c. May–July 1971)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য সাধারণ মানুষ",
+        "displayEn": "Countless civilians",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371054,
+          "archiveUrl": "https://songramernotebook.com/archives/371054",
+          "evidenceSnippetBn": "একাত্তরের গণহত্যার সাক্ষী ঝালকাঠীর শতদশকাঠী সতীলক্ষী বালিকা বিদ্যালয়ে পাকবাহিনী ক্যাম্প তৈরি করে। পেয়ারা বাগানে পালিয়ে আসা অসংখ্য সাধারণ মানুষকে ধরে এনে বাংলা জৈষ্ঠ ও আষাঢ় মাসে বিদ্যালয়টির পিছনের পুকুর ও খাঁল পাড়ে হত্যা করা হয়।"
+        }
+      ]
+    }
+  }
+}

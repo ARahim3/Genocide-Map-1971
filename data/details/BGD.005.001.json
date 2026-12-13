@@ -1,0 +1,796 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.005.001",
+    "district": "Jamalpur",
+    "districtBn": "জামালপুর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "jamalpur-shamshanghat-killing-field": {
+      "summaryBn": "২২ এপ্রিল ১৯৭১ জামালপুরে প্রবেশের পর পাকিস্তানি বাহিনী শহর ও আশপাশ থেকে আওয়ামী লীগ, ন্যাপ, ছাত্রলীগ ও ছাত্র ইউনিয়নের কর্মী, হিন্দু সম্প্রদায়ের মানুষ ও সাধারণ বাঙালিদের ধরে পিটিআই ক্যাম্পসহ বিভিন্ন ক্যাম্পে নির্যাতন করত। এরপর শেরপুর ঘাটের কাছে ছনকান্দার শ্মশানঘাটে ব্রহ্মপুত্রের পাড়ে চোখ-হাত বেঁধে সারি করে দাঁড় করিয়ে গুলি করে লাশ নদে ভাসিয়ে দেওয়া হতো; শান্তি কমিটি, রাজাকার ও আলবদর এতে সহায়তা করে। যুদ্ধের নয় মাস ধরে এখানে শত শত মানুষ নিহত হন, যাঁদের মধ্যে সাবেক প্রাদেশিক পরিষদ সদস্য আব্দুল হামিদ মোক্তার ও ছাত্রলীগ নেতা আবদুল হামিদ খান রয়েছেন। স্বাধীনতার পর এখানে একটি স্মৃতিফলক নির্মিত হয়।",
+      "summaryEn": "After entering Jamalpur on 22 April 1971, the Pakistan Army seized Awami League, NAP, Chhatra League and Chhatra Union activists, Hindus and ordinary Bengalis from the town and its surroundings and tortured them at the PTI and other camps. Prisoners were then taken to the cremation ghat at Chhonkanda near Sherpur Ghat, lined up blindfolded and bound on the Brahmaputra bank, shot, and their bodies cast into the river, with help from the Peace Committee, Razakars and Al-Badr. Hundreds were killed here over the nine months, including former provincial assembly member Abdul Hamid Moktar and Chhatra League leader Abdul Hamid Khan; a memorial plaque was erected after independence.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২২ এপ্রিল – ডিসেম্বর ১৯৭১ (যুদ্ধের নয় মাস)",
+        "displayEn": "22 April – December 1971 (throughout the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত মানুষ (একদিনেই ১০ জনের অধিক গুলিতে নিহত)",
+        "displayEn": "Hundreds (more than 10 shot on a single day)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Countless over nine months; more than 10 shot dead on one day",
+            "note": "Ahmad Aziz entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds killed",
+            "note": "Hasina Ahmed entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "আব্দুল হামিদ মোক্তার",
+        "আবদুল হামিদ খান"
+      ],
+      "memorialStatus": "A memorial plaque ('Shmashanghat Badhyabhumi') was erected after independence; it is one of four memorials to the martyrs in Jamalpur town.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "আহমদ আজিজ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499126,
+          "archiveUrl": "https://songramernotebook.com/archives/499126",
+          "evidenceSnippetBn": "তারপর তাদের শেরপুর ঘাটের নিকট শ্মশানঘাটে নিয়ে চোখ ও হাত বেঁধে ব্রহ্মপুত্র নদের পাড়ে সারিবদ্ধভাবে দাঁড় করিয়ে গুলি করে হত্যা করত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485667,
+          "archiveUrl": "https://songramernotebook.com/archives/485667",
+          "evidenceSnippetBn": "শ্মশানঘাটের নিরিবিলিতে নিয়ে আসা বন্দি বাঙালি লোকদের সারিবদ্ধভাবে ব্রহ্মপুত্র নদের পাড়ে দাঁড় করানো হতো। পরে গুলি করে নদীর পানিতে ভাসিয়ে দিত। এভাবে শত শত মানুষকে তারা হত্যা করেছে।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭১-৩৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370998,
+          "archiveUrl": "https://songramernotebook.com/archives/370998",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী শহরের বিভিন্ন জায়গা থেকে বাঙালিদের ধরে এই শ্মশানঘাটে নিয়ে আসতো এবং পাড়ে দাঁড় করিয়ে তাঁদের ওপর গুলি চালিয়ে নির্মমভাবে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol4",
+          "entryAuthorBn": null,
+          "page": "৯৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370998,
+          "archiveUrl": "https://songramernotebook.com/archives/370998",
+          "evidenceSnippetBn": "একাত্তরে যুদ্ধের সময় জামালপুরের শ্মশানঘাটে নিয়মিত গণহত্যা চালান হতো।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370998,
+          "archiveUrl": "https://songramernotebook.com/archives/370998",
+          "evidenceSnippetBn": "পাক হানাদার বাহিনী শহরের বিভিন্ন জায়গা থেকে বাঙালিদের ধরে এই শ্মশানঘাটে নিয়ে আসতো এবং পাড়ে দাঁড় করিয়ে তাঁদের ওপর গুলি চালিয়ে নির্মমভাবে হত্যা করা হতো।"
+        }
+      ]
+    },
+    "jamalpur-pti-camp": {
+      "summaryBn": "২২ এপ্রিল ১৯৭১ জামালপুর শহরে প্রবেশের পর পাকিস্তানি বাহিনী প্রাইমারি টিচার্স ইনস্টিটিউটে (পিটিআই) ক্যাম্প স্থাপন করে। শান্তি কমিটির সদস্যরা শহরের বিভিন্ন স্থান থেকে নিরীহ বাঙালিদের ধরে এনে এখানে বন্দি রাখত; বন্দিদের নির্যাতনের পর কখনো গুলি করে, কখনো জবাই করে হত্যা করা হতো। অনেক বন্দিকে এখান থেকে ব্রহ্মপুত্র তীরের শ্মশানঘাটে নিয়ে গুলি করে হত্যা করা হয়।",
+      "summaryEn": "After entering Jamalpur town on 22 April 1971, the Pakistan Army set up a camp at the Primary Teachers' Institute (PTI). Peace Committee members brought unarmed Bengalis from across the town to the camp, where they were held and tortured and then shot, slaughtered or beaten to death. Many detainees were also taken from here to the Shmashanghat on the Brahmaputra and shot.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ডিসেম্বর ১৯৭১ (২২ এপ্রিল ক্যাম্প স্থাপন)",
+        "displayEn": "April – December 1971 (camp set up after 22 April)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নিরীহ বাঙালি",
+        "displayEn": "Many unarmed Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Peace Committee"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭১-৩৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371025,
+          "archiveUrl": "https://songramernotebook.com/archives/371025",
+          "evidenceSnippetBn": "জামালপুরে পাকসেনাদের সহযোগী শান্তি কমিটির পাণ্ডারা শহরের বিভিন্ন জয়গা থেকে নিরীহ বাঙালিদের ধরে পিটিআই ক্যাম্পে নিয়ে আসতো এবং কখনো গুলি করে কখনো জবাই করে বা আঘাত করে হত্যা করতো।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371025,
+          "archiveUrl": "https://songramernotebook.com/archives/371025",
+          "evidenceSnippetBn": "জামালপুরের পিটিআই ক্যাম্পে বধ্যভূমি ছিল। জামালপুরে পাকসেনাদের সহযোগী শান্তি কমিটির পাণ্ডারা শহরের বিভিন্ন জয়গা থেকে নিরীহ বাঙালিদের ধরে পিটিআই ক্যাম্পে নিয়ে আসতো এবং কখনো গুলি করে কখনো জবাই করে বা আঘাত করে হত্যা করতো।"
+        },
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "আহমদ আজিজ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 499126,
+          "archiveUrl": "https://songramernotebook.com/archives/499126",
+          "evidenceSnippetBn": "তারা পিটিআই (প্রাইমারি টিচার্স ইনস্টিটিউটে)-এ ক্যাম্প স্থাপন করে। এরপর থেকেই তারা জেলা শহর ও আশপাশের এলাকা থেকে – আওয়ামী লীগ, ন্যাপ – – ছাত্রলীগ – ও ছাত্র ইউনিয়ন-এর নেতা-কর্মী, মুক্তিকামী সাধারণ মানুষ ও প্রগতিশীল ব্যক্তিবর্গ এবং হিন্দু সম্প্রদায়ের লোকজনকে ধরে এনে পিটিআই ক্যাম্পে বন্দি করে রাখত এবং তাদের ওপর বর্বরোচিত নির্যাতন চালাত।"
+        }
+      ]
+    },
+    "jamalpur-ashek-mahmud-college": {
+      "summaryBn": "মুক্তিযুদ্ধকালে জামালপুর সরকারি আশেক মাহমুদ কলেজের ডিগ্রি হোস্টেলে আলবদর বাহিনীর ক্যাম্প ও টর্চার সেল ছিল। জেলার বিভিন্ন স্থান থেকে মুক্তিযোদ্ধা, আওয়ামী লীগ-ছাত্রলীগ-ছাত্র ইউনিয়নের কর্মী, হিন্দু সম্প্রদায়ের মানুষ ও সাধারণ মানুষকে ধরে এনে বেয়নেট দিয়ে খুঁচিয়ে ও চোখ উপড়ে নির্যাতন করা হতো এবং অনেককে জবাই করে হত্যা করা হয়; লাশ ফেলা হতো বনপাড়ার ফৌতি গোরস্থানে। আলবদর সদস্য আশরাফ, বারী, মান্নান প্রমুখ এই হত্যাকাণ্ডে নেতৃত্ব দেয়। ছাত্র ইউনিয়ন কর্মী আমজাদ হোসেন এখানে নির্যাতনের পর মৃত ভেবে ফেলে দেওয়া সত্ত্বেও বেঁচে যান।",
+      "summaryEn": "During the war the degree hostel of Government Ashek Mahmud College in Jamalpur was an Al-Badr camp and torture cell. Freedom fighters, Awami League, Chhatra League and Chhatra Union activists, Hindus and ordinary people from across the district were brought here, tortured with bayonets and blinding, and many were slaughtered; their bodies were dumped at the Fauti graveyard in Banpara. Al-Badr members including Ashraf, Bari and Mannan led the killings. Chhatra Union activist Amjad Hossain survived after being tortured and left for dead.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাস)",
+        "displayEn": "1971 (throughout the nine-month war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মুক্তিযোদ্ধা ও সাধারণ মানুষ",
+        "displayEn": "Many freedom fighters and civilians",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "Many freedom fighters and civilians tortured and killed",
+            "note": "Kaed-uz-Zaman entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many people slaughtered",
+            "note": "Riaz Ahmed entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Al-Badr (Ashraf Hossain, Abdul Mannan, Abdul Bari et al.)",
+        "Razakars",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "The old, abandoned degree hostel building still stands.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "কায়েদ-উয-জামান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497316,
+          "archiveUrl": "https://songramernotebook.com/archives/497316",
+          "evidenceSnippetBn": "মুক্তিযুদ্ধকালীন সময়ে এ হােস্টেলটিকে পাকবাহিনী ও তাদের দোসর রাজাকার-আলবদর-রা টর্চার সেল হিসেবে ব্যবহার করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রিয়াজ আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484216,
+          "archiveUrl": "https://songramernotebook.com/archives/484216",
+          "evidenceSnippetBn": "আলবদর বাহিনী পৃথকভাবে সরকারি আশেক মাহমুদ কলেজ হোস্টেলে ক্যাম্প স্থাপন করে। এখানে বহু মানুষ ধরে এনে জবাই করে হত্যা করার ঘটনা সম্পর্কে জানা যায়।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371033,
+          "archiveUrl": "https://songramernotebook.com/archives/371033",
+          "evidenceSnippetBn": "জামালপুরের সরকারি আশেক মাহমুদ কলেজের স্নাতক হোস্টেল ছিল আলবদর বাহিনীর ক্যাম্প। যুদ্ধাকালে তারা বহু লোককে ধরে এনে কলেজ এলাকাতেই জবাই করে হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol1",
+          "entryAuthorBn": null,
+          "page": "২৪৮-২৪৯",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371033,
+          "archiveUrl": "https://songramernotebook.com/archives/371033",
+          "evidenceSnippetBn": "যুদ্ধাকালে তারা বহু লোককে ধরে এনে কলেজ এলাকাতেই জবাই করে হত্যা করে।"
+        },
+        {
+          "sourceId": "biswas-2000",
+          "entryAuthorBn": null,
+          "page": "১০৬",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371033,
+          "archiveUrl": "https://songramernotebook.com/archives/371033",
+          "evidenceSnippetBn": "জামালপুরের সরকারি আশেক মাহমুদ কলেজের স্নাতক হোস্টেল ছিল আলবদর বাহিনীর ক্যাম্প।"
+        },
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আহমদ আজিজ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501119,
+          "archiveUrl": "https://songramernotebook.com/archives/501119",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধের সময় পাকিস্তানি হানাদার বাহিনীর এদেশীয় দোসর আলবদর বাহিনীর ক্যাম্প ছিল আশেক মাহমুদ কলেজের ডিগ্রি হোস্টেলে। আলবদর বাহিনীর এ ক্যাম্পটি নির্যাতনকেন্দ্র হিসেবে ব্যবহার করা হতো।"
+        }
+      ]
+    },
+    "jamalpur-bakshiganj-mass-grave": {
+      "summaryBn": "জামালপুরের বক্সীগঞ্জ (বকশীগঞ্জ) ইউনিয়নে একাধিক গণকবরের সন্ধান পাওয়া যায়, যেগুলো থেকে লাশ তুলে দাফন করা হয়। কয়েকটি গণকবর থেকে ৫০–৬০টি করে লাশ উত্তোলন করা হয়েছিল। আরও কয়েকটি গণকবর তখন তীব্র দুর্গন্ধের কারণে খোঁড়া সম্ভব হয়নি।",
+      "summaryEn": "Several mass graves were found in Bakshiganj (Boxiganj) Union of Jamalpur, and bodies were exhumed from them and reburied. Some of the graves each yielded 50–60 bodies. A number of other mass graves could not be dug up at the time because of the stench.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (দৈনিক বাংলা, ১০ মে ১৯৭২-এ প্রতিবেদিত)",
+        "displayEn": "1971 (reported in Dainik Bangla, 10 May 1972)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকটি গণকবর থেকে ৫০–৬০টি করে লাশ উত্তোলন; আরও কয়েকটি খোঁড়া যায়নি",
+        "displayEn": "50–60 bodies each exhumed from several graves; others left unexcavated",
+        "perSource": [
+          {
+            "sourceId": "hasan-2001",
+            "estimate": "50–60 bodies each from several graves",
+            "note": "Liberation War Museum compilation"
+          }
+        ]
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370999,
+          "archiveUrl": "https://songramernotebook.com/archives/370999",
+          "evidenceSnippetBn": "কয়েকটি কবর থেকে ৫০/৬০ টি করে লাশ তোলা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol3",
+          "entryAuthorBn": null,
+          "page": "০১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 370999,
+          "archiveUrl": "https://songramernotebook.com/archives/370999",
+          "evidenceSnippetBn": "জামালপুরের বক্সীগঞ্জ ইউনিয়নে বিভিন্ন গণকবর থেকে লাশ তুলে দাফন করা হয়। কয়েকটি কবর থেকে ৫০/৬০ টি করে লাশ তোলা হয়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-05-10",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 370999,
+          "archiveUrl": "https://songramernotebook.com/archives/370999",
+          "evidenceSnippetBn": "জামালপুরের বক্সীগঞ্জ ইউনিয়নে বিভিন্ন গণকবর থেকে লাশ তুলে দাফন করা হয়। কয়েকটি কবর থেকে ৫০/৬০ টি করে লাশ তোলা হয়। আরও কয়েকটি গণকবর দুর্গন্ধের কারণে সে সময় খোঁড়া যায়নি।"
+        }
+      ]
+    },
+    "jamalpur-rashidpur-ghat-killing-field": {
+      "summaryBn": "জামালপুর পৌর এলাকার রশিদপুর ঘাট দিয়ে পাকিস্তানি সেনারা নৌকায় ভাবকী, ঝাউগড়া, মাদারগঞ্জ, বালিজুড়ী প্রভৃতি এলাকায় হানা দিত; স্থানীয় রাজাকার ও আলবদর তাদের পথ দেখাত। মুক্তিসেনা সন্দেহে তরুণসহ বহু সাধারণ মানুষকে ধরে এনে ঘাটে বেয়নেটে নির্যাতনের পর গুলি করে হত্যা করে লাশ ঝিনাই নদীতে ফেলে দেওয়া হতো, যাদের আর খোঁজ মেলেনি। এ ঘাটে মুক্তিযোদ্ধারাও নিহত হন।",
+      "summaryEn": "Pakistani troops used Rashidpur Ghat in Jamalpur's municipal area to raid Bhabki, Jhaugara, Madarganj, Balijuri and other areas by boat, guided by local Razakars and Al-Badr. Young men suspected of being freedom fighters and many other civilians were brought to the ghat, tortured with bayonets, shot, and thrown into the Jhenai River; their bodies were never recovered. Freedom fighters were also killed at the ghat.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাস)",
+        "displayEn": "1971 (throughout the nine-month war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু সাধারণ মানুষ ও মুক্তিযোদ্ধা",
+        "displayEn": "Many civilians and freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Many civilians and freedom fighters",
+            "note": "Kaed-uz-Zaman entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "কায়েদ-উয-জামান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502972,
+          "archiveUrl": "https://songramernotebook.com/archives/502972",
+          "evidenceSnippetBn": "পাকসেনারা এসব অঞ্চল থেকে বহু সাধারণ মানুষকে ধরে নিয়ে গুলি করে হত্যা করে এবং মৃতদেহ নদীতে ফেলে দেয়। সেসব মৃতদেহের আর কোনো খোঁজ মেলেনি।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭১-৩৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371027,
+          "archiveUrl": "https://songramernotebook.com/archives/371027",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধ চলাকালে পাক সেনাবাহিনী এদেশীয় দোসর-আলবদরদের সহযোগিতায় জামালপুর জেলার রশিদপুর ঘাটকে এক বধ্যভূমিতে পরিণত করে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371027,
+          "archiveUrl": "https://songramernotebook.com/archives/371027",
+          "evidenceSnippetBn": "স্বাধীনতা যুদ্ধ চলাকালে পাক সেনাবাহিনী এদেশীয় দোসর-আলবদরদের সহযোগিতায় জামালপুর জেলার রশিদপুর ঘাটকে এক বধ্যভূমিতে পরিণত করে। এখানে তারা বহু বাঙালিকে ধরে হত্যা করেছে।"
+        }
+      ]
+    },
+    "jamalpur-banpara-fauti-graveyard-mass-grave": {
+      "summaryBn": "জামালপুর শহরের বনপাড়ায় কেন্দ্রীয় গোরস্থানের দক্ষিণ পাশের ফৌতি গোরস্থানে আগে বেওয়ারিশ লাশ দাফন করা হতো। মুক্তিযুদ্ধের নয় মাস আশেক মাহমুদ কলেজের ডিগ্রি হোস্টেলের আলবদর ক্যাম্পে নির্যাতনে নিহতদের লাশ এখানে এনে অগভীর গর্তে মাটিচাপা দেওয়া হতো বা ফেলে রাখা হতো। ১১ ডিসেম্বর জামালপুর মুক্ত হওয়ার পর এখানে বহু অগভীর কবরের সন্ধান মেলে এবং স্থানটি একাত্তরের গণকবর হিসেবে পরিচিতি পায়।",
+      "summaryEn": "The Fauti graveyard at Banpara, just south of Jamalpur town's central graveyard, had been used to bury unclaimed bodies. Throughout the war, Al-Badr dragged the bodies of people killed at their camp in the Ashek Mahmud College degree hostel here and buried them in shallow pits or left them exposed. After Jamalpur was freed on 11 December, many shallow graves were found, and the site has since been known as a 1971 mass grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (যুদ্ধের নয় মাস; ১১ ডিসেম্বর মুক্তির পর গণকবর শনাক্ত)",
+        "displayEn": "1971 (throughout the war; graves identified after liberation on 11 December)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মুক্তিকামী মানুষ",
+        "displayEn": "Many pro-liberation people",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Many pro-liberation people buried in shallow graves",
+            "note": "Ahmad Aziz entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Al-Badr (Ashraf Hossain, Abdul Mannan, Abdul Bari, Motahar Hossain et al.)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Recognised since liberation as a 1971 mass grave; now referred to as the freedom fighters' mass graveyard (মুক্তিযোদ্ধা গণকবরস্থান).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আহমদ আজিজ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501119,
+          "archiveUrl": "https://songramernotebook.com/archives/501119",
+          "evidenceSnippetBn": "১১ই ডিসেম্বর জামালপুর হানাদারমুক্ত হলে ফৌতি গোরস্থানে ছোট-বড় নানা আকারের কবরের মতো অগভীর গর্তের সন্ধান পাওয়া যায়। জামালপুরবাসী জানতে পারে যুদ্ধের নয় মাস আলবদর বাহিনী বহু মুক্তিকামী মানুষকে হত্যা করে এখানে কবরস্থ করে।"
+        },
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "কায়েদ-উয-জামান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 497316,
+          "archiveUrl": "https://songramernotebook.com/archives/497316",
+          "evidenceSnippetBn": "১৪ই আগস্ট রাতে পাক হানাদার ও তাদের দোসরদের নির্যাতনে নিহত কয়েকজনের মৃতদেহের সঙ্গে আমজাদ হােসেনকেও বনপাড়া সংলগ্ন ফৌতি গােরস্থানে (বর্তমানে মুক্তিযােদ্ধা গণকরবস্থান) ফেলে দেয়া হয়।"
+        }
+      ]
+    },
+    "jamalpur-piyarpur-river-ghat-killing-field": {
+      "summaryBn": "জামালপুর সদরের ইটাইল ইউনিয়নের পিয়ারপুরে মহারাজ শশীকান্ত উচ্চ বিদ্যালয়ে পাকিস্তানি বাহিনীর ক্যাম্প ছিল। বিদ্যালয় ও মির্জাপুরের পুরাতন গোরস্থানের মাঝামাঝি ব্রহ্মপুত্রের শাখার নদীর ঘাটে পাকসেনারা বিভিন্ন এলাকা থেকে লোকজন ধরে এনে হত্যা করত। নদী সরে যাওয়ায় ঘাটের কোনো চিহ্ন এখন নেই; সেখানে জনবসতি গড়ে উঠেছে।",
+      "summaryEn": "The Pakistan Army had a camp at Maharaj Shashikanta High School in Piyarpur, Itail Union, Jamalpur Sadar. At the river ghat on a branch of the Brahmaputra, between the school and the old graveyard at Mirzapur, soldiers killed people brought in from various areas. The river has since shifted and no trace of the ghat remains; the spot is now settled.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বিভিন্ন এলাকা থেকে আনা বহু মানুষ",
+        "displayEn": "Many people brought from various areas",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No trace remains; the former ghat is now a settlement and most residents are unaware of the killing site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "আহমদ আজিজ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500700,
+          "archiveUrl": "https://songramernotebook.com/archives/500700",
+          "evidenceSnippetBn": "এ ঘাটেই পাকসেনারা বিভন্ন এলাকা থেকে লোকজন ধরে এনে হত্যা করত।"
+        },
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371032,
+          "archiveUrl": "https://songramernotebook.com/archives/371032",
+          "evidenceSnippetBn": "জামালপুরের পিয়ারপুর গোরস্থানের কাছে নদীর ঘাটে ছিল পাকবাহিনীর অন্যতম বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371032,
+          "archiveUrl": "https://songramernotebook.com/archives/371032",
+          "evidenceSnippetBn": "জামালপুরের পিয়ারপুর গোরস্থানের কাছে নদীর ঘাটে ছিল পাকবাহিনীর অন্যতম বধ্যভূমি। পাকসেনারা এখানে অনেককে হত্যা করেছে।"
+        }
+      ]
+    },
+    "jamalpur-college-camp-killing-field": {
+      "summaryBn": "জামালপুরের একটি কলেজ ক্যাম্পে একাত্তরে বধ্যভূমি ছিল বলে মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যে উল্লেখ আছে। এলাকাবাসীর ভাষ্যমতে, পাকসেনা ও রাজাকাররা অসংখ্য নিরস্ত্র মানুষকে এখানে ধরে এনে নির্যাতনের পর হত্যা করত। সূত্রে কলেজটির নাম উল্লেখ নেই।",
+      "summaryEn": "Liberation War Museum records note a killing site at a 'college camp' in Jamalpur. According to local residents, Pakistani soldiers and Razakars brought countless unarmed people here, tortured and killed them. The source does not name the college.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য নিরস্ত্র মানুষ (এলাকাবাসীর ভাষ্য)",
+        "displayEn": "Countless unarmed people (according to local residents)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭১-৩৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371036,
+          "archiveUrl": "https://songramernotebook.com/archives/371036",
+          "evidenceSnippetBn": "একাত্তরে পাকসেনা ও তাঁদের দোসর রাজাকাররা এখানে অসংখ্য নিরস্ত্র-নিরাপরাধ মানুষকে ধরে আনতো এবং তাঁদের ওপর অমানুষিক নির্যাতন করে হত্যা করা হতো বলে এলাকাবাসীর কাছ থেকে জানা যায়।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371036,
+          "archiveUrl": "https://songramernotebook.com/archives/371036",
+          "evidenceSnippetBn": "জামালপুরের কলেজ ক্যাম্পেও বধ্যভূমি রয়েছে। একাত্তরে পাকসেনা ও তাঁদের দোসর রাজাকাররা এখানে অসংখ্য নিরস্ত্র-নিরাপরাধ মানুষকে ধরে আনতো এবং তাঁদের ওপর অমানুষিক নির্যাতন করে হত্যা করা হতো বলে এলাকাবাসীর কাছ থেকে জানা যায়।"
+        }
+      ]
+    },
+    "jamalpur-bakshiganj-gohati-mass-grave": {
+      "summaryBn": "বকশীগঞ্জের পুরাতন গোহাটিতে কয়েকজন মুক্তিযোদ্ধা ও মুক্তিযুদ্ধের পক্ষের মানুষকে হত্যা করে গণকবর দেওয়া হয়। ২৬ এপ্রিল বকশীগঞ্জ বাজারে ঢুকে পাকসেনারা ‘জয় বাংলা’ স্লোগান দেওয়ায় সংস্কৃতিকর্মী মহাদেব পালকে গুলি করে হত্যা করে; ১৬ সেপ্টেম্বর বকশীগঞ্জ-কামালপুর রোডের যুদ্ধে ধরা পড়া মুক্তিযোদ্ধা গাজী আসাদুজ্জামান, আবুল হাসেম ও তাহেরকে নির্যাতনের পর হত্যা করে এখানে পুঁতে রাখা হয়। ৯ নভেম্বর নাচনমহরি ইউনিয়নের চেয়ারম্যান মোখলেছকে বাজারে ঘুরিয়ে এনে এখানে প্রকাশ্যে গুলি করে হত্যা করা হয়। পাশের পুকুরের ভাঙনে গণকবরটি বিলীন হওয়ার পথে।",
+      "summaryEn": "Several freedom fighters and supporters of the liberation struggle were killed and buried in a mass grave at the old cattle market (Gohati) in Bakshiganj. On 26 April troops entering Bakshiganj bazar shot cultural activist Mahadeb Pal for chanting 'Joy Bangla'; freedom fighters Gazi Asaduzzaman, Abul Hashem and Taher, captured in the 16 September battle on the Bakshiganj–Kamalpur road, were tortured, shot and buried here. On 9 November Mokhles, chairman of Nachonmohori Union, was paraded through the bazar and shot in public at the site by an Al-Badr member on Pakistani orders. Erosion from an adjacent pond threatens the grave.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৬ এপ্রিল, ১৬ সেপ্টেম্বর ও ৯ নভেম্বর ১৯৭১",
+        "displayEn": "26 April, 16 September and 9 November 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকজন মুক্তিযোদ্ধা ও মুক্তিযুদ্ধের পক্ষের মানুষ (৫ জনের নাম উল্লিখিত)",
+        "displayEn": "Several freedom fighters and pro-liberation people (5 named)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Several freedom fighters and supporters; 5 named",
+            "note": "Rajab Bakshi entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "মহাদেব পাল",
+        "গাজী আসাদুজ্জামান",
+        "আবুল হাসেম",
+        "তাহের",
+        "মোখলেছ"
+      ],
+      "memorialStatus": "Unprotected; houses surround three sides and erosion from a derelict pond on the fourth side threatens to erase the grave.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "রজব বকশী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500986,
+          "archiveUrl": "https://songramernotebook.com/archives/500986",
+          "evidenceSnippetBn": "বকশীগঞ্জ গোহাটি গণকবর (বকশীগঞ্জ, জামালপুর) জামালপুর জেলার বকশীগঞ্জ উপজেলার পুরাতন গোহাটিতে অবস্থিত। এখানে কয়েকজন মুক্তিযোদ্ধা ও মুক্তিযুদ্ধের পক্ষের লোককে গুলি করে হত্যা করে গণকবর দেয়া হয়।"
+        }
+      ]
+    },
+    "jamalpur-bakshiganj-nm-high-school-killing-field": {
+      "summaryBn": "বকশীগঞ্জে অনুপ্রবেশের পর পাকিস্তানি বাহিনী ইউনিয়ন পরিষদ ভবনে মেজর আইয়ুব খানের অধীনে চার কোম্পানি সৈন্যের ক্যাম্প স্থাপন করে। ক্যাম্পের পশ্চিমে বকশীগঞ্জ এন এম উচ্চ বিদ্যালয় মাঠের উত্তর পাশে শান্তি কমিটি, রাজাকার ও আলবদরের সহায়তায় আওয়ামী লীগ কর্মী, মুক্তিযোদ্ধা ও সাধারণ মানুষকে হত্যা করে পুঁতে রাখা বা কূপে ফেলা হতো; যুদ্ধাহত মুক্তিযোদ্ধা গাজী আসাদুজ্জামানকে নির্যাতনের পর এখানে গুলি করে হত্যা করা হয়। স্বাধীনতার পর খননে হাড়, মাথার খুলি এবং নারীদের কাপড় ও অলংকার পাওয়া যায়; বধ্যভূমিটি সংরক্ষিত এবং এখানে স্মৃতিস্তম্ভ রয়েছে।",
+      "summaryEn": "After entering Bakshiganj, the Pakistan Army set up a four-company camp under Major Ayub Khan in the Union Parishad building. On the north side of the Bakshiganj N. M. High School field, west of the camp, Awami League activists, freedom fighters and civilians were killed with the help of the Peace Committee, Razakars and Al-Badr and buried or thrown into a well; wounded freedom fighter Gazi Asaduzzaman was tortured and then shot here. Excavations after independence found bones, skulls and women's clothing and ornaments; the site is preserved and has a memorial.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "কয়েকজন মুক্তিযোদ্ধাসহ বহু নিরপরাধ মানুষ",
+        "displayEn": "Many civilians including several freedom fighters",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol6",
+            "estimate": "Many innocent people including several freedom fighters",
+            "note": "Rajab Bakshi entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army (Major Ayub Khan)",
+        "Peace Committee",
+        "Razakars",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "গাজী আসাদুজ্জামান"
+      ],
+      "memorialStatus": "Preserved; a memorial pillar (স্মৃতিস্তম্ভ) stands at the site.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol6",
+          "entryAuthorBn": "রজব বকশী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500956,
+          "archiveUrl": "https://songramernotebook.com/archives/500956",
+          "evidenceSnippetBn": "এ ক্যাম্পের পশ্চিম পাশে বকশীগঞ্জ এন এম উচ্চ বিদ্যালয়। বিদ্যালয় মাঠের উত্তর পাশে একটি বধ্যভূমি ছিল। এ বধ্যভূমিতে পাকিস্তানি বাহিনী বিভিন্ন সময়ে অনেক মানুষকে হত্যা করে।"
+        }
+      ]
+    },
+    "jamalpur-dhanua-kamalpur-mass-grave": {
+      "summaryBn": "ভারত সীমান্তের কাছে বকশীগঞ্জের কামালপুরে পাকিস্তানি বাহিনীর কংক্রিট বাংকারঘেরা সুরক্ষিত ঘাঁটিতে একটি নির্যাতনকেন্দ্র ও একটি নারী নির্যাতন কেন্দ্র ছিল। শান্তি কমিটি, আলবদর ও রাজাকারদের সহায়তায় মুক্তিযোদ্ধা, স্বাধীনতার পক্ষের মানুষ ও নারীদের ধরে এনে নির্যাতনের পর হত্যা করে ধানুয়া কামালপুর বাজারের পশ্চিম পাশের গণকবরে পুঁতে রাখা হতো। ৪ ডিসেম্বর ঘাঁটির পতনের দিন একটি বাংকারকক্ষে ১৬ জন নারীর লাশ পাওয়া যায়। গণকবরটি দেয়ালঘেরা ও সংরক্ষিত, সেখানে স্মৃতিসৌধ নির্মিত হয়েছে।",
+      "summaryEn": "The Pakistan Army's fortified base of concrete bunkers at Kamalpur, Bakshiganj, near the Indian border, held a torture centre and a centre for the abuse of women. With help from the Peace Committee, Al-Badr and Razakars, freedom fighters, pro-liberation civilians and women were seized, tortured, killed and buried in the mass grave west of Dhanua Kamalpur Bazar. When the base fell on 4 December, the bodies of 16 women were found in a bunker room. The walled grave is preserved and has a memorial.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "এপ্রিল – ৪ ডিসেম্বর ১৯৭১",
+        "displayEn": "April – 4 December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (মুক্তির দিনে বাংকারে ১৬ জন নারীর লাশ)",
+        "displayEn": "Countless victims (bodies of 16 women found in a bunker on liberation day)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "Countless; 16 women's bodies found in a bunker on 4 December",
+            "note": "Rajab Bakshi entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "EPCAF / Militia",
+        "Peace Committee",
+        "Al-Badr",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Preserved within high boundary walls; a memorial (স্মৃতিসৌধ) has been built.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "রজব বকশী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500018,
+          "archiveUrl": "https://songramernotebook.com/archives/500018",
+          "evidenceSnippetBn": "কামালপুর মুক্তদিবসে বাংকারের একটি কক্ষে ১৬ জন নারীর রক্তাক্ত লাশ পাওয়া যায়। চারপাশে উঁচু দেয়াল দিয়ে গণকবরটি সংরক্ষিত ও একটি স্মৃতিসৌধ নির্মিত হয়েছে।"
+        }
+      ]
+    },
+    "jamalpur-kamalpur-epr-camp-killing-field": {
+      "summaryBn": "ভারত সীমান্তবর্তী বকশীগঞ্জ এলাকায় পাকিস্তানি বাহিনীর তিনটি ক্যাম্পের মধ্যে সবচেয়ে গুরুত্বপূর্ণ ও সুরক্ষিত ছিল কামালপুর ইপিআর ক্যাম্প। জামালপুরের বিভিন্ন এলাকা থেকে মুক্তিযোদ্ধা, আওয়ামী লীগ কর্মী ও সাধারণ মানুষকে ধরে এনে নির্যাতনের পর এখানে হত্যা করা হয় এবং বহু নারীকে নির্যাতন শেষে হত্যা করা হয়। ৪ ডিসেম্বর ক্যাম্পটি মুক্তিযোদ্ধাদের দখলে আসে; স্বাধীনতার পর এখানে বহু মৃতদেহ পাওয়া যায়, এবং বধ্যভূমিটি এখন সংরক্ষিত।",
+      "summaryEn": "Of the three Pakistan Army camps in the border area of Bakshiganj, the Kamalpur EPR camp was the most important and heavily fortified. Freedom fighters, Awami League activists and civilians seized from across Jamalpur were tortured and killed here, and many women were abused and killed. The camp fell to freedom fighters on 4 December; many bodies were found after independence and the killing field is now preserved.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৪ ডিসেম্বর ক্যাম্পের পতন)",
+        "displayEn": "1971 (camp captured on 4 December)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless victims",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Countless people killed; many bodies found after independence",
+            "note": "Rajab Bakshi entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Preserved; located beside the Kamalpur EPR Camp memorial.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "রজব বকশী",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498033,
+          "archiveUrl": "https://songramernotebook.com/archives/498033",
+          "evidenceSnippetBn": "এ ক্যাম্পে পাকবাহিনী বিভিন্ন সময় অসংখ্য মানুষকে হত্যা করে। অনেক নারীকে পাশবিক নির্যাতন শেষে এ বধ্যভূমিতে হত্যা করা হয়। স্বাধীনতার পর এ বধ্যভূমিতে অনেক মানুষের মৃতদেহ পাওয়া যায়।"
+        }
+      ]
+    },
+    "jamalpur-adarvita-nagar-massacre": {
+      "summaryBn": "মাদারগঞ্জের আদারভিটা ইউনিয়নের নগর ও নলকা গ্রামে রাজাকারদের সহায়তায় লঞ্চে আসা পাকিস্তানি সেনারা ভোরে আক্রমণ চালিয়ে খাল ও গর্তে লুকিয়ে থাকা গ্রামবাসীদের গুলি করে হত্যা করে, বাড়িঘর পুড়িয়ে দেয় এবং নারীদের ওপর নির্যাতন চালায়। জ্ঞানকোষ অনুযায়ী ঘটনাটি ২৯ অক্টোবর ১৯৭১-এর, এতে ৯ জন হতাহত হন; মুক্তিযুদ্ধ কোষ ঘটনাটিকে সেপ্টেম্বরের বলে উল্লেখ করে ছয় শহীদের গণকবরের কথা বলে। নিহতদের নগর-কালীবাড়ি মোড়ের রাস্তার পাশে দাফন করা হয়, যা পরে পাকা সড়কের নিচে চাপা পড়েছে।",
+      "summaryEn": "In Nagar and Nalka villages of Adarvita Union, Madarganj, Pakistani troops who arrived by launch with Razakar guidance attacked at dawn, shooting villagers hiding in a canal and pits, burning homes and abusing women. The Gyankosh dates the attack to 29 October 1971 and counts 9 killed or wounded; the Muktijuddho Kosh places it in September and describes a mass grave of six martyrs. The dead were buried beside the Nagar–Kalibari road, and the graves now lie beneath the paved road.",
+      "date": {
+        "iso": "1971-10-29",
+        "displayBn": "২৯ অক্টোবর ১৯৭১ (৩ রমজান; মুক্তিযুদ্ধ কোষ মতে সেপ্টেম্বর ১৯৭১)",
+        "displayEn": "29 October 1971 (3 Ramadan; Muktijuddho Kosh says September 1971)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৯ জন হতাহত (জ্ঞানকোষ); ৬ শহীদের গণকবর (মুক্তিযুদ্ধ কোষ)",
+        "displayEn": "9 killed or wounded (Gyankosh); mass grave of 6 martyrs (Muktijuddho Kosh)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol1",
+            "estimate": "9 killed or wounded (7 from Nagar, 2 from Nalka)",
+            "note": "Rafiqul Islam Irfan entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "6 martyrs buried in a mass grave",
+            "note": "Hasina Ahmed entry; dates the incident to September"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "আব্দুল গনি",
+        "নূর হোসেন",
+        "আব্দুল কদ্দুছ",
+        "ঘুতা",
+        "মেছের মণ্ডল",
+        "মেছের আলী"
+      ],
+      "memorialStatus": "No memorial; the graves of Abdul Gani, Abdul Kuddus and Nur Hossain lie beneath the paved road, and Ghuta's grave is unprotected.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol1",
+          "entryAuthorBn": "রফিকুল ইসলাম ইরফান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 496843,
+          "archiveUrl": "https://songramernotebook.com/archives/496843",
+          "evidenceSnippetBn": "নগর গ্রামের ৭ জন ও নলকা গ্রামের ২ জনসহ মােট ৯ জনকে হতাহত করার পর রাজাকার ও হানাদার বাহিনী এগিয়ে যায় পশ্চিম দিকে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "হাসিনা আহমেদ",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485868,
+          "archiveUrl": "https://songramernotebook.com/archives/485868",
+          "evidenceSnippetBn": "ঘটনার দুই-তিন পর অন্য গ্রাম থেকে লোকজন এসে ছয়জন শহীদের লাশ একটি ডোবা থেকে তুলে রাস্তার পাশে গণকবর দেয়। কিন্তু আজ এই গণ কবরের ওপর নির্মিত হয়েছে পাকা সড়ক। ফলে শহীদদের এই গণ কবরটি পাকা রাস্তার নিচে চাপা পড়ে আছে।"
+        }
+      ]
+    },
+    "jamalpur-bahadurabad-ferry-ghat-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধ চলাকালে জামালপুরের দেওয়ানগঞ্জের বাহাদুরাবাদ ফেরিঘাট এলাকা পাকিস্তানি বাহিনীর একটি বধ্যভূমি ছিল। মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্য অনুযায়ী, পাকসেনারা এখানে অসংখ্য মানুষকে গুলি করে হত্যা করে।",
+      "summaryEn": "During the Liberation War the Bahadurabad ferry ghat area in Dewanganj, Jamalpur, was a Pakistan Army killing site. According to records compiled by the Liberation War Museum, soldiers shot countless people there.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless people",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭১",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371031,
+          "archiveUrl": "https://songramernotebook.com/archives/371031",
+          "evidenceSnippetBn": "একাত্তরে মুক্তিযুদ্ধ চলাকালে জামালপুরের দেওয়ানগঞ্জের বাহাদুরাবাদ ফেরিঘাট এলাকায় পাকসেনারা অসংখ্য মানুষকে নির্মমভাবে গুলিকরে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371031,
+          "archiveUrl": "https://songramernotebook.com/archives/371031",
+          "evidenceSnippetBn": "একাত্তরে মুক্তিযুদ্ধ চলাকালে জামালপুরের দেওয়ানগঞ্জের বাহাদুরাবাদ ফেরিঘাট এলাকায় পাকসেনারা অসংখ্য মানুষকে নির্মমভাবে গুলিকরে হত্যা করেছে।"
+        }
+      ]
+    },
+    "jamalpur-islampur-goalar-ghat-killing-field": {
+      "summaryBn": "জামালপুরের ইসলামপুর থানার গোয়ালার ঘাট (গোয়লার ঘাট) মুক্তিযুদ্ধকালে একটি বধ্যভূমি ছিল। মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্য অনুযায়ী, এখানে বহু নিরীহ বাঙালিকে হত্যা করা হয়।",
+      "summaryEn": "Goalar Ghat in Islampur thana, Jamalpur, was a killing site during the Liberation War. According to records compiled by the Liberation War Museum, many unarmed Bengalis were killed there.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু নিরীহ বাঙালি",
+        "displayEn": "Many unarmed Bengalis",
+        "perSource": []
+      },
+      "perpetrators": [],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "hasan-2001",
+          "entryAuthorBn": null,
+          "page": "৩৭১-৩৭২",
+          "archiveId": "songramernotebook",
+          "archivePostId": 371030,
+          "archiveUrl": "https://songramernotebook.com/archives/371030",
+          "evidenceSnippetBn": "জামালপুরের ইসলামপুর থানার গোয়লার ঘাট ছিল আরেকটি বধ্যভূমি।"
+        },
+        {
+          "sourceId": "daily-bangla-1972-02-12",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 371030,
+          "archiveUrl": "https://songramernotebook.com/archives/371030",
+          "evidenceSnippetBn": "জামালপুরের ইসলামপুর থানার গোয়লার ঘাট ছিল আরেকটি বধ্যভূমি। এই বধ্যভূমিতে জীবন দিতে হয়েছে বহু নিরীহ বাঙালীকে।"
+        }
+      ]
+    }
+  }
+}

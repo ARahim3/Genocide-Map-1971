@@ -1,0 +1,1149 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.004.003",
+    "district": "Jashore",
+    "districtBn": "যশোর",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "jashore-shankarpur-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের সময় যশোর সদরের দক্ষিণ পাশে শংকরপুরের নির্জন সরকারি হাঁস-মুরগি খামারটি স্থানীয় বিহারিদের একটি দলের হত্যাকেন্দ্রে পরিণত হয়। রেলস্টেশন, বনগাঁ সীমান্তসহ নানা এলাকা থেকে বাঙালি ও মুক্তিযোদ্ধাদের ধরে এনে নির্যাতনের পর হত্যা করে খামারের ৪ ও ৫ নং শেডে পুঁতে রাখা হতো; মরা মুরগি ফেলার কুয়াটিও লাশে ভরে যায়। স্বাধীনতার পর ভারতীয় সেনাবাহিনী এখান থেকে কয়েক ট্রাক হাড়গোড় সরিয়ে নেয়, আর ১৯৯২ সালে যশোরের সাংস্কৃতিক কর্মীরা এখানে একটি স্মৃতিস্তম্ভ নির্মাণ করেন।",
+      "summaryEn": "During the war the isolated government poultry farm at Shankarpur, on the southern side of Jashore Sadar, became a killing site run by a group of local Bihari collaborators. Bengalis and freedom fighters seized at the railway station, the Bongaon border and elsewhere were tortured, killed and buried in sheds 4 and 5, and a well used for dead poultry filled with bodies. After liberation the Indian Army removed several truckloads of bones, and Jashore cultural activists built a memorial at the site in 1992.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য (শত শত মানুষ)",
+        "displayEn": "Countless (hundreds of people)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Countless people (অসংখ্য)",
+            "note": "Mohsin Hossain entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Hundreds killed (শত শত)",
+            "note": "Fakhre Alam entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators (Habib, Tonia, Kalua, Ramzan, Mostafa)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Memorial built in 1992 by Jashore cultural activists; organisations pay tribute here every 14 December.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "মহসিন হোসাইন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503376,
+          "archiveUrl": "https://songramernotebook.com/archives/503376",
+          "evidenceSnippetBn": "খামারের ৪ ও ৫ নং শেডে যেখানে মুরগি রাখা হতো, সেখানেই মানুষ হত্যা করে পুঁতে রাখা হতো। যেসব বিহারি এখানে হত্যাকাণ্ড চালায়, তারা হলো হাবিব, টনিয়া, কালুয়া, রমজান, মোস্তফা প্রমুখ।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ফখরে আলম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485581,
+          "archiveUrl": "https://songramernotebook.com/archives/485581",
+          "evidenceSnippetBn": "দেশের অন্যতম বধ্যভূমি যশোরের শঙ্করপুর সরকারি হাঁস-মুরগি খামার। এই বধ্যভূমিতে বিহারিরা শত শত মানুষকে হত্যা করেছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485463,
+          "archiveUrl": "https://songramernotebook.com/archives/485463",
+          "evidenceSnippetBn": "মরা হাঁস-মুরগি ফেলার জন্য ব্যবহৃত কূপের মধ্যে নিরীহ বাঙালিদের হত্যা করে ফেলা দেয়া হতো। কালিতলা মুরগি খামারে চাকরিরত আক্কাস শেখ জানান, স্বাধীনতার পর তিনি এখানে এসে মানুষের ছড়ানো-ছিটানো অনেক হাড়গোড় দেখতে পান।"
+        }
+      ]
+    },
+    "jashore-sarathi-mill-bhairab-killing-field": {
+      "summaryBn": "যশোর সদর থেকে প্রায় সাড়ে ৩ কিলোমিটার দূরে সারথি মিলের পাশে ভৈরব নদীর তীরে এই বধ্যভূমির অবস্থান। মুক্তিযুদ্ধের সময় যশোরে বসবাসরত বিহারিরা পাকিস্তানি বাহিনীর সঙ্গে মিলে এখানে বাঙালিদের গুলি করে বা জবাই করে হত্যা করত; আশপাশের মানুষ প্রায় প্রতি রাতে গুলির শব্দ শুনতেন। এখানে কতজনকে হত্যা করা হয়েছে তার সঠিক হিসাব পাওয়া যায় না।",
+      "summaryEn": "This killing field lies on the bank of the Bhairab River beside Sarathi Mill, about 3.5 km from Jashore Sadar. During the war Biharis living in Jashore, acting together with the Pakistani forces, shot or slaughtered Bengalis here, and local residents heard gunfire almost every night. The number of people killed at the site has never been established.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সঠিক সংখ্যা অজানা)",
+        "displayEn": "Many people (exact number unknown)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol10",
+            "estimate": "Many killed; exact number cannot be determined",
+            "note": "Mohsin Hossain entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol10",
+          "entryAuthorBn": "মহসিন হোসাইন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503867,
+          "archiveUrl": "https://songramernotebook.com/archives/503867",
+          "evidenceSnippetBn": "যশোরে বসবাসরত বিহারিরা পাকিস্তানিদের সঙ্গে মিলে এ হত্যাকাণ্ড ঘটায়। তারা জবাই করে কিংবা গুলি করে বাঙালিদের হত্যা করত।"
+        }
+      ]
+    },
+    "jashore-rupdia-nilkuthi-killing-field": {
+      "summaryBn": "যশোর শহর থেকে প্রায় ১০ কিলোমিটার পূর্বে রূপদিয়া বাজারের কাছে ভৈরব নদের তীরের পুরোনো নীলকুঠি মুক্তিযুদ্ধের সময় বধ্যভূমিতে পরিণত হয়। রাজাকাররা নীলকুঠি ও আওয়ামী লীগ নেতা ডা. রোস্তম আলীর বাড়ি দখল করে ক্যাম্প বসায়; বিভিন্ন এলাকা থেকে মুক্তিযোদ্ধা, সাধারণ মানুষ ও শরণার্থীদের ধরে এনে নির্যাতনের পর নদীতীরে গুলি বা জবাই করে হত্যা করা হতো এবং লাশ নীলকুঠির চৌবাচ্চায় বা নদীতে ফেলা হতো। নিহতের সঠিক সংখ্যা জানা যায়নি; বধ্যভূমির জায়গায় এখন ঘরবাড়ি উঠেছে এবং স্থানীয় মুক্তিযোদ্ধারা এখানে স্মৃতিসৌধ নির্মাণের দাবি জানিয়েছেন।",
+      "summaryEn": "The ruined indigo factory (Nilkuthi) near Rupdia Bazar on the Bhairab River, about 10 km east of Jashore town, became a killing field in 1971. Razakars set up a camp in the Nilkuthi and in the seized house of Awami League leader Dr. Rostam Ali; freedom fighters, civilians and fleeing refugees brought from various places were tortured and then shot or slaughtered on the riverbank, their bodies dumped in the factory's vats or the river. The number of victims is unknown; buildings now stand on much of the site and local freedom fighters have called for a memorial.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধের নয় মাস)",
+        "displayEn": "1971 (throughout the nine months of war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য/অগণিত মানুষ (সঠিক সংখ্যা অজানা)",
+        "displayEn": "Countless people (exact number unknown)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol9",
+            "estimate": "Countless civilians and freedom fighters; exact number unknown",
+            "note": "Mohsin Hossain entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Innumerable people (অগণিত)",
+            "note": "Rafiqul Akbar entry"
+          },
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "Numerous youths and freedom fighters",
+            "note": "Uncredited Songramer Notebook post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars (Afsar 'Jallad' of Narendrapur, commander Golam Hossain of Kachua, Mozahar Ali, Lutfar Ali, Wazed Ali)",
+        "Local non-Bengali (Bihari) collaborators",
+        "Al-Badr",
+        "Al-Shams",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মাফুজুল হক",
+        "গোলাম মোস্তফা",
+        "ওজিয়ার রহমান",
+        "গফুর আলি মৃধা",
+        "শানাল (কচুয়া)",
+        "গহর আলি (বনগা)",
+        "নুরুল হুদা (ইস্পাহানি কোম্পানি)",
+        "আবদুল জলিল (গমতিতলা)",
+        "মোস্তফা মৌলভী (চাউলদিয়া)",
+        "হোসেন আলী খান (কচুয়া)",
+        "নুরুল ইসলাম (হাটবিলা)"
+      ],
+      "memorialStatus": "No memorial; the site has been built over and only ruined walls of the Nilkuthi remain. Local freedom fighters have demanded a memorial.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol9",
+          "entryAuthorBn": "মহসিন হোসাইন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 503214,
+          "archiveUrl": "https://songramernotebook.com/archives/503214",
+          "evidenceSnippetBn": "এই নীলকুঠি ও স্থানীয় আওয়ামী লীগ নেতা ডাক্তার রোস্তম আলীর বাড়ি দখল করে রাজাকাররা তাদের ক্যাম্প স্থাপন করে। রাজাকার বাহিনীর সদস্যরা বিভিন্ন স্থান থেকে সাধারণ মানুষ ও মুক্তিযোদ্ধাদের ধরে এনে এ ক্যাম্পে নির্যাতন করত। এরপর তাদের নদীতীরে নিয়ে কখনো জবাই করে, কখনো বা গুলি করে হত্যা করা হতো।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "রফিকুল আকবর",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484946,
+          "archiveUrl": "https://songramernotebook.com/archives/484946",
+          "evidenceSnippetBn": "রাজাকাররা বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে এই নীল কুঠিতে হত্যা করে ফেলে রেখেছিল।"
+        },
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372043,
+          "archiveUrl": "https://songramernotebook.com/archives/372043",
+          "evidenceSnippetBn": "চাউলদিয়া গ্রামের মোস্তফা মৌলভী কচুয়ার হোসেন আলী খান, হাটবিলা গ্রামের নুরুল ইসলামসহ নাম না জানা অনেক মুক্তিযোদ্ধাকে এখানে হত্যা করা হয়।"
+        }
+      ]
+    },
+    "jashore-murli-massacre": {
+      "summaryBn": "এপ্রিলের শুরুতে পাকিস্তানি সেনারা যশোর ক্যান্টনমেন্ট থেকে বেরিয়ে শহরের উপকণ্ঠ মুড়লিতে ঘাঁটি গাড়ে। মুক্তিযুদ্ধ কোষের বিবরণ অনুযায়ী ৫ এপ্রিল মনিরামপুর থেকে ট্রাকে শহরে আসা স্বাধীনতাকামী মানুষের ওপর সেনারা গুলি চালালে শতাধিক মানুষ নিহত হন এবং বিহারিদের সহায়তায় তাঁদের মোড়ের তেলপাম্পের পেছনে মাটিচাপা দেয়া হয়; জ্ঞানকোষের ভুক্তিতে ৬ এপ্রিল একদিনেই ৩৫-৪০ জনকে হত্যা করে পুঁতে রাখার উল্লেখ আছে। শহিদ নামের এক বিহারি জল্লাদ এখানে নিয়মিত মানুষ হত্যা করত। গণকবরটিতে কোনো স্মৃতিচিহ্ন নেই।",
+      "summaryEn": "In early April the Pakistan Army moved out of Jashore Cantonment and set up a base at Murli on the outskirts of the town. According to the Muktijuddho Kosh entry, on 5 April troops fired on pro-independence people entering the town by truck from Manirampur, killing more than a hundred, whose bodies were buried behind the fuel station at the junction with Bihari help; the Gyankosh entry records 35–40 people killed and buried here on a single day, 6 April. A Bihari executioner named Shahid regularly carried out killings at the site, which bears no memorial.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "৫–৬ এপ্রিল ১৯৭১ (সূত্রভেদে) ও পরবর্তী সময়",
+        "displayEn": "5–6 April 1971 (sources differ) and afterwards"
+      },
+      "casualties": {
+        "min": 35,
+        "max": null,
+        "displayBn": "৩৫–৪০ জন (৬ এপ্রিল, জ্ঞানকোষ) থেকে শতাধিক (৫ এপ্রিল, মুক্তিযুদ্ধ কোষ)",
+        "displayEn": "35–40 (6 April, Gyankosh) to more than 100 (5 April, Muktijuddho Kosh)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol8",
+            "estimate": "35–40 killed and buried on 6 April; many more over the war",
+            "note": "Mohsin Hossain entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "More than 100 killed on 5 April ('শত শহীদ')",
+            "note": "Compilation entry [২৬১]"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators (executioner Shahid)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; many people are unaware that the site is a mass grave (per Muktijuddho Kosh entry).",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol8",
+          "entryAuthorBn": "মহসিন হোসাইন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 502412,
+          "archiveUrl": "https://songramernotebook.com/archives/502412",
+          "evidenceSnippetBn": "৬ই এপ্রিল একদিনেই ৩৫-৪০ জনকে হত্যা করে পুঁতে রাখা হয়। বিহারি জল্লাদ শহিদ এখানে নিয়মিত মানুষ হত্যা করত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485425,
+          "archiveUrl": "https://songramernotebook.com/archives/485425",
+          "evidenceSnippetBn": "৫ এপ্রিল মনিরামপুর এলাকা থেকে স্বাধীনতাকামী মানুষ ট্রাকযোগে শহরে প্রবেশের সময় সেনাবাহিনী তাদের ওপর গুলি ছোড়ে। পাকসেনাদের বেপরোয়া গুলিতে সেদিন শতাধিক মানুষ প্রায় হারায়। বিহারিদের সহায়তায় এ লাশগুলো মাটিচাপা দেয়া হয় এ স্থানে।"
+        }
+      ]
+    },
+    "jashore-birampur-killing-field": {
+      "summaryBn": "যশোর শহরের উত্তরে বিরামপুর গ্রামে ভৈরব নদের তীরে প্রায় ৬ বিঘা জমির ওপর কার্তিক চন্দ্র দে'র বাড়িটি যুদ্ধের শুরুতে তিনি ভারতে চলে গেলে ফাঁকা পড়ে থাকে। যশোর নিউ মার্কেট এলাকার আহমদ বিহারির নেতৃত্বে গঠিত একটি বাহিনী বিভিন্ন স্থান থেকে বাঙালিদের এই বাড়িতে ধরে এনে হত্যা করত এবং লাশ বাড়ির কুয়ায় ফেলত; কুয়া ভরে গেলে পাশে গর্ত খুঁড়ে মাটিচাপা দেয়া হতো। স্বাধীনতার পর ফিরে এসে কার্তিক চন্দ্র বাড়িজুড়ে মানুষের খুলি, হাড় ও ছেঁড়া কাপড় পান এবং কুয়া থেকে ১০টি মাথার খুলি উদ্ধার করা হয়।",
+      "summaryEn": "Kartik Chandra De's six-bigha homestead on the Bhairab riverbank at Birampur, north of Jashore town, stood empty after he left for India early in the war. A gang of Biharis led by Ahmed Bihari of the Jashore New Market area brought Bengalis from various places to the house and killed them, throwing the bodies into the well and, when it filled, burying them in pits beside it. Returning after liberation, Kartik Chandra found the compound strewn with skulls, bones and torn clothing, and ten skulls were recovered from the well.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (কুয়া থেকে ১০টি মাথার খুলি উদ্ধার)",
+        "displayEn": "Countless people (10 skulls recovered from the well)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "Countless killed; 10 skulls and bones recovered from the well",
+            "note": "Mohsin Hossain entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "A large killing field; well filled with bodies, more buried in pits",
+            "note": "Fakhre Alam and Dr. M. A. Hasan entries"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators (led by Ahmed Bihari)"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "The well and burial pits remain at the house (per Muktijuddho Kosh entry); no memorial is mentioned.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মহসিন হোসাইন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501559,
+          "archiveUrl": "https://songramernotebook.com/archives/501559",
+          "evidenceSnippetBn": "বাড়ির একটি কুয়ার মধ্যে বিহারিরা মানুষকে হত্যা করে লাশ ফেলে দিত। সেখান থেকে ১০টি মাথার খুলি ও হাড়গোড় উদ্ধার করা হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ফখরে আলম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485244,
+          "archiveUrl": "https://songramernotebook.com/archives/485244",
+          "evidenceSnippetBn": "যশোর শহর থেকে ৬ কি. মি. উত্তরে বিরামপুর গ্রামের ভৈরব নদের পাশে ৬ বিঘা অরণ্যঘেরা বাড়িতে একাত্তরে আহমেদ বিহারির নেতৃত্বে বিহারি যুবকরা অন্যান্য বাঙালিকে জবাই করে হত্যা করে। হত্যার পর লাশ তারা কুয়ায় ফেলে দিত।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম. এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484311,
+          "archiveUrl": "https://songramernotebook.com/archives/484311",
+          "evidenceSnippetBn": "কার্তিক চন্দ্র দের বাড়ির পাশে কুয়ার মধ্যে আবিষ্কৃত হয়েছে ’৭১-এর একটি গনকবর। বিহারিরা এখানকার নিরীহ বাঙালিদের হত্যা করে লাশগুলো এই কুয়োর মধ্যে ফেলে দিত।"
+        }
+      ]
+    },
+    "jashore-chanchra-raypara-killing-field": {
+      "summaryBn": "যশোর রেলস্টেশনের দক্ষিণে চাঁচড়া রায়পাড়া এলাকা ছিল বিহারি-অধ্যুষিত; ইসমাইল, ভোলা ও জুবায়ের কলোনির প্রায় শতাধিক বিহারি যুবক একটি বাহিনী গড়ে তোলে। তারা রেলস্টেশন, বেনাপোল বাসস্ট্যান্ড ও সদর রাস্তা থেকে বাঙালিদের ধরে এনে আটকে রেখে নির্যাতন ও সম্পদ লুট করে গলা কেটে বা গুলি করে হত্যা করত; একটি ডোবাতেও বহু লাশ ফেলা হয়। ৬ ডিসেম্বর তৎকালীন দারোগা মোকাররম হোসেন বাড়ি ফিরে চারদিকে গলিত লাশ দেখতে পান; স্বাধীনতার পর এখান থেকে এক ট্রাক কঙ্কাল সাভারে নেয়া হয় এবং বাড়িঘর নির্মাণের সময়ও হাড়গোড় উঠে আসে।",
+      "summaryEn": "Chanchra Raypara, south of Jashore railway station, was a Bihari-majority area in 1971, where around a hundred young Biharis from the Ismail, Bhola and Jubayer colonies formed an armed gang. They seized Bengalis at the railway station, the Benapole bus stand and on the main road, held and tortured them, robbed them and killed them by shooting or cutting their throats; many bodies were also dumped in a pond. Former police officer Mokarram Hossain found rotting bodies everywhere on returning home on 6 December; after liberation a truckload of skeletons was taken to Savar, and bones surfaced later during house construction.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (৬ ডিসেম্বর এলাকায় অসংখ্য লাশ দেখা যায়)",
+        "displayEn": "1971 (numerous bodies found on 6 December)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "শত শত বাঙালি",
+        "displayEn": "Hundreds of Bengalis",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol3",
+            "estimate": "Hundreds of Bengalis (শতশত)",
+            "note": "Mohsin Hossain entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many killed; a truckload of skeletons taken to Savar",
+            "note": "Dr. M. A. Hasan entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Local non-Bengali (Bihari) collaborators (Kana Rashid, Tonia, Habib, Hasan, Ramzan and others)",
+        "Razakars"
+      ],
+      "namedMartyrs": [
+        "মাহবুক (দারোগা)",
+        "নুরুল হুদা"
+      ],
+      "memorialStatus": "Unmarked; remains were lost under later housing (per Muktijuddho Kosh entry). A truckload of skeletons was taken to Savar.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol3",
+          "entryAuthorBn": "মহসিন হোসাইন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498940,
+          "archiveUrl": "https://songramernotebook.com/archives/498940",
+          "evidenceSnippetBn": "বিহারিরা এখানে শতশত বাঙালিকে হত্যা করে তাদের লাশ মাটিতে পুঁতে রাখে। দেশ স্বাধীন হওয়ার পর এখানে বাড়িঘর নির্মাণ করার সময় বহু মানুষের কাঙ্কাল, হাড়, মাথার খুলি ইত্যাদি উঠে আসে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484524,
+          "archiveUrl": "https://songramernotebook.com/archives/484524",
+          "evidenceSnippetBn": "এই বাহিনী রেল স্টেশন ও বেনাপোল বাসস্ট্যান্ড থেকে বাঙালিদের ধরে এনে তাঁদের সহায় সম্পদ কেড়ে নিয়ে এখানে হত্যা করত।"
+        }
+      ]
+    },
+    "jashore-raypara-madrasa-massacre": {
+      "summaryBn": "চাঁচড়া বধ্যভূমির পাশের রায়পাড়া মাদ্রাসায় হানাদার বাহিনীর হাত থেকে বাঁচতে বহু স্থানীয় বাঙালি আশ্রয় নিয়েছিলেন। এপ্রিলের এক সকালে সশস্ত্র পাকিস্তানি সেনারা মাদ্রাসায় ঢুকে ব্রাশফায়ার করে ২৩ জনকে হত্যা করে; নিহতদের মধ্যে ছিলেন শিক্ষক, ছাত্র ও সরকারি কর্মকর্তারা। দুপুরে স্থানীয় আব্দুর রহিম ও তাঁর ভাই লাশ গুনে মাদ্রাসার সামনেই দাফন করেন এবং এমদাদ নামে একজনকে জীবিত উদ্ধার করেন।",
+      "summaryEn": "Many local Bengalis had taken refuge from the occupation army in Raypara Madrasa, next to the Chanchra killing field. One morning in April armed Pakistani soldiers entered the madrasa and opened fire, killing 23 people, among them teachers, students and government officials. Local resident Abdur Rahim and his brother counted and buried the dead in front of the madrasa that afternoon, finding one man, Emdad, still alive.",
+      "date": {
+        "iso": "1971-04",
+        "displayBn": "এপ্রিল ১৯৭১ (এক সকালে)",
+        "displayEn": "April 1971 (one morning)"
+      },
+      "casualties": {
+        "min": 23,
+        "max": 23,
+        "displayBn": "২৩ জন (১২ জনের নাম জানা যায়)",
+        "displayEn": "23 killed (12 identified by name)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "23 shot dead; 12 named",
+            "note": "Compilation entry [২৫৯]"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "মাওলানা হাবিবুর রহমান",
+        "নোয়াব আলী",
+        "আতিয়ার রহমান",
+        "আব্দুর রউফ",
+        "এবিএম আব্দুল হামিদ",
+        "তাহের উদ্দীন",
+        "কামরুজ্জামান",
+        "কাজী আব্দুল গনি",
+        "কাজী কামরুজ্জামান",
+        "কাজী দীন মোহাম্মদ",
+        "কাজী আবুল কালাম আজাদ",
+        "আইয়ুব হোসেন"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485525,
+          "archiveUrl": "https://songramernotebook.com/archives/485525",
+          "evidenceSnippetBn": "এপ্রিলের কোনো একদিন সশস্ত্র পাকবাহিনী এখানে ঢুকে গুলি করে ২৩ জনকে হত্যা করে।"
+        }
+      ]
+    },
+    "jashore-khajura-killing-field": {
+      "summaryBn": "যশোর সদর থেকে ৭-৮ কিলোমিটার দূরে চিত্রা নদীর তীরে খাজুরায় মুক্তিযুদ্ধের সময় পাকিস্তানি হানাদাররা রাতে বাঙালিদের ধরে এনে খাজুরা স্কুল মাঠে আটকে রাখত। নির্যাতনের পর তাঁদের গুলি করে বা জবাই করে হত্যা করা হতো; রাতে গুলির শব্দ শোনা যেত এবং সকালে বিভিন্ন বয়সী মানুষের লাশ পড়ে থাকতে দেখা যেত। এখানে কতজনকে হত্যা করা হয়েছে তা আর নির্ধারণ করা সম্ভব নয়।",
+      "summaryEn": "At Khajura, on the Chitra River 7–8 km from Jashore Sadar, Pakistani troops brought Bengalis at night and held them on the Khajura school ground. After torture the captives were shot or slaughtered; gunfire was heard at night and bodies of people of all ages were found lying there in the mornings. The number killed can no longer be determined.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (সঠিক সংখ্যা অজানা)",
+        "displayEn": "Many people (exact number unknown)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Number killed cannot be determined",
+            "note": "Mohsin Hossain entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মহসিন হোসাইন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498398,
+          "archiveUrl": "https://songramernotebook.com/archives/498398",
+          "evidenceSnippetBn": "পাকহানাদাররা রাতের বেলা বাঙালিদের ধরে এনে খাজুরা স্কুল মাঠে আটক করে রাখত এবং নানা ধরনের অত্যাচারের পর তাদের গুলি করে কিংবা জবাই করে হত্যা করত। রাতের বেলা এখান থেকে যেমনি গুলির আওয়াজ শোনা যেত, তেমনি সকালবেলা বিভিন্ন বয়সী মানুষের লাশ পড়ে থাকতে দেখা যেত।"
+        }
+      ]
+    },
+    "jashore-horticulture-centre-killing-field": {
+      "summaryBn": "যশোর-ঝিনাইদহ সড়কের পাশে সেনানিবাস সংলগ্ন খয়েরতলার উদ্যান উন্নয়ন বোর্ড (হর্টিকালচার সেন্টার) প্রাঙ্গণে মার্চ থেকে ডিসেম্বরের প্রথম সপ্তাহ পর্যন্ত পাকিস্তানি বাহিনী, আলবদর, রাজাকার ও বিহারিরা বিভিন্ন স্থান থেকে বাঙালিদের ধরে এনে গুলি বা জবাই করে হত্যা করে মাটিচাপা দেয়। মুক্তিযোদ্ধা সংসদ স্থানটিকে বধ্যভূমি হিসেবে শনাক্ত করে; সেখানে স্থাপিত নামফলকে পাঁচজন শহীদের নাম রয়েছে, যাঁদের চারজন সদর উপজেলার শানতলা (সানতলা) গ্রামের। এক বিবরণ অনুযায়ী তাঁদের নিজেদের খোঁড়া গর্তেই হত্যা করে মাটিচাপা দেয়া হয়; পরবর্তীকালে বাগানে কাজ করার সময় মালী মাথার খুলি খুঁজে পান।",
+      "summaryEn": "From March to the first week of December 1971, the Pakistan Army, Al-Badr, Razakars and Bihari collaborators brought Bengalis from many places to the Horticulture Development Board (Horticulture Centre) grounds at Khayertala, beside the cantonment on the Jashore–Jhenaidah road, shot or slaughtered them, and buried them there. The Muktijoddha Sangsad identified the site, and a name plaque lists five martyrs, four of them from Shantala village in Sadar upazila (sources spell the names slightly differently). One account says the victims were killed in a pit they had been forced to dig; years later a gardener found a skull while working in the grounds.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "মার্চ – ডিসেম্বরের প্রথম সপ্তাহ, ১৯৭১",
+        "displayEn": "March – first week of December 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অগণিত বাঙালি (৫ জনের নাম ফলকে লেখা)",
+        "displayEn": "Countless Bengalis (5 named on the plaque)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol2",
+            "estimate": "Many killed; 4 named",
+            "note": "Mohsin Hossain entry"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Countless (অগণিত); 5 named on plaque",
+            "note": "Dr. M. A. Hasan and compilation [৩৭৭] entries"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr",
+        "Razakars",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [
+        "শাহবুদ্দীন",
+        "সফিউদ্দীন",
+        "জহুরুল ইসলাম",
+        "ইজ্জত আলী",
+        "আবুল হোসেন"
+      ],
+      "memorialStatus": "Identified by the Muktijoddha Sangsad; a name plaque bearing five martyrs' names stands within the office boundary wall.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol2",
+          "entryAuthorBn": "মহসিন হোসাইন",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 498382,
+          "archiveUrl": "https://songramernotebook.com/archives/498382",
+          "evidenceSnippetBn": "এখানে মুক্তিযুদ্ধকালে আলবদর, রাজাকার- ও পাকিস্তানি হানাদাররা বহু বাঙালিকে হত্যা করে মাটিতে পুঁতে রাখে। তাদের মধ্যে মাত্র ৪ জনের নাম জানা সম্ভব হয়েছে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485802,
+          "archiveUrl": "https://songramernotebook.com/archives/485802",
+          "evidenceSnippetBn": "ডাকাতিয়া গ্রামের সরকারি কর্মচারী সাহাবুদ্দিন, সফিউদ্দিন আহমেদ, জহুরুল ইসলাম, ইজ্জত আলী ও আবুল হোসেনকে ধরে এনে তাঁদের খোঁড়া গর্তেই হত্যা করে মাটিচাপা দেয়া হয়।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484262,
+          "archiveUrl": "https://songramernotebook.com/archives/484262",
+          "evidenceSnippetBn": "যশোর-ঝিনাইদহ সড়কের পাশে সেনানিবাস সংলগ্ন উদ্যান উন্নয়ন বোর্ড কার্যালয়ের সীমানা প্রাচীরের মধ্যে বধ্যভূমি শনাক্ত করেছে মুক্তিযোদ্ধা সংসদ। এই বধ্যভূমিতে ৫ জনের নামফলক বিশিষ্ট কবরটির আশেপাশে অগণিত মানুষকে পাকবাহিনী ও তাঁর দোসর আলবদর-রাজাকাররা নৃশংসভাবে হত্যা করে মাটিচাপা দেয়।"
+        }
+      ]
+    },
+    "jashore-cantonment-killing-field": {
+      "summaryBn": "যশোর সেনানিবাস ছিল এ অঞ্চলে পাকিস্তানি সেনাদের প্রধান নির্যাতন ও হত্যাকেন্দ্র। মুক্তিযুদ্ধ কোষের বিবরণ অনুযায়ী এখানে হাজার হাজার মানুষকে ধরে এনে নির্যাতনের পর হত্যা করা হয় এবং নারীরা নিয়মিত পাশবিক নির্যাতনের শিকার হন। স্বাধীনতার পর সেনানিবাসের বিভিন্ন স্থানে অনেক গণকবর পাওয়া যায়, যেখানে মাথার খুলি, মেয়েদের জুতা, কাপড়, চুল ও চুড়ি ছড়িয়ে ছিল; শহরের ঘোপ ও ইপিআর সেক্টর সদর দপ্তর এলাকাতেও গণকবরের সন্ধান মেলে।",
+      "summaryEn": "Jashore Cantonment was the Pakistan Army's main centre of torture and killing in the region. According to the Muktijuddho Kosh entry, thousands of people were brought here, tortured and killed, and women were subjected to sexual violence nightly. After liberation numerous mass graves were found across the cantonment, strewn with skulls, women's shoes, clothing, hair and bangles; mass graves were also found in the town's Ghop area and at the EPR sector headquarters.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন; স্বাধীনতার পর গণকবর আবিষ্কৃত)",
+        "displayEn": "1971 (mass graves found after liberation)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "হাজার হাজার মানুষ (সূত্রের বর্ণনা)",
+        "displayEn": "Thousands of people (as described by the source)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Thousands tortured and killed",
+            "note": "Dr. M. A. Hasan entry [১৪]"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485464,
+          "archiveUrl": "https://songramernotebook.com/archives/485464",
+          "evidenceSnippetBn": "যশোর সেনানিবাস ছিল পাকিস্তানি সেনাদের মূল নির্যাতন ও হত্যা কেন্দ্র। স্বাধীনতার পর এই সেনানিবাসের বিভিন্ন স্থানে পাওয়া গেছে অসংখ্য গণকবরের সন্ধান। বেশ কয়েকটি স্থানকে তারা বধ্যভূমি হিসেবেও বেছে নিয়েছিল।"
+        }
+      ]
+    },
+    "jashore-bakchar-massacre": {
+      "summaryBn": "মুক্তিযুদ্ধের শুরুতে পাকিস্তানি বাহিনী স্থানীয় অবাঙালিদের সহায়তায় যশোর শহরের বকচর এলাকায় অভিযান চালিয়ে একদিনেই কয়েকশ মানুষকে হত্যা করে। নিহতদের মধ্যে ছিলেন বকচরের বড় বাড়ির ২৭ জন, আশপাশের বাসিন্দা, রামকৃষ্ণ মিশনের আশ্রিত সেবক এবং স্বাধীনতার পক্ষের পুলিশ ও ইপিআর সদস্যরা। লাশগুলো নটবর বাবুর বাঁশবাগানের গর্তে একসঙ্গে মাটিচাপা দেয়া হয়; মোট নিহতের সুনির্দিষ্ট সংখ্যা জানা যায়নি।",
+      "summaryEn": "At the start of the war the Pakistan Army, aided by local non-Bengalis, raided the Bakchar area of Jashore town and killed several hundred people in a single day. The dead included 27 members of Bakchar's Bara Bari household, neighbours, sevaks sheltering at the Ramakrishna Mission, and pro-independence police and EPR personnel. The bodies were piled into pits in Natabar Babu's bamboo grove; the exact toll has never been established.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধের শুরুতে, একদিনে)",
+        "displayEn": "1971 (early in the war, in a single day)"
+      },
+      "casualties": {
+        "min": 27,
+        "max": null,
+        "displayBn": "কয়েকশ মানুষ (বড় বাড়ির ২৭ জনসহ; সুনির্দিষ্ট সংখ্যা অজানা)",
+        "displayEn": "Several hundred (including 27 of the Bara Bari household; exact number unknown)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Several hundred in one day; 27 from Bara Bari",
+            "note": "Fakhre Alam entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local non-Bengali (Bihari) collaborators"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ফখরে আলম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485138,
+          "archiveUrl": "https://songramernotebook.com/archives/485138",
+          "evidenceSnippetBn": "তবে বকচরের বড় বাড়িরই ২৭ জন সেদিন শহীদ হন। এ ছাড়া আশপাশের বাড়ির মানুষ, আশ্রিত রামকৃষ্ণ মিশনের সেবক, স্বাধীনতার পক্ষের পুলিশ, ইপিআর সদস্যদের নির্বিচারে পাকসেনারা গুলি করে হত্যা করে।"
+        }
+      ]
+    },
+    "jashore-masila-killing-field": {
+      "summaryBn": "যশোর শহর থেকে ৩০ কিলোমিটার দূরের সীমান্তবর্তী গ্রাম মাশিলা একাত্তরে রণাঙ্গনে পরিণত হয়েছিল; গ্রামের পাশে খাতেশ্বর আখড়ায় ছিল পাকিস্তানি সেনাদের শক্তিশালী ক্যাম্প। সেখান থেকে সেনারা গ্রামে এসে নির্যাতন চালাত এবং বহু গ্রামবাসীকে অস্ত্রের মুখে নিজেদের কবর খুঁড়িয়ে হত্যা করে মাটিচাপা দেয়; শহীদদের কবর গ্রামের পাশে সেগুন বাগানের পরের ধানক্ষেতে। পরাজয়ের আগে সেনারা গ্রামজুড়ে মাইন পুঁতে রেখে যায়, যার বিস্ফোরণে পরে আরও অনেকে মারা যান।",
+      "summaryEn": "Masila, a border village 30 km from Jashore town, was a battlefront in 1971, with a strong Pakistan Army camp at the nearby Khateshwar Akhra. Troops from the camp terrorised the village and killed many residents after forcing them at gunpoint to dig their own graves; the dead lie in the paddy field beyond the teak grove beside the village. Before retreating in defeat the soldiers mined the whole village, and many more people were later killed by the mines.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু গ্রামবাসী (পরে মাইন বিস্ফোরণে আরও অনেকে)",
+        "displayEn": "Many villagers (and many more later killed by mines)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many killed and buried; many more killed by mines left behind",
+            "note": "Fakhre Alam and Majed Rahman entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ফখরে আলম ও মাজেদ রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485382,
+          "archiveUrl": "https://songramernotebook.com/archives/485382",
+          "evidenceSnippetBn": "অস্ত্রের মুখে নিজের হাতে কবর খুঁড়িয়ে পাকসেনারা বহু লোককে হত্যা করে মাটিচাপা দেয়। গ্রামের পাশে সেগুন বাগানের পরের ধানক্ষেতে একাত্তরের শহীদরা ঘুমিয়ে আছেন।"
+        }
+      ]
+    },
+    "jashore-chaugachha-killing-field": {
+      "summaryBn": "সীমান্তবর্তী চৌগাছা উপজেলা সদরে কপোতাক্ষ নদের তীরে নীলকরদের তৈরি ব্রিটিশ আমলের দুই কক্ষের ডাকবাংলোয় একাত্তরে পাকিস্তানি বাহিনী একজন মেজরের নেতৃত্বে কয়েক প্লাটুন সেনা নিয়ে আঞ্চলিক ঘাঁটি গড়ে তোলে। সীমান্ত এলাকা থেকে মুক্তিযোদ্ধাদের ধরে এনে এখানে হত্যা করা হতো; মুক্তিযুদ্ধ কোষের একটি ভুক্তিতে ২৫-৩০ জন মুক্তিযোদ্ধা হত্যার কথা বলা হয়েছে, প্রত্যক্ষদর্শী আবদুল বারিকের হিসাবে সংখ্যাটি ২২। অন্য একটি ভুক্তি অনুযায়ী ডাকবাংলোর পেছনে ২০-২৫টি গণকবরে শতাধিক মানুষকে মাটিচাপা দেয়া হয়েছিল বলে জানা যায়; বন্দিদের বেয়নেটে আহত করে বস্তায় ভরে বা নদীর ব্রিজ থেকে কপোতাক্ষ নদে ফেলে দেয়া হতো।",
+      "summaryEn": "In 1971 the Pakistan Army, with several platoons under a major, turned the two-room British-era Dak Bungalow built by indigo planters on the Kopotakkho riverbank at border-side Chaugachha into a regional base. Freedom fighters captured in the border areas were brought here and killed: one Muktijuddho Kosh entry gives 25–30, while eyewitness Abdul Barik counted 22. Another entry reports 20–25 mass graves behind the bungalow said to hold more than a hundred people, and describes captives being bayoneted and thrown into the Kopotakkho in sacks or from the bridge over the river.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 25,
+        "max": null,
+        "displayBn": "২৫–৩০ জন মুক্তিযোদ্ধা (প্রত্যক্ষদর্শীর হিসাবে ২২); অন্য ভুক্তিতে গণকবরে শতাধিক মানুষ মাটিচাপার কথা বলা হয়েছে",
+        "displayEn": "25–30 freedom fighters (an eyewitness counted 22); another entry reports over 100 buried in the mass graves",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "25–30 freedom fighters killed (eyewitness Abdul Barik: 22)",
+            "note": "Fakhre Alam and Sajed Rahman entry [২৬৫]"
+          },
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Over 100 reportedly buried in 20–25 mass graves behind the Dak Bungalow ('বলে জানা যায়')",
+            "note": "Dr. M. A. Hasan entry [১৪] (Jashore Cantonment)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ফখরে আলম ও সাজেদ রহমান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 484593,
+          "archiveUrl": "https://songramernotebook.com/archives/484593",
+          "evidenceSnippetBn": "যশোর চৌগাছার ইংরেজদের ঐতিহাসিক ডাকবাংলোতে একাত্তরে ২৫-৩০ জন মুক্তিযোদ্ধাকে নৃশংসভাবে পাকসেনারা হত্যা করে।"
+        },
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485464,
+          "archiveUrl": "https://songramernotebook.com/archives/485464",
+          "evidenceSnippetBn": "ঝিকরগাছা থানার চৌগাছা সরকারি ডাকবাংলোর পেছনেও রয়েছে ২০-২৫টি গণকবর। এখানে শতাধিক মানুষকে মাটিচাপা দেয়া হয়েছিল বলে জানা যায়।"
+        }
+      ]
+    },
+    "jashore-mangalkot-bridge-killing-field": {
+      "summaryBn": "কেশবপুর উপজেলার মঙ্গলকোট বাজারের পাশে বুড়িভদ্রা নদীর ওপর যশোর-চুকনগর সড়কের মঙ্গলকোট ব্রিজকে পাকিস্তানি বাহিনী ও রাজাকাররা বধ্যভূমি হিসেবে ব্যবহার করে। কেশবপুর ও আশপাশের থানার গ্রামগুলো থেকে মানুষ ধরে এনে ব্রিজের ওপর নির্যাতনের পর জবাই বা গুলি করে লাশ নদীতে ফেলে দেয়া হতো; রাজাকার নেতা মাওলানা সাখাওয়াত হোসেনের বাহিনী আশপাশের প্রায় ২৭টি গ্রামে হত্যা, লুট ও অগ্নিসংযোগ চালায়। এলাকা ছেড়ে পালানোর সময় ধরা পড়া বহু মানুষকেও পাকসেনারা এখানে এনে হত্যা করে।",
+      "summaryEn": "The Pakistan Army and Razakars used Mangalkot Bridge, on the Jashore–Chuknagar road over the Buribhadra River beside Mangalkot Bazar in Keshabpur, as a killing site. People seized from villages of Keshabpur and neighbouring thanas were tortured on the bridge and then slaughtered or shot, their bodies thrown into the river; a Razakar force under Maulana Sakhawat Hossain carried out killings, looting and arson in some 27 surrounding villages. Many people caught while fleeing the area were also brought here by Pakistani troops and killed.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ",
+        "displayEn": "Countless people",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "Countless people from Keshabpur and nearby thanas",
+            "note": "Ishita Akter Mukti entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars (Maulana Sakhawat Hossain, Amin Uddin Master, Din Mohammad)"
+      ],
+      "namedMartyrs": [
+        "গাফফার মাস্টার",
+        "শেখ কাওসার আলী",
+        "আব্দুল মতলেব",
+        "তসিক গোলদার",
+        "ওমর আলী (জাহানপুর)",
+        "আনছার আলী (পাচরই)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "ঈশিতা আক্তার মুক্তি",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501921,
+          "archiveUrl": "https://songramernotebook.com/archives/501921",
+          "evidenceSnippetBn": "যশোর-চুকনগর রোডের এ ব্রিজটিকে পাকহানাদার বাহিনী বধ্যভূমি হিসেবে ব্যবহার করে। পাকবাহিনী ও তাদের দোসর রাজাকার বাহিনী কেশবপুর থানার বিভিন্ন গ্রামসহ আশপাশের থানা থেকে অসংখ্য মানুষকে ধরে এনে এ বধ্যভূমিতে হত্যা করে।"
+        }
+      ]
+    },
+    "jashore-noapara-wapda-bhairab-killing-field": {
+      "summaryBn": "মুক্তিযুদ্ধের শুরুতে অভয়নগরে শান্তি কমিটি, রাজাকার ও আলবদর বাহিনী গঠিত হয় এবং নওয়াপাড়ায় ভৈরব নদের তীরের ওয়াপদা ভবনকে তারা বন্দিশিবির ও নির্যাতনকেন্দ্রে পরিণত করে। অভয়নগর ও আশপাশের উপজেলা থেকে মুক্তিযোদ্ধা ও স্বাধীনতার পক্ষের মানুষদের ধরে এনে নির্যাতনের পর চোখ বেঁধে নদের পাড়ে গুলি বা জবাই করে হত্যা করে লাশ নদে ভাসিয়ে দেয়া হতো; প্রতিদিন হাত-বাঁধা বহু লাশ ভৈরব দিয়ে ভেসে যেত। দূর-দূরান্ত থেকে আনা হতো বলে নিহতদের অনেকের পরিচয় জানা যায়নি।",
+      "summaryEn": "Early in the war a Peace Committee, a Razakar force and an Al-Badr unit were formed in Abhaynagar, and they turned the WAPDA building on the Bhairab riverbank at Noapara into a detention and torture centre. Freedom fighters and pro-independence people from Abhaynagar and neighbouring upazilas were tortured there, then blindfolded, shot or slaughtered on the riverbank and cast into the river; bodies with hands tied behind their backs floated down the Bhairab every day. Because victims were brought from far away, many were never identified.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (বিশেষত সেপ্টেম্বর মাসের ঘটনাসহ)",
+        "displayEn": "1971 (including documented incidents in September)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অসংখ্য মানুষ (অনেকের পরিচয় অজানা)",
+        "displayEn": "Countless people (many unidentified)",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol7",
+            "estimate": "Countless people shot or slaughtered; many unidentified",
+            "note": "Masud Alam entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars (Kabir Morol, Chhabdul Hossain, Mokbul Hossain, Manna Moulvi)",
+        "Al-Badr (Kabir Hossain)",
+        "Peace Committee (Khaja Abdul Sayeed Shah)",
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "শামসুর রহমান (কোদলা)",
+        "হরমুজ আলী (কোদলা)",
+        "ইসহাক আলী (কোদলা)",
+        "ইমান আলী বিশ্বাস"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol7",
+          "entryAuthorBn": "মাসুদ আলম",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 501881,
+          "archiveUrl": "https://songramernotebook.com/archives/501881",
+          "evidenceSnippetBn": "রাজাকার, আলবদর ও শান্তি কমিটির সদস্যরা অভয়নগরের ওয়াপদা ভবনে ভৈরব নদের পাড়ে নির্যাতনকেন্দ্র ও বন্দিশিবির স্থাপন করে অসংখ্য মানুষকে গুলি ও জবাই করে হত্যা করে লাশ নদে ফেলে দিত। দড়ি দিয়ে পেছনে হাত বাঁধা অবস্থায় প্রতিদিন অনেক লাশ ভৈরব নদ দিয়ে ভেসে যেত।"
+        }
+      ]
+    },
+    "jashore-noapara-railway-station-mass-grave": {
+      "summaryBn": "১৯৭১ সালের ২৯ মার্চ পাকিস্তানি সেনারা সাত ট্রাক ভর্তি লাশ নিয়ে যশোর-খুলনা মহাসড়ক দিয়ে নওয়াপাড়া রেলওয়ে স্টেশনে প্রবেশ করে এবং কর্মরত রেলকর্মীদের ওপর হামলা চালায়। কার্যালয়ে বসা অবস্থায় এবং পরে লাইনে দাঁড় করিয়ে গুলি করে গার্ড রুস্তম আলী সরদার, চেকার নওয়াব আলী ও সালেহ আহমেদ, গার্ড এস এম হক এবং ওয়াচম্যান আতর আলীকে হত্যা করা হয়; পোর্টার আইনুল হক আহত হয়ে বেঁচে যান। পাঁচ দিন পর বেঁচে যাওয়া রেলকর্মী দীন বিহারী সিংহ স্থানীয়দের নিয়ে স্টেশনের পূর্বপাশে লাশগুলো দাফন করেন; ২০০৯ সালে গণকবরটিতে একটি স্মৃতিস্তম্ভ নির্মিত হয়।",
+      "summaryEn": "On 29 March 1971 Pakistani troops arrived at Noapara railway station along the Jashore–Khulna highway with seven truckloads of corpses and attacked the railway staff on duty. Guard Rustam Ali Sardar, checkers Nawab Ali and Saleh Ahmed, guard S. M. Haque and watchman Ator Ali were shot dead, some at their desks and others after being lined up, while porter Ainul Haque survived a bullet wound. After the bodies had lain for five days, surviving railwayman Din Bihari Singha and local people buried them east of the station; a memorial was built over the grave in 2009.",
+      "date": {
+        "iso": "1971-03-29",
+        "displayBn": "২৯ মার্চ ১৯৭১",
+        "displayEn": "29 March 1971"
+      },
+      "casualties": {
+        "min": 5,
+        "max": null,
+        "displayBn": "অন্তত ৫ জন রেলকর্মী",
+        "displayEn": "At least 5 railway employees",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "At least 5 railway staff killed (named)",
+            "note": "Uncredited Songramer Notebook post"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "রুস্তম আলী সরদার",
+        "নওয়াব আলী",
+        "সালেহ আহমেদ",
+        "এস এম হক",
+        "আতর আলী"
+      ],
+      "memorialStatus": "Memorial built over the mass grave in 2009; described as the only mass grave in Abhaynagar thana.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372045,
+          "archiveUrl": "https://songramernotebook.com/archives/372045",
+          "evidenceSnippetBn": "১৯৭১ সালের ২৯ মার্চ ৭ ট্রাক ভর্তি লাশ নিয়ে যশোর-খুলনা মহাসড়ক দিয়ে নওয়াপাড়া রেলওয়ে স্টেশনে প্রবেশ করে পাক সেনারা।"
+        }
+      ]
+    },
+    "jashore-kapalia-kheyaghat-massacre": {
+      "summaryBn": "মণিরামপুরের কপালিয়া, মনোহরপুর, নলডাঙ্গাসহ কয়েকটি গ্রামের যুবকেরা রাজাকার বাহিনীতে যোগ না দিয়ে মুক্তিযোদ্ধাদের সহায়তা করায় রাজাকার কমান্ডার শরিতুল্যহর বাহিনী এলাকায় নির্যাতন শুরু করে। ২ অক্টোবর ক্ষমার আশ্বাস দিয়ে অভিভাবকদের মাধ্যমে প্রায় ৫০ জন যুবককে কপালিয়ার শ্রী নদীর খেয়াঘাটে জড়ো করে বেঁধে মনোহরপুর কাছারি বাড়িতে তিন দিন আটকে নির্যাতন করা হয়। ৫ অক্টোবর রাতে কপালিয়া খেয়াঘাটে ১২ জন যুবক ও ১ জন নারীকে গুলি করে হত্যা করা হয় এবং পরের কয়েকদিনে অন্তত আরও ১২ জনকে হত্যা করে রাজাকাররা; বাকিদের অভিভাবকরা টাকা দিয়ে ছাড়িয়ে আনেন। বধ্যভূমিতে একটি স্মৃতিফলক নির্মিত হয়েছে।",
+      "summaryEn": "Because young men of Kapalia, Monoharpur, Noldanga and nearby villages in Manirampur refused to join the Razakars and instead helped the freedom fighters, a Razakar force under commander Sharitullah began terrorising the area. On 2 October, promising an amnesty, the Razakars had parents bring about 50 youths to the Kapalia ferry ghat on the Shree River, then bound them and held and tortured them for three days at the Monoharpur Kachari Bari. On the night of 5 October twelve young men and one woman were shot dead at the Kapalia ghat, and at least twelve more were killed over the following days; parents paid to free the rest. A memorial plaque has been erected at the site.",
+      "date": {
+        "iso": "1971-10-05",
+        "displayBn": "৫ অক্টোবর ১৯৭১ ও পরবর্তী কয়েকদিন",
+        "displayEn": "5 October 1971 and the following days"
+      },
+      "casualties": {
+        "min": 13,
+        "max": null,
+        "displayBn": "৫ অক্টোবর ১২ জন যুবক ও ১ জন নারী; পরের কয়েকদিনে অন্তত আরও ১২ জন",
+        "displayEn": "12 young men and 1 woman on 5 October; at least 12 more in the following days",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "13 on 5 October plus at least 12 more within days",
+            "note": "Uncredited Songramer Notebook post (survivor and family testimony)"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars (commander Sharitullah; Tofazzal, Afsar)",
+        "Al-Badr"
+      ],
+      "namedMartyrs": [
+        "আনছার",
+        "গোলজার",
+        "ফজলু",
+        "সামাদ",
+        "চিত্ররঞ্জন"
+      ],
+      "memorialStatus": "A memorial plaque has been built at the killing field.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372047,
+          "archiveUrl": "https://songramernotebook.com/archives/372047",
+          "evidenceSnippetBn": "’৭১ সালের ৫ অক্টোবর উপজেলার কপালিয়া খেয়াঘাটে ১২ জন যুবক ও ১ জন নারীকে হত্যা করে। ৫ অক্টোবর পর কয়েকদিনের মধ্যে অন্তত আরো ১২ জনকে হত্যা করে হায়না ও তাঁদের দোসর রাজাকার আল বদররা।"
+        }
+      ]
+    },
+    "jashore-bagharpara-killing-field": {
+      "summaryBn": "যশোর থেকে প্রায় ৩০ কিলোমিটার উত্তরে চিত্রা নদীর তীরের বাঘারপাড়া থানায় আমজাদ মোল্লা ও কায়েম আলী নামের রাজাকারদের নেতৃত্বে ব্যাপক হত্যা ও নির্যাতন চলে। তারা চানপুরে মুক্তিযোদ্ধা নওশেরের বৃদ্ধ মা-বাবাকে গুলি করে হত্যা করে, সাতজন মুক্তিযোদ্ধাকে নির্মমভাবে হত্যা করে কুয়ায় ফেলে দেয় এবং বন্দবিলা হাইস্কুলের প্রধান শিক্ষক, বুদ্ধিজীবী সিরাজুল ইসলাম ও ছাত্র সাখাওয়াতকে ঘুমন্ত অবস্থায় গুলি করে হত্যা করে। আশপাশের বিভিন্ন গ্রামের আরও বহু মানুষ তাদের হাতে নিহত হন।",
+      "summaryEn": "In Bagharpara thana, on the Chitra River about 30 km north of Jashore, Razakars led by Amjad Mollah and Kayem Ali carried out widespread killings. At Chanpur they shot dead the elderly parents of freedom fighter Nowsher, they brutally killed seven freedom fighters and threw them into a well, and they shot the headmaster of Bandabila High School, intellectual Sirajul Islam and student Sakhawat in their sleep. Many more people from surrounding villages were killed by the same group.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বহু মানুষ (৭ জন মুক্তিযোদ্ধাসহ; অনেকের নাম জানা যায়)",
+        "displayEn": "Many people (including 7 freedom fighters; many named)",
+        "perSource": [
+          {
+            "sourceId": "muktijuddho-kosh-vol2",
+            "estimate": "Many killed, incl. 7 freedom fighters thrown into a well; c. 15 named",
+            "note": "Dr. M. A. Hasan entry [১৩৭]"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Razakars (Amjad Mollah, Kayem Ali)"
+      ],
+      "namedMartyrs": [
+        "সিরাজুল ইসলাম",
+        "সাখাওয়াত",
+        "আফসার রুহুল",
+        "আবুল মণ্ডল",
+        "খোকন",
+        "আব্দুল মালেক",
+        "সুরত আলি (গাইদঘাটা)",
+        "মুক্তার আলি",
+        "রজব",
+        "চাঁদ আলি",
+        "মান্নান (আড়োকান্দি)",
+        "আয়নাল (উত্তর চাঁদপুর)"
+      ],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "muktijuddho-kosh-vol2",
+          "entryAuthorBn": "ডা. এম.এ. হাসান",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 485195,
+          "archiveUrl": "https://songramernotebook.com/archives/485195",
+          "evidenceSnippetBn": "যশোর থেকে ৩০ কি. মি. উত্তরে চিত্রা নদীর তীরে বাঘারপাড়া থানার আমজাদ মোল্লা, কায়েম আলী নামের রাজাকারদের অত্যাচারে অতিষ্ঠ হয়ে উঠেছিল সেখানকার মানুষ।"
+        }
+      ]
+    },
+    "jashore-sharsha-thana-killing-field": {
+      "summaryBn": "শার্শা মুক্তিযোদ্ধা সংসদের ডেপুটি কমান্ডার মনিরুজ্জামান মন্টু মাস্টারের ভাষ্য অনুযায়ী পাকিস্তানি সেনারা বিভিন্ন এলাকা থেকে মুক্তিযুদ্ধের পক্ষের লোকজনকে ধরে এনে বুরুজবাগান হাসপাতালের উত্তর-পশ্চিম কোণে নির্যাতনের পর হত্যা করত। শার্শা থানার সামনে উপজেলা সমাজসেবা কার্যালয়ের পেছনের বড় পাতকুয়ায় মুক্তিযোদ্ধাদের লাশ ফেলা হতো; রাজাকারদের হাতে ধরা পড়া এক মুক্তিযোদ্ধাকে পাইলট হাইস্কুলের পেছনে পুকুর পাড়ে জীবন্ত মাটিচাপা দেয়া হয়। হাইস্কুলের ছাত্রাবাসের পেছনে সারিবদ্ধ কয়েকটি গণকবর সংরক্ষণের অভাবে হারিয়ে যাচ্ছে।",
+      "summaryEn": "According to Moniruzzaman 'Montu Master', deputy commander of the Sharsha Muktijoddha Sangsad, Pakistani troops brought pro-independence people from various areas to the north-west corner of Burujbagan hospital, tortured them and killed them. Bodies of freedom fighters were thrown into a large well behind the Upazila Social Services office opposite Sharsha thana, and one freedom fighter handed over by Razakars was buried alive beside the pond behind Sharsha Pilot High School. A row of mass graves behind the school hostel is disappearing for lack of preservation.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক মুক্তিযোদ্ধা ও স্বাধীনতাপন্থী মানুষ",
+        "displayEn": "Unknown number of freedom fighters and pro-independence civilians",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "Unprotected; the mass graves are disappearing for lack of preservation (per local freedom fighter's account).",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372091,
+          "archiveUrl": "https://songramernotebook.com/archives/372091",
+          "evidenceSnippetBn": "শার্শা মুক্তিযোদ্ধা সংসদের ডেপুটি কমান্ডার মনিরুজ্জামান মন্টু মাস্টার জানান, বিভিন্ন এলাকা থেকে মুক্তিযুদ্ধের পক্ষের লোকজনদের ধরে এনে খান সেনারা বুরুজবাগান হাসপাতালের উত্তর পশ্চিম কোণায় যেখানে এখনও তারের কাটার বেড়া দিয়ে ঘেরা আছে সেখানে নির্যাতনের পর নৃশংসভাবে হত্যা করত। শার্শা থানার সামনে, উপজেলা সমাজ সেবা কার্যালয়ের পিছনে অবস্থিত বড় পাতকুয়ার মধ্যে মুক্তিযোদ্ধাদের হত্যার পর লাশ ফেলে রাখা হতো।"
+        }
+      ]
+    },
+    "jashore-sharsha-and-benapole": {
+      "summaryBn": "শার্শার নাভারনে পাকিস্তানি বাহিনী ও আলবদরের একটি শক্তিশালী ঘাঁটি ছিল; নাভারন জামে মসজিদের পশ্চিমে উপজেলা ফুড অফিসের পেছনের 'তবি খান অফিসে' রাজাকার, আলবদর ও পাকসেনারা নিয়মিত মিলিত হতো। বিভিন্ন স্থান থেকে মুক্তিযুদ্ধের পক্ষের মানুষদের ধরে এনে এই ক্যাম্পে এবং নাভারন কাচারীর পেছনের তৎকালীন জঙ্গলে (বর্তমানে মহিলা কলেজ) আলবদরের নির্যাতনকেন্দ্রে নির্যাতনের পর হত্যা করা হতো। লাশ নাভারন হাইস্কুল, কাচারী ও হাসপাতালের পেছনে এবং বেত্রাবতী নদীর তীরে শিমুলতলায় মাটিচাপা দেয়া হতো; সংরক্ষণের অভাবে এসব গণকবর এখন হারিয়ে গেছে।",
+      "summaryEn": "Navaron in Sharsha held a strong Pakistan Army and Al-Badr base; Razakars, Al-Badr and Pakistani troops met daily at the 'Tobi Khan office' behind the Upazila Food Office west of Navaron Jame Masjid. Pro-independence people seized from various places were tortured and killed at this camp and at an Al-Badr torture centre in the then jungle behind Navaron Kachari (now the site of a women's college). The bodies were buried behind Navaron High School, the Kachari and the hospital and at Shimultala on the Betrabati riverbank; for lack of preservation these mass graves have now been lost.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "অজ্ঞাতসংখ্যক মানুষ (প্রতিদিন হত্যাকাণ্ড চলত)",
+        "displayEn": "Unknown number (killings took place daily)",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Al-Badr",
+        "Razakars"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": "No memorial; the mass graves have been lost for lack of preservation.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372046,
+          "archiveUrl": "https://songramernotebook.com/archives/372046",
+          "evidenceSnippetBn": "এখানে নির্যাতনের পর নৃশংসভাবে হত্যা করে জঙ্গলের শেষ প্রান্তে বেত্রাবতী নদীর তীরে শিমুলতলায় তাঁদেরকে মাটি চাপা দিয়ে রাখা হতো বলে জানান মুক্তিযোদ্ধা আব্দুল গফুর মাস্টার। সংরক্ষণের অভাবে এসব গণকবর আজ হারিয়ে গেছে।"
+        }
+      ]
+    },
+    "jashore-benapole-gayra-mass-grave": {
+      "summaryBn": "শার্শা মুক্তিযোদ্ধা সংসদের ডেপুটি কমান্ডার মনিরুজ্জামান মন্টু মাস্টারের ভাষ্য অনুযায়ী ১৯৭১ সালের ২৩ এপ্রিল থেকে ১৫ দিন ধরে বেনাপোলের কাগজপুকুর ও গয়ড়া এলাকায় পাকিস্তানি সেনাদের সঙ্গে মুক্তিযোদ্ধাদের সম্মুখযুদ্ধ চলে। এ যুদ্ধে ১০ জন মুক্তিযোদ্ধা শহীদ হন; যুদ্ধে নিহতদের গয়ড়া মসজিদের পশ্চিম পাশে গণকবর দেয়া হয়। এটি গণহত্যার স্থান নয়, বরং সম্মুখযুদ্ধে শহীদদের গণকবর।",
+      "summaryEn": "According to Moniruzzaman 'Montu Master', deputy commander of the Sharsha Muktijoddha Sangsad, freedom fighters fought Pakistani troops face to face for 15 days from 23 April 1971 in the Kagajpukur and Gayra areas of Benapole. Ten freedom fighters were killed, and those who died in the fighting were buried in a mass grave on the west side of Gayra Mosque. This is a battlefield grave of fallen fighters rather than the site of a massacre of civilians.",
+      "date": {
+        "iso": "1971-04-23",
+        "displayBn": "২৩ এপ্রিল ১৯৭১ থেকে ১৫ দিন",
+        "displayEn": "15 days from 23 April 1971"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "১০ জন মুক্তিযোদ্ধা (সম্মুখযুদ্ধে শহীদ; স্থানীয় মুক্তিযোদ্ধা নেতার ভাষ্য)",
+        "displayEn": "10 freedom fighters (killed in combat; per a local freedom-fighter leader)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "10 freedom fighters killed in a 15-day battle",
+            "note": "Account of Moniruzzaman Montu Master, Sharsha Muktijoddha Sangsad"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [],
+      "memorialStatus": null,
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372131,
+          "archiveUrl": "https://songramernotebook.com/archives/372131",
+          "evidenceSnippetBn": "শার্শা মুক্তিযোদ্ধা সংসদের ডেপুটি কমান্ডার মনিরুজ্জামান মন্টু মাস্টার জানান, ১৯৭১ এর ২৩ এপ্রিল থেকে ১৫ দিন ধরে বেনাপোলের কাগজপুকুর ও গয়ড়া এলাকায় খানসেনাদের সঙ্গে মুক্তিযোদ্ধাদের সামনাসামনি যুদ্ধ হয়। সেই যুদ্ধে ১৫০ জন খানসেনা নিহত হয় এবং ১০ জন মুক্তিযোদ্ধা শাহাদাৎ বরন করেন। গয়ড়া মসজিদের পশ্চিম পাশে এ যুদ্ধে যারা মারা যান তাঁদের গণকবর দেওয়া হয়েছে।"
+        }
+      ]
+    },
+    "jashore-jamtala-mass-grave": {
+      "summaryBn": "শার্শা উপজেলায় যশোর-সাতক্ষীরা মহাসড়কের পাশে জামতলা বাজারের কাছে একাত্তরের একটি গণকবর রয়েছে, যা স্থানীয়ভাবে 'পাঁচ কবর' বা 'পাকা মাজার' নামে পরিচিত। মুক্তিযুদ্ধের শেষ পর্যায়ে, নভেম্বরে কলারোয়ার মতিয়ার ও রশিদসহ পাঁচ যুবককে ধরে এনে রাতে রাস্তার পাশে গুলি করে হত্যা করা হয়; হত্যাকাণ্ডে নুরুল হক ও কলারোয়া থানার তিনজন অবাঙালি কনস্টেবল অংশ নেয় এবং রাজাকারদের সহায়তা ছিল। পরদিন সামটা গ্রামের জাহান আলী ও তাঁর ভাইয়েরা গ্রামবাসীদের সহায়তায় লাশগুলো একটি কবরে সমাহিত করেন; স্বাধীনতার পর সরকার কবরটি পাকা করে দেয়।",
+      "summaryEn": "Beside the Jashore–Satkhira highway near Jamtala Bazar in Sharsha lies a 1971 mass grave known locally as 'Panch Kobor' (five graves) or 'Paka Mazar'. Late in the war, in November, five young men including Matiar and Rashid of Kalaroa were brought there at night and shot by the roadside; according to the post, Nurul Hoque and three non-Bengali constables of Kalaroa thana took part, with Razakar assistance. The next day Jahan Ali of Samta village and his brothers, with other villagers, buried the five bodies in a single grave, which the government later paved.",
+      "date": {
+        "iso": "1971-11",
+        "displayBn": "নভেম্বর ১৯৭১ (মুক্তিযুদ্ধের শেষ পর্যায়)",
+        "displayEn": "November 1971 (late in the war)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৫ জন যুবক (প্রত্যক্ষদর্শীর ভাষ্য অনুযায়ী)",
+        "displayEn": "5 young men (per eyewitness account)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "5 young men buried in one grave (3 unidentified)",
+            "note": "Eyewitness Chandali of Samta village and others"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Razakars",
+        "Non-Bengali police constables of Kalaroa thana",
+        "Nurul Hoque"
+      ],
+      "namedMartyrs": [
+        "মতিয়ার",
+        "রশিদ"
+      ],
+      "memorialStatus": "The grave was paved by the government after independence; a banyan tree planted by Jahan Ali stands in the middle.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372128,
+          "archiveUrl": "https://songramernotebook.com/archives/372128",
+          "evidenceSnippetBn": "যশোর-সাতক্ষীরা মহাসড়কের পাশে জামতলা বাজারের কাছে ৭১’র একটি গণকবর রয়েছে। স্থানীয়ভাবে এটাকে পাঁচ কবর বা পাকা মাজার বলা হয়। জেলা সদর সড়ক পথে ৩৫ কিলোমিটার দূরে শার্শা উপজেলায় এটির অবস্থান।"
+        }
+      ]
+    },
+    "jashore-kashipur-freedom-fighters-graves": {
+      "summaryBn": "যশোর শহর থেকে প্রায় ৩০ কিলোমিটার পশ্চিমে শার্শার সীমান্তঘেঁষা কাশিপুর গ্রামে বীরশ্রেষ্ঠ ল্যান্স নায়েক নূর মোহাম্মদ শেখ ও সহযোদ্ধাদের কবর রয়েছে। ৫ সেপ্টেম্বর ঝিকরগাছার গোয়ালহাটিতে ছুটিপুরের পাকিস্তানি ঘাঁটির বিরুদ্ধে সম্মুখযুদ্ধে আহত সহযোদ্ধা নানু মিয়াকে সরিয়ে নিতে সাহায্য করে লড়াই চালিয়ে যাওয়ার সময় তিনি শহীদ হন এবং পাকসেনারা তাঁর মরদেহ বিকৃত করে; সহযোদ্ধারা তাঁকে কাশিপুরে সমাহিত করেন। এখানে বিভিন্ন যুদ্ধে শহীদ আরও পাঁচজন মুক্তিযোদ্ধার কবর এবং ১৯৮৮ সালে প্রয়াত মুক্তিযোদ্ধা আব্দুল আহাদের কবরও রয়েছে।",
+      "summaryEn": "Kashipur, a border village in Sharsha about 30 km west of Jashore town, holds the grave of Bir Sreshtho Lance Naik Nur Mohammad Sheikh and his comrades. On 5 September 1971, during a battle against the Pakistani base at Chhutipur near Goalhati in Jhikargachha, he was killed while covering his wounded comrade Nanu Mia and the withdrawal of his unit, and Pakistani troops mutilated his body; his comrades buried him at Kashipur. The site also holds the graves of five other freedom fighters killed in various engagements and of freedom fighter Abdul Ahad, who died in 1988.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "২৭ জুন – ২৭ নভেম্বর ১৯৭১ (বীরশ্রেষ্ঠ নূর মোহাম্মদ শেখ শহীদ হন ৫ সেপ্টেম্বর)",
+        "displayEn": "27 June – 27 November 1971 (Bir Sreshtho Nur Mohammad Sheikh fell on 5 September)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "বীরশ্রেষ্ঠ নূর মোহাম্মদ শেখসহ ৬ জন শহীদ মুক্তিযোদ্ধার কবর (সম্মুখযুদ্ধে শহীদ)",
+        "displayEn": "Graves of 6 freedom fighters killed in combat, including Bir Sreshtho Nur Mohammad Sheikh",
+        "perSource": []
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "নূর মোহাম্মদ শেখ",
+        "বাহাদুর গেরিলা",
+        "সৈয়দ আতর আলী",
+        "মনিরুজ্জামান",
+        "আব্দুস সাত্তার",
+        "এনামুল হক"
+      ],
+      "memorialStatus": "Graves of Bir Sreshtho Nur Mohammad Sheikh and fellow freedom fighters at Kashipur.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372044,
+          "archiveUrl": "https://songramernotebook.com/archives/372044",
+          "evidenceSnippetBn": "মৃত্যুর পর শার্শার কাশিপুরে তার লাশ সমাহিত করেন সহযোদ্ধারা।\nবীরশ্রেষ্ঠ শহীদ ল্যান্স নায়েক নূর মোহাম্মদ শেখের সঙ্গে ৬ জন মুক্তিযোদ্ধার কবর রয়েছে এখানে।"
+        }
+      ]
+    },
+    "jashore-bagachra-mass-grave": {
+      "summaryBn": "মুক্তিযোদ্ধা সিরাজুল ইসলামের ভাষ্য অনুযায়ী পাকিস্তানি সেনারা তিনজন মুক্তিযোদ্ধাকে হত্যা করে বাগআচড়া বালিকা বিদ্যালয়ের প্রাচীরের ভেতরে ফেলে রেখে যায়। পরে স্থানীয়রা বিদ্যালয়ের পূর্ব পাশে বেত্রাবতী নদীর তীরে একটি গণকবরে তাঁদের সমাহিত করেন। তিনজনের মধ্যে শার্শার ঘীবা গ্রামের ওমর আলীকে শনাক্ত করা গেলেও বাকি দুজনের পরিচয় জানা যায়নি; স্বাধীনতার পর স্থানীয়রা ইট দিয়ে কবরটি চিহ্নিত করেন।",
+      "summaryEn": "According to freedom fighter Sirajul Islam, Pakistani troops killed three freedom fighters and left their bodies inside the boundary wall of Bagachra Girls' School. Local people later buried them in a mass grave on the bank of the Betrabati River east of the school. Of the three, Omar Ali of Ghiba village in Sharsha was identified, but the other two remain unknown; after independence locals marked the grave with bricks.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": null,
+        "max": null,
+        "displayBn": "৩ জন মুক্তিযোদ্ধা (মুক্তিযোদ্ধা সিরাজুল ইসলামের ভাষ্য)",
+        "displayEn": "3 freedom fighters (per freedom fighter Sirajul Islam)",
+        "perSource": [
+          {
+            "sourceId": "songramernotebook",
+            "estimate": "3 freedom fighters (1 identified)",
+            "note": "Account of freedom fighter Sirajul Islam"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army"
+      ],
+      "namedMartyrs": [
+        "ওমর আলী (ঘীবা)"
+      ],
+      "memorialStatus": "Grave marked with bricks by local people after independence.",
+      "citations": [
+        {
+          "sourceId": "songramernotebook",
+          "entryAuthorBn": null,
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 372127,
+          "archiveUrl": "https://songramernotebook.com/archives/372127",
+          "evidenceSnippetBn": "খানসেনারা ৩ জন মুক্তিযোদ্ধাকে হত্যা করে সেখানে ফেলে রেখে যায়। পরে স্থানীয় লোকজন তাঁদেরকে বাগআচড়া বালিকা বিদ্যালয়ের পুব পাশে বেত্রাবতী নদীর তীরে একটি গণকবরে লাশগুলো সমাহিত করে।\n৩জন মুক্তিযুদ্ধের মধ্যে শার্শার ঘীবা গ্রামের শহীদ ওমর আলীকে স্থানীয় মুক্তিযোদ্ধারা চিহ্নিত করতে পারলেও অন্য দুজনের পরিচয় কেউ উদ্ধার করতে পারেনি।"
+        }
+      ]
+    }
+  }
+}

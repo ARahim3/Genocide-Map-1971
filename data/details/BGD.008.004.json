@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "adm2Pcode": "BGD.008.004",
+    "district": "Sylhet",
+    "districtBn": "সিলেট",
+    "lastUpdated": "2026-12-14"
+  },
+  "sites": {
+    "sylhet-zakiganj-palbari-mass-grave": {
+      "summaryBn": "সিলেটের জকিগঞ্জ পৌর এলাকার বিলেরবন্দ গ্রামে সতীশ পাল, সুধীর পাল ও করুণা পালের বাড়িতে পাকসেনা ও তাদের দোসররা ক্যাম্প স্থাপন করে বিভিন্ন সময়ে বহু মানুষকে হত্যা করে মাটিচাপা দেয়। মুক্তিযোদ্ধাদের স্বজনসহ ১৫ জনকে সতীশ পালের বাড়িতে এবং আওয়ামী লীগ সদস্যসহ ১২ জনকে করুণা পালের বাড়িতে নিজেদের খোঁড়া গর্তে গুলি করে হত্যা করা হয়; শরিফগঞ্জের যুদ্ধে শহীদ মুক্তিযোদ্ধাদেরও এখানে মাটিচাপা দেওয়া হয়। স্বাধীনতার পর কংকাল তুলে লোহারমহল পশ্চিম গোরস্তানে পুনরায় দাফন করা হয়; আশপাশের কেছরী, আমলশীদ, সোনাসার ব্রিজ ও গন্ধদত্ত গ্রামেও গণকবরের উল্লেখ আছে।",
+      "summaryEn": "At Bilerbanda village in Zakiganj municipality, Sylhet, Pakistani troops and collaborators set up a camp in the homes of Satish Pal, Sudhir Pal and Karuna Pal and killed and buried many people there. Fifteen people, including relatives of freedom fighters, were shot in pits they were forced to dig at Satish Pal's house, and twelve, including Awami League members, at Karuna Pal's house; freedom fighters killed in the Sharifganj battle were also buried here. After independence the remains were reburied at Loharmahal West graveyard; the entry also notes further graves at Keshri, Amalshid, Sonasar bridge and Gandhadatta.",
+      "date": {
+        "iso": "1971",
+        "displayBn": "১৯৭১ (মুক্তিযুদ্ধকালীন)",
+        "displayEn": "1971 (during the Liberation War)"
+      },
+      "casualties": {
+        "min": 27,
+        "max": null,
+        "displayBn": "অন্তত ২৭ জন (সতীশ পালের বাড়িতে ১৫, করুণা পালের বাড়িতে ১২), এছাড়া যুদ্ধে শহীদ মুক্তিযোদ্ধাদের মাটিচাপা",
+        "displayEn": "At least 27 (15 at Satish Pal's house, 12 at Karuna Pal's house), plus freedom fighters killed in battle buried here",
+        "perSource": [
+          {
+            "sourceId": "gyankosh-vol5",
+            "estimate": "15 + 12 executed; 9+ freedom fighters killed at Sharifganj also buried",
+            "note": "Al Hasib Tapadar entry"
+          }
+        ]
+      },
+      "perpetrators": [
+        "Pakistan Army",
+        "Local collaborators"
+      ],
+      "namedMartyrs": [
+        "সামছুল হক",
+        "কুটু মনি",
+        "কটই মিয়া",
+        "মতছিম আলী",
+        "আব্দুর রহিম সরপঞ্চ",
+        "আব্দুন নূর",
+        "সুরু মিয়া",
+        "ছোয়াব আলী",
+        "মুনিম ড্রাইভার",
+        "মিরজান আলী",
+        "নীলাম্বর আলী",
+        "হায়াত আলী",
+        "আছাই মিয়া",
+        "হাবিলদার সামছুল ইসলাম",
+        "হাসন আলী"
+      ],
+      "memorialStatus": "Remains exhumed after independence and reburied at Loharmahal West graveyard.",
+      "citations": [
+        {
+          "sourceId": "gyankosh-vol5",
+          "entryAuthorBn": "আল হাছিব তাপাদার",
+          "page": null,
+          "archiveId": "songramernotebook",
+          "archivePostId": 500674,
+          "archiveUrl": "https://songramernotebook.com/archives/500674",
+          "evidenceSnippetBn": "পালবাড়ি বধ্যভূমি ও গণকবর (জকিগঞ্জ, সিলেট) সিলেট জেলার জকিগঞ্জ উপজেলার পৌর এলাকার বিলেরবন্দ গ্রামে অবস্থিত। এখানকার সতীশ পাল, সুধীর পাল ও করুণা পালের বাড়িতে বিভিন্ন সময়ে বহু লোককে হত্যা করে কবর দেয়া হয়।"
+        }
+      ]
+    }
+  }
+}

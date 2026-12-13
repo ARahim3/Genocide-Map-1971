@@ -374,6 +374,62 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Mandail village, Keraniganj (OSM: Mandail Primary School); bodies were left in fields by a canal near Mandail and Kalindi"
+    },
+    "jamalpur-ashek-mahmud-college": {
+      "lat": 24.931232,
+      "lng": 89.935313,
+      "precision": "exact",
+      "source": "osm-photon",
+      "label": "Ashek Mahmud College campus, Jamalpur (OSM: college mosque)"
+    },
+    "habiganj-lalchand-tea-garden-killing-field": {
+      "lat": 24.238259,
+      "lng": 91.409122,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Lalchand Tea Estate, Chunarughat (an estate, not a single spot)"
+    },
+    "jashore-noapara-wapda-bhairab-killing-field": {
+      "lat": 23.048704,
+      "lng": 89.387236,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Noapara, Abhaynagar (WAPDA area on the Bhairab not pinpointed; automated match was a jute-mill mosque)"
+    },
+    "jashore-masila-killing-field": {
+      "lat": 23.2379,
+      "lng": 88.982,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Mashila village, Chaugachha (OSM: Mashila High School); border village about 30 km from Jashore town"
+    },
+    "jashore-jamtala-mass-grave": {
+      "lat": 23.04461,
+      "lng": 88.90406,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Jamtala Bazar on the Jashore–Satkhira highway, Sharsha: not in OSM, kept at the upazila HQ (automated match was a Navaron bus station)"
+    },
+    "jhalokati-manpasha-rishibari-killing-field": {
+      "lat": 22.63474,
+      "lng": 90.27033,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Manpasha village, Nalchity per the source; OSM's Manpasha bazar lies just inside Jhalokati Sadar, so kept at the Nalchity HQ"
+    },
+    "jhalokati-nalchity-tamakpatti-massacre": {
+      "lat": 22.63474,
+      "lng": 90.27033,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Nalchity town (municipal area); Tamakpatti canal bank by the ferry ghat not pinpointed"
+    },
+    "jhalokati-napitkhali-bridge-killing-field": {
+      "lat": 22.7281,
+      "lng": 90.20925,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Nabagram village, Nabagram Union, Jhalokati Sadar (Napitkhali village bridge not in OSM)"
     }
   }
 }
