@@ -100,6 +100,31 @@ class RejectsKnownFalsePins(unittest.TestCase):
                  "Pond beside Gopalganj Sadar Upazila Parishad")
         self.assertIsNone(judge(s, hit("Joy Bangla Chattar", "historic", "memorial")))
 
+    def test_between_two_places_is_a_reference(self):     # the bridge lies between the stations, not at them
+        s = site("Natore", "Lalpur", "Baura (Bawra) Rail Bridge Killing Field & Mass Grave", "বাওড়া রেল ব্রিজ বধ্যভূমি",
+                 "Bawra railway bridge between Azimnagar and Abdulpur railway junctions, Lalpur")
+        self.assertIsNone(judge(s, hit("Abdulpur Junction", "railway", "station")))
+
+    def test_river_line_is_not_the_bridge(self):         # a point on the river is not the bridge over it
+        s = site("Patuakhali", "Patuakhali Sadar", "Laukathi River Bridge (South Bank) Killing Field",
+                 "লাউকাঠি নদীর সেতু বধ্যভূমি", "South bank of the Laukathi river bridge, Patuakhali")
+        self.assertIsNone(judge(s, hit("Laukathi River", "waterway", "river")))
+
+    def test_connector_road_in_location_names_its_ends(self):   # "Chhatak–Gobindaganj road" is not Gobindaganj
+        s = site("Sunamganj", "Chhatak", "Madhabpur (Shikha Satero) Mass Grave", "মাধবপুর (শিখা সতের) গণকবর",
+                 "Madhabpur (Lalpur), Chhatak–Gobindaganj road, Kalaruka union, Chhatak")
+        self.assertIsNone(judge(s, hit("Gobindaganj Bazar", "amenity", "marketplace")))
+
+    def test_road_named_after_the_town_not_the_site(self):     # Maijdee Station Road is not the Maijdee PTI
+        s = site("Noakhali", "Noakhali Sadar", "Maijdee PTI Killing Field (Madhupur Pond)", "পিটিআই বধ্যভূমি (মধুপুর পুকুরপাড়, মাইজদী)",
+                 "Pond in Madhupur village beside the west wall of the PTI camp, Maijdee, Noakhali Sadar")
+        self.assertIsNone(judge(s, hit("Maijdee Station Road", "highway", "unclassified")))
+
+    def test_address_after_comma_is_not_a_translation(self):   # Menagram mosque "…, Panchpir, Boda"
+        s = site("Panchagarh", "Boda", "Chapchup (Dhapdhup) Bil Killing Field", "চাপচুপ (ঢাপঢুপ) বিল বধ্যভূমি",
+                 "Dhapdhup Bil beside Islampur village, Panchpir union, Boda upazila")
+        self.assertIsNone(judge(s, hit("মেনাগ্রাম জামে মসজিদ, Panchpir, Boda", "amenity", "place_of_worship")))
+
     def test_upazila_name_run_together(self):              # "FaridpurUpazila Health Complex"
         s = site("Pabna", "Faridpur", "Hadol Killing Field", "হাদল বধ্যভূমি", "Hadol village, Faridpur Upazila")
         self.assertIsNone(judge(s, hit("FaridpurUpazila Health Complex", "amenity", "hospital")))
@@ -156,6 +181,31 @@ class KeepsTrueMatches(unittest.TestCase):
         s = site("Dhaka", "Dhaka North City Corporation", "Golartek Killing Field & Mass Grave", "গোলারটেক বধ্যভূমি",
                  "Golartek Eidgah Field well, Mirpur")
         self.assertEqual(judge(s, hit("গোলারটেক", "place", "quarter")), "locality")
+
+    def test_road_named_after_the_site_still_counts(self):   # Kamanna Secondary School Road for Kamanna
+        s = site("Jhenaidah", "Shailkupa", "Kamanna Mass Grave", "কামান্না গণকবর",
+                 "Kamanna village, on the north bank of the Kumar river, Shailkupa")
+        self.assertEqual(judge(s, hit("Kamanna Secondary School Road", "highway", "residential")), "locality")
+
+    def test_road_naming_the_site_and_a_market(self):      # "নতুন বাজার - বাংলা কলেজ রোড" for Bangla College
+        s = site("Dhaka", "Dhaka North City Corporation", "Mirpur Bangla College Killing Field", "মিরপুর বাংলা কলেজ বধ্যভূমি",
+                 "Behind Govt. Bangla College (mango orchard and deep pit), Mirpur")
+        self.assertEqual(judge(s, hit("নতুন বাজার - বাংলা কলেজ রোড", "highway", "unclassified")), "locality")
+
+    def test_plural_generic_words(self):                   # "Mass Graves" must not hide the town facility rule,
+        s = site("Tangail", "Tangail Sadar", "Water Tank Mass Graves & Killing Field", "পানির ট্যাঙ্ক গণকবর ও বধ্যভূমি",
+                 "Near the water tank, behind the D-Quarters, district headquarters area, Tangail town")
+        self.assertEqual(judge(s, hit("Water Tank", "man_made", "water_tower")), "locality")   # but graves near it
+
+    def test_composite_site_is_never_exact_on_facility_type(self):   # thana-wide "Killing Fields" ≠ police station
+        s = site("Chattogram", "Mirsarai", "Mirsarai Killing Fields & Mass Graves", "মীরসরাই থানা সংলগ্ন বধ্যভূমি",
+                 "Loharpul, Hinguli Bridge, Tachhi Miar Pul, Karerhat–Feni River banks & Feni Rail Bridge south end, Mirsarai")
+        self.assertEqual(judge(s, hit("Mirsarai Police Station মীরসরাই থানা", "amenity", "police")), "locality")
+
+    def test_street_named_after_one_of_the_sites_places(self):   # Tatibazar street for "…, Tatibazar & Narinda"
+        s = site("Dhaka", "Dhaka South City Corporation", "Shankhari Bazar, Tatibazar & Narinda Massacre",
+                 "শাঁখারী বাজার, তাঁতীবাজার ও নারিন্দা গণহত্যা", "Shankhari Bazar, Tatibazar, Narinda & Lakshminarayan Temples, Old Dhaka")
+        self.assertEqual(judge(s, hit("Tatibazar", "highway", "living_street")), "locality")
 
     def test_no_number_for_named_numbers(self):            # "১ নং খেয়া ঘাট" is a name, not a section
         s = site("Narayanganj", "Bandar", "Bandar Ferry Ghat Killing Field", "বন্দর খেয়াঘাট বধ্যভূমি", "Bandar ferry ghat")

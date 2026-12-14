@@ -292,7 +292,8 @@ EXTRA_GENERIC_EN = {
     "guerrillas", "ambush", "genocide", "site", "sites", "victim", "victims", "burial", "skull", "skulls",
     "skeleton", "skeletons", "family", "families", "workers", "labourers", "staff", "army", "razakar",
     "razakars", "albadr", "badr", "bihari", "biharis", "pakistani", "pakistan", "pak", "dak", "bungalow",
-    "banglo", "airbase", "base", "ahle", "hadis", "hadith",
+    "banglo", "airbase", "base", "ahle", "hadis", "hadith", "graves", "fields", "grounds", "killings", "massacres",
+    "camps", "centres", "centers",
 }
 EXTRA_GENERIC_BN = {
     "জামে", "স্বাস্থ্য", "ফায়ার", "সার্ভিস", "শাখা", "ব্লক", "সেকশন", "লেন", "গলি", "মিশন", "শিল্প",
@@ -420,18 +421,25 @@ def is_admin_token(tok: str, site: dict[str, Any] | None = None) -> bool:
 # validate a match ("north of the memorial", "beside the highway", "X-এর পাশে", "X থেকে ৫ কিমি").
 REF_EN = re.compile(
     r"\b(?:(?:north|south|east|west)(?:[- ]?(?:east|west))?(?:ern)?(?:\s+side)?\s+of|behind|besides?|near(?:by)?|"
-    r"next\s+to|opposite(?:\s+to)?|adjacent\s+to|in\s+front\s+of|across(?:\s+from)?|beyond|from|towards?|facing|"
+    r"next\s+to|opposite(?:\s+to)?|adjacent\s+to|in\s+front\s+of|across(?:\s+from)?|beyond|between|from|towards?|facing|"
     r"close\s+to|on\s+the\s+way\s+(?:to|into)|bordering|alongside|along|linked\s+in|"
     r"\d+(?:[.,]\d+)?\s*(?:km|kilomet(?:er|re)s?|m|met(?:er|re)s?|yards?))\b",
     re.I,
 )
 REF_BN = re.compile(
     r"(?:উত্তর-পূর্বে|উত্তর-পশ্চিমে|দক্ষিণ-পূর্বে|দক্ষিণ-পশ্চিমে|উত্তরে|দক্ষিণে|পূর্বে|পশ্চিমে|পেছনে|পিছনে|পাশে|"
-    r"কাছে|নিকটে|নিকট|অদূরে|বিপরীতে|সামনে|থেকে|দূরে|অভিমুখে|ধারে|সংলগ্ন|কোল ঘেঁষে)"
+    r"কাছে|নিকটে|নিকট|অদূরে|বিপরীতে|সামনে|থেকে|দূরে|অভিমুখে|ধারে|সংলগ্ন|কোল ঘেঁষে|মাঝামাঝি|মধ্যবর্তী|মাঝখানে)"
 )
 
 
+# "Chhatak–Gobindaganj road": the towns are the road's ends, not the site ("Gobindaganj Bazar" must not match).
+CONNECTOR_EN = re.compile(r"[^\s,;()]+(?:\s+[^\s,;()]+)?\s*[-–—]\s*[^\s,;()]+(?:\s+[^\s,;()]+)?\s+(?:road|rd\.?|highway|hwy)\b", re.I)
+CONNECTOR_BN = re.compile(unicodedata.normalize("NFC", r"[\u0980-\u09ff]+(?:\s+[\u0980-\u09ff]+)?\s*[-–—]\s*[\u0980-\u09ff]+(?:\s+[\u0980-\u09ff]+)?\s+(?:মহাসড়ক|সড়ক|রোড|রাস্তা)[\u0980-\u09ff]*"))
+
+
 def primary_location_text(loc_en: str, loc_bn: str) -> str:
+    loc_en = CONNECTOR_EN.sub(" ", unicodedata.normalize("NFC", loc_en or ""))
+    loc_bn = CONNECTOR_BN.sub(" ", unicodedata.normalize("NFC", loc_bn or ""))
     keep = []
     for clause in re.split(r"[,;()\[\]]", loc_en or ""):
         m = REF_EN.search(clause)
@@ -546,6 +554,8 @@ def site_profile(site: dict[str, Any]) -> dict[str, Any]:
         "male": bool(MALE_RE.search(full)),
         "numbers": numbers_in(full),
         "directions": directions_in(nfc_lower(name_text)),
+        "composite": bool(re.search(r"\b(?:killing fields|mass graves|graves|fields|killing grounds|massacres)\b",
+                                    nfc_lower(site["name"]))),
         "core_name_en": distinct(re.sub(r"\([^)]*\)", " ", site["name"])) - acronyms,
         "acronyms": {a for a in acronyms if a not in GENERIC_EN and a not in EXTRA_GENERIC_EN},
         "specific": specific_t,
@@ -643,19 +653,37 @@ def evaluate_hit(
         if kind == "facility" and not sp["core_name_en"]:
             for site_pat, res_pat in FACILITY_RULES:
                 if res_pat.search(low) and site_pat.search(sp["name_text"]):
-                    if (hcls is None or hcls in sp["classes"]) and hit.get("osm_value") not in LARGE_FEATURES:
+                    # plural "Killing Fields / Mass Graves" names several places: a facility matched on its type
+                    # alone ("Nazirpur Thana Killing Fields" -> the police station) is at best their neighbourhood
+                    if (hcls is None or hcls in sp["classes"]) and hit.get("osm_value") not in LARGE_FEATURES \
+                            and hit.get("osm_key") != "military" and not sp["composite"]:
                         return ("exact", 3, "facility-rule")
                     return ("locality", 2, "facility-rule-landmark")
         return no("no distinctive words left after removing generic and admin words")
 
-    groups = [g for g in ({t for t in H if is_latin(t)}, {t for t in H if not is_latin(t)}) if g]
+    # "মেনাগ্রাম জামে মসজিদ, Panchpir, Boda": the part after the first comma is an address, not a translation, so
+    # every address word must be explained and only the name itself may use the one-script allowance below.
+    head_text = name.split(",", 1)[0]
+    head = name_tokens(head_text) | {a for a in shared_acr if re.search(rf"\b{re.escape(a)}\b", head_text.lower())}
+    H_eval = H & head if "," in name and H & head else H
+    if any(not explained(t, pool_all, sp["all_compact"]) for t in H - H_eval):
+        return no("the address names a place the site does not")
+    groups = [g for g in ({t for t in H_eval if is_latin(t)}, {t for t in H_eval if not is_latin(t)}) if g]
     ok_groups = [g for g in groups if all(explained(t, pool_all, sp["all_compact"]) for t in g)]
     if not ok_groups:
         return no("the hit names something the site does not")
-    H = ok_groups[0] if len(ok_groups) == 1 else H    # bilingual names: one fully-explained script suffices
+    H = ok_groups[0] if len(ok_groups) == 1 else H_eval    # bilingual names: one fully-explained script suffices
     name_hit = any(explained(t, pool_name, sp["name_compact"]) for t in H)
+    hit_toks = name_tokens(name)
+    specific = {t for t in sp["specific"] if not (strong_norm(t) and norm_token(t) in _PLACE_NORM)}
+    covers_specific = any(                           # either script of the hit names the site's specific words
+        all(covers(t, hit_toks, hit_compact) for t in specific if is_latin(t) == script)
+        for script in {is_latin(t) for t in hit_toks}
+    )
 
     if kind == "river":                               # a river is a line: usable only for that riverbank site
+        if "bridge" in sp["classes"]:
+            return no("a river line does not mark the bridge")
         if re.search(r"river|riverbank|\bkhal\b|canal|নদী|নদ|খাল", sp["name_text"]) and \
                 all(explained(t, pool_name, sp["name_compact"]) for t in H):
             return ("locality", 1, "riverbank site")
@@ -664,18 +692,16 @@ def evaluate_hit(
     if kind == "road":
         if re.search(r"[-–—]|\bto\b", low) and len({t for t in tokenize(name) if not is_generic(t)}) > 1:
             return no("connector road between two places")
-        if all(explained(t, pool_name, sp["name_compact"]) for t in H):
+        # a road named after a different facility ("Maijdee Station Road" for the Maijdee PTI) marks that facility
+        other_facility = bool(sp["classes"]) and \
+            any(re.search(pat, low) for c, pat in SITE_CLASS_PATTERNS.items() if c not in sp["classes"]) and \
+            not any(re.search(SITE_CLASS_PATTERNS[c], low) for c in sp["classes"])
+        if all(explained(t, pool_name, sp["name_compact"]) for t in H) and not other_facility:
             return ("locality", 1, "road named after the site")
         return no("road is not named after the site")
     if kind == "place":
         return ("locality", 2, kind)
 
-    hit_toks = name_tokens(name)
-    specific = {t for t in sp["specific"] if not (strong_norm(t) and norm_token(t) in _PLACE_NORM)}
-    covers_specific = any(                           # either script of the hit names the site's specific words
-        all(covers(t, hit_toks, hit_compact) for t in specific if is_latin(t) == script)
-        for script in {is_latin(t) for t in hit_toks}
-    )
     if kind == "area":
         if hcls and hcls in sp["classes"] and not covers_specific:
             return no("same kind of place, different facility")

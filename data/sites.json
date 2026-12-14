@@ -3364,12 +3364,12 @@
       "upazilaBn": "মীরসরাই",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 22.920768,
-        "lng": 91.546283
+        "lat": 22.89367,
+        "lng": 91.53447
       },
-      "precision": "locality",
-      "geocodeSource": "osm-photon",
-      "geocodeQuery": "Hinguli Bridge, Mirsarai, Chattogram, Bangladesh -> East Hinguli Bazar",
+      "precision": "upazila",
+      "geocodeSource": "hdx-adm3-hq",
+      "geocodeQuery": "Thana-wide list of killing fields (Loharpul, Hinguli Bridge, Tachhi Miar Pul, Karerhat, Feni rail bridge); no single location, kept at the Mirsarai HQ",
       "category": "killing_field",
       "casualties": 200,
       "date": "1971-04",
@@ -5683,9 +5683,9 @@
         "lat": 24.248012,
         "lng": 89.911682
       },
-      "precision": "exact",
+      "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Water tank (OSM water tower) behind the D-Quarters, district headquarters area, Tangail town",
+      "geocodeQuery": "Water tank (OSM water tower) behind the D-Quarters, Tangail town; the graves lie around it",
       "category": "killing_field",
       "casualties": null,
       "date": "1971",
@@ -5843,12 +5843,12 @@
       "upazilaBn": "ঠাকুরগাঁও সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 26.089297,
-        "lng": 88.438077
+        "lat": 26.03592,
+        "lng": 88.45675
       },
       "precision": "locality",
       "geocodeSource": "osm-photon",
-      "geocodeQuery": "Tangon River, Thakurgaon, Bangladesh -> Tangon River",
+      "geocodeQuery": "Old Tangon Bridge, Thakurgaon town (the killing ground lay beside the old iron bridge; the new bridge stands about 170 m away)",
       "category": "killing_field",
       "casualties": 15,
       "date": "1971-05-24",
@@ -22722,12 +22722,12 @@
       "upazilaBn": "যশোর সদর",
       "adm3Type": "upazila",
       "coordinates": {
-        "lat": 23.19005,
-        "lng": 89.19723
+        "lat": 23.188028,
+        "lng": 89.173983
       },
-      "precision": "upazila",
-      "geocodeSource": "hdx-adm3-centroid",
-      "geocodeQuery": null,
+      "precision": "locality",
+      "geocodeSource": "osm-photon",
+      "geocodeQuery": "যশোর সেনানিবাস ও, যশোর -> যশোর সেনানিবাস",
       "category": "torture_and_killing_site",
       "casualties": null,
       "date": "1971",

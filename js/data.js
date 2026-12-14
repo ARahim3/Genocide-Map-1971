@@ -27,8 +27,8 @@ const genocideData = {
     "enrichedSites": 1010,
     "mappedUpazilas": 312,
     "precisionBreakdown": {
-      "exact": 77,
-      "locality": 292,
+      "exact": 76,
+      "locality": 293,
       "upazila": 691
     },
     "verifiedCitations": 2586,
@@ -5050,10 +5050,10 @@ const genocideData = {
           "upazilaBn": "মীরসরাই",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.920768,
-            "lng": 91.546283
+            "lat": 22.89367,
+            "lng": 91.53447
           },
-          "precision": "locality",
+          "precision": "upazila",
           "category": "killing_field",
           "hasDetails": true,
           "citationCount": 7,
@@ -9163,7 +9163,7 @@ const genocideData = {
             "lat": 24.248012,
             "lng": 89.911682
           },
-          "precision": "exact",
+          "precision": "locality",
           "category": "killing_field",
           "hasDetails": true,
           "citationCount": 4,
@@ -9376,8 +9376,8 @@ const genocideData = {
           "upazilaBn": "ঠাকুরগাঁও সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 26.089297,
-            "lng": 88.438077
+            "lat": 26.03592,
+            "lng": 88.45675
           },
           "precision": "locality",
           "category": "killing_field",
@@ -24804,10 +24804,10 @@ const genocideData = {
           "upazilaBn": "যশোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19005,
-            "lng": 89.19723
+            "lat": 23.188028,
+            "lng": 89.173983
           },
-          "precision": "upazila",
+          "precision": "locality",
           "category": "torture_and_killing_site",
           "hasDetails": true,
           "citationCount": 1,

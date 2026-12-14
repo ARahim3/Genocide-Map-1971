@@ -889,9 +889,9 @@
     "tangail-water-tank-killing-field": {
       "lat": 24.248012,
       "lng": 89.911682,
-      "precision": "exact",
+      "precision": "locality",
       "source": "osm-photon",
-      "label": "Water tank (OSM water tower) behind the D-Quarters, district headquarters area, Tangail town"
+      "label": "Water tank (OSM water tower) behind the D-Quarters, Tangail town; the graves lie around it"
     },
     "sylhet-goalabazar-killing-field": {
       "lat": 24.701895,
@@ -969,6 +969,20 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Bangladesh Police Academy, Sardah, Charghat (the mass grave on the Padma bank is not mapped separately)"
+    },
+    "chattogram-mirsarai-killing-field": {
+      "lat": 22.89367,
+      "lng": 91.53447,
+      "precision": "upazila",
+      "source": "hdx-adm3-hq",
+      "label": "Thana-wide list of killing fields (Loharpul, Hinguli Bridge, Tachhi Miar Pul, Karerhat, Feni rail bridge); no single location, kept at the Mirsarai HQ"
+    },
+    "thakurgaon-tangon-river-killing-field": {
+      "lat": 26.03592,
+      "lng": 88.45675,
+      "precision": "locality",
+      "source": "osm-photon",
+      "label": "Old Tangon Bridge, Thakurgaon town (the killing ground lay beside the old iron bridge; the new bridge stands about 170 m away)"
     }
   }
 }
