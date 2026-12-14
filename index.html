@@ -62,25 +62,43 @@
             rel="stylesheet"
         />
 
-        <!-- Leaflet & MarkerCluster -->
+        <!-- Leaflet & MarkerCluster: loaded without blocking the page, so the district list
+             works even if the CDN is down. If unpkg fails, js/map.js loads the identical
+             files (same SRI hashes) from jsDelivr. -->
         <link
             rel="stylesheet"
             href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
             integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
             crossorigin=""
+            media="print"
+            onload="this.media='all'"
+            onerror="this.dataset.failed='1'"
+            data-map-lib="leaflet-css"
         />
         <link
             rel="stylesheet"
             href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
             integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc="
             crossorigin=""
+            media="print"
+            onload="this.media='all'"
+            onerror="this.dataset.failed='1'"
+            data-map-lib="markercluster-css"
         />
-        <link
-            rel="stylesheet"
-            href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
-            integrity="sha256-YSWCMtmNZNwqex4CEw1nQhvFub2lmU7vcCKP+XVwwXA="
+        <script
+            defer
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
             crossorigin=""
-        />
+            data-map-lib="leaflet"
+        ></script>
+        <script
+            defer
+            src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+            integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg="
+            crossorigin=""
+            data-map-lib="markercluster"
+        ></script>
 
         <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
         <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
@@ -208,22 +226,41 @@
 
                     <!-- Leaflet Map Container -->
                     <div class="map-frame">
-                        <button
-                            type="button"
-                            class="return-main-btn"
-                            id="returnMainBtn"
-                            aria-keyshortcuts="Escape"
-                            hidden
-                        >
-                            <span id="returnMainLabel">← মূল মানচিত্রে ফিরুন</span>
-                            <kbd class="kbd-hint" aria-hidden="true">Esc</kbd>
-                        </button>
-                        <div
-                            id="map"
-                            class="leaflet-map-canvas"
-                            role="application"
-                            aria-label="বাংলাদেশের ১৯৭১ সালের গণহত্যার ইন্টারঅ্যাক্টিভ মানচিত্র"
-                        ></div>
+                        <div class="map-stage">
+                            <button
+                                type="button"
+                                class="return-main-btn"
+                                id="returnMainBtn"
+                                aria-keyshortcuts="Escape"
+                                hidden
+                            >
+                                <span id="returnMainLabel">← মূল মানচিত্রে ফিরুন</span>
+                                <kbd class="kbd-hint" aria-hidden="true">Esc</kbd>
+                            </button>
+                            <div
+                                id="map"
+                                class="leaflet-map-canvas"
+                                role="application"
+                                aria-label="বাংলাদেশের ১৯৭১ সালের গণহত্যার ইন্টারঅ্যাক্টিভ মানচিত্র"
+                                aria-busy="true"
+                            ></div>
+
+                            <!-- Map status: loading → slow-connection hint → load failure -->
+                            <div class="map-status" id="mapStatus" data-state="loading" role="status">
+                                <div class="map-status-card">
+                                    <span class="map-status-spinner" aria-hidden="true"></span>
+                                    <p class="map-status-title" id="mapStatusTitle">মানচিত্র লোড হচ্ছে…</p>
+                                    <p class="map-status-detail" id="mapStatusDetail" hidden></p>
+                                    <button type="button" class="map-status-btn" id="mapStatusReload" hidden>
+                                        রিফ্রেশ করুন
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="map-dock">
+                                <p class="map-notice" id="mapNotice" role="status"></p>
+                            </div>
+                        </div>
 
                         <!-- Honest Precision Legend -->
                         <div class="map-legend" id="mapLegend">
@@ -317,16 +354,8 @@
             </footer>
         </div>
 
-        <script
-            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-            crossorigin=""
-        ></script>
-        <script
-            src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
-            integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg="
-            crossorigin=""
-        ></script>
+        <!-- Run as soon as they load (the markup above is already parsed); the map itself
+             starts once the deferred Leaflet scripts in <head> have run or failed. -->
         <script src="js/data.js"></script>
         <script src="js/app.js"></script>
         <script src="js/map.js"></script>

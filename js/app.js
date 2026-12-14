@@ -182,7 +182,9 @@ function toggleLanguage() {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+// This script sits at the end of <body>, so the markup above is already parsed. Initialise right
+// away rather than on DOMContentLoaded, which waits for the deferred CDN scripts (Leaflet).
+(() => {
   updateStaticChrome();
   initToolbarFallback();
 
@@ -190,4 +192,4 @@ document.addEventListener('DOMContentLoaded', () => {
   if (langToggle) {
     langToggle.addEventListener('click', toggleLanguage);
   }
-});
+})();

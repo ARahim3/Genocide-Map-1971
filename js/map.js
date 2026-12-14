@@ -35,6 +35,12 @@
     showPins: true,
     showAllUpazilas: false,
     showChoropleth: true,
+
+    // Resilience: map status overlay, tile-failure fallback & notice
+    mapStatus: 'loading', // 'loading' | 'slow' | 'ready' | 'failed'
+    mapNotice: null,
+    tileHealth: { loads: 0, errors: 0 },
+    failedBasemaps: new Set(),
   };
 
   // --- Data & Lazy Loading Helpers ---
@@ -222,6 +228,9 @@
 
   // --- Map Layer Rendering ---
 
+  // Basemaps in fallback order: if one tile server keeps failing, switch to the next.
+  const BASEMAP_ORDER = ['archival', 'osm', 'clean'];
+
   function initBasemaps() {
     state.basemaps = {
       archival: L.tileLayer(
@@ -238,11 +247,38 @@
       }),
       clean: null,
     };
+    watchTileHealth('archival', state.basemaps.archival);
+    watchTileHealth('osm', state.basemaps.osm);
     state.basemaps.archival.addTo(state.map);
   }
 
-  function setBasemap(key) {
-    if (state.activeBasemap === key) return;
+  // Count tile loads/errors for the active basemap. Repeated errors with (almost) nothing
+  // loading means the tile server is unreachable or refusing us: fall back to the next one.
+  function watchTileHealth(key, layer) {
+    layer.on('tileload', () => {
+      if (state.activeBasemap === key) state.tileHealth.loads += 1;
+    });
+    layer.on('tileerror', () => {
+      if (state.activeBasemap !== key) return;
+      const h = state.tileHealth;
+      h.errors += 1;
+      const failing = (h.loads === 0 && h.errors >= 4) || (h.errors >= 16 && h.errors > h.loads * 2);
+      if (failing) fallBackFromBasemap(key);
+    });
+  }
+
+  function fallBackFromBasemap(key) {
+    state.failedBasemaps.add(key);
+    const next = BASEMAP_ORDER.find(k => k !== key && !state.failedBasemaps.has(k)) || 'clean';
+    setBasemap(next, { auto: true });
+    showMapNotice(next === 'clean' ? 'tilesNone' : 'tiles');
+  }
+
+  function setBasemap(key, { auto = false } = {}) {
+    if (!state.map || state.activeBasemap === key) return;
+    // A basemap the user picks by hand gets a fresh chance even if it failed earlier.
+    if (!auto) state.failedBasemaps.delete(key);
+    state.tileHealth = { loads: 0, errors: 0 };
     const prev = state.basemaps[state.activeBasemap];
     if (prev && state.map.hasLayer(prev)) state.map.removeLayer(prev);
     state.activeBasemap = key;
@@ -256,7 +292,7 @@
   }
 
   function renderDistrictLayer() {
-    if (!state.districtsGeo) return;
+    if (!state.map || !state.districtsGeo) return;
     if (state.districtLayer) state.map.removeLayer(state.districtLayer);
 
     state.districtLayer = L.geoJSON(state.districtsGeo, {
@@ -294,6 +330,7 @@
   }
 
   async function renderUpazilaLayer() {
+    if (!state.map) return;
     if (state.upazilaLayer) {
       state.map.removeLayer(state.upazilaLayer);
       state.upazilaLayer = null;
@@ -374,6 +411,7 @@
   }
 
   function renderMarkers() {
+    if (!state.map) return;
     if (state.clusterGroup) {
       state.map.removeLayer(state.clusterGroup);
     }
@@ -471,6 +509,7 @@
   }
 
   function flyToSite(site) {
+    if (!state.map) return;
     setHighlightedSite(site.id);
     const zoom = site.precision === 'exact' ? 14 : site.precision === 'locality' ? 12 : 11;
 
@@ -518,7 +557,7 @@
 
   function updateReturnMainVisibility() {
     const btn = document.getElementById('returnMainBtn');
-    if (btn) btn.hidden = !isAwayFromMainView();
+    if (btn) btn.hidden = state.mapStatus !== 'ready' || !isAwayFromMainView();
   }
 
   function resetView(announce = false) {
@@ -548,7 +587,7 @@
     if (state.map) state.map.closePopup();
     if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
     renderUpazilaLayer();
-    state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
+    if (state.map) state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
     renderPanel();
     updateReturnMainVisibility();
 
@@ -1039,7 +1078,7 @@
         renderUpazilaLayer();
         if (state.divisionFilter) {
           zoomToDivision(state.divisionFilter);
-        } else {
+        } else if (state.map) {
           state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
         }
         applyFilters();
@@ -1075,7 +1114,7 @@
         if (catSel) catSel.value = '';
         if (citedBtn) citedBtn.setAttribute('aria-pressed', 'false');
         if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
-        if (!state.selectedDistrictPcode) {
+        if (!state.selectedDistrictPcode && state.map) {
           state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
         }
         applyFilters();
@@ -1147,6 +1186,219 @@
     });
   }
 
+  // --- Map Status Overlay & Notices ---
+
+  // Honest wording only: we can tell that loading is slow or failed, not why.
+  const MAP_STATUS_TEXT = {
+    loading: {
+      bn: ['মানচিত্র লোড হচ্ছে…', ''],
+      en: ['Loading the map…', ''],
+    },
+    slow: {
+      bn: ['স্বাভাবিকের চেয়ে বেশি সময় লাগছে।', 'ইন্টারনেট সংযোগ দেখে পেজটি রিফ্রেশ করুন।'],
+      en: ['This is taking longer than usual.', 'Check your internet connection, then refresh the page.'],
+    },
+    failed: {
+      bn: [
+        'মানচিত্রটি লোড করা যায়নি।',
+        'ইন্টারনেট সংযোগ দেখে পেজটি রিফ্রেশ করুন। জেলার তালিকা থেকে বধ্যভূমির বিবরণ এখনও দেখা যাবে।',
+      ],
+      en: [
+        "The map couldn't be loaded.",
+        'Check your internet connection, then refresh the page. You can still browse the sites from the district list.',
+      ],
+    },
+  };
+
+  const MAP_NOTICE_TEXT = {
+    tiles: [
+      'পটভূমির মানচিত্র লোড হচ্ছে না, তাই অন্য পটভূমি দেখানো হচ্ছে।',
+      "Background map tiles aren't loading, so another background is shown.",
+    ],
+    tilesNone: [
+      'পটভূমির মানচিত্র লোড হচ্ছে না, তাই শুধু সীমানা দেখানো হচ্ছে।',
+      "Background map tiles aren't loading, so only the boundaries are shown.",
+    ],
+  };
+
+  function renderMapStatus() {
+    const box = document.getElementById('mapStatus');
+    const mapEl = document.getElementById('map');
+    const status = state.mapStatus;
+    if (mapEl) {
+      if (status === 'loading' || status === 'slow') mapEl.setAttribute('aria-busy', 'true');
+      else mapEl.removeAttribute('aria-busy');
+    }
+
+    // Without a map, keep the district list usable and take the map-only controls out of the way.
+    const failed = status === 'failed';
+    const main = document.getElementById('main-content');
+    if (main) main.classList.toggle('map-unavailable', failed);
+    const toolbar = document.getElementById('mapToolbar');
+    if (toolbar) toolbar.inert = failed;
+
+    if (!box) return;
+    box.hidden = status === 'ready';
+    box.dataset.state = status;
+    if (status === 'ready') return;
+
+    const [title, detail] = MAP_STATUS_TEXT[status][currentLang === 'bn' ? 'bn' : 'en'];
+    const titleEl = document.getElementById('mapStatusTitle');
+    const detailEl = document.getElementById('mapStatusDetail');
+    const reloadBtn = document.getElementById('mapStatusReload');
+    if (titleEl) titleEl.textContent = title;
+    if (detailEl) {
+      detailEl.textContent = detail;
+      detailEl.hidden = !detail;
+    }
+    if (reloadBtn) {
+      reloadBtn.textContent = currentLang === 'bn' ? 'রিফ্রেশ করুন' : 'Refresh page';
+      reloadBtn.hidden = status === 'loading';
+    }
+  }
+
+  function setMapStatus(status) {
+    // A late "slow" timer must not undo a finished (or failed) load.
+    if (status === 'slow' && state.mapStatus !== 'loading') return;
+    state.mapStatus = status;
+    renderMapStatus();
+    updateReturnMainVisibility();
+  }
+
+  let noticeTimer = null;
+  function showMapNotice(key) {
+    state.mapNotice = key;
+    renderMapNotice();
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(() => {
+      state.mapNotice = null;
+      renderMapNotice();
+    }, 9000);
+  }
+
+  function renderMapNotice() {
+    const el = document.getElementById('mapNotice');
+    if (!el) return;
+    const texts = state.mapNotice && MAP_NOTICE_TEXT[state.mapNotice];
+    el.textContent = texts ? texts[currentLang === 'bn' ? 0 : 1] : '';
+  }
+
+  // --- Map Libraries: unpkg first, identical jsDelivr copy (same SRI) as fallback ---
+
+  const CDN_PRIMARY = 'https://unpkg.com/';
+  const CDN_FALLBACK = 'https://cdn.jsdelivr.net/npm/';
+  const CSS_RACE_MS = 8000;
+  const SLOW_NOTICE_MS = 10000;
+
+  function fallbackUrl(url) {
+    return url && url.startsWith(CDN_PRIMARY) ? CDN_FALLBACK + url.slice(CDN_PRIMARY.length) : null;
+  }
+
+  function domReady() {
+    return new Promise(resolve => {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => resolve(), { once: true });
+      } else {
+        resolve();
+      }
+    });
+  }
+
+  function loadScript(src, integrity) {
+    return new Promise((resolve, reject) => {
+      const el = document.createElement('script');
+      el.src = src;
+      if (integrity) el.integrity = integrity;
+      el.crossOrigin = 'anonymous';
+      el.onload = () => resolve();
+      el.onerror = () => reject(new Error(`Could not load ${src}`));
+      document.head.appendChild(el);
+    });
+  }
+
+  // The <link media="print" onload> tags never block the page. Wait for each one; if unpkg fails,
+  // or is still pending after CSS_RACE_MS, add the jsDelivr copy right after it (same cascade
+  // position, before css/style.css). Loading the same stylesheet twice is harmless.
+  function ensureStylesheet(link) {
+    return new Promise(resolve => {
+      if (link.sheet && !link.dataset.failed) {
+        link.media = 'all';
+        resolve(true);
+        return;
+      }
+      let primary = link.dataset.failed ? 'failed' : 'pending';
+      let backup = 'none';
+      let raceTimer = null;
+      const settle = () => {
+        if (primary === 'ok' || backup === 'ok') {
+          clearTimeout(raceTimer);
+          resolve(true);
+        } else if (primary === 'failed' && backup !== 'pending') {
+          resolve(false);
+        }
+      };
+      const startBackup = () => {
+        const href = fallbackUrl(link.href);
+        if (backup !== 'none' || !href) return;
+        backup = 'pending';
+        const alt = document.createElement('link');
+        alt.rel = 'stylesheet';
+        alt.href = href;
+        alt.integrity = link.integrity;
+        alt.crossOrigin = 'anonymous';
+        alt.addEventListener('load', () => { backup = 'ok'; settle(); });
+        alt.addEventListener('error', () => { backup = 'failed'; settle(); });
+        link.after(alt);
+      };
+      link.addEventListener('load', () => {
+        primary = 'ok';
+        link.media = 'all';
+        settle();
+      });
+      link.addEventListener('error', () => {
+        primary = 'failed';
+        startBackup();
+        settle();
+      });
+      if (primary === 'failed') {
+        startBackup();
+        settle();
+      } else {
+        raceTimer = setTimeout(startBackup, CSS_RACE_MS);
+      }
+    });
+  }
+
+  // Scripts only fall back on failure (never race): two Leaflet copies on one page would clash.
+  async function ensureLibScripts() {
+    const libs = [
+      { name: 'leaflet', ready: () => Boolean(window.L && window.L.map) },
+      { name: 'markercluster', ready: () => Boolean(window.L && window.L.markerClusterGroup) },
+    ];
+    for (const lib of libs) {
+      if (lib.ready()) continue;
+      const tag = document.querySelector(`script[data-map-lib="${lib.name}"]`);
+      const src = tag && fallbackUrl(tag.src);
+      if (!src) return false;
+      try {
+        await loadScript(src, tag.integrity);
+      } catch (err) {
+        console.error(err);
+        return false;
+      }
+      if (!lib.ready()) return false;
+    }
+    return true;
+  }
+
+  async function ensureMapLibraries() {
+    const links = Array.from(document.querySelectorAll('link[data-map-lib]'));
+    const cssReady = Promise.all(links.map(ensureStylesheet)).then(r => r.every(Boolean));
+    await domReady(); // the deferred unpkg scripts have run (or failed) by now
+    const [cssOk, jsOk] = await Promise.all([cssReady, ensureLibScripts()]);
+    return cssOk && jsOk;
+  }
+
   // Hook for app.js language toggle
   window.onMapLanguageChange = () => {
     populateDivisionFilter();
@@ -1154,17 +1406,25 @@
     renderUpazilaLayer();
     renderMarkers();
     renderPanel();
+    renderMapStatus();
+    renderMapNotice();
     updateReturnMainVisibility();
   };
 
   // --- Bootstrap ---
 
-  async function init() {
+  // Search, filters and the district list work without the map (or before it arrives).
+  function initUi() {
     indexLocalData();
     populateDivisionFilter();
     renderFeaturedDistricts();
     wireControls();
 
+    const reloadBtn = document.getElementById('mapStatusReload');
+    if (reloadBtn) reloadBtn.addEventListener('click', () => window.location.reload());
+  }
+
+  function createMap() {
     state.map = L.map('map', {
       zoomControl: true,
       zoomSnap: 0.25,
@@ -1180,16 +1440,49 @@
     state.initialZoom = state.map.getZoom();
     state.initialCenter = state.map.getCenter();
     state.map.on('moveend zoomend', updateReturnMainVisibility);
+  }
+
+  // Apply anything chosen from the panel while the map was still loading.
+  function syncMapToState() {
+    if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+    if (state.selectedDistrictPcode) zoomToDistrict(state.selectedDistrictPcode);
+    else if (state.divisionFilter) zoomToDivision(state.divisionFilter);
+    renderUpazilaLayer();
+    updateReturnMainVisibility();
+  }
+
+  async function initMap() {
+    setTimeout(() => setMapStatus('slow'), Math.max(0, SLOW_NOTICE_MS - performance.now()));
+
+    if (!(await ensureMapLibraries())) {
+      setMapStatus('failed');
+      return;
+    }
+    try {
+      createMap();
+    } catch (err) {
+      console.error('Error creating the map:', err);
+      state.map = null;
+      setMapStatus('failed');
+      return;
+    }
 
     try {
       const res = await fetch('data/districts.geojson');
+      if (!res.ok) throw new Error(`districts.geojson: HTTP ${res.status}`);
       state.districtsGeo = await res.json();
       renderDistrictLayer();
-      renderMarkers();
     } catch (err) {
-      console.error('Error initializing map layers:', err);
+      console.error('Error loading district boundaries:', err);
+      renderMarkers();
+      setMapStatus('failed');
+      return;
     }
+    renderMarkers();
+    syncMapToState();
+    setMapStatus('ready');
   }
 
-  document.addEventListener('DOMContentLoaded', init);
+  initUi();
+  initMap();
 })();
