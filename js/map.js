@@ -67,6 +67,41 @@
 
   // --- Data & Lazy Loading Helpers ---
 
+  // --- Search Text ---
+
+  // Older English spellings people still search with (pre-2018 names, and Dacca from 1971).
+  const DISTRICT_SEARCH_ALIASES = {
+    Barishal: 'Barisal',
+    Bogura: 'Bogra',
+    Chapainababganj: 'Chapai Nawabganj Nawabganj',
+    Chattogram: 'Chittagong',
+    Cumilla: 'Comilla',
+    Dhaka: 'Dacca',
+    Jashore: 'Jessore',
+    Jhalokati: 'Jhalakati Jhalakathi',
+    Moulvibazar: 'Maulvibazar',
+    Netrakona: 'Netrokona',
+  };
+
+  // One form for query and data: NFC (some Bangla keyboards type precomposed য় ড় ঢ়, which NFC
+  // splits into য/ড/ঢ + ় as in our data), old-style ত্‍ as ৎ, no zero-width joiners, lower case,
+  // and no spaces or punctuation, so "Rayer Bazar" finds "Rayerbazar" and "Coxs" finds "Cox's".
+  function normalizeSearch(str) {
+    return String(str || '')
+      .normalize('NFC')
+      .replace(/\u09A4\u09CD\u200D/g, '\u09CE')
+      .replace(/[\u200C\u200D]/g, '')
+      .toLowerCase()
+      .replace(/[\s\-–—_.,;:'’"“”()]+/g, '');
+  }
+
+  function siteSearchText(site) {
+    return [
+      site.name, site.nameBn, site.district, site.districtBn, DISTRICT_SEARCH_ALIASES[site.district],
+      site.upazila, site.upazilaBn, site.location, site.locationBn,
+    ].map(normalizeSearch).join('|'); // '|' keeps fields from running into each other
+  }
+
   function indexLocalData() {
     state.allSites = [];
     state.districtsByPcode.clear();
@@ -74,7 +109,7 @@
     (genocideData.districts || []).forEach(d => {
       state.districtsByPcode.set(d.adm2Pcode, d);
       (d.sites || []).forEach(s => {
-        state.allSites.push({
+        const site = {
           ...s,
           adm1Pcode: d.adm1Pcode,
           division: d.division,
@@ -82,7 +117,9 @@
           adm2Pcode: d.adm2Pcode,
           district: d.name,
           districtBn: d.nameBn,
-        });
+        };
+        site.searchText = siteSearchText(site);
+        state.allSites.push(site);
       });
     });
   }
@@ -231,7 +268,7 @@
 
   function hasActiveFilters() {
     return Boolean(
-      state.searchQuery.trim() ||
+      normalizeSearch(state.searchQuery) ||
       state.divisionFilter ||
       state.categoryFilter ||
       state.citedOnly
@@ -239,15 +276,12 @@
   }
 
   function getFilteredSites() {
-    const q = state.searchQuery.trim().toLowerCase();
+    const q = normalizeSearch(state.searchQuery);
     return state.allSites.filter(s => {
       if (state.divisionFilter && s.adm1Pcode !== state.divisionFilter) return false;
       if (state.categoryFilter && s.category !== state.categoryFilter) return false;
       if (state.citedOnly && !s.hasDetails) return false;
-      if (q) {
-        const hay = `${s.name} ${s.nameBn} ${s.district} ${s.districtBn} ${s.upazila} ${s.upazilaBn} ${s.location} ${s.locationBn}`.toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
+      if (q && !s.searchText.includes(q)) return false;
       return true;
     });
   }
