@@ -133,18 +133,14 @@
 
   // --- Map Styling Helpers ---
 
-  function getDistrictFill(pcode) {
-    const isSelected = state.selectedDistrictPcode === pcode;
-    if (isSelected) return 'rgba(139, 0, 0, 0.14)';
-    if (!state.showChoropleth) return 'rgba(92, 125, 91, 0.06)';
-
-    const d = state.districtsByPcode.get(pcode);
-    const count = d ? d.siteCount : 0;
-    const baseOpacity = state.activeBasemap === 'clean' ? 0.85 : 0.34;
-    if (count >= 15) return `rgba(139, 0, 0, ${state.activeBasemap === 'clean' ? 0.55 : 0.36})`;
-    if (count >= 10) return `rgba(166, 62, 46, ${state.activeBasemap === 'clean' ? 0.45 : 0.28})`;
-    if (count >= 6) return `rgba(110, 148, 102, ${baseOpacity})`;
-    return `rgba(132, 168, 124, ${state.activeBasemap === 'clean' ? 0.65 : 0.22})`;
+  // District count shading: one warm colour family, pale sand → crimson, so no district reads
+  // as "green / fine". The counts reflect how well a district is documented, not the death toll.
+  function choroplethFill(count) {
+    const clean = state.activeBasemap === 'clean';
+    if (count >= 15) return ['#8b0000', clean ? 0.55 : 0.36];
+    if (count >= 10) return ['#a03426', clean ? 0.45 : 0.28];
+    if (count >= 6) return ['#b8684e', clean ? 0.38 : 0.22];
+    return ['#c99678', clean ? 0.3 : 0.16];
   }
 
   function styleDistrict(feature) {
@@ -161,13 +157,19 @@
         opacity: 0.4,
       };
     }
-    return {
-      fillColor: getDistrictFill(pcode),
-      fillOpacity: 1,
-      color: isSelected ? '#8b0000' : '#435d42',
-      weight: isSelected ? 2.4 : 1.0,
-      opacity: isSelected ? 0.95 : 0.72,
-    };
+    // Spotlight: with a district selected, it alone is clear (basemap and pins fully visible,
+    // crimson outline) while every other district recedes under a light, colourless veil.
+    if (state.selectedDistrictPcode) {
+      return isSelected
+        ? { fillColor: '#ffffff', fillOpacity: 0, color: '#8b0000', weight: 2.6, opacity: 1 }
+        : { fillColor: '#f6f3ee', fillOpacity: 0.62, color: '#8c847c', weight: 0.8, opacity: 0.55 };
+    }
+    if (!state.showChoropleth) {
+      return { fillColor: '#5c7d5b', fillOpacity: 0.06, color: '#435d42', weight: 1.0, opacity: 0.72 };
+    }
+    const d = state.districtsByPcode.get(pcode);
+    const [fillColor, fillOpacity] = choroplethFill(d ? d.siteCount : 0);
+    return { fillColor, fillOpacity, color: '#435d42', weight: 1.0, opacity: 0.72 };
   }
 
   function refreshMarkerIcon(siteId) {
