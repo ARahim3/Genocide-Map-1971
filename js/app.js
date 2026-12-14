@@ -137,6 +137,8 @@ function updateStaticChrome() {
     'Boundaries: Bangladesh Bureau of Statistics (BBS) / UN OCHA HDX COD-AB (CC BY-IGO) • Historical references are cited inside each site record.'
   );
   setTxt('footerCreditLabel', 'তৈরি করেছেন', 'Made by');
+  setTxt('osmCreditLabel', 'অবস্থান-তথ্য:', 'Locations:');
+  setTxt('osmCreditLink', '© OpenStreetMap অবদানকারী', '© OpenStreetMap contributors');
 }
 
 // Roving tabindex fallback for role="toolbar" when native focusgroup is unsupported

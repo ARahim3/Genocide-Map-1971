@@ -928,6 +928,17 @@ body {
     margin-top: 12px;
 }
 
+.footer-note a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.footer-note a:hover,
+.footer-note a:focus-visible {
+    color: var(--crimson);
+}
+
 .footer-credit {
     text-align: center;
     font-size: 0.8rem;
