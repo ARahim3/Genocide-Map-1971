@@ -42,7 +42,24 @@
     mapNotice: null,
     tileHealth: { loads: 0, errors: 0 },
     failedBasemaps: new Set(),
+
+    // What the panel shows ({ title, count }), for the phone peek bar; null on the overview
+    panelSummary: null,
   };
+
+  // --- Layout & Motion Helpers ---
+
+  // ≤ 980 px the panel stacks below the map (see css/style.css): never scroll the page away from
+  // the map on a map tap there; the peek bar and the "back to map" button move between the two.
+  const stackedLayoutQuery = window.matchMedia('(max-width: 980px)');
+  const isStackedLayout = () => stackedLayoutQuery.matches;
+  const hoverCapable = () => window.matchMedia('(hover: hover)').matches;
+
+  function prefersReducedMotion() {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  const scrollBehavior = () => (prefersReducedMotion() ? 'auto' : 'smooth');
 
   // --- Data & Lazy Loading Helpers ---
 
@@ -325,6 +342,8 @@
         });
         layer.on('click', (e) => {
           L.DomEvent.stopPropagation(e);
+          // On touch screens a tapped tooltip would linger; the peek bar shows the same name/count.
+          if (!hoverCapable()) layer.closeTooltip();
           selectDistrict(pcode, true);
         });
       },
@@ -371,6 +390,7 @@
         });
         layer.on('click', (e) => {
           L.DomEvent.stopPropagation(e);
+          if (!hoverCapable()) layer.closeTooltip();
           if (state.selectedDistrictPcode !== p.adm2Pcode) {
             selectDistrict(p.adm2Pcode, false, ucode);
           } else {
@@ -395,11 +415,18 @@
     if (dt) metaParts.push(dt);
     if (cas) metaParts.push(currentLang === 'bn' ? `শহীদ: ${cas}` : `Martyred: ${cas}`);
 
+    // Stacked layout: the site's card is below the map, so offer a way down to it.
+    const detailsBtn = isStackedLayout()
+      ? `<button type="button" class="map-popup-details" data-site-id="${escapeHtml(site.id)}">${
+        currentLang === 'bn' ? 'বিস্তারিত' : 'Details'} <span aria-hidden="true">↓</span></button>`
+      : '';
+
     return `
       <div class="map-popup">
         <div class="map-popup-title">${escapeHtml(title)}</div>
         <div class="map-popup-meta">${escapeHtml(metaParts.join(' • '))}</div>
         <div class="map-popup-prec">${escapeHtml(precisionLabel(site.precision))}</div>
+        ${detailsBtn}
       </div>
     `;
   }
@@ -428,15 +455,58 @@
     return Math.round(18 + 2.6 * Math.log(count));
   }
 
-  function prefersReducedMotion() {
-    return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  }
-
+  // Name + what activating the circle does: select its district first, zoom in after that.
   function clusterLabel(count, pcode) {
     const d = state.districtsByPcode.get(pcode);
+    const selected = state.selectedDistrictPcode === pcode;
     return currentLang === 'bn'
-      ? `${d ? d.nameBn : ''} জেলার ${toLocaleDigits(count)}টি বধ্যভূমি`
-      : `${count} sites in ${d ? d.name : ''} district`;
+      ? `${d ? d.nameBn : ''} জেলার ${toLocaleDigits(count)}টি বধ্যভূমি — ${selected ? 'কাছে থেকে দেখুন' : 'জেলাটি দেখুন'}`
+      : `${count} sites in ${d ? d.name : ''} district — ${selected ? 'zoom in' : 'show this district'}`;
+  }
+
+  // Re-create the circles of districts whose selection changed, so their labels stay true.
+  function refreshClusterLabels(...pcodes) {
+    new Set(pcodes).forEach(pcode => {
+      const group = pcode && state.clusterGroups.get(pcode);
+      if (group) group.refreshClusters();
+    });
+  }
+
+  // Same test MarkerCluster's own click handler uses (1.5.3 internals): a circle whose pins can't
+  // be split by zooming (same spot, or already at max zoom) fans out ("spiderfies") instead.
+  function clusterWillSpiderfy(cluster, group) {
+    let bottom = cluster;
+    while (bottom._childClusters.length === 1) bottom = bottom._childClusters[0];
+    return bottom._zoom === group._maxZoom && bottom._childCount === cluster._childCount;
+  }
+
+  function districtFitZoom(pcode) {
+    let zoom = null;
+    if (state.districtLayer) {
+      state.districtLayer.eachLayer(layer => {
+        if (layer.feature && layer.feature.properties.adm2Pcode === pcode) {
+          // Matches zoomToDistrict(): padding 30 px on each side, maxZoom 11
+          zoom = Math.min(state.map.getBoundsZoom(layer.getBounds(), false, L.point(60, 60)), 11);
+        }
+      });
+    }
+    return zoom;
+  }
+
+  // A circle stands for (part of) one district. The first click selects that district, like
+  // clicking the district itself; once it is selected, clicks zoom into the circle as before.
+  function onClusterActivate(e, pcode, group) {
+    if (e.type === 'clusterkeypress' && e.originalEvent && e.originalEvent.keyCode !== 13) return;
+    const cluster = e.layer;
+    const spiderfies = clusterWillSpiderfy(cluster, group); // MarkerCluster fans these out itself
+    if (state.selectedDistrictPcode !== pcode) {
+      const fitZoom = districtFitZoom(pcode);
+      const fitWouldZoomOut = fitZoom !== null && fitZoom < state.map.getZoom() + 0.25;
+      // Zoom to the district only when that zooms in; a closer view is kept.
+      selectDistrict(pcode, !spiderfies && !fitWouldZoomOut);
+      if (!fitWouldZoomOut || spiderfies) return;
+    }
+    if (!spiderfies) cluster.zoomToBounds({ padding: [24, 24] });
   }
 
   // Leaflet gives keyboard-focusable div icons role="button" but no name: add one.
@@ -467,13 +537,15 @@
     const group = L.markerClusterGroup({
       maxClusterRadius: clusterRadius,
       spiderfyOnMaxZoom: true,
+      zoomToBoundsOnClick: false, // onClusterActivate decides: select the district, or zoom in
       showCoverageOnHover: false,
       animate: !prefersReducedMotion(),
       iconCreateFunction: cluster => createClusterIcon(cluster, pcode),
     });
+    group.on('clusterclick clusterkeypress', e => onClusterActivate(e, pcode, group));
     // Hover name for the circle (the district polygon's own tooltip can't fire under a marker).
     // Hover-capable pointers only: on touch screens a tap would leave the tooltip behind.
-    if (!window.matchMedia('(hover: hover)').matches) return group;
+    if (!hoverCapable()) return group;
     group.on('clustermouseover', e => {
       const cluster = e.layer;
       const d = state.districtsByPcode.get(pcode);
@@ -566,23 +638,29 @@
       renderMarkers();
     }
 
+    const prevPcode = state.selectedDistrictPcode;
     state.selectedDistrictPcode = pcode;
     state.selectedUpazilaPcode = upazilaPcode;
     setHighlightedSite(null);
 
     if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
     if (shouldZoom) zoomToDistrict(pcode);
+    refreshClusterLabels(prevPcode, pcode);
     renderUpazilaLayer();
+    const prevFocus = panelFocusSnapshot();
     renderPanel();
+    restorePanelFocus(prevFocus);
     updateReturnMainVisibility();
   }
 
   async function focusSiteFromMap(site) {
+    const prevPcode = state.selectedDistrictPcode;
     state.selectedDistrictPcode = site.adm2Pcode;
     state.selectedUpazilaPcode = null;
     setHighlightedSite(site.id);
 
     if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+    refreshClusterLabels(prevPcode, site.adm2Pcode);
     renderUpazilaLayer();
     await renderPanel(site.id);
     updateReturnMainVisibility();
@@ -590,6 +668,8 @@
 
   function flyToSite(site) {
     if (!state.map) return;
+    // Stacked layout: "Locate" is pressed in the panel below the map, so bring the map into view.
+    if (isStackedLayout()) revealMap({ focus: false });
     setHighlightedSite(site.id);
     const zoom = site.precision === 'exact' ? 14 : site.precision === 'locality' ? 12 : 11;
 
@@ -645,6 +725,7 @@
 
   function resetView(announce = false) {
     const hadFilters = hasActiveFilters();
+    const prevPcode = state.selectedDistrictPcode;
     state.selectedDistrictPcode = null;
     state.selectedUpazilaPcode = null;
     setHighlightedSite(null);
@@ -669,9 +750,12 @@
 
     if (state.map) state.map.closePopup();
     if (state.districtLayer) state.districtLayer.setStyle(styleDistrict);
+    if (!hadFilters) refreshClusterLabels(prevPcode); // with filters, renderMarkers() rebuilt them
     renderUpazilaLayer();
     if (state.map) state.map.fitBounds(BD_BOUNDS, { padding: [10, 10] });
+    const prevFocus = panelFocusSnapshot();
     renderPanel();
+    restorePanelFocus(prevFocus);
     updateReturnMainVisibility();
 
     if (announce) {
@@ -807,7 +891,8 @@
     topRow.className = 'site-card-top';
 
     const titleEl = document.createElement('div');
-    titleEl.className = 'site-name';
+    titleEl.className = 'site-name focus-target';
+    titleEl.tabIndex = -1; // focused when a map popup's "details" button leads here
     titleEl.textContent = currentLang === 'bn' ? site.nameBn : site.name;
     topRow.appendChild(titleEl);
 
@@ -912,7 +997,10 @@
       const label = districtChipLabel(d);
       btn.title = label;
       btn.setAttribute('aria-label', label);
-      btn.addEventListener('click', () => selectDistrict(d.adm2Pcode, true));
+      btn.addEventListener('click', () => {
+        selectDistrict(d.adm2Pcode, true);
+        focusPanelHeading(); // also brings the new heading into view on phones
+      });
       chips.appendChild(btn);
     });
   }
@@ -933,6 +1021,8 @@
       infoDefault.hidden = false;
       infoContent.hidden = true;
       renderFeaturedDistricts();
+      state.panelSummary = null;
+      updatePeekBar();
       return;
     }
 
@@ -955,7 +1045,7 @@
       rootBtn.type = 'button';
       rootBtn.className = 'crumb-btn';
       rootBtn.textContent = currentLang === 'bn' ? 'বাংলাদেশ' : 'Bangladesh';
-      rootBtn.addEventListener('click', resetView);
+      rootBtn.addEventListener('click', () => resetView(true));
       breadcrumb.appendChild(rootBtn);
       breadcrumb.appendChild(document.createTextNode(' › '));
 
@@ -968,6 +1058,7 @@
           state.selectedUpazilaPcode = null;
           renderUpazilaLayer();
           renderPanel();
+          focusPanelHeading();
         });
         breadcrumb.appendChild(distBtn);
         const sampleSite = district.sites.find(s => s.adm3Pcode === state.selectedUpazilaPcode);
@@ -990,6 +1081,15 @@
         : distSites;
 
       headingEl.textContent = currentLang === 'bn' ? district.nameBn : district.name;
+      const upaSite = state.selectedUpazilaPcode && displaySites[0];
+      state.panelSummary = {
+        title: upaSite
+          ? (currentLang === 'bn'
+            ? `${upaSite.upazilaBn || upaSite.upazila}, ${district.nameBn}`
+            : `${upaSite.upazila}, ${district.name}`)
+          : headingEl.textContent,
+        count: displaySites.length,
+      };
       const divLabel = currentLang === 'bn' ? `${district.divisionBn} বিভাগ` : `${district.division} Division`;
       countEl.textContent = currentLang === 'bn'
         ? `${divLabel} • ${toLocaleDigits(displaySites.length)}টি বধ্যভূমি`
@@ -1018,10 +1118,12 @@
         allBtn.textContent = currentLang === 'bn'
           ? `সকল (${toLocaleDigits(distSites.length)})`
           : `All (${distSites.length})`;
+        allBtn.dataset.pcode = '';
         allBtn.addEventListener('click', () => {
           state.selectedUpazilaPcode = null;
           renderUpazilaLayer();
           renderPanel();
+          refocusUpazilaChip('');
         });
         upazilaChips.appendChild(allBtn);
 
@@ -1034,10 +1136,12 @@
             btn.setAttribute('aria-pressed', state.selectedUpazilaPcode === u.pcode ? 'true' : 'false');
             const nm = currentLang === 'bn' ? u.nameBn : u.name;
             btn.textContent = `${nm} (${toLocaleDigits(u.count)})`;
+            btn.dataset.pcode = u.pcode;
             btn.addEventListener('click', () => {
               state.selectedUpazilaPcode = state.selectedUpazilaPcode === u.pcode ? null : u.pcode;
               renderUpazilaLayer();
               renderPanel();
+              refocusUpazilaChip(u.pcode);
             });
             upazilaChips.appendChild(btn);
           });
@@ -1050,7 +1154,9 @@
       countEl.textContent = currentLang === 'bn'
         ? `সারা বাংলাদেশে ${toLocaleDigits(displaySites.length)}টি বধ্যভূমি পাওয়া গেছে`
         : `${displaySites.length} matching killing fields across Bangladesh`;
+      state.panelSummary = { title: headingEl.textContent, count: displaySites.length };
     }
+    updatePeekBar();
 
     // Load any needed detail JSON files lazily
     const neededDistricts = Array.from(
@@ -1096,10 +1202,110 @@
 
     if (scrollToSiteId) {
       const targetEl = sitesList.querySelector(`[data-site-id="${CSS.escape(scrollToSiteId)}"]`);
-      if (targetEl) {
-        targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }
+      if (targetEl) scrollPanelToCard(targetEl);
     }
+  }
+
+  // --- Panel ↔ Map Navigation (focus, scrolling, phone peek bar) ---
+
+  function focusPanelHeading() {
+    const content = !document.getElementById('infoContent').hidden;
+    const heading = document.getElementById(content ? 'districtName' : 'featuredHeading');
+    if (heading) heading.focus();
+  }
+
+  // Remember a focused control inside the panel before a re-render…
+  function panelFocusSnapshot() {
+    const panel = document.getElementById('infoPanel');
+    const el = document.activeElement;
+    return panel && el && el !== panel && panel.contains(el) ? el : null;
+  }
+
+  // …and if the re-render removed or hid it, move focus to the panel heading, not <body>.
+  function restorePanelFocus(prev) {
+    if (!prev || (prev.isConnected && prev.getClientRects().length)) return;
+    focusPanelHeading();
+  }
+
+  function refocusUpazilaChip(pcode) {
+    const chip = document.querySelector(`#upazilaChips .upazila-chip[data-pcode="${CSS.escape(pcode || '')}"]`);
+    if (chip) chip.focus();
+  }
+
+  // Desktop: the panel is its own scroller, so scroll only it to the card (the page stays put).
+  // Stacked layout: don't move the page at all; the peek bar leads down to the card.
+  function scrollPanelToCard(card) {
+    if (isStackedLayout()) return;
+    const panel = document.getElementById('infoPanel');
+    const p = panel.getBoundingClientRect();
+    const c = card.getBoundingClientRect();
+    const margin = 12;
+    let delta = 0;
+    if (c.top < p.top + margin) delta = c.top - p.top - margin;
+    else if (c.bottom > p.bottom - margin) delta = Math.min(c.bottom - p.bottom + margin, c.top - p.top - margin);
+    if (delta) panel.scrollBy({ top: delta, behavior: scrollBehavior() });
+  }
+
+  // Scroll down to a site's card (or the panel heading), open its details and focus it.
+  function revealSiteCard(siteId) {
+    const card = siteId && document.querySelector(`#sitesList .site-item[data-site-id="${CSS.escape(siteId)}"]`);
+    if (!card) {
+      document.getElementById('infoPanel').scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+      const content = !document.getElementById('infoContent').hidden;
+      if (content) document.getElementById('districtName').focus({ preventScroll: true });
+      return;
+    }
+    const details = card.querySelector('details');
+    if (details) details.open = true;
+    card.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+    const name = card.querySelector('.site-name');
+    if (name) name.focus({ preventScroll: true });
+  }
+
+  function revealMap({ focus = true } = {}) {
+    const frame = document.querySelector('.map-frame');
+    if (!frame) return;
+    frame.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+    const mapEl = document.getElementById('map');
+    if (focus && mapEl && state.map) mapEl.focus({ preventScroll: true });
+  }
+
+  // Stacked layout: after a selection, a bar at the bottom of the map names it and leads down to
+  // the panel ("টাঙ্গাইল · ৭টি বধ্যভূমি · বিস্তারিত দেখুন ↓"). Hidden once the panel is in view.
+  let panelInView = false;
+
+  function updatePeekBar() {
+    const bar = document.getElementById('mapPeek');
+    if (!bar) return;
+    const summary = state.panelSummary;
+    bar.hidden = !(summary && isStackedLayout() && !panelInView && state.mapStatus === 'ready');
+    if (!summary) return;
+    const text = document.getElementById('mapPeekText');
+    const cta = document.getElementById('mapPeekCta');
+    if (text) {
+      text.textContent = currentLang === 'bn'
+        ? `${summary.title} · ${toLocaleDigits(summary.count)}টি বধ্যভূমি`
+        : `${summary.title} · ${summary.count} ${summary.count === 1 ? 'site' : 'sites'}`;
+    }
+    if (cta) cta.textContent = currentLang === 'bn' ? 'বিস্তারিত দেখুন' : 'See details';
+  }
+
+  function initPanelNavigation() {
+    const peek = document.getElementById('mapPeek');
+    if (peek) peek.addEventListener('click', () => revealSiteCard(state.highlightedSiteId));
+    const toMap = document.getElementById('panelToMapBtn');
+    if (toMap) toMap.addEventListener('click', () => revealMap());
+
+    const panel = document.getElementById('infoPanel');
+    if (panel && 'IntersectionObserver' in window) {
+      // "In view" once the panel's top reaches the upper 65% of the screen; a sliver of the
+      // panel peeking in below the map still counts as out of view.
+      new IntersectionObserver(entries => {
+        panelInView = entries[entries.length - 1].isIntersecting;
+        updatePeekBar();
+      }, { rootMargin: '0px 0px -35% 0px' }).observe(panel);
+    }
+    stackedLayoutQuery.addEventListener('change', updatePeekBar);
   }
 
   // --- Controls Wiring ---
@@ -1261,7 +1467,11 @@
 
     const returnMainBtn = document.getElementById('returnMainBtn');
     if (returnMainBtn) {
-      returnMainBtn.addEventListener('click', () => resetView(true));
+      returnMainBtn.addEventListener('click', () => {
+        resetView(true);
+        const mapEl = document.getElementById('map');
+        if (mapEl && state.map) mapEl.focus({ preventScroll: true }); // the button hides itself
+      });
     }
 
     const panelBackBtn = document.getElementById('panelBackBtn');
@@ -1362,6 +1572,7 @@
     state.mapStatus = status;
     renderMapStatus();
     updateReturnMainVisibility();
+    updatePeekBar();
   }
 
   let noticeTimer = null;
@@ -1521,6 +1732,7 @@
 
     const reloadBtn = document.getElementById('mapStatusReload');
     if (reloadBtn) reloadBtn.addEventListener('click', () => window.location.reload());
+    initPanelNavigation();
   }
 
   function createMap() {
@@ -1539,6 +1751,10 @@
     state.initialZoom = state.map.getZoom();
     state.initialCenter = state.map.getCenter();
     state.map.on('moveend zoomend', updateReturnMainVisibility);
+    state.map.on('popupopen', e => {
+      const btn = e.popup.getElement() && e.popup.getElement().querySelector('.map-popup-details');
+      if (btn) btn.addEventListener('click', () => revealSiteCard(btn.dataset.siteId));
+    });
   }
 
   // Apply anything chosen from the panel while the map was still loading.

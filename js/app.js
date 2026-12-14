@@ -90,6 +90,7 @@ function updateStaticChrome() {
   setTxt('resetViewLabel', 'মূল দৃশ্য', 'Main View');
   setTxt('returnMainLabel', '← মূল মানচিত্রে ফিরুন', '← Main View');
   setTxt('panelBackLabel', 'মূল দৃশ্য', 'Main View');
+  setTxt('panelToMapLabel', 'মানচিত্রে ফিরুন', 'Back to map');
 
   const basemapLabels = {
     archival: ['আর্কাইভ ম্যাপ', 'Archival Light'],

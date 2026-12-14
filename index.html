@@ -259,6 +259,11 @@
 
                             <div class="map-dock">
                                 <p class="map-notice" id="mapNotice" role="status"></p>
+                                <!-- Phones/tablets (panel below the map): leads to the selection's details -->
+                                <button type="button" class="map-peek" id="mapPeek" hidden>
+                                    <span class="map-peek-text" id="mapPeekText"></span>
+                                    <span class="map-peek-cta"><span id="mapPeekCta">বিস্তারিত দেখুন</span> <span aria-hidden="true">↓</span></span>
+                                </button>
                             </div>
                         </div>
 
@@ -287,7 +292,7 @@
                         <p class="info-prompt-bn">মানচিত্রে যেকোনো জেলা, উপজেলা বা পিনে ক্লিক করুন</p>
                         <p class="info-en" lang="en">Click any district, upazila, or marker on the map</p>
                         <div class="featured-block" id="featuredBlock">
-                            <h2 class="featured-heading" id="featuredHeading">জেলা অনুযায়ী বধ্যভূমি</h2>
+                            <h2 class="featured-heading focus-target" id="featuredHeading" tabindex="-1">জেলা অনুযায়ী বধ্যভূমি</h2>
                             <p class="featured-legend" id="featuredLegend">সংখ্যা: তথ্যসূত্রসহ বিবরণ / মোট বধ্যভূমি</p>
                             <div class="featured-chips" id="featuredChips"></div>
                         </div>
@@ -295,6 +300,11 @@
 
                     <div class="info-content" id="infoContent" hidden>
                         <div class="panel-header">
+                            <!-- Phones/tablets only: scroll back up to the map (does not reset the view) -->
+                            <button type="button" class="panel-map-btn" id="panelToMapBtn">
+                                <span aria-hidden="true">↑</span>
+                                <span id="panelToMapLabel">মানচিত্রে ফিরুন</span>
+                            </button>
                             <div class="panel-top-row">
                                 <nav class="panel-breadcrumb" id="panelBreadcrumb" aria-label="অবস্থান নির্দেশিকা"></nav>
                                 <button
@@ -307,7 +317,7 @@
                                     <kbd class="kbd-hint" aria-hidden="true">Esc</kbd>
                                 </button>
                             </div>
-                            <h2 id="districtName"></h2>
+                            <h2 id="districtName" class="focus-target" tabindex="-1"></h2>
                             <p class="site-count" id="siteCount"></p>
                             <div class="upazila-chips" id="upazilaChips" hidden></div>
                         </div>
