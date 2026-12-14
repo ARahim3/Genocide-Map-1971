@@ -379,18 +379,6 @@ body {
     }
 }
 
-@media (pointer: coarse) {
-    .tb-btn,
-    .filter-toggle-btn,
-    .clear-btn,
-    .upazila-chip,
-    .locate-btn,
-    .return-main-btn,
-    .panel-back-btn {
-        min-block-size: 40px;
-    }
-}
-
 @media (forced-colors: active) {
     .tb-btn,
     .filter-toggle-btn,
@@ -1295,5 +1283,59 @@ html[lang='en'] .place-label--upazila span {
 
     .stat-num {
         font-size: 1.5rem;
+    }
+}
+
+/* Touch screens: comfortable tap targets. Kept at the end of the file so that component rules
+   above can't undo it (an earlier copy lost to `.locate-btn { min-block-size: 26px }`). */
+@media (pointer: coarse) {
+    .tb-btn,
+    .filter-toggle-btn,
+    .clear-btn,
+    .upazila-chip,
+    .locate-btn,
+    .return-main-btn,
+    .panel-back-btn {
+        min-block-size: 40px;
+    }
+
+    /* The breadcrumb row already holds a 40 px button, so taller crumbs cost no space */
+    .crumb-btn {
+        display: inline-flex;
+        align-items: center;
+        min-block-size: 40px;
+        padding-inline: 4px;
+    }
+
+    .site-details-toggle {
+        padding-block: 10px;
+    }
+
+    /* Archive links sit inside the citation text: padding with a matching negative margin
+       enlarges the tap area without moving the lines */
+    .citation-link {
+        display: inline-block;
+        padding: 7px 4px;
+        margin: -7px -4px;
+    }
+
+    .leaflet-touch .leaflet-bar a {
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+    }
+
+    .leaflet-container a.leaflet-popup-close-button {
+        width: 36px;
+        height: 36px;
+        font-size: 22px;
+        line-height: 36px;
+    }
+
+    /* Room for the bigger close button; on a narrow phone the popup must still fit the map
+       (Leaflet sizes content up to 300 px; map ≈ 100vw − 42 px, autoPan keeps 5 px each side) */
+    .leaflet-popup-content {
+        margin-right: 36px;
+        max-width: calc(100vw - 110px);
     }
 }
