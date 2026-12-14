@@ -551,6 +551,13 @@ body {
     stroke-width: 2.5;
 }
 
+/* Pins and circles are divs, so `stroke` does nothing: give them a visible focus ring */
+.leaflet-marker-icon.leaflet-interactive:focus-visible {
+    outline: 3px solid var(--crimson);
+    outline-offset: 2px;
+    border-radius: 50%;
+}
+
 /* Custom Site Marker Pins */
 .site-pin-wrap {
     background: transparent;
@@ -594,22 +601,22 @@ body {
     box-shadow: 0 0 0 4px rgba(139, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.45);
 }
 
-/* Dignified Crimson MarkerCluster Styling */
+/* Dignified Crimson MarkerCluster Styling (one group per district; size set per count in JS) */
 .marker-cluster-custom {
     background: rgba(139, 0, 0, 0.22);
     border-radius: 50%;
 }
 
 .marker-cluster-custom div {
+    position: absolute;
+    inset: 3px;
     background: rgba(139, 0, 0, 0.88);
     color: #fff;
     font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
     font-weight: 700;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
+    line-height: 1;
     border-radius: 50%;
-    width: 30px;
-    height: 30px;
-    margin: 5px;
     display: flex;
     align-items: center;
     justify-content: center;

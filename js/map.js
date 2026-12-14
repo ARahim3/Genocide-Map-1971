@@ -11,7 +11,8 @@
     upazilasGeo: null,
     districtLayer: null,
     upazilaLayer: null,
-    clusterGroup: null,
+    clusterLayer: null,
+    clusterGroups: new Map(), // adm2Pcode → MarkerClusterGroup
     markersById: new Map(),
     allSites: [],
     districtsByPcode: new Map(),
@@ -182,12 +183,14 @@
     const rich = site.hasDetails ? ' site-pin--rich' : '';
     const active = state.highlightedSiteId === site.id ? ' site-pin--active' : '';
     const size = prec === 'exact' && site.hasDetails ? 17 : 14;
-    return L.divIcon({
+    return labeledDivIcon({
       className: 'site-pin-wrap',
       html: `<span class="site-pin site-pin--${prec}${rich}${active}"></span>`,
       iconSize: [size, size],
       iconAnchor: [size / 2, size / 2],
-    });
+    }, currentLang === 'bn'
+      ? `${site.nameBn}, ${site.upazilaBn || site.upazila}`
+      : `${site.name}, ${site.upazila}`);
   }
 
   function precisionLabel(prec) {
@@ -409,31 +412,95 @@
       .replace(/"/g, '&quot;');
   }
 
+  // --- Site Markers: one cluster group per district ---
+  // Clustering never mixes pins from two districts. At country zoom each district collapses into
+  // one circle (sized by its count); zoomed in, its pins split by distance as usual.
+
+  const ONE_CIRCLE_PER_DISTRICT_ZOOM = 7; // MarkerCluster works on the rounded map zoom
+  const CLUSTER_RADIUS = 42;
+
+  function clusterRadius(zoom) {
+    return zoom <= ONE_CIRCLE_PER_DISTRICT_ZOOM ? 10000 : CLUSTER_RADIUS;
+  }
+
+  // 20 px for 2 sites up to 28 px for ~50: small enough that the dense centre stays readable.
+  function clusterIconSize(count) {
+    return Math.round(18 + 2.6 * Math.log(count));
+  }
+
+  function prefersReducedMotion() {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  function clusterLabel(count, pcode) {
+    const d = state.districtsByPcode.get(pcode);
+    return currentLang === 'bn'
+      ? `${d ? d.nameBn : ''} জেলার ${toLocaleDigits(count)}টি বধ্যভূমি`
+      : `${count} sites in ${d ? d.name : ''} district`;
+  }
+
+  // Leaflet gives keyboard-focusable div icons role="button" but no name: add one.
+  function labeledDivIcon(options, label) {
+    const icon = L.divIcon(options);
+    const createIcon = icon.createIcon;
+    icon.createIcon = function (oldIcon) {
+      const el = createIcon.call(this, oldIcon);
+      el.setAttribute('aria-label', label);
+      return el;
+    };
+    return icon;
+  }
+
+  function createClusterIcon(cluster, pcode) {
+    const count = cluster.getChildCount();
+    const size = clusterIconSize(count);
+    // Proportional symbols: smaller circles stay on top of bigger ones (and pins on top of both).
+    cluster.options.zIndexOffset = -1000 * count;
+    return labeledDivIcon({
+      html: `<div><span aria-hidden="true">${toLocaleDigits(count)}</span></div>`,
+      className: 'marker-cluster-custom',
+      iconSize: L.point(size, size),
+    }, clusterLabel(count, pcode));
+  }
+
+  function createDistrictClusterGroup(pcode) {
+    const group = L.markerClusterGroup({
+      maxClusterRadius: clusterRadius,
+      spiderfyOnMaxZoom: true,
+      showCoverageOnHover: false,
+      animate: !prefersReducedMotion(),
+      iconCreateFunction: cluster => createClusterIcon(cluster, pcode),
+    });
+    // Hover name for the circle (the district polygon's own tooltip can't fire under a marker).
+    // Hover-capable pointers only: on touch screens a tap would leave the tooltip behind.
+    if (!window.matchMedia('(hover: hover)').matches) return group;
+    group.on('clustermouseover', e => {
+      const cluster = e.layer;
+      const d = state.districtsByPcode.get(pcode);
+      const name = d ? (currentLang === 'bn' ? d.nameBn : d.name) : '';
+      const count = cluster.getChildCount();
+      const text = currentLang === 'bn'
+        ? `${name} · ${toLocaleDigits(count)}টি বধ্যভূমি`
+        : `${name} · ${count} sites`;
+      cluster.bindTooltip(text, { direction: 'top', offset: [0, -clusterIconSize(count) / 2] }).openTooltip();
+    });
+    group.on('clustermouseout', e => e.layer.unbindTooltip());
+    return group;
+  }
+
   function renderMarkers() {
     if (!state.map) return;
-    if (state.clusterGroup) {
-      state.map.removeLayer(state.clusterGroup);
+    if (state.clusterLayer) {
+      state.map.removeLayer(state.clusterLayer);
+      state.clusterLayer = null;
     }
+    state.clusterGroups.clear();
     state.markersById.clear();
 
     if (!state.showPins) return;
 
-    const sites = getFilteredSites();
-    state.clusterGroup = L.markerClusterGroup({
-      maxClusterRadius: 42,
-      spiderfyOnMaxZoom: true,
-      showCoverageOnHover: false,
-      iconCreateFunction: (cluster) => {
-        const count = cluster.getChildCount();
-        return L.divIcon({
-          html: `<div>${toLocaleDigits(count)}</div>`,
-          className: 'marker-cluster-custom',
-          iconSize: L.point(40, 40),
-        });
-      },
-    });
-
-    sites.forEach(site => {
+    const markersByDistrict = new Map();
+    getFilteredSites().forEach(site => {
       if (!site.coordinates) return;
       const marker = L.marker([site.coordinates.lat, site.coordinates.lng], {
         icon: createSiteIcon(site),
@@ -443,10 +510,24 @@
         focusSiteFromMap(site);
       });
       state.markersById.set(site.id, marker);
-      state.clusterGroup.addLayer(marker);
+      if (!markersByDistrict.has(site.adm2Pcode)) markersByDistrict.set(site.adm2Pcode, []);
+      markersByDistrict.get(site.adm2Pcode).push(marker);
     });
 
-    state.map.addLayer(state.clusterGroup);
+    state.clusterLayer = L.layerGroup();
+    markersByDistrict.forEach((markers, pcode) => {
+      // A lone pin needs no group. (MarkerCluster 1.5.3 also never draws a pin it could not
+      // cluster at the lowest level when minZoom is fractional, as ours is.)
+      if (markers.length === 1) {
+        state.clusterLayer.addLayer(markers[0]);
+        return;
+      }
+      const group = createDistrictClusterGroup(pcode);
+      group.addLayers(markers);
+      state.clusterGroups.set(pcode, group);
+      state.clusterLayer.addLayer(group);
+    });
+    state.clusterLayer.addTo(state.map);
   }
 
   // --- Selection & Navigation ---
@@ -520,15 +601,18 @@
     }
 
     const marker = state.markersById.get(site.id);
-    if (marker && state.clusterGroup) {
-      state.clusterGroup.zoomToShowLayer(marker, () => {
-        state.map.setView([site.coordinates.lat, site.coordinates.lng], Math.max(state.map.getZoom(), zoom), {
-          animate: true,
-        });
-        marker.openPopup();
-      });
+    const group = state.clusterGroups.get(site.adm2Pcode);
+    const target = [site.coordinates.lat, site.coordinates.lng];
+    const reveal = () => {
+      state.map.setView(target, Math.max(state.map.getZoom(), zoom), { animate: true });
+      marker.openPopup();
+    };
+    if (marker && group) {
+      group.zoomToShowLayer(marker, reveal);
+    } else if (marker) {
+      reveal(); // a district's only pin is not in a cluster group
     } else {
-      state.map.flyTo([site.coordinates.lat, site.coordinates.lng], zoom);
+      state.map.flyTo(target, zoom);
     }
 
     document.querySelectorAll('.site-item').forEach(el => {
