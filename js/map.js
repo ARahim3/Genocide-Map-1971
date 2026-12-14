@@ -45,6 +45,10 @@
 
     // What the panel shows ({ title, count }), for the phone peek bar; null on the overview
     panelSummary: null,
+
+    // Place-name labels
+    labelLayer: null,
+    placeLabels: null,
   };
 
   // --- Layout & Motion Helpers ---
@@ -357,10 +361,12 @@
       state.upazilaLayer = null;
     }
 
+    renderPlaceLabels(); // selection changed: refresh labels now, upazila names once loaded
     if (!state.showAllUpazilas && !state.selectedDistrictPcode) return;
 
     const geo = await ensureUpazilasGeo();
     if (!geo) return;
+    renderPlaceLabels();
 
     const features = state.showAllUpazilas
       ? geo.features
@@ -402,6 +408,282 @@
         });
       },
     }).addTo(state.map);
+  }
+
+  // --- Place-Name Labels ---
+  // Subtle grey names with a white halo, like the basemap's own place names: districts from zoom
+  // 7.5, the selected district's upazilas from 9.5. They sit on their own pane between the
+  // shapes and the pins, take no pointer events, and are hidden from screen readers (the names
+  // are in the panel and in each pin's label). A label never sits under a pin, a circle, a map
+  // control or another label: it is nudged aside within its polygon, or hidden.
+
+  const DISTRICT_LABEL_ZOOM = 7.5;
+  const UPAZILA_LABEL_ZOOM = 9.5;
+  const labelPointCache = new Map(); // adm2/adm3 P-code → { latlng, rings }
+
+  // Pole of inaccessibility: the interior point farthest from the edges (a centroid can fall
+  // outside a curved district). Grid search with a max-heap, after Mapbox's polylabel (ISC).
+  function polylabel(rings, precision) {
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    rings[0].forEach(([x, y]) => {
+      minX = Math.min(minX, x); minY = Math.min(minY, y);
+      maxX = Math.max(maxX, x); maxY = Math.max(maxY, y);
+    });
+    const cellSize = Math.min(maxX - minX, maxY - minY);
+    if (!cellSize) return [minX, minY];
+
+    const makeCell = (x, y, h) => {
+      const d = pointToRingsDistance(x, y, rings);
+      return { x, y, h, d, max: d + h * Math.SQRT2 };
+    };
+    const heap = [];
+    const push = c => {
+      heap.push(c);
+      let i = heap.length - 1;
+      while (i > 0) {
+        const parent = (i - 1) >> 1;
+        if (heap[parent].max >= heap[i].max) break;
+        [heap[parent], heap[i]] = [heap[i], heap[parent]];
+        i = parent;
+      }
+    };
+    const pop = () => {
+      const top = heap[0];
+      const last = heap.pop();
+      if (heap.length) {
+        heap[0] = last;
+        let i = 0;
+        for (;;) {
+          const l = 2 * i + 1, r = l + 1;
+          let m = i;
+          if (l < heap.length && heap[l].max > heap[m].max) m = l;
+          if (r < heap.length && heap[r].max > heap[m].max) m = r;
+          if (m === i) break;
+          [heap[m], heap[i]] = [heap[i], heap[m]];
+          i = m;
+        }
+      }
+      return top;
+    };
+
+    const h = cellSize / 2;
+    for (let x = minX; x < maxX; x += cellSize) {
+      for (let y = minY; y < maxY; y += cellSize) push(makeCell(x + h, y + h, h));
+    }
+    let best = makeCell((minX + maxX) / 2, (minY + maxY) / 2, 0);
+    while (heap.length) {
+      const cell = pop();
+      if (cell.d > best.d) best = cell;
+      if (cell.max - best.d <= precision) continue;
+      const q = cell.h / 2;
+      push(makeCell(cell.x - q, cell.y - q, q));
+      push(makeCell(cell.x + q, cell.y - q, q));
+      push(makeCell(cell.x - q, cell.y + q, q));
+      push(makeCell(cell.x + q, cell.y + q, q));
+    }
+    return [best.x, best.y];
+  }
+
+  // Signed distance from a point to a polygon's rings (positive inside).
+  function pointToRingsDistance(x, y, rings) {
+    let inside = false;
+    let minSq = Infinity;
+    rings.forEach(ring => {
+      for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+        const [ax, ay] = ring[i];
+        const [bx, by] = ring[j];
+        if ((ay > y) !== (by > y) && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) inside = !inside;
+        let dx = bx - ax, dy = by - ay, px = ax, py = ay;
+        if (dx || dy) {
+          const t = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy)));
+          px = ax + t * dx;
+          py = ay + t * dy;
+        }
+        dx = x - px;
+        dy = y - py;
+        minSq = Math.min(minSq, dx * dx + dy * dy);
+      }
+    });
+    return (inside ? 1 : -1) * Math.sqrt(minSq);
+  }
+
+  function ringArea(ring) {
+    let a = 0;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      a += (ring[j][0] + ring[i][0]) * (ring[j][1] - ring[i][1]);
+    }
+    return Math.abs(a / 2);
+  }
+
+  // Label point of a (Multi)Polygon feature: polylabel of its largest part, computed on
+  // longitudes scaled by cos(latitude) so the distances are roughly true.
+  function featureLabelPoint(feature, key) {
+    if (labelPointCache.has(key)) return labelPointCache.get(key);
+    const g = feature.geometry;
+    const polygons = g.type === 'MultiPolygon' ? g.coordinates : [g.coordinates];
+    const rings = polygons.reduce((a, b) => (ringArea(b[0]) > ringArea(a[0]) ? b : a));
+    const lat0 = rings[0].reduce((sum, c) => sum + c[1], 0) / rings[0].length;
+    const k = Math.cos((lat0 * Math.PI) / 180);
+    const projected = rings.map(ring => ring.map(([lng, lat]) => [lng * k, lat]));
+    const extent = Math.max(...projected[0].map(c => c[0])) - Math.min(...projected[0].map(c => c[0]));
+    const [x, y] = polylabel(projected, Math.max(extent / 200, 0.0005));
+    const entry = { latlng: [y, x / k], rings };
+    labelPointCache.set(key, entry);
+    return entry;
+  }
+
+  function insideRings(lng, lat, rings) {
+    return pointToRingsDistance(lng, lat, rings) > 0;
+  }
+
+  // Screen boxes of the pins and circles currently drawn (final positions, even mid-animation:
+  // MarkerCluster parks a layer's real position in _backupLatlng while it animates).
+  function markerObstacles() {
+    const boxes = [];
+    const addBox = (latlng, size) => {
+      const c = state.map.latLngToContainerPoint(latlng);
+      boxes.push({ l: c.x - size / 2, r: c.x + size / 2, t: c.y - size / 2, b: c.y + size / 2 });
+    };
+    if (!state.clusterLayer) return boxes;
+    state.clusterLayer.eachLayer(layer => {
+      if (layer._featureGroup) {
+        layer._featureGroup.eachLayer(item => {
+          const latlng = item._backupLatlng || item.getLatLng();
+          addBox(latlng, item.getChildCount ? clusterIconSize(item.getChildCount()) : 16);
+        });
+      } else {
+        addBox(layer.getLatLng(), 16); // a district's lone pin
+      }
+    });
+    return boxes;
+  }
+
+  function makePlaceLabel(latlng, text, kind) {
+    return L.marker(latlng, {
+      pane: 'placeLabels',
+      interactive: false,
+      keyboard: false,
+      icon: L.divIcon({
+        className: `place-label place-label--${kind}`,
+        html: `<span aria-hidden="true">${escapeHtml(text)}</span>`,
+        iconSize: null,
+      }),
+    });
+  }
+
+  // (Re)build the label set for the current language and selection, then lay it out.
+  function renderPlaceLabels() {
+    if (!state.map || !state.districtsGeo) return;
+    if (!state.labelLayer) state.labelLayer = L.layerGroup().addTo(state.map);
+    state.labelLayer.clearLayers();
+    state.placeLabels = [];
+
+    const add = (feature, key, text, kind, priority) => {
+      const { latlng, rings } = featureLabelPoint(feature, key);
+      const marker = makePlaceLabel(latlng, text, kind);
+      state.labelLayer.addLayer(marker);
+      state.placeLabels.push({ marker, key, kind, priority, rings, size: null });
+    };
+
+    state.districtsGeo.features.forEach(f => {
+      const p = f.properties;
+      const text = currentLang === 'bn' ? (p.nameBn || p.name) : p.name;
+      // Bigger districts first; the selected one always wins.
+      const priority = (p.adm2Pcode === state.selectedDistrictPcode ? 1e6 : 0) + (p.areaSqkm || 0);
+      add(f, p.adm2Pcode, text, 'district', priority);
+    });
+
+    if (state.selectedDistrictPcode && state.upazilasGeo) {
+      state.upazilasGeo.features
+        .filter(f => f.properties.adm2Pcode === state.selectedDistrictPcode)
+        .forEach(f => {
+          const p = f.properties;
+          const text = currentLang === 'bn' ? (p.nameBn || p.name) : p.name;
+          add(f, p.adm3Pcode, text, 'upazila', 2e6 + (p.areaSqkm || 0));
+        });
+    }
+    layoutPlaceLabels();
+  }
+
+  // Upazila names appear from zoom 9.5, or as soon as the selected district is framed (on a phone
+  // the district view can settle just below 9.5).
+  function upazilaLabelZoom() {
+    const fit = state.selectedDistrictPcode ? districtFitZoom(state.selectedDistrictPcode) : null;
+    return fit === null ? UPAZILA_LABEL_ZOOM : Math.min(UPAZILA_LABEL_ZOOM, fit - 0.01);
+  }
+
+  // Show the labels meant for this zoom. Each one tries its own spot, then a little above or
+  // below it (still inside its polygon), avoiding pins, circles and higher-priority labels;
+  // if nothing fits it stays hidden rather than half-covered.
+  // Candidate offsets: [x in label widths, y in label heights]
+  const LABEL_NUDGES = [[0, 0], [0, -1], [0, 1], [-0.6, 0], [0.6, 0], [0, -2], [0, 2], [-0.6, -1], [0.6, -1], [-0.6, 1], [0.6, 1], [0, -3], [0, 3]];
+
+  function layoutPlaceLabels() {
+    if (!state.map || !state.placeLabels) return;
+    const zoom = state.map.getZoom();
+    const upazilaZoom = upazilaLabelZoom();
+    const blocked = markerObstacles();
+    // Map chrome a label should not slide under, and the map's own edges (no clipped names)
+    const mapRect = state.map.getContainer().getBoundingClientRect();
+    document.querySelectorAll(
+      '.leaflet-control-zoom, .leaflet-control-attribution, #returnMainBtn:not([hidden]), #mapPeek:not([hidden])'
+    ).forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.width) blocked.push({ l: r.left - mapRect.left, r: r.right - mapRect.left, t: r.top - mapRect.top, b: r.bottom - mapRect.top });
+    });
+    const pad = 3;
+    const fits = box => box.l >= 0 && box.t >= 0 && box.r <= mapRect.width && box.b <= mapRect.height;
+    const overlaps = box => !fits(box) || blocked.some(o => box.l < o.r && box.r > o.l && box.t < o.b && box.b > o.t);
+    [...state.placeLabels]
+      .sort((a, b) => b.priority - a.priority)
+      .forEach(label => {
+        const el = label.marker.getElement();
+        if (!el) return;
+        const wanted = label.kind === 'upazila'
+          ? zoom >= upazilaZoom
+          : zoom >= DISTRICT_LABEL_ZOOM &&
+            // once the selected district's upazilas are named, its own name steps aside
+            !(zoom >= upazilaZoom && label.key === state.selectedDistrictPcode);
+        let spot = null;
+        if (wanted) {
+          if (!label.size) {
+            const span = el.firstElementChild;
+            label.size = { w: span.offsetWidth, h: span.offsetHeight };
+          }
+          const { w, h } = label.size;
+          const c = state.map.latLngToContainerPoint(label.marker.getLatLng());
+          for (const [nx, ny] of LABEL_NUDGES) {
+            const dx = nx * (w + 8);
+            const dy = ny * (h + 4);
+            const x = c.x + dx, y = c.y + dy;
+            const box = { l: x - w / 2 - pad, r: x + w / 2 + pad, t: y - h / 2 - pad, b: y + h / 2 + pad };
+            if (overlaps(box)) continue;
+            if (dx || dy) {
+              const ll = state.map.containerPointToLatLng([x, y]);
+              if (!insideRings(ll.lng, ll.lat, label.rings)) continue;
+            }
+            spot = { box, dx, dy };
+            break;
+          }
+        }
+        if (spot) {
+          blocked.push(spot.box);
+          el.style.setProperty('--label-dx', `${spot.dx}px`);
+          el.style.setProperty('--label-dy', `${spot.dy}px`);
+        }
+        el.classList.toggle('place-label--hidden', !spot);
+      });
+  }
+
+  // Run after MarkerCluster has redrawn its circles for the new view (once per frame).
+  let labelLayoutPending = false;
+  function scheduleLabelLayout() {
+    if (labelLayoutPending) return;
+    labelLayoutPending = true;
+    window.requestAnimationFrame(() => {
+      labelLayoutPending = false;
+      layoutPlaceLabels();
+    });
   }
 
   function buildPopupHtml(site) {
@@ -543,6 +825,8 @@
       iconCreateFunction: cluster => createClusterIcon(cluster, pcode),
     });
     group.on('clusterclick clusterkeypress', e => onClusterActivate(e, pcode, group));
+    // Circles that merged or split during a zoom animation have only now left or arrived.
+    group.on('animationend', scheduleLabelLayout);
     // Hover name for the circle (the district polygon's own tooltip can't fire under a marker).
     // Hover-capable pointers only: on touch screens a tap would leave the tooltip behind.
     if (!hoverCapable()) return group;
@@ -600,6 +884,7 @@
       state.clusterLayer.addLayer(group);
     });
     state.clusterLayer.addTo(state.map);
+    scheduleLabelLayout(); // place names make room for the new pins
   }
 
   // --- Selection & Navigation ---
@@ -1278,7 +1563,11 @@
     const bar = document.getElementById('mapPeek');
     if (!bar) return;
     const summary = state.panelSummary;
-    bar.hidden = !(summary && isStackedLayout() && !panelInView && state.mapStatus === 'ready');
+    const hide = !(summary && isStackedLayout() && !panelInView && state.mapStatus === 'ready');
+    if (bar.hidden !== hide) {
+      bar.hidden = hide;
+      scheduleLabelLayout(); // place names keep clear of the bar
+    }
     if (!summary) return;
     const text = document.getElementById('mapPeekText');
     const cta = document.getElementById('mapPeekCta');
@@ -1751,6 +2040,12 @@
     state.initialZoom = state.map.getZoom();
     state.initialCenter = state.map.getCenter();
     state.map.on('moveend zoomend', updateReturnMainVisibility);
+
+    // Place names: their own pane above the district shapes (400) and below the pins (600)
+    const labelPane = state.map.createPane('placeLabels');
+    labelPane.style.zIndex = 450;
+    labelPane.style.pointerEvents = 'none';
+    state.map.on('zoomend moveend', scheduleLabelLayout);
     state.map.on('popupopen', e => {
       const btn = e.popup.getElement() && e.popup.getElement().querySelector('.map-popup-details');
       if (btn) btn.addEventListener('click', () => revealSiteCard(btn.dataset.siteId));

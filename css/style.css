@@ -618,6 +618,58 @@ body {
     border-radius: 50%;
 }
 
+/* Place-name labels: districts from zoom 7.5, the selected district's upazilas from 9.5.
+   Quiet grey with a white halo, like the basemap's own place names (e.g. "TRIPURA"). */
+.place-label {
+    width: 0;
+    height: 0;
+}
+
+.place-label span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    /* --label-dx/dy: nudged off its spot to clear a pin or circle (set in js/map.js) */
+    transform: translate(calc(-50% + var(--label-dx, 0px)), calc(-50% + var(--label-dy, 0px)));
+    white-space: nowrap;
+    font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
+    line-height: 1.2;
+    color: #6f675f;
+    text-shadow:
+        -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff,
+        0 0 3px #fff;
+    user-select: none;
+}
+
+.place-label--district span {
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+.place-label--upazila span {
+    font-size: 11px;
+    font-weight: 500;
+    color: #7d756c;
+}
+
+html[lang='en'] .place-label span {
+    font-family: 'Inter', sans-serif;
+}
+
+html[lang='en'] .place-label--district span {
+    font-size: 10px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+html[lang='en'] .place-label--upazila span {
+    font-size: 10.5px;
+}
+
+.place-label--hidden {
+    visibility: hidden;
+}
+
 /* Custom Site Marker Pins */
 .site-pin-wrap {
     background: transparent;
