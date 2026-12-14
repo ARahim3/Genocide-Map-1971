@@ -109,8 +109,13 @@ function updateStaticChrome() {
   setTxt('legendLocality', 'গ্রাম / এলাকা', 'Village / locality');
   setTxt('legendUpazila', 'উপজেলা পর্যায়', 'Upazila approx.');
 
-  // Default panel
-  setTxt('featuredHeading', 'বিস্তারিত তথ্যসূত্রসহ জেলাসমূহ', 'Districts with Verified Book Citations');
+  // Default panel: district chips read "name (sites with cited details / all documented sites)"
+  setTxt('featuredHeading', 'জেলা অনুযায়ী বধ্যভূমি', 'Killing sites by district');
+  setTxt(
+    'featuredLegend',
+    'সংখ্যা: তথ্যসূত্রসহ বিবরণ / মোট বধ্যভূমি',
+    'Numbers: sites with cited details / all documented sites'
+  );
 
   // Stats Bar
   const setNum = (id, val) => {

@@ -750,6 +750,12 @@ body {
     font-size: 0.86rem;
     font-weight: 700;
     color: var(--text-secondary);
+    margin-bottom: 2px;
+}
+
+.featured-legend {
+    font-size: 0.78rem;
+    color: var(--text-muted);
     margin-bottom: 10px;
 }
 
@@ -769,6 +775,14 @@ body {
     font-size: 0.84rem;
     font-weight: 600;
     cursor: pointer;
+}
+
+/* A district whose sites have no cited details yet: quieter, so "(০/১)" reads as work in progress */
+.featured-chip--uncited {
+    border-style: dashed;
+    background: transparent;
+    color: var(--text-secondary);
+    font-weight: 500;
 }
 
 @media (hover: hover) {

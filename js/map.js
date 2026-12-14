@@ -879,23 +879,39 @@
     return card;
   }
 
+  // Spelled-out meaning of a chip's "(cited/total)" numbers, for its tooltip and accessible name.
+  function districtChipLabel(d) {
+    const cited = d.enrichedCount;
+    const total = d.siteCount;
+    if (currentLang === 'bn') {
+      const head = `${d.nameBn}: ${toLocaleDigits(total)}টি নথিভুক্ত বধ্যভূমি`;
+      if (!cited) return `${head}, তথ্যসূত্রসহ বিবরণ এখনও যুক্ত হয়নি`;
+      if (cited === total) return `${head}, ${total === 1 ? 'যার' : 'সবগুলোর'} তথ্যসূত্রসহ বিবরণ আছে`;
+      return `${head}, এর ${toLocaleDigits(cited)}টির তথ্যসূত্রসহ বিবরণ আছে`;
+    }
+    const head = `${d.name}: ${total} documented ${total === 1 ? 'site' : 'sites'}`;
+    if (!cited) return `${head}, no cited details yet`;
+    if (cited === total) return `${head}, ${total === 1 ? 'with' : 'all with'} cited details`;
+    return `${head}, ${cited} with cited details`;
+  }
+
+  // All 64 districts, most cited details first; one with none yet is shown muted, not hidden.
   function renderFeaturedDistricts() {
     const chips = document.getElementById('featuredChips');
     if (!chips) return;
     chips.innerHTML = '';
 
-    const enriched = genocideData.districts
-      .filter(d => d.enrichedCount > 0)
-      .sort((a, b) => b.enrichedCount - a.enrichedCount);
+    const districts = [...genocideData.districts].sort((a, b) => b.enrichedCount - a.enrichedCount);
 
-    enriched.forEach(d => {
+    districts.forEach(d => {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'featured-chip';
+      btn.className = d.enrichedCount ? 'featured-chip' : 'featured-chip featured-chip--uncited';
       const nm = currentLang === 'bn' ? d.nameBn : d.name;
-      btn.textContent = currentLang === 'bn'
-        ? `${nm} (${toLocaleDigits(d.enrichedCount)}/${toLocaleDigits(d.siteCount)})`
-        : `${nm} (${d.enrichedCount}/${d.siteCount})`;
+      btn.textContent = `${nm} (${toLocaleDigits(d.enrichedCount)}/${toLocaleDigits(d.siteCount)})`;
+      const label = districtChipLabel(d);
+      btn.title = label;
+      btn.setAttribute('aria-label', label);
       btn.addEventListener('click', () => selectDistrict(d.adm2Pcode, true));
       chips.appendChild(btn);
     });
