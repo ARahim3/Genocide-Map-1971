@@ -142,6 +142,13 @@ function updateStaticChrome() {
     'মানচিত্রের সীমানা: বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS) / UN OCHA HDX COD-AB (CC BY-IGO) • ঐতিহাসিক তথ্যসূত্র প্রতিটি বধ্যভূমির বিবরণে যুক্ত রয়েছে।',
     'Boundaries: Bangladesh Bureau of Statistics (BBS) / UN OCHA HDX COD-AB (CC BY-IGO) • Historical references are cited inside each site record.'
   );
+  // Under the counts: the map is a work in progress
+  setTxt('projectNoteLead', 'চলমান কাজ।', 'Work in progress.');
+  setTxt(
+    'projectNoteText',
+    'একজনের উদ্যোগে তৈরি এই মানচিত্রে নতুন তথ্যসূত্র, বধ্যভূমি ও সংশোধন ধাপে ধাপে যুক্ত হচ্ছে, তাই সংখ্যা ও বিবরণ হালনাগাদ হবে।',
+    'This map is built by one person. New sources, sites and corrections are added step by step, so the numbers and details will be updated.'
+  );
   setTxt('footerCreditLabel', 'তৈরি করেছেন', 'Made by');
   setTxt('osmCreditLabel', 'অবস্থান-তথ্য:', 'Locations:');
   setTxt('osmCreditLink', '© OpenStreetMap অবদানকারী', '© OpenStreetMap contributors');
