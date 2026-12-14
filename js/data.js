@@ -28,8 +28,8 @@ const genocideData = {
     "mappedUpazilas": 312,
     "precisionBreakdown": {
       "exact": 76,
-      "locality": 293,
-      "upazila": 691
+      "locality": 294,
+      "upazila": 690
     },
     "verifiedCitations": 2586,
     "coverage": "100% of Bangladesh"
@@ -14422,17 +14422,17 @@ const genocideData = {
           "id": "narayanganj-madanganj-killings",
           "name": "Madanganj Killings",
           "nameBn": "মদনগঞ্জ হত্যাকাণ্ড",
-          "location": "Near Madanganj police outpost, Madanganj, Bandar thana (upazila inferred from the source's Bandar thana context)",
-          "locationBn": "মদনগঞ্জ পুলিশ ফাঁড়ির কাছে, মদনগঞ্জ, বন্দর থানা",
-          "adm3Pcode": "BGD.003.009.003",
-          "upazila": "Bandar",
-          "upazilaBn": "বন্দর",
-          "adm3Type": "upazila",
+          "location": "Near the Madanganj police outpost, Madanganj; Bandar thana in 1971, now within Narayanganj City Corporation",
+          "locationBn": "মদনগঞ্জ পুলিশ ফাঁড়ির কাছে, মদনগঞ্জ; ১৯৭১-এ বন্দর থানা, বর্তমানে নারায়ণগঞ্জ সিটি কর্পোরেশন",
+          "adm3Pcode": "BGD.003.009.006",
+          "upazila": "Narayanganj City Corporation",
+          "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
+          "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.64724,
-            "lng": 90.54953
+            "lat": 23.5901,
+            "lng": 90.51474
           },
-          "precision": "upazila",
+          "precision": "locality",
           "category": "massacre",
           "hasDetails": true,
           "citationCount": 2,

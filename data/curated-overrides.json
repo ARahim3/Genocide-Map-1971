@@ -983,6 +983,13 @@
       "precision": "locality",
       "source": "osm-photon",
       "label": "Old Tangon Bridge, Thakurgaon town (the killing ground lay beside the old iron bridge; the new bridge stands about 170 m away)"
+    },
+    "narayanganj-madanganj-killings": {
+      "lat": 23.5901,
+      "lng": 90.51474,
+      "precision": "locality",
+      "source": "osm-nominatim",
+      "label": "Madanganj, now within Narayanganj City Corporation (Bandar thana in 1971); pin at the Summit Madanganj power plant, the police outpost is not mapped"
     }
   }
 }
