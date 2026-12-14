@@ -31,7 +31,7 @@ const genocideData = {
       "locality": 292,
       "upazila": 691
     },
-    "estimatedCasualties": "1.5M+",
+    "verifiedCitations": 2586,
     "coverage": "100% of Bangladesh"
   },
   "districts": [

@@ -312,7 +312,7 @@ def build_data_js(sites_doc: dict[str, Any], lookup: dict[str, Any]) -> str:
                 "locality": prec_counts["locality"],
                 "upazila": prec_counts["upazila"],
             },
-            "estimatedCasualties": "1.5M+",
+            "verifiedCitations": sum(int(x.get("citationCount") or 0) for x in sites_doc["sites"]),
             "coverage": "100% of Bangladesh",
         },
         "districts": districts_out,

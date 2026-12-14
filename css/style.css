@@ -928,6 +928,26 @@ body {
     margin-top: 12px;
 }
 
+.footer-credit {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 6px;
+}
+
+.footer-credit a {
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.footer-credit a:hover,
+.footer-credit a:focus-visible {
+    color: var(--crimson);
+    border-bottom-color: currentColor;
+}
+
 /* Scrollbar */
 .info-panel::-webkit-scrollbar {
     width: 6px;

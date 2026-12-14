@@ -16,6 +16,7 @@ function updateStaticChrome() {
   const mappedUpazilas = stats ? stats.mappedUpazilas : 0;
   const documentedSites = stats ? stats.documentedSites : 0;
   const enrichedSites = stats ? stats.enrichedSites : 0;
+  const verifiedCitations = stats ? stats.verifiedCitations : 0;
 
   const setTxt = (id, bn, en) => {
     const el = document.getElementById(id);
@@ -120,12 +121,12 @@ function updateStaticChrome() {
   setNum('statUpazilas', mappedUpazilas);
   setNum('statSites', documentedSites);
   setNum('statEnriched', enrichedSites);
-  setTxt('statMartyrs', '১৫ লক্ষ+', '1.5M+');
+  setNum('statCitations', verifiedCitations);
 
   const statLabels = document.querySelectorAll('.stat-label');
   const sl = currentLang === 'bn'
-    ? ['জেলা', 'উপজেলা ও সিটি', 'নথিভুক্ত বধ্যভূমি', 'বিস্তারিত তথ্যসূত্রসহ', 'শহীদ (বধ্যভূমির হিসেবেই)']
-    : ['Districts', 'Upazilas & Cities', 'Documented Sites', 'With Book Citations', 'Martyrs (Est.)'];
+    ? ['জেলা', 'উপজেলা ও সিটি', 'নথিভুক্ত বধ্যভূমি', 'বিস্তারিত তথ্যসূত্রসহ', 'যাচাইকৃত তথ্যসূত্র']
+    : ['Districts', 'Upazilas & Cities', 'Documented Sites', 'With Book Citations', 'Verified Citations'];
   sl.forEach((txt, i) => {
     if (statLabels[i]) statLabels[i].textContent = txt;
   });
@@ -135,6 +136,8 @@ function updateStaticChrome() {
     'মানচিত্রের সীমানা: বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS) / UN OCHA HDX COD-AB (CC BY-IGO) • ঐতিহাসিক তথ্যসূত্র প্রতিটি বধ্যভূমির বিবরণে যুক্ত রয়েছে।',
     'Boundaries: Bangladesh Bureau of Statistics (BBS) / UN OCHA HDX COD-AB (CC BY-IGO) • Historical references are cited inside each site record.'
   );
+  setTxt('footerCreditLabel', 'তৈরি করেছেন', 'Made by');
+  setTxt('footerCreditLink', 'আবদুর রহিম', 'Abdur Rahim');
 }
 
 // Roving tabindex fallback for role="toolbar" when native focusgroup is unsupported
