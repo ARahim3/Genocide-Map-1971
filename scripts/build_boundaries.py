@@ -505,6 +505,17 @@ def build(
     lookup_districts.sort(key=lambda x: x["adm2Pcode"])
     lookup_upazilas.sort(key=lambda x: x["adm3Pcode"])
 
+    # HDX gives Sadar upazilas and city corporations no capital of their own (they share the district's), so
+    # fill those HQ points from data/hq-supplement.json: OpenStreetMap town/HQ features inside each unit.
+    supplement = out_dir / "hq-supplement.json"
+    if supplement.exists():
+        extra = json.loads(supplement.read_text(encoding="utf-8")).get("hq", {})
+        for u in lookup_upazilas:
+            e = extra.get(u["adm3Pcode"])
+            if e and not u.get("hq"):
+                u["hq"] = {"lng": e["lng"], "lat": e["lat"]}
+                u["hqSource"] = "osm"
+
     lookup = {
         "metadata": meta,
         "counts": {

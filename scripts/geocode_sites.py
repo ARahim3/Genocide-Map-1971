@@ -987,7 +987,7 @@ def geocode_all(
             stats[chosen["precision"]] += 1
         else:
             pt = upa_meta.get("hq")
-            src = "hdx-adm3-hq"
+            src = "osm-adm3-hq" if upa_meta.get("hqSource") == "osm" else "hdx-adm3-hq"
             if not pt or not spatial.in_upazila(pt["lng"], pt["lat"], upa_code):
                 pt = upa_meta.get("centroid")
                 src = "hdx-adm3-centroid"

@@ -1,0 +1,394 @@
+{
+  "metadata": {
+    "description": "Headquarters points for ADM3 units that the HDX COD-AB capitals layer leaves without one (Sadar upazilas and city corporations share their district capital there). Each point is an OpenStreetMap feature — the district town's place node, or the corporation's headquarters — and lies inside the unit's HDX polygon. Upazila-level pins use these instead of polygon centroids. scripts/build_boundaries.py merges this file into admin-lookup.json.",
+    "source": "© OpenStreetMap contributors (ODbL), via the Photon geocoder",
+    "generated": "2026-12-14",
+    "units": 64
+  },
+  "hq": {
+    "BGD.001.001.003": {
+      "lat": 22.15908,
+      "lng": 90.11781,
+      "osmName": "বরগুনা",
+      "osmFeature": "place=city"
+    },
+    "BGD.001.002.011": {
+      "lat": 22.70475,
+      "lng": 90.37073,
+      "osmName": "বরিশাল",
+      "osmFeature": "place=city"
+    },
+    "BGD.001.003.001": {
+      "lat": 22.68909,
+      "lng": 90.64058,
+      "osmName": "ভোলা",
+      "osmFeature": "place=city"
+    },
+    "BGD.001.004.001": {
+      "lat": 22.64262,
+      "lng": 90.19903,
+      "osmName": "ঝালকাঠী",
+      "osmFeature": "place=city"
+    },
+    "BGD.001.005.007": {
+      "lat": 22.35897,
+      "lng": 90.33105,
+      "osmName": "পটুয়াখালী",
+      "osmFeature": "place=city"
+    },
+    "BGD.001.006.005": {
+      "lat": 22.57858,
+      "lng": 89.96922,
+      "osmName": "পিরোজপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.001.002": {
+      "lat": 22.19729,
+      "lng": 92.22175,
+      "osmName": "বান্দরবান",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.002.003": {
+      "lat": 24.01757,
+      "lng": 91.2233,
+      "osmName": "বিজয়নগর",
+      "osmFeature": "place=town"
+    },
+    "BGD.002.002.004": {
+      "lat": 23.96915,
+      "lng": 91.11045,
+      "osmName": "ব্রাহ্মণবাড়িয়া",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.003.001": {
+      "lat": 23.22604,
+      "lng": 90.65504,
+      "osmName": "চাঁদপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.004.016": {
+      "lat": 22.33378,
+      "lng": 91.83443,
+      "osmName": "চট্টগ্রাম",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.005.018": {
+      "lat": 23.46098,
+      "lng": 91.18122,
+      "osmName": "কুমিল্লা",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.006.002": {
+      "lat": 21.442,
+      "lng": 91.98125,
+      "osmName": "কক্সবাজার",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.007.003": {
+      "lat": 23.00682,
+      "lng": 91.39653,
+      "osmName": "ফেনী",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.008.003": {
+      "lat": 23.1078,
+      "lng": 91.989,
+      "osmName": "খাগড়াছড়ি",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.009.002": {
+      "lat": 22.94454,
+      "lng": 90.82763,
+      "osmName": "লক্ষ্মীপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.010.009": {
+      "lat": 22.8642,
+      "lng": 91.10014,
+      "osmName": "নোয়াখালী",
+      "osmFeature": "place=city"
+    },
+    "BGD.002.011.010": {
+      "lat": 22.65092,
+      "lng": 92.18143,
+      "osmName": "রাঙ্গামাটি",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.001.006": {
+      "lat": 23.72396,
+      "lng": 90.4085,
+      "osmName": "ঢাকা দক্ষিণ সিটি কর্পোরেশন (নগর ভবন)",
+      "osmFeature": "office=government"
+    },
+    "BGD.003.002.005": {
+      "lat": 23.60402,
+      "lng": 89.84155,
+      "osmName": "ফরিদপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.003.006": {
+      "lat": 23.99972,
+      "lng": 90.4184,
+      "osmName": "গাজীপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.004.001": {
+      "lat": 23.00499,
+      "lng": 89.83032,
+      "osmName": "গোপালগঞ্জ",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.005.008": {
+      "lat": 24.43398,
+      "lng": 90.78572,
+      "osmName": "কিশোরগঞ্জ",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.006.003": {
+      "lat": 23.16752,
+      "lng": 90.20473,
+      "osmName": "মাদারীপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.007.004": {
+      "lat": 23.8696,
+      "lng": 89.99951,
+      "osmName": "মানিকগঞ্জ",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.008.003": {
+      "lat": 23.54838,
+      "lng": 90.53497,
+      "osmName": "মুন্সিগঞ্জ",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.009.006": {
+      "lat": 23.62367,
+      "lng": 90.49881,
+      "osmName": "নারায়ণগঞ্জ",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.011.005": {
+      "lat": 23.7539,
+      "lng": 89.6478,
+      "osmName": "রাজবাড়ী",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.012.005": {
+      "lat": 23.21328,
+      "lng": 90.34812,
+      "osmName": "শরিয়তপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.003.013.012": {
+      "lat": 24.25075,
+      "lng": 89.91515,
+      "osmName": "টাঙ্গাইল",
+      "osmFeature": "place=city"
+    },
+    "BGD.004.001.001": {
+      "lat": 22.65548,
+      "lng": 89.79418,
+      "osmName": "বাগেরহাট",
+      "osmFeature": "place=city"
+    },
+    "BGD.004.002.002": {
+      "lat": 23.64366,
+      "lng": 88.84645,
+      "osmName": "চুয়াডাঙ্গা",
+      "osmFeature": "place=city"
+    },
+    "BGD.004.003.006": {
+      "lat": 23.16653,
+      "lng": 89.20944,
+      "osmName": "যশোর",
+      "osmFeature": "place=city"
+    },
+    "BGD.004.004.002": {
+      "lat": 23.5447,
+      "lng": 89.17319,
+      "osmName": "ঝিনাইদহ",
+      "osmFeature": "place=city"
+    },
+    "BGD.004.005.010": {
+      "lat": 22.81717,
+      "lng": 89.56376,
+      "osmName": "খুলনা",
+      "osmFeature": "place=city"
+    },
+    "BGD.004.007.001": {
+      "lat": 23.48808,
+      "lng": 89.42018,
+      "osmName": "মাগুরা",
+      "osmFeature": "place=city"
+    },
+    "BGD.004.008.003": {
+      "lat": 23.78178,
+      "lng": 88.63694,
+      "osmName": "মেহেরপুর",
+      "osmFeature": "place=town"
+    },
+    "BGD.004.009.003": {
+      "lat": 23.17166,
+      "lng": 89.50971,
+      "osmName": "Narail Govt. Primary School (Narail town)",
+      "osmFeature": "amenity=school"
+    },
+    "BGD.004.010.005": {
+      "lat": 22.71665,
+      "lng": 89.07499,
+      "osmName": "সাতক্ষীরা",
+      "osmFeature": "place=city"
+    },
+    "BGD.005.001.004": {
+      "lat": 24.92559,
+      "lng": 89.94367,
+      "osmName": "জামালপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.005.002.014": {
+      "lat": 24.74821,
+      "lng": 90.40992,
+      "osmName": "ময়মনসিংহ",
+      "osmFeature": "place=city"
+    },
+    "BGD.005.003.009": {
+      "lat": 24.88459,
+      "lng": 90.73285,
+      "osmName": "নেত্রকোনা",
+      "osmFeature": "place=city"
+    },
+    "BGD.005.004.004": {
+      "lat": 25.02284,
+      "lng": 90.01497,
+      "osmName": "শেরপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.006.001.002": {
+      "lat": 24.85007,
+      "lng": 89.37284,
+      "osmName": "বগুড়া",
+      "osmFeature": "place=city"
+    },
+    "BGD.006.002.002": {
+      "lat": 25.1038,
+      "lng": 89.02291,
+      "osmName": "জয়পুরহাট",
+      "osmFeature": "place=city"
+    },
+    "BGD.006.003.006": {
+      "lat": 24.80732,
+      "lng": 88.94454,
+      "osmName": "নওগাঁ",
+      "osmFeature": "place=city"
+    },
+    "BGD.006.004.006": {
+      "lat": 24.41318,
+      "lng": 88.98667,
+      "osmName": "নাটোর",
+      "osmFeature": "place=city"
+    },
+    "BGD.006.005.004": {
+      "lat": 24.59544,
+      "lng": 88.27076,
+      "osmName": "চাঁপাইনবাবগঞ্জ",
+      "osmFeature": "place=city"
+    },
+    "BGD.006.006.007": {
+      "lat": 24.00681,
+      "lng": 89.24483,
+      "osmName": "পাবনা",
+      "osmFeature": "place=city"
+    },
+    "BGD.006.007.010": {
+      "lat": 24.37155,
+      "lng": 88.5921,
+      "osmName": "রাজশাহী",
+      "osmFeature": "place=city"
+    },
+    "BGD.006.008.007": {
+      "lat": 24.45722,
+      "lng": 89.7057,
+      "osmName": "সিরাজগঞ্জ",
+      "osmFeature": "place=city"
+    },
+    "BGD.007.001.011": {
+      "lat": 25.62607,
+      "lng": 88.63462,
+      "osmName": "দিনাজপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.007.002.002": {
+      "lat": 25.3313,
+      "lng": 89.54797,
+      "osmName": "গাইবান্ধা",
+      "osmFeature": "place=city"
+    },
+    "BGD.007.003.002": {
+      "lat": 25.4441,
+      "lng": 89.79475,
+      "osmName": "রাজিবপুর",
+      "osmFeature": "place=town"
+    },
+    "BGD.007.003.005": {
+      "lat": 25.81301,
+      "lng": 89.64305,
+      "osmName": "কুড়িগ্রাম",
+      "osmFeature": "place=city"
+    },
+    "BGD.007.004.004": {
+      "lat": 25.91635,
+      "lng": 89.44614,
+      "osmName": "লালমনিরহাট",
+      "osmFeature": "place=city"
+    },
+    "BGD.007.005.005": {
+      "lat": 25.93393,
+      "lng": 88.85346,
+      "osmName": "নীলফামারী",
+      "osmFeature": "place=city"
+    },
+    "BGD.007.006.004": {
+      "lat": 26.33186,
+      "lng": 88.55594,
+      "osmName": "পঞ্চগড়",
+      "osmFeature": "place=city"
+    },
+    "BGD.007.007.009": {
+      "lat": 25.75698,
+      "lng": 89.24146,
+      "osmName": "রংপুর",
+      "osmFeature": "place=city"
+    },
+    "BGD.007.008.005": {
+      "lat": 26.03263,
+      "lng": 88.46283,
+      "osmName": "ঠাকুরগাঁও",
+      "osmFeature": "place=city"
+    },
+    "BGD.008.001.005": {
+      "lat": 24.38753,
+      "lng": 91.41205,
+      "osmName": "হবিগঞ্জ",
+      "osmFeature": "place=city"
+    },
+    "BGD.008.002.005": {
+      "lat": 24.48808,
+      "lng": 91.76302,
+      "osmName": "মৌলভীবাজার",
+      "osmFeature": "place=city"
+    },
+    "BGD.008.003.011": {
+      "lat": 25.0671,
+      "lng": 91.39858,
+      "osmName": "সুনামগঞ্জ",
+      "osmFeature": "place=city"
+    },
+    "BGD.008.004.014": {
+      "lat": 24.89922,
+      "lng": 91.86853,
+      "osmName": "সিলেট",
+      "osmFeature": "place=city"
+    }
+  }
+}

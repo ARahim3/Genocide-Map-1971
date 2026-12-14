@@ -446,10 +446,10 @@
       "label": "PTI Manikganj campus"
     },
     "lalmonirhat-ratnai-bridge-killing-field": {
-      "lat": 25.89126,
-      "lng": 89.47181,
+      "lat": 25.91635,
+      "lng": 89.44614,
       "precision": "upazila",
-      "source": "hdx-adm3-centroid",
+      "source": "osm-adm3-hq",
       "label": "Ratnai rail bridge, Karnapur: not in OSM, kept at the upazila HQ (automated match was a town overbridge)"
     },
     "lalmonirhat-church-killing-field": {
@@ -530,10 +530,10 @@
       "label": "Kishoreganj town (Manipurghat, 1 km south of Barabazar, is not in OSM; automated match was the river line)"
     },
     "lakshmipur-basubazar-mass-grave": {
-      "lat": 22.92673,
-      "lng": 90.87217,
+      "lat": 22.94454,
+      "lng": 90.82763,
       "precision": "upazila",
-      "source": "hdx-adm3-centroid",
+      "source": "osm-adm3-hq",
       "label": "Basubazar / Uttar Hamchhadi: not in OSM, kept at the upazila HQ (automated match was a road)"
     },
     "meherpur-college-mor-mass-grave": {
@@ -544,10 +544,10 @@
       "label": "Meherpur Government College (grave at College Mor, south of the college; automated match was the women's college)"
     },
     "meherpur-terghoria-killing-field": {
-      "lat": 23.7795,
-      "lng": 88.64137,
+      "lat": 23.78178,
+      "lng": 88.63694,
       "precision": "upazila",
-      "source": "hdx-adm3-centroid",
+      "source": "osm-adm3-hq",
       "label": "Terghoria / Bil Kulbati: not in OSM (automated match was Kulbaria High School); kept at the Meherpur Sadar HQ"
     },
     "meherpur-wapda-mor": {
@@ -621,10 +621,10 @@
       "label": "Kulaura town (several town sites; automated match was a Sharifpur health centre 20 km away)"
     },
     "moulvibazar-manu-bridge-killing-field": {
-      "lat": 24.48976,
-      "lng": 91.71245,
+      "lat": 24.48808,
+      "lng": 91.76302,
       "precision": "upazila",
-      "source": "hdx-adm3-centroid",
+      "source": "osm-adm3-hq",
       "label": "Manu Bridge: not in OSM (automated match was the river line); kept at the Moulvibazar Sadar HQ"
     },
     "moulvibazar-bharaura-killing-field": {
@@ -649,10 +649,10 @@
       "label": "Beside Harganga College (Panchghariyakandi canal not in OSM)"
     },
     "munshiganj-keoar-killing-field": {
-      "lat": 23.52789,
-      "lng": 90.52253,
+      "lat": 23.54838,
+      "lng": 90.53497,
       "precision": "upazila",
-      "source": "hdx-adm3-centroid",
+      "source": "osm-adm3-hq",
       "label": "Keoar / Satanikhil canal: not in OSM; kept at the Munshiganj Sadar HQ"
     },
     "munshiganj-abdullapur-palbari-killing-field": {
@@ -817,10 +817,10 @@
       "label": "Thana-wide list of 11 killing fields (Sriramkathi, Gabtala, Chouthaimahal …); no single location, kept at the Nazirpur HQ"
     },
     "patuakhali-laukathi-river-killing-field": {
-      "lat": 22.3275,
-      "lng": 90.32277,
+      "lat": 22.35897,
+      "lng": 90.33105,
       "precision": "upazila",
-      "source": "hdx-adm3-centroid",
+      "source": "osm-adm3-hq",
       "label": "Laukathi river bridge is not mapped (automated match was a point on the river line); kept at the Patuakhali Sadar HQ"
     },
     "panchagarh-chapchup-bil": {
@@ -873,10 +873,10 @@
       "label": "Nabiganj, now in Narayanganj City Corporation (pin at Nabiganj Central Eid-Gah; the bazar is not mapped)"
     },
     "sherpur-sheri-bridge-killing-field": {
-      "lat": 24.98786,
-      "lng": 90.04697,
+      "lat": 25.02284,
+      "lng": 90.01497,
       "precision": "upazila",
-      "source": "hdx-adm3-centroid",
+      "source": "osm-adm3-hq",
       "label": "Sheri bridge over the Mrigi is not mapped (automated match was a point on the river line); kept at the Sherpur Sadar HQ"
     },
     "sunamganj-madhabpur-shikha-satero-mass-grave": {
@@ -936,10 +936,10 @@
       "label": "Beside Rangpur Cantonment (pin at the cantonment; the grave itself is not mapped)"
     },
     "rangpur-ghaghat-river-bank-killing-field": {
-      "lat": 25.75881,
-      "lng": 89.23951,
+      "lat": 25.75698,
+      "lng": 89.24146,
       "precision": "upazila",
-      "source": "hdx-adm3-centroid",
+      "source": "osm-adm3-hq",
       "label": "Ghaghat riverbank near Nisbetganj Hat; neither is mapped precisely (automated match was a point on the river line), kept at the city corporation HQ"
     },
     "rangpur-taraganj-barati-bridge-killing-field": {

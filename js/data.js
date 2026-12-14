@@ -62,8 +62,8 @@ const genocideData = {
           "upazilaBn": "কক্সবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 21.45564,
-            "lng": 92.01249
+            "lat": 21.442,
+            "lng": 91.98125
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -152,8 +152,8 @@ const genocideData = {
           "upazilaBn": "কক্সবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 21.45564,
-            "lng": 92.01249
+            "lat": 21.442,
+            "lng": 91.98125
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -180,8 +180,8 @@ const genocideData = {
           "upazilaBn": "কক্সবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 21.45564,
-            "lng": 92.01249
+            "lat": 21.442,
+            "lng": 91.98125
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -207,8 +207,8 @@ const genocideData = {
           "upazilaBn": "কক্সবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 21.45564,
-            "lng": 92.01249
+            "lat": 21.442,
+            "lng": 91.98125
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -235,8 +235,8 @@ const genocideData = {
           "upazilaBn": "কক্সবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 21.45564,
-            "lng": 92.01249
+            "lat": 21.442,
+            "lng": 91.98125
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -337,8 +337,8 @@ const genocideData = {
           "upazilaBn": "কিশোরগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.41738,
-            "lng": 90.77716
+            "lat": 24.43398,
+            "lng": 90.78572
           },
           "precision": "upazila",
           "category": "massacre",
@@ -420,8 +420,8 @@ const genocideData = {
           "upazilaBn": "কিশোরগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.41738,
-            "lng": 90.77716
+            "lat": 24.43398,
+            "lng": 90.78572
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -505,8 +505,8 @@ const genocideData = {
           "upazilaBn": "কিশোরগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.41738,
-            "lng": 90.77716
+            "lat": 24.43398,
+            "lng": 90.78572
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -618,8 +618,8 @@ const genocideData = {
           "upazilaBn": "কিশোরগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.41738,
-            "lng": 90.77716
+            "lat": 24.43398,
+            "lng": 90.78572
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -779,8 +779,8 @@ const genocideData = {
           "upazilaBn": "কুড়িগ্রাম সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.82442,
-            "lng": 89.65523
+            "lat": 25.81301,
+            "lng": 89.64305
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -843,8 +843,8 @@ const genocideData = {
           "upazilaBn": "কুড়িগ্রাম সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.82442,
-            "lng": 89.65523
+            "lat": 25.81301,
+            "lng": 89.64305
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -872,8 +872,8 @@ const genocideData = {
           "upazilaBn": "কুড়িগ্রাম সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.82442,
-            "lng": 89.65523
+            "lat": 25.81301,
+            "lng": 89.64305
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -935,8 +935,8 @@ const genocideData = {
           "upazilaBn": "কুড়িগ্রাম সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.82442,
-            "lng": 89.65523
+            "lat": 25.81301,
+            "lng": 89.64305
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -1402,8 +1402,8 @@ const genocideData = {
           "upazilaBn": "কুড়িগ্রাম সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.82442,
-            "lng": 89.65523
+            "lat": 25.81301,
+            "lng": 89.64305
           },
           "precision": "upazila",
           "category": "massacre",
@@ -1430,8 +1430,8 @@ const genocideData = {
           "upazilaBn": "কুড়িগ্রাম সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.82442,
-            "lng": 89.65523
+            "lat": 25.81301,
+            "lng": 89.64305
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -1458,8 +1458,8 @@ const genocideData = {
           "upazilaBn": "কুড়িগ্রাম সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.82442,
-            "lng": 89.65523
+            "lat": 25.81301,
+            "lng": 89.64305
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -1486,8 +1486,8 @@ const genocideData = {
           "upazilaBn": "কুড়িগ্রাম সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.82442,
-            "lng": 89.65523
+            "lat": 25.81301,
+            "lng": 89.64305
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -1968,8 +1968,8 @@ const genocideData = {
           "upazilaBn": "কুমিল্লা সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.43553,
-            "lng": 91.18549
+            "lat": 23.46098,
+            "lng": 91.18122
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -2138,8 +2138,8 @@ const genocideData = {
           "upazilaBn": "কুমিল্লা সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.43553,
-            "lng": 91.18549
+            "lat": 23.46098,
+            "lng": 91.18122
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -2882,8 +2882,8 @@ const genocideData = {
           "upazilaBn": "খুলনা সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.84905,
-            "lng": 89.53413
+            "lat": 22.81717,
+            "lng": 89.56376
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -2973,8 +2973,8 @@ const genocideData = {
           "upazilaBn": "খুলনা সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.84905,
-            "lng": 89.53413
+            "lat": 22.81717,
+            "lng": 89.56376
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -3352,8 +3352,8 @@ const genocideData = {
           "upazilaBn": "খুলনা সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.84905,
-            "lng": 89.53413
+            "lat": 22.81717,
+            "lng": 89.56376
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -3379,8 +3379,8 @@ const genocideData = {
           "upazilaBn": "খুলনা সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.84905,
-            "lng": 89.53413
+            "lat": 22.81717,
+            "lng": 89.56376
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -3467,8 +3467,8 @@ const genocideData = {
           "upazilaBn": "খুলনা সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.84905,
-            "lng": 89.53413
+            "lat": 22.81717,
+            "lng": 89.56376
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -3575,8 +3575,8 @@ const genocideData = {
           "upazilaBn": "খুলনা সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.84905,
-            "lng": 89.53413
+            "lat": 22.81717,
+            "lng": 89.56376
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -3629,8 +3629,8 @@ const genocideData = {
           "upazilaBn": "খুলনা সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.84905,
-            "lng": 89.53413
+            "lat": 22.81717,
+            "lng": 89.56376
           },
           "precision": "upazila",
           "category": "massacre",
@@ -4219,8 +4219,8 @@ const genocideData = {
           "upazilaBn": "গাইবান্ধা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.38122,
-            "lng": 89.55972
+            "lat": 25.3313,
+            "lng": 89.54797
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -4276,8 +4276,8 @@ const genocideData = {
           "upazilaBn": "গাইবান্ধা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.38122,
-            "lng": 89.55972
+            "lat": 25.3313,
+            "lng": 89.54797
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -4958,8 +4958,8 @@ const genocideData = {
           "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.36248,
-            "lng": 91.82552
+            "lat": 22.33378,
+            "lng": 91.83443
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -5264,8 +5264,8 @@ const genocideData = {
           "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.36248,
-            "lng": 91.82552
+            "lat": 22.33378,
+            "lng": 91.83443
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -5296,8 +5296,8 @@ const genocideData = {
           "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.36248,
-            "lng": 91.82552
+            "lat": 22.33378,
+            "lng": 91.83443
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -5328,8 +5328,8 @@ const genocideData = {
           "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.36248,
-            "lng": 91.82552
+            "lat": 22.33378,
+            "lng": 91.83443
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -5772,8 +5772,8 @@ const genocideData = {
           "upazilaBn": "চট্টগ্রাম সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 22.36248,
-            "lng": 91.82552
+            "lat": 22.33378,
+            "lng": 91.83443
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -6312,8 +6312,8 @@ const genocideData = {
           "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.51496,
-            "lng": 88.24639
+            "lat": 24.59544,
+            "lng": 88.27076
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -6604,8 +6604,8 @@ const genocideData = {
           "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.51496,
-            "lng": 88.24639
+            "lat": 24.59544,
+            "lng": 88.27076
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -6633,8 +6633,8 @@ const genocideData = {
           "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.51496,
-            "lng": 88.24639
+            "lat": 24.59544,
+            "lng": 88.27076
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -6660,8 +6660,8 @@ const genocideData = {
           "upazilaBn": "চাঁপাইনবাবগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.51496,
-            "lng": 88.24639
+            "lat": 24.59544,
+            "lng": 88.27076
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -6927,8 +6927,8 @@ const genocideData = {
           "upazilaBn": "চুয়াডাঙ্গা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.57441,
-            "lng": 88.88462
+            "lat": 23.64366,
+            "lng": 88.84645
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -6982,8 +6982,8 @@ const genocideData = {
           "upazilaBn": "চুয়াডাঙ্গা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.57441,
-            "lng": 88.88462
+            "lat": 23.64366,
+            "lng": 88.84645
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -7039,8 +7039,8 @@ const genocideData = {
           "upazilaBn": "চুয়াডাঙ্গা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.57441,
-            "lng": 88.88462
+            "lat": 23.64366,
+            "lng": 88.84645
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -7094,8 +7094,8 @@ const genocideData = {
           "upazilaBn": "চুয়াডাঙ্গা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.57441,
-            "lng": 88.88462
+            "lat": 23.64366,
+            "lng": 88.84645
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -7123,8 +7123,8 @@ const genocideData = {
           "upazilaBn": "চুয়াডাঙ্গা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.57441,
-            "lng": 88.88462
+            "lat": 23.64366,
+            "lng": 88.84645
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -7150,8 +7150,8 @@ const genocideData = {
           "upazilaBn": "চুয়াডাঙ্গা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.57441,
-            "lng": 88.88462
+            "lat": 23.64366,
+            "lng": 88.84645
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -7206,8 +7206,8 @@ const genocideData = {
           "upazilaBn": "চুয়াডাঙ্গা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.57441,
-            "lng": 88.88462
+            "lat": 23.64366,
+            "lng": 88.84645
           },
           "precision": "upazila",
           "category": "massacre",
@@ -7393,8 +7393,8 @@ const genocideData = {
           "upazilaBn": "জয়পুরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.08949,
-            "lng": 89.04125
+            "lat": 25.1038,
+            "lng": 89.02291
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -7425,8 +7425,8 @@ const genocideData = {
           "upazilaBn": "জয়পুরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.08949,
-            "lng": 89.04125
+            "lat": 25.1038,
+            "lng": 89.02291
           },
           "precision": "upazila",
           "category": "massacre",
@@ -7481,8 +7481,8 @@ const genocideData = {
           "upazilaBn": "জয়পুরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.08949,
-            "lng": 89.04125
+            "lat": 25.1038,
+            "lng": 89.02291
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -7565,8 +7565,8 @@ const genocideData = {
           "upazilaBn": "জয়পুরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.08949,
-            "lng": 89.04125
+            "lat": 25.1038,
+            "lng": 89.02291
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -7691,8 +7691,8 @@ const genocideData = {
           "upazilaBn": "জামালপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.83786,
-            "lng": 89.97427
+            "lat": 24.92559,
+            "lng": 89.94367
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -7722,8 +7722,8 @@ const genocideData = {
           "upazilaBn": "জামালপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.83786,
-            "lng": 89.97427
+            "lat": 24.92559,
+            "lng": 89.94367
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -7842,8 +7842,8 @@ const genocideData = {
           "upazilaBn": "জামালপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.83786,
-            "lng": 89.97427
+            "lat": 24.92559,
+            "lng": 89.94367
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -7870,8 +7870,8 @@ const genocideData = {
           "upazilaBn": "জামালপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.83786,
-            "lng": 89.97427
+            "lat": 24.92559,
+            "lng": 89.94367
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -7899,8 +7899,8 @@ const genocideData = {
           "upazilaBn": "জামালপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.83786,
-            "lng": 89.97427
+            "lat": 24.92559,
+            "lng": 89.94367
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -8137,8 +8137,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8249,8 +8249,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8324,8 +8324,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -8517,8 +8517,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8544,8 +8544,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8598,8 +8598,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8652,8 +8652,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8679,8 +8679,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8706,8 +8706,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8733,8 +8733,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8760,8 +8760,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "massacre",
@@ -8788,8 +8788,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8816,8 +8816,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -8843,8 +8843,8 @@ const genocideData = {
           "upazilaBn": "ঝালকাঠি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.70641,
-            "lng": 90.21923
+            "lat": 22.64262,
+            "lng": 90.19903
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -9088,8 +9088,8 @@ const genocideData = {
           "upazilaBn": "ঝিনাইদহ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.50748,
-            "lng": 89.19484
+            "lat": 23.5447,
+            "lng": 89.17319
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -9115,8 +9115,8 @@ const genocideData = {
           "upazilaBn": "ঝিনাইদহ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.50748,
-            "lng": 89.19484
+            "lat": 23.5447,
+            "lng": 89.17319
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -9496,8 +9496,8 @@ const genocideData = {
           "upazilaBn": "ঠাকুরগাঁও সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 26.08602,
-            "lng": 88.46217
+            "lat": 26.03263,
+            "lng": 88.46283
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -9585,8 +9585,8 @@ const genocideData = {
           "upazilaBn": "ঠাকুরগাঁও সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 26.08602,
-            "lng": 88.46217
+            "lat": 26.03263,
+            "lng": 88.46283
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -9647,8 +9647,8 @@ const genocideData = {
           "upazilaBn": "ঠাকুরগাঁও সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 26.08602,
-            "lng": 88.46217
+            "lat": 26.03263,
+            "lng": 88.46283
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -9676,8 +9676,8 @@ const genocideData = {
           "upazilaBn": "ঠাকুরগাঁও সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 26.08602,
-            "lng": 88.46217
+            "lat": 26.03263,
+            "lng": 88.46283
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -10825,8 +10825,8 @@ const genocideData = {
           "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.72343,
-            "lng": 90.44993
+            "lat": 23.72396,
+            "lng": 90.4085
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -10852,8 +10852,8 @@ const genocideData = {
           "upazilaBn": "ঢাকা দক্ষিণ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.72343,
-            "lng": 90.44993
+            "lat": 23.72396,
+            "lng": 90.4085
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -11315,8 +11315,8 @@ const genocideData = {
           "upazilaBn": "দিনাজপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.55532,
-            "lng": 88.66269
+            "lat": 25.62607,
+            "lng": 88.63462
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -11334,8 +11334,8 @@ const genocideData = {
           "upazilaBn": "দিনাজপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.55532,
-            "lng": 88.66269
+            "lat": 25.62607,
+            "lng": 88.63462
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -11804,8 +11804,8 @@ const genocideData = {
           "upazilaBn": "নওগাঁ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.79511,
-            "lng": 88.91684
+            "lat": 24.80732,
+            "lng": 88.94454
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -11832,8 +11832,8 @@ const genocideData = {
           "upazilaBn": "নওগাঁ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.79511,
-            "lng": 88.91684
+            "lat": 24.80732,
+            "lng": 88.94454
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -12278,8 +12278,8 @@ const genocideData = {
           "upazilaBn": "নওগাঁ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.79511,
-            "lng": 88.91684
+            "lat": 24.80732,
+            "lng": 88.94454
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -12305,8 +12305,8 @@ const genocideData = {
           "upazilaBn": "নওগাঁ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.79511,
-            "lng": 88.91684
+            "lat": 24.80732,
+            "lng": 88.94454
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -12332,8 +12332,8 @@ const genocideData = {
           "upazilaBn": "নওগাঁ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.79511,
-            "lng": 88.91684
+            "lat": 24.80732,
+            "lng": 88.94454
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -12715,8 +12715,8 @@ const genocideData = {
           "upazilaBn": "নড়াইল সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.1696,
-            "lng": 89.49851
+            "lat": 23.17166,
+            "lng": 89.50971
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -12743,8 +12743,8 @@ const genocideData = {
           "upazilaBn": "নড়াইল সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.1696,
-            "lng": 89.49851
+            "lat": 23.17166,
+            "lng": 89.50971
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -12771,8 +12771,8 @@ const genocideData = {
           "upazilaBn": "নড়াইল সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.1696,
-            "lng": 89.49851
+            "lat": 23.17166,
+            "lng": 89.50971
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -13246,8 +13246,8 @@ const genocideData = {
           "upazilaBn": "নাটোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.38907,
-            "lng": 89.02822
+            "lat": 24.41318,
+            "lng": 88.98667
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -13423,8 +13423,8 @@ const genocideData = {
           "upazilaBn": "নাটোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.38907,
-            "lng": 89.02822
+            "lat": 24.41318,
+            "lng": 88.98667
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -13483,8 +13483,8 @@ const genocideData = {
           "upazilaBn": "নাটোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.38907,
-            "lng": 89.02822
+            "lat": 24.41318,
+            "lng": 88.98667
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -13510,8 +13510,8 @@ const genocideData = {
           "upazilaBn": "নাটোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.38907,
-            "lng": 89.02822
+            "lat": 24.41318,
+            "lng": 88.98667
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -13620,8 +13620,8 @@ const genocideData = {
           "upazilaBn": "নাটোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.38907,
-            "lng": 89.02822
+            "lat": 24.41318,
+            "lng": 88.98667
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -13649,8 +13649,8 @@ const genocideData = {
           "upazilaBn": "নাটোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.38907,
-            "lng": 89.02822
+            "lat": 24.41318,
+            "lng": 88.98667
           },
           "precision": "upazila",
           "category": "massacre",
@@ -13730,8 +13730,8 @@ const genocideData = {
           "upazilaBn": "নাটোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.38907,
-            "lng": 89.02822
+            "lat": 24.41318,
+            "lng": 88.98667
           },
           "precision": "upazila",
           "category": "massacre",
@@ -13757,8 +13757,8 @@ const genocideData = {
           "upazilaBn": "নাটোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.38907,
-            "lng": 89.02822
+            "lat": 24.41318,
+            "lng": 88.98667
           },
           "precision": "upazila",
           "category": "massacre",
@@ -14008,8 +14008,8 @@ const genocideData = {
           "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.66932,
-            "lng": 90.51136
+            "lat": 23.62367,
+            "lng": 90.49881
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -14036,8 +14036,8 @@ const genocideData = {
           "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.66932,
-            "lng": 90.51136
+            "lat": 23.62367,
+            "lng": 90.49881
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -14065,8 +14065,8 @@ const genocideData = {
           "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.66932,
-            "lng": 90.51136
+            "lat": 23.62367,
+            "lng": 90.49881
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -14093,8 +14093,8 @@ const genocideData = {
           "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.66932,
-            "lng": 90.51136
+            "lat": 23.62367,
+            "lng": 90.49881
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -14123,8 +14123,8 @@ const genocideData = {
           "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.66932,
-            "lng": 90.51136
+            "lat": 23.62367,
+            "lng": 90.49881
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -14152,8 +14152,8 @@ const genocideData = {
           "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.66932,
-            "lng": 90.51136
+            "lat": 23.62367,
+            "lng": 90.49881
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -14319,8 +14319,8 @@ const genocideData = {
           "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.66932,
-            "lng": 90.51136
+            "lat": 23.62367,
+            "lng": 90.49881
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -14347,8 +14347,8 @@ const genocideData = {
           "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.66932,
-            "lng": 90.51136
+            "lat": 23.62367,
+            "lng": 90.49881
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -14374,8 +14374,8 @@ const genocideData = {
           "upazilaBn": "নারায়ণগঞ্জ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 23.66932,
-            "lng": 90.51136
+            "lat": 23.62367,
+            "lng": 90.49881
           },
           "precision": "upazila",
           "category": "massacre",
@@ -14769,8 +14769,8 @@ const genocideData = {
           "upazilaBn": "নীলফামারী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.92087,
-            "lng": 88.87754
+            "lat": 25.93393,
+            "lng": 88.85346
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -14799,8 +14799,8 @@ const genocideData = {
           "upazilaBn": "নীলফামারী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.92087,
-            "lng": 88.87754
+            "lat": 25.93393,
+            "lng": 88.85346
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -14827,8 +14827,8 @@ const genocideData = {
           "upazilaBn": "নীলফামারী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.92087,
-            "lng": 88.87754
+            "lat": 25.93393,
+            "lng": 88.85346
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -15103,8 +15103,8 @@ const genocideData = {
           "upazilaBn": "নেত্রকোণা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.8733,
-            "lng": 90.72652
+            "lat": 24.88459,
+            "lng": 90.73285
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -15320,8 +15320,8 @@ const genocideData = {
           "upazilaBn": "নেত্রকোণা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.8733,
-            "lng": 90.72652
+            "lat": 24.88459,
+            "lng": 90.73285
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -15378,8 +15378,8 @@ const genocideData = {
           "upazilaBn": "নেত্রকোণা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.8733,
-            "lng": 90.72652
+            "lat": 24.88459,
+            "lng": 90.73285
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -15768,8 +15768,8 @@ const genocideData = {
           "upazilaBn": "নোয়াখালী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.80128,
-            "lng": 91.06216
+            "lat": 22.8642,
+            "lng": 91.10014
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -16110,8 +16110,8 @@ const genocideData = {
           "upazilaBn": "পটুয়াখালী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.3275,
-            "lng": 90.32277
+            "lat": 22.35897,
+            "lng": 90.33105
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16142,8 +16142,8 @@ const genocideData = {
           "upazilaBn": "পটুয়াখালী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.3275,
-            "lng": 90.32277
+            "lat": 22.35897,
+            "lng": 90.33105
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16161,8 +16161,8 @@ const genocideData = {
           "upazilaBn": "পটুয়াখালী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.3275,
-            "lng": 90.32277
+            "lat": 22.35897,
+            "lng": 90.33105
           },
           "precision": "upazila",
           "category": "massacre",
@@ -16237,8 +16237,8 @@ const genocideData = {
           "upazilaBn": "পটুয়াখালী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.3275,
-            "lng": 90.32277
+            "lat": 22.35897,
+            "lng": 90.33105
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16295,8 +16295,8 @@ const genocideData = {
           "upazilaBn": "পটুয়াখালী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.3275,
-            "lng": 90.32277
+            "lat": 22.35897,
+            "lng": 90.33105
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16402,8 +16402,8 @@ const genocideData = {
           "upazilaBn": "পাবনা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.97215,
-            "lng": 89.31683
+            "lat": 24.00681,
+            "lng": 89.24483
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16629,8 +16629,8 @@ const genocideData = {
           "upazilaBn": "পাবনা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.97215,
-            "lng": 89.31683
+            "lat": 24.00681,
+            "lng": 89.24483
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -16662,8 +16662,8 @@ const genocideData = {
           "upazilaBn": "পাবনা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.97215,
-            "lng": 89.31683
+            "lat": 24.00681,
+            "lng": 89.24483
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16689,8 +16689,8 @@ const genocideData = {
           "upazilaBn": "পাবনা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.97215,
-            "lng": 89.31683
+            "lat": 24.00681,
+            "lng": 89.24483
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16717,8 +16717,8 @@ const genocideData = {
           "upazilaBn": "পাবনা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.97215,
-            "lng": 89.31683
+            "lat": 24.00681,
+            "lng": 89.24483
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16744,8 +16744,8 @@ const genocideData = {
           "upazilaBn": "পাবনা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.97215,
-            "lng": 89.31683
+            "lat": 24.00681,
+            "lng": 89.24483
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16772,8 +16772,8 @@ const genocideData = {
           "upazilaBn": "পাবনা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.97215,
-            "lng": 89.31683
+            "lat": 24.00681,
+            "lng": 89.24483
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16879,8 +16879,8 @@ const genocideData = {
           "upazilaBn": "পিরোজপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.62896,
-            "lng": 89.98312
+            "lat": 22.57858,
+            "lng": 89.96922
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -16998,8 +16998,8 @@ const genocideData = {
           "upazilaBn": "পিরোজপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.62896,
-            "lng": 89.98312
+            "lat": 22.57858,
+            "lng": 89.96922
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -17025,8 +17025,8 @@ const genocideData = {
           "upazilaBn": "পিরোজপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.62896,
-            "lng": 89.98312
+            "lat": 22.57858,
+            "lng": 89.96922
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -17053,8 +17053,8 @@ const genocideData = {
           "upazilaBn": "পিরোজপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.62896,
-            "lng": 89.98312
+            "lat": 22.57858,
+            "lng": 89.96922
           },
           "precision": "upazila",
           "category": "massacre",
@@ -17113,8 +17113,8 @@ const genocideData = {
           "upazilaBn": "পিরোজপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.62896,
-            "lng": 89.98312
+            "lat": 22.57858,
+            "lng": 89.96922
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -17503,8 +17503,8 @@ const genocideData = {
           "upazilaBn": "ফরিদপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.61967,
-            "lng": 89.82373
+            "lat": 23.60402,
+            "lng": 89.84155
           },
           "precision": "upazila",
           "category": "massacre",
@@ -17560,8 +17560,8 @@ const genocideData = {
           "upazilaBn": "ফরিদপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.61967,
-            "lng": 89.82373
+            "lat": 23.60402,
+            "lng": 89.84155
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -17761,8 +17761,8 @@ const genocideData = {
           "upazilaBn": "ফেনী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.97511,
-            "lng": 91.42111
+            "lat": 23.00682,
+            "lng": 91.39653
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -17815,8 +17815,8 @@ const genocideData = {
           "upazilaBn": "ফেনী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.97511,
-            "lng": 91.42111
+            "lat": 23.00682,
+            "lng": 91.39653
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -17844,8 +17844,8 @@ const genocideData = {
           "upazilaBn": "ফেনী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.97511,
-            "lng": 91.42111
+            "lat": 23.00682,
+            "lng": 91.39653
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -17903,8 +17903,8 @@ const genocideData = {
           "upazilaBn": "ফেনী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.97511,
-            "lng": 91.42111
+            "lat": 23.00682,
+            "lng": 91.39653
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -18019,8 +18019,8 @@ const genocideData = {
           "upazilaBn": "ফেনী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.97511,
-            "lng": 91.42111
+            "lat": 23.00682,
+            "lng": 91.39653
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -18206,8 +18206,8 @@ const genocideData = {
           "upazilaBn": "বগুড়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.89693,
-            "lng": 89.35921
+            "lat": 24.85007,
+            "lng": 89.37284
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -18234,8 +18234,8 @@ const genocideData = {
           "upazilaBn": "বগুড়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.89693,
-            "lng": 89.35921
+            "lat": 24.85007,
+            "lng": 89.37284
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -18259,8 +18259,8 @@ const genocideData = {
           "upazilaBn": "বগুড়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.89693,
-            "lng": 89.35921
+            "lat": 24.85007,
+            "lng": 89.37284
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -18287,8 +18287,8 @@ const genocideData = {
           "upazilaBn": "বগুড়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.89693,
-            "lng": 89.35921
+            "lat": 24.85007,
+            "lng": 89.37284
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -19560,8 +19560,8 @@ const genocideData = {
           "upazilaBn": "বাগেরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.68234,
-            "lng": 89.77681
+            "lat": 22.65548,
+            "lng": 89.79418
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -19588,8 +19588,8 @@ const genocideData = {
           "upazilaBn": "বাগেরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.68234,
-            "lng": 89.77681
+            "lat": 22.65548,
+            "lng": 89.79418
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -19763,8 +19763,8 @@ const genocideData = {
           "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.90878,
-            "lng": 91.1272
+            "lat": 23.96915,
+            "lng": 91.11045
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -19887,8 +19887,8 @@ const genocideData = {
           "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.90878,
-            "lng": 91.1272
+            "lat": 23.96915,
+            "lng": 91.11045
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -19915,8 +19915,8 @@ const genocideData = {
           "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.90878,
-            "lng": 91.1272
+            "lat": 23.96915,
+            "lng": 91.11045
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -19943,8 +19943,8 @@ const genocideData = {
           "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.90878,
-            "lng": 91.1272
+            "lat": 23.96915,
+            "lng": 91.11045
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -19974,8 +19974,8 @@ const genocideData = {
           "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.90878,
-            "lng": 91.1272
+            "lat": 23.96915,
+            "lng": 91.11045
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -20035,8 +20035,8 @@ const genocideData = {
           "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.90878,
-            "lng": 91.1272
+            "lat": 23.96915,
+            "lng": 91.11045
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -20064,8 +20064,8 @@ const genocideData = {
           "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.90878,
-            "lng": 91.1272
+            "lat": 23.96915,
+            "lng": 91.11045
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -20121,8 +20121,8 @@ const genocideData = {
           "upazilaBn": "বিজয়নগর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.97046,
-            "lng": 91.21935
+            "lat": 24.01757,
+            "lng": 91.2233
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -20149,8 +20149,8 @@ const genocideData = {
           "upazilaBn": "বিজয়নগর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.97046,
-            "lng": 91.21935
+            "lat": 24.01757,
+            "lng": 91.2233
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -20760,8 +20760,8 @@ const genocideData = {
           "upazilaBn": "ভোলা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.75345,
-            "lng": 90.63497
+            "lat": 22.68909,
+            "lng": 90.64058
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -20792,8 +20792,8 @@ const genocideData = {
           "upazilaBn": "ভোলা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.75345,
-            "lng": 90.63497
+            "lat": 22.68909,
+            "lng": 90.64058
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -21182,8 +21182,8 @@ const genocideData = {
           "upazilaBn": "ময়মনসিংহ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.74252,
-            "lng": 90.41982
+            "lat": 24.74821,
+            "lng": 90.40992
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -21214,8 +21214,8 @@ const genocideData = {
           "upazilaBn": "ময়মনসিংহ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.74252,
-            "lng": 90.41982
+            "lat": 24.74821,
+            "lng": 90.40992
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -21273,8 +21273,8 @@ const genocideData = {
           "upazilaBn": "ময়মনসিংহ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.74252,
-            "lng": 90.41982
+            "lat": 24.74821,
+            "lng": 90.40992
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -21327,8 +21327,8 @@ const genocideData = {
           "upazilaBn": "ময়মনসিংহ সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.74252,
-            "lng": 90.41982
+            "lat": 24.74821,
+            "lng": 90.40992
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -21594,8 +21594,8 @@ const genocideData = {
           "upazilaBn": "মাগুরা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.46836,
-            "lng": 89.39868
+            "lat": 23.48808,
+            "lng": 89.42018
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -21698,8 +21698,8 @@ const genocideData = {
           "upazilaBn": "মাগুরা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.46836,
-            "lng": 89.39868
+            "lat": 23.48808,
+            "lng": 89.42018
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -21758,8 +21758,8 @@ const genocideData = {
           "upazilaBn": "মাগুরা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.46836,
-            "lng": 89.39868
+            "lat": 23.48808,
+            "lng": 89.42018
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -21785,8 +21785,8 @@ const genocideData = {
           "upazilaBn": "মাগুরা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.46836,
-            "lng": 89.39868
+            "lat": 23.48808,
+            "lng": 89.42018
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -21968,8 +21968,8 @@ const genocideData = {
           "upazilaBn": "মাদারীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19778,
-            "lng": 90.19646
+            "lat": 23.16752,
+            "lng": 90.20473
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -22078,8 +22078,8 @@ const genocideData = {
           "upazilaBn": "মাদারীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19778,
-            "lng": 90.19646
+            "lat": 23.16752,
+            "lng": 90.20473
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -22106,8 +22106,8 @@ const genocideData = {
           "upazilaBn": "মাদারীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19778,
-            "lng": 90.19646
+            "lat": 23.16752,
+            "lng": 90.20473
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -22134,8 +22134,8 @@ const genocideData = {
           "upazilaBn": "মাদারীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19778,
-            "lng": 90.19646
+            "lat": 23.16752,
+            "lng": 90.20473
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -22162,8 +22162,8 @@ const genocideData = {
           "upazilaBn": "মাদারীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19778,
-            "lng": 90.19646
+            "lat": 23.16752,
+            "lng": 90.20473
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -22190,8 +22190,8 @@ const genocideData = {
           "upazilaBn": "মাদারীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19778,
-            "lng": 90.19646
+            "lat": 23.16752,
+            "lng": 90.20473
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -22218,8 +22218,8 @@ const genocideData = {
           "upazilaBn": "মাদারীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19778,
-            "lng": 90.19646
+            "lat": 23.16752,
+            "lng": 90.20473
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -22446,8 +22446,8 @@ const genocideData = {
           "upazilaBn": "মুন্সিগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.52789,
-            "lng": 90.52253
+            "lat": 23.54838,
+            "lng": 90.53497
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -22698,8 +22698,8 @@ const genocideData = {
           "upazilaBn": "মুন্সিগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.52789,
-            "lng": 90.52253
+            "lat": 23.54838,
+            "lng": 90.53497
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -22864,8 +22864,8 @@ const genocideData = {
           "upazilaBn": "মেহেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.7795,
-            "lng": 88.64137
+            "lat": 23.78178,
+            "lng": 88.63694
           },
           "precision": "upazila",
           "category": "massacre",
@@ -22892,8 +22892,8 @@ const genocideData = {
           "upazilaBn": "মেহেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.7795,
-            "lng": 88.64137
+            "lat": 23.78178,
+            "lng": 88.63694
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -22923,8 +22923,8 @@ const genocideData = {
           "upazilaBn": "মেহেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.7795,
-            "lng": 88.64137
+            "lat": 23.78178,
+            "lng": 88.63694
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -22983,8 +22983,8 @@ const genocideData = {
           "upazilaBn": "মেহেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.7795,
-            "lng": 88.64137
+            "lat": 23.78178,
+            "lng": 88.63694
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -23014,8 +23014,8 @@ const genocideData = {
           "upazilaBn": "মেহেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.7795,
-            "lng": 88.64137
+            "lat": 23.78178,
+            "lng": 88.63694
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -23042,8 +23042,8 @@ const genocideData = {
           "upazilaBn": "মেহেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.7795,
-            "lng": 88.64137
+            "lat": 23.78178,
+            "lng": 88.63694
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -23069,8 +23069,8 @@ const genocideData = {
           "upazilaBn": "মেহেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.7795,
-            "lng": 88.64137
+            "lat": 23.78178,
+            "lng": 88.63694
           },
           "precision": "upazila",
           "category": "massacre",
@@ -23635,8 +23635,8 @@ const genocideData = {
           "upazilaBn": "মৌলভীবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.48976,
-            "lng": 91.71245
+            "lat": 24.48808,
+            "lng": 91.76302
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -23669,8 +23669,8 @@ const genocideData = {
           "upazilaBn": "মৌলভীবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.48976,
-            "lng": 91.71245
+            "lat": 24.48808,
+            "lng": 91.76302
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -23700,8 +23700,8 @@ const genocideData = {
           "upazilaBn": "মৌলভীবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.48976,
-            "lng": 91.71245
+            "lat": 24.48808,
+            "lng": 91.76302
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -23728,8 +23728,8 @@ const genocideData = {
           "upazilaBn": "মৌলভীবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.48976,
-            "lng": 91.71245
+            "lat": 24.48808,
+            "lng": 91.76302
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -23786,8 +23786,8 @@ const genocideData = {
           "upazilaBn": "মৌলভীবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.48976,
-            "lng": 91.71245
+            "lat": 24.48808,
+            "lng": 91.76302
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -23814,8 +23814,8 @@ const genocideData = {
           "upazilaBn": "মৌলভীবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.48976,
-            "lng": 91.71245
+            "lat": 24.48808,
+            "lng": 91.76302
           },
           "precision": "upazila",
           "category": "massacre",
@@ -23845,8 +23845,8 @@ const genocideData = {
           "upazilaBn": "মৌলভীবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.48976,
-            "lng": 91.71245
+            "lat": 24.48808,
+            "lng": 91.76302
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -23872,8 +23872,8 @@ const genocideData = {
           "upazilaBn": "মৌলভীবাজার সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.48976,
-            "lng": 91.71245
+            "lat": 24.48808,
+            "lng": 91.76302
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -24478,8 +24478,8 @@ const genocideData = {
           "upazilaBn": "যশোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19005,
-            "lng": 89.19723
+            "lat": 23.16653,
+            "lng": 89.20944
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -24580,8 +24580,8 @@ const genocideData = {
           "upazilaBn": "যশোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19005,
-            "lng": 89.19723
+            "lat": 23.16653,
+            "lng": 89.20944
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -24607,8 +24607,8 @@ const genocideData = {
           "upazilaBn": "যশোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19005,
-            "lng": 89.19723
+            "lat": 23.16653,
+            "lng": 89.20944
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -24636,8 +24636,8 @@ const genocideData = {
           "upazilaBn": "যশোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19005,
-            "lng": 89.19723
+            "lat": 23.16653,
+            "lng": 89.20944
           },
           "precision": "upazila",
           "category": "massacre",
@@ -24721,8 +24721,8 @@ const genocideData = {
           "upazilaBn": "যশোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19005,
-            "lng": 89.19723
+            "lat": 23.16653,
+            "lng": 89.20944
           },
           "precision": "upazila",
           "category": "massacre",
@@ -24776,8 +24776,8 @@ const genocideData = {
           "upazilaBn": "যশোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19005,
-            "lng": 89.19723
+            "lat": 23.16653,
+            "lng": 89.20944
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -24831,8 +24831,8 @@ const genocideData = {
           "upazilaBn": "যশোর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19005,
-            "lng": 89.19723
+            "lat": 23.16653,
+            "lng": 89.20944
           },
           "precision": "upazila",
           "category": "massacre",
@@ -25208,8 +25208,8 @@ const genocideData = {
           "upazilaBn": "রংপুর সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 25.75881,
-            "lng": 89.23951
+            "lat": 25.75698,
+            "lng": 89.24146
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -25272,8 +25272,8 @@ const genocideData = {
           "upazilaBn": "রংপুর সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 25.75881,
-            "lng": 89.23951
+            "lat": 25.75698,
+            "lng": 89.24146
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -25305,8 +25305,8 @@ const genocideData = {
           "upazilaBn": "রংপুর সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 25.75881,
-            "lng": 89.23951
+            "lat": 25.75698,
+            "lng": 89.24146
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -25484,8 +25484,8 @@ const genocideData = {
           "upazilaBn": "রংপুর সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 25.75881,
-            "lng": 89.23951
+            "lat": 25.75698,
+            "lng": 89.24146
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -25576,8 +25576,8 @@ const genocideData = {
           "upazilaBn": "রংপুর সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 25.75881,
-            "lng": 89.23951
+            "lat": 25.75698,
+            "lng": 89.24146
           },
           "precision": "upazila",
           "category": "massacre",
@@ -25847,8 +25847,8 @@ const genocideData = {
           "upazilaBn": "রাঙ্গামাটি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.59587,
-            "lng": 92.22668
+            "lat": 22.65092,
+            "lng": 92.18143
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -25875,8 +25875,8 @@ const genocideData = {
           "upazilaBn": "রাঙ্গামাটি সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.59587,
-            "lng": 92.22668
+            "lat": 22.65092,
+            "lng": 92.18143
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -25931,8 +25931,8 @@ const genocideData = {
           "upazilaBn": "রাজবাড়ী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.74794,
-            "lng": 89.65454
+            "lat": 23.7539,
+            "lng": 89.6478
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -25950,8 +25950,8 @@ const genocideData = {
           "upazilaBn": "রাজবাড়ী সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.74794,
-            "lng": 89.65454
+            "lat": 23.7539,
+            "lng": 89.6478
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -26256,8 +26256,8 @@ const genocideData = {
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.37196,
-            "lng": 88.63986
+            "lat": 24.37155,
+            "lng": 88.5921
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -26310,8 +26310,8 @@ const genocideData = {
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.37196,
-            "lng": 88.63986
+            "lat": 24.37155,
+            "lng": 88.5921
           },
           "precision": "upazila",
           "category": "massacre",
@@ -26367,8 +26367,8 @@ const genocideData = {
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.37196,
-            "lng": 88.63986
+            "lat": 24.37155,
+            "lng": 88.5921
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -26394,8 +26394,8 @@ const genocideData = {
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.37196,
-            "lng": 88.63986
+            "lat": 24.37155,
+            "lng": 88.5921
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -26514,8 +26514,8 @@ const genocideData = {
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.37196,
-            "lng": 88.63986
+            "lat": 24.37155,
+            "lng": 88.5921
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -26541,8 +26541,8 @@ const genocideData = {
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.37196,
-            "lng": 88.63986
+            "lat": 24.37155,
+            "lng": 88.5921
           },
           "precision": "upazila",
           "category": "massacre",
@@ -26595,8 +26595,8 @@ const genocideData = {
           "upazilaBn": "রাজশাহী সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.37196,
-            "lng": 88.63986
+            "lat": 24.37155,
+            "lng": 88.5921
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -26792,8 +26792,8 @@ const genocideData = {
           "upazilaBn": "লক্ষ্মীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.92673,
-            "lng": 90.87217
+            "lat": 22.94454,
+            "lng": 90.82763
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -26819,8 +26819,8 @@ const genocideData = {
           "upazilaBn": "লক্ষ্মীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.92673,
-            "lng": 90.87217
+            "lat": 22.94454,
+            "lng": 90.82763
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -26849,8 +26849,8 @@ const genocideData = {
           "upazilaBn": "লক্ষ্মীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.92673,
-            "lng": 90.87217
+            "lat": 22.94454,
+            "lng": 90.82763
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -26876,8 +26876,8 @@ const genocideData = {
           "upazilaBn": "লক্ষ্মীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.92673,
-            "lng": 90.87217
+            "lat": 22.94454,
+            "lng": 90.82763
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -26904,8 +26904,8 @@ const genocideData = {
           "upazilaBn": "লক্ষ্মীপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.92673,
-            "lng": 90.87217
+            "lat": 22.94454,
+            "lng": 90.82763
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -27121,8 +27121,8 @@ const genocideData = {
           "upazilaBn": "লালমনিরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.89126,
-            "lng": 89.47181
+            "lat": 25.91635,
+            "lng": 89.44614
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -27151,8 +27151,8 @@ const genocideData = {
           "upazilaBn": "লালমনিরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.89126,
-            "lng": 89.47181
+            "lat": 25.91635,
+            "lng": 89.44614
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -27206,8 +27206,8 @@ const genocideData = {
           "upazilaBn": "লালমনিরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.89126,
-            "lng": 89.47181
+            "lat": 25.91635,
+            "lng": 89.44614
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -27234,8 +27234,8 @@ const genocideData = {
           "upazilaBn": "লালমনিরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.89126,
-            "lng": 89.47181
+            "lat": 25.91635,
+            "lng": 89.44614
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -27265,8 +27265,8 @@ const genocideData = {
           "upazilaBn": "লালমনিরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.89126,
-            "lng": 89.47181
+            "lat": 25.91635,
+            "lng": 89.44614
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -27292,8 +27292,8 @@ const genocideData = {
           "upazilaBn": "লালমনিরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.89126,
-            "lng": 89.47181
+            "lat": 25.91635,
+            "lng": 89.44614
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -27319,8 +27319,8 @@ const genocideData = {
           "upazilaBn": "লালমনিরহাট সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.89126,
-            "lng": 89.47181
+            "lat": 25.91635,
+            "lng": 89.44614
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -27621,8 +27621,8 @@ const genocideData = {
           "upazilaBn": "শরিয়তপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19787,
-            "lng": 90.3333
+            "lat": 23.21328,
+            "lng": 90.34812
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -27659,8 +27659,8 @@ const genocideData = {
           "upazilaBn": "শরিয়তপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 23.19787,
-            "lng": 90.3333
+            "lat": 23.21328,
+            "lng": 90.34812
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -27818,8 +27818,8 @@ const genocideData = {
           "upazilaBn": "শেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.98786,
-            "lng": 90.04697
+            "lat": 25.02284,
+            "lng": 90.01497
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -27902,8 +27902,8 @@ const genocideData = {
           "upazilaBn": "শেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.98786,
-            "lng": 90.04697
+            "lat": 25.02284,
+            "lng": 90.01497
           },
           "precision": "upazila",
           "category": "massacre",
@@ -27957,8 +27957,8 @@ const genocideData = {
           "upazilaBn": "শেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.98786,
-            "lng": 90.04697
+            "lat": 25.02284,
+            "lng": 90.01497
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -27984,8 +27984,8 @@ const genocideData = {
           "upazilaBn": "শেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.98786,
-            "lng": 90.04697
+            "lat": 25.02284,
+            "lng": 90.01497
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -28012,8 +28012,8 @@ const genocideData = {
           "upazilaBn": "শেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.98786,
-            "lng": 90.04697
+            "lat": 25.02284,
+            "lng": 90.01497
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -28039,8 +28039,8 @@ const genocideData = {
           "upazilaBn": "শেরপুর সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.98786,
-            "lng": 90.04697
+            "lat": 25.02284,
+            "lng": 90.01497
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -28138,8 +28138,8 @@ const genocideData = {
           "upazilaBn": "সাতক্ষীরা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.74216,
-            "lng": 89.02277
+            "lat": 22.71665,
+            "lng": 89.07499
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -28285,8 +28285,8 @@ const genocideData = {
           "upazilaBn": "সাতক্ষীরা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.74216,
-            "lng": 89.02277
+            "lat": 22.71665,
+            "lng": 89.07499
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -28314,8 +28314,8 @@ const genocideData = {
           "upazilaBn": "সাতক্ষীরা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.74216,
-            "lng": 89.02277
+            "lat": 22.71665,
+            "lng": 89.07499
           },
           "precision": "upazila",
           "category": "massacre",
@@ -28342,8 +28342,8 @@ const genocideData = {
           "upazilaBn": "সাতক্ষীরা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.74216,
-            "lng": 89.02277
+            "lat": 22.71665,
+            "lng": 89.07499
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -28397,8 +28397,8 @@ const genocideData = {
           "upazilaBn": "সাতক্ষীরা সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 22.74216,
-            "lng": 89.02277
+            "lat": 22.71665,
+            "lng": 89.07499
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -28979,8 +28979,8 @@ const genocideData = {
           "upazilaBn": "সিরাজগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.4869,
-            "lng": 89.68359
+            "lat": 24.45722,
+            "lng": 89.7057
           },
           "precision": "upazila",
           "category": "massacre",
@@ -29011,8 +29011,8 @@ const genocideData = {
           "upazilaBn": "সিরাজগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.4869,
-            "lng": 89.68359
+            "lat": 24.45722,
+            "lng": 89.7057
           },
           "precision": "upazila",
           "category": "massacre",
@@ -29040,8 +29040,8 @@ const genocideData = {
           "upazilaBn": "সিরাজগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.4869,
-            "lng": 89.68359
+            "lat": 24.45722,
+            "lng": 89.7057
           },
           "precision": "upazila",
           "category": "torture_and_killing_site",
@@ -29067,8 +29067,8 @@ const genocideData = {
           "upazilaBn": "সিরাজগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.4869,
-            "lng": 89.68359
+            "lat": 24.45722,
+            "lng": 89.7057
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -29096,8 +29096,8 @@ const genocideData = {
           "upazilaBn": "সিরাজগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 24.4869,
-            "lng": 89.68359
+            "lat": 24.45722,
+            "lng": 89.7057
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -29423,8 +29423,8 @@ const genocideData = {
           "upazilaBn": "সিলেট সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.89482,
-            "lng": 91.87055
+            "lat": 24.89922,
+            "lng": 91.86853
           },
           "precision": "upazila",
           "category": "massacre",
@@ -29450,8 +29450,8 @@ const genocideData = {
           "upazilaBn": "সিলেট সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.89482,
-            "lng": 91.87055
+            "lat": 24.89922,
+            "lng": 91.86853
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -29480,8 +29480,8 @@ const genocideData = {
           "upazilaBn": "সিলেট সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.89482,
-            "lng": 91.87055
+            "lat": 24.89922,
+            "lng": 91.86853
           },
           "precision": "upazila",
           "category": "massacre",
@@ -29507,8 +29507,8 @@ const genocideData = {
           "upazilaBn": "সিলেট সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.89482,
-            "lng": 91.87055
+            "lat": 24.89922,
+            "lng": 91.86853
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -29534,8 +29534,8 @@ const genocideData = {
           "upazilaBn": "সিলেট সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.89482,
-            "lng": 91.87055
+            "lat": 24.89922,
+            "lng": 91.86853
           },
           "precision": "upazila",
           "category": "massacre",
@@ -29562,8 +29562,8 @@ const genocideData = {
           "upazilaBn": "সিলেট সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.89482,
-            "lng": 91.87055
+            "lat": 24.89922,
+            "lng": 91.86853
           },
           "precision": "upazila",
           "category": "massacre",
@@ -30346,8 +30346,8 @@ const genocideData = {
           "upazilaBn": "সিলেট সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.89482,
-            "lng": 91.87055
+            "lat": 24.89922,
+            "lng": 91.86853
           },
           "precision": "upazila",
           "category": "killing_field",
@@ -30401,8 +30401,8 @@ const genocideData = {
           "upazilaBn": "সিলেট সিটি কর্পোরেশন",
           "adm3Type": "city_corporation",
           "coordinates": {
-            "lat": 24.89482,
-            "lng": 91.87055
+            "lat": 24.89922,
+            "lng": 91.86853
           },
           "precision": "upazila",
           "category": "massacre",
@@ -30559,8 +30559,8 @@ const genocideData = {
           "upazilaBn": "সুনামগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.01075,
-            "lng": 91.36866
+            "lat": 25.0671,
+            "lng": 91.39858
           },
           "precision": "upazila",
           "category": "mass_grave",
@@ -30589,8 +30589,8 @@ const genocideData = {
           "upazilaBn": "সুনামগঞ্জ সদর",
           "adm3Type": "upazila",
           "coordinates": {
-            "lat": 25.01075,
-            "lng": 91.36866
+            "lat": 25.0671,
+            "lng": 91.39858
           },
           "precision": "upazila",
           "category": "killing_field",
