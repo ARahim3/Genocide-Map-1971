@@ -375,5 +375,15 @@
         <script src="js/data.js"></script>
         <script src="js/app.js"></script>
         <script src="js/map.js"></script>
+
+        <!-- Cloudflare Web Analytics (cookie-free visit counts). `async` was added to Cloudflare's
+             snippet so a slow analytics request can never hold up the map, which starts on the
+             page's ready event; the beacon finds this tag by its data-cf-beacon attribute. -->
+        <script
+            type="module"
+            async
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon='{"token": "b8c2f29b846c4314ac360d7dab20b5a1"}'
+        ></script>
     </body>
 </html>
