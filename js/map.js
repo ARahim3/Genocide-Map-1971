@@ -301,19 +301,18 @@
         const props = feature.properties;
         const pcode = props.adm2Pcode;
 
-        const updateTip = () => {
+        // Bind once with a content function (re-binding on mouseover closed the tooltip
+        // Leaflet had just opened), so it always shows the current language.
+        layer.bindTooltip(() => {
           const d = state.districtsByPcode.get(pcode);
           const nm = currentLang === 'bn' ? (props.nameBn || props.name) : props.name;
           const cnt = d ? d.siteCount : 0;
-          const txt = currentLang === 'bn'
+          return currentLang === 'bn'
             ? `${nm} (${toLocaleDigits(cnt)}টি বধ্যভূমি)`
             : `${nm} (${cnt} sites)`;
-          layer.bindTooltip(txt, { sticky: true, direction: 'top', offset: [0, -6] });
-        };
-        updateTip();
+        }, { sticky: true, direction: 'top', offset: [0, -6] });
 
         layer.on('mouseover', () => {
-          updateTip();
           if (state.selectedDistrictPcode !== pcode) {
             layer.setStyle({ weight: 2.0, color: '#8b0000' });
           }
